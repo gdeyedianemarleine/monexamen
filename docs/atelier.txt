@@ -20,11 +20,27 @@ Les activités générées dans ce studio restent locales. Pour lire les trois
 exercices déjà mis en ligne, cherchez « Partiel de décembre » dans Explorer
 sur https://monexamen.vercel.app/app/ avec le niveau 3e BEPC.
 
-Les 743 extraits ne sont pas des transcriptions certifiées. Une partie provient
+Les 862 extraits ne sont pas des transcriptions certifiées. Une partie provient
 de la reconnaissance optique. Vérifiez les signes, les fractions, les tableaux
-et les dessins sur les pages d’origine. Les 531 activités sont déjà intégrées.
+et les dessins sur les pages d’origine. Les 541 activités sont déjà intégrées.
 Aucun compte élève ni mot de passe de production ne figure dans cette copie.
 
 Pour quitter, déconnectez-vous puis utilisez Ctrl+C dans le terminal. Sauvegardez
 le dossier privé après fermeture. Voir docs/banque.md pour importer d’autres
 sources et docs/0.10.md pour le collecteur de documents.
+
+SYNCHRONISATION FACULTATIVE
+
+Pour vérifier les nouveautés du dossier Drive partagé sans ouvrir Google Drive,
+lancez le studio avec python3 atelier.py --sync (Windows : py atelier.py --sync).
+Le terminal indique où trouver les fichiers reçus. La collecte s’exécute en
+arrière-plan, une fois à chaque démarrage avec cette option. La première copie
+du catalogue inclut les 116 fichiers lisibles et les 13 PDF propres à l’archive,
+après regroupement des copies. Le même fichier Word est vide dans les deux lots.
+Les nouveaux PDF et Word compatibles sont groupés par lots privés de dix.
+Dans Base pédagogique → Archives ZIP, sélectionnez les lots à relire.
+La collecte seule ne publie rien et ne transmet aucune clé du studio.
+Un élément vide ou non pris en charge est signalé. Les réceptions sont
+réutilisées à la prochaine exécution. Les lots déjà traités ne doivent pas
+être importés deux fois. Pour utiliser un autre dossier public, configurez
+MISSION_DRIVE_FOLDER avec son identifiant avant le lancement.

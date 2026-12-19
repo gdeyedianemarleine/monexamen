@@ -37,7 +37,33 @@ class Materials(TestCase):
             catalog.write_text(json.dumps([item]))
             (folder/(item['id']+'.txt')).write_text('Le poids se mesure en newtons.')
             for count in (1,0):
-                self.assertEqual(populate(db,catalog,folder,{}),(531,count,count))
+                self.assertEqual(populate(db,catalog,folder,{}),(541,count,count))
             self.assertEqual(db.execute('select count(*) from teaching_sources').fetchone()[0],1)
-            self.assertEqual(db.execute('select count(*) from versions').fetchone()[0],531)
+            self.assertEqual(db.execute('select count(*) from versions').fetchone()[0],541)
         db.close()
+
+    def test_review_batches(self):
+        import hashlib
+        from zipfile import ZipFile
+        from collecte import prepare
+        with tempfile.TemporaryDirectory() as temp:
+            path=Path(temp)
+            (path/'files').mkdir()
+            rows={}
+            for i in range(12):
+                data=b'%PDF-1.7'+str(i).encode()
+                key=hashlib.sha256(data).hexdigest()
+                (path/'files'/(key+'.pdf')).write_bytes(data)
+                rows[i]=dict(name='../../épreuve.pdf',sha256=key,status='review',bytes=len(data))
+            rows[12]=rows[2]
+            rows[13]=dict(status='unavailable')
+            (path/'incoming.json').write_text(json.dumps(rows))
+            known={rows[0]['sha256']}
+            self.assertEqual(prepare(path,known),(11,2,1))
+            self.assertEqual(prepare(path,known),(11,2,1))
+            sizes=[]
+            for archive in path.glob('*.zip'):
+                with ZipFile(archive) as z:
+                    sizes.append(len(z.namelist()))
+                    self.assertTrue(all('/' not in name for name in z.namelist()))
+            self.assertEqual(sorted(sizes),[1,10])

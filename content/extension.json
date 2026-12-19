@@ -1872,5 +1872,95 @@
     "series": [
       "D"
     ]
+  },
+  "38385033d5873327ce501ef7061f373fd8acedc4faa8a5a2f09e2fedf13c2a1d": {
+    "number": 532,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Partager une ressource sur le réseau du collège · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "432e1a9066e6f518af73ea2dc78f3f36cc2e93d4afb0dbde2109a01d070af2d4": {
+    "number": 533,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Suivre le trajet d’un document entre client et serveur · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "47a5a4bd769eaf7bbf84500dd334b4a6a1af10d7bfca203d7084e276b46c3550": {
+    "number": 534,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Distinguer Internet, le Web et le navigateur · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "1e857c9ecc78c80b06d077917d12003178dc96b794e3e0b1f102c64a7f798d6b": {
+    "number": 535,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Organiser les étapes d’un diaporama · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "c74f95fbdf227d0873fc1cd8091e8f53e91836723451da6f50cfaa1dd27eb225": {
+    "number": 536,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Lire et écrire un entier en binaire · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "e3fe257b819f06413faa5ddeb7b1e707cf46515f20c7d60cdabf43592c8e8cf5": {
+    "number": 537,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Poser une addition binaire avec retenues · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "26f54579df95705df8640306d66c6f1e49b84b3c4c70d6c60426ae25dc0b4b5f": {
+    "number": 538,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Répartir les rôles de HTML, CSS et JavaScript · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "055ba6149df213ae4968f2c8e48f9d11e75c938d71111ea7c46840e6f89ccc3d": {
+    "number": 539,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Distinguer réformes coloniales et indépendance ivoirienne · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "ca61c32867b65cd1a6bf375dee7855c68e31de8b8d077925df17089785cc4269": {
+    "number": 540,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Suivre le cacao dans les trois secteurs économiques · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "296ed54fc38ff0daceab15d898ef461ddfecbb59f188de9c119ec8b16ccdbf25": {
+    "number": 541,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Décrire une translation par les coordonnées d’un vecteur · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
   }
 }

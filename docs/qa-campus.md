@@ -8,16 +8,16 @@ Le SHA-256 du fichier `main.dart.js` testé est `aa3f9cff91d03466f6ca2450dbdf5b5
 
 | Contrôle | Résultat |
 | --- | --- |
-| Chromium, BAC F2, 390 × 844, catalogue de 531 leçons | 150 ouvertures, actions et retours vérifiés sur un lancement complet |
+| Chromium, BAC F2, 390 × 844, catalogue de 541 leçons | 150 ouvertures, actions et retours vérifiés sur un lancement complet |
 | Flutter, BAC GC2, écran de 320 × 640 | 150 sélections et retours sans exception |
 | Favori E023 → E018 et note E028 | Retrouvés après rechargement et nouvelle connexion |
-| E012 et E090, catalogue de 531 leçons | Ouverture de Documents de classe, sélection de 3e BEPC, affichage d’un décompte non nul et retour |
-| E026, catalogue de 531 leçons | Deux pages numérisées affichées successivement |
+| E012 et E090, catalogue de 541 leçons | Ouverture de Documents de classe, sélection de 3e BEPC, affichage d’un décompte non nul et retour |
+| E026, catalogue de 541 leçons | Deux pages numérisées affichées successivement |
 | Droits et persistance | Les contrôles HTTP ont réussi sur les deux tailles de catalogue |
 
-Les deux accès à **Documents de classe** sont visibles sur les captures Chromium à 390 × 844. À 320 × 640, Flutter a vérifié la largeur des deux libellés, la navigation vers la bonne page, les paramètres BAC GC2 et le retour à l’onglet d’origine. Aucun débordement n’a été observé dans ces deux formats. Une tentative de contrôler un titre de document simulé dans le test de mise en page n’a pas retrouvé ce titre. Le test Flutter de navigation contrôle donc les paramètres de la page. La présence du catalogue a été vérifiée séparément dans le navigateur. Le fichier de classe utilisé pour cette vérification ne contenait pas de titre dédié à F2 ou GC2. Les 531 leçons du catalogue de cours et les documents de classe sont deux ensembles distincts.
+Les deux accès à **Documents de classe** sont visibles sur les captures Chromium à 390 × 844. À 320 × 640, Flutter a vérifié la largeur des deux libellés, la navigation vers la bonne page, les paramètres BAC GC2 et le retour à l’onglet d’origine. Aucun débordement n’a été observé dans ces deux formats. Une tentative de contrôler un titre de document simulé dans le test de mise en page n’a pas retrouvé ce titre. Le test Flutter de navigation contrôle donc les paramètres de la page. La présence du catalogue a été vérifiée séparément dans le navigateur. Le fichier de classe utilisé pour cette vérification ne contenait pas de titre dédié à F2 ou GC2. Les 541 leçons du catalogue de cours et les documents de classe sont deux ensembles distincts.
 
-Le registre et le [bilan JSON](qa-campus.json) proviennent du même lancement avec quatre sessions sur les 531 leçons. Un essai préalable à quatre sessions simultanées a rencontré un refus temporaire du serveur lors de l’inscription et le fichier de la bibliothèque n’était pas encore prêt pour le premier essai du profil. Les parcours concernés ont été relancés avec créations de comptes de test sérialisées et un catalogue local disponible. Le test conserve le plafond de trois calculs de mot de passe simultanés du serveur.
+Le registre et le [bilan JSON](qa-campus.json) proviennent du même lancement avec quatre sessions sur les 541 leçons. Un essai préalable à quatre sessions simultanées a rencontré un refus temporaire du serveur lors de l’inscription et le fichier de la bibliothèque n’était pas encore prêt pour le premier essai du profil. Les parcours concernés ont été relancés avec créations de comptes de test sérialisées et un catalogue local disponible. Le test conserve le plafond de trois calculs de mot de passe simultanés du serveur.
 
 Dans E111, E118, E119, E125 et E126, le contrôle vérifie l’identifiant et l’énoncé dans la réponse à la requête de la fiche, puis la présence de la commande de retour. Lors de la recette précédente, Chromium n’avait pas exposé le texte sélectionnable de l’énoncé dans l’arbre d’accessibilité. La lecture de ce texte par les aides techniques reste à vérifier.
 

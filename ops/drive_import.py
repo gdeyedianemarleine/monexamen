@@ -99,7 +99,7 @@ def main():
     failed=sum(row['status']!='review' for row in result.values())
     print(len(items),'fichiers recensés,',failed,'à vérifier avant import')
     if failed:
-        raise SystemExit(1)
+        raise SystemExit(2)
 
 
 if __name__=='__main__':

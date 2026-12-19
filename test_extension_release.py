@@ -14,7 +14,7 @@ class ExtensionRelease(TestCase):
         raw=Path('content/extension.json').read_bytes()
         docs=collection()
         self.assertEqual(manifest(),json.loads(raw))
-        self.assertEqual(len(docs),156)
+        self.assertEqual(len(docs),166)
         rows=[dict(content=d['content']) for d in docs]
         with patch.dict(os.environ, MISSION_EXTENSION_SHA256=hashlib.sha256(raw).hexdigest(),
                         MISSION_VISAS='{}',MISSION_TECH_SHA256='',MISSION_REVIEW_SHA256=''):

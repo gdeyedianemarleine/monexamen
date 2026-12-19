@@ -40,7 +40,7 @@ if len(sys.argv) > 2:
             raise ValueError('Champs privés dans le catalogue')
     for item in [*index.values(), *classes]:
         key = item['id']
-        if not re.fullmatch('[0-9a-f]{64}',key) or not 1<=item['pages']<=500:
+        if not re.fullmatch('[0-9a-f]{64}',key) or not 1<=item['pages']<=10000:
             raise ValueError('Document invalide')
         (target/key).mkdir(exist_ok=True)
         for n in range(1,item['pages']+1):
