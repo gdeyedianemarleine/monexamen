@@ -1,15 +1,15 @@
 Examen,Série,Sujets de session,Sujets avec corrigé complet,Exemples ou formats,Exemples ou formats avec corrigé complet
-BEPC,3e,0,0,20,9
-BAC,A,0,0,0,0
-BAC,A1,0,0,3,1
-BAC,A2,0,0,3,1
-BAC,B,0,0,4,3
-BAC,C,0,0,3,2
-BAC,D,0,0,3,1
-BAC,E,0,0,1,1
-BAC,F,0,0,0,0
-BAC,F1,0,0,0,0
-BAC,F2,0,0,0,0
-BAC,F4,0,0,0,0
+BEPC,3e,64,64,20,9
+BAC,A,6,3,0,0
+BAC,A1,15,12,3,1
+BAC,A2,21,18,3,1
+BAC,B,9,5,4,3
+BAC,C,27,18,3,2
+BAC,D,31,22,3,1
+BAC,E,14,7,1,1
+BAC,F,5,0,0,0
+BAC,F1,2,0,0,0
+BAC,F2,4,0,0,0
+BAC,F4,2,0,0,0
 BAC,GC2,0,0,0,0
 BAC,Non précisée,0,0,4,1

@@ -2,6 +2,8 @@ import 'dart:async';
 import 'dart:convert';
 import 'account.dart' show account;
 import 'paper_feed.dart';
+import 'paper_link_stub.dart'
+    if (dart.library.js_interop) 'paper_link_web.dart';
 import 'lab.dart' show ScienceLab;
 import 'package:http/http.dart' show ClientException;
 import 'package:flutter/material.dart';

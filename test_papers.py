@@ -49,7 +49,7 @@ class Papers(unittest.TestCase):
         self.assertEqual(table["F"], ["0"] * 4)
 
     def test_no_implicit_annale(self):
-        row = self.papers[0]
+        row = next(p for p in self.papers if p["exam"] == "BEPC" and p["kind"] == "exemple")
         for extra in (
             {"kind": "annale"},
             {"series": "D"},
@@ -64,6 +64,13 @@ class Papers(unittest.TestCase):
             with self.subTest(extra=extra), self.assertRaises(ValueError):
                 paper_catalog.validate([dict(row, **extra)])
         self.assertRaises(ValueError, paper_catalog.validate, [row, row])
+
+    def test_session_correction_requires_its_own_evidence(self):
+        paper = next(p for p in self.papers if p["kind"] == "annale" and p.get("corrections"))
+        item = dict(paper["corrections"][0])
+        item.pop("evidence")
+        with self.assertRaisesRegex(ValueError, "evidence"):
+            paper_catalog.validate([dict(paper, corrections=[item])])
 
     def test_live_feed(self):
         with server.ThreadingHTTPServer(("127.0.0.1", 0), server.Handler) as service:

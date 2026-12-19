@@ -1,8 +1,8 @@
 # MISSION BEPC & BAC — prototype Flutter, studio et serveur
 
-## Version 0.2.1 · Recette et pilote
+## Version 0.3.0 · Recette et pilote
 
-Consulter [la procédure de qualification](docs/pilote.md) avant tout essai réseau. La recette permet une sauvegarde volontaire des résultats en E013 et la dictée dans les navigateurs compatibles en E057. Les écrans E041 à E046 distinguent les [références DPFC et leurs corrections](docs/epreuves.md) des annales authentifiées. Consulter la [couverture par série](content/dpfc/couverture_epreuves.csv). Le lecteur pilote restreint la diffusion aux versions publiées et inscrites au registre de validation. Aucun contenu ne dispose d’un visa institutionnel fourni avec le projet.
+Consulter [la procédure de qualification](docs/pilote.md) avant tout essai réseau. La recette permet une sauvegarde volontaire des résultats en E013 et la dictée dans les navigateurs compatibles en E057. Les écrans E041 à E046 distinguent les [références DPFC et leurs corrections](docs/epreuves.md) des sujets de session référencés sur Fomesoutra. Consulter la [couverture par série](content/dpfc/couverture_epreuves.csv). Le lecteur pilote restreint la diffusion aux versions publiées et inscrites au registre de validation. Aucun contenu ne dispose d’un visa institutionnel fourni avec le projet.
 
 ## Choisir une version
 

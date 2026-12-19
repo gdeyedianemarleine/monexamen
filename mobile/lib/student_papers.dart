@@ -77,14 +77,17 @@ class _SourceDocument {
 
 class _Correction {
   final _SourceDocument doc;
-  final String kind, note;
-  const _Correction._(this.doc, this.kind, this.note);
+  final String kind, note, evidence;
+  const _Correction._(this.doc, this.kind, this.note, this.evidence);
   factory _Correction.read(_Doc row) {
     final kind = (row['kind'] as String).trim();
     if (!['corrigé', 'barème', 'corrigé partiel'].contains(kind))
       throw const FormatException();
-    return _Correction._(_SourceDocument.read(row, range: true), kind,
-        (row['note'] as String).trim());
+    return _Correction._(
+        _SourceDocument.read(row, range: true),
+        kind,
+        (row['note'] as String).trim(),
+        (row['evidence'] as String?)?.trim() ?? '');
   }
   String get label => switch (kind) {
         'corrigé' => 'Corrigé complet',
@@ -256,8 +259,10 @@ extension _PaperBrowser on _StudentState {
 
   List<Widget> sourceActions(_SourceDocument doc) => [
         panel(doc.pageHint,
-            'Source · ${doc.link.host}\nColle le lien dans ton navigateur. ${doc.isPdf ? 'Si le lecteur ignore le repère, ouvre la page ${doc.page} du PDF.' : 'Pagination indicative, susceptible de changer selon le logiciel de lecture.'}',
+            'Source · ${doc.link.host}\nTu peux copier ce lien dans ton navigateur. ${doc.isPdf ? 'Si le lecteur ignore le repère, ouvre la page ${doc.page} du PDF.' : 'Pagination indicative, susceptible de changer selon le logiciel de lecture.'}',
             child: SelectableText(doc.link.toString())),
+        if (canOpenPaper && doc.link.scheme == 'https')
+          action('Ouvrir le document source', () => openPaper(doc.link)),
         action('Copier le lien ${doc.format}', () async {
           try {
             await Clipboard.setData(ClipboardData(text: doc.link.toString()));
@@ -301,6 +306,8 @@ extension _PaperBrowser on _StudentState {
               if (correction.note.isNotEmpty) correction.note,
             ].join('\n'),
             icon: correction.doc.icon),
+        if (correction.evidence.isNotEmpty)
+          panel('Origine et correspondance', correction.evidence),
         ...sourceActions(correction.doc),
       ],
       link(45, 'Revoir le sujet'),

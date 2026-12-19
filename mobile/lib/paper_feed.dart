@@ -45,13 +45,17 @@ Future<List<dynamic>> loadPaperFeed({http.Client? client}) async {
     if (rows is! List || rows.isEmpty) throw const FormatException();
     for (final row in rows) {
       _checkLink(row);
+      bool missing(dynamic value) => value is! String || value.trim().isEmpty;
       if (row['kind'] == 'annale' &&
-          (row['session'] is! String ||
-              row['evidence'] is! String ||
+          (missing(row['session']) ||
+              missing(row['evidence']) ||
               !RegExp(r'^(19|20)[0-9]{2}$').hasMatch(row['year'] as String)))
         throw const FormatException();
       for (final item in row['corrections'] ?? []) {
         _checkLink(item);
+        if (row['kind'] == 'annale' && missing(item['evidence'])) {
+          throw const FormatException();
+        }
       }
     }
     return rows;

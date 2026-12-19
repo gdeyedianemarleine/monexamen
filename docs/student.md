@@ -79,7 +79,7 @@ Les deux filtres sont indépendants et se cumulent avec la série, la matière e
 
 Ouvrir la fiche dans E045. Lire l’éventuel avertissement avant de consulter le document, même si aucun corrigé n’est disponible. Les indications sur la session permettent de vérifier l’identification d’une annale lorsqu’elles sont fournies. Choisir **Consulter les références de correction** pour accéder à E046. Si plusieurs références sont proposées, sélectionner celle souhaitée. La nature, le domaine, les pages, la note et le lien correspondent à la référence sélectionnée. En l’absence de source pour le corrigé ou le barème, une mention explicite remplace la solution.
 
-Copier le lien du sujet ou de la correction pour l’ouvrir dans un navigateur. Pour les fichiers Word, la pagination reste indicative et peut varier selon le logiciel. Pour les PDF, le repère `#page=N` demande au lecteur PDF d’afficher la page N. Si le lecteur ignore le repère, utiliser le numéro indiqué dans la fiche. L’index est embarqué, mais le contenu des documents reste chez les éditeurs. **Exercices locaux** ouvre un parcours d’entraînement distinct.
+Sur le Web, utiliser **Ouvrir le document source**. Sur mobile, copier le lien du sujet ou de la correction pour l’ouvrir dans un navigateur. Pour les fichiers Word, la pagination reste indicative et peut varier selon le logiciel. Pour les PDF, le repère `#page=N` demande au lecteur PDF d’afficher la page N. Si le lecteur ignore le repère, utiliser le numéro indiqué dans la fiche. L’index est embarqué, mais le contenu des documents reste chez les éditeurs. **Exercices locaux** ouvre un parcours d’entraînement distinct.
 
 ## Vérification
 

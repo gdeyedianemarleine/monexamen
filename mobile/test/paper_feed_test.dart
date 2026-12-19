@@ -36,6 +36,18 @@ void main() {
       ],
       [
         {'url': url, 'kind': 'annale'}
+      ],
+      [
+        {
+          'url': url,
+          'kind': 'annale',
+          'year': '2025',
+          'session': '2025',
+          'evidence': 'En-tête du sujet',
+          'corrections': [
+            {'url': url, 'evidence': ' '}
+          ]
+        }
       ]
     ]) {
       final client =

@@ -43,7 +43,8 @@ class _Fixture extends CachingAssetBundle {
                   'url': 'https://example.org/solution.pdf',
                   'page': 13,
                   'end': 18,
-                  'note': 'Solutions détaillées.'
+                  'note': 'Solutions détaillées.',
+                  'evidence': 'Session identique sur les deux feuilles.'
                 },
               if (series == 'F2')
                 {
@@ -196,6 +197,8 @@ void main() {
     expect(find.text('Contrôle la formule avant utilisation.'), findsOneWidget);
     await tap(t, 'Consulter les références de correction');
     expect(find.text('Solutions détaillées.'), findsOneWidget);
+    expect(
+        find.text('Session identique sur les deux feuilles.'), findsOneWidget);
     expect(find.text('PDF · pages 13–18'), findsOneWidget);
     expect(t.widget<SelectableText>(find.byType(SelectableText)).data,
         'https://example.org/solution.pdf#page=13');
