@@ -4,6 +4,7 @@ import csv
 import json
 
 from .build import HERE, lesson
+from .revision import add_revisions
 
 
 def history():
@@ -106,4 +107,5 @@ def assemble(docs):
         )
         index[title] = dict(status="atelier", scope=scope, topic=topic, urls=[url])
         docs.append(doc)
+    add_revisions(docs,groups,index)
     return dict(lessons=index, progression=groups)

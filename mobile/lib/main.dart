@@ -200,11 +200,20 @@ class _LibraryState extends State<Library> {
                   : () => Navigator.push(
                       context,
                       MaterialPageRoute(
-                          builder: (_) => Progression(progression
-                              .where((m) =>
-                                  (level.isEmpty || m['level'] == level) &&
-                                  (subject.isEmpty || m['subject'] == subject))
-                              .toList()))),
+                          builder: (_) => Progression(
+                                  progression
+                                      .where((m) =>
+                                          (level.isEmpty ||
+                                              m['level'] == level) &&
+                                          (subject.isEmpty ||
+                                              m['subject'] == subject))
+                                      .toList(), onStudy: (title) {
+                                final row = samples.firstWhere((entry) =>
+                                    entry['content']['title'] == title);
+                                Navigator.of(context).push(MaterialPageRoute(
+                                    builder: (_) =>
+                                        Lesson(row: row, store: store!)));
+                              }))),
               icon: const Icon(Icons.menu_book),
               label: const Text('Progressions DPFC')),
           if (!busy && ![...rows, ...samples].any(matches))

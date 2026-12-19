@@ -5,6 +5,7 @@ import csv
 from prepare import bundle
 
 LABEL = {
+    "revision":"Révision ciblée",
     "direct": "Point du programme repéré",
     "appui": "Activité d’appui",
     "non_repere": "Correspondance non repérée",

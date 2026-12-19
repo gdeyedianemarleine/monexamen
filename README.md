@@ -100,9 +100,9 @@ Pour reproduire les 150 captures de la première vue à 375 × 812 pixels logiqu
 
 Les [19 publications de la DPFC](content/dpfc/sources.csv) pour le secondaire ivoirien 2026–2027 ont servi à établir un [index de travail](content/dpfc/progression.csv). Depuis Mes leçons, choisir une discipline puis Progressions DPFC. Chaque groupe de notions donne accès à l’adresse du PDF et à la page utile. La sélection d’une série suit les intitulés publiés. Les mentions générales ne prouvent pas une obligation d’examen.
 
-- [146 leçons et leur correspondance pédagogique](content/dpfc/catalogue.csv), dont 65 BEPC et 81 BAC. Les 94 nouvelles leçons précisent leur source. Sur les 52 cours initiaux, 20 travaillent un point repéré, 20 apportent un appui et 12 demandent encore un rapprochement avec le niveau visé.
-- 318 questions avec correction, dont 26 adaptées du cahier fourni. Les 146 cartes mémoire et les cinq mini-quiz des simulations sont comptés séparément.
-- Le fichier content/lessons.json correspond au premier fonds de 52 cours. Le script prepare.py ajoute les activités, les questions et les leçons issues de content/histoire.tsv et content/additions, puis écrit les ressources Flutter. Régénérer ensuite la matrice par `python3 catalogue.py`.
+- [303 activités et leur correspondance pédagogique](content/dpfc/catalogue.csv), dont 118 BEPC et 185 BAC. Les 146 leçons sont complétées par 157 révisions accessibles depuis les progressions. Chaque révision approfondit un point du groupe associé avec un exemple et une question corrigée. Les 94 nouvelles leçons précisent leur source. Sur les 52 cours initiaux, 20 travaillent un point repéré, 20 apportent un appui et 12 demandent encore un rapprochement avec le niveau visé.
+- 475 questions avec correction, dont 26 adaptées du cahier fourni. Les 303 cartes mémoire et les cinq mini-quiz des simulations sont comptés séparément.
+- Le fichier content/lessons.json correspond au premier fonds de 52 cours. Le script prepare.py ajoute les activités, les questions et les leçons issues de content/histoire.tsv , content/additions et content/revisions, puis écrit les ressources Flutter. Régénérer ensuite la matrice par `python3 catalogue.py`.
 - Le compteur de 157 groupes dans l’index est un regroupement éditorial. Ce chiffre ne correspond ni au nombre de séances officielles ni à un dénominateur pour calculer un taux de couverture. Faire relire les cours et les corrigés, série par série, avant diffusion. Aucun agrément institutionnel n’est revendiqué.
 
 ## Limites de déploiement

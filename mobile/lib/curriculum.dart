@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
 const statuses = {
+  'revision': 'Révision ciblée',
   'direct': 'Point du programme repéré',
   'appui': 'Activité d’appui',
   'non_repere': 'Correspondance à confirmer',
@@ -31,7 +32,8 @@ class SourceLink extends StatelessWidget {
 
 class Progression extends StatefulWidget {
   final List<Map<String, dynamic>> items;
-  const Progression(this.items, {super.key});
+  final ValueChanged<String> onStudy;
+  const Progression(this.items, {required this.onStudy, super.key});
   @override
   State<Progression> createState() => _ProgressionState();
 }
@@ -43,10 +45,12 @@ class _ProgressionState extends State<Progression> {
     final values = widget.items
         .where((item) =>
             (scope.isEmpty || item['scope'] == scope) &&
-            [item['competency'], item['subject'], ...item['topics']]
-                .join(' ')
-                .toLowerCase()
-                .contains(search.toLowerCase().trim()))
+            [
+              item['competency'],
+              item['revision'],
+              item['subject'],
+              ...item['topics']
+            ].join(' ').toLowerCase().contains(search.toLowerCase().trim()))
         .toList();
     return Scaffold(
         appBar: AppBar(title: const Text('Progressions 2026–2027')),
@@ -88,6 +92,10 @@ class _ProgressionState extends State<Progression> {
                   children: [
                     for (final topic in item['topics'])
                       ListTile(title: Text(topic)),
+                    FilledButton.icon(
+                        onPressed: () => widget.onStudy(item['revision']),
+                        icon: const Icon(Icons.play_arrow),
+                        label: Text(item['revision'])),
                     SourceLink(item['url'])
                   ]);
             }));

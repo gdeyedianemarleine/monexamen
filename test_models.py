@@ -30,3 +30,18 @@ class Models(unittest.TestCase):
                         validate(doc)
                     return
         self.fail("Simulation absente")
+
+    def test_revision_links(self):
+        refs = json.loads((TARGET.parent / "curriculum.json").read_text())
+        docs = {d["title"]: d for d in prepare()}
+        groups = refs["progression"]
+        self.assertEqual(len(groups), 157)
+        self.assertEqual(len({g["revision"] for g in groups}), len(groups))
+        for group in groups:
+            doc = docs[group["revision"]]
+            self.assertEqual(doc["subject"], group["subject"])
+            self.assertEqual(doc["level"], group["level"])
+            question, = [b["data"] for b in doc["blocks"] if b["type"] == "choice"]
+            self.assertEqual(len(set(question["options"])), 3)
+            self.assertIn(question["answer"], range(3))
+            self.assertTrue(question["feedback"].strip())
