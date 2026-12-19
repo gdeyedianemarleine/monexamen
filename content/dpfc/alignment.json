@@ -1,0 +1,715 @@
+[
+  {
+    "title": "Équations et balance",
+    "subject": "Mathématiques",
+    "level": "BEPC",
+    "status": "direct",
+    "references": [
+      "D16-P05-07"
+    ],
+    "analysis": "L’atelier résout des équations du premier degré. La leçon 8 demande également les inéquations.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
+    ]
+  },
+  {
+    "title": "Pythagore et diagonales",
+    "subject": "Mathématiques",
+    "level": "BEPC",
+    "status": "direct",
+    "references": [
+      "D16-P05-04"
+    ],
+    "analysis": "Le calcul de longueurs par Pythagore exploite la leçon 4 sur le triangle rectangle. Les autres propriétés restent à traiter.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
+    ]
+  },
+  {
+    "title": "Dérivée et tangente",
+    "subject": "Mathématiques",
+    "level": "BAC",
+    "status": "direct",
+    "references": [
+      "D16-P15-04",
+      "D16-P17-03"
+    ],
+    "analysis": "La dérivabilité est explicite en C, leçon 4, et D, leçon 3. Les pages A1 et A2 mentionnent l’étude de fonctions sans nommer la tangente.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15",
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17"
+    ]
+  },
+  {
+    "title": "Suites géométriques et croissance",
+    "subject": "Mathématiques",
+    "level": "BAC",
+    "status": "direct",
+    "references": [
+      "D16-P13-05",
+      "D16-P14-04",
+      "D16-P15-09",
+      "D16-P17-05"
+    ],
+    "analysis": "Les suites numériques sont inscrites dans les quatre séries. Cet atelier se limite aux suites géométriques.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13",
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14",
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15",
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17"
+    ]
+  },
+  {
+    "title": "Loi d’Ohm et puissance",
+    "subject": "Physique-Chimie",
+    "level": "BEPC",
+    "status": "direct",
+    "references": [
+      "D18-P04-05"
+    ],
+    "analysis": "L’atelier articule puissance et conducteur ohmique. Il reste à approfondir l’énergie électrique.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=4"
+    ]
+  },
+  {
+    "title": "Lentilles et foyer",
+    "subject": "Physique-Chimie",
+    "level": "BEPC",
+    "status": "direct",
+    "references": [
+      "D18-P04-03"
+    ],
+    "analysis": "Le foyer et la vergence concernent les lentilles. La correction des défauts visuels est une autre étape.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=4"
+    ]
+  },
+  {
+    "title": "Projectile et énergie mécanique",
+    "subject": "Physique-Chimie",
+    "level": "BAC",
+    "status": "direct",
+    "references": [
+      "D18-P10-01",
+      "D18-P11-01"
+    ],
+    "analysis": "La chute sous pesanteur uniforme illustre les mouvements dans un champ uniforme. Le cas électrique demande une autre activité.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=10",
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=11"
+    ]
+  },
+  {
+    "title": "Concentration et dosage acido-basique",
+    "subject": "Physique-Chimie",
+    "level": "BAC",
+    "status": "direct",
+    "references": [
+      "D18-P10-07",
+      "D18-P11-06"
+    ],
+    "analysis": "Les deux séries indiquent le dosage acido-basique. L’atelier étudie uniquement une réaction de rapport 1 à 1.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=10",
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=11"
+    ]
+  },
+  {
+    "title": "Les échanges respiratoires",
+    "subject": "Sciences de la Vie et de la Terre",
+    "level": "BEPC",
+    "status": "appui",
+    "references": [
+      "D19-P05-01"
+    ],
+    "analysis": "Le transport des gaz peut préparer l’étude de la circulation sanguine. Les échanges alvéolaires ne sont pas intitulés comme tels en 3e.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
+    ]
+  },
+  {
+    "title": "Réseaux alimentaires",
+    "subject": "Sciences de la Vie et de la Terre",
+    "level": "BEPC",
+    "status": "non_repere",
+    "references": [],
+    "analysis": "Aucune leçon de 3e repérée sur les réseaux trophiques. La relation sols-plantes ne traite pas à elle seule ces réseaux.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
+    ]
+  },
+  {
+    "title": "Méiose et ségrégation",
+    "subject": "Sciences de la Vie et de la Terre",
+    "level": "BAC",
+    "status": "appui",
+    "references": [
+      "D19-P12-03",
+      "D19-P13-01",
+      "D19-P14-02"
+    ],
+    "analysis": "La ségrégation d’allèles chez une plante prépare les prévisions et les croisements. Les exercices humains et à deux caractères restent distincts.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=12",
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13",
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14"
+    ]
+  },
+  {
+    "title": "Lire une courbe de photosynthèse",
+    "subject": "Sciences de la Vie et de la Terre",
+    "level": "BAC",
+    "status": "non_repere",
+    "references": [],
+    "analysis": "Les progressions de terminale consultées ne nomment pas la photosynthèse. La production d’énergie cellulaire en C ne suffit pas à justifier cet alignement.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=12",
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13",
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14"
+    ]
+  },
+  {
+    "title": "L’accord avec avoir",
+    "subject": "Français",
+    "level": "BEPC",
+    "status": "appui",
+    "references": [
+      "D12-P12-01",
+      "D12-P13-01"
+    ],
+    "analysis": "Le participe passé est étudié en semaine 19. L’atelier entraîne l’accord avec un COD antéposé, sans couvrir le cas particulier de en prévu en semaine 29.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_1er%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=12",
+      "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_1er%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=13"
+    ]
+  },
+  {
+    "title": "Résumer un texte informatif",
+    "subject": "Français",
+    "level": "BEPC",
+    "status": "appui",
+    "references": [
+      "D12-P12-01"
+    ],
+    "analysis": "Le support est informatif. La progression exige de résumer un texte argumentatif, ce qui demande aussi d’identifier la thèse et les arguments.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_1er%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=12"
+    ]
+  },
+  {
+    "title": "Du procédé à l’interprétation",
+    "subject": "Français",
+    "level": "BAC",
+    "status": "appui",
+    "references": [
+      "D14-P12-01",
+      "D14-P15-01"
+    ],
+    "analysis": "Relier citation, procédé et effet prépare le commentaire composé. L’atelier ne réalise pas une séquence complète sur le groupement théâtral.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=12",
+      "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=15"
+    ]
+  },
+  {
+    "title": "Dissertation et concession",
+    "subject": "Français",
+    "level": "BAC",
+    "status": "direct",
+    "references": [
+      "D14-P11-01",
+      "D14-P14-01"
+    ],
+    "analysis": "La concession travaille une étape de rédaction de la dissertation littéraire du premier trimestre.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=11",
+      "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=14"
+    ]
+  },
+  {
+    "title": "Daily routines",
+    "subject": "Anglais",
+    "level": "BEPC",
+    "status": "appui",
+    "references": [
+      "D02-P07-01",
+      "D02-P07-02"
+    ],
+    "analysis": "Les habitudes scolaires servent à pratiquer la communication orale. Le présent simple ne constitue pas une unité autonome de cette progression.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_1er%20cycle%20PROGRESSIONS_DPFC_2026_2027.pdf#page=7"
+    ]
+  },
+  {
+    "title": "A trip last weekend",
+    "subject": "Anglais",
+    "level": "BEPC",
+    "status": "direct",
+    "references": [
+      "D02-P07-02"
+    ],
+    "analysis": "Le récit de vacances correspond à la première unité. La pratique orale doit compléter ce travail du prétérit.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_1er%20cycle%20PROGRESSIONS_DPFC_2026_2027.pdf#page=7"
+    ]
+  },
+  {
+    "title": "Imagining another past",
+    "subject": "Anglais",
+    "level": "BAC",
+    "status": "non_repere",
+    "references": [],
+    "analysis": "Les unités thématiques de terminale ne spécifient pas le conditionnel passé irréel. Ne pas confondre ce point avec le thème du futur.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=7",
+      "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=8",
+      "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=9",
+      "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=10"
+    ]
+  },
+  {
+    "title": "Reporting an interview",
+    "subject": "Anglais",
+    "level": "BAC",
+    "status": "non_repere",
+    "references": [],
+    "analysis": "Le discours rapporté en anglais ne figure pas comme objectif explicite des unités consultées.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=7",
+      "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=8",
+      "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=9",
+      "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=10"
+    ]
+  },
+  {
+    "title": "Presentarse en clase",
+    "subject": "Espagnol",
+    "level": "BEPC",
+    "status": "direct",
+    "references": [
+      "D10-P04-01"
+    ],
+    "analysis": "Leçon 2 sur les civilités et la présentation de soi au présent de l’indicatif.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=4"
+    ]
+  },
+  {
+    "title": "Ser et estar en ville",
+    "subject": "Espagnol",
+    "level": "BEPC",
+    "status": "direct",
+    "references": [
+      "D10-P04-01"
+    ],
+    "analysis": "Leçon 1 sur l’identification et la localisation avec ser et estar.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=4"
+    ]
+  },
+  {
+    "title": "Expresar un deseo",
+    "subject": "Espagnol",
+    "level": "BAC",
+    "status": "direct",
+    "references": [
+      "D10-P10-01",
+      "D10-P11-01"
+    ],
+    "analysis": "L’expression du souhait et la révision du subjonctif sont repérées. Les autres états d’âme ne sont pas couverts.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=10",
+      "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=11"
+    ]
+  },
+  {
+    "title": "Narrar un recuerdo",
+    "subject": "Espagnol",
+    "level": "BAC",
+    "status": "direct",
+    "references": [
+      "D10-P10-01"
+    ],
+    "analysis": "La révision des temps et le récit de faits au passé permettent de comparer imparfait et prétérit simple.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=10"
+    ]
+  },
+  {
+    "title": "Ich bin, du bist",
+    "subject": "Allemand",
+    "level": "BEPC",
+    "status": "appui",
+    "references": [
+      "D01-P06-01"
+    ],
+    "analysis": "Les semaines 1 et 2 révisent les civilités et la conjugaison au présent. Le cours se limite à sein.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=6"
+    ]
+  },
+  {
+    "title": "Un objet à l’accusatif",
+    "subject": "Allemand",
+    "level": "BEPC",
+    "status": "direct",
+    "references": [
+      "D01-P06-01"
+    ],
+    "analysis": "Les déterminants à l’accusatif figurent explicitement dans les rappels de septembre. Le datif intervient ensuite.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=6"
+    ]
+  },
+  {
+    "title": "Justifier avec weil",
+    "subject": "Allemand",
+    "level": "BAC",
+    "status": "non_repere",
+    "references": [],
+    "analysis": "Les subordonnées causales avec weil ne sont pas explicitement repérées en terminale. La page 7 évoque la subordination en troisième.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=15",
+      "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=16",
+      "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=17"
+    ]
+  },
+  {
+    "title": "Raconter au Perfekt",
+    "subject": "Allemand",
+    "level": "BAC",
+    "status": "non_repere",
+    "references": [],
+    "analysis": "Le parfait apparaît en troisième, pages 6 à 8. En terminale, la page 16 mentionne le plus-que-parfait, un autre temps.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=15",
+      "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=16",
+      "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=17"
+    ]
+  },
+  {
+    "title": "Lire une échelle cartographique",
+    "subject": "Histoire-Géographie",
+    "level": "BEPC",
+    "status": "non_repere",
+    "references": [],
+    "analysis": "L’échelle est un outil de cartographie. Elle ne figure pas parmi les leçons économiques de géographie de troisième.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=8",
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=9"
+    ]
+  },
+  {
+    "title": "Une chronologie de l’indépendance",
+    "subject": "Histoire-Géographie",
+    "level": "BEPC",
+    "status": "direct",
+    "references": [
+      "D15-P08-01"
+    ],
+    "analysis": "La leçon 2 porte sur l’accession de la Côte d’Ivoire à l’indépendance. La frise couvre des repères, pas l’ensemble des processus.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=8"
+    ]
+  },
+  {
+    "title": "Confronter deux sources",
+    "subject": "Histoire-Géographie",
+    "level": "BAC",
+    "status": "appui",
+    "references": [
+      "D15-P14-01",
+      "D15-P14-02"
+    ],
+    "analysis": "La critique des sources prépare les commentaires de document du calendrier. L’exemple de marché fictif doit être transposé à un document historique du chapitre.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14"
+    ]
+  },
+  {
+    "title": "Densité et contrastes territoriaux",
+    "subject": "Histoire-Géographie",
+    "level": "BAC",
+    "status": "non_repere",
+    "references": [],
+    "analysis": "La densité n’est pas un chapitre repéré de la page de géographie de terminale. Les données fictives restent un exercice de méthode.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14",
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=15"
+    ]
+  },
+  {
+    "title": "Respect et égalité de traitement",
+    "subject": "EDHC",
+    "level": "BEPC",
+    "status": "appui",
+    "references": [
+      "D05-P08-01"
+    ],
+    "analysis": "La non-discrimination peut éclairer les enjeux de protection des personnes vulnérables. Il reste à étudier les instruments et mécanismes explicitement prévus.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=8"
+    ]
+  },
+  {
+    "title": "Délibérer en classe",
+    "subject": "EDHC",
+    "level": "BEPC",
+    "status": "appui",
+    "references": [
+      "D05-P08-02"
+    ],
+    "analysis": "La délibération est une entrée vers la démocratie. Un échange de classe ne couvre pas les modalités du scrutin électoral.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=8"
+    ]
+  },
+  {
+    "title": "Prévenir l’escalade d’un conflit",
+    "subject": "EDHC",
+    "level": "BEPC",
+    "status": "non_repere",
+    "references": [],
+    "analysis": "La médiation d’un conflit de salle ne traite pas directement les alliances Mandé et Gour ni les autres leçons de troisième.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=8",
+      "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=9"
+    ]
+  },
+  {
+    "title": "Vie privée et information",
+    "subject": "EDHC",
+    "level": "BEPC",
+    "status": "non_repere",
+    "references": [],
+    "analysis": "Le partage de photos et les données personnelles ne sont pas nommés dans les quatorze leçons de troisième.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=8",
+      "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=9"
+    ]
+  },
+  {
+    "title": "Du thème à la thèse",
+    "subject": "Philosophie",
+    "level": "BAC",
+    "status": "appui",
+    "references": [
+      "D17-P05-01",
+      "D17-P07-01"
+    ],
+    "analysis": "Identifier la thèse est une étape du commentaire philosophique. Cette compétence n’occupe pas à elle seule la séquence de rédaction.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=5",
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=7"
+    ]
+  },
+  {
+    "title": "Contre-exemples et portée",
+    "subject": "Philosophie",
+    "level": "BAC",
+    "status": "appui",
+    "references": [
+      "D17-P05-01",
+      "D17-P07-01"
+    ],
+    "analysis": "Le contre-exemple est un outil de discussion en dissertation. Le libellé de la progression ne le détaille pas.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=5",
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=7"
+    ]
+  },
+  {
+    "title": "Construire une problématique",
+    "subject": "Philosophie",
+    "level": "BAC",
+    "status": "direct",
+    "references": [
+      "D17-P05-01",
+      "D17-P07-01"
+    ],
+    "analysis": "La formulation du problème exerce une étape de la dissertation prévue pour les deux groupes de séries.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=5",
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=7"
+    ]
+  },
+  {
+    "title": "Justice et égalité",
+    "subject": "Philosophie",
+    "level": "BAC",
+    "status": "appui",
+    "references": [
+      "D17-P05-02",
+      "D17-P07-02"
+    ],
+    "analysis": "L’équité propose un angle pour étudier la vie en société. La ligne officielle ne détaille pas cette notion.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=5",
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=7"
+    ]
+  },
+  {
+    "title": "Valeurs et contraste",
+    "subject": "Arts plastiques",
+    "level": "BEPC",
+    "status": "appui",
+    "references": [
+      "D04-P11-01"
+    ],
+    "analysis": "Les contrastes de valeurs soutiennent la lisibilité du dépliant sans traiter toute sa conception ni la symbolique des couleurs.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=11"
+    ]
+  },
+  {
+    "title": "Cadrage et point de vue",
+    "subject": "Arts plastiques",
+    "level": "BEPC",
+    "status": "appui",
+    "references": [
+      "D04-P11-01"
+    ],
+    "analysis": "La sélection du cadre prépare les images de bande dessinée. Il reste à organiser la séquence graphique et narrative.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=11"
+    ]
+  },
+  {
+    "title": "Perspective à un point de fuite",
+    "subject": "Arts plastiques",
+    "level": "BAC",
+    "status": "direct",
+    "references": [
+      "D04-P20-01"
+    ],
+    "analysis": "Leçon 2 sur les techniques de représentation en perspective. L’atelier traite la vue frontale à un point de fuite.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=20"
+    ]
+  },
+  {
+    "title": "Hiérarchie visuelle et composition",
+    "subject": "Arts plastiques",
+    "level": "BAC",
+    "status": "appui",
+    "references": [
+      "D04-P21-01"
+    ],
+    "analysis": "L’organisation de l’affiche peut servir à présenter des produits. L’exercice sur l’exposition d’élèves doit être adapté à ce sujet.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=21"
+    ]
+  },
+  {
+    "title": "Durées et mesure à 4/4",
+    "subject": "Éducation musicale",
+    "level": "BEPC",
+    "status": "appui",
+    "references": [
+      "D06-P05-01",
+      "D06-P06-01"
+    ],
+    "analysis": "Les équivalences de durée aident à lire les motifs rythmiques. Le travail à 4/4 ne traite pas spécifiquement les quatre doubles croches.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=5",
+      "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=6"
+    ]
+  },
+  {
+    "title": "Repères en clé de sol",
+    "subject": "Éducation musicale",
+    "level": "BEPC",
+    "status": "appui",
+    "references": [
+      "D06-P05-01"
+    ],
+    "analysis": "La lecture en clé de sol prépare le solfège. Elle n’épuise pas l’étude de la tonalité mineure.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=5"
+    ]
+  },
+  {
+    "title": "Pulsation composée à 6/8",
+    "subject": "Éducation musicale",
+    "level": "BAC",
+    "status": "direct",
+    "references": [
+      "D06-P09-01"
+    ],
+    "analysis": "La leçon 9 porte sur la mesure à 6/8. Le regroupement des croches répond à son volet rythmique.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=9"
+    ]
+  },
+  {
+    "title": "Tempo et durée d’une phrase",
+    "subject": "Éducation musicale",
+    "level": "BAC",
+    "status": "non_repere",
+    "references": [],
+    "analysis": "Le calcul de durée à tempo constant n’est pas nommé dans les leçons de terminale consultées.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=9",
+      "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=10"
+    ]
+  },
+  {
+    "title": "Observer un relais",
+    "subject": "EPS",
+    "level": "BEPC",
+    "status": "non_repere",
+    "references": [],
+    "analysis": "Les exemples de vitesse et d’endurance des pages 7 et 8 ne prévoient pas la transmission du témoin.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=7",
+      "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=8",
+      "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=9",
+      "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=10",
+      "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=11"
+    ]
+  },
+  {
+    "title": "Se démarquer dans un jeu collectif",
+    "subject": "EPS",
+    "level": "BEPC",
+    "status": "direct",
+    "references": [
+      "D08-P11-01"
+    ],
+    "analysis": "Le démarquage est explicite dans les tactiques de football. L’analyse sur tableau ne remplace pas une séance encadrée.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=11"
+    ]
+  },
+  {
+    "title": "Vitesse moyenne et allure",
+    "subject": "EPS",
+    "level": "BAC",
+    "status": "appui",
+    "references": [
+      "D09-P02-01",
+      "D09-P04-01"
+    ],
+    "analysis": "Le calcul de vitesse aide à interpréter les temps de course. Les habiletés motrices prévues exigent une pratique encadrée.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=2",
+      "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=4"
+    ]
+  },
+  {
+    "title": "Analyser une stratégie de jeu",
+    "subject": "EPS",
+    "level": "BAC",
+    "status": "appui",
+    "references": [
+      "D09-P07-01",
+      "D09-P08-01"
+    ],
+    "analysis": "Le taux de réussite est une proposition d’indicateur pour observer les passes et le tournoi de handball. Le document ne prescrit pas cet indicateur.",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=7",
+      "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=8"
+    ]
+  }
+]

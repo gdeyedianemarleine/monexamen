@@ -1,0 +1,173 @@
+[
+  {
+    "id": "D01",
+    "subject": "Allemand",
+    "edition": "2026-2027",
+    "title": "Allemand",
+    "url": "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf",
+    "pages": 17,
+    "sha256": "1ea86217cf0e23df65867b934050cc49dd8e5a9af8f1723345bd9ace06715670"
+  },
+  {
+    "id": "D02",
+    "subject": "Anglais",
+    "edition": "2026-2027",
+    "title": "Anglais 1er cycle",
+    "url": "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_1er%20cycle%20PROGRESSIONS_DPFC_2026_2027.pdf",
+    "pages": 8,
+    "sha256": "30e4165fcbaf6b3a2b79df00efa54e6700a9d040b83c9d15189e1462cd37b51f"
+  },
+  {
+    "id": "D03",
+    "subject": "Anglais",
+    "edition": "2026-2027",
+    "title": "Anglais 2nd cycle",
+    "url": "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf",
+    "pages": 10,
+    "sha256": "5f18be5d636eddbec42a4b076f4542a705edeb8b74e848df4f1ca4fa6ccf2060"
+  },
+  {
+    "id": "D04",
+    "subject": "Arts plastiques",
+    "edition": "2026-2027",
+    "title": "Arts Plastiques",
+    "url": "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf",
+    "pages": 22,
+    "sha256": "3e45ba1c0b9f508555366e85a43aabfe590634903393fc6753ecca44da07fb01"
+  },
+  {
+    "id": "D05",
+    "subject": "EDHC",
+    "edition": "2026-2027",
+    "title": "EDHC",
+    "url": "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf",
+    "pages": 9,
+    "sha256": "09ccd1197c150082081f93a23b9a334edf4a75eaef6b7aabf1ad09e466d10776"
+  },
+  {
+    "id": "D06",
+    "subject": "Éducation musicale",
+    "edition": "2026-2027",
+    "title": "Education Musicale",
+    "url": "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf",
+    "pages": 10,
+    "sha256": "b71b0ac74067b10e27c1ac253eaacd37060e34c00fe3149c1f6772fa190cc391"
+  },
+  {
+    "id": "D07",
+    "subject": "Éducation musicale",
+    "edition": "2026-2027",
+    "title": "Education Musicale Accompagnement",
+    "url": "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_DOCUMENT%20D%27accompagnement_DPFC_2026_2027.pdf",
+    "pages": 8,
+    "sha256": "b8e3780d60444f3220638c1c5260130ce98f1b213e3ba00ef529fca8afb15434"
+  },
+  {
+    "id": "D08",
+    "subject": "EPS",
+    "edition": "2026-2027",
+    "title": "EPS 1er cycle",
+    "url": "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf",
+    "pages": 13,
+    "sha256": "d3d8b22c46bd799fcabb71e231bf301d186c24e505923c2cc42de4b6f2eb2eff"
+  },
+  {
+    "id": "D09",
+    "subject": "EPS",
+    "edition": "2026-2027",
+    "title": "EPS 2nd cycle",
+    "url": "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf",
+    "pages": 8,
+    "sha256": "382fc36b999ec3cffbbf8dd464be058a1a94aaf535dbbb9140b32c930f2ebb45"
+  },
+  {
+    "id": "D10",
+    "subject": "Espagnol",
+    "edition": "2026-2027",
+    "title": "Espagnol",
+    "url": "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf",
+    "pages": 15,
+    "sha256": "603d343560afc30948f34291de92a0f3ade36684f2d987c7e71a2ef8d1333d4a"
+  },
+  {
+    "id": "D11",
+    "subject": "Français",
+    "edition": "2026-2027",
+    "title": "Français 1er cycle - usage administratif",
+    "url": "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_1er%20Cycle_2627_PROGRESSIONS_A%20USAGE%20ADMINISTRATIF_DPFC_2026_2027.pdf",
+    "pages": 5,
+    "sha256": "e4b36e9d6dcaff0046c433a394982fb32354fe6071414256dc7c0d7ff853fb86"
+  },
+  {
+    "id": "D12",
+    "subject": "Français",
+    "edition": "2026-2027",
+    "title": "Français 1er cycle - usage pédagogique",
+    "url": "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_1er%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf",
+    "pages": 13,
+    "sha256": "c9c897f0a19e59a281c24fe34a6066dc86d00d35e58c5a52d145fffed7b9e5b5"
+  },
+  {
+    "id": "D13",
+    "subject": "Français",
+    "edition": "2026-2027",
+    "title": "Français 2nd cycle - usage administratif",
+    "url": "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20ADMINISTRATIF_DPFC_2026_2027.pdf",
+    "pages": 6,
+    "sha256": "0a1c3b426432b7caa1a48d26d678437a23c52f48919a0169a2c60284b3e251fb"
+  },
+  {
+    "id": "D14",
+    "subject": "Français",
+    "edition": "2026-2027",
+    "title": "Français 2nd cycle - usage pédagogique",
+    "url": "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf",
+    "pages": 16,
+    "sha256": "c07a01c17a5c4f1d88b4c72e21289a125172c18a859d7cb733091c532e348dfc"
+  },
+  {
+    "id": "D15",
+    "subject": "Histoire-Géographie",
+    "edition": "2026-2027",
+    "title": "Histoire-Géographie",
+    "url": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf",
+    "pages": 15,
+    "sha256": "e9ac42f185105c524555166399a77032836a8226263a0c5b41913c3770f9afbf"
+  },
+  {
+    "id": "D16",
+    "subject": "Mathématiques",
+    "edition": "2026-2027",
+    "title": "Mathématiques",
+    "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf",
+    "pages": 17,
+    "sha256": "de2067d3bddbc3a3ed24c45b2fa69d110549cf8b426688209270d3353d030f2c"
+  },
+  {
+    "id": "D17",
+    "subject": "Philosophie",
+    "edition": "2026-2027",
+    "title": "Philosophie",
+    "url": "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf",
+    "pages": 9,
+    "sha256": "0519548c8f48bd86c255f06d9ffa67f820d9c351839480bdf44d5136244301db"
+  },
+  {
+    "id": "D18",
+    "subject": "Physique-Chimie",
+    "edition": "2026-2027",
+    "title": "Physique-Chimie",
+    "url": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf",
+    "pages": 11,
+    "sha256": "191565a99590db1dc7c96780045feb2b5c413935f8ea04b9a88616986e2a0c9f"
+  },
+  {
+    "id": "D19",
+    "subject": "Sciences de la Vie et de la Terre",
+    "edition": "2026-2027",
+    "title": "SVT",
+    "url": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf",
+    "pages": 14,
+    "sha256": "b29cfc54c7ad4b274a4c76eb596d16fb8c5a3c528a6a3bdfff3984599a1aad33"
+  }
+]

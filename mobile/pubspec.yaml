@@ -16,6 +16,7 @@ flutter:
   uses-material-design: true
   assets:
     - assets/lessons.json
+    - assets/curriculum.json
     - assets/fonts/Roboto_LICENSE.txt
     - assets/fonts/DejaVu_LICENSE.txt
   fonts:

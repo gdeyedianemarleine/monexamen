@@ -1,6 +1,6 @@
 part of 'tools.dart';
 
-const _items = [
+const _starter = [
   (
     'Trois mangues valent 600 F CFA. Quel est le prix d’une mangue en F CFA ?',
     200.0,
@@ -17,29 +17,67 @@ const _items = [
 ];
 
 class _Exam {
+  _Exam(this.key);
+  final String key;
+  final records = <_Doc>[];
+  String paper = 'Mathématiques • BEPC • Calcul';
+  DateTime? plan;
+  List<(String, String, String)> items = [
+    for (final q in _starter) (q.$1, _format(q.$2), q.$3)
+  ];
+  void select(String name, List<(String, String, String)> content) {
+    if (active || content.isEmpty) return;
+    current = 0;
+    paper = name;
+    items = content;
+    enrolled = false;
+    deadline = null;
+    receipt = '';
+    ticket = '';
+    answers = List.filled(items.length, '');
+    flags = List.filled(items.length, false);
+  }
+
+  bool correct(int i) {
+    final expected = items[i].$2;
+    if (_number(expected) != null)
+      return _number(answers[i]) == _number(expected);
+    return answers[i].trim().toLowerCase() == expected.trim().toLowerCase();
+  }
+
   int current = 0;
   DateTime? deadline;
   bool enrolled = false;
   String receipt = '', lastSaved = '';
-  final answers = List.filled(_items.length, '');
-  final flags = List.filled(_items.length, false);
+  List<String> answers = List.filled(_starter.length, '');
+  List<bool> flags = List.filled(_starter.length, false);
   bool loaded = false;
   String ticket = '';
-  static const key = 'mission.demo.exam.v1';
+
   int get left =>
       math.max(0, deadline?.difference(DateTime.now()).inSeconds ?? 900);
   bool get done => receipt.isNotEmpty;
   bool get active => deadline != null && !done;
-  int get grade =>
+  double get grade =>
       [
         for (int i = 0; i < answers.length; i++)
-          if (_number(answers[i]) == _items[i].$2) i
+          if (correct(i)) i
       ].length *
-      4;
+      20 /
+      items.length;
   int get blanks => answers.where((v) => v.trim().isEmpty).length;
   void seal() {
-    if (deadline != null && !done)
-      receipt = 'LOCAL-${deadline!.millisecondsSinceEpoch}';
+    if (deadline == null || done) return;
+    receipt = 'LOCAL-${deadline!.microsecondsSinceEpoch}';
+    records.add({
+      'paper': paper,
+      'grade': grade,
+      'date': DateTime.now().toUtc().toIso8601String(),
+      'receipt': receipt,
+      'questions': [for (final q in items) q.$1],
+      'answers': List.of(answers),
+      'ticket': ''
+    });
   }
 
   Future<void> load() async {
@@ -47,12 +85,20 @@ class _Exam {
     final raw = (await SharedPreferences.getInstance()).getString(key);
     if (raw != null) {
       final data = jsonDecode(raw);
+      paper = data['paper'];
+      items = [
+        for (final q in data['items'])
+          (q[0] as String, q[1] as String, q[2] as String)
+      ];
+      records.clear();
+      records.addAll(List<_Doc>.from(data['records']));
+      plan = DateTime.tryParse(data['plan'] ?? '');
       deadline = DateTime.tryParse(data['deadline'] ?? '');
       enrolled = data['enrolled'];
       receipt = data['receipt'];
       current = data['current'];
-      answers.setAll(0, List<String>.from(data['answers']));
-      flags.setAll(0, List<bool>.from(data['flags']));
+      answers = List<String>.from(data['answers']);
+      flags = List<bool>.from(data['flags']);
       ticket = data['ticket'];
     }
     loaded = true;
@@ -60,6 +106,12 @@ class _Exam {
 
   Future<void> save() async {
     final raw = jsonEncode({
+      'paper': paper,
+      'plan': plan?.toIso8601String(),
+      'records': records,
+      'items': [
+        for (final q in items) [q.$1, q.$2, q.$3]
+      ],
       'enrolled': enrolled,
       'deadline': deadline?.toIso8601String(),
       'receipt': receipt,
@@ -120,7 +172,7 @@ extension _ExamPages on _Panel {
   List<Widget> examPages() {
     final e = exam;
     final i = e.current;
-    final q = _items[i];
+    final q = e.items[i];
     final time =
         '${e.left ~/ 60} min ${(e.left % 60).toString().padLeft(2, "0")} s';
     if (!e.loaded) return [text('Restauration de la session…')];
@@ -138,8 +190,8 @@ extension _ExamPages on _Panel {
               'Remise indisponible'
             ][id - 65]),
             text([
-              '15 minutes pour 5 réponses numériques. Ouvre ta session pour découvrir le sujet.',
-              'Les cinq questions et tes drapeaux apparaîtront au démarrage de l’épreuve.',
+              '15 minutes pour des réponses courtes. Ouvre ta session pour découvrir le sujet.',
+              'Les questions et tes drapeaux apparaîtront au démarrage de l’épreuve.',
               'Aucune copie en cours. Avant de la remettre, tu pourras vérifier les questions sans réponse.'
             ][id - 65]),
             progress(0),
@@ -160,52 +212,130 @@ extension _ExamPages on _Panel {
             'Après la remise, compare tes réponses à la méthode attendue, question par question.',
             'Une fois la copie remise, choisis une question dans le corrigé et détaille ta demande.'
           ][id - 68]),
-          progress((5 - e.blanks) / 5),
-          text('${5 - e.blanks} / 5 réponses'),
+          progress((e.items.length - e.blanks) / e.items.length),
+          text('${e.items.length - e.blanks} / ${e.items.length} réponses'),
           link(e.active ? 65 : 61)
         ])
       ];
     switch (id) {
       case 61:
-        final filter = getValue('examFilter', 'Toutes');
+        final level = getValue('examLevel', 'BEPC');
+        final subject = getValue('examSubject', 'Mathématiques');
+        final docs = (_books ?? <_Doc>[])
+            .where((b) => b['subject'] == subject && b['level'] == level);
+        final paper = <(String, String, String)>[];
+        for (final doc in docs) {
+          for (final block in doc['blocks']) {
+            final b = block['data'];
+            final options = b['options'] as List?;
+            if (options != null) {
+              final lines = [
+                for (int j = 0; j < options.length; j++)
+                  '${j + 1}. ${options[j]}'
+              ];
+              paper.add((
+                '${b["text"]}\n${lines.join("\n")}\nÉcris le numéro de la bonne réponse.',
+                '${b["answer"] + 1}',
+                '${options[b["answer"]]} · ${b["feedback"]}'
+              ));
+            } else if (block['type'] == 'gap') {
+              paper.add((
+                b['text'] as String,
+                b['answer'] as String,
+                b['feedback'] as String
+              ));
+            }
+          }
+        }
+        void select(String label, List<(String, String, String)> list) {
+          if (e.active) return;
+          e.select(label, list);
+          for (final f in ['conditions', 'rule', 'finalExam']) {
+            s.flags[f] = false;
+          }
+          s.values.removeWhere((k, _) =>
+              k.startsWith('answer') ||
+              ['reason', 'proof', 'contest'].contains(k));
+          writeExam();
+          go(63);
+        }
         return [
-          choices('examFilter', ['Toutes', 'Ouvertes', 'Closes']),
-          if (filter != 'Closes')
+          card([
+            title(e.paper),
+            text('15 minutes · ${e.items.length} questions'),
+            if (e.done)
+              link(68)
+            else if (e.active)
+              link(65)
+            else
+              link(63, e.enrolled ? 'Ma convocation' : 'M’inscrire'),
+            link(62)
+          ]),
+          if (!e.active)
             card([
-              title('Mathématiques • BEPC'),
-              text('15 minutes · 5 questions · entraînement libre'),
-              if (e.done)
-                link(68)
-              else if (e.active)
-                link(65)
+              title('Composer une nouvelle épreuve'),
+              text('Les notes précédentes sont conservées.'),
+              choices('examLevel', ['BEPC', 'BAC']),
+              choices('examSubject', _subjects),
+              if (paper.isNotEmpty)
+                button('Choisir $subject · ${paper.length} questions',
+                    () => select('$subject • $level', paper),
+                    primary: true)
               else
-                link(63, e.enrolled ? 'Ma convocation' : 'M’inscrire')
+                text('Aucune question disponible pour cette combinaison.'),
+              button(
+                  'Calcul numérique • 5 questions',
+                  () => select('Mathématiques • BEPC • Calcul',
+                      [for (final q in _starter) (q.$1, _format(q.$2), q.$3)]))
             ]),
-          if (filter != 'Ouvertes')
-            card([
-              title('Physique-Chimie • BAC'),
-              text('Clôturée · 45 minutes'),
-              button('Inscriptions closes', null)
-            ]),
-          link(62)
+          link(71, 'Historique des notes')
         ];
       case 62:
         return [
           card([
-            title('${_date(DateTime.now().toUtc())} · Abidjan'),
-            text('Mathématiques • séance libre dès maintenant.'),
-            toggle('reminder', 'Marquer dans mon agenda local'),
-            toggle('collision', 'Prévoir une révision sur le même créneau'),
-            if (flag('collision'))
-              text('Attention, cette révision chevauche l’épreuve.'),
+            title(e.paper),
+            text('Choisir un créneau de 15 minutes, heure d’Abidjan.'),
+            if (e.plan != null)
+              text(
+                  '${_date(e.plan!)} · ${e.plan!.toString().substring(11, 16)} UTC'),
+            button('Planifier', () async {
+              final now = DateTime.now().toUtc();
+              final date = await showDatePicker(
+                  context: context,
+                  firstDate: now,
+                  lastDate: now.add(const Duration(days: 365)));
+              if (date == null || !mounted) return;
+              final time = await showTimePicker(
+                  context: context, initialTime: TimeOfDay.fromDateTime(now));
+              if (time == null || !mounted) return;
+              final slot = DateTime.utc(
+                  date.year, date.month, date.day, time.hour, time.minute);
+              if (slot.isBefore(DateTime.now().toUtc())) {
+                report('Choisis un créneau à venir.');
+                return;
+              }
+              if (e.plan != null &&
+                  slot.difference(e.plan!).inMinutes.abs() < 15) {
+                report('Chevauchement avec ton créneau réservé.');
+                return;
+              }
+              e.plan = slot;
+              writeExam();
+              report('Créneau enregistré sur cet appareil.');
+            }),
+            if (e.plan != null)
+              button('Annuler le créneau', () {
+                e.plan = null;
+                writeExam();
+              }),
             link(63)
           ])
         ];
       case 63:
         return [
           card([
-            title('Mathématiques · BEPC'),
-            text('Profil local • candidat 01 · durée 15 minutes'),
+            title(e.paper),
+            text('Profil local · durée 15 minutes'),
             if (e.enrolled) ...[
               big('Convocation M-01'),
               link(64)
@@ -229,7 +359,7 @@ extension _ExamPages on _Panel {
           card([
             title('Avant de commencer'),
             text(
-                '15 minutes • réponses numériques. Papier et crayon autorisés. La copie est automatiquement figée à l’échéance.'),
+                '15 minutes • réponses courtes. Papier et crayon autorisés. La copie est automatiquement figée à l’échéance.'),
             if (!e.enrolled)
               link(63)
             else if (e.done)
@@ -265,14 +395,13 @@ extension _ExamPages on _Panel {
         return [
           card([
             big(time),
-            progress((_items.length - e.blanks) / _items.length),
-            title('Question ${i + 1} sur ${_items.length}'),
+            progress((e.items.length - e.blanks) / e.items.length),
+            title('Question ${i + 1} sur ${e.items.length}'),
             AnimatedSwitcher(
                 duration: motion(120),
                 child: Text(q.$1,
                     key: ValueKey(i), style: const TextStyle(fontSize: 18))),
-            input('answer$i', 'Nombre sans unité', initial: e.answers[i],
-                onChange: (v) {
+            input('answer$i', 'Réponse', initial: e.answers[i], onChange: (v) {
               if (e.left > 0 && !e.done) {
                 e.answers[i] = v;
                 writeExam();
@@ -290,7 +419,7 @@ extension _ExamPages on _Panel {
                   e.current--;
                   writeExam();
                 }),
-              if (i + 1 < _items.length)
+              if (i + 1 < e.items.length)
                 button('Suivante', () {
                   e.current++;
                   writeExam();
@@ -304,7 +433,7 @@ extension _ExamPages on _Panel {
           card([
             title('Temps restant · $time'),
             text('Les réponses restent locales tant que la copie est ouverte.'),
-            for (int j = 0; j < _items.length; j++)
+            for (int j = 0; j < e.items.length; j++)
               button(
                   'Q${j + 1} · ${e.answers[j].trim().isEmpty ? "Vide" : "Réponse locale"}${e.flags[j] ? " • À revoir" : ""}',
                   () {
@@ -338,23 +467,25 @@ extension _ExamPages on _Panel {
       case 68:
         return [
           card([
-            title('Mathématiques • entraînement'),
-            big('${e.grade} / 20'),
+            title(e.paper),
+            big('${_format(e.grade)} / 20'),
             progress(e.grade / 20),
             text('Reçu ${e.receipt} • hors classement'),
             link(69),
-            link(71, 'Voir le classement fictif')
+            link(71, 'Voir mes résultats'),
+            link(61, 'Recommencer')
           ])
         ];
       case 69:
         return [
-          for (int j = 0; j < _items.length; j++)
+          for (int j = 0; j < e.items.length; j++)
             card([
               title(
-                  'Question ${j + 1} · ${_number(e.answers[j]) == _items[j].$2 ? 4 : 0} / 4'),
-              text(_items[j].$1),
+                  'Question ${j + 1} · ${e.correct(j) ? "Correct" : "À revoir"}'),
+              text(e.items[j].$1),
               text('Ta réponse • ${e.answers[j].isEmpty ? "—" : e.answers[j]}'),
-              text('4 points pour le résultat exact. ${_items[j].$3}'),
+              text(
+                  'Réponse attendue • ${e.items[j].$2}. ${e.items[j].$3} · ${_format(20 / e.items.length)} points.'),
               button('Contester', () {
                 put('contest', 'Q${j + 1}');
                 go(70);
@@ -368,7 +499,8 @@ extension _ExamPages on _Panel {
             if (e.ticket.isNotEmpty)
               text('${e.ticket} • demande locale non transmise')
             else ...[
-              choices('contest', [for (int j = 1; j <= 5; j++) 'Q$j']),
+              choices(
+                  'contest', [for (int j = 1; j <= e.items.length; j++) 'Q$j']),
               input('reason', 'Motif', lines: 3),
               input('proof', 'Précisions sur la preuve'),
               button('Créer une demande locale', () {
@@ -378,6 +510,7 @@ extension _ExamPages on _Panel {
                 }
                 e.ticket =
                     'R-${e.receipt} · ${getValue("contest", "Q1")} · ${getValue("reason")} · ${getValue("proof")}';
+                if (e.records.isNotEmpty) e.records.last['ticket'] = e.ticket;
                 writeExam();
               }, primary: true)
             ]

@@ -6,7 +6,7 @@ const _pretest = [
     'Choisis le verbe correctement accordé.',
     ['Ils jouent', 'Ils joue', 'Ils joues'],
     0,
-    'Ils est à la troisième personne du pluriel.'
+    'Le sujet « ils » est à la troisième personne du pluriel.'
   ),
   (
     'Un ampèremètre mesure…',
@@ -16,6 +16,9 @@ const _pretest = [
   ),
 ];
 
+// Transient handoff to E005 only. Never written to preferences.
+({String owner, String code})? _issued;
+
 extension _Access on _StudentState {
   Widget secretField() => TextField(
       controller: secret,
@@ -23,7 +26,7 @@ extension _Access on _StudentState {
       enableSuggestions: false,
       autocorrect: false,
       decoration: InputDecoration(
-          labelText: 'Secret fictif',
+          labelText: id == 6 ? 'Nouveau mot de passe' : 'Mot de passe',
           border: const OutlineInputBorder(),
           suffixIcon: IconButton(
               tooltip: 'Afficher ou masquer',
@@ -34,20 +37,68 @@ extension _Access on _StudentState {
               icon: Icon(revealed
                   ? Icons.visibility_off_outlined
                   : Icons.visibility_outlined))));
-  Widget demo(String text) =>
-      panel('Simulation locale', 'Ne saisis aucune donnée personnelle. $text',
-          icon: Icons.shield_outlined);
   void finishTour(int target) {
     s.flags.add('visited');
-    persist();
     go(target);
   }
 
-  void sendCode() {
-    s.deadline = DateTime.now().add(const Duration(minutes: 2));
-    s.flags.remove('used');
-    draft.remove('otp');
-    refresh();
+  Future<void> authenticate() async {
+    if (busy) return;
+    final alias = (draft['login'] ?? '').trim();
+    final password = secret.text;
+    final code = draft['code']?.trim() ?? '';
+    secret.clear();
+    if (!RegExp(r'^[A-Za-z0-9_-]{3,32}$').hasMatch(alias))
+      return notice(
+          'Choisis un identifiant de 3 à 32 lettres non accentuées, chiffres, tirets ou traits bas.');
+    if (password.length < 10 || password.length > 128)
+      return notice('Le mot de passe doit contenir de 10 à 128 caractères.');
+    if (id == 4 && draft['consent'] != 'yes')
+      return notice('Confirme les conditions de conservation locale.');
+    if (id == 6 && code.isEmpty)
+      return notice('Saisis ton code de récupération.');
+    busy = true;
+    refresh(save: false);
+    try {
+      await s.save();
+      String? issued;
+      if (id == 4) {
+        issued = await account.register(alias, password);
+      } else if (id == 6) {
+        issued = await account.recover(alias, code, password);
+      } else {
+        await account.login(alias, password);
+      }
+      if (!mounted) return;
+      if (issued != null) _issued = (owner: account.id!, code: issued);
+      resetRoutes(issued == null ? 11 : 5);
+    } catch (e) {
+      if (!mounted) return;
+      busy = false;
+      notice(
+          e is FormatException || e is TimeoutException || e is ClientException
+              ? 'Service de connexion indisponible. Réessaie plus tard.'
+              : e.toString().replaceFirst('Exception: ', ''));
+      refresh(save: false);
+    }
+  }
+
+  Future<void> logout() async {
+    if (busy) return;
+    busy = true;
+    refresh(save: false);
+    try {
+      await s.save();
+      await account.logout();
+    } catch (_) {
+      if (mounted) notice('Fermeture de la session distante non confirmée.');
+    }
+    if (!mounted) return;
+    busy = false;
+    if (account.id == null)
+      resetRoutes(3);
+    else
+      refresh(save: false);
   }
 
   List<Widget> access() {
@@ -56,13 +107,13 @@ extension _Access on _StudentState {
         return [
           panel(
               'MISSION BEPC & BAC',
-              s.flags.contains('active')
-                  ? 'Session de démonstration ouverte.'
+              account.id != null
+                  ? 'Session ouverte.'
                   : 'Bienvenue dans ton espace de révision.',
               icon: Icons.school_outlined),
           action(
               'Continuer',
-              () => go(s.flags.contains('active')
+              () => go(account.id != null
                   ? 11
                   : s.flags.contains('visited')
                       ? 3
@@ -106,7 +157,7 @@ extension _Access on _StudentState {
           LinearProgressIndicator(value: (step + 1) / 3),
           Text('Étape ${step + 1} sur 3 · Français'),
           action(
-              step == 2 ? 'Créer un profil fictif' : 'Suivant',
+              step == 2 ? 'Créer un compte' : 'Suivant',
               () => step == 2
                   ? finishTour(4)
                   : pages.nextPage(
@@ -115,97 +166,83 @@ extension _Access on _StudentState {
           action('Passer à la connexion', () => finishTour(3), secondary: true),
         ];
       case 3:
-        return [
-          demo(
-              'Identifiant élève@example.org, secret mission. Aucun compte Google utilisé.'),
-          field('login', 'Téléphone ou courriel fictif',
-              local: true, initial: 'élève@example.org'),
-          secretField(),
-          action('Se connecter', () {
-            final name = (draft['login'] ?? 'élève@example.org').trim();
-            final valid =
-                (name == 'élève@example.org' || name == s.registered) &&
-                    secret.text == 'mission';
-            secret.clear();
-            if (!valid) return notice('Identifiant ou secret incorrect.');
-            s.flags.add('active');
-            go(11);
-          }),
-          action('Simuler la connexion Google', () {
-            s.flags.add('active');
-            go(11);
-          }, secondary: true),
-          link(4),
-          link(6, 'Secret oublié ?'),
-        ];
       case 4:
+      case 6:
+        if (account.id != null)
+          return [
+            panel('Session ouverte', 'Profil de ${s.name} sur cet appareil.'),
+            link(11),
+            action('Se déconnecter', busy ? null : logout),
+          ];
         return [
-          demo('Utilise le téléphone fictif 0000000000 et le secret mission.'),
-          field('alias', 'Pseudonyme fictif', local: true),
-          field('phone', 'Téléphone fictif', local: true),
-          field('email', 'Courriel fictif facultatif', local: true),
+          panel(
+              id == 4
+                  ? 'Un compte avec pseudonyme'
+                  : id == 6
+                      ? 'Retrouver mon compte'
+                      : 'Retrouver mon espace',
+              id == 6
+                  ? 'Saisis le code unique reçu lors de la création de ton compte puis choisis un nouveau mot de passe.'
+                  : 'Utilise un pseudonyme, jamais ton vrai nom. Les informations de connexion sont transmises au serveur. Les progrès restent sur cet appareil.',
+              icon: Icons.lock_outline),
+          field('login', 'Identifiant', local: true),
+          if (id == 6)
+            TextFormField(
+              obscureText: true,
+              enableSuggestions: false,
+              autocorrect: false,
+              decoration: const InputDecoration(
+                  labelText: 'Code de récupération',
+                  border: OutlineInputBorder()),
+              onChanged: (v) => draft['code'] = v,
+            ),
           secretField(),
-          check(
-              'consent', 'Je comprends les limites du profil de démonstration'),
-          action('Demander un code', () {
-            if (s.registered != null)
-              return notice('Ce numéro de test est déjà utilisé.');
-            if (draft['phone'] != '0000000000' ||
-                (draft['alias'] ?? '').trim().isEmpty ||
-                secret.text != 'mission' ||
-                !s.flags.contains('consent')) {
-              return notice('Vérifie les valeurs de test et le consentement.');
-            }
-            s.values['pendingAlias'] = draft['alias']!;
-            secret.clear();
-            sendCode();
-            go(5);
-          }),
-          link(3),
+          const Text(
+              'Identifiant de 3 à 32 caractères (lettres sans accent, chiffres, - ou _). Mot de passe de 10 à 128 caractères.'),
+          if (id == 4)
+            CheckboxListTile(
+                title: const Text(
+                    'Je comprends que le profil et les réponses sont enregistrés sans chiffrement dans cet appareil.'),
+                value: draft['consent'] == 'yes',
+                onChanged: (v) {
+                  draft['consent'] = v == true ? 'yes' : 'no';
+                  refresh(save: false);
+                }),
+          action(
+              id == 3
+                  ? 'Se connecter'
+                  : id == 4
+                      ? 'Créer mon compte'
+                      : 'Réinitialiser le mot de passe',
+              busy ? null : authenticate),
+          if (id == 3) ...[
+            link(4),
+            link(6, 'Mot de passe oublié ?'),
+            link(11, 'Continuer sans compte')
+          ] else
+            link(3),
         ];
       case 5:
-        final seconds = s.deadline?.difference(DateTime.now()).inSeconds ?? 0;
+        if (recoveryCode == null)
+          return [
+            panel('Code de récupération',
+                'Le code est affiché une fois à l’inscription ou après réinitialisation. Aucun SMS ni courriel n’est envoyé.'),
+            link(account.id == null ? 4 : 11),
+          ];
         return [
-          demo(seconds > 0 && !s.flags.contains('used')
-              ? 'Code de test 123456 · $seconds s restantes.'
-              : 'Aucun code actif.'),
-          field('otp', 'Code temporaire', local: true, number: true),
-          action('Vérifier', () {
-            if (s.flags.contains('used') ||
-                !(s.deadline?.isAfter(DateTime.now()) ?? false) ||
-                draft['otp'] != '123456' ||
-                !s.values.containsKey('pendingAlias')) {
-              return notice('Code expiré, incorrect ou déjà consommé.');
-            }
-            s.flags.addAll(['used', 'active']);
-            s.registered = '0000000000';
-            s.values['alias'] = s.values.remove('pendingAlias')!;
-            go(7);
-          }),
-          if (s.values.containsKey('pendingAlias'))
-            action('Renvoyer un code de test', seconds > 0 ? null : sendCode,
-                secondary: true)
-          else
-            link(4, 'Commencer l’inscription'),
-        ];
-      case 6:
-        return [
-          demo('Jeton à usage unique RESET. Le secret de test reste mission.'),
-          field('account', 'Compte de test',
-              local: true, initial: 'élève@example.org'),
-          field('token', 'Jeton', local: true),
-          secretField(),
-          action('Réinitialiser la simulation', () {
-            if ((draft['account'] ?? 'élève@example.org') !=
-                    'élève@example.org' ||
-                s.flags.contains('reset') ||
-                draft['token'] != 'RESET' ||
-                secret.text != 'mission')
-              return notice('Jeton invalide ou déjà utilisé.');
-            s.flags.add('reset');
-            secret.clear();
-            go(3);
-          }),
+          panel('Conserve ce code en lieu sûr',
+              'Ce code permet de remplacer ton mot de passe. Ne le communique à personne. Il disparaîtra en quittant cette page.',
+              icon: Icons.key, child: SelectableText(recoveryCode!)),
+          check('savedCode', 'J’ai conservé le code en lieu sûr'),
+          action(
+              'Poursuivre',
+              s.flags.contains('savedCode')
+                  ? () {
+                      recoveryCode = null;
+                      s.flags.remove('savedCode');
+                      resetRoutes(7);
+                    }
+                  : null),
         ];
       case 7:
         return [
@@ -246,13 +283,15 @@ extension _Access on _StudentState {
               refresh();
             }, secondary: true),
           ];
-        final question = _pretest[s.diagnostic.length];
+        final index = s.diagnostic.length;
+        final question = _pretest[index];
         return [
           LinearProgressIndicator(value: s.diagnostic.length / _pretest.length),
           panel('Question ${s.diagnostic.length + 1} sur ${_pretest.length}',
               question.$1),
           for (final option in question.$2.asMap().entries)
             action(option.value, () {
+              if (s.diagnostic.length != index) return;
               s.diagnostic.add(option.key == question.$3 ? 1 : 0);
               notice(question.$4);
               refresh();
@@ -302,6 +341,9 @@ extension _Access on _StudentState {
               'Choisis une cible de 0 à 20, une durée de 1 à 240 minutes et au moins un jour.');
         }
         final now = DateTime.now();
+        s.reminders.removeWhere((date) =>
+            date.isAfter(now) &&
+            (s.agenda[date]?.startsWith('Programme ·') ?? false));
         s.agenda.removeWhere((date, title) =>
             date.isAfter(now) && title.startsWith('Programme ·'));
         for (int i = 0; i < 7 * int.parse(s.value('weeks', '1')); i++) {

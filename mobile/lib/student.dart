@@ -1,17 +1,20 @@
 import 'dart:async';
 import 'dart:convert';
+import 'account.dart' show account;
 import 'lab.dart' show ScienceLab;
+import 'package:http/http.dart' show ClientException;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+part 'student_store.dart';
 part 'student_access.dart';
 part 'student_dashboard.dart';
 part 'student_course.dart';
 part 'student_exercises.dart';
 part 'student_archive.dart';
 
-/// Routes élève. Les données de démonstration ne quittent pas l’appareil.
+/// Routes élève. Les apprentissages sont stockés sur cet appareil.
 Widget studentScreen(int id, void Function(int) go) =>
     _Student(key: ValueKey(id), id: id, go: go);
 
@@ -21,7 +24,7 @@ const _titles = [
   'Découverte',
   'Connexion',
   'Inscription',
-  'Code temporaire',
+  'Code de récupération',
   'Récupération',
   'Choix de l’examen',
   'Série',
@@ -87,34 +90,6 @@ const _series = ['A1', 'A2', 'C', 'D'];
 const _days = ['Lun', 'Mar', 'Mer', 'Jeu', 'Ven', 'Sam', 'Dim'];
 String _date(DateTime value) => '${value.day}/${value.month}/${value.year}';
 
-class _Session {
-  final values = <String, String>{};
-  final flags = <String>{};
-  final days = <String>{'Lun', 'Mer', 'Sam'};
-  final favorites = <int>{};
-  final history = <int, DateTime>{};
-  final notes = <String>[];
-  final agenda = <DateTime, String>{};
-  final reminders = <DateTime>{};
-  final quiz = <int>[];
-  final diagnostic = <int>[];
-  final picks = <int>{};
-  final attempts = <_Attempt>[];
-  final exams = <_Exam>[];
-  String? registered;
-  DateTime? deadline;
-  int hints = 0, focus = 0, exercise = 0;
-  DateTime? started;
-  DateTime? composing;
-  String get exam => values['exam'] ?? 'BEPC';
-  String get profile =>
-      exam == 'BEPC' ? exam : 'BAC ${values['series'] ?? 'A1'}';
-  String get subject => values['subject'] ?? 'Mathématiques';
-  String value(String key, [String fallback = '']) => values[key] ?? fallback;
-}
-
-final _session = _Session();
-
 class _Student extends StatefulWidget {
   final int id;
   final void Function(int) go;
@@ -124,7 +99,10 @@ class _Student extends StatefulWidget {
 }
 
 class _StudentState extends State<_Student> with WidgetsBindingObserver {
-  final s = _session;
+  final s = _sessionForUser();
+  bool busy = false;
+  String? recoveryCode;
+  bool initialized = false;
   final draft = <String, String>{};
   final secret = TextEditingController();
   final pages = PageController();
@@ -143,61 +121,75 @@ class _StudentState extends State<_Student> with WidgetsBindingObserver {
   void initState() {
     super.initState();
     WidgetsBinding.instance.addObserver(this);
-    if ([23, 24, 25, 26, 29, 34, 35, 45, 49].contains(id)) {
-      s.history.remove(id);
-      s.history[id] = DateTime.now();
-    }
-    if (id == 24 || id == 25) {
-      position = double.tryParse(s.value('media$id')) ?? 0;
-    }
-    if (id == 49) s.composing ??= DateTime.now();
-    if (id == 5 || id == 49) {
-      clock = Timer.periodic(const Duration(seconds: 1), (_) => refresh());
-    }
-    if (id == 34) s.started ??= DateTime.now();
-    _loadPreferences();
-    if (group == 2) loadCourses();
+    account.addListener(_accountChanged);
+    _open();
   }
 
-  Future<void> _loadPreferences() async {
-    try {
-      final prefs = await SharedPreferences.getInstance();
-      if (!mounted) return;
-      if (!s.flags.contains('initialized')) {
-        s.flags.add('initialized');
-        for (final k in ['dark', 'contrast', 'visited']) {
-          if (prefs.getBool('student.$k') == true) s.flags.add(k);
-        }
-        s.values['language'] ??=
-            prefs.getString('student.language') ?? 'Français';
-      }
-      if (id == 20 || id == 48) {
-        final local = prefs.getString('student.archive');
-        if (local != null) s.values['offline'] = local;
-      }
-      refresh();
-    } catch (_) {
-      // A restricted browser may not provide persistent storage.
-      s.flags.add('volatile');
-      refresh();
+  Future<void> _open() async {
+    if (id == 5 && _issued?.owner == account.id) {
+      recoveryCode = _issued?.code;
+      _issued = null;
     }
+    if (!s.ready) await s.loading;
+    if (group == 2 || group == 3 || id == 18 || id == 19 || id == 11)
+      await loadCourses();
+    if (!mounted || !s.current) return;
+    if (id == 5) s.flags.remove('savedCode');
+    if (group == 2 && id != 21) {
+      final lessons = _courses
+          .where((d) => d['subject'] == s.subject && d['level'] == s.exam);
+      if (lessons.isNotEmpty &&
+          !lessons.any((d) => d['title'] == s.value('lesson'))) {
+        s.values['lesson'] = lessons.first['title'];
+      }
+    }
+    if (id == 24 || id == 25)
+      position =
+          (double.tryParse(s.value(mediaKey)) ?? 0).clamp(0, 60).toDouble();
+    if (id == 49) {
+      s.clocks.putIfAbsent(archiveLabel, DateTime.now);
+      clock = Timer.periodic(const Duration(seconds: 1), (_) {
+        if (mounted && ModalRoute.of(context)?.isCurrent == true)
+          refresh(save: false);
+      });
+    }
+    if (id == 34) {
+      if (_findExercise(s.exercise) == null) {
+        s.exercise = _bank.first.key;
+        s.started = null;
+      }
+      if (s.started == null) {
+        s.picks.clear();
+        s.hints = 0;
+        s.started = DateTime.now();
+      }
+    }
+    if ([23, 24, 25, 26, 29, 34, 35, 45, 49].contains(id)) s.record(id);
+    initialized = true;
+    refresh(save: false);
+  }
+
+  void _accountChanged() {
+    if (mounted && !busy) {
+      refresh(save: false);
+    }
+  }
+
+  void resetRoutes(int target) {
+    final navigate = widget.go;
+    busy = false;
+    Navigator.of(context).popUntil((route) => route.isFirst);
+    if (target != 0) navigate(target);
   }
 
   Future<void> persist() async {
-    try {
-      final prefs = await SharedPreferences.getInstance();
-      for (final k in ['dark', 'contrast', 'visited']) {
-        await prefs.setBool('student.$k', s.flags.contains(k));
-      }
-      await prefs.setString(
-          'student.language', s.value('language', 'Français'));
-    } catch (_) {
-      if (mounted) notice('Préférences temporaires sur cet appareil.');
-    }
+    await s.save();
+    if (mounted && s.current && s.failed) refresh(save: false);
   }
 
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state != AppLifecycleState.resumed) persist();
     if (state != AppLifecycleState.resumed && playing) {
       clock?.cancel();
       playing = false;
@@ -208,6 +200,7 @@ class _StudentState extends State<_Student> with WidgetsBindingObserver {
   @override
   void dispose() {
     WidgetsBinding.instance.removeObserver(this);
+    account.removeListener(_accountChanged);
     clock?.cancel();
     secret.dispose();
     pages.dispose();
@@ -215,11 +208,22 @@ class _StudentState extends State<_Student> with WidgetsBindingObserver {
     super.dispose();
   }
 
-  void refresh() {
+  void refresh({bool save = true}) {
+    if (save) persist();
     if (mounted) setState(() {});
   }
 
-  void go(int target) => widget.go(target);
+  void go(int target) {
+    if (!s.current || busy) return;
+    if (recoveryCode != null) {
+      recoveryCode = null;
+      resetRoutes(target);
+      return;
+    }
+    persist();
+    widget.go(target);
+  }
+
   void notice(String message) {
     ScaffoldMessenger.of(context)
       ..hideCurrentSnackBar()
@@ -288,6 +292,8 @@ class _StudentState extends State<_Student> with WidgetsBindingObserver {
           counterText: ''),
       onChanged: (v) {
         values[key] = v;
+        if (key == "searchEx") s.values.remove("offset");
+        if (!local && !live) persist();
         if (live) refresh();
       },
     );
@@ -322,13 +328,36 @@ class _StudentState extends State<_Student> with WidgetsBindingObserver {
             toggle(key);
             after?.call();
           });
-  Widget favorite(int target) => action(
-          s.favorites.contains(target)
-              ? 'Retirer des favoris'
-              : 'Ajouter aux favoris', () {
-        if (!s.favorites.add(target)) s.favorites.remove(target);
-        refresh();
-      }, secondary: true);
+  Widget favorite(int target) {
+    final ref = s.location(target);
+    return action(
+        s.favorites.containsKey(ref.key)
+            ? 'Retirer des favoris'
+            : 'Ajouter aux favoris', () {
+      if (s.favorites.remove(ref.key) == null) s.favorites[ref.key] = ref;
+      refresh();
+    }, secondary: true);
+  }
+
+  void resume(_Visit ref) {
+    if (ref.id == 34) {
+      final key = ref.state['exercise']!;
+      if (_findExercise(key) == null)
+        return notice('Cette question a été retirée.');
+      if (key != s.exercise || s.started == null) return launch(key);
+    } else if (ref.id >= 23 && ref.id <= 29) {
+      if (!_courses.any((d) =>
+          d['subject'] == ref.state['subject'] &&
+          d['level'] == ref.state['exam'] &&
+          d['title'] == ref.state['lesson']))
+        return notice('Cette leçon n’est plus disponible.');
+      s.values.addAll(ref.state);
+    } else if (ref.id >= 45) {
+      s.values.addAll(ref.state);
+    }
+    go(ref.id);
+  }
+
   Widget tile(String title, String detail, VoidCallback? tap,
           {IconData icon = Icons.chevron_right}) =>
       Card(
@@ -353,6 +382,13 @@ class _StudentState extends State<_Student> with WidgetsBindingObserver {
 
   @override
   Widget build(BuildContext context) {
+    if (!s.current)
+      return Scaffold(
+          body: Center(
+              child: action(
+                  'Session fermée · Se reconnecter', () => resetRoutes(3))));
+    if (!initialized)
+      return const Scaffold(body: Center(child: CircularProgressIndicator()));
     final dark = s.flags.contains('dark');
     final theme = ThemeData(
       useMaterial3: true,
@@ -365,96 +401,115 @@ class _StudentState extends State<_Student> with WidgetsBindingObserver {
     );
     return Theme(
         data: theme,
-        child: Scaffold(
-          appBar: AppBar(
-              leading: IconButton(
-                  tooltip: 'Toutes les interfaces',
-                  icon: const Icon(Icons.grid_view_rounded),
-                  onPressed: () => go(0)),
-              title: Text(_titles[id],
-                  style: const TextStyle(
-                      fontWeight: FontWeight.w700, fontSize: 18)),
-              actions: [
-                if (id != 12)
-                  IconButton(
-                      tooltip: 'Profil',
-                      onPressed: () => go(12),
-                      icon: const Icon(Icons.account_circle_outlined))
-              ]),
-          body: SafeArea(
-              child: Center(
-                  child: ConstrainedBox(
-                      constraints: const BoxConstraints(maxWidth: 720),
-                      child: ListView(
-                          controller: scroll,
-                          padding: const EdgeInsets.fromLTRB(18, 12, 18, 40),
-                          children: [
-                            Container(
-                                padding: const EdgeInsets.symmetric(
-                                    horizontal: 18, vertical: 16),
-                                decoration: BoxDecoration(
-                                    borderRadius: BorderRadius.circular(20),
-                                    gradient: const LinearGradient(colors: [
-                                      Color(0xff322694),
-                                      Color(0xff5847d9)
-                                    ])),
-                                child: Row(children: [
-                                  Icon(_icons[group],
-                                      color: Colors.white, size: 32),
-                                  const SizedBox(width: 14),
-                                  Expanded(
-                                      child: Column(
-                                          crossAxisAlignment:
-                                              CrossAxisAlignment.start,
-                                          children: [
-                                        Text(_groups[group],
-                                            style: const TextStyle(
-                                                color: Colors.white,
-                                                fontWeight: FontWeight.bold,
-                                                fontSize: 17)),
-                                        Text(
-                                            '${s.profile}  •  ${s.value('year', '2026–2027')}',
-                                            style: const TextStyle(
-                                                color: Color(0xffeeeaff))),
-                                      ])),
-                                  Text('E${id.toString().padLeft(3, '0')}',
-                                      style:
-                                          const TextStyle(color: Colors.white)),
-                                ])),
-                            for (final w in switch (group) {
-                              0 => access(),
-                              1 => dashboard(),
-                              2 => course(),
-                              3 => exercises(),
-                              _ => archive(),
-                            })
-                              Padding(
-                                  padding: const EdgeInsets.only(top: 14),
-                                  child: w),
-                            const SizedBox(height: 24),
-                            const Text(
-                                'Espace d’entraînement local · Données de démonstration',
-                                textAlign: TextAlign.center,
-                                style: TextStyle(fontSize: 12)),
-                          ])))),
-          bottomNavigationBar: NavigationBar(
-              selectedIndex: group,
-              height: 68,
-              labelBehavior:
-                  NavigationDestinationLabelBehavior.onlyShowSelected,
-              onDestinationSelected: (i) => go(i * 10 + 1),
-              destinations: [
-                for (int i = 0; i < 5; i++)
-                  NavigationDestination(
-                      icon: Icon(_icons[i]),
-                      label: [
-                        'Début',
-                        'Accueil',
-                        'Cours',
-                        'Exercices',
-                        'Annales'
-                      ][i])
-              ]),
-        ));
+        child: PopScope(
+            canPop: !busy,
+            child: AbsorbPointer(
+                absorbing: busy,
+                child: Scaffold(
+                  appBar: AppBar(
+                      leading: IconButton(
+                          tooltip: 'Toutes les interfaces',
+                          icon: const Icon(Icons.grid_view_rounded),
+                          onPressed: () => go(0)),
+                      title: Text(_titles[id],
+                          style: const TextStyle(
+                              fontWeight: FontWeight.w700, fontSize: 18)),
+                      actions: [
+                        if (id != 12 && recoveryCode == null)
+                          IconButton(
+                              tooltip: 'Profil',
+                              onPressed: () => go(12),
+                              icon: const Icon(Icons.account_circle_outlined))
+                      ]),
+                  body: SafeArea(
+                      child: Center(
+                          child: ConstrainedBox(
+                              constraints: const BoxConstraints(maxWidth: 720),
+                              child: ListView(
+                                  controller: scroll,
+                                  padding:
+                                      const EdgeInsets.fromLTRB(18, 12, 18, 40),
+                                  children: [
+                                    Container(
+                                        padding: const EdgeInsets.symmetric(
+                                            horizontal: 18, vertical: 16),
+                                        decoration: BoxDecoration(
+                                            borderRadius:
+                                                BorderRadius.circular(20),
+                                            gradient: const LinearGradient(
+                                                colors: [
+                                                  Color(0xff322694),
+                                                  Color(0xff5847d9)
+                                                ])),
+                                        child: Row(children: [
+                                          Icon(_icons[group],
+                                              color: Colors.white, size: 32),
+                                          const SizedBox(width: 14),
+                                          Expanded(
+                                              child: Column(
+                                                  crossAxisAlignment:
+                                                      CrossAxisAlignment.start,
+                                                  children: [
+                                                Text(_groups[group],
+                                                    style: const TextStyle(
+                                                        color: Colors.white,
+                                                        fontWeight:
+                                                            FontWeight.bold,
+                                                        fontSize: 17)),
+                                                Text(
+                                                    '${s.profile}  •  ${s.value('year', '2026–2027')}',
+                                                    style: const TextStyle(
+                                                        color:
+                                                            Color(0xffeeeaff))),
+                                              ])),
+                                          Text(
+                                              'E${id.toString().padLeft(3, '0')}',
+                                              style: const TextStyle(
+                                                  color: Colors.white)),
+                                        ])),
+                                    if (s.failed || s.unreadable)
+                                      const Text(
+                                          'Sauvegarde locale indisponible. Les nouveaux progrès peuvent être perdus.'),
+                                    if (busy) const LinearProgressIndicator(),
+                                    for (final w in switch (group) {
+                                      0 => access(),
+                                      1 => dashboard(),
+                                      2 => course(),
+                                      3 => exercises(),
+                                      _ => archive(),
+                                    })
+                                      Padding(
+                                          padding:
+                                              const EdgeInsets.only(top: 14),
+                                          child: w),
+                                    const SizedBox(height: 24),
+                                    Text(
+                                        s.saveProgress
+                                            ? 'Progrès conservés uniquement sur cet appareil'
+                                            : 'Invité · Progrès temporaires · Réglages dans Préférences',
+                                        textAlign: TextAlign.center,
+                                        style: TextStyle(fontSize: 12)),
+                                  ])))),
+                  bottomNavigationBar: recoveryCode != null
+                      ? null
+                      : NavigationBar(
+                          selectedIndex: group,
+                          height: 68,
+                          labelBehavior: NavigationDestinationLabelBehavior
+                              .onlyShowSelected,
+                          onDestinationSelected: (i) => go(i * 10 + 1),
+                          destinations: [
+                              for (int i = 0; i < 5; i++)
+                                NavigationDestination(
+                                    icon: Icon(_icons[i]),
+                                    label: [
+                                      'Début',
+                                      'Accueil',
+                                      'Cours',
+                                      'Exercices',
+                                      'Annales'
+                                    ][i])
+                            ]),
+                ))));
   }
 }

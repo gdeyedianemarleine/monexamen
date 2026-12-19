@@ -112,7 +112,7 @@ class _DirectoryState extends State<Directory> {
               style: Theme.of(context).textTheme.titleLarge),
           const SizedBox(height: 6),
           const Text(
-              'Prototype local · Les comptes, paiements et services externes sont simulés. Utilise des données fictives.'),
+              'Comptes sur serveur et entraînement local. Les achats restent simulés. Utilise un pseudonyme et des données fictives.'),
           const SizedBox(height: 14),
           TextField(
               controller: searchField,

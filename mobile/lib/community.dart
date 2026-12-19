@@ -1,8 +1,15 @@
+import 'dart:convert';
+import 'package:http/http.dart' as http;
+import 'package:shared_preferences/shared_preferences.dart';
+import 'community_api.dart';
+import 'main.dart' show endpoint, Lesson, headings;
+import 'directory.dart' show labNames;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
-/// A sandbox for role-specific workflows. No real account, payment or school
-/// records are touched. Its lifetime is the current application process.
+part 'community_store.dart';
+part 'community_server.dart';
+
 Widget communityScreen(int id, void Function(int) go) =>
     _Community(key: ValueKey(id), id: id, go: go);
 
@@ -75,7 +82,7 @@ const _icons = [
 const _subjects = [
   'Mathématiques',
   'Physique-Chimie',
-  'SVT',
+  'Sciences de la Vie et de la Terre',
   'Français',
   'Anglais',
   'Espagnol',
@@ -91,26 +98,6 @@ const _periods = ['7 jours', '30 jours', 'Trimestre'];
 const _years = ['2026–2027', '2027–2028'];
 const _children = ['Profil A', 'Profil B'];
 
-class _Sandbox {
-  final values = <String, String>{};
-  final records = <String, List<String>>{};
-  final audit = <String>['Système · Début de démonstration'];
-
-  final spentCodes = <String>{};
-  final codeExpiry = DateTime.now().add(const Duration(minutes: 15));
-  final expiry = <String, DateTime>{};
-  final marks = <String, int>{};
-  int revision = 1;
-  int refunded = 0;
-  int requests = 0;
-  String submittedCourse = '';
-  String acceptedCourse = 'La proportionnalité';
-  String submission = '';
-  String accepted = 'V1 · La proportionnalité';
-}
-
-final _demo = _Sandbox();
-
 class _Community extends StatefulWidget {
   const _Community({super.key, required this.id, required this.go});
   final int id;
@@ -120,6 +107,15 @@ class _Community extends StatefulWidget {
 }
 
 class _CommunityState extends State<_Community> {
+  @override
+  void initState() {
+    super.initState();
+    if (!_demo.loaded)
+      _demo.load().then((_) {
+        if (mounted) setState(() {});
+      });
+  }
+
   int get id => widget.id;
   int get group => (id - 101) ~/ 10;
   String get child => get('child', _children.first);
@@ -133,7 +129,12 @@ class _CommunityState extends State<_Community> {
   bool flag(String k, [bool fallback = false]) => get(k, '$fallback') == 'true';
   List<String> rows(String k, [List<String> seed = const []]) =>
       _demo.records.putIfAbsent(k, () => List.of(seed));
-  void put(String k, Object value) => _demo.values[k] = value.toString();
+  void put(String k, Object value) {
+    _demo.values[k] = value.toString();
+    _demo.persist();
+  }
+
+  bool checking = false;
   String notice = '';
   bool warning = false;
   void result(String text, {bool error = false}) {
@@ -143,9 +144,11 @@ class _CommunityState extends State<_Community> {
       warning = error;
       if (!error) {
         final now = DateTime.now().toIso8601String().substring(0, 16);
-        _demo.audit.insert(0, '$now · ${_spaces[group]} · E$id · $text');
+        _demo.audit.insert(0,
+            '$now · ${get("country", "CI")} · ${_spaces[group]} · E$id · $text');
       }
     });
+    _demo.persist();
     ScaffoldMessenger.of(context)
       ..hideCurrentSnackBar()
       ..showSnackBar(SnackBar(content: Text(text)));
@@ -161,7 +164,7 @@ class _CommunityState extends State<_Community> {
     final ok = await showDialog<bool>(
       context: context,
       builder: (ctx) => AlertDialog(
-        title: const Text('Confirmer la simulation'),
+        title: const Text('Confirmer cette action'),
         content: Text(text),
         actions: [
           TextButton(
@@ -286,6 +289,9 @@ class _CommunityState extends State<_Community> {
 
   @override
   Widget build(BuildContext context) {
+    if (!_demo.loaded)
+      return const Scaffold(
+          body: Center(child: Text("Ouverture des données locales…")));
     final body = switch (group) {
       0 => family(),
       1 => teachers(),
@@ -328,14 +334,20 @@ class _CommunityState extends State<_Community> {
             Padding(
                 padding: const EdgeInsets.symmetric(vertical: 16),
                 child: Text(
-                    'E$id · Simulation locale en mémoire. Données fictives uniquement.',
+                    'E$id · Données locales sur cet appareil. N’utilisez aucune donnée personnelle.',
                     style: Theme.of(context).textTheme.bodySmall)),
-            if (notice.isNotEmpty)
-              Text(notice,
-                  style: TextStyle(
-                      color: warning
-                          ? Colors.red.shade800
-                          : Colors.teal.shade800)),
+            ValueListenableBuilder<String>(
+                valueListenable: _demo.failure,
+                builder: (_, message, child) => message.isEmpty
+                    ? const SizedBox.shrink()
+                    : Text(message, style: const TextStyle(color: Colors.red))),
+            notice.isEmpty
+                ? const SizedBox.shrink()
+                : Text(notice,
+                    style: TextStyle(
+                        color: warning
+                            ? Colors.red.shade800
+                            : Colors.teal.shade800)),
             for (final item in body)
               Padding(padding: const EdgeInsets.only(bottom: 14), child: item),
           ],
@@ -603,9 +615,57 @@ class _CommunityState extends State<_Community> {
         ];
       case 112:
         return [
+          _ServerPanel(
+              onSuccess: result,
+              onImport: (row) {
+                final c =
+                    'Import ${row["id"]} · ${row["revision"]} · ${copies.length}';
+                final _Doc doc = row['content'];
+                final order = <String>[];
+                for (final b in doc['blocks']) {
+                  final label = '${order.length + 1}. ${headings[b["type"]]}';
+                  order.add(label);
+                  _demo.values['meta/$c/$label'] = jsonEncode(b);
+                  _demo.values['body/$c/$label'] = b['data']['text'];
+                }
+                _demo.records['blocks/$c'] = order;
+                for (final k in [
+                  'title',
+                  'source',
+                  'subject',
+                  'level',
+                  'skill'
+                ]) {
+                  _demo.values['$k/$c'] = doc[k];
+                }
+                _demo.values['remote/$c'] = jsonEncode({
+                  'id': row['id'],
+                  'revision': row['revision'],
+                  'state': row['state'],
+                  'endpoint': endpoint,
+                });
+                copies.add(c);
+                put('selectedCourse', c);
+                result('Copie locale créée.');
+                widget.go(113);
+              }),
+          action('Nouveau cours', () {
+            final c = 'Cours ${DateTime.now().microsecondsSinceEpoch}';
+            copies.add(c);
+            _demo.values['title/$c'] = '';
+            _demo.values['skill/$c'] = '';
+            final order =
+                rows('blocks/$c', ['Situation', 'Objectif', 'Exemple']);
+            for (final b in order) {
+              _demo.values['body/$c/$b'] = '';
+            }
+            put('selectedCourse', c);
+            widget.go(113);
+          }),
+          const Text('Sur cet appareil'),
           for (final c in List.of(copies)) ...[
-            box(c,
-                'Auteur 01 · Mathématiques · ${c == _demo.acceptedCourse ? _demo.accepted : "Brouillon"}'),
+            box(get('title/$c', c),
+                '${get("subject/$c", _subjects.first)} · Copie locale'),
             Wrap(spacing: 6, children: [
               action('Éditer', () {
                 put('selectedCourse', c);
@@ -618,10 +678,24 @@ class _CommunityState extends State<_Community> {
                 rows('blocks/$duplicate', originalBlocks);
                 put('source/$duplicate',
                     get('source/$c', 'Création originale'));
+                for (final k in [
+                  'skill',
+                  'subject',
+                  'level',
+                  'quiz',
+                  'model'
+                ]) {
+                  if (_demo.values.containsKey('$k/$c'))
+                    put('$k/$duplicate', get('$k/$c'));
+                }
                 for (final block in originalBlocks) {
+                  if (_demo.values.containsKey('meta/$c/$block'))
+                    put('meta/$duplicate/$block', get('meta/$c/$block'));
                   put('body/$duplicate/$block',
                       get('body/$c/$block', _defaults[block] ?? block));
                 }
+                put('title/$duplicate',
+                    '${get("title/$c", c)} · copie ${numOf("copyNo") + 1}');
                 put('copyNo', numOf('copyNo') + 1);
                 result('Brouillon distinct ajouté.');
               }, false),
@@ -639,13 +713,28 @@ class _CommunityState extends State<_Community> {
             ]),
           ],
           if (rows('archived').isNotEmpty)
-            box('Archives', rows('archived').join('\n')),
+            ExpansionTile(title: const Text('Archives locales'), children: [
+              for (final c in rows('archived'))
+                ListTile(
+                    title: Text(get('title/$c', c)),
+                    trailing: IconButton(
+                        icon: const Icon(Icons.unarchive),
+                        tooltip: 'Restaurer',
+                        onPressed: () {
+                          rows('archived').remove(c);
+                          copies.add(c);
+                          result('Copie restaurée.');
+                        })),
+            ]),
           nav(113),
         ];
       case 113:
         return [
           field('title/$course', 'Titre', course),
           field('source/$course', 'Source', 'Création originale'),
+          field('skill/$course', 'Compétence', 'Calculer le prix unitaire'),
+          choose('level/$course', 'Examen', ['BEPC', 'BAC']),
+          choose('subject/$course', 'Discipline', _subjects),
           for (final b in blocks)
             Card(
                 key: ValueKey(b),
@@ -666,28 +755,58 @@ class _CommunityState extends State<_Community> {
                                 setState(() {
                                   blocks.remove(b);
                                   blocks.insert(to, b);
+                                  _demo.persist();
                                 });
                             }),
                     ]),
                   ]),
                 )),
           if (!blocks.contains('LaTeX'))
-            action('Ajouter une formule LaTeX',
-                () => setState(() => blocks.add('LaTeX')), false),
+            action(
+                'Ajouter une formule LaTeX',
+                () => setState(() {
+                      blocks.add('LaTeX');
+                      _demo.persist();
+                    }),
+                false),
+          if (!blocks.contains('Laboratoire'))
+            action(
+                'Ajouter une simulation',
+                () => setState(() {
+                      blocks.add('Laboratoire');
+                      _demo.persist();
+                    }),
+                false)
+          else
+            choose('model/$course', 'Simulation', labNames.keys.toList()),
+          if (!blocks.any((b) =>
+              b == 'Quiz' ||
+              ['choice', 'boolean', 'gap']
+                  .contains(jsonDecode(get('meta/$course/$b', '{}'))['type'])))
+            const Text('Ajoutez un quiz avant de soumettre la leçon.'),
+          nav(114, 'Créer et insérer un quiz'),
+          nav(115, 'Composer une activité'),
+          nav(116),
+          if (blocks.isNotEmpty)
+            action('Tester la leçon comme élève', () async {
+              final store = await SharedPreferences.getInstance();
+              if (!mounted) return;
+              await Navigator.push(
+                  context,
+                  MaterialPageRoute(
+                      builder: (_) => Lesson(row: {
+                            'id': 'studio-preview',
+                            'version': 1,
+                            'content': document(course, blocks),
+                          }, store: store)));
+            }),
           toggle('preview', 'Aperçu textuel'),
           if (flag('preview')) box('Vue élève', snapshot),
-          action('Soumettre pour relecture', () {
-            if (get('title/$course', course).trim().isEmpty ||
-                get('source/$course', 'Création originale').trim().isEmpty ||
-                blocks.any((b) =>
-                    get('body/$course/$b', _defaults[b] ?? b).trim().isEmpty)) {
-              reject('Complétez les blocs et la source.');
-              return;
-            }
-            _demo.submission = snapshot;
-            _demo.submittedCourse = course;
-            result('Version soumise.');
-          }),
+          _ServerPanel(
+              course: course,
+              draft: document(course, blocks),
+              onSuccess: result),
+          nav(112),
           nav(117),
           nav(152, 'Explorer les simulations'),
         ];
@@ -702,9 +821,12 @@ class _CommunityState extends State<_Community> {
           ] else
             field('solution', 'Solution', '800'),
           field('points', 'Barème', '2'),
+          field('feedback', 'Correction détaillée', '4 × 200 = 800.'),
           action('Tester comme élève', () {
             if (get('prompt', 'Calculer 4 × 200').trim().isEmpty ||
                 numOf('points', 2) < 1 ||
+                numOf('points', 2) > 100 ||
+                get('feedback', '4 × 200 = 800.').trim().isEmpty ||
                 (get('kind') == 'Réponse courte'
                     ? get('solution', '800').trim().isEmpty
                     : options.any((v) => v.trim().isEmpty) ||
@@ -732,12 +854,36 @@ class _CommunityState extends State<_Community> {
                       ? 'Exact !'
                       : 'Réessayez.'))
             ],
-            action('Soumettre la question', () {
+            action('Insérer dans la leçon en cours', () {
+              final gap = get('kind') == 'Réponse courte';
+              final quiz = {
+                'id': 'q${DateTime.now().microsecondsSinceEpoch}',
+                'schema': 1,
+                'alt': '',
+                'settings': {'points': numOf('points', 2)},
+                'type': gap ? 'gap' : 'choice',
+                'data': {
+                  'text': get('prompt', 'Calculer 4 × 200'),
+                  'feedback': get('feedback', '4 × 200 = 800.'),
+                  'answer':
+                      gap ? get('solution', '800') : numOf('correct', 1) - 1,
+                  if (!gap) 'options': options,
+                },
+              };
+              final destination =
+                  blocks.contains('Quiz') && get('meta/$course/Quiz').isNotEmpty
+                      ? 'Quiz ${blocks.length + 1}'
+                      : 'Quiz';
+              if (!blocks.contains(destination)) blocks.add(destination);
+              put('meta/$course/$destination', jsonEncode(quiz));
+              put('body/$course/$destination',
+                  get('prompt', 'Calculer 4 × 200'));
               final q = get('prompt', 'Calculer 4 × 200');
               if (!questions.contains(q)) questions.add(q);
-              result('Question ajoutée à la banque locale.');
+              result('Question intégrée au studio et à la banque locale.');
             }),
           ],
+          nav(113),
           nav(115),
         ];
       case 115:
@@ -758,10 +904,22 @@ class _CommunityState extends State<_Community> {
                 title: Text(q),
                 trailing: IconButton(
                     icon: const Icon(Icons.remove_circle_outline),
-                    onPressed: () => setState(() => parts.remove(q)))),
+                    onPressed: () => setState(() {
+                          parts.remove(q);
+                          _demo.persist();
+                        }))),
           if (parts.isNotEmpty && numOf('minutes', 60) > 0)
             box('Aperçu · ${numOf("minutes", 60)} min · ${parts.length * numOf("points", 2)} pts',
                 '${get("instructions", "Justifiez vos réponses.")}\n${parts.join("\n")}'),
+          if (parts.isNotEmpty && numOf('minutes', 60) > 0)
+            action('Insérer le sujet dans le cours', () {
+              if (!blocks.contains('Sujet')) blocks.add('Sujet');
+              save(
+                  'body/$course/Sujet',
+                  '${get("instructions", "Justifiez vos réponses.")} · ${numOf("minutes", 60)} min\n${parts.join("\n")}',
+                  'Sujet intégré.');
+            }),
+          nav(113),
           nav(125),
         ];
       case 116:
@@ -771,7 +929,7 @@ class _CommunityState extends State<_Community> {
           field('alt', 'Texte alternatif'),
           field('tags', 'Mots-clés'),
           toggle('rights', 'Autorisation vérifiée'),
-          action('Simuler l’import et insérer', () {
+          action('Insérer la référence textuelle', () {
             if (media.trim().isEmpty ||
                 !flag('rights') ||
                 get('license').trim().isEmpty ||
@@ -790,34 +948,9 @@ class _CommunityState extends State<_Community> {
         ];
       case 117:
         return [
-          box('Version validée', _demo.accepted),
-          if (_demo.submission.isNotEmpty) ...[
-            box('Soumission de l’auteur 01', _demo.submission),
-            choose('reviewer', 'Identité simulée', ['Auteur 01', 'Expert 02']),
-            field('opinion', 'Motif ou avis'),
-            for (final approve in [true, false])
-              action(approve ? 'Valider' : 'Renvoyer', () {
-                if (get('reviewer') != 'Expert 02') {
-                  reject(
-                      'Une personne indépendante doit relire cette version.');
-                  return;
-                }
-                if (!approve && get('opinion').trim().isEmpty) {
-                  reject('Précisez le motif du retour.');
-                  return;
-                }
-                if (approve) {
-                  _demo.accepted = 'V${++_demo.revision} · ${_demo.submission}';
-                  _demo.acceptedCourse = _demo.submittedCourse;
-                }
-                _demo.submission = '';
-                result(
-                    approve ? 'Validation enregistrée.' : 'Retour à l’auteur.');
-              }, approve),
-          ] else
-            const Text('Aucune soumission en attente.'),
-          nav(113),
-          nav(135)
+          _ServerPanel(review: true, onSuccess: result),
+          nav(112),
+          nav(151, 'Bibliothèque publique')
         ];
       case 118:
         return [
@@ -876,9 +1009,60 @@ class _CommunityState extends State<_Community> {
         'c',
         'correct',
         'points',
+        'feedback',
         'solution'
       ].map((k) => get(k)).join('|');
+  _Doc document(String course, List<String> blocks) {
+    _Doc block(String b) {
+      final text = get('body/$course/$b', _defaults[b] ?? b);
+      final stored = get('meta/$course/$b');
+      if (stored.isNotEmpty) {
+        final _Doc data = jsonDecode(stored);
+        data['data']['text'] = text;
+        return data;
+      }
+      final type = const {
+            'Situation': 'situation',
+            'Objectif': 'objective',
+            'Exemple': 'example',
+            'Quiz': 'choice',
+            'Laboratoire': 'lab',
+            'Sujet': 'practice'
+          }[b] ??
+          'text';
+      return {
+        'id': 'local_${blocks.indexOf(b)}_${type}',
+        'schema': 1,
+        'alt': '',
+        'type': type,
+        'settings': {
+          if (type == 'choice') 'points': 2,
+          if (type == 'lab') 'model': get('model/$course', labNames.keys.first),
+        },
+        'data': {
+          'text': text,
+          if (type == 'choice') ...{
+            'options': ['800', '600', '200'],
+            'answer': 0,
+            'feedback': '4 × 200 = 800 F CFA.',
+          },
+        },
+      };
+    }
+
+    return {
+      'schema': 1,
+      'title': get('title/$course', course),
+      'source': get('source/$course', 'Création originale'),
+      'skill': get('skill/$course', 'Calculer le prix unitaire'),
+      'subject': get('subject/$course', _subjects.first),
+      'level': get('level/$course', 'BEPC'),
+      'blocks': blocks.map(block).toList()
+    };
+  }
+
   static const _defaults = {
+    'Laboratoire': 'Fais varier les paramètres et décris les changements.',
     'Situation': 'Trois mangues coûtent 600 F CFA.',
     'Objectif': 'Calculer le prix unitaire.',
     'Exemple': '600 ÷ 3 = 200',
@@ -1139,7 +1323,7 @@ class _CommunityState extends State<_Community> {
     final ledger = rows('ledger', ['R01 · Vente · +1500 FCFA']);
     final ticket = get('ticket', 'Ouvert');
     final status = get('moderation', 'En attente');
-    final visibility = get('publication', 'Non programmée');
+
     final audience = flag('consent', true) ? 2 : 1;
     switch (id) {
       case 131:
@@ -1218,26 +1402,10 @@ class _CommunityState extends State<_Community> {
         ];
       case 135:
         return [
-          box('Version validée', _demo.accepted),
-          box('Diffusion', visibility),
-          choose('audience', 'Visibilité', ['Classe', 'École']),
-          field('date', 'Date de publication', '2027-01-15'),
-          action('Programmer la version validée', () {
-            final date = DateTime.tryParse(get('date', '2027-01-15'));
-            if (date == null) {
-              reject('Date invalide.');
-              return;
-            }
-            save(
-                'publication',
-                'V${_demo.revision} · ${get("date", "2027-01-15")} · ${get("audience", "Classe")}',
-                'Publication programmée en simulation.');
-          }),
-          action(
-              'Retirer',
-              () => confirm('Retirer la version ?',
-                  () => save('publication', 'Retirée', 'Diffusion suspendue.')),
-              false),
+          const Text(
+              'La publication approuvée est immédiate et visible dans la bibliothèque publique.'),
+          _ServerPanel(review: true, onSuccess: result),
+          nav(151, 'Bibliothèque publique'),
           nav(117)
         ];
       case 136:
@@ -1355,14 +1523,24 @@ class _CommunityState extends State<_Community> {
     final series = rows('series', ['A', 'C', 'D']);
     final seriesCode = get('seriesCode', 'A');
     final weights = rows('weights');
-    final metrics =
-        (countries.indexOf(country) + 1) * (_periods.indexOf(period) + 1);
+    final cutoff = DateTime.now()
+        .subtract(Duration(days: [7, 30, 90][_periods.indexOf(period)]));
+    final activity = _demo.audit.where((a) {
+      final cells = a.split(' · ');
+      return cells.length >= 5 &&
+          cells[1] == country &&
+          DateTime.tryParse(cells.first)?.isAfter(cutoff) == true;
+    });
     final item =
         '${get("exam", "BAC")} · $seriesCode · $year · ${get("subject", _subjects.first)}';
     final coeff = numOf('weight', 2);
     final budget = numOf('budget', 100);
     final quota = numOf('quota', 10);
-    final stale = flag('offline');
+    final lastProbe = DateTime.tryParse(get('lastProbe'));
+    final stale = lastProbe == null ||
+        DateTime.now().difference(lastProbe).inMinutes >= 5 ||
+        flag('offline');
+    final samples = rows('statusCodes');
     final version = numOf('reference', 1);
     final attempt = get('running', 'Aucune session');
     final territory = get('codeCountry').trim().toUpperCase();
@@ -1371,8 +1549,8 @@ class _CommunityState extends State<_Community> {
         return [
           choose('country', 'Pays', countries),
           periods,
-          box('Activité · $country · $period',
-              '${metrics * 712} sessions\n${metrics * 3200} FCFA de coût IA\n${metrics * 70000} FCFA de recettes\n$metrics incident(s)'),
+          box('Activité locale · $country · $period',
+              '${activity.length} opérations journalisées\n${activity.where((a) => a.contains("· E113 ·")).length} actions du studio\n${activity.where((a) => a.contains("· E150 ·")).length} contrôles de supervision'),
           for (final n in [142, 143, 144, 145, 146, 147, 148, 149, 150]) nav(n)
         ];
       case 142:
@@ -1508,8 +1686,6 @@ class _CommunityState extends State<_Community> {
                   : null)
         ];
       case 147:
-        final cutoff = DateTime.now()
-            .subtract(Duration(days: [7, 30, 90][_periods.indexOf(period)]));
         final logs = _demo.audit.where((e) =>
             e.toLowerCase().contains(get('query').toLowerCase()) &&
             (!e.contains(' · E') ||
@@ -1542,39 +1718,89 @@ class _CommunityState extends State<_Community> {
         ];
       case 149:
         return [
-          box('Instantané de démonstration',
+          box('Sauvegarde des données locales',
               '${DateTime.now().toString().substring(0, 10)} · restauration isolée'),
           choose('retention', 'Rétention', ['7 jours', '30 jours']),
+          action('Créer une sauvegarde locale', () async {
+            final saved =
+                await _demo.snapshot(get('retention') == '30 jours' ? 30 : 7);
+            if (!mounted) return;
+            if (saved) {
+              result('Sauvegarde locale enregistrée.');
+            } else {
+              reject('Stockage indisponible.');
+            }
+          }),
           toggle('corrupt', 'Simuler une corruption'),
           action('Tester la restauration', () {
-            final values = Map.of(_demo.values);
-            if (flag('corrupt')) values.clear();
-            if (values.length != _demo.values.length) {
+            if (flag('corrupt') || !_demo.verifyBackup()) {
               reject('Contrôle échoué. Données source intactes.');
               return;
             }
-            result('Copie isolée vérifiée · ${values.length} paramètres.');
+            result('Restauration isolée vérifiée.');
           })
         ];
       default:
         return [
-          toggle('offline', 'Interrompre le flux de démonstration'),
-          box(stale ? 'Mesures périmées' : 'Mesures simulées',
-              '${stale ? get("last", "Dernier relevé indisponible") : DateTime.now().toString().substring(0, 19)}\nLatence · 280 ms\nErreurs · 3 %\nFile · 42 tâches'),
-          bar('Capacité occupée', 84),
-          if (!stale)
-            action(
-                'Actualiser',
-                () => save('last', DateTime.now().toString().substring(0, 19),
-                    'Relevé actualisé.')),
-          ExpansionTile(title: const Text('Alerte de capacité'), children: [
-            const Text('Le taux d’occupation dépasse 80 %.'),
-            action(
-                flag('ack') ? 'Acquittée' : 'Acquitter',
-                flag('ack')
-                    ? null
-                    : () => save('ack', true, 'Alerte acquittée.')),
-          ])
+          box(
+              stale
+                  ? 'Données indisponibles ou périmées'
+                  : 'Dernier contrôle de la bibliothèque',
+              lastProbe == null
+                  ? 'Aucun contrôle réussi. Lancez une mesure.'
+                  : '${lastProbe.toString().substring(0, 19)} · ${get("latency")} ms\n${get("catalogCount")} leçons publiées'),
+          if (samples.isNotEmpty)
+            bar(
+                'Réussite des ${samples.length} derniers contrôles',
+                (100 * samples.where((s) => s == 'OK').length / samples.length)
+                    .round()),
+          action(
+              checking ? 'Mesure en cours…' : 'Tester la connexion au serveur',
+              checking
+                  ? null
+                  : () async {
+                      setState(() => checking = true);
+                      final timer = Stopwatch()..start();
+                      var ok = false;
+                      try {
+                        final response = await http
+                            .get(Uri.parse(endpoint))
+                            .timeout(const Duration(seconds: 10));
+                        final d = jsonDecode(utf8.decode(response.bodyBytes));
+                        if (response.statusCode == 200 &&
+                            d['role'] == null &&
+                            d['lessons'] is List) {
+                          put('lastProbe', DateTime.now().toIso8601String());
+                          put('latency', timer.elapsedMilliseconds);
+                          put('catalogCount', d['lessons'].length);
+                          ok = true;
+                        }
+                      } catch (_) {
+                        ok = false;
+                      }
+                      samples.insert(0, ok ? 'OK' : 'Échec');
+                      if (samples.length > 20) samples.removeLast();
+                      put('offline', !ok);
+                      put('ack', false);
+                      if (mounted) {
+                        checking = false;
+                        result(ok
+                            ? 'Catalogue accessible.'
+                            : 'Serveur inaccessible ou réponse invalide.');
+                      }
+                    }),
+          if (flag('offline'))
+            ExpansionTile(
+                title: const Text('Alerte de disponibilité'),
+                children: [
+                  const Text(
+                      'Le dernier contrôle a échoué. Vérifiez le réseau et le serveur.'),
+                  action(
+                      flag('ack') ? 'Acquittée' : 'Acquitter',
+                      flag('ack')
+                          ? null
+                          : () => save('ack', true, 'Alerte acquittée.')),
+                ]),
         ];
     }
   }

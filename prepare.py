@@ -3,6 +3,7 @@
 from pathlib import Path
 import json
 from server import validate
+from content.extension import assemble
 
 ROOT = Path(__file__).resolve().parent
 TARGET = ROOT / "mobile/assets/lessons.json"
@@ -39,7 +40,7 @@ ALTERNATIVES = {
 }
 
 
-def prepare():
+def bundle():
     lessons = json.loads((ROOT / "content/lessons.json").read_text())
     tasks = json.loads((ROOT / "content/ateliers.json").read_text())
     extra = {
@@ -90,10 +91,20 @@ def prepare():
         raise ValueError(f"Leçons manquantes {list(extra)}")
     if len(included) != len(MODELS):
         raise ValueError(f"Simulations trouvées : {included}")
-    return lessons
+    references = assemble(lessons)
+    for lesson in lessons:
+        validate(lesson)
+    return lessons, references
+
+
+def prepare():
+    return bundle()[0]
 
 
 if __name__ == "__main__":
-    lessons = prepare()
+    lessons, references = bundle()
+    TARGET.with_name("curriculum.json").write_text(
+        json.dumps(references, ensure_ascii=False, indent=2) + "\n"
+    )
     TARGET.write_text(json.dumps(lessons, ensure_ascii=False, indent=2) + "\n")
     print(len(lessons), "leçons,", len(MODELS), "simulations")

@@ -163,8 +163,8 @@ extension _WorkshopPages on _Panel {
   Future<void> restoreDesk() async {
     if (desk.restored) return;
     try {
-      final raw = (await SharedPreferences.getInstance())
-          .getString('mission.demo.note');
+      final raw =
+          (await SharedPreferences.getInstance()).getString(s.key('note'));
       if (raw != null) {
         final data = jsonDecode(raw);
         s.values['note'] = data['text'];
@@ -194,7 +194,7 @@ extension _WorkshopPages on _Panel {
         ]
       });
       final ok = await (await SharedPreferences.getInstance())
-          .setString('mission.demo.note', raw);
+          .setString(s.key('note'), raw);
       if (!ok) throw Exception();
       if (announce) report('Texte et dessin enregistrés localement.');
     } catch (_) {
@@ -458,6 +458,11 @@ extension _WorkshopPages on _Panel {
       default:
         final query = getValue('global').trim().toLowerCase();
         final area = getValue('area', 'Tout');
+        final books = (_books ?? <_Doc>[]).where((doc) =>
+            area != 'Ateliers' &&
+            query.isNotEmpty &&
+            _normal('${doc["title"]} ${doc["subject"]} ${doc["skill"]}')
+                .contains(_normal(query)));
         final hits = [
           for (int i = 0; i < catalog.titles.length; i++)
             if ((area == 'Tout' ||
@@ -471,7 +476,17 @@ extension _WorkshopPages on _Panel {
         return [
           input('global', 'Rechercher un écran ou son numéro', live: true),
           choices('area', ['Tout', 'Cours', 'Ateliers']),
-          text('${hits.length} résultat(s)'),
+          text('${hits.length + books.length} résultat(s)'),
+          for (final book in books)
+            ListTile(
+                title: Text(book['title']),
+                subtitle: Text('${book["subject"]} • ${book["level"]}'),
+                trailing: const Icon(Icons.school_outlined),
+                onTap: () {
+                  this.chooseSubject(book['subject']);
+                  s.values['level'] = book['level'];
+                  this.forward(book['title']);
+                }),
           if (query.isEmpty) row([link(81), link(86), link(151, 'Leçons')]),
           for (final n in hits)
             if (n != 90)

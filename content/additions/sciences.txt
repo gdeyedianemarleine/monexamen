@@ -1,0 +1,287 @@
+1|BEPC|Développer un carré|16|5|Troisième|Calcul littéral
+Développer le carré d’une somme et vérifier le résultat par une aire.
+Une cour carrée de côté x mètres est agrandie de 3 m dans les deux directions. Quelle sera sa nouvelle aire ?
+Savoir calculer l’aire d’un rectangle et utiliser la distributivité.
+Découpe mentalement le grand carré en un carré de côté x, deux bandes et un angle carré. Quelle aire manque si tu additionnes seulement les deux carrés ?
+Pour tous réels a et b, (a + b)² = (a + b)(a + b) = a² + 2ab + b². Le double produit provient des termes ab et ba.
+La cour mesure (x + 3)² = x² + 6x + 9 m². Pour x = 4, on retrouve 16 + 24 + 9 = 49 m².
+Que représente 2ab dans le découpage ?|La somme des aires des deux bandes rectangulaires de côtés a et b.
+Développe (y + 5)². Calcule d’abord 2 × y × 5 puis 5². Tu obtiens y² + 10y + 25.
+Compare (2x + 1)² et 4x² + 1 pour x = 2. Retrouve le terme manquant.
+Un carré de somme contient deux carrés et un double produit.
+Quelle expression égale (t + 4)² ?|t² + 8t + 16|t² + 16|t² + 4t + 8|Le double produit est 2 × t × 4 et le dernier terme vaut 4².
+Dans (x + 7)², le coefficient de x vaut … Écris un entier.|14|Les deux produits croisés valent 7x chacun.
+Écris deux parenthèses identiques et trace les quatre multiplications pour ne perdre aucun terme.
+Remplace b par −b et déduis le développement du carré d’une différence.
+
+1|BEPC|Simplifier une racine|16|5|Troisième|Racines carrées
+Extraire un carré parfait d’une racine carrée positive.
+Une mosaïque carrée de 72 dm² doit être bordée d’un ruban. Comment écrire la longueur exacte d’un côté ?
+Reconnaître les carrés de 1 à 10 et relier le côté à l’aire du carré.
+Parmi 4, 9, 25 et 36, quel est le plus grand carré qui divise 72 ?
+Pour a et b positifs ou nuls, √(ab) = √a × √b. Choisir le plus grand diviseur carré parfait permet d’obtenir une écriture simplifiée.
+72 = 36 × 2, donc le côté mesure 6√2 dm. Le périmètre mesure 24√2 dm.
+Quelle est la racine carrée de 49 ?|7, car la racine carrée désigne le nombre positif ou nul dont le carré vaut 49.
+Écris 48 = 16 × 3, puis remplace √16 par 4. Vérifie que (4√3)² = 48.
+Simplifie √98 et √32. Additionne les deux résultats en regroupant les multiples de √2.
+Factorise sous la racine avant d’extraire une racine exacte.
+Quelle forme simplifiée représente √75 ?|5√3|25√3|3√5|75 = 25 × 3 et √25 = 5.
+Dans √108 = a√3, quel entier positif vaut a ?|6|108 = 36 × 3 et √36 = 6.
+Élève ta réponse au carré pour la contrôler. Évite de répartir la racine sur une somme.
+Compare 5√3 et 9 en comparant leurs carrés.
+
+1|BAC|Trouver une primitive imposée|16|17|Terminale D|Primitives
+Déterminer la primitive d’un polynôme qui prend une valeur donnée en zéro.
+Un réservoir reçoit un débit de 2t + 3 litres par minute. À t = 0, il contient déjà 8 litres.
+Dériver une puissance entière et une constante.
+Les fonctions t² + 3t et t² + 3t + 8 ont-elles la même dérivée ? Laquelle décrit le volume initial ?
+Sur un intervalle, F est une primitive de f si F′ = f. Deux primitives diffèrent d’une constante. Pour n entier naturel, une primitive de xⁿ est xⁿ⁺¹/(n + 1).
+V(t) = t² + 3t + C donne V′(t) = 2t + 3. La condition V(0) = 8 fixe C = 8. Au bout de deux minutes le volume vaut 18 L.
+Pourquoi ajouter une constante ?|Sa dérivée est nulle et sa valeur permet de satisfaire une condition initiale.
+Pour f(x) = 6x², pose F(x) = 2x³ + C. Si F(1) = 5, résous 2 + C = 5 et vérifie C = 3.
+Trouve la primitive de 4x − 2 qui vaut 7 en x = 0. Vérifie les deux conditions.
+Dérive pour contrôler l’expression et remplace la variable pour contrôler la constante.
+Quelle fonction a pour dérivée 3x² + 1 ?|x³ + x|6x|x³ + 1|Le terme x donne 1 après dérivation, tandis qu’une constante donne zéro.
+Si F′(x) = 2x et F(1) = 9, combien vaut F(0) ?|8|F(x) = x² + C et 1 + C = 9, donc F(0) = C = 8.
+Sépare la recherche d’une primitive quelconque du calcul de la constante.
+Utilise deux valeurs de V pour déterminer le volume reçu entre deux instants.
+
+2|BEPC|Distinguer masse et poids|18|4|Troisième|Masse et poids d’un corps
+Calculer le poids d’un objet à partir de sa masse et de l’intensité de la pesanteur.
+Une balance affiche 750 g pour un sac de riz. On souhaite prévoir la force lue sur un dynamomètre à l’équilibre.
+Convertir des grammes en kilogrammes et multiplier des nombres décimaux.
+Sur la Lune, la quantité de riz changerait-elle ? La force exercée par l’astre serait-elle identique ?
+La masse m s’exprime en kg. Le poids est une force dirigée vers le centre de l’astre. Sa valeur P en newtons vérifie P = mg, avec g en N/kg.
+En prenant g = 10 N/kg, 750 g = 0,75 kg. Le poids du sac vaut 0,75 × 10 = 7,5 N.
+Quel instrument mesure le poids à l’équilibre ?|Un dynamomètre gradué en newtons.
+Un poids de 35 N pour g = 10 N/kg correspond à m = P/g = 3,5 kg.
+Calcule le poids d’un objet de 2 kg sur Terre avec g = 9,8 N/kg puis sur la Lune avec g = 1,6 N/kg.
+La masse reste la même quand on change d’astre. La valeur du poids dépend du lieu.
+Quelle unité convient au poids ?|Le newton|Le kilogramme|Le litre|Le poids est une force. Le kilogramme est réservé à la masse et le litre au volume.
+Pour g = 10 N/kg, quel est le poids en N d’un objet de 400 g ? Écris un entier.|4|400 g = 0,4 kg et 0,4 × 10 = 4 N.
+Écris une ligne de conversion en kg avant d’appliquer P = mg.
+Trace le graphique du poids en fonction de la masse pour un lieu donné.
+
+2|BEPC|Comparer deux treuils|18|4|Troisième|Travail et puissance mécaniques
+Relier un travail mécanique à la puissance moyenne et à la durée.
+Deux treuils montent la même charge de 100 N sur 3 m en 5 s et en 10 s à vitesse constante.
+Calculer un produit et un quotient, distinguer la seconde et la minute.
+Le treuil le plus rapide exerce-t-il nécessairement une force de traction plus grande ?
+Pour une force constante parallèle au déplacement et dans son sens, le travail W vaut F × d en joules. La puissance moyenne vaut W/Δt en watts. On néglige les pertes.
+Le travail de traction vaut 100 × 3 = 300 J dans les deux cas. Les puissances utiles valent 300/5 = 60 W et 300/10 = 30 W.
+Que signifie un watt ?|Un transfert d’énergie d’un joule par seconde.
+Une traction de 80 N agit sur 2 m dans son sens en 4 s. Calcule 160 J puis 160/4 = 40 W.
+À travail constant, prédis puis vérifie l’effet d’une durée divisée par trois sur la puissance.
+À travail égal, la machine qui termine plus vite fournit une puissance moyenne plus élevée.
+Une machine transfère 600 J en une minute. Quelle est sa puissance moyenne ?|10 W|600 W|36 000 W|La durée en secondes vaut 60. Il faut diviser 600 J par 60 s.
+Quel travail en J réalise une puissance constante de 25 W pendant 8 s ?|200|W = P × Δt = 25 × 8 = 200 J.
+Distingue W symbole du travail dans la formule et W symbole de l’unité watt derrière un nombre.
+Étudie le signe du travail du poids lors de la montée de la charge.
+
+2|BAC|Vitesse instantanée sur une droite|18|11|Terminale D|Cinématique du point
+Déduire la vitesse algébrique et l’accélération d’une loi horaire.
+Un chariot se déplace selon x(t) = t² − 4t + 6 en mètres, pour t compris entre 0 et 5 s.
+Dériver un polynôme et lire les abscisses sur un axe orienté.
+Calcule x(1) et x(3). Le retour à une même position signifie-t-il que le chariot est resté immobile ?
+Sur un axe fixe, vₓ = dx/dt en m/s et aₓ = dvₓ/dt en m/s². Le signe de vₓ donne le sens du mouvement. La norme de la vitesse vaut la valeur absolue de vₓ.
+Ici vₓ(t) = 2t − 4 et aₓ = 2 m/s². Le chariot se déplace vers les abscisses décroissantes avant 2 s puis dans le sens opposé après 2 s.
+Une vitesse algébrique négative indique-t-elle toujours un ralentissement ?|Non. Elle signale un mouvement vers les abscisses décroissantes.
+À t = 1 s, vₓ = −2 m/s. À t = 3 s, vₓ = 2 m/s. Les deux normes valent 2 m/s.
+Détermine la position du chariot lorsqu’il change de sens. Vérifie qu’elle est minimale.
+La position se dérive une fois pour trouver la vitesse et deux fois pour trouver l’accélération.
+Quelle grandeur vaut 2 m/s² à tout instant ici ?|L’accélération algébrique|La position|La vitesse moyenne|La dérivée de 2t − 4 est la constante 2, avec l’unité d’une accélération.
+Pour x(t) = 3t² + 2t, quelle est la vitesse algébrique en m/s à t = 2 s ?|14|La dérivée vaut 6t + 2, soit 12 + 2 = 14.
+Trace un tableau séparant les lignes x, vₓ et aₓ avec leurs unités.
+Compare la distance parcourue et la valeur absolue du déplacement entre 1 s et 3 s.
+
+3|BEPC|Le trajet des nutriments|19|5|Troisième|La digestion des aliments
+Distinguer digestion et absorption intestinale à partir du parcours de l’amidon.
+Après un repas de riz, le corps peut utiliser du glucose. Comment cette substance rejoint-elle le sang ?
+Repérer la bouche, l’estomac et l’intestin grêle sur un schéma.
+Découper du riz en morceaux suffit-il à transformer l’amidon en glucose ? Explique ton hypothèse.
+La digestion associe des actions mécaniques et chimiques. Des enzymes transforment progressivement l’amidon en sucres plus petits jusqu’au glucose. Au niveau des villosités de l’intestin grêle, le glucose franchit la paroi et passe dans le sang.
+La mastication réduit la taille des morceaux. L’amylase agit sur l’amidon. D’autres enzymes terminent sa transformation. Le passage du glucose vers les capillaires correspond à l’absorption.
+Quelle étape fait passer le glucose de l’intestin au sang ?|L’absorption intestinale.
+Place dans l’ordre amidon, glucose, glucose sanguin. Note digestion sur la première flèche et absorption sur la seconde.
+Dessine une villosité et trace le trajet du glucose depuis la lumière intestinale jusqu’à un capillaire.
+Digérer transforme les aliments. Absorber permet le passage des nutriments vers le milieu intérieur.
+Quelle structure augmente la surface d’absorption ?|Les villosités intestinales|Les dents|La trachée|Les nombreux replis de l’intestin augmentent la surface disponible pour les échanges.
+Quel sucre obtenu à partir de l’amidon peut passer dans le sang ? Écris un mot.|glucose|L’hydrolyse complète de l’amidon libère des molécules de glucose.
+Repère si la question porte sur un changement de molécule ou sur un changement de compartiment.
+Compare le devenir de l’amidon et celui d’une fibre alimentaire non digérée dans l’intestin grêle.
+
+3|BEPC|Suivre le sang dans le cœur|19|5|Troisième|La circulation sanguine
+Ordonner les étapes des circulations pulmonaire et générale.
+Un élève affirme que toutes les artères transportent du sang riche en dioxygène. Le circuit pulmonaire permet de vérifier cette affirmation.
+Distinguer le cœur, les poumons et les autres organes.
+Dessine deux boucles passant par le cœur. Dans quel sens faut-il tracer la flèche d’une artère ?
+Une artère conduit le sang en s’éloignant du cœur. Une veine le ramène au cœur. Le cœur droit envoie le sang vers les poumons et le cœur gauche vers les autres organes.
+Le sang passe du ventricule droit aux artères pulmonaires, puis aux capillaires pulmonaires. Enrichi en dioxygène, il revient par les veines pulmonaires à l’oreillette gauche.
+Que transportent les artères pulmonaires ?|Du sang relativement pauvre en dioxygène allant du cœur aux poumons.
+Suis le trajet du ventricule gauche vers l’aorte, les organes, les veines caves et l’oreillette droite.
+Reconstitue une boucle complète depuis le ventricule droit jusqu’au retour dans ce même ventricule.
+Le sens de circulation par rapport au cœur détermine le nom du vaisseau.
+Où débouchent les veines pulmonaires ?|Dans l’oreillette gauche|Dans l’oreillette droite|Dans le ventricule droit|Le sang qui vient des poumons entre dans la partie gauche du cœur par l’oreillette.
+Quelle grande artère reçoit directement le sang du ventricule gauche ? Écris son nom sans article.|aorte|L’aorte distribue le sang vers les artères de la circulation générale.
+Utilise les flèches de circulation avant de choisir une couleur pour l’oxygénation.
+Indique les deux endroits où le sang échange des gaz avec son environnement immédiat.
+
+3|BAC|Régulation de la glycémie|19|14|Terminale D|Le maintien de la constance du milieu intérieur
+Expliquer un retour de la glycémie vers une plage d’équilibre après un repas.
+Sur un graphique pédagogique, la concentration sanguine en glucose augmente après un repas puis revient près de sa valeur initiale.
+Définir une concentration et reconnaître le pancréas et le foie.
+Le retour à la valeur initiale peut-il s’expliquer par la seule arrivée de glucose depuis l’intestin ?
+La glycémie est régulée. Son élévation stimule la sécrétion d’insuline par les cellules bêta du pancréas. Cette hormone favorise notamment le stockage de glucose sous forme de glycogène dans le foie et les muscles. En période de baisse, le glucagon favorise la libération hépatique de glucose.
+Une hausse de la glycémie déclenche une réponse qui limite cette hausse. L’effet s’oppose à la perturbation initiale, ce qui caractérise une rétroaction négative.
+Quelle forme de réserve glucidique trouve-t-on dans le foie ?|Le glycogène.
+Relie les termes hausse de glycémie, insuline, stockage accru et baisse de glycémie. Indique le sens de chaque effet.
+Construis le schéma complémentaire pour une diminution de la glycémie. Indique l’organe qui libère du glucose.
+Deux réponses hormonales complémentaires contribuent à stabiliser la concentration sanguine en glucose.
+Quelle hormone favorise la libération hépatique de glucose quand la glycémie baisse ?|Le glucagon|L’insuline|La mélatonine|Le glucagon stimule notamment la dégradation du glycogène hépatique et la libération de glucose.
+Quel organe endocrine sécrète à la fois insuline et glucagon ? Écris son nom sans article.|pancréas|Ces hormones proviennent de populations cellulaires distinctes des îlots pancréatiques.
+Sépare sur ton schéma le signal hormonal, l’organe cible et le changement de concentration.
+Explique pourquoi un équilibre dynamique peut comporter de petites variations au cours du temps.
+
+1|BEPC|Comparer moyenne et médiane|16|5|Troisième|Statistique
+Calculer et interpréter deux indicateurs de position pour une série ordonnée.
+Cinq équipes ont ramassé 2, 3, 3, 4 et 18 kg de déchets. Quel nombre donne une idée du résultat central ?
+Additionner des nombres, diviser et classer par ordre croissant.
+Remplace 18 par 48. Le résultat de l’équipe au milieu du classement change-t-il ?
+La moyenne est le quotient de la somme par l’effectif total. Pour un effectif impair, la médiane est la valeur de rang (n + 1)/2 dans la liste ordonnée. Pour un effectif pair, on utilise ici la moyenne des deux valeurs centrales.
+La somme des cinq masses vaut 30 kg. La moyenne vaut donc 6 kg. La troisième valeur ordonnée vaut 3 kg. Cette médiane résiste au remplacement de 18 par 48.
+Pourquoi faut-il ordonner la liste avant de chercher sa médiane ?|La médiane dépend du rang des valeurs dans l’ordre croissant.
+Pour 9, 5, 1, 3, classe les valeurs puis prends les deux centrales 3 et 5. La médiane vaut 4.
+Calcule les deux indicateurs pour 10, 11, 12, 13 et 14 puis remplace 14 par 34. Interprète la différence.
+Toutes les valeurs interviennent dans le calcul de la moyenne. La médiane repose sur la position centrale.
+Quelle est la médiane de 7, 8, 1, 3, 5 ?|5|7|1|Après classement, les valeurs sont 1, 3, 5, 7, 8. Le rang central est le troisième.
+Une série de six valeurs a pour somme 54. Quelle est sa moyenne ?|9|On divise 54 par l’effectif total 6.
+Numérote les positions avant de choisir une ou deux valeurs centrales.
+Présente les résultats des équipes dans un diagramme en bâtons et repère la valeur extrême.
+
+1|BAC|Restreindre un univers de probabilité|16|17|Terminale D|Probabilité conditionnelle et variable aléatoire
+Extraire une probabilité conditionnelle d’un tableau d’effectifs.
+Parmi 40 élèves, 24 font du sport et 10 de ces sportifs jouent aussi de la musique. On choisit un sportif au hasard.
+Calculer une fréquence et reconnaître l’intersection de deux événements.
+La sélection parmi les sportifs laisse-t-elle 40 ou 24 choix équiprobables ?
+Pour P(A) > 0, la probabilité de B sachant A vaut P(A ∩ B)/P(A). Dans un groupe équiprobable, on divise le nombre de cas favorables dans A par l’effectif de A.
+Avec A pour le sport et B pour la musique, P(B sachant A) = (10/40)/(24/40) = 10/24 = 5/12.
+Que devient le dénominateur si la condition porte sur les musiciens ?|Il devient l’effectif de tous les musiciens pour un calcul par dénombrement équiprobable.
+Si 16 élèves sont musiciens, calcule la probabilité de pratiquer un sport sachant que l’on est musicien. On trouve 10/16 = 5/8.
+Complète le tableau à double entrée avec ces 16 musiciens. Trouve l’effectif des élèves qui ne font ni sport ni musique.
+Commence par isoler le groupe connu puis compte les cas qui vérifient aussi l’événement recherché.
+Quel calcul fournit la probabilité de faire du sport et de la musique parmi les 40 élèves ?|10/40|10/24|10/16|En l’absence de condition, les 40 élèves constituent l’univers de départ.
+Sur 25 sportifs, 15 font de la musique. Quel pourcentage de sportifs cela représente-t-il ? Écris un entier.|60|15 divisé par 25 vaut 0,6, donc 60 %.
+Entoure les mots « parmi » ou « sachant » et souligne le groupe qui suit.
+Cherche si la pratique sportive et la musique sont indépendantes dans le cas des 16 musiciens.
+
+1|BAC|Mesurer une aire par intégration|16|17|Terminale D|Calcul intégral
+Calculer l’aire sous une fonction continue positive à partir d’une primitive.
+Sur une coupe, le bord supérieur d’un panneau suit y = 2x + 1 entre x = 0 et x = 3, en mètres. Le bord inférieur suit l’axe horizontal.
+Trouver une primitive et calculer l’aire d’un trapèze.
+Trace les deux segments verticaux aux extrémités. Quelles sont leurs longueurs ?
+Pour f continue et positive sur [a, b], l’aire sous la courbe en unités d’aire vaut l’intégrale de a à b de f. Si F est une primitive, elle vaut F(b) − F(a).
+Ici F(x) = x² + x. On obtient F(3) − F(0) = 12 m². La formule du trapèze donne aussi (1 + 7) × 3/2 = 12 m².
+Que devient la constante d’intégration dans F(b) − F(a) ?|Elle s’annule par soustraction.
+Intègre 3x² de 1 à 2 avec F(x) = x³. On trouve 8 − 1 = 7.
+Calcule l’aire sous y = x + 2 de 1 à 5. Vérifie-la en utilisant les longueurs 3 et 7.
+Contrôle le signe de la fonction et évalue la primitive à la borne supérieure avant de retrancher sa valeur à la borne inférieure.
+Quelle est l’intégrale de 4 entre 2 et 5 ?|12|20|8|La hauteur vaut 4 et la largeur 5 − 2 = 3. L’aire du rectangle vaut 12.
+Quelle est l’intégrale de 2x entre 2 et 4 ? Écris un entier.|12|La primitive x² donne 4² − 2² = 16 − 4.
+Si ton résultat est négatif pour une fonction positive, contrôle l’ordre des bornes.
+Explique pourquoi l’intégrale de x entre −1 et 1 est nulle alors que l’aire géométrique ne l’est pas.
+
+2|BEPC|Lire une consommation électrique|18|4|Troisième|Puissance et énergie électriques
+Calculer une énergie en kilowattheures et le coût associé à un tarif simple.
+Un ventilateur de 60 W fonctionne cinq heures par jour pendant dix jours. Le tarif fictif est de 100 F CFA par kWh.
+Convertir des watts en kilowatts et additionner des durées.
+Deux appareils de même puissance fonctionnant respectivement une heure et trois heures consomment-ils la même énergie ?
+À puissance constante, E = P × t. Des kilowatts multipliés par des heures donnent des kilowattheures. Pour obtenir des joules, on utilise des watts et des secondes.
+Le ventilateur demande 0,060 kW pendant 50 h. E = 0,060 × 50 = 3 kWh. La part variable de la facture est de 300 F CFA.
+Combien de watts représente un kilowatt ?|Un kilowatt représente 1 000 watts.
+Un téléviseur de 120 W fonctionne 2 h. Convertis sa puissance en 0,12 kW puis multiplie pour trouver 0,24 kWh.
+Une ampoule de 10 W remplace une ampoule de 50 W pendant 100 h. Chiffre l’énergie économisée et sa valeur au tarif indiqué.
+La puissance caractérise le rythme d’utilisation de l’énergie. La durée détermine aussi la consommation.
+Quelle unité mesure une énergie électrique ?|Le kWh|Le kW|Le volt|Le kilowattheure est un produit de puissance par une durée.
+Quelle énergie en kWh consomme un appareil de 500 W pendant 8 h ?|4|La puissance vaut 0,5 kW. Le produit 0,5 × 8 vaut 4 kWh.
+Place les unités dans le calcul et commence par écrire 1 kW = 1 000 W.
+Montre par conversion qu’un kilowattheure représente 3 600 000 joules.
+
+2|BAC|Période d’un oscillateur à ressort|18|11|Terminale D|Oscillations mécaniques libres
+Relier la période propre à la masse et à la raideur d’un ressort idéal.
+Un mobile de 0,25 kg oscille horizontalement, attaché à un ressort de raideur 100 N/m. On néglige les frottements.
+Appliquer la deuxième loi de Newton et calculer une racine carrée.
+Au moment où le ressort est le plus étiré, dans quel sens la force de rappel agit-elle ?
+En mesurant x depuis l’équilibre, la force de rappel vaut −kx. Donc mx″ = −kx. La pulsation propre vaut √(k/m) en rad/s et la période T = 2π√(m/k).
+La pulsation vaut √(100/0,25) = 20 rad/s. La période vaut 2π/20, soit environ 0,314 s.
+Quelle est l’unité SI de la raideur ?|Le newton par mètre.
+Multiplie la masse par quatre à raideur constante. Le facteur √4 vaut 2, la période double.
+Pour m = 1 kg et k = 25 N/m, calcule la pulsation puis la durée de cinq oscillations.
+Une masse plus grande augmente la période. Une raideur plus grande la réduit.
+Si la raideur est multipliée par quatre à masse constante, que devient la période ?|Elle est divisée par deux|Elle est doublée|Elle est divisée par quatre|La raideur intervient sous la racine au dénominateur.
+Pour m = 2 kg et k = 50 N/m, quelle est la pulsation propre en rad/s ?|5|Le quotient k/m vaut 25 et sa racine carrée vaut 5.
+Distingue la période en secondes de la pulsation en radians par seconde avant de remplacer les nombres.
+Étudie comment les énergies cinétique et potentielle élastique se répartissent pendant une oscillation.
+
+2|BAC|Reconnaître un alcool|18|11|Terminale D|Les alcools
+Identifier le groupe hydroxyle et classer un alcool à partir de sa formule semi-développée.
+Deux étiquettes indiquent CH₃–CH₂–CH₂–OH et CH₃–CH(OH)–CH₃. Les molécules ont la même formule brute. Comment les distinguer ?
+Reconnaître la tétravalence du carbone et compter les atomes voisins.
+Entoure le groupe –OH puis marque le carbone qui le porte. Combien de carbones lui sont directement liés dans chaque cas ?
+Pour les alcools étudiés ici, –OH est porté par un carbone saturé. Si ce carbone est lié à un, deux ou trois autres carbones, l’alcool est respectivement primaire, secondaire ou tertiaire.
+Le propan-1-ol porte –OH sur un carbone terminal lié à un seul carbone. Le propan-2-ol le porte sur le carbone central lié à deux carbones.
+Quelle partie de la molécule faut-il examiner pour la classe ?|Le carbone portant le groupe –OH et ses voisins carbonés directs.
+Dans CH₃–CH₂–OH, repère le groupe CH₂ qui porte –OH. Il n’est lié qu’à un seul carbone. L’éthanol est primaire.
+Classe CH₃–CH(OH)–CH₂–CH₃ puis indique la position du groupe –OH en numérotant depuis le côté le plus proche.
+La classe dépend des voisins du carbone fonctionnel. Le nombre total de carbones de la chaîne ne suffit pas.
+Le propan-2-ol est un alcool de quelle classe ?|Secondaire|Primaire|Tertiaire|Le carbone porteur de –OH est lié aux deux groupes CH₃.
+Combien de carbones sont directement liés au carbone qui porte –OH dans (CH₃)₃C–OH ?|3|Les trois groupes CH₃ sont reliés au carbone central. L’alcool est tertiaire.
+Redessine les ramifications et compte uniquement les liaisons carbone-carbone qui partent du carbone fonctionnel.
+Écris deux formules semi-développées d’alcools différents de formule brute C₄H₁₀O.
+
+3|BEPC|Comparer la perméabilité de deux sols|19|5|Troisième|Les caractéristiques d’un sol
+Interpréter des observations d’écoulement pour comparer deux sols.
+À volume initial égal, un document indique 70 mL d’eau écoulée à travers le sol A et 25 mL à travers le sol B en cinq minutes.
+Lire des volumes et calculer un volume moyen par minute.
+La comparaison garde-t-elle son sens si les épaisseurs de sol ou les durées changent ?
+Dans des conditions identiques, un écoulement plus rapide indique une perméabilité plus grande. La taille et la connexion des pores influencent le passage de l’eau. Une mesure de courte durée ne suffit pas à établir la rétention finale.
+À épaisseur, surface et humidité initiale comparables, les débits moyens sont 70/5 = 14 et 25/5 = 5 mL/min. Le sol A laisse passer l’eau plus rapidement.
+Qu’est-ce qu’un pore dans le sol ?|Un espace entre les constituants du sol qui peut contenir de l’air ou de l’eau.
+Sur une nouvelle fiche, 48 mL s’écoulent en 6 min. Divise 48 par 6 pour obtenir un débit moyen de 8 mL/min.
+Deux observations donnent 36 mL en 3 min et 50 mL en 5 min. Compare les débits moyens et indique les limites de cette comparaison.
+Rapporte les volumes aux durées et vérifie que les conditions sont comparables.
+Quel sol présente ici le plus grand débit moyen ?|Le sol A|Le sol B|Les deux à égalité|Le débit moyen du sol A vaut 14 mL/min contre 5 mL/min pour B.
+Quel est le débit moyen en mL/min si 60 mL s’écoulent en 4 min ?|15|Le quotient 60/4 donne 15 mL par minute.
+Distingue l’eau introduite, l’eau recueillie et l’eau qui peut encore s’écouler.
+Explique comment une forte compaction peut modifier la circulation de l’eau et de l’air.
+
+3|BAC|Fréquence et cycle cardiaque|19|14|Terminale D|Le fonctionnement du cœur
+Relier la durée d’un cycle à la fréquence et interpréter le rôle des valvules.
+Sur un enregistrement simplifié, deux débuts de contractions ventriculaires consécutives sont séparés de 0,8 s.
+Convertir une minute en secondes et repérer les cavités du cœur.
+Si le temps entre deux contractions diminue, combien de contractions peut-il y avoir dans une minute ?
+Lors de l’éjection ventriculaire, la pression ouvre les valvules artérielles tandis que les valvules entre oreillettes et ventricules sont fermées. Pendant le remplissage ventriculaire, la situation s’inverse. Pour un rythme régulier, la fréquence en battements par minute vaut 60/T avec T en secondes.
+À T = 0,8 s, la fréquence calculée vaut 60/0,8 = 75 battements par minute.
+Quel rôle les valvules jouent-elles ?|Elles limitent le reflux du sang en fonction des différences de pression.
+Repère les instants 1,2 et 1,8 s sur un tracé. La période vaut 0,6 s, ce qui donne 100 battements par minute.
+Compare deux rythmes réguliers de périodes 0,75 et 1 s. Associe la plus grande fréquence à la bonne courbe.
+Un cycle plus court correspond à une fréquence plus élevée. Les valvules imposent un sens de circulation.
+Pendant l’éjection depuis le ventricule gauche, vers quel vaisseau part le sang ?|L’aorte|La veine cave|L’artère pulmonaire|La valvule aortique ouverte permet le passage vers l’aorte.
+Quel est le nombre de battements par minute pour un rythme régulier de période 0,5 seconde ?|120|Deux cycles durent une seconde, soit 120 cycles en une minute.
+Mesure l’intervalle entre deux événements identiques consécutifs sur le tracé.
+Calcule la durée moyenne d’un cycle en mesurant le temps de dix cycles successifs.
+
+3|BAC|Préserver la couche fertile|19|14|Terminale D|L’amélioration et la protection des sols
+Comparer des indicateurs d’érosion et proposer une protection adaptée.
+Deux parcelles de même pente reçoivent la même pluie. Les masses de terre entraînée sont de 480 g sur sol nu et de 120 g sous couverture végétale.
+Identifier le ruissellement et calculer une variation relative.
+Que peut changer la présence de feuilles et de racines lors d’un épisode de pluie ?
+La couverture végétale amortit l’impact des gouttes et les racines contribuent à la cohésion du sol. Les aménagements suivant les courbes de niveau peuvent ralentir le ruissellement. La protection de la surface et l’apport de matière organique ont des fonctions complémentaires.
+La perte diminue de 480 − 120 = 360 g. Par rapport au sol nu, la diminution relative vaut 360/480 = 0,75, soit 75 %.
+Pourquoi comparer des parcelles de même pente ?|La pente influence le ruissellement et pourrait fausser l’attribution de l’écart à la couverture.
+Si la perte initiale vaut 300 g et la perte finale 210 g, calcule 90/300. La diminution est de 30 %.
+Propose deux mesures de protection d’une parcelle cultivée en pente et précise le mécanisme attendu pour chacune.
+Limiter le départ de terre conserve une partie des ressources du sol. Plusieurs observations comparables renforcent une conclusion.
+Quelle action ralentit directement le ruissellement sur une pente ?|Installer des bandes végétalisées suivant les courbes de niveau|Dénuder la surface|Tracer les sillons dans le sens de la plus forte pente|Les bandes transversales constituent des obstacles au trajet de l’eau.
+La perte passe de 200 g à 50 g. Quel pourcentage de la perte initiale subsiste ? Écris un entier.|25|50/200 = 0,25. Il reste 25 % de la perte initiale, ce qui correspond à une baisse de 75 %.
+Repère si l’on demande la fraction restante ou la fraction évitée et choisis la bonne différence.
+Élabore un tableau de suivi pour comparer plusieurs pluies en notant aussi leur intensité.

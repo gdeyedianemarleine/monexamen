@@ -1,3 +1,4 @@
+from accounts import authenticate, AccountError
 import mimetypes
 from urllib.parse import urlsplit, unquote
 import hmac
@@ -289,11 +290,28 @@ class Handler(BaseHTTPRequestHandler):
             check(self.path in files, "Introuvable", 404)
             name, mime = files[self.path]
             self.respond((WEB / name).read_bytes(), mime=mime)
-        except Problem as e:
+        except (Problem, AccountError) as e:
             self.respond(e.args[1], e.args[0])
 
     def do_POST(self):
         try:
+            if self.path == "/api/accounts":
+                length = int(self.headers.get("Content-Length", 0))
+                check(0 < length <= 4096, "Taille invalide.", 413)
+                check(
+                    self.headers.get_content_type() == "application/json",
+                    "JSON attendu.",
+                    415,
+                )
+                body = json.loads(self.rfile.read(length))
+                with connect() as db:
+                    response = authenticate(
+                        db,
+                        body,
+                        self.headers.get("Authorization", ""),
+                        self.client_address[0],
+                    )
+                return self.respond(response)
             check(self.path in ("/api/lessons", "/api/validate"), "Introuvable", 404)
             role = self.role()
             check(role or self.path == "/api/validate", "Clé requise.", 401)
@@ -306,7 +324,7 @@ class Handler(BaseHTTPRequestHandler):
             with connect() as db:
                 result = change(db, role, req)
             self.respond(result)
-        except Problem as e:
+        except (Problem, AccountError) as e:
             self.respond(e.args[1], e.args[0])
         except (ValueError, RecursionError):
             self.respond("JSON invalide.", 400)

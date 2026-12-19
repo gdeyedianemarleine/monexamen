@@ -1,0 +1,3410 @@
+{
+  "lessons": {
+    "Équations et balance": {
+      "status": "direct",
+      "scope": "3e",
+      "topic": "L’atelier résout des équations du premier degré. La leçon 8 demande également les inéquations.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
+      ]
+    },
+    "Pythagore et diagonales": {
+      "status": "direct",
+      "scope": "3e",
+      "topic": "Le calcul de longueurs par Pythagore exploite la leçon 4 sur le triangle rectangle. Les autres propriétés restent à traiter.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
+      ]
+    },
+    "Dérivée et tangente": {
+      "status": "direct",
+      "scope": "Tle C, Tle D",
+      "topic": "La dérivabilité est explicite en C, leçon 4, et D, leçon 3. Les pages A1 et A2 mentionnent l’étude de fonctions sans nommer la tangente.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15",
+        "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17"
+      ]
+    },
+    "Suites géométriques et croissance": {
+      "status": "direct",
+      "scope": "Tle A1, Tle A2, Tle C, Tle D",
+      "topic": "Les suites numériques sont inscrites dans les quatre séries. Cet atelier se limite aux suites géométriques.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13",
+        "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14",
+        "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15",
+        "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17"
+      ]
+    },
+    "Loi d’Ohm et puissance": {
+      "status": "direct",
+      "scope": "3e",
+      "topic": "L’atelier articule puissance et conducteur ohmique. Il reste à approfondir l’énergie électrique.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=4"
+      ]
+    },
+    "Lentilles et foyer": {
+      "status": "direct",
+      "scope": "3e",
+      "topic": "Le foyer et la vergence concernent les lentilles. La correction des défauts visuels est une autre étape.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=4"
+      ]
+    },
+    "Projectile et énergie mécanique": {
+      "status": "direct",
+      "scope": "Tle C, Tle D",
+      "topic": "La chute sous pesanteur uniforme illustre les mouvements dans un champ uniforme. Le cas électrique demande une autre activité.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=10",
+        "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=11"
+      ]
+    },
+    "Concentration et dosage acido-basique": {
+      "status": "direct",
+      "scope": "Tle C, Tle D",
+      "topic": "Les deux séries indiquent le dosage acido-basique. L’atelier étudie uniquement une réaction de rapport 1 à 1.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=10",
+        "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=11"
+      ]
+    },
+    "Les échanges respiratoires": {
+      "status": "appui",
+      "scope": "3e",
+      "topic": "Le transport des gaz peut préparer l’étude de la circulation sanguine. Les échanges alvéolaires ne sont pas intitulés comme tels en 3e.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
+      ]
+    },
+    "Réseaux alimentaires": {
+      "status": "non_repere",
+      "scope": "",
+      "topic": "Aucune leçon de 3e repérée sur les réseaux trophiques. La relation sols-plantes ne traite pas à elle seule ces réseaux.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
+      ]
+    },
+    "Méiose et ségrégation": {
+      "status": "appui",
+      "scope": "Tle A, Tle C, Tle D",
+      "topic": "La ségrégation d’allèles chez une plante prépare les prévisions et les croisements. Les exercices humains et à deux caractères restent distincts.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=12",
+        "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13",
+        "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14"
+      ]
+    },
+    "Lire une courbe de photosynthèse": {
+      "status": "non_repere",
+      "scope": "",
+      "topic": "Les progressions de terminale consultées ne nomment pas la photosynthèse. La production d’énergie cellulaire en C ne suffit pas à justifier cet alignement.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=12",
+        "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13",
+        "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14"
+      ]
+    },
+    "L’accord avec avoir": {
+      "status": "appui",
+      "scope": "3e",
+      "topic": "Le participe passé est étudié en semaine 19. L’atelier entraîne l’accord avec un COD antéposé, sans couvrir le cas particulier de en prévu en semaine 29.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_1er%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=12",
+        "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_1er%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=13"
+      ]
+    },
+    "Résumer un texte informatif": {
+      "status": "appui",
+      "scope": "3e",
+      "topic": "Le support est informatif. La progression exige de résumer un texte argumentatif, ce qui demande aussi d’identifier la thèse et les arguments.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_1er%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=12"
+      ]
+    },
+    "Du procédé à l’interprétation": {
+      "status": "appui",
+      "scope": "Tle A, Tle C-D",
+      "topic": "Relier citation, procédé et effet prépare le commentaire composé. L’atelier ne réalise pas une séquence complète sur le groupement théâtral.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=12",
+        "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=15"
+      ]
+    },
+    "Dissertation et concession": {
+      "status": "direct",
+      "scope": "Tle A, Tle C-D",
+      "topic": "La concession travaille une étape de rédaction de la dissertation littéraire du premier trimestre.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=11",
+        "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=14"
+      ]
+    },
+    "Daily routines": {
+      "status": "appui",
+      "scope": "3e",
+      "topic": "Les habitudes scolaires servent à pratiquer la communication orale. Le présent simple ne constitue pas une unité autonome de cette progression.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_1er%20cycle%20PROGRESSIONS_DPFC_2026_2027.pdf#page=7"
+      ]
+    },
+    "A trip last weekend": {
+      "status": "direct",
+      "scope": "3e",
+      "topic": "Le récit de vacances correspond à la première unité. La pratique orale doit compléter ce travail du prétérit.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_1er%20cycle%20PROGRESSIONS_DPFC_2026_2027.pdf#page=7"
+      ]
+    },
+    "Imagining another past": {
+      "status": "non_repere",
+      "scope": "",
+      "topic": "Les unités thématiques de terminale ne spécifient pas le conditionnel passé irréel. Ne pas confondre ce point avec le thème du futur.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=7",
+        "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=8",
+        "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=9",
+        "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=10"
+      ]
+    },
+    "Reporting an interview": {
+      "status": "non_repere",
+      "scope": "",
+      "topic": "Le discours rapporté en anglais ne figure pas comme objectif explicite des unités consultées.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=7",
+        "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=8",
+        "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=9",
+        "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=10"
+      ]
+    },
+    "Presentarse en clase": {
+      "status": "direct",
+      "scope": "3e",
+      "topic": "Leçon 2 sur les civilités et la présentation de soi au présent de l’indicatif.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=4"
+      ]
+    },
+    "Ser et estar en ville": {
+      "status": "direct",
+      "scope": "3e",
+      "topic": "Leçon 1 sur l’identification et la localisation avec ser et estar.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=4"
+      ]
+    },
+    "Expresar un deseo": {
+      "status": "direct",
+      "scope": "Tle",
+      "topic": "L’expression du souhait et la révision du subjonctif sont repérées. Les autres états d’âme ne sont pas couverts.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=10",
+        "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=11"
+      ]
+    },
+    "Narrar un recuerdo": {
+      "status": "direct",
+      "scope": "Tle",
+      "topic": "La révision des temps et le récit de faits au passé permettent de comparer imparfait et prétérit simple.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=10"
+      ]
+    },
+    "Ich bin, du bist": {
+      "status": "appui",
+      "scope": "3e",
+      "topic": "Les semaines 1 et 2 révisent les civilités et la conjugaison au présent. Le cours se limite à sein.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=6"
+      ]
+    },
+    "Un objet à l’accusatif": {
+      "status": "direct",
+      "scope": "3e",
+      "topic": "Les déterminants à l’accusatif figurent explicitement dans les rappels de septembre. Le datif intervient ensuite.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=6"
+      ]
+    },
+    "Justifier avec weil": {
+      "status": "non_repere",
+      "scope": "",
+      "topic": "Les subordonnées causales avec weil ne sont pas explicitement repérées en terminale. La page 7 évoque la subordination en troisième.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=15",
+        "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=16",
+        "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=17"
+      ]
+    },
+    "Raconter au Perfekt": {
+      "status": "non_repere",
+      "scope": "",
+      "topic": "Le parfait apparaît en troisième, pages 6 à 8. En terminale, la page 16 mentionne le plus-que-parfait, un autre temps.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=15",
+        "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=16",
+        "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=17"
+      ]
+    },
+    "Lire une échelle cartographique": {
+      "status": "non_repere",
+      "scope": "",
+      "topic": "L’échelle est un outil de cartographie. Elle ne figure pas parmi les leçons économiques de géographie de troisième.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=8",
+        "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=9"
+      ]
+    },
+    "Une chronologie de l’indépendance": {
+      "status": "direct",
+      "scope": "3e",
+      "topic": "La leçon 2 porte sur l’accession de la Côte d’Ivoire à l’indépendance. La frise couvre des repères, pas l’ensemble des processus.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=8"
+      ]
+    },
+    "Confronter deux sources": {
+      "status": "appui",
+      "scope": "Tle",
+      "topic": "La critique des sources prépare les commentaires de document du calendrier. L’exemple de marché fictif doit être transposé à un document historique du chapitre.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14"
+      ]
+    },
+    "Densité et contrastes territoriaux": {
+      "status": "non_repere",
+      "scope": "",
+      "topic": "La densité n’est pas un chapitre repéré de la page de géographie de terminale. Les données fictives restent un exercice de méthode.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14",
+        "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=15"
+      ]
+    },
+    "Respect et égalité de traitement": {
+      "status": "appui",
+      "scope": "3e",
+      "topic": "La non-discrimination peut éclairer les enjeux de protection des personnes vulnérables. Il reste à étudier les instruments et mécanismes explicitement prévus.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=8"
+      ]
+    },
+    "Délibérer en classe": {
+      "status": "appui",
+      "scope": "3e",
+      "topic": "La délibération est une entrée vers la démocratie. Un échange de classe ne couvre pas les modalités du scrutin électoral.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=8"
+      ]
+    },
+    "Prévenir l’escalade d’un conflit": {
+      "status": "non_repere",
+      "scope": "",
+      "topic": "La médiation d’un conflit de salle ne traite pas directement les alliances Mandé et Gour ni les autres leçons de troisième.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=8",
+        "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=9"
+      ]
+    },
+    "Vie privée et information": {
+      "status": "non_repere",
+      "scope": "",
+      "topic": "Le partage de photos et les données personnelles ne sont pas nommés dans les quatorze leçons de troisième.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=8",
+        "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=9"
+      ]
+    },
+    "Du thème à la thèse": {
+      "status": "appui",
+      "scope": "Tle A1-A2, Tle C-D-E",
+      "topic": "Identifier la thèse est une étape du commentaire philosophique. Cette compétence n’occupe pas à elle seule la séquence de rédaction.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=5",
+        "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=7"
+      ]
+    },
+    "Contre-exemples et portée": {
+      "status": "appui",
+      "scope": "Tle A1-A2, Tle C-D-E",
+      "topic": "Le contre-exemple est un outil de discussion en dissertation. Le libellé de la progression ne le détaille pas.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=5",
+        "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=7"
+      ]
+    },
+    "Construire une problématique": {
+      "status": "direct",
+      "scope": "Tle A1-A2, Tle C-D-E",
+      "topic": "La formulation du problème exerce une étape de la dissertation prévue pour les deux groupes de séries.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=5",
+        "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=7"
+      ]
+    },
+    "Justice et égalité": {
+      "status": "appui",
+      "scope": "Tle A1-A2, Tle C-D-E",
+      "topic": "L’équité propose un angle pour étudier la vie en société. La ligne officielle ne détaille pas cette notion.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=5",
+        "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=7"
+      ]
+    },
+    "Valeurs et contraste": {
+      "status": "appui",
+      "scope": "3e",
+      "topic": "Les contrastes de valeurs soutiennent la lisibilité du dépliant sans traiter toute sa conception ni la symbolique des couleurs.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=11"
+      ]
+    },
+    "Cadrage et point de vue": {
+      "status": "appui",
+      "scope": "3e",
+      "topic": "La sélection du cadre prépare les images de bande dessinée. Il reste à organiser la séquence graphique et narrative.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=11"
+      ]
+    },
+    "Perspective à un point de fuite": {
+      "status": "direct",
+      "scope": "Tle",
+      "topic": "Leçon 2 sur les techniques de représentation en perspective. L’atelier traite la vue frontale à un point de fuite.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=20"
+      ]
+    },
+    "Hiérarchie visuelle et composition": {
+      "status": "appui",
+      "scope": "Tle",
+      "topic": "L’organisation de l’affiche peut servir à présenter des produits. L’exercice sur l’exposition d’élèves doit être adapté à ce sujet.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=21"
+      ]
+    },
+    "Durées et mesure à 4/4": {
+      "status": "appui",
+      "scope": "3e",
+      "topic": "Les équivalences de durée aident à lire les motifs rythmiques. Le travail à 4/4 ne traite pas spécifiquement les quatre doubles croches.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=5",
+        "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=6"
+      ]
+    },
+    "Repères en clé de sol": {
+      "status": "appui",
+      "scope": "3e",
+      "topic": "La lecture en clé de sol prépare le solfège. Elle n’épuise pas l’étude de la tonalité mineure.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=5"
+      ]
+    },
+    "Pulsation composée à 6/8": {
+      "status": "direct",
+      "scope": "Tle",
+      "topic": "La leçon 9 porte sur la mesure à 6/8. Le regroupement des croches répond à son volet rythmique.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=9"
+      ]
+    },
+    "Tempo et durée d’une phrase": {
+      "status": "non_repere",
+      "scope": "",
+      "topic": "Le calcul de durée à tempo constant n’est pas nommé dans les leçons de terminale consultées.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=9",
+        "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=10"
+      ]
+    },
+    "Observer un relais": {
+      "status": "non_repere",
+      "scope": "",
+      "topic": "Les exemples de vitesse et d’endurance des pages 7 et 8 ne prévoient pas la transmission du témoin.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=7",
+        "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=8",
+        "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=9",
+        "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=10",
+        "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=11"
+      ]
+    },
+    "Se démarquer dans un jeu collectif": {
+      "status": "direct",
+      "scope": "3e",
+      "topic": "Le démarquage est explicite dans les tactiques de football. L’analyse sur tableau ne remplace pas une séance encadrée.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=11"
+      ]
+    },
+    "Vitesse moyenne et allure": {
+      "status": "appui",
+      "scope": "Tle",
+      "topic": "Le calcul de vitesse aide à interpréter les temps de course. Les habiletés motrices prévues exigent une pratique encadrée.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=2",
+        "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=4"
+      ]
+    },
+    "Analyser une stratégie de jeu": {
+      "status": "appui",
+      "scope": "Tle",
+      "topic": "Le taux de réussite est une proposition d’indicateur pour observer les passes et le tournoi de handball. Le document ne prescrit pas cet indicateur.",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=7",
+        "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=8"
+      ]
+    },
+    "Colonisation et résistances": {
+      "status": "atelier",
+      "scope": "Troisième",
+      "topic": "Le mouvement impérialiste et la colonisation en Côte d’Ivoire",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=8"
+      ]
+    },
+    "La marche vers l’indépendance": {
+      "status": "atelier",
+      "scope": "Troisième",
+      "topic": "L’accession de la Côte d’Ivoire à l’indépendance",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=8"
+      ]
+    },
+    "Comprendre une crise politique": {
+      "status": "atelier",
+      "scope": "Troisième",
+      "topic": "Causes et caractères des crises sociopolitiques de l’Afrique indépendante",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=8"
+      ]
+    },
+    "Rwanda de 1990 à 1994": {
+      "status": "atelier",
+      "scope": "Troisième",
+      "topic": "La crise rwandaise de la guerre au génocide des Tutsi",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=8"
+      ]
+    },
+    "Une guerre mondiale et totale": {
+      "status": "atelier",
+      "scope": "Troisième",
+      "topic": "Les causes, les caractères et les conséquences de la deuxième guerre mondiale",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=8"
+      ]
+    },
+    "Agir pour la paix": {
+      "status": "atelier",
+      "scope": "Troisième",
+      "topic": "L’Organisation des Nations Unies",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=8"
+      ]
+    },
+    "De l’OUA à l’UA": {
+      "status": "atelier",
+      "scope": "Troisième",
+      "topic": "L’Union Africaine",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=8"
+      ]
+    },
+    "Des ressources aux activités": {
+      "status": "atelier",
+      "scope": "Troisième",
+      "topic": "Les atouts du développement économique de la Côte d’Ivoire",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=9"
+      ]
+    },
+    "Du cacao au chocolat": {
+      "status": "atelier",
+      "scope": "Troisième",
+      "topic": "Les secteurs d’activités économiques de la Côte d’Ivoire",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=9"
+      ]
+    },
+    "Réduire la dépendance économique": {
+      "status": "atelier",
+      "scope": "Troisième",
+      "topic": "Les problèmes du développement économique de la Côte d’Ivoire",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=9"
+      ]
+    },
+    "Comparer deux économies africaines": {
+      "status": "atelier",
+      "scope": "Troisième",
+      "topic": "Étude économique de l’Afrique",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=9"
+      ]
+    },
+    "L’Afrique et les échanges mondiaux": {
+      "status": "atelier",
+      "scope": "Troisième",
+      "topic": "La place de l’Afrique dans la mondialisation",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=9"
+      ]
+    },
+    "Décider au Conseil de sécurité": {
+      "status": "atelier",
+      "scope": "Terminale",
+      "topic": "L’ONU",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14"
+      ]
+    },
+    "Les deux blocs et leurs limites": {
+      "status": "atelier",
+      "scope": "Terminale",
+      "topic": "L’ère de la bipolarisation de 1947 à 1991",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14"
+      ]
+    },
+    "Des puissances multiples": {
+      "status": "atelier",
+      "scope": "Terminale",
+      "topic": "De la fin de la guerre froide vers un monde multipolaire",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14"
+      ]
+    },
+    "Les mobilisations anticoloniales": {
+      "status": "atelier",
+      "scope": "Terminale",
+      "topic": "La montée des nationalismes en Afrique",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14"
+      ]
+    },
+    "Autonomie et souveraineté ivoiriennes": {
+      "status": "atelier",
+      "scope": "Terminale",
+      "topic": "L’accession de la Côte d’Ivoire à l’indépendance",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14"
+      ]
+    },
+    "La décolonisation algérienne": {
+      "status": "atelier",
+      "scope": "Terminale",
+      "topic": "L’accession de l’Algérie à l’indépendance",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14"
+      ]
+    },
+    "L’intégration continentale": {
+      "status": "atelier",
+      "scope": "Terminale",
+      "topic": "L’Union Africaine",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14"
+      ]
+    },
+    "Valeurs et pratiques politiques": {
+      "status": "atelier",
+      "scope": "Terminale",
+      "topic": "Croyances et valeurs dominantes dans le monde occidental",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14"
+      ]
+    },
+    "Patrimoines africains en mouvement": {
+      "status": "atelier",
+      "scope": "Terminale",
+      "topic": "Les mutations contemporaines de la civilisation négro-africaine",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14"
+      ]
+    },
+    "Localiser une unité de transformation": {
+      "status": "atelier",
+      "scope": "Terminale",
+      "topic": "Les fondements du développement économique de la Côte d’Ivoire",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=15"
+      ]
+    },
+    "Mesurer la valeur ajoutée": {
+      "status": "atelier",
+      "scope": "Terminale",
+      "topic": "Les secteurs d’activités économiques de la Côte d’Ivoire",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=15"
+      ]
+    },
+    "Disparités territoriales": {
+      "status": "atelier",
+      "scope": "Terminale",
+      "topic": "Les problèmes de développement économique de la Côte d’Ivoire",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=15"
+      ]
+    },
+    "Les atouts économiques de la France": {
+      "status": "atelier",
+      "scope": "Terminale",
+      "topic": "Les fondements de l’économie de la France",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=15"
+      ]
+    },
+    "Les emplois de services": {
+      "status": "atelier",
+      "scope": "Terminale",
+      "topic": "La France, une économie dominée par le tertiaire",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=15"
+      ]
+    },
+    "L’intégration ouest-africaine": {
+      "status": "atelier",
+      "scope": "Terminale",
+      "topic": "La CEDEAO, une organisation régionale à caractère économique",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=15"
+      ]
+    },
+    "Les partenariats entre l’Europe et les pays ACP": {
+      "status": "atelier",
+      "scope": "Terminale",
+      "topic": "Les relations UE/ACP, une forme de coopération Nord-Sud",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=15"
+      ]
+    },
+    "Une histoire en quatre cases": {
+      "status": "atelier",
+      "scope": "Troisième",
+      "topic": "Bande dessinée",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=11"
+      ]
+    },
+    "Une photographie, deux lectures": {
+      "status": "atelier",
+      "scope": "Troisième",
+      "topic": "Relation texte/image",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=11"
+      ]
+    },
+    "Composer un camaïeu de bleus": {
+      "status": "atelier",
+      "scope": "Terminale",
+      "topic": "Lexique de la couleur",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=20"
+      ]
+    },
+    "Un jardin accessible au lycée": {
+      "status": "atelier",
+      "scope": "Terminale",
+      "topic": "Architecture paysagère et bien-être de l’individu",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=21"
+      ]
+    },
+    "La sensible en la mineur harmonique": {
+      "status": "atelier",
+      "scope": "Troisième",
+      "topic": "La tonalité de la Min. (harmonique)",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=5"
+      ]
+    },
+    "Quatre doubles croches régulières": {
+      "status": "atelier",
+      "scope": "Troisième",
+      "topic": "Les quatre doubles croches",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=6"
+      ]
+    },
+    "Le lied et le poème symphonique": {
+      "status": "atelier",
+      "scope": "Terminale",
+      "topic": "Le lied et le poème symphonique",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=9"
+      ]
+    },
+    "Écouter le jazz et décrire une improvisation": {
+      "status": "atelier",
+      "scope": "Terminale",
+      "topic": "La musique afro-américaine, le jazz",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=10"
+      ]
+    },
+    "Observer un 60 mètres": {
+      "status": "atelier",
+      "scope": "Troisième",
+      "topic": "Courses courtes, vitesse",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=8"
+      ]
+    },
+    "Les appuis du triple saut": {
+      "status": "atelier",
+      "scope": "Troisième",
+      "topic": "Triple saut",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=10"
+      ]
+    },
+    "Étalonner la course d’élan sur papier": {
+      "status": "atelier",
+      "scope": "Terminale",
+      "topic": "Saut en longueur",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=6"
+      ]
+    },
+    "Lire le surnombre au handball": {
+      "status": "atelier",
+      "scope": "Terminale",
+      "topic": "Handball",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=7"
+      ]
+    },
+    "School work • demander de l’aide": {
+      "status": "atelier",
+      "scope": "3e",
+      "topic": "School work",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_1er%20cycle%20PROGRESSIONS_DPFC_2026_2027.pdf#page=7"
+      ]
+    },
+    "Village life • écouter et comparer": {
+      "status": "atelier",
+      "scope": "3e",
+      "topic": "Village life",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_1er%20cycle%20PROGRESSIONS_DPFC_2026_2027.pdf#page=8"
+      ]
+    },
+    "Freedom and civil rights • défendre un point de vue": {
+      "status": "atelier",
+      "scope": "Tle A",
+      "topic": "FREEDOM AND CIVIL RIGHTS",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=7"
+      ]
+    },
+    "Managing resources • prévoir une économie d’eau": {
+      "status": "atelier",
+      "scope": "Tle C et D",
+      "topic": "MANAGING RESOURCES",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=9"
+      ]
+    },
+    "Hay • décrire une carte": {
+      "status": "atelier",
+      "scope": "3e",
+      "topic": "Uso de hay",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=4"
+      ]
+    },
+    "Gustar • partager ses goûts": {
+      "status": "atelier",
+      "scope": "3e",
+      "topic": "Fórmulas para preguntar y expresar los gustos",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=5"
+      ]
+    },
+    "Cuando • annoncer un voyage futur": {
+      "status": "atelier",
+      "scope": "Tle",
+      "topic": "Expresión del futuro en la subordinada",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=10"
+      ]
+    },
+    "Consejos • proposer sans imposer": {
+      "status": "atelier",
+      "scope": "Tle",
+      "topic": "Expresiones del consejo",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=11"
+      ]
+    },
+    "Erster Kontakt • aider au datif": {
+      "status": "atelier",
+      "scope": "3e",
+      "topic": "Deklination des Begleitwortes und des Nomens im Dativ",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=6"
+      ]
+    },
+    "Auf dem Markt • demander le prix": {
+      "status": "atelier",
+      "scope": "3e",
+      "topic": "Auf dem Markt",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=7"
+      ]
+    },
+    "Im Restaurant • commander poliment": {
+      "status": "atelier",
+      "scope": "2nde",
+      "topic": "Konsumverhalten – Im Restaurant",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=9"
+      ]
+    },
+    "Medien und Kultur • distinguer fait et opinion": {
+      "status": "atelier",
+      "scope": "1re",
+      "topic": "Afrikas Bild in den Medien",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=13"
+      ]
+    },
+    "Des faits pour le journal du collège": {
+      "status": "atelier",
+      "scope": "Troisième",
+      "topic": "L’article de journal",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_1er%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=13"
+      ]
+    },
+    "Coordonner pour relier des idées": {
+      "status": "atelier",
+      "scope": "Troisième",
+      "topic": "La coordination",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_1er%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=12"
+      ]
+    },
+    "Du sujet littéraire à la question directrice": {
+      "status": "atelier",
+      "scope": "Terminale A",
+      "topic": "La Dissertation littéraire",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=11"
+      ]
+    },
+    "Réduire un argument sans en inverser le sens": {
+      "status": "atelier",
+      "scope": "Terminales C et D",
+      "topic": "Résumé du texte argumentatif",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=15"
+      ]
+    },
+    "Répartir une aide selon les besoins": {
+      "status": "atelier",
+      "scope": "Troisième",
+      "topic": "Les organisations humanitaires",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=8"
+      ]
+    },
+    "Organiser un vote secret": {
+      "status": "atelier",
+      "scope": "Troisième",
+      "topic": "Le scrutin électoral",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=8"
+      ]
+    },
+    "Préserver les équipements collectifs": {
+      "status": "atelier",
+      "scope": "Troisième",
+      "topic": "La gestion des biens publics",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=8"
+      ]
+    },
+    "Économiser l’eau au collège": {
+      "status": "atelier",
+      "scope": "Troisième",
+      "topic": "La gestion de l’eau",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=9"
+      ]
+    },
+    "Un souvenir suffit-il à écrire l’histoire ?": {
+      "status": "atelier",
+      "scope": "Terminales A1-A2",
+      "topic": "L’histoire et l’humanité",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=5"
+      ]
+    },
+    "Le temps gagné rend-il heureux ?": {
+      "status": "atelier",
+      "scope": "Terminales C-D-E",
+      "topic": "Progrès et bonheur",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=7"
+      ]
+    },
+    "Les mots et les conditions du vrai": {
+      "status": "atelier",
+      "scope": "Terminales A1-A2",
+      "topic": "Langage et vérité",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=6"
+      ]
+    },
+    "Une hypothèse à l’épreuve des faits": {
+      "status": "atelier",
+      "scope": "Terminales C-D-E",
+      "topic": "La connaissance scientifique",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=8"
+      ]
+    },
+    "Développer un carré": {
+      "status": "atelier",
+      "scope": "Troisième",
+      "topic": "Calcul littéral",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
+      ]
+    },
+    "Simplifier une racine": {
+      "status": "atelier",
+      "scope": "Troisième",
+      "topic": "Racines carrées",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
+      ]
+    },
+    "Trouver une primitive imposée": {
+      "status": "atelier",
+      "scope": "Terminale D",
+      "topic": "Primitives",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17"
+      ]
+    },
+    "Distinguer masse et poids": {
+      "status": "atelier",
+      "scope": "Troisième",
+      "topic": "Masse et poids d’un corps",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=4"
+      ]
+    },
+    "Comparer deux treuils": {
+      "status": "atelier",
+      "scope": "Troisième",
+      "topic": "Travail et puissance mécaniques",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=4"
+      ]
+    },
+    "Vitesse instantanée sur une droite": {
+      "status": "atelier",
+      "scope": "Terminale D",
+      "topic": "Cinématique du point",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=11"
+      ]
+    },
+    "Le trajet des nutriments": {
+      "status": "atelier",
+      "scope": "Troisième",
+      "topic": "La digestion des aliments",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
+      ]
+    },
+    "Suivre le sang dans le cœur": {
+      "status": "atelier",
+      "scope": "Troisième",
+      "topic": "La circulation sanguine",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
+      ]
+    },
+    "Régulation de la glycémie": {
+      "status": "atelier",
+      "scope": "Terminale D",
+      "topic": "Le maintien de la constance du milieu intérieur",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14"
+      ]
+    },
+    "Comparer moyenne et médiane": {
+      "status": "atelier",
+      "scope": "Troisième",
+      "topic": "Statistique",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
+      ]
+    },
+    "Restreindre un univers de probabilité": {
+      "status": "atelier",
+      "scope": "Terminale D",
+      "topic": "Probabilité conditionnelle et variable aléatoire",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17"
+      ]
+    },
+    "Mesurer une aire par intégration": {
+      "status": "atelier",
+      "scope": "Terminale D",
+      "topic": "Calcul intégral",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17"
+      ]
+    },
+    "Lire une consommation électrique": {
+      "status": "atelier",
+      "scope": "Troisième",
+      "topic": "Puissance et énergie électriques",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=4"
+      ]
+    },
+    "Période d’un oscillateur à ressort": {
+      "status": "atelier",
+      "scope": "Terminale D",
+      "topic": "Oscillations mécaniques libres",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=11"
+      ]
+    },
+    "Reconnaître un alcool": {
+      "status": "atelier",
+      "scope": "Terminale D",
+      "topic": "Les alcools",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=11"
+      ]
+    },
+    "Comparer la perméabilité de deux sols": {
+      "status": "atelier",
+      "scope": "Troisième",
+      "topic": "Les caractéristiques d’un sol",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
+      ]
+    },
+    "Fréquence et cycle cardiaque": {
+      "status": "atelier",
+      "scope": "Terminale D",
+      "topic": "Le fonctionnement du cœur",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14"
+      ]
+    },
+    "Préserver la couche fertile": {
+      "status": "atelier",
+      "scope": "Terminale D",
+      "topic": "L’amélioration et la protection des sols",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14"
+      ]
+    }
+  },
+  "progression": [
+    {
+      "id": "D16-P05-01",
+      "subject": "Mathématiques",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "Transformer des expressions et calculer",
+      "topics": [
+        "Calcul littéral"
+      ],
+      "page": 5,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P05-02",
+      "subject": "Mathématiques",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "Raisonner sur les longueurs",
+      "topics": [
+        "Thalès dans le triangle"
+      ],
+      "page": 5,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P05-03",
+      "subject": "Mathématiques",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "Calculer avec les radicaux",
+      "topics": [
+        "Racines carrées"
+      ],
+      "page": 5,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P05-04",
+      "subject": "Mathématiques",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "Étudier le triangle rectangle",
+      "topics": [
+        "Triangle rectangle"
+      ],
+      "page": 5,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P05-05",
+      "subject": "Mathématiques",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "Calculer dans les réels",
+      "topics": [
+        "Calcul numérique"
+      ],
+      "page": 5,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P05-06",
+      "subject": "Mathématiques",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "Étudier des configurations planes",
+      "topics": [
+        "Angles inscrits",
+        "Vecteurs"
+      ],
+      "page": 5,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P05-07",
+      "subject": "Mathématiques",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "Modéliser et résoudre dans R",
+      "topics": [
+        "Équations et inéquations"
+      ],
+      "page": 5,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P05-08",
+      "subject": "Mathématiques",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "Étudier des solides",
+      "topics": [
+        "Pyramides et cônes"
+      ],
+      "page": 5,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P05-09",
+      "subject": "Mathématiques",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "Traiter des données",
+      "topics": [
+        "Statistique"
+      ],
+      "page": 5,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P05-10",
+      "subject": "Mathématiques",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "Repérer et modéliser dans le plan",
+      "topics": [
+        "Coordonnées des vecteurs",
+        "Équations de droites",
+        "Applications affines",
+        "Équations et inéquations dans R × R"
+      ],
+      "page": 5,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P13-01",
+      "subject": "Mathématiques",
+      "level": "BAC",
+      "scope": "Tle A1",
+      "competency": "Étudier une fonction réelle",
+      "topics": [
+        "Polynômes et fonctions rationnelles"
+      ],
+      "page": 13,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P13-02",
+      "subject": "Mathématiques",
+      "level": "BAC",
+      "scope": "Tle A1",
+      "competency": "Modéliser l’aléatoire",
+      "topics": [
+        "Probabilité et variable aléatoire"
+      ],
+      "page": 13,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P13-03",
+      "subject": "Mathématiques",
+      "level": "BAC",
+      "scope": "Tle A1",
+      "competency": "Calculer une intégrale",
+      "topics": [
+        "Primitives et intégration"
+      ],
+      "page": 13,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P13-04",
+      "subject": "Mathématiques",
+      "level": "BAC",
+      "scope": "Tle A1",
+      "competency": "Étudier des fonctions de référence",
+      "topics": [
+        "Logarithme népérien",
+        "Exponentielle népérienne"
+      ],
+      "page": 13,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P13-05",
+      "subject": "Mathématiques",
+      "level": "BAC",
+      "scope": "Tle A1",
+      "competency": "Modéliser des données et évolutions",
+      "topics": [
+        "Statistique à deux variables",
+        "Suites numériques"
+      ],
+      "page": 13,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P13-06",
+      "subject": "Mathématiques",
+      "level": "BAC",
+      "scope": "Tle A1",
+      "competency": "Résoudre un système",
+      "topics": [
+        "Systèmes linéaires dans R × R"
+      ],
+      "page": 13,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P14-01",
+      "subject": "Mathématiques",
+      "level": "BAC",
+      "scope": "Tle A2",
+      "competency": "Étudier une fonction réelle",
+      "topics": [
+        "Polynômes et fonctions rationnelles"
+      ],
+      "page": 14,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P14-02",
+      "subject": "Mathématiques",
+      "level": "BAC",
+      "scope": "Tle A2",
+      "competency": "Modéliser l’aléatoire",
+      "topics": [
+        "Probabilité"
+      ],
+      "page": 14,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P14-03",
+      "subject": "Mathématiques",
+      "level": "BAC",
+      "scope": "Tle A2",
+      "competency": "Étudier des fonctions de référence",
+      "topics": [
+        "Logarithme népérien",
+        "Exponentielle népérienne"
+      ],
+      "page": 14,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P14-04",
+      "subject": "Mathématiques",
+      "level": "BAC",
+      "scope": "Tle A2",
+      "competency": "Modéliser des données et évolutions",
+      "topics": [
+        "Statistique à deux variables",
+        "Suites numériques"
+      ],
+      "page": 14,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P14-05",
+      "subject": "Mathématiques",
+      "level": "BAC",
+      "scope": "Tle A2",
+      "competency": "Résoudre un système",
+      "topics": [
+        "Systèmes linéaires dans R × R"
+      ],
+      "page": 14,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P15-01",
+      "subject": "Mathématiques",
+      "level": "BAC",
+      "scope": "Tle C",
+      "competency": "Décrire un lieu géométrique",
+      "topics": [
+        "Barycentre et lignes de niveau"
+      ],
+      "page": 15,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P15-02",
+      "subject": "Mathématiques",
+      "level": "BAC",
+      "scope": "Tle C",
+      "competency": "Étudier la continuité",
+      "topics": [
+        "Limites et continuité"
+      ],
+      "page": 15,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P15-03",
+      "subject": "Mathématiques",
+      "level": "BAC",
+      "scope": "Tle C",
+      "competency": "Raisonner dans les entiers",
+      "topics": [
+        "Divisibilité dans Z"
+      ],
+      "page": 15,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P15-04",
+      "subject": "Mathématiques",
+      "level": "BAC",
+      "scope": "Tle C",
+      "competency": "Analyser une courbe",
+      "topics": [
+        "Dérivabilité et étude de fonctions"
+      ],
+      "page": 15,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P15-05",
+      "subject": "Mathématiques",
+      "level": "BAC",
+      "scope": "Tle C",
+      "competency": "Repérer dans l’espace",
+      "topics": [
+        "Géométrie analytique de l’espace"
+      ],
+      "page": 15,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P15-06",
+      "subject": "Mathématiques",
+      "level": "BAC",
+      "scope": "Tle C",
+      "competency": "Étudier des fonctions réelles",
+      "topics": [
+        "Primitives",
+        "Fonctions logarithmes"
+      ],
+      "page": 15,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P15-07",
+      "subject": "Mathématiques",
+      "level": "BAC",
+      "scope": "Tle C",
+      "competency": "Reconnaître des courbes",
+      "topics": [
+        "Coniques"
+      ],
+      "page": 15,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P15-08",
+      "subject": "Mathématiques",
+      "level": "BAC",
+      "scope": "Tle C",
+      "competency": "Calculer et raisonner sur les nombres",
+      "topics": [
+        "Exponentielles et puissances",
+        "Nombres complexes",
+        "PPCM et PGCD"
+      ],
+      "page": 15,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P15-09",
+      "subject": "Mathématiques",
+      "level": "BAC",
+      "scope": "Tle C",
+      "competency": "Étudier les évolutions discrètes",
+      "topics": [
+        "Suites numériques"
+      ],
+      "page": 15,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P15-10",
+      "subject": "Mathématiques",
+      "level": "BAC",
+      "scope": "Tle C",
+      "competency": "Transformer le plan",
+      "topics": [
+        "Isométries du plan"
+      ],
+      "page": 15,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P15-11",
+      "subject": "Mathématiques",
+      "level": "BAC",
+      "scope": "Tle C",
+      "competency": "Intégrer",
+      "topics": [
+        "Calcul intégral"
+      ],
+      "page": 15,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P16-01",
+      "subject": "Mathématiques",
+      "level": "BAC",
+      "scope": "Tle C",
+      "competency": "Transformer le plan",
+      "topics": [
+        "Similitudes directes"
+      ],
+      "page": 16,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=16",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P16-02",
+      "subject": "Mathématiques",
+      "level": "BAC",
+      "scope": "Tle C",
+      "competency": "Modéliser l’aléatoire",
+      "topics": [
+        "Probabilité conditionnelle et variable aléatoire"
+      ],
+      "page": 16,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=16",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P16-03",
+      "subject": "Mathématiques",
+      "level": "BAC",
+      "scope": "Tle C",
+      "competency": "Raisonner en géométrie complexe",
+      "topics": [
+        "Nombres complexes et géométrie du plan"
+      ],
+      "page": 16,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=16",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P16-04",
+      "subject": "Mathématiques",
+      "level": "BAC",
+      "scope": "Tle C",
+      "competency": "Analyser des données",
+      "topics": [
+        "Statistique à deux variables"
+      ],
+      "page": 16,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=16",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P16-05",
+      "subject": "Mathématiques",
+      "level": "BAC",
+      "scope": "Tle C",
+      "competency": "Résoudre une équation différentielle",
+      "topics": [
+        "Équations différentielles"
+      ],
+      "page": 16,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=16",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P17-01",
+      "subject": "Mathématiques",
+      "level": "BAC",
+      "scope": "Tle D",
+      "competency": "Étudier la continuité",
+      "topics": [
+        "Limites et continuité"
+      ],
+      "page": 17,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P17-02",
+      "subject": "Mathématiques",
+      "level": "BAC",
+      "scope": "Tle D",
+      "competency": "Modéliser l’aléatoire",
+      "topics": [
+        "Probabilité conditionnelle et variable aléatoire"
+      ],
+      "page": 17,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P17-03",
+      "subject": "Mathématiques",
+      "level": "BAC",
+      "scope": "Tle D",
+      "competency": "Analyser une courbe",
+      "topics": [
+        "Dérivabilité et étude de fonctions"
+      ],
+      "page": 17,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P17-04",
+      "subject": "Mathématiques",
+      "level": "BAC",
+      "scope": "Tle D",
+      "competency": "Étudier des fonctions réelles",
+      "topics": [
+        "Primitives",
+        "Fonctions logarithmes",
+        "Exponentielles et puissances"
+      ],
+      "page": 17,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P17-05",
+      "subject": "Mathématiques",
+      "level": "BAC",
+      "scope": "Tle D",
+      "competency": "Étudier les évolutions discrètes",
+      "topics": [
+        "Suites numériques"
+      ],
+      "page": 17,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P17-06",
+      "subject": "Mathématiques",
+      "level": "BAC",
+      "scope": "Tle D",
+      "competency": "Opérer dans C",
+      "topics": [
+        "Nombres complexes"
+      ],
+      "page": 17,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P17-07",
+      "subject": "Mathématiques",
+      "level": "BAC",
+      "scope": "Tle D",
+      "competency": "Intégrer",
+      "topics": [
+        "Calcul intégral"
+      ],
+      "page": 17,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P17-08",
+      "subject": "Mathématiques",
+      "level": "BAC",
+      "scope": "Tle D",
+      "competency": "Raisonner en géométrie complexe",
+      "topics": [
+        "Nombres complexes et géométrie du plan"
+      ],
+      "page": 17,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P17-09",
+      "subject": "Mathématiques",
+      "level": "BAC",
+      "scope": "Tle D",
+      "competency": "Analyser des données",
+      "topics": [
+        "Statistiques à deux variables"
+      ],
+      "page": 17,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17",
+      "source": "D16"
+    },
+    {
+      "id": "D16-P17-10",
+      "subject": "Mathématiques",
+      "level": "BAC",
+      "scope": "Tle D",
+      "competency": "Résoudre une équation différentielle",
+      "topics": [
+        "Équations différentielles"
+      ],
+      "page": 17,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17",
+      "source": "D16"
+    },
+    {
+      "id": "D18-P04-01",
+      "subject": "Physique-Chimie",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "Décrire un système mécanique",
+      "topics": [
+        "Masse et poids",
+        "Forces",
+        "Équilibre sous deux forces",
+        "Travail et puissance",
+        "Énergie mécanique"
+      ],
+      "page": 4,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=4",
+      "source": "D18"
+    },
+    {
+      "id": "D18-P04-02",
+      "subject": "Physique-Chimie",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "Analyser une transformation chimique",
+      "topics": [
+        "Électrolyse et synthèse de l’eau",
+        "Alcanes"
+      ],
+      "page": 4,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=4",
+      "source": "D18"
+    },
+    {
+      "id": "D18-P04-03",
+      "subject": "Physique-Chimie",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "Étudier la formation des images",
+      "topics": [
+        "Lentilles",
+        "Défauts de l’œil et corrections"
+      ],
+      "page": 4,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=4",
+      "source": "D18"
+    },
+    {
+      "id": "D18-P04-04",
+      "subject": "Physique-Chimie",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "Identifier des réactions et des solutions",
+      "topics": [
+        "Oxydation des corps purs simples",
+        "Réduction des oxydes",
+        "Solutions acides, basiques et neutres"
+      ],
+      "page": 4,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=4",
+      "source": "D18"
+    },
+    {
+      "id": "D18-P04-05",
+      "subject": "Physique-Chimie",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "Interpréter un circuit",
+      "topics": [
+        "Puissance et énergie électriques",
+        "Conducteur ohmique"
+      ],
+      "page": 4,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=4",
+      "source": "D18"
+    },
+    {
+      "id": "D18-P10-01",
+      "subject": "Physique-Chimie",
+      "level": "BAC",
+      "scope": "Tle C",
+      "competency": "Modéliser des mouvements",
+      "topics": [
+        "Cinématique du point",
+        "Centre d’inertie",
+        "Gravitation",
+        "Champs uniformes de pesanteur et électrique",
+        "Oscillations mécaniques libres"
+      ],
+      "page": 10,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=10",
+      "source": "D18"
+    },
+    {
+      "id": "D18-P10-02",
+      "subject": "Physique-Chimie",
+      "level": "BAC",
+      "scope": "Tle C",
+      "competency": "Étudier les interactions électromagnétiques",
+      "topics": [
+        "Champ magnétique",
+        "Particule chargée",
+        "Loi de Laplace",
+        "Induction",
+        "Auto-induction"
+      ],
+      "page": 10,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=10",
+      "source": "D18"
+    },
+    {
+      "id": "D18-P10-03",
+      "subject": "Physique-Chimie",
+      "level": "BAC",
+      "scope": "Tle C",
+      "competency": "Étudier un circuit électrique",
+      "topics": [
+        "Montages dérivateur et intégrateur",
+        "Oscillations libres LC",
+        "Circuit RLC forcé",
+        "Résonance",
+        "Puissance en alternatif"
+      ],
+      "page": 10,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=10",
+      "source": "D18"
+    },
+    {
+      "id": "D18-P10-04",
+      "subject": "Physique-Chimie",
+      "level": "BAC",
+      "scope": "Tle C",
+      "competency": "Comparer les modèles de la lumière",
+      "topics": [
+        "Modèle ondulatoire",
+        "Modèle corpusculaire"
+      ],
+      "page": 10,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=10",
+      "source": "D18"
+    },
+    {
+      "id": "D18-P10-05",
+      "subject": "Physique-Chimie",
+      "level": "BAC",
+      "scope": "Tle C",
+      "competency": "Interpréter des transformations nucléaires",
+      "topics": [
+        "Réactions spontanées",
+        "Réactions provoquées"
+      ],
+      "page": 10,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=10",
+      "source": "D18"
+    },
+    {
+      "id": "D18-P10-06",
+      "subject": "Physique-Chimie",
+      "level": "BAC",
+      "scope": "Tle C",
+      "competency": "Étudier les familles organiques",
+      "topics": [
+        "Alcools",
+        "Aldéhydes et cétones",
+        "Acides carboxyliques et dérivés",
+        "Savon"
+      ],
+      "page": 10,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=10",
+      "source": "D18"
+    },
+    {
+      "id": "D18-P10-07",
+      "subject": "Physique-Chimie",
+      "level": "BAC",
+      "scope": "Tle C",
+      "competency": "Étudier les équilibres acido-basiques",
+      "topics": [
+        "Solutions aqueuses et pH",
+        "Acide fort et base forte",
+        "Acide faible et base faible",
+        "Couples acide-base",
+        "Réactions et solutions tampons",
+        "Dosage acido-basique"
+      ],
+      "page": 10,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=10",
+      "source": "D18"
+    },
+    {
+      "id": "D18-P11-01",
+      "subject": "Physique-Chimie",
+      "level": "BAC",
+      "scope": "Tle D",
+      "competency": "Modéliser des mouvements",
+      "topics": [
+        "Cinématique du point",
+        "Centre d’inertie",
+        "Champs uniformes de pesanteur et électrique",
+        "Oscillations mécaniques libres"
+      ],
+      "page": 11,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=11",
+      "source": "D18"
+    },
+    {
+      "id": "D18-P11-02",
+      "subject": "Physique-Chimie",
+      "level": "BAC",
+      "scope": "Tle D",
+      "competency": "Étudier les interactions électromagnétiques",
+      "topics": [
+        "Champ magnétique",
+        "Particule chargée",
+        "Loi de Laplace",
+        "Auto-induction"
+      ],
+      "page": 11,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=11",
+      "source": "D18"
+    },
+    {
+      "id": "D18-P11-03",
+      "subject": "Physique-Chimie",
+      "level": "BAC",
+      "scope": "Tle D",
+      "competency": "Étudier un circuit électrique",
+      "topics": [
+        "Montages dérivateur et intégrateur",
+        "Oscillations libres LC",
+        "Circuit RLC forcé",
+        "Résonance",
+        "Puissance en alternatif"
+      ],
+      "page": 11,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=11",
+      "source": "D18"
+    },
+    {
+      "id": "D18-P11-04",
+      "subject": "Physique-Chimie",
+      "level": "BAC",
+      "scope": "Tle D",
+      "competency": "Interpréter des transformations nucléaires",
+      "topics": [
+        "Réactions spontanées",
+        "Réactions provoquées"
+      ],
+      "page": 11,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=11",
+      "source": "D18"
+    },
+    {
+      "id": "D18-P11-05",
+      "subject": "Physique-Chimie",
+      "level": "BAC",
+      "scope": "Tle D",
+      "competency": "Étudier les familles organiques",
+      "topics": [
+        "Alcools",
+        "Aldéhydes et cétones",
+        "Amines",
+        "Acides carboxyliques et dérivés",
+        "Savon"
+      ],
+      "page": 11,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=11",
+      "source": "D18"
+    },
+    {
+      "id": "D18-P11-06",
+      "subject": "Physique-Chimie",
+      "level": "BAC",
+      "scope": "Tle D",
+      "competency": "Étudier les équilibres acido-basiques",
+      "topics": [
+        "Solutions aqueuses et pH",
+        "Acide fort et base forte",
+        "Acide faible et base faible",
+        "Couples acide-base",
+        "Réactions et solutions tampons",
+        "Dosage acido-basique"
+      ],
+      "page": 11,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=11",
+      "source": "D18"
+    },
+    {
+      "id": "D19-P05-01",
+      "subject": "Sciences de la Vie et de la Terre",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "C1 · Comprendre la nutrition humaine",
+      "topics": [
+        "Aliments",
+        "Digestion",
+        "Sang",
+        "Transfusion",
+        "Circulation"
+      ],
+      "page": 5,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5",
+      "source": "D19"
+    },
+    {
+      "id": "D19-P05-02",
+      "subject": "Sciences de la Vie et de la Terre",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "C2 · Préserver la santé reproductive",
+      "topics": [
+        "Grossesses précoces et prévention",
+        "Infection au VIH"
+      ],
+      "page": 5,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5",
+      "source": "D19"
+    },
+    {
+      "id": "D19-P05-03",
+      "subject": "Sciences de la Vie et de la Terre",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "C3 · Caractériser les sols",
+      "topics": [
+        "Caractéristiques d’un sol",
+        "Relations sols-plantes"
+      ],
+      "page": 5,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5",
+      "source": "D19"
+    },
+    {
+      "id": "D19-P05-04",
+      "subject": "Sciences de la Vie et de la Terre",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "C4 · Préserver les sols",
+      "topics": [
+        "Dégradation",
+        "Protection et amélioration"
+      ],
+      "page": 5,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5",
+      "source": "D19"
+    },
+    {
+      "id": "D19-P12-01",
+      "subject": "Sciences de la Vie et de la Terre",
+      "level": "BAC",
+      "scope": "Tle A",
+      "competency": "C1 · Expliquer l’activité nerveuse",
+      "topics": [
+        "Réactions émotionnelles",
+        "Activité cérébrale"
+      ],
+      "page": 12,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=12",
+      "source": "D19"
+    },
+    {
+      "id": "D19-P12-02",
+      "subject": "Sciences de la Vie et de la Terre",
+      "level": "BAC",
+      "scope": "Tle A",
+      "competency": "C2 · Étudier le vivant et son évolution",
+      "topics": [
+        "Origine de la vie",
+        "Évolution de la lignée humaine"
+      ],
+      "page": 12,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=12",
+      "source": "D19"
+    },
+    {
+      "id": "D19-P12-03",
+      "subject": "Sciences de la Vie et de la Terre",
+      "level": "BAC",
+      "scope": "Tle A",
+      "competency": "C2 · Étudier la transmission des caractères",
+      "topics": [
+        "Hérédité du sexe et du groupe sanguin",
+        "Prévisions génétiques"
+      ],
+      "page": 12,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=12",
+      "source": "D19"
+    },
+    {
+      "id": "D19-P12-04",
+      "subject": "Sciences de la Vie et de la Terre",
+      "level": "BAC",
+      "scope": "Tle A",
+      "competency": "C3 · Expliquer l’utilisation des nutriments",
+      "topics": [
+        "Biosynthèse des protéines"
+      ],
+      "page": 12,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=12",
+      "source": "D19"
+    },
+    {
+      "id": "D19-P13-01",
+      "subject": "Sciences de la Vie et de la Terre",
+      "level": "BAC",
+      "scope": "Tle C",
+      "competency": "C3 · Expliquer reproduction et hérédité",
+      "topics": [
+        "Cycles sexuels féminins",
+        "Transmission d’un caractère héréditaire chez l’être humain"
+      ],
+      "page": 13,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13",
+      "source": "D19"
+    },
+    {
+      "id": "D19-P13-02",
+      "subject": "Sciences de la Vie et de la Terre",
+      "level": "BAC",
+      "scope": "Tle C",
+      "competency": "C4 · Expliquer le métabolisme cellulaire",
+      "topics": [
+        "Production d’énergie",
+        "Utilisation de l’énergie"
+      ],
+      "page": 13,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13",
+      "source": "D19"
+    },
+    {
+      "id": "D19-P13-03",
+      "subject": "Sciences de la Vie et de la Terre",
+      "level": "BAC",
+      "scope": "Tle C",
+      "competency": "C4 · Comprendre les défenses de l’organisme",
+      "topics": [
+        "Défenses immunitaires",
+        "Infection au VIH"
+      ],
+      "page": 13,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13",
+      "source": "D19"
+    },
+    {
+      "id": "D19-P13-04",
+      "subject": "Sciences de la Vie et de la Terre",
+      "level": "BAC",
+      "scope": "Tle C",
+      "competency": "C2 · Étudier la communication dans l’organisme",
+      "topics": [
+        "Communication nerveuse",
+        "Drogues et système nerveux"
+      ],
+      "page": 13,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13",
+      "source": "D19"
+    },
+    {
+      "id": "D19-P13-05",
+      "subject": "Sciences de la Vie et de la Terre",
+      "level": "BAC",
+      "scope": "Tle C",
+      "competency": "C1 · Étudier la gestion des ressources",
+      "topics": [
+        "Mise en place et exploitation des gisements",
+        "Fertilité du sol"
+      ],
+      "page": 13,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13",
+      "source": "D19"
+    },
+    {
+      "id": "D19-P14-01",
+      "subject": "Sciences de la Vie et de la Terre",
+      "level": "BAC",
+      "scope": "Tle D",
+      "competency": "C3 · Expliquer la reproduction",
+      "topics": [
+        "Cellules sexuelles des mammifères",
+        "Organes sexuels humains",
+        "Reproduction des spermaphytes"
+      ],
+      "page": 14,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14",
+      "source": "D19"
+    },
+    {
+      "id": "D19-P14-02",
+      "subject": "Sciences de la Vie et de la Terre",
+      "level": "BAC",
+      "scope": "Tle D",
+      "competency": "C3 · Expliquer l’hérédité",
+      "topics": [
+        "Transmission d’un caractère chez l’être humain",
+        "Transmission de deux caractères"
+      ],
+      "page": 14,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14",
+      "source": "D19"
+    },
+    {
+      "id": "D19-P14-03",
+      "subject": "Sciences de la Vie et de la Terre",
+      "level": "BAC",
+      "scope": "Tle D",
+      "competency": "C4 · Étudier le maintien du milieu intérieur",
+      "topics": [
+        "Constance du milieu intérieur"
+      ],
+      "page": 14,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14",
+      "source": "D19"
+    },
+    {
+      "id": "D19-P14-04",
+      "subject": "Sciences de la Vie et de la Terre",
+      "level": "BAC",
+      "scope": "Tle D",
+      "competency": "C4 · Comprendre les défenses de l’organisme",
+      "topics": [
+        "Défenses immunitaires",
+        "Infection au VIH"
+      ],
+      "page": 14,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14",
+      "source": "D19"
+    },
+    {
+      "id": "D19-P14-05",
+      "subject": "Sciences de la Vie et de la Terre",
+      "level": "BAC",
+      "scope": "Tle D",
+      "competency": "C2 · Analyser les fonctions nerveuses et musculaires",
+      "topics": [
+        "Réflexe conditionnel",
+        "Tissu nerveux",
+        "Muscle strié",
+        "Cœur"
+      ],
+      "page": 14,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14",
+      "source": "D19"
+    },
+    {
+      "id": "D19-P14-06",
+      "subject": "Sciences de la Vie et de la Terre",
+      "level": "BAC",
+      "scope": "Tle D",
+      "competency": "C1 · Étudier la gestion des ressources",
+      "topics": [
+        "Mise en place et exploitation des gisements",
+        "Amélioration et protection des sols"
+      ],
+      "page": 14,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14",
+      "source": "D19"
+    },
+    {
+      "id": "D12-P11-01",
+      "subject": "Français",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "T1 · S’exprimer et argumenter",
+      "topics": [
+        "Dialogue oral",
+        "Étude d’œuvre",
+        "Lecture et rédaction argumentatives",
+        "Expression des circonstances dans la phrase"
+      ],
+      "page": 11,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_1er%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=11",
+      "source": "D12"
+    },
+    {
+      "id": "D12-P12-01",
+      "subject": "Français",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "T2 · Maîtriser la langue et résumer",
+      "topics": [
+        "Adjectif verbal et participe",
+        "Coordination",
+        "Pronominalisation",
+        "Homophones et paronymes",
+        "Infinitif et participes",
+        "Adverbe",
+        "Exposé",
+        "Lecture d’œuvres",
+        "Résumé du texte argumentatif"
+      ],
+      "page": 12,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_1er%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=12",
+      "source": "D12"
+    },
+    {
+      "id": "D12-P13-01",
+      "subject": "Français",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "T3 · Communiquer et rapporter un fait",
+      "topics": [
+        "Comparatif et superlatif de l’adverbe",
+        "Accords dont participes avec avoir précédés de en",
+        "Communication",
+        "Article de journal",
+        "Débat",
+        "Étude d’œuvre"
+      ],
+      "page": 13,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_1er%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=13",
+      "source": "D12"
+    },
+    {
+      "id": "D14-P11-01",
+      "subject": "Français",
+      "level": "BAC",
+      "scope": "Tle A",
+      "competency": "T1 · Lire, disserter et préparer l’oral",
+      "topics": [
+        "Genre romanesque",
+        "Dissertation littéraire",
+        "Oral du BAC",
+        "Introduction au commentaire composé et au théâtre"
+      ],
+      "page": 11,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=11",
+      "source": "D14"
+    },
+    {
+      "id": "D14-P12-01",
+      "subject": "Français",
+      "level": "BAC",
+      "scope": "Tle A",
+      "competency": "T2 · Interpréter et résumer",
+      "topics": [
+        "Théâtre",
+        "Commentaire composé",
+        "Poésie",
+        "Résumé du texte argumentatif"
+      ],
+      "page": 12,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=12",
+      "source": "D14"
+    },
+    {
+      "id": "D14-P13-01",
+      "subject": "Français",
+      "level": "BAC",
+      "scope": "Tle A",
+      "competency": "T3 · Articuler lecture et rédaction",
+      "topics": [
+        "Œuvre poétique",
+        "Questions, résumé et production argumentative",
+        "Oral"
+      ],
+      "page": 13,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=13",
+      "source": "D14"
+    },
+    {
+      "id": "D14-P14-01",
+      "subject": "Français",
+      "level": "BAC",
+      "scope": "Tle C-D",
+      "competency": "T1 · Lire et disserter",
+      "topics": [
+        "Œuvre narrative",
+        "Dissertation littéraire",
+        "Introduction au commentaire composé"
+      ],
+      "page": 14,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=14",
+      "source": "D14"
+    },
+    {
+      "id": "D14-P15-01",
+      "subject": "Français",
+      "level": "BAC",
+      "scope": "Tle C-D",
+      "competency": "T2 · Interpréter et résumer",
+      "topics": [
+        "Commentaire composé",
+        "Groupement de textes théâtraux",
+        "Résumé du texte argumentatif"
+      ],
+      "page": 15,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=15",
+      "source": "D14"
+    },
+    {
+      "id": "D14-P16-01",
+      "subject": "Français",
+      "level": "BAC",
+      "scope": "Tle C-D",
+      "competency": "T3 · Produire un texte argumentatif",
+      "topics": [
+        "Théâtre",
+        "Résumé et production écrite"
+      ],
+      "page": 16,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=16",
+      "source": "D14"
+    },
+    {
+      "id": "D02-P07-01",
+      "subject": "Anglais",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "Réactiver les acquis",
+      "topics": [
+        "Présentations orales et écrites",
+        "Santé et technologies"
+      ],
+      "page": 7,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_1er%20cycle%20PROGRESSIONS_DPFC_2026_2027.pdf#page=7",
+      "source": "D02"
+    },
+    {
+      "id": "D02-P07-02",
+      "subject": "Anglais",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "Communiquer oralement",
+      "topics": [
+        "Vie scolaire et souvenirs de vacances",
+        "Femmes au travail"
+      ],
+      "page": 7,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_1er%20cycle%20PROGRESSIONS_DPFC_2026_2027.pdf#page=7",
+      "source": "D02"
+    },
+    {
+      "id": "D02-P07-03",
+      "subject": "Anglais",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "Écrire en anglais",
+      "topics": [
+        "Voyages et transports",
+        "Mode"
+      ],
+      "page": 7,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_1er%20cycle%20PROGRESSIONS_DPFC_2026_2027.pdf#page=7",
+      "source": "D02"
+    },
+    {
+      "id": "D02-P08-01",
+      "subject": "Anglais",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "Écrire en anglais",
+      "topics": [
+        "Mode et cosmétiques"
+      ],
+      "page": 8,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_1er%20cycle%20PROGRESSIONS_DPFC_2026_2027.pdf#page=8",
+      "source": "D02"
+    },
+    {
+      "id": "D02-P08-02",
+      "subject": "Anglais",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "Comprendre à l’écoute",
+      "topics": [
+        "Vie urbaine et rurale",
+        "Droits humains"
+      ],
+      "page": 8,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_1er%20cycle%20PROGRESSIONS_DPFC_2026_2027.pdf#page=8",
+      "source": "D02"
+    },
+    {
+      "id": "D02-P08-03",
+      "subject": "Anglais",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "Lire et comprendre",
+      "topics": [
+        "Hygiène et santé",
+        "Technologies de l’information"
+      ],
+      "page": 8,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_1er%20cycle%20PROGRESSIONS_DPFC_2026_2027.pdf#page=8",
+      "source": "D02"
+    },
+    {
+      "id": "D03-P07-01",
+      "subject": "Anglais",
+      "level": "BAC",
+      "scope": "Tle A",
+      "competency": "Comprendre et produire à l’oral et à l’écrit",
+      "topics": [
+        "Modes de vie",
+        "Libertés et droits civiques",
+        "Développement",
+        "Futur",
+        "Gestion des ressources",
+        "Afrique contemporaine"
+      ],
+      "page": 7,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=7",
+      "source": "D03"
+    },
+    {
+      "id": "D03-P08-01",
+      "subject": "Anglais",
+      "level": "BAC",
+      "scope": "Tle A",
+      "competency": "Débattre et présenter en anglais",
+      "topics": [
+        "Questions internationales",
+        "Différences culturelles",
+        "Justice",
+        "Démographie"
+      ],
+      "page": 8,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=8",
+      "source": "D03"
+    },
+    {
+      "id": "D03-P09-01",
+      "subject": "Anglais",
+      "level": "BAC",
+      "scope": "Tle C-D",
+      "competency": "Comprendre et produire à l’oral et à l’écrit",
+      "topics": [
+        "Modes de vie",
+        "Libertés et droits civiques",
+        "Développement",
+        "Futur",
+        "Gestion des ressources"
+      ],
+      "page": 9,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=9",
+      "source": "D03"
+    },
+    {
+      "id": "D03-P10-01",
+      "subject": "Anglais",
+      "level": "BAC",
+      "scope": "Tle C-D",
+      "competency": "Comprendre et produire à l’oral et à l’écrit",
+      "topics": [
+        "Afrique contemporaine"
+      ],
+      "page": 10,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=10",
+      "source": "D03"
+    },
+    {
+      "id": "D10-P04-01",
+      "subject": "Espagnol",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "Présenter, situer et échanger",
+      "topics": [
+        "Repères de base",
+        "Monde hispanique, ser et estar",
+        "Civilités et présent",
+        "Échange d’informations"
+      ],
+      "page": 4,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=4",
+      "source": "D10"
+    },
+    {
+      "id": "D10-P05-01",
+      "subject": "Espagnol",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "Exprimer une position et agir sur l’interlocuteur",
+      "topics": [
+        "Opinion et argumentation",
+        "Goûts et préférences",
+        "Sentiments",
+        "Ordres et conseils"
+      ],
+      "page": 5,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=5",
+      "source": "D10"
+    },
+    {
+      "id": "D10-P10-01",
+      "subject": "Espagnol",
+      "level": "BAC",
+      "scope": "Tle",
+      "competency": "Décrire, raconter et argumenter",
+      "topics": [
+        "Révision des temps, indicatif et subjonctif",
+        "Monde hispanique et Afrique",
+        "Échange d’informations et récit",
+        "Opinion"
+      ],
+      "page": 10,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=10",
+      "source": "D10"
+    },
+    {
+      "id": "D10-P11-01",
+      "subject": "Espagnol",
+      "level": "BAC",
+      "scope": "Tle",
+      "competency": "Exprimer un état d’esprit et prendre la parole",
+      "topics": [
+        "Souhait, peine et espoir",
+        "Ordre et conseil",
+        "Techniques d’expression orale ou écrite"
+      ],
+      "page": 11,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=11",
+      "source": "D10"
+    },
+    {
+      "id": "D01-P06-01",
+      "subject": "Allemand",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "Se présenter et rencontrer",
+      "topics": [
+        "Civilités, présent et accusatif en révision",
+        "Premier contact et datif",
+        "Salutations et temps du passé"
+      ],
+      "page": 6,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=6",
+      "source": "D01"
+    },
+    {
+      "id": "D01-P07-01",
+      "subject": "Allemand",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "Échanger au marché, en voyage et à l’école",
+      "topics": [
+        "Négation et parfait des modaux",
+        "Voyage à Man, subordination et déclinaison adjectivale",
+        "Matière préférée et composés"
+      ],
+      "page": 7,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=7",
+      "source": "D01"
+    },
+    {
+      "id": "D01-P08-01",
+      "subject": "Allemand",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "Décrire et inviter",
+      "topics": [
+        "Féminin et futur",
+        "Invitation, génitif et prépositions mixtes",
+        "Journée type, comparatif et parfait des irréguliers"
+      ],
+      "page": 8,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=8",
+      "source": "D01"
+    },
+    {
+      "id": "D01-P15-01",
+      "subject": "Allemand",
+      "level": "BAC",
+      "scope": "Tle",
+      "competency": "S’engager et discuter de l’environnement",
+      "topics": [
+        "Émissions de CO₂ et climat",
+        "Condition, formulation impersonnelle et relatives",
+        "Initiation à la médiation"
+      ],
+      "page": 15,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=15",
+      "source": "D01"
+    },
+    {
+      "id": "D01-P16-01",
+      "subject": "Allemand",
+      "level": "BAC",
+      "scope": "Tle",
+      "competency": "Analyser des conflits puis des représentations sociales",
+      "topics": [
+        "Médiation et conflits scolaires",
+        "Plus-que-parfait et discours indirect",
+        "Sentiments et idéaux de beauté",
+        "Relatives et adjectifs"
+      ],
+      "page": 16,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=16",
+      "source": "D01"
+    },
+    {
+      "id": "D01-P17-01",
+      "subject": "Allemand",
+      "level": "BAC",
+      "scope": "Tle",
+      "competency": "Argumenter et réviser",
+      "topics": [
+        "Consommation des jeunes",
+        "But et constructions avec ohne",
+        "Discussions sur environnement et conflits"
+      ],
+      "page": 17,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=17",
+      "source": "D01"
+    },
+    {
+      "id": "D15-P08-01",
+      "subject": "Histoire-Géographie",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "Expliquer les évolutions politiques africaines",
+      "topics": [
+        "Impérialisme et colonisation ivoirienne",
+        "Indépendance de la Côte d’Ivoire",
+        "Crises africaines",
+        "Rwanda et génocide des Tutsi"
+      ],
+      "page": 8,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=8",
+      "source": "D15"
+    },
+    {
+      "id": "D15-P08-02",
+      "subject": "Histoire-Géographie",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "Analyser les relations internationales",
+      "topics": [
+        "Seconde Guerre mondiale",
+        "ONU",
+        "Union africaine"
+      ],
+      "page": 8,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=8",
+      "source": "D15"
+    },
+    {
+      "id": "D15-P09-01",
+      "subject": "Histoire-Géographie",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "Comparer économies ivoirienne et africaine",
+      "topics": [
+        "Atouts, secteurs et difficultés du développement ivoirien",
+        "Économie africaine",
+        "Afrique et mondialisation"
+      ],
+      "page": 9,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=9",
+      "source": "D15"
+    },
+    {
+      "id": "D15-P14-01",
+      "subject": "Histoire-Géographie",
+      "level": "BAC",
+      "scope": "Tle",
+      "competency": "Analyser les relations internationales",
+      "topics": [
+        "ONU",
+        "Bipolarisation",
+        "Fin de la guerre froide et multipolarité"
+      ],
+      "page": 14,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14",
+      "source": "D15"
+    },
+    {
+      "id": "D15-P14-02",
+      "subject": "Histoire-Géographie",
+      "level": "BAC",
+      "scope": "Tle",
+      "competency": "Étudier la décolonisation africaine",
+      "topics": [
+        "Nationalismes",
+        "Indépendances ivoirienne et algérienne",
+        "Union africaine"
+      ],
+      "page": 14,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14",
+      "source": "D15"
+    },
+    {
+      "id": "D15-P14-03",
+      "subject": "Histoire-Géographie",
+      "level": "BAC",
+      "scope": "Tle",
+      "competency": "Étudier les transformations culturelles",
+      "topics": [
+        "Croyances et valeurs dans le monde occidental",
+        "Mutations de la civilisation négro-africaine"
+      ],
+      "page": 14,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14",
+      "source": "D15"
+    },
+    {
+      "id": "D15-P15-01",
+      "subject": "Histoire-Géographie",
+      "level": "BAC",
+      "scope": "Tle",
+      "competency": "Analyser les économies et leurs relations",
+      "topics": [
+        "Fondements, secteurs et difficultés de l’économie ivoirienne",
+        "Économie française",
+        "CEDEAO",
+        "Relations UE-ACP"
+      ],
+      "page": 15,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=15",
+      "source": "D15"
+    },
+    {
+      "id": "D05-P08-01",
+      "subject": "EDHC",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "C1 · Comprendre les droits et la protection",
+      "topics": [
+        "Devoirs parentaux",
+        "Organisations humanitaires",
+        "Protection contre les violences faites aux personnes vulnérables"
+      ],
+      "page": 8,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=8",
+      "source": "D05"
+    },
+    {
+      "id": "D05-P08-02",
+      "subject": "EDHC",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "C2 · Comprendre la citoyenneté démocratique",
+      "topics": [
+        "Partis politiques",
+        "Institutions juridictionnelles",
+        "Scrutin électoral",
+        "Civisme fiscal"
+      ],
+      "page": 8,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=8",
+      "source": "D05"
+    },
+    {
+      "id": "D05-P08-03",
+      "subject": "EDHC",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "C3 · Gérer les ressources collectives",
+      "topics": [
+        "Biens publics"
+      ],
+      "page": 8,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=8",
+      "source": "D05"
+    },
+    {
+      "id": "D05-P09-01",
+      "subject": "EDHC",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "Étudier l’entrepreneuriat et la cohésion",
+      "topics": [
+        "Projet d’entreprise",
+        "Alliances entre Mandé et Gour"
+      ],
+      "page": 9,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=9",
+      "source": "D05"
+    },
+    {
+      "id": "D05-P09-02",
+      "subject": "EDHC",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "C4 · Préserver la santé",
+      "topics": [
+        "Maladies endémiques, automédication et centres de santé",
+        "Dépistage du VIH"
+      ],
+      "page": 9,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=9",
+      "source": "D05"
+    },
+    {
+      "id": "D05-P09-03",
+      "subject": "EDHC",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "C5 · Protéger l’environnement",
+      "topics": [
+        "Parcs nationaux et réserves forestières",
+        "Gestion de l’eau"
+      ],
+      "page": 9,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=9",
+      "source": "D05"
+    },
+    {
+      "id": "D17-P05-01",
+      "subject": "Philosophie",
+      "level": "BAC",
+      "scope": "Tle A1-A2",
+      "competency": "CI · Rédiger une réflexion philosophique",
+      "topics": [
+        "Dissertation",
+        "Commentaire de texte"
+      ],
+      "page": 5,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=5",
+      "source": "D17"
+    },
+    {
+      "id": "D17-P05-02",
+      "subject": "Philosophie",
+      "level": "BAC",
+      "scope": "Tle A1-A2",
+      "competency": "CII · Comprendre l’être humain en société",
+      "topics": [
+        "Connaissance de l’homme",
+        "Vie en société",
+        "Dieu et religion"
+      ],
+      "page": 5,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=5",
+      "source": "D17"
+    },
+    {
+      "id": "D17-P05-03",
+      "subject": "Philosophie",
+      "level": "BAC",
+      "scope": "Tle A1-A2",
+      "competency": "CIII · Questionner l’épanouissement",
+      "topics": [
+        "Histoire et humanité",
+        "Valeur de la philosophie",
+        "Progrès et bonheur"
+      ],
+      "page": 5,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=5",
+      "source": "D17"
+    },
+    {
+      "id": "D17-P06-01",
+      "subject": "Philosophie",
+      "level": "BAC",
+      "scope": "Tle A1-A2",
+      "competency": "CIV · Étudier les conditions de la connaissance",
+      "topics": [
+        "Langage et vérité",
+        "Connaissance scientifique",
+        "Question au choix"
+      ],
+      "page": 6,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=6",
+      "source": "D17"
+    },
+    {
+      "id": "D17-P07-01",
+      "subject": "Philosophie",
+      "level": "BAC",
+      "scope": "Tle C-D-E",
+      "competency": "CI · Rédiger une réflexion philosophique",
+      "topics": [
+        "Dissertation",
+        "Commentaire de texte"
+      ],
+      "page": 7,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=7",
+      "source": "D17"
+    },
+    {
+      "id": "D17-P07-02",
+      "subject": "Philosophie",
+      "level": "BAC",
+      "scope": "Tle C-D-E",
+      "competency": "CII · Comprendre l’être humain en société",
+      "topics": [
+        "Connaissance de l’homme",
+        "Vie en société",
+        "Dieu et religion"
+      ],
+      "page": 7,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=7",
+      "source": "D17"
+    },
+    {
+      "id": "D17-P07-03",
+      "subject": "Philosophie",
+      "level": "BAC",
+      "scope": "Tle C-D-E",
+      "competency": "CIII · Questionner l’épanouissement",
+      "topics": [
+        "Valeur de la philosophie",
+        "Progrès et bonheur"
+      ],
+      "page": 7,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=7",
+      "source": "D17"
+    },
+    {
+      "id": "D17-P08-01",
+      "subject": "Philosophie",
+      "level": "BAC",
+      "scope": "Tle C-D-E",
+      "competency": "CIV · Étudier les conditions de la connaissance",
+      "topics": [
+        "Langage et vérité",
+        "Connaissance scientifique"
+      ],
+      "page": 8,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=8",
+      "source": "D17"
+    },
+    {
+      "id": "D04-P11-01",
+      "subject": "Arts plastiques",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "Communiquer par l’image",
+      "topics": [
+        "Symbolique des couleurs en révision",
+        "Bande dessinée",
+        "Rapport texte-image",
+        "Dépliant"
+      ],
+      "page": 11,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=11",
+      "source": "D04"
+    },
+    {
+      "id": "D04-P12-01",
+      "subject": "Arts plastiques",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "Intervenir sur son environnement",
+      "topics": [
+        "Beauté corporelle et scarification",
+        "Équipements socioculturels",
+        "Protection de l’eau",
+        "Artisanat et emploi"
+      ],
+      "page": 12,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=12",
+      "source": "D04"
+    },
+    {
+      "id": "D04-P13-01",
+      "subject": "Arts plastiques",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "Situer les formes dans l’histoire de l’art",
+      "topics": [
+        "Arts africains et cubisme",
+        "Début du XXe siècle et abstraction"
+      ],
+      "page": 13,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=13",
+      "source": "D04"
+    },
+    {
+      "id": "D04-P20-01",
+      "subject": "Arts plastiques",
+      "level": "BAC",
+      "scope": "Tle",
+      "competency": "Maîtriser le langage plastique",
+      "topics": [
+        "Lexique de la couleur",
+        "Perspective",
+        "Images séquentielles"
+      ],
+      "page": 20,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=20",
+      "source": "D04"
+    },
+    {
+      "id": "D04-P21-01",
+      "subject": "Arts plastiques",
+      "level": "BAC",
+      "scope": "Tle",
+      "competency": "Créer, aménager et interpréter",
+      "topics": [
+        "Produits manufacturés",
+        "Architecture paysagère",
+        "Valeurs de la statuaire",
+        "Arts africains et cubisme"
+      ],
+      "page": 21,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=21",
+      "source": "D04"
+    },
+    {
+      "id": "D04-P22-01",
+      "subject": "Arts plastiques",
+      "level": "BAC",
+      "scope": "Tle",
+      "competency": "Comparer les productions artistiques",
+      "topics": [
+        "Aires culturelles ivoiriennes",
+        "Afrique moderne"
+      ],
+      "page": 22,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=22",
+      "source": "D04"
+    },
+    {
+      "id": "D06-P05-01",
+      "subject": "Éducation musicale",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "Lire, écouter, chanter",
+      "topics": [
+        "Révisions de solfège et d’écoute",
+        "Abidjanaise à deux voix",
+        "La mineur harmonique",
+        "Masques Wè, Dan et Gouro",
+        "Mines antipersonnel",
+        "Demi-soupir et croche",
+        "Chanson populaire"
+      ],
+      "page": 5,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=5",
+      "source": "D06"
+    },
+    {
+      "id": "D06-P06-01",
+      "subject": "Éducation musicale",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "Lire, écouter, chanter et jouer",
+      "topics": [
+        "Flûte",
+        "Impôt",
+        "Ré mineur harmonique",
+        "Prévention des drogues et de l’alcool",
+        "Chanson populaire",
+        "Fêtes de générations",
+        "Quatre doubles croches",
+        "Musique rituelle",
+        "Témoin en temps de guerre"
+      ],
+      "page": 6,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=6",
+      "source": "D06"
+    },
+    {
+      "id": "D06-P09-01",
+      "subject": "Éducation musicale",
+      "level": "BAC",
+      "scope": "Tle",
+      "competency": "Lire, écouter, chanter et jouer",
+      "topics": [
+        "Abidjanaise à quatre voix",
+        "La mineur",
+        "Drummologie",
+        "Impôt",
+        "Croche et deux doubles croches",
+        "Lied et poème symphonique",
+        "Ré mineur",
+        "VIH",
+        "Mesure à 6/8",
+        "Schubert et Berlioz",
+        "Chanson"
+      ],
+      "page": 9,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=9",
+      "source": "D06"
+    },
+    {
+      "id": "D06-P10-01",
+      "subject": "Éducation musicale",
+      "level": "BAC",
+      "scope": "Tle",
+      "competency": "Lire et comparer les musiques",
+      "topics": [
+        "Jazz",
+        "Deux doubles croches et croche",
+        "Musique électronique",
+        "Musiques chinoise et japonaise"
+      ],
+      "page": 10,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=10",
+      "source": "D06"
+    },
+    {
+      "id": "D08-P07-01",
+      "subject": "EPS",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "Situer les activités dans le calendrier proposé",
+      "topics": [
+        "Préparation générale",
+        "Gymnastique au sol",
+        "Endurance",
+        "Vitesse",
+        "Poids",
+        "Gymnastique",
+        "Football"
+      ],
+      "page": 7,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=7",
+      "source": "D08"
+    },
+    {
+      "id": "D08-P07-02",
+      "subject": "EPS",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "C1 · Observer et analyser l’endurance",
+      "topics": [
+        "Course longue"
+      ],
+      "page": 7,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=7",
+      "source": "D08"
+    },
+    {
+      "id": "D08-P08-01",
+      "subject": "EPS",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "C1 et C2 · Observer une performance",
+      "topics": [
+        "Course de vitesse",
+        "Gymnastique au sol"
+      ],
+      "page": 8,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=8",
+      "source": "D08"
+    },
+    {
+      "id": "D08-P09-01",
+      "subject": "EPS",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "C3 et C4 · Étudier duels et sauts",
+      "topics": [
+        "Lutte africaine ou judo",
+        "Saut en hauteur"
+      ],
+      "page": 9,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=9",
+      "source": "D08"
+    },
+    {
+      "id": "D08-P10-01",
+      "subject": "EPS",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "C4 · Observer les phases du saut",
+      "topics": [
+        "Longueur",
+        "Triple saut"
+      ],
+      "page": 10,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=10",
+      "source": "D08"
+    },
+    {
+      "id": "D08-P11-01",
+      "subject": "EPS",
+      "level": "BEPC",
+      "scope": "3e",
+      "competency": "Analyser les lancers et les tactiques collectives",
+      "topics": [
+        "Lancer de poids",
+        "Football, passes et démarquage"
+      ],
+      "page": 11,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=11",
+      "source": "D08"
+    },
+    {
+      "id": "D09-P02-01",
+      "subject": "EPS",
+      "level": "BAC",
+      "scope": "Tle",
+      "competency": "Situer les activités dans le calendrier proposé",
+      "topics": [
+        "Gymnastique au sol",
+        "Poids",
+        "Hauteur",
+        "Gymnastique",
+        "Vitesse",
+        "Football"
+      ],
+      "page": 2,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=2",
+      "source": "D09"
+    },
+    {
+      "id": "D09-P03-01",
+      "subject": "EPS",
+      "level": "BAC",
+      "scope": "Tle",
+      "competency": "Observer une performance",
+      "topics": [
+        "Endurance"
+      ],
+      "page": 3,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=3",
+      "source": "D09"
+    },
+    {
+      "id": "D09-P04-01",
+      "subject": "EPS",
+      "level": "BAC",
+      "scope": "Tle",
+      "competency": "Analyser course et gymnastique",
+      "topics": [
+        "Vitesse",
+        "Gymnastique au sol"
+      ],
+      "page": 4,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=4",
+      "source": "D09"
+    },
+    {
+      "id": "D09-P05-01",
+      "subject": "EPS",
+      "level": "BAC",
+      "scope": "Tle",
+      "competency": "Observer les duels et les sauts",
+      "topics": [
+        "Lutte africaine ou judo",
+        "Hauteur"
+      ],
+      "page": 5,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=5",
+      "source": "D09"
+    },
+    {
+      "id": "D09-P06-01",
+      "subject": "EPS",
+      "level": "BAC",
+      "scope": "Tle",
+      "competency": "Observer les phases du saut",
+      "topics": [
+        "Longueur",
+        "Triple saut"
+      ],
+      "page": 6,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=6",
+      "source": "D09"
+    },
+    {
+      "id": "D09-P07-01",
+      "subject": "EPS",
+      "level": "BAC",
+      "scope": "Tle",
+      "competency": "Analyser les lancers et les tactiques collectives",
+      "topics": [
+        "Poids",
+        "Handball, passes et démarquage"
+      ],
+      "page": 7,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=7",
+      "source": "D09"
+    },
+    {
+      "id": "D09-P08-01",
+      "subject": "EPS",
+      "level": "BAC",
+      "scope": "Tle",
+      "competency": "Observer et organiser les rencontres",
+      "topics": [
+        "Tournoi de handball"
+      ],
+      "page": 8,
+      "url": "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=8",
+      "source": "D09"
+    }
+  ]
+}

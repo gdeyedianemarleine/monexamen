@@ -1,8 +1,10 @@
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mission_reader/community.dart';
 
 void main() {
+  SharedPreferences.setMockInitialValues({});
   Future<void> open(WidgetTester tester, int id) async {
     tester.view.physicalSize = const Size(640, 1500);
     tester.view.devicePixelRatio = 1;
@@ -75,5 +77,17 @@ void main() {
     await open(tester, 113);
     expect(find.text('Situation modifiée'), findsNothing);
     expect(find.text('Trois mangues coûtent 600 F CFA.'), findsOneWidget);
+  });
+
+  testWidgets('E149 · sauvegarde locale réelle et restauration isolée',
+      (tester) async {
+    await open(tester, 149);
+    final toggle = tester.widget<SwitchListTile>(find.byType(SwitchListTile));
+    if (toggle.value) await tap(tester, 'Simuler une corruption');
+    await tap(tester, 'Créer une sauvegarde locale');
+    final prefs = await SharedPreferences.getInstance();
+    expect(prefs.containsKey('mission.community.v1.backup'), isTrue);
+    await tap(tester, 'Tester la restauration');
+    expect(find.textContaining('Restauration isolée vérifiée.'), findsWidgets);
   });
 }

@@ -11,11 +11,19 @@ extension _Dashboard on _StudentState {
             ? '${s.diagnostic.reduce((a, b) => a + b)} / ${_pretest.length}'
             : 'Niveau inconnu';
         return [
-          panel('Bonjour ${s.value('alias', 'élève')}',
+          panel('Bonjour ${s.name}',
               'Diagnostic · $diagnostic\n${s.attempts.where((a) => a.correct).length * 10} XP · ${s.attempts.length} essais',
               icon: Icons.waving_hand_outlined,
-              child: action('Reprendre mes révisions',
-                  () => go(s.history.isEmpty ? 21 : s.history.keys.last))),
+              child: action(
+                  'Reprendre mes révisions',
+                  () => s.history.isEmpty
+                      ? go(21)
+                      : resume(s.history.values.last))),
+          if (s.results.isNotEmpty)
+            tile(
+                'Dernier quiz',
+                '${s.results.last.title} · ${s.results.last.points}/${s.results.last.max}',
+                () => go(16)),
           tile(
               'Ma prochaine séance',
               upcoming.isEmpty
@@ -41,30 +49,64 @@ extension _Dashboard on _StudentState {
                           .characters
                           .first
                           .toUpperCase()))),
-          field('alias', 'Pseudo fictif', live: true),
-          field('city', 'Ville fictive'),
-          field('school', 'École fictive'),
+          field('alias', 'Surnom sur cet appareil', live: true),
+          const Text(
+              'N’utilise pas ton nom complet. Le surnom n’affecte pas ton identifiant de connexion.'),
           if (s.exam == 'BAC') choices('series', _series, label: 'Série'),
-          action('Conserver pour cette session', () => go(11)),
+          action('Enregistrer mon profil', () => go(11)),
           link(7),
           link(13),
-          action('Fermer la session de test', () {
-            s.flags.remove('active');
-            go(3);
-          }, secondary: true),
+          if (account.id != null)
+            action('Se déconnecter', busy ? null : logout, secondary: true)
+          else
+            link(3),
         ];
       case 13:
         return [
           check('dark', 'Mode sombre', after: persist),
           check('contrast', 'Contraste renforcé', after: persist),
           choices('language', ['Français'], label: 'Langue'),
-          panel('Confidentialité',
-              'Seuls les réglages visuels, la visite et les copies demandées sont conservés par ces écrans après redémarrage.'),
+          if (account.id == null)
+            check('rememberGuest',
+                'Mémoriser mes progrès et notes en mode invité sur cet appareil'),
+          panel(
+              'Confidentialité',
+              s.saveProgress
+                  ? 'Progrès, notes et brouillons locaux sans chiffrement. Toute personne ayant accès au stockage de cet appareil pourrait les lire. Évite les données sensibles.'
+                  : 'Seuls les réglages visuels, la visite et les copies demandées restent sur cet appareil.'),
+          action('Effacer mes données élève locales', () async {
+            final yes = await showDialog<bool>(
+                context: context,
+                builder: (ctx) => AlertDialog(
+                        title: const Text('Effacer ce profil local ?'),
+                        content: const Text(
+                            'Les résultats, notes, agenda et copies de cet espace seront supprimés. Le compte serveur reste actif.'),
+                        actions: [
+                          TextButton(
+                              onPressed: () => Navigator.pop(ctx, false),
+                              child: const Text('Annuler')),
+                          TextButton(
+                              onPressed: () => Navigator.pop(ctx, true),
+                              child: const Text('Effacer')),
+                        ]));
+            if (yes != true || !mounted) return;
+            try {
+              await s.erase();
+              if (mounted) {
+                _activeSession = null;
+                resetRoutes(11);
+              }
+            } catch (_) {
+              if (mounted) notice('Erreur lors de l’effacement local.');
+            }
+          }, secondary: true),
           action('Copier mes résultats', () async {
             await Clipboard.setData(ClipboardData(
                 text: jsonEncode({
               'profil': s.profile,
-              'essais': [for (final a in s.attempts) a.summary]
+              'essais': [for (final a in s.attempts) a.summary],
+              'quiz': [for (final result in s.results) result.json],
+              'compositions': [for (final e in s.exams) e.grade]
             })));
             if (mounted) notice('Résultats copiés.');
           }),
@@ -140,16 +182,27 @@ extension _Dashboard on _StudentState {
             .where((a) => now.difference(a.date).inDays < count)
             .toList();
         return [
-          choices('period', ['7', '30', '90'],
-              label: 'Période en jours · Mathématiques'),
+          choices('period', ['7', '30', '90'], label: 'Période en jours'),
           if (data.isEmpty)
-            panel('Pas encore de résultats',
+            panel('Pas encore de résultats d’exercices',
                 'Fais une première tentative pour voir ta progression.')
           else
             panel('Réussite',
                 '${data.where((a) => a.correct).length} bonnes réponses sur ${data.length} essais',
                 child: LinearProgressIndicator(
                     value: data.where((a) => a.correct).length / data.length)),
+          for (final subject in data.map((e) => e.item.subject).toSet())
+            tile(subject,
+                '${data.where((e) => e.item.subject == subject && e.correct).length} / ${data.where((e) => e.item.subject == subject).length} réponses justes',
+                () {
+              s.values['skill'] = subject;
+              s.values.remove('offset');
+              go(31);
+            }),
+          for (final result in s.results.reversed
+              .where((r) => now.difference(r.date).inDays < count))
+            panel(result.title,
+                '${result.subject} · ${result.exam} · ${_date(result.date)} · ${result.points}/${result.max}'),
           link(38),
           link(40),
           link(31),
@@ -158,10 +211,10 @@ extension _Dashboard on _StudentState {
         return goalForm(15);
       case 18:
       case 39:
-        final favorites = s.favorites
+        final favorites = s.favorites.values
             .where((n) =>
-                (id != 39 || n == 34 || n == 35) &&
-                matches('favSearch', _titles[n]))
+                (id != 39 || n.id == 34 || n.id == 35) &&
+                matches('favSearch', n.label))
             .toList();
         return [
           field('favSearch', 'Chercher dans mes favoris', live: true),
@@ -169,20 +222,20 @@ extension _Dashboard on _StudentState {
           for (final n in favorites)
             Card(
                 child: ListTile(
-                    title: Text(_titles[n]),
-                    onTap: () => go(n),
+                    title: Text(n.label),
+                    onTap: () => resume(n),
                     trailing: IconButton(
                         tooltip: 'Retirer',
                         icon: const Icon(Icons.bookmark_remove_outlined),
                         onPressed: () {
-                          s.favorites.remove(n);
+                          s.favorites.remove(n.key);
                           refresh();
                           ScaffoldMessenger.of(context).showSnackBar(SnackBar(
                               content: const Text('Favori retiré'),
                               action: SnackBarAction(
                                   label: 'Annuler',
                                   onPressed: () {
-                                    s.favorites.add(n);
+                                    s.favorites[n.key] = n;
                                     refresh();
                                   })));
                         }))),
@@ -192,11 +245,11 @@ extension _Dashboard on _StudentState {
         return [
           if (s.history.isEmpty)
             const Text('Aucune activité dans cette session.'),
-          for (final n in s.history.keys.toList().reversed)
+          for (final n in s.history.values.toList().reversed)
             tile(
-                _titles[n],
-                '${_date(s.history[n]!)} · ${TimeOfDay.fromDateTime(s.history[n]!).format(context)}',
-                () => go(n)),
+                n.label,
+                '${_date(n.date)} · ${TimeOfDay.fromDateTime(n.date).format(context)}',
+                () => resume(n)),
           link(21),
         ];
       default:
@@ -207,7 +260,7 @@ extension _Dashboard on _StudentState {
                 s.value('offline'),
                 child: action('Effacer la copie', () async {
                   final prefs = await SharedPreferences.getInstance();
-                  if (await prefs.remove('student.archive')) {
+                  if (await prefs.remove(s.archiveKey)) {
                     s.values.remove('offline');
                     refresh();
                   }

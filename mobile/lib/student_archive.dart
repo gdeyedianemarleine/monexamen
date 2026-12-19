@@ -5,6 +5,17 @@ class _Exam {
   final List<String> answers;
   final List<int> expected;
   final int seconds;
+  _Doc get json => {
+        'label': label,
+        'answers': answers,
+        'expected': expected,
+        'seconds': seconds
+      };
+  factory _Exam.read(_Doc d) => _Exam(
+      d['label'],
+      List<String>.from(d['answers']),
+      List<int>.from(d['expected']),
+      d['seconds']);
   int get grade => [
         for (var i = 0; i < 2; i++)
           int.tryParse(answers[i]) == expected[i] ? 10 : 0
@@ -13,6 +24,8 @@ class _Exam {
 }
 
 extension _Archive on _StudentState {
+  String get archiveLabel =>
+      '${s.exam}:${s.value('archiveYear', '2025')}:${s.exam == 'BAC' ? s.value('archiveSeries', 'A1') : ''}';
   List<Widget> archive() {
     final year = s.value('archiveYear', '2025');
     final series =
@@ -80,7 +93,8 @@ extension _Archive on _StudentState {
       case 45:
         return [
           panel(label, question),
-          const Text('Durée conseillée · 10 minutes. $attribution'),
+          const Text(attribution),
+          const Text('Durée conseillée · 10 minutes.'),
           action('Composer librement', () => go(49)),
           link(46),
           link(47),
@@ -114,7 +128,7 @@ extension _Archive on _StudentState {
           action('Enregistrer sur cet appareil', () async {
             try {
               final prefs = await SharedPreferences.getInstance();
-              if (await prefs.setString('student.archive', pack)) {
+              if (await prefs.setString(s.archiveKey, pack)) {
                 s.values['offline'] = pack;
                 if (mounted) go(20);
                 return;
@@ -125,10 +139,12 @@ extension _Archive on _StudentState {
           link(45, 'Annuler'),
         ];
       case 49:
-        final elapsed =
-            DateTime.now().difference(s.composing ?? DateTime.now()).inSeconds;
+        final elapsed = DateTime.now()
+            .difference(s.clocks[archiveLabel] ?? DateTime.now())
+            .inSeconds;
         return [
           panel(label, question),
+          const Text(attribution),
           check('hideClock', 'Masquer le chronomètre'),
           if (!s.flags.contains('hideClock'))
             Text('Temps écoulé · ${elapsed ~/ 60} min ${elapsed % 60} s'),
@@ -136,14 +152,14 @@ extension _Archive on _StudentState {
             field('answer$label$i', 'Réponse $i en F CFA, chiffres seuls',
                 number: true),
           action('Rendre ma copie', () {
-            if (s.composing == null) return;
+            if (s.clocks[archiveLabel] == null) return;
             final answers = [
               for (final i in [1, 2]) s.value('answer$label$i').trim()
             ];
             if (answers.any((a) => int.tryParse(a) == null))
               return notice('Remplis les deux réponses en chiffres.');
             s.exams.add(_Exam(label, answers, [150, 150 * (n + 3)], elapsed));
-            s.composing = null;
+            s.clocks.remove(archiveLabel);
             for (final i in [1, 2]) {
               s.values.remove('answer$label$i');
             }

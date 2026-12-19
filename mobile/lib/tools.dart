@@ -6,9 +6,11 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'lab.dart';
+import 'account.dart' show account;
 import 'catalog.dart' as catalog;
 
 part 'tools_tutor.dart';
+part 'tools_search.dart';
 part 'tools_exam.dart';
 part 'tools_challenge.dart';
 part 'tools_workshop.dart';
@@ -88,16 +90,20 @@ const _icons = [
   Icons.wallet_outlined
 ];
 const _messages = [
-  'Guide local à réponses préparées. Aucun envoi, caméra ou micro activé.',
+  'Recherche locale dans les cours • extraits à relire • aucun envoi',
   'Entraînement local • heure UTC d’Abidjan • hors classement',
-  'Données fictives • aucune information publiée',
+  'Activités et résultats personnels • aucune publication',
   'Espace de pratique personnel',
   'Simulation • montants fictifs • aucun débit ni droit réel',
 ];
 
 /// One screen per route, with a shared local demonstration session.
-Widget toolsScreen(int id, void Function(int) go) =>
-    _Workspace(key: ValueKey(id), id: id, go: go);
+Widget toolsScreen(int id, void Function(int) go) => ListenableBuilder(
+    listenable: account,
+    builder: (_, child) {
+      if (_session.owner != account.id) _session = _Session(account.id);
+      return _Workspace(key: ValueKey((account.id, id)), id: id, go: go);
+    });
 
 class _Workspace extends StatefulWidget {
   const _Workspace({super.key, required this.id, required this.go});
@@ -108,17 +114,27 @@ class _Workspace extends StatefulWidget {
 }
 
 class _Session {
+  _Session(this.owner);
+  final String? owner;
+  String key(String item) => 'mission.tools.v2.${owner ?? "guest"}.$item';
+
   final Map<String, String> values = {};
   final Map<String, bool> flags = {};
   final tutor = _Tutor();
-  final exam = _Exam();
+  late final exam = _Exam(key("exam"));
   final challenges = _Challenges();
   final desk = _Desk();
   final pass = _Pass();
 }
 
-// This fixture has one anonymous local profile, no real account credentials.
-final _session = _Session();
+_Session _createSession() {
+  account.addListener(() {
+    if (_session.owner != account.id) _session = _Session(account.id);
+  });
+  return _Session(account.id);
+}
+
+_Session _session = _createSession();
 String _date(DateTime d) =>
     '${d.day.toString().padLeft(2, "0")}/${d.month.toString().padLeft(2, "0")}/${d.year}';
 String _format(num n) => n
@@ -159,8 +175,10 @@ class _Panel extends State<_Workspace> {
   @override
   void initState() {
     super.initState();
-    if (group == 1) this.initExam();
+    if (group == 0 || id == 90 || id == 61) this.initSearch();
+    if (group == 1 || (id >= 71 && id <= 74)) this.initExam();
     if (id == 88) this.restoreDesk();
+    if (group == 4) this.restorePass();
   }
 
   @override

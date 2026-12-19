@@ -1,3 +1,7 @@
+import 'dart:convert';
+import 'package:http/http.dart' as http;
+import 'package:http/testing.dart';
+import 'package:mission_reader/account.dart';
 import 'package:mission_reader/lab.dart' show ScienceLab;
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -7,7 +11,10 @@ import 'package:shared_preferences/shared_preferences.dart';
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   setUpAll(preloadStudentLessons);
-  setUp(() => SharedPreferences.setMockInitialValues({}));
+  setUp(() async {
+    SharedPreferences.setMockInitialValues({});
+    await restartStudentSession();
+  });
   Future<void> open(WidgetTester tester, int initial) async {
     int id = initial;
     tester.view.physicalSize = const Size(500, 1600);
@@ -90,5 +97,95 @@ void main() {
     await tap(tester, '0,3 A');
     await tap(tester, 'Valider');
     expect(find.textContaining('4 / 4 points'), findsOneWidget);
+  });
+
+  testWidgets(
+      'Résultats, notes et bloc lus après relance volontaire de l’espace invité',
+      (tester) async {
+    await open(tester, 13);
+    await tap(tester,
+        'Mémoriser mes progrès et notes en mode invité sur cet appareil');
+    await open(tester, 23);
+    await tap(tester, 'Suite');
+    await tap(tester, 'Annotations');
+    await tester.enterText(
+        find.byType(TextFormField).last, 'Vérifier les deux membres');
+    await tap(tester, 'Enregistrer la note');
+    await open(tester, 34);
+    await tap(tester, '12');
+    await tap(tester, '15');
+    await tap(tester, 'Vérifier');
+    await tester.pumpWidget(const SizedBox.shrink());
+    await restartStudentSession();
+    await open(tester, 28);
+    expect(find.text('Vérifier les deux membres'), findsOneWidget);
+    await tap(tester, 'Revoir le bloc');
+    expect(find.textContaining('Bloc 2 /'), findsOneWidget);
+    await open(tester, 40);
+    expect(find.textContaining('1/1'), findsOneWidget);
+  });
+  testWidgets('Inscription, changement de compte et cloisonnement du profil',
+      (tester) async {
+    final oldClient = account.client;
+    final actions = <String>[];
+    account.client = MockClient((req) async {
+      final data = jsonDecode(req.body) as Map;
+      expect(req.url.path, '/api/accounts');
+      final a = data['action'] as String;
+      actions.add(a);
+      if (a == 'logout') return http.Response('{}', 200);
+      if (data['secret'] != 'SecretDeTest-1')
+        return http.Response(jsonEncode('Accès refusé'), 401);
+      return http.Response(
+          jsonEncode({
+            'id': data['alias'] == 'eleveA' ? 'id1' : 'id2',
+            'alias': data['alias'],
+            'token': 'session-test',
+            'code': 'recovery-test'
+          }),
+          200);
+    });
+    try {
+      await open(tester, 4);
+      await tester.enterText(find.byType(TextField).first, 'eleveA');
+      await tester.enterText(find.byType(TextField).last, 'SecretDeTest-1');
+      await tester.tap(find.byType(CheckboxListTile));
+      await tester.pumpAndSettle();
+      await tap(tester, 'Créer mon compte');
+      expect(find.byType(SelectableText), findsOneWidget);
+      await tap(tester, 'J’ai conservé le code en lieu sûr');
+      await tap(tester, 'Poursuivre');
+      await open(tester, 12);
+      await tester.enterText(find.byType(TextFormField).first, 'Mon surnom');
+      await tap(tester, 'Enregistrer mon profil');
+      expect(find.textContaining('Bonjour Mon surnom'), findsOneWidget);
+      await open(tester, 12);
+      await tap(tester, 'Se déconnecter');
+      await tester.enterText(find.byType(TextField).first, 'eleveB');
+      await tester.enterText(find.byType(TextField).last, 'SecretDeTest-1');
+      await tap(tester, 'Se connecter');
+      expect(find.textContaining('Mon surnom'), findsNothing);
+      await open(tester, 12);
+      await tap(tester, 'Se déconnecter');
+      await tester.enterText(find.byType(TextField).first, 'eleveA');
+      await tester.enterText(find.byType(TextField).last, 'SecretDeTest-1');
+      await tap(tester, 'Se connecter');
+      expect(find.textContaining('Bonjour Mon surnom'), findsOneWidget);
+      final prefs = await SharedPreferences.getInstance();
+      final snapshot = prefs.getString('student.v2.user.id1')!;
+      for (final hidden in [
+        'SecretDeTest-1',
+        'session-test',
+        'recovery-test',
+        'eleveA'
+      ]) {
+        expect(snapshot, isNot(contains(hidden)));
+      }
+      expect(actions, ['register', 'logout', 'login', 'logout', 'login']);
+    } finally {
+      await tester.pumpWidget(const SizedBox.shrink());
+      await account.logout();
+      account.client = oldClient;
+    }
   });
 }

@@ -4,3 +4,9 @@ __pycache__/
 build/
 .flutter-plugins*
 .env
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
+key.properties
+local.properties

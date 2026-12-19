@@ -1,6 +1,6 @@
 part of 'student.dart';
 
-const _bank = [
+const _base = [
   (
     topic: 'Multiples',
     level: 'Découverte',
@@ -42,18 +42,102 @@ const _bank = [
   ),
 ];
 
+class _Question {
+  final String subject, topic, level, text, exam;
+  final int minutes;
+  final List<String> options, steps;
+  final Set<int> answers;
+  _Question(this.subject, this.topic, this.level, this.text, this.exam,
+      this.minutes, this.options, this.steps, this.answers);
+  String get key => jsonEncode([subject, exam, topic, text, options]);
+  _Doc get json => {
+        'subject': subject,
+        'topic': topic,
+        'level': level,
+        'text': text,
+        'exam': exam,
+        'minutes': minutes,
+        'options': options,
+        'steps': steps,
+        'answers': answers.toList()
+      };
+  factory _Question.read(_Doc d) => _Question(
+      d['subject'],
+      d['topic'],
+      d['level'],
+      d['text'],
+      d['exam'],
+      d['minutes'],
+      List<String>.from(d['options']),
+      List<String>.from(d['steps']),
+      Set<int>.from(d['answers']));
+}
+
+final List<_Question> _bank = [
+  for (final b in _base)
+    _Question('Mathématiques', b.topic, b.level, b.text, 'Tous', b.minutes,
+        b.options, b.steps, b.answers),
+];
+void _indexExercises() {
+  _bank.removeRange(_base.length, _bank.length);
+  for (final d in _courses) {
+    final blocks = (d['blocks'] as List).cast<_Doc>();
+    for (final b
+        in blocks.where((e) => ['choice', 'boolean'].contains(e['type']))) {
+      final data = b['data'];
+      final level = d['level'] == 'BAC'
+          ? 'Avancé'
+          : b['settings']['points'] == 1
+              ? 'Découverte'
+              : 'Intermédiaire';
+      String hint(String kind) =>
+          blocks.firstWhere((block) => block['type'] == kind,
+              orElse: () => {
+                    'data': {'text': d['skill']}
+                  })['data']['text'];
+      _bank.add(_Question(
+          d['subject'],
+          d['title'],
+          level,
+          data['text'],
+          d['level'],
+          level == 'Découverte' ? 3 : 5,
+          List<String>.from(data['options']),
+          [hint('prior'), hint('summary'), data['feedback']],
+          {data['answer'] as int}));
+    }
+  }
+}
+
+_Question? _findExercise(String key) =>
+    _bank.where((e) => e.key == key).firstOrNull;
+
 class _Attempt {
-  final int item, seconds;
+  final _Question item;
+  final int seconds;
   final bool correct, help;
-  final DateTime date = DateTime.now();
+  final DateTime date;
   final Set<int> picks;
-  _Attempt(this.item, this.correct, this.help, this.seconds, this.picks);
+  _Attempt(this.item, this.correct, this.help, this.seconds, this.picks,
+      {DateTime? when})
+      : date = when ?? DateTime.now();
   String get summary =>
-      '${_bank[item].topic} · ${correct ? 1 : 0}/1 · $seconds s · ${help ? 'Avec indice' : 'Autonome'}';
+      '${item.topic} · ${correct ? 1 : 0}/1 · $seconds s · ${help ? 'Avec indice' : 'Autonome'}';
+  _Doc get json => {
+        'item': item.json,
+        'seconds': seconds,
+        'correct': correct,
+        'help': help,
+        'date': date.toIso8601String(),
+        'picks': picks.toList()
+      };
+  factory _Attempt.read(_Doc d) => _Attempt(_Question.read(d['item']),
+      d['correct'], d['help'], d['seconds'], Set<int>.from(d['picks']),
+      when: DateTime.parse(d['date']));
 }
 
 extension _Exercise on _StudentState {
-  void launch(int index) {
+  void launch(String index) {
     s.exercise = index;
     s.picks.clear();
     s.hints = 0;
@@ -67,17 +151,19 @@ extension _Exercise on _StudentState {
   }
 
   List<Widget> exercises() {
-    final ex = _bank[s.exercise];
-    final list = _bank.asMap().entries.where((e) {
-      final b = e.value;
-      return matches('searchEx', b.topic) &&
+    final ex = _findExercise(s.exercise) ?? _bank.first;
+    final available = _bank.where((b) => b.exam == s.exam || b.exam == 'Tous');
+    final list = available.where((b) {
+      return matches('searchEx', '${b.subject} ${b.topic} ${b.text}') &&
           (s.value('level', 'Tous') == 'Tous' || b.level == s.value('level')) &&
           (s.value('skill', 'Toutes') == 'Toutes' ||
-              s.value('skill') == b.topic) &&
+              s.value('skill') == b.subject) &&
           b.minutes <= int.parse(s.value('duration', '10')) &&
           (!s.flags.contains('unseen') ||
-              !s.attempts.any((a) => a.item == e.key));
+              !s.attempts.any((a) => a.item.key == b.key));
     }).toList();
+    final offset = (int.tryParse(s.value('offset')) ?? 0)
+        .clamp(0, list.isEmpty ? 0 : ((list.length - 1) ~/ 8) * 8);
     switch (id) {
       case 31:
         return [
@@ -89,23 +175,54 @@ extension _Exercise on _StudentState {
           if (list.isEmpty)
             panel('Aucun choix disponible',
                 'Change le niveau ou élargis les critères.'),
-          for (final e in list)
+          if (list.isNotEmpty)
+            Text(
+                '${offset + 1}–${offset + 8 > list.length ? list.length : offset + 8} sur ${list.length} questions'),
+          for (final b in list.skip(offset).take(8))
             tile(
-                e.value.topic,
-                '${e.value.level} · ${e.value.minutes} min · Choix multiples',
-                () => launch(e.key)),
-          tile('Justifier un calcul', 'Rédaction libre · 10 min', () => go(35)),
+                b.topic,
+                '${b.subject} · ${b.level} · ${b.minutes} min\n${b.text}',
+                () => launch(b.key)),
+          Wrap(spacing: 8, children: [
+            if (offset > 0)
+              action('Précédent', () {
+                s.values['offset'] = '${offset - 8}';
+                scroll.jumpTo(0);
+                refresh();
+              }, secondary: true),
+            if (offset + 8 < list.length)
+              action('Suivant', () {
+                s.values['offset'] = '${offset + 8}';
+                scroll.jumpTo(0);
+                refresh();
+              })
+          ]),
+          if (matches('searchEx', 'Mathématiques Justifier un calcul') &&
+              ('Toutes' == s.value('skill', 'Toutes') ||
+                  s.value('skill') == 'Mathématiques') &&
+              s.value('duration', '10') == '10' &&
+              s.value('level', 'Tous') == 'Tous' &&
+              !s.flags.contains('unseen'))
+            tile('Justifier un calcul', 'Rédaction libre · 10 min',
+                () => go(35)),
         ];
       case 32:
         return [
-          choices('skill', ['Toutes', for (final b in _bank) b.topic],
-              label: 'Compétence'),
+          choices(
+              'skill', ['Toutes', ...available.map((b) => b.subject).toSet()],
+              label: 'Discipline'),
           choices('duration', ['10', '5', '3'],
               label: 'Durée maximale des QCM en minutes'),
           check('unseen', 'Uniquement les questions inédites'),
           action('Appliquer · ${list.length} QCM', () => go(31)),
           action('Tout réinitialiser', () {
-            for (final k in ['skill', 'duration', 'level', 'searchEx']) {
+            for (final k in [
+              'skill',
+              'duration',
+              'level',
+              'searchEx',
+              'offset'
+            ]) {
               s.values.remove(k);
             }
             s.flags.remove('unseen');
@@ -117,20 +234,24 @@ extension _Exercise on _StudentState {
           panel('Choisis ton niveau',
               'Commence par les multiples avant de travailler les équations.'),
           choices('level', ['Tous', for (final b in _bank) b.level]),
-          for (final b in _bank)
-            if (b.level == s.value('level')) panel(b.topic, b.text),
+          for (final b
+              in available.where((b) => b.level == s.value('level')).take(2))
+            panel(b.topic, b.text),
           link(31, 'Appliquer le niveau'),
         ];
       case 34:
         return [
           panel(ex.topic, ex.text),
-          const Text('Sélectionne toutes les réponses correctes.'),
+          Text(ex.answers.length == 1
+              ? 'Choisis une seule réponse.'
+              : 'Sélectionne toutes les réponses correctes.'),
           for (final option in ex.options.asMap().entries)
             CheckboxListTile(
                 title: Text(option.value),
                 value: s.picks.contains(option.key),
                 onChanged: (v) {
                   if (v == true) {
+                    if (ex.answers.length == 1) s.picks.clear();
                     s.picks.add(option.key);
                   } else {
                     s.picks.remove(option.key);
@@ -147,7 +268,7 @@ extension _Exercise on _StudentState {
                       final correct = s.picks.length == ex.answers.length &&
                           s.picks.containsAll(ex.answers);
                       s.attempts.add(_Attempt(
-                          s.exercise,
+                          ex,
                           correct,
                           s.hints > 0,
                           DateTime.now().difference(start).inSeconds,
@@ -172,8 +293,8 @@ extension _Exercise on _StudentState {
             refresh();
           }),
           if (s.flags.contains('pendingEssay'))
-            const Text(
-                'En attente de correction locale · aucune note attribuée.'),
+            fold('Comparer ma rédaction',
+                '2 h 30 min correspondent à 2,5 h. La vitesse moyenne vaut 120 km ÷ 2,5 h = 48 km/h. Vérifie la conversion, la formule et l’unité. Aucune copie envoyée ni note automatique.'),
           favorite(35),
           link(31),
         ];
@@ -198,16 +319,22 @@ extension _Exercise on _StudentState {
             const Text('Commence par une question pour obtenir sa correction.'),
             link(31)
           ];
-        final result = s.attempts[s.focus], item = _bank[result.item];
+        final result = s.attempts[s.focus], item = result.item;
+        final next = available.toList();
         return [
           panel(result.correct ? 'Bravo !' : 'À retravailler', result.summary),
           panel(item.text,
-              'Tes choix · ${result.picks.map((i) => item.options[i]).join(', ')}'),
+              'Réponse attendue · ${item.answers.map((i) => item.options[i]).join(', ')}\nTes choix · ${result.picks.map((i) => item.options[i]).join(', ')}'),
           for (final step in item.steps.asMap().entries)
             fold('Étape ${step.key + 1}', step.value, open: step.key == 0),
-          action('Réessayer', () => launch(result.item)),
-          action('Question suivante',
-              () => launch((result.item + 1) % _bank.length),
+          if (_findExercise(item.key) != null)
+            action('Réessayer', () => launch(item.key)),
+          action(
+              'Question suivante',
+              () => launch(next[
+                      (next.indexWhere((q) => q.key == item.key) + 1) %
+                          next.length]
+                  .key),
               secondary: true),
           link(38),
         ];
@@ -216,8 +343,8 @@ extension _Exercise on _StudentState {
         return [
           if (errors.isEmpty) const Text('Pas d’erreur enregistrée.'),
           for (final a in errors)
-            tile(_bank[a.item].topic, '${_date(a.date)} · Réessayer',
-                () => launch(a.item)),
+            tile(a.item.topic, '${_date(a.date)} · Consulter la correction',
+                () => solution(s.attempts.indexOf(a))),
           link(31),
         ];
       case 39:

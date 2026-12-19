@@ -7,6 +7,7 @@ Future<void> preloadStudentLessons() async {
   _courses =
       (jsonDecode(await rootBundle.loadString('assets/lessons.json')) as List)
           .cast<_Doc>();
+  _indexExercises();
 }
 
 const _subjects = [
@@ -36,9 +37,10 @@ extension _Course on _StudentState {
     refresh();
   }
 
+  String get mediaKey => 'media:$id:${s.value('lesson')}';
   void seek(double time) {
     position = time.clamp(0, 60).toDouble();
-    s.values['media$id'] = position.toString();
+    s.values[mediaKey] = position.toString();
     if (position >= 60) {
       playing = false;
       clock?.cancel();
@@ -147,13 +149,22 @@ extension _Course on _StudentState {
     final body =
         blocks.where((b) => !b['settings'].containsKey('points')).toList();
     final q = blocks.where((b) => b['settings'].containsKey('points')).toList();
-    final pageKey = 'page:$title';
-    final page = int.parse(s.value(pageKey, '0')).clamp(0, body.length - 1);
-    final content = body[page]['data']['text'] as String;
-    if (s.value('quizTitle') != title) {
-      s.values['quizTitle'] = title;
-      s.quiz.clear();
+    final code = jsonEncode([s.exam, s.subject, title, doc['schema']]);
+    final pageKey = 'page:$code';
+    final page = body
+        .indexWhere((b) => b['id'] == s.value(pageKey))
+        .clamp(0, body.length - 1);
+    void selectPage(int i) {
+      s.values[pageKey] = body[i]['id'];
+      scroll.jumpTo(0);
+      refresh();
     }
+
+    final content = body[page]['data']['text'] as String;
+    final quiz = s.quizzes.putIfAbsent(code, () => []);
+    if (quiz.length > q.length) quiz.clear();
+    final total =
+        q.fold<int>(0, (sum, b) => sum + (b['settings']['points'] as int));
     switch (id) {
       case 22:
         return [
@@ -189,23 +200,17 @@ extension _Course on _StudentState {
                       : null,
                   selected: entry.key == page,
                   onTap: () {
-                    s.values[pageKey] = '${entry.key}';
-                    scroll.jumpTo(0);
-                    refresh();
+                    selectPage(entry.key);
                   })
           ]),
           Wrap(spacing: 8, runSpacing: 8, children: [
             if (page > 0)
               action('Retour', () {
-                s.values[pageKey] = '${page - 1}';
-                scroll.jumpTo(0);
-                refresh();
+                selectPage(page - 1);
               }, secondary: true),
             if (page + 1 < body.length)
               action('Suite', () {
-                s.values[pageKey] = '${page + 1}';
-                scroll.jumpTo(0);
-                refresh();
+                selectPage(page + 1);
               })
             else
               link(29),
@@ -247,16 +252,14 @@ extension _Course on _StudentState {
             for (final entry in body.asMap().entries)
               if (matches('find', entry.value['data']['text']))
                 action('Page ${entry.key + 1}', () {
-                  s.values[pageKey] = '${entry.key}';
-                  refresh();
+                  selectPage(entry.key);
                 }, secondary: true),
           field('goto', 'Page à ouvrir', number: true, local: true),
           action('Afficher la page', () {
             final dest = int.tryParse(draft['goto'] ?? '') ?? 0;
             if (dest < 1 || dest > body.length)
               return notice('Saisis une page de 1 à ${body.length}.');
-            s.values[pageKey] = '${dest - 1}';
-            refresh();
+            selectPage(dest - 1);
           }),
           Slider(
               value: zoom,
@@ -293,22 +296,51 @@ extension _Course on _StudentState {
       case 28:
         return [
           panel(title, 'Bloc ${page + 1} · version 1'),
-          field('noteTitle', 'Titre', local: true),
-          field('note', 'Texte ou formule', local: true, lines: 4),
-          action('Conserver dans cette session', () {
+          KeyedSubtree(
+              key: ValueKey(s.notes.length),
+              child: Column(children: [
+                field('noteTitle', 'Titre', local: true),
+                const SizedBox(height: 10),
+                field('note', 'Texte ou formule', local: true, lines: 4)
+              ])),
+          action('Enregistrer la note', () {
             if ((draft['note'] ?? '').trim().isEmpty)
               return notice('Écris une note.');
-            s.notes.add(
-                '$title · ${page + 1} · ${draft['noteTitle'] ?? ''}\n${draft['note']}');
+            s.notes.add(_Note(code, body[page]['id'], draft['noteTitle'] ?? '',
+                draft['note']!, DateTime.now()));
+            draft.remove('noteTitle');
+            draft.remove('note');
             refresh();
           }),
-          for (final note in s.notes.reversed) Text(note),
-          link(88, 'Options de synchronisation'),
+          for (final note in s.notes.reversed.where((n) => n.lesson == code))
+            panel(
+                '${note.title.isEmpty ? 'Note' : note.title} · ${_date(note.date)}',
+                note.text,
+                child: Wrap(spacing: 8, children: [
+                  action('Revoir le bloc', () {
+                    final index = body.indexWhere((b) => b['id'] == note.block);
+                    if (index < 0) return notice('Bloc retiré.');
+                    s.values[pageKey] = note.block;
+                    go(23);
+                  }, secondary: true),
+                  action('Supprimer', () {
+                    s.notes.remove(note);
+                    refresh();
+                    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+                        content: const Text('Note supprimée'),
+                        action: SnackBarAction(
+                            label: 'Annuler',
+                            onPressed: () {
+                              s.notes.add(note);
+                              refresh();
+                            })));
+                  }, secondary: true)
+                ])),
           link(23),
         ];
       case 29:
-        if (s.quiz.length >= q.length) return [link(30)];
-        final i = s.quiz.length;
+        if (quiz.length >= q.length) return [link(30)];
+        final i = quiz.length;
         final d = q[i]['data'];
         final List? options = d['options'];
         return [
@@ -327,7 +359,7 @@ extension _Course on _StudentState {
             field('response$i', 'Ta réponse', local: true),
           fold('Indice', doc['skill']),
           action('Valider', () {
-            if (s.quiz.length != i) return;
+            if (quiz.length != i) return;
             final response = options != null
                 ? selected
                 : draft['response$i']?.trim().toLowerCase();
@@ -336,9 +368,11 @@ extension _Course on _StudentState {
             final ok = options != null
                 ? response == d['answer']
                 : response == d['answer'].trim().toLowerCase();
-            s.quiz.add(ok ? q[i]['settings']['points'] as int : 0);
+            quiz.add(ok ? q[i]['settings']['points'] as int : 0);
             selected = null;
-            if (s.quiz.length == q.length) {
+            if (quiz.length == q.length) {
+              s.results.add(_QuizScore(title, s.subject, s.exam,
+                  quiz.fold<int>(0, (a, b) => a + b), total, DateTime.now()));
               go(30);
             } else {
               refresh();
@@ -346,20 +380,18 @@ extension _Course on _StudentState {
           }),
         ];
       default:
-        final total =
-            q.fold<int>(0, (sum, b) => sum + (b['settings']['points'] as int));
         return [
           panel(
               title,
-              s.quiz.length == q.length
-                  ? '${s.quiz.fold<int>(0, (a, b) => a + b)} / $total points'
+              quiz.length == q.length
+                  ? '${quiz.fold<int>(0, (a, b) => a + b)} / $total points'
                   : 'Quiz en attente'),
-          for (final entry in s.quiz.asMap().entries)
+          for (final entry in quiz.asMap().entries)
             fold('${entry.key + 1}. ${entry.value} point(s)',
                 q[entry.key]['data']['feedback'],
                 open: entry.value == 0),
           action('Refaire le quiz', () {
-            s.quiz.clear();
+            quiz.clear();
             go(29);
           }),
           link(31),

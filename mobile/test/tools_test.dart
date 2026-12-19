@@ -4,7 +4,9 @@ import 'package:mission_reader/tools.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
-  Future<void> open(WidgetTester t, int id) async {
+  TestWidgetsFlutterBinding.ensureInitialized();
+  setUpAll(preloadToolLessons);
+  Future<void> openTool(WidgetTester t, int id) async {
     SharedPreferences.setMockInitialValues({});
     t.view.physicalSize = const Size(760, 1600);
     t.view.devicePixelRatio = 1;
@@ -25,7 +27,7 @@ void main() {
   }
 
   testWidgets('Dialogue local interrompu, sans perte du texte', (t) async {
-    await open(t, 52);
+    await openTool(t, 52);
     await t.enterText(find.byType(TextField).first, 'Peux-tu me guider ?');
     await t.tap(find.textContaining('Demander une piste'));
     await t.pump(const Duration(milliseconds: 350));
@@ -33,7 +35,7 @@ void main() {
     expect(find.textContaining('incomplète'), findsOneWidget);
   });
   testWidgets('Examen local, conservation, remise et score', (t) async {
-    await open(t, 63);
+    await openTool(t, 63);
     await press(t, 'J’accepte les conditions de l’entraînement local.');
     await press(t, 'Confirmer mon inscription');
     await press(t, 'Consignes');
@@ -48,9 +50,19 @@ void main() {
     await press(t, 'Je confirme la remise définitive.');
     await press(t, 'Remettre ma copie');
     expect(find.text('4 / 20'), findsOneWidget);
+    await press(t, 'Voir mes résultats');
+    expect(find.text('Mes essais classés • 1'), findsOneWidget);
+    expect(find.text('4 / 20'), findsOneWidget);
+    await press(t, 'Composer une épreuve');
+    await press(t, 'Anglais');
+    final english = find.textContaining('Choisir Anglais');
+    await t.ensureVisible(english);
+    await t.tap(english);
+    await t.pumpAndSettle();
+    expect(find.text('Anglais • BEPC'), findsOneWidget);
   });
   testWidgets('Défi chronométré et seuil de récompense', (t) async {
-    await open(t, 75);
+    await openTool(t, 75);
     await press(t, 'Participer');
     for (final a in ['12', '5', '49']) {
       await t.enterText(find.byType(TextField).first, a);
@@ -62,7 +74,7 @@ void main() {
     expect(find.textContaining('Titre réclamé'), findsOneWidget);
   });
   testWidgets('Calculatrice, division impossible puis valide', (t) async {
-    await open(t, 84);
+    await openTool(t, 84);
     await press(t, '÷');
     await t.enterText(find.byType(TextField).first, '6');
     await t.enterText(find.byType(TextField).last, '0');
@@ -73,15 +85,29 @@ void main() {
     expect(find.text('0,3'), findsOneWidget);
   });
   testWidgets('Promotion et reçu fictif sans numéro réel', (t) async {
-    await open(t, 97);
+    await openTool(t, 97);
     await t.enterText(find.byType(TextField).first, 'MISSION10');
     await press(t, 'Appliquer');
     expect(find.text('450 FCFA'), findsOneWidget);
     await press(t, 'Paiement');
+    expect(find.byType(TextField), findsNothing);
     await press(t, 'Simuler une commande');
     expect(find.text('En attente'), findsOneWidget);
     await press(t, 'Confirmé');
     await press(t, 'Reçu');
     expect(find.textContaining('Aucune valeur comptable'), findsOneWidget);
+  });
+  testWidgets('Références réelles et niveaux du catalogue', (t) async {
+    await openTool(t, 52);
+    await t.enterText(find.byType(TextField).first, 'équations balance');
+    await t.tap(find.text('Demander une piste'));
+    await t.pump(const Duration(seconds: 20));
+    await t.pumpAndSettle();
+    expect(find.textContaining('Guide • Équations et balance'), findsOneWidget);
+    await t.ensureVisible(find.text('Sources IA').first);
+    await t.tap(find.text('Sources IA').first);
+    await t.pumpAndSettle();
+    expect(find.textContaining('Équations et balance • BEPC'), findsOneWidget);
+    expect(find.textContaining('BAC •'), findsNothing);
   });
 }

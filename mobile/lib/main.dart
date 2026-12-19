@@ -1,6 +1,9 @@
+import 'curriculum.dart';
+import 'account.dart';
 import 'dart:convert';
 import 'package:flutter/services.dart';
-import 'package:flutter/foundation.dart';
+import 'api_config.dart';
+export 'api_config.dart' show endpoint;
 import 'directory.dart';
 import 'lab.dart';
 import 'package:flutter/material.dart';
@@ -8,13 +11,6 @@ import 'package:http/http.dart' as http;
 import 'package:shared_preferences/shared_preferences.dart';
 
 typedef Json = Map<String, dynamic>;
-const configuredApi = String.fromEnvironment('MISSION_API');
-final endpoint = configuredApi.isNotEmpty
-    ? configuredApi
-    : (kIsWeb
-        ? Uri.base.resolve('/api/lessons').toString()
-        : 'http://127.0.0.1:8765/api/lessons');
-
 void main() => runApp(MaterialApp(
       title: 'MISSION BEPC & BAC',
       theme: ThemeData(
@@ -75,10 +71,16 @@ class Library extends StatefulWidget {
 
 class _LibraryState extends State<Library> {
   List<Json> rows = [], samples = [];
-  String subject = '', level = '';
+  List<Json> progression = [];
+  String subject = '', level = '', query = '', status = '';
   bool matches(Json row) =>
       (subject.isEmpty || row['content']['subject'] == subject) &&
-      (level.isEmpty || row['content']['level'] == level);
+      (level.isEmpty || row['content']['level'] == level) &&
+      (status.isEmpty || row['ref']?['status'] == status) &&
+      [row['content']['title'], row['content']['skill'], row['ref']?['topic']]
+          .join(' ')
+          .toLowerCase()
+          .contains(query.trim().toLowerCase());
   bool busy = true;
   String message = '';
   SharedPreferences? store;
@@ -98,6 +100,9 @@ class _LibraryState extends State<Library> {
       store = await SharedPreferences.getInstance();
       if (samples.isEmpty) {
         final data = await rootBundle.loadString('assets/lessons.json');
+        final ref =
+            jsonDecode(await rootBundle.loadString('assets/curriculum.json'));
+        progression = (ref['progression'] as List).cast<Json>();
         final docs = (jsonDecode(data) as List).cast<Json>();
         if (!mounted) return;
         setState(() {
@@ -107,6 +112,7 @@ class _LibraryState extends State<Library> {
                 'id': "model-${doc['subject']}-${doc['title']}",
                 'version': 1,
                 'content': doc,
+                'ref': ref['lessons'][doc['title']],
               }
           ];
         });
@@ -149,6 +155,11 @@ class _LibraryState extends State<Library> {
         body: ListView(padding: const EdgeInsets.all(20), children: [
           if (busy) const LinearProgressIndicator(),
           if (message.isNotEmpty) Text(message),
+          TextField(
+              decoration: const InputDecoration(
+                  labelText: 'Titre, notion ou compétence',
+                  prefixIcon: Icon(Icons.search)),
+              onChanged: (v) => setState(() => query = v)),
           DropdownButton<String>(
               isExpanded: true,
               value: subject,
@@ -173,6 +184,29 @@ class _LibraryState extends State<Library> {
                   selected: exam == level,
                   onSelected: (_) => setState(() => level = exam))
           ]),
+          DropdownButton<String>(
+              value: status,
+              isExpanded: true,
+              items: [
+                const DropdownMenuItem(
+                    value: '', child: Text('Tous les cours')),
+                for (final e in statuses.entries)
+                  DropdownMenuItem(value: e.key, child: Text(e.value))
+              ],
+              onChanged: (v) => setState(() => status = v ?? '')),
+          OutlinedButton.icon(
+              onPressed: progression.isEmpty
+                  ? null
+                  : () => Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                          builder: (_) => Progression(progression
+                              .where((m) =>
+                                  (level.isEmpty || m['level'] == level) &&
+                                  (subject.isEmpty || m['subject'] == subject))
+                              .toList()))),
+              icon: const Icon(Icons.menu_book),
+              label: const Text('Progressions DPFC')),
           if (!busy && ![...rows, ...samples].any(matches))
             const Text('Aucune leçon pour cette sélection.'),
           for (final collection in [rows, samples]) ...[
@@ -189,7 +223,7 @@ class _LibraryState extends State<Library> {
                   child: ListTile(
                 title: Text(row['content']['title']),
                 subtitle: Text(
-                    "${row['content']['subject']} · ${row['content']['level']}"),
+                    "${row['content']['subject']} · ${row['content']['level']}\n${statuses[row['ref']?['status']] ?? 'Publié'}"),
                 trailing: const Icon(Icons.chevron_right),
                 onTap: () => Navigator.push(
                     context,
@@ -212,7 +246,9 @@ class Lesson extends StatefulWidget {
 class _LessonState extends State<Lesson> {
   Json get doc => widget.row['content'];
   List<Json> get blocks => (doc['blocks'] as List).cast<Json>();
-  String get key => "$endpoint/${widget.row['id']}/${widget.row['version']}";
+  final String? _profile = account.id;
+  String get key =>
+      "${_profile == null ? '' : '$_profile/'}$endpoint/${widget.row['id']}/${widget.row['version']}";
   int index = 0;
   double quantity = 3;
   bool flipped = false;
@@ -340,6 +376,14 @@ class _LessonState extends State<Lesson> {
                 activity(b),
               ]),
         ),
+        if (widget.row['ref'] case final Json ref)
+          ExpansionTile(
+              title: Text(statuses[ref['status']]!),
+              subtitle: Text(ref['scope']),
+              children: [
+                Text(ref['topic']),
+                for (final url in ref['urls']) SourceLink(url),
+              ]),
         const SizedBox(height: 24),
         Wrap(alignment: WrapAlignment.spaceBetween, children: [
           TextButton(

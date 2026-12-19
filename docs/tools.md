@@ -1,0 +1,88 @@
+# Parcours E051 à E100
+
+Le lecteur utilise le catalogue embarqué au moment de la compilation. Une publication ultérieure du studio ne rafraîchit pas encore cet index. L’assistant extrait les passages des cours disponibles. Ses réponses ne sont pas générées. La recherche s’effectue sur l’appareil et tolère les accents et certains pluriels. Elle classe les documents selon les termes communs au titre, à la compétence et aux passages, puis privilégie les blocs correspondant au mode demandé.
+
+La copie d’examen, le cahier et les transactions de test sont enregistrés dans les préférences de l’appareil sous une clé propre au compte. Le mode invité partage un espace invité sur cet appareil. Les autres données de travail, notamment le dialogue et les défis, restent en mémoire jusqu’au changement de profil ou à la fermeture. Les préférences locales ne sont pas un coffre-fort chiffré. N’y déposer aucune information sensible.
+
+## Guide de révision
+
+| Écran | Fonction disponible et limite |
+|---|---|
+| E051 | Parcourir les titres du niveau et de la matière sélectionnés, sans quota. |
+| E052 | Poser une question par mots-clés, choisir la démarche, interrompre la lecture progressive et signaler localement. |
+| E053 | Sélectionner parmi les 13 disciplines, BEPC ou BAC et trois intentions de recherche. |
+| E054 | Recopier un énoncé depuis une photo. Caméra non connectée. |
+| E055 | Corriger et confirmer le texte puis inspecter les termes. OCR indisponible. |
+| E056 | Coller du texte brut et retenir les paragraphes utiles, jusqu’à vingt. Pas de lecteur PDF dans cet écran. |
+| E057 | Corriger une dictée transcrite au préalable. Pas de micro ni de service vocal. |
+| E058 | Rechercher, renommer, supprimer ou reprendre un fil pendant la session. |
+| E059 | Consulter jusqu’à trois passages de la dernière question avec titre, niveau, bloc, source et contexte. Une recherche infructueuse ne crée aucune citation. |
+| E060 | Régler le mode de réponse et l’historique des nouveaux fils. Français uniquement. |
+
+## Entraînement local
+
+L’heure et les réponses dépendent de l’appareil. Le corrigé est inclus dans les données locales. Ces sessions ne conviennent pas à la certification ou à la compétition officielle.
+
+| Écran | Fonction disponible et limite |
+|---|---|
+| E061 | Constituer une épreuve à partir des questions des cours d’une discipline et d’un niveau ou choisir cinq calculs numériques. |
+| E062 | Planifier un créneau local en heure d’Abidjan, détecter un chevauchement et annuler. Pas de notification système. |
+| E063 | Accepter les conditions et retrouver la convocation locale. |
+| E064 | Vérifier le stockage, accepter le règlement et lancer les quinze minutes. |
+| E065 | Saisir les réponses, poser des drapeaux et reprendre la copie avec son échéance. |
+| E066 | Inspecter les questions et revenir à un numéro. |
+| E067 | Vérifier les blancs, confirmer la remise et figer la copie. |
+| E068 | Lire le résultat sur vingt et le reçu local. Chaque question a le même poids dans cette épreuve. |
+| E069 | Comparer chaque réponse au corrigé et consulter le critère. |
+| E070 | Rédiger une demande de réexamen attachée à la copie, conservée localement sans transmission. |
+
+## Résultats personnels et défis
+
+Les quatre vues de classement montrent les tentatives du profil courant avec sélection du sujet et rang ex æquo. Les services de gestion et de vérification de cohortes ne sont pas connectés. Aucun score fictif ou privé d’un autre compte n’est affiché.
+
+| Écran | Fonction disponible et limite |
+|---|---|
+| E071 | Classer les essais personnels, retrouver la dernière copie et paginer. Aucun classement national publié. |
+| E072 | Revoir les réponses personnelles. Données régionales indisponibles. |
+| E073 | Inspecter les copies personnelles. Aucun accès à une classe privée. |
+| E074 | Filtrer par sujet disponible. Comparaison entre séries indisponible. |
+| E075 | Réussir trois calculs en deux minutes. La validation vérifie le délai. |
+| E076 | Déplier les critères des badges et vérifier la progression. |
+| E077 | Examiner les trophées et copier un texte sans données personnelles. |
+| E078 | Voir les XP et le prochain palier. |
+| E079 | Filtrer les tentatives, distinguer abandons, échecs, expirations et réussites. |
+| E080 | Réclamer une fois le titre honorifique dans la session. |
+
+## Ateliers
+
+| Écran | Fonction disponible et limite |
+|---|---|
+| E081 | Retourner les cartes et choisir un intervalle de révision en mémoire. |
+| E082 | Déplier les notions du circuit et zoomer sur la relation entre grandeurs. |
+| E083 | Chercher des formules par terme ou unité et ouvrir la calculatrice. |
+| E084 | Calculer, convertir les angles pour les fonctions trigonométriques et réutiliser les résultats. |
+| E085 | Tracer quatre fonctions prédéfinies et inspecter un point. La réciproque 1/x est discontinue en zéro. |
+| E086 | Choisir entre circuit, lancer et dérivée. Le laboratoire général ouvre aussi les autres modèles disponibles. |
+| E087 | Noter une hypothèse puis manipuler le modèle. |
+| E088 | Saisir, dessiner, annuler et enregistrer une fiche personnelle sur l’appareil. |
+| E089 | Comparer deux pistes d’études sans promesse d’admission. |
+| E090 | Rechercher un écran par numéro ou libellé et un cours par titre, discipline ou compétence. |
+
+## Commerce en bac à sable
+
+Les opérations ne contactent aucun prestataire. Aucune donnée de paiement, aucun numéro ni aucun secret ne sont demandés pour une commande. Les montants et les statuts manuels permettent de tester le parcours et n’accordent aucun droit réel.
+
+| Écran | Fonction disponible et limite |
+|---|---|
+| E091 | Consulter les ressources gratuites et la recherche locale. |
+| E092 | Comparer trois tarifs hypothétiques et choisir la durée. |
+| E093 | Créer une commande fictive sur compte de test fixe. Une commande identique en attente est réutilisée. |
+| E094 | Choisir un événement de test sans possibilité de paiement réel. |
+| E095 | Copier un justificatif sans valeur comptable après confirmation fictive. |
+| E096 | Filtrer les opérations locales par statut et période. |
+| E097 | Appliquer ou retirer la réduction de test MISSION10. |
+| E098 | Essayer les règles d’invitation avec des codes de test fixes, sans crédit. |
+| E099 | Estimer une échéance puis continuer ou renoncer. |
+| E100 | Enregistrer un ticket fictif sur l’appareil. Aucune transmission au support. |
+
+Les parcours ciblés se vérifient depuis mobile avec la commande `flutter test test/tools_test.dart`.

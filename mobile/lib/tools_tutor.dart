@@ -1,25 +1,24 @@
 part of 'tools.dart';
 
 class _Thread {
-  _Thread(this.subject, this.name);
-  final String subject;
+  _Thread(this.subject, this.name, this.level);
+  final String subject, level;
+  List<LessonMatch> references = [];
   String name;
   final DateTime created = DateTime.now().toUtc();
   final messages = <String>[];
 }
 
 class _Tutor {
-  int quota = 5;
+  final reports = <String>[];
   final archive = <_Thread>[];
   _Thread? active;
-  bool recording = false;
-  int seconds = 0;
 }
 
 const _subjects = [
   'Mathématiques',
   'Physique-Chimie',
-  'SVT',
+  'Sciences de la Vie et de la Terre',
   'Français',
   'Anglais',
   'Espagnol',
@@ -30,21 +29,6 @@ const _subjects = [
   'Arts plastiques',
   'Éducation musicale',
   'EPS'
-];
-const _tips = [
-  'Repère les grandeurs et leurs unités. Dans un tableau de proportionnalité, cherche le prix d’une unité.',
-  'Détermine le système et les unités SI. Pour un conducteur ohmique, U = R × I.',
-  'Distingue une observation mesurable et son interprétation. Quel facteur varie entre les deux groupes ?',
-  'Lis les verbes de consigne. Relève ensuite une citation précise qui justifie ton interprétation.',
-  'Cherche un repère temporel. « Yesterday » indique souvent le prétérit.',
-  'Identifie le sujet. Pour hablar au présent, yo hablo devient nosotros hablamos.',
-  'Dans une phrase déclarative principale, le verbe conjugué occupe la deuxième position.',
-  'Vérifie la date, le territoire et le point de vue de l’auteur avant de commenter le document.',
-  'Identifie le droit concerné et propose une action qui respecte aussi les droits des autres.',
-  'Définis les termes et formule une objection à ta première réponse.',
-  'Compare le contraste, le point focal et la place des formes dans la composition.',
-  'Marque une pulsation régulière, puis compte le nombre de temps par mesure.',
-  'Prévois un échauffement adapté avec ton enseignant avant tout effort.',
 ];
 
 extension _TutorPages on _Panel {
@@ -71,23 +55,20 @@ extension _TutorPages on _Panel {
       report('Pose une question pour commencer.');
       return;
     }
-    if (tutor.quota <= 0 || timer?.isActive == true) return;
-    final thread = tutor.active ??= _Thread(subject, question);
+    if (timer?.isActive == true) return;
+    final level = getValue('level', 'BEPC');
+    final thread = tutor.active ??= _Thread(subject, question, level);
     if (flag('archive', true) && !tutor.archive.contains(thread))
       tutor.archive.insert(0, thread);
-    tutor.quota--;
+
     thread.messages.add('Toi • $question');
     put('prompt', '');
-    final tip = _tips[_subjects.indexOf(subject)];
     final mode = getValue('help', 'Indice');
-    final answer = switch (mode) {
-      'Exemple' when subject == _subjects.first =>
-        'Trois mangues coûtent 600 F CFA. Une mangue coûte 600 ÷ 3 = 200 F CFA. Et cinq mangues ?',
-      'Explication' =>
-        '$tip Reformule la règle avec tes mots puis vérifie-la sur une autre situation.',
-      'Exemple' => 'Essaie cette démarche sur un exemple de ton cours. $tip',
-      _ => tip,
-    };
+    thread.references = findToolLessons(_books ?? [], question,
+        subject: subject, level: level, mode: mode);
+    final answer = thread.references.isEmpty
+        ? 'Aucun passage correspondant. Précise le chapitre ou change de matière et de niveau.'
+        : '${thread.references.first.title} • ${thread.references.first.excerpt}';
     final words = answer.split(' ');
     if (motion(50) == Duration.zero) {
       thread.messages.add('Guide • $answer');
@@ -96,7 +77,7 @@ extension _TutorPages on _Panel {
     }
     thread.messages.add('Guide • Réponse incomplète');
     int count = 0;
-    timer = Timer.periodic(const Duration(milliseconds: 100), (t) {
+    timer = Timer.periodic(const Duration(milliseconds: 65), (t) {
       count++;
       thread.messages.last =
           'Guide • ${words.take(count).join(" ")}${count == words.length ? "" : "… (incomplète)"}';
@@ -109,21 +90,28 @@ extension _TutorPages on _Panel {
     final a = tutor;
     final busy = timer?.isActive == true;
     final fallback = link(151, 'Accéder aux leçons disponibles');
-    final quota = card([
-      title('Questions de démonstration'),
-      big('${a.quota} / 5'),
-      progress(a.quota / 5),
-      if (a.quota == 0) fallback
+    final level = getValue('level', 'BEPC');
+    final available = (_books ?? <_Doc>[])
+        .where((d) => d['subject'] == subject && d['level'] == level);
+    final scope = card([
+      title('Index embarqué · ${_books?.length ?? 0} leçons'),
+      text('Recherche sans quota • $subject • $level'),
+      if (available.isEmpty) ...[
+        text('Aucune leçon indexée dans ce parcours.'),
+        link(53, 'Changer de parcours')
+      ] else
+        for (final book in available)
+          button(book['title'], () => forward(book['title'])),
+      fallback,
     ]);
     switch (id) {
       case 51:
         return [
-          quota,
+          scope,
           card([
             title(subject),
             link(53, 'Choisir un spécialiste'),
-            button('Ouvrir le dialogue', a.quota == 0 ? null : () => go(52),
-                primary: true),
+            button('Ouvrir le dialogue', () => go(52), primary: true),
             row([link(54), link(56), link(57)])
           ]),
           row([link(58), link(60)])
@@ -134,7 +122,7 @@ extension _TutorPages on _Panel {
           card([
             title('$subject · ${getValue("level", "BEPC")}'),
             text(
-                'Où bloques-tu ? Ce guide propose une piste par matière, sans analyser tes données.'),
+                'Quel concept veux-tu revoir ? Recherche par mots-clés dans les cours du niveau choisi.'),
             if (thread != null)
               for (final m in thread.messages) text(m),
             if (busy)
@@ -142,15 +130,14 @@ extension _TutorPages on _Panel {
                 timer?.cancel();
                 update();
               }),
-            if (a.quota > 0) ...[
+            if (_books != null) ...[
               choices('help', ['Indice', 'Exemple', 'Explication']),
               input('prompt', 'Ta question', lines: 2),
-              button('Demander une piste · ${a.quota} restantes',
-                  busy ? null : ask,
-                  primary: true)
+              button('Demander une piste', busy ? null : ask, primary: true)
             ] else
               fallback,
-            if (thread != null && !busy) ...[
+            if (thread != null && !busy && thread.references.isNotEmpty) ...[
+              link(59, 'Consulter les extraits et sources'),
               title('Peux-tu refaire la démarche ?'),
               row([
                 button('Oui', () => go(31)),
@@ -168,10 +155,11 @@ extension _TutorPages on _Panel {
                           a.active = null;
                           update();
                         }),
-              button(
-                  'Signaler',
-                  () => report(
-                      'Signalement de démonstration enregistré localement. Aucun envoi.'))
+              button('Signaler', () {
+                if (thread == null) return;
+                a.reports.add(thread.name);
+                report('Signalement local ajouté aux archives. Aucun envoi.');
+              })
             ])
           ])
         ];
@@ -180,7 +168,8 @@ extension _TutorPages on _Panel {
           card([
             title('Spécialité'),
             choices('subject', _subjects, onChange: chooseSubject),
-            choices('level', ['BEPC', 'BAC']),
+            choices('level', ['BEPC', 'BAC'],
+                onChange: (_) => chooseSubject(subject)),
             choices('help', ['Indice', 'Exemple', 'Explication']),
             button('Étudier · $subject', () => go(52), primary: true)
           ])
@@ -188,111 +177,57 @@ extension _TutorPages on _Panel {
       case 54:
         return [
           card([
-            const Icon(Icons.document_scanner_outlined, size: 76),
-            title('Cadrer le document'),
-            text('Sans accès caméra, utilise un spécimen ou recopie l’énoncé.'),
-            toggle('flash', 'Flash simulé'),
-            choices('crop', ['Page entière', 'Énoncé seul']),
-            button('Charger la photo exemple', () {
-              put('scan',
-                  '${flag("flash") ? "" : "Trouver le prix de "}5 mangues pour 600 F les 3.');
-              go(55);
-            }),
-            button('Saisir manuellement', () {
-              put('scan', '');
-              go(55);
-            }, primary: true)
+            title('Recopier un énoncé'),
+            text(
+                'Caméra et OCR indisponibles. Recopie la partie utile de la photo, sans nom ni coordonnées.'),
+            input('scan', 'Énoncé', lines: 5),
+            button('Relire', () => go(55), primary: true)
           ])
         ];
       case 55:
         return [
           card([
-            title('Vérifie la transcription'),
-            RotatedBox(
-                quarterTurns: int.parse(getValue('turns', '0')),
-                child:
-                    Icon(Icons.description_outlined, size: 76, color: accent)),
-            button(
-                'Pivoter de 90°',
-                () => put(
-                    'turns', '${(int.parse(getValue("turns", "0")) + 1) % 4}')),
+            title('Vérifie les signes, nombres et unités'),
+            input('scan', 'Texte corrigé', lines: 5, live: true),
             text(
-                'Contrôle les chiffres, les signes et les unités avant de continuer.'),
-            input('scan', 'Texte corrigé', lines: 4),
+                'Termes de recherche • ${_terms(getValue("scan")).take(12).join(" · ")}'),
             button(
                 'Confirmer la transcription', () => forward(getValue('scan')),
                 primary: true)
           ])
         ];
       case 56:
-        final pages = [
-          'Trois mangues valent 600 F CFA.',
-          'Quel est le prix unitaire ?',
-          'Combien coûtent cinq mangues ?'
-        ];
+        final pages = getValue('document')
+            .trim()
+            .split(RegExp(r'\n\s*\n'))
+            .where((p) => p.isNotEmpty)
+            .take(20)
+            .toList();
         return [
           card([
-            title('Dossier exemple · 3 pages'),
+            title('Étudier un texte'),
             text(
-                'Fichier simulé · PDF ou TXT · 1 Ko. Aucun fichier réel envoyé.'),
-            input('document', 'Nom du spécimen', initial: 'exercice.pdf'),
+                'Colle les paragraphes séparés par une ligne vide. Les 20 premiers sont sélectionnables.'),
+            input('document', 'Texte brut', lines: 5, live: true),
             for (int i = 0; i < pages.length; i++)
-              toggle('page$i', 'Page ${i + 1} · ${pages[i]}', initial: true),
-            button('Préparer la question', () {
-              if (!RegExp(r'\.(pdf|txt)$', caseSensitive: false)
-                  .hasMatch(getValue('document', 'exercice.pdf'))) {
-                report('Formats admis : PDF et TXT.');
-                return;
-              }
-              forward([
-                for (int i = 0; i < pages.length; i++)
-                  if (flag('page$i', true)) pages[i]
-              ].join(' '));
-            }, primary: true)
+              toggle('page$i', '${i + 1} · ${pages[i]}', initial: true),
+            button(
+                'Préparer la question',
+                () => forward([
+                      for (int i = 0; i < pages.length; i++)
+                        if (flag('page$i', true)) pages[i]
+                    ].join(' ')),
+                primary: true)
           ])
         ];
       case 57:
         return [
           card([
-            title('Dictée de démonstration'),
-            text('Seconde ${a.seconds} · transcription simulée'),
-            SizedBox(
-                height: 56,
-                child:
-                    Row(mainAxisAlignment: MainAxisAlignment.center, children: [
-                  for (int i = 0; i < 20; i++)
-                    Container(
-                        width: 5,
-                        margin: const EdgeInsets.symmetric(horizontal: 2),
-                        height:
-                            busy ? 12 + 40 * math.sin(i + a.seconds).abs() : 10,
-                        color: accent)
-                ])),
-            button(busy ? 'Arrêter' : 'Démarrer la dictée', () {
-              if (busy) {
-                timer?.cancel();
-                update();
-                return;
-              }
-              const words = [
-                'Comment',
-                'calculer',
-                'le',
-                'prix',
-                'unitaire',
-                '?'
-              ];
-              a.seconds = 0;
-              timer = Timer.periodic(const Duration(seconds: 1), (t) {
-                a.seconds++;
-                if (a.seconds == words.length) t.cancel();
-                put('dictated', words.take(a.seconds).join(' '));
-              });
-              update();
-            }),
-            input('dictated', 'Transcription à corriger', lines: 3),
-            button(
-                'Confirmer', busy ? null : () => forward(getValue('dictated')),
+            title('Relire une dictée'),
+            text(
+                'Utilise une transcription déjà réalisée. Aucun service vocal connecté ni accès au micro.'),
+            input('dictated', 'Transcription', lines: 4),
+            button('Confirmer', () => forward(getValue('dictated')),
                 primary: true)
           ])
         ];
@@ -303,6 +238,7 @@ extension _TutorPages on _Panel {
         return [
           input('findThread', 'Rechercher', live: true),
           if (matches.isEmpty) text('Aucune conversation locale.'),
+          for (final report in a.reports) text('Signalé • $report'),
           for (final thread in matches)
             card([
               title(thread.name),
@@ -321,6 +257,7 @@ extension _TutorPages on _Panel {
                 }),
                 button('Reprendre', () {
                   s.values['subject'] = thread.subject;
+                  s.values['level'] = thread.level;
                   a.active = thread;
                   go(52);
                 }),
@@ -333,17 +270,17 @@ extension _TutorPages on _Panel {
             ])
         ];
       case 59:
+        final hits = a.active?.references ?? [];
         return [
-          card([
-            title('Références · $subject'),
-            text('Aucune source publiée associée à ces pistes préparées.'),
-            fallback,
-            link(23, 'Explorer les chapitres')
-          ])
+          title('Références · $subject'),
+          if (hits.isEmpty) text('Aucun passage associé à cette recherche.'),
+          for (final hit in hits) this.sourceCard(hit),
+          link(52),
+          fallback
         ];
       default:
         return [
-          quota,
+          scope,
           card([
             title('Langue · Français'),
             text('Voix indisponible dans ce guide local.'),

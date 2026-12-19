@@ -18,61 +18,63 @@ class _Challenges {
 
 extension _ChallengePages on _Panel {
   List<Widget> rankings() {
-    final facet = switch (id) {
-      71 => ['Session 1', 'Session 2'],
-      72 => ['Abidjan', 'Gbêkê', 'Cavally'],
-      73 => ['Ma classe', 'Autre classe'],
-      _ => ['Série A', 'Série D'],
-    };
-    final filter = getValue('filter$id', facet.first);
-    final opts =
-        choices('filter$id', facet, onChange: (_) => put('rankPage', '1'));
-    if (filter == 'Autre classe')
-      return [opts, text('Groupe privé • accès réservé à ses membres.')];
-    if (filter == 'Cavally')
-      return [
-        opts,
-        text('Moins de 10 participants volontaires. Détail masqué.')
-      ];
-    const names = [
-      'Ibis',
-      'Colibri',
-      'Lune',
-      'Aube',
-      'Baobab',
-      'Lion',
-      'Ébène',
-      'Saphir',
-      'Zèbre',
-      'Moka',
-      'Kora',
-      'Éclair'
-    ];
-    final points = facet.indexOf(filter) == 0
-        ? [18, 16, 16, 12, 11, 10, 10, 9, 9, 8, 6, 4]
-        : [20, 19, 18, 17, 15, 14, 14, 12, 10, 8, 7, 7];
-    final offset = getValue('rankPage', '1') == '1' ? 0 : 6;
+    final history = s.exam.records;
+    final labels = ['national', 'régional', 'scolaire', 'par série'];
+    final subjects = history.map((r) => r['paper'] as String).toSet().toList();
+    final selected = subjects.contains(getValue('rankPaper'))
+        ? getValue('rankPaper')
+        : subjects.firstOrNull;
+    final matches = history.where((r) => r['paper'] == selected).toList();
+    final newest = matches.lastOrNull?['receipt'];
+    matches.sort((a, b) => (b['grade'] as num).compareTo(a['grade'] as num));
+    const perPage = 6;
+    final page = (int.tryParse(getValue('rankPage')) ?? 0)
+        .clamp(0, math.max(0, (matches.length - 1) ~/ perPage))
+        .toInt();
     return [
-      opts,
       card([
-        title('$filter • 12 volontaires'),
+        title('Classement ${labels[id - 71]} indisponible'),
+        text([
+          'Les entraînements locaux sont hors classement national.',
+          'Aucune cohorte régionale vérifiée.',
+          'Les groupes privés nécessitent une affiliation validée.',
+          'Aucun barème certifié ne permet une comparaison entre séries.'
+        ][id - 71]),
         text(
-            'Barème sur 20 • version ${facet.indexOf(filter) + 1} • profil fictif Kora'),
-        for (int i = offset; i < offset + 6; i++)
-          ListTile(
-              contentPadding: EdgeInsets.zero,
-              leading:
-                  CircleAvatar(child: Text('${points.indexOf(points[i]) + 1}')),
-              title: Text(names[i]),
-              subtitle: i < 3 ? const Text('Podium') : null,
-              selected: i == 10,
-              trailing: Text('${points[i]} / 20')),
-        row([
-          button('Page ${offset == 0 ? 2 : 1}',
-              () => put('rankPage', offset == 0 ? '2' : '1')),
-          button('Ma ligne', () => put('rankPage', '2'))
-        ])
+            'Tes propres essais restent disponibles ici, sans publication ni mélange de sujets.'),
+        link(61, 'Composer une épreuve')
       ]),
+      if (selected != null)
+        card([
+          title('Mes essais classés • ${matches.length}'),
+          choices('rankPaper', subjects, onChange: (_) => put('rankPage', '0')),
+          for (final item in matches.skip(page * perPage).take(perPage))
+            ExpansionTile(
+                leading: CircleAvatar(
+                    child: Text(
+                        '${1 + matches.where((r) => r["grade"] > item["grade"]).length}')),
+                title: Text('${_format(item["grade"])} / 20'),
+                subtitle: Text(
+                    '${_date(DateTime.parse(item["date"]))}${item["receipt"] == newest ? " · dernier essai" : ""}'),
+                children: [
+                  text(item['receipt']),
+                  for (int j = 0; j < item['questions'].length; j++)
+                    ListTile(
+                        title: Text(item['questions'][j]),
+                        subtitle: Text('Réponse • ${item["answers"][j]}')),
+                  if (item['ticket'] != '') text(item['ticket'])
+                ]),
+          row([
+            if (page > 0)
+              button('Précédente', () => put('rankPage', '${page - 1}')),
+            if ((page + 1) * perPage < matches.length)
+              button('Suivante', () => put('rankPage', '${page + 1}')),
+            button(
+                'Mon dernier essai',
+                () => put('rankPage',
+                    '${matches.indexWhere((r) => r["receipt"] == newest) ~/ perPage}'))
+          ])
+        ]),
       row([
         for (int i = 71; i <= 74; i++)
           if (i != id) link(i)

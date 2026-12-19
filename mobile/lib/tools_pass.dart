@@ -4,10 +4,12 @@ const _plans = ['7 jours', '30 jours', '12 mois'];
 const _prices = [500, 1500, 10000];
 
 class _Order {
-  _Order(this.plan, this.amount, this.operator, this.phone);
-  final String plan, operator, phone;
+  _Order(this.plan, this.amount, this.operator, {DateTime? when})
+      : date = when ?? DateTime.now().toUtc();
+  String get phone => '+225 ** ** ** ** 00';
+  final String plan, operator;
   final int amount;
-  final DateTime date = DateTime.now().toUtc();
+  final DateTime date;
   String status = 'En attente';
   String get ref => 'TEST-${date.microsecondsSinceEpoch}';
   String get summary =>
@@ -15,7 +17,9 @@ class _Order {
 }
 
 class _Pass {
+  bool restored = false;
   final history = <_Order>[];
+  Future<void> writing = Future.value();
   _Order? selected;
   bool discount = false;
   final log = <String>[];
@@ -23,8 +27,58 @@ class _Pass {
 }
 
 extension _PassPages on _Panel {
+  Future<void> restorePass() async {
+    final p = s.pass;
+    if (p.restored) return;
+    try {
+      final raw =
+          (await SharedPreferences.getInstance()).getString(s.key('sandbox'));
+      if (raw != null && !p.restored) {
+        final data = jsonDecode(raw);
+        for (final item in data['orders']) {
+          final order = _Order(item['plan'], item['amount'], item['operator'],
+              when: DateTime.parse(item['date']));
+          order.status = item['status'];
+          p.history.add(order);
+        }
+        p.log.addAll(List<String>.from(data['invites']));
+        p.tickets.addAll(List<String>.from(data['tickets']));
+        p.selected = p.history.firstOrNull;
+      }
+    } catch (_) {
+      notice = 'Impossible de restaurer les données de test.';
+    }
+    p.restored = true;
+    update();
+  }
+
+  void savePass() {
+    final p = s.pass;
+    final raw = jsonEncode({
+      'orders': [
+        for (final o in p.history)
+          {
+            'plan': o.plan,
+            'amount': o.amount,
+            'operator': o.operator,
+            'date': o.date.toIso8601String(),
+            'status': o.status
+          }
+      ],
+      'invites': p.log,
+      'tickets': p.tickets
+    });
+    p.writing = p.writing.then((_) async {
+      if (!await (await SharedPreferences.getInstance())
+          .setString(s.key('sandbox'), raw)) throw Exception();
+    }).catchError((Object _) {
+      report('Données de test en mémoire uniquement.');
+    });
+  }
+
   List<Widget> passPages() {
     final p = s.pass;
+    if (!p.restored) return [text('Ouverture du bac à sable…')];
     final plan = getValue('plan', _plans.first);
     final price = _prices[_plans.indexOf(plan)];
     final amount = p.discount ? price * 9 ~/ 10 : price;
@@ -41,8 +95,7 @@ extension _PassPages on _Panel {
           card([
             title('Gratuit • sans échéance'),
             text('Cours essentiels et exercices accessibles.'),
-            text('${s.tutor.quota} questions locales restantes sur 5.'),
-            progress(s.tutor.quota / 5),
+            link(51, 'Recherche locale sans quota'),
             link(151, 'Ouvrir les leçons gratuites')
           ]),
           row([link(92), link(96), link(98), link(99)])
@@ -55,7 +108,7 @@ extension _PassPages on _Panel {
             card([
               title(_plans[i]),
               big('${_prices[i]} FCFA'),
-              text('Frais inclus · cours et exercices · quota IA à définir'),
+              text('Frais inclus • contenu d’entraînement inchangé'),
               button('Choisir ce pass', () {
                 put('plan', _plans[i]);
                 go(93);
@@ -69,20 +122,21 @@ extension _PassPages on _Panel {
             title('Opérateur de démonstration'),
             choices(
                 'operator', ['Wave', 'Orange Money', 'MTN MoMo', 'Moov Money']),
-            input('mockNumber', 'Numéro fictif (+225)', initial: '0000000000'),
-            text(
-                'Utilisez les dix zéros de test. Aucun numéro réel ni code secret.'),
+            text('Compte de test fixe • aucun numéro ni code secret demandé.'),
             link(97),
             button('Simuler une commande', () {
-              final phone = getValue('mockNumber', '0000000000').trim();
-              if (phone != '0000000000') {
-                report('Utilisez uniquement 0000000000.');
-                return;
-              }
-              final next = _Order(plan, amount, getValue('operator', 'Wave'),
-                  '+225 ** ** ** ** 00');
-              p.history.insert(0, next);
+              final provider = getValue('operator', 'Wave');
+              final pending = p.history
+                  .where((o) =>
+                      o.plan == plan &&
+                      o.amount == amount &&
+                      o.operator == provider &&
+                      o.status == 'En attente')
+                  .firstOrNull;
+              final next = pending ?? _Order(plan, amount, provider);
+              if (pending == null) p.history.insert(0, next);
               p.selected = next;
+              savePass();
               go(94);
             }, primary: true)
           ])
@@ -101,6 +155,7 @@ extension _PassPages on _Panel {
                   button(status, () {
                     if (order.status == 'En attente') {
                       order.status = status;
+                      savePass();
                       update();
                     }
                   })
@@ -194,6 +249,7 @@ extension _PassPages on _Panel {
                 return;
               }
               p.log.add(invite);
+              savePass();
               report('Invitation de démonstration acceptée.');
             }),
             for (final item in p.log) text('Utilisé · $item')
@@ -227,6 +283,7 @@ extension _PassPages on _Panel {
               }
               p.tickets.insert(0,
                   'T-${p.tickets.length + 1} • ${order?.ref ?? "Offre"} • ${getValue("category", "Facturation")} · ${getValue("support")} · ${getValue("evidence")}');
+              savePass();
               put('support', '');
               put('evidence', '');
             }, primary: true),
