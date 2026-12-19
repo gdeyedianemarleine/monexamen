@@ -1,3 +1,4 @@
+import 'design.dart';
 import 'dart:convert';
 import 'package:http/http.dart' as http;
 import 'package:shared_preferences/shared_preferences.dart';
@@ -149,9 +150,7 @@ class _CommunityState extends State<_Community> {
       }
     });
     _demo.persist();
-    ScaffoldMessenger.of(context)
-      ..hideCurrentSnackBar()
-      ..showSnackBar(SnackBar(content: Text(text)));
+    missionToast(context, text);
   }
 
   void reject(String reason) => result(reason, error: true);
@@ -161,7 +160,7 @@ class _CommunityState extends State<_Community> {
   }
 
   Future<void> confirm(String text, VoidCallback action) async {
-    final ok = await showDialog<bool>(
+    final ok = await missionDialog<bool>(
       context: context,
       builder: (ctx) => AlertDialog(
         title: const Text('Confirmer cette action'),
@@ -324,13 +323,26 @@ class _CommunityState extends State<_Community> {
         child: ListView(
           padding: const EdgeInsets.fromLTRB(18, 12, 18, 80),
           children: [
-            Row(children: [
-              CircleAvatar(child: Icon(_icons[group])),
-              const SizedBox(width: 12),
-              Expanded(
-                  child: Text(_titles[id - 101],
-                      style: Theme.of(context).textTheme.headlineSmall)),
-            ]),
+            Reveal(
+                child: Container(
+                    padding: const EdgeInsets.all(18),
+                    decoration: BoxDecoration(
+                        gradient: LinearGradient(
+                            colors: [ink, group % 2 == 0 ? iris : jade]),
+                        borderRadius: BorderRadius.circular(22)),
+                    child: Row(children: [
+                      CircleAvatar(
+                          backgroundColor: Colors.white.withValues(alpha: .17),
+                          foregroundColor: Colors.white,
+                          child: Icon(_icons[group])),
+                      const SizedBox(width: 12),
+                      Expanded(
+                          child: Text(_titles[id - 101],
+                              style: Theme.of(context)
+                                  .textTheme
+                                  .headlineSmall
+                                  ?.copyWith(color: Colors.white))),
+                    ]))),
             Padding(
                 padding: const EdgeInsets.symmetric(vertical: 16),
                 child: Text(

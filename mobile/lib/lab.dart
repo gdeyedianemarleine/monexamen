@@ -214,7 +214,10 @@ class _ExperimentState extends State<_ExperimentView>
 
   void play(LabFrame sample) {
     setState(() {
-      if (clock.isAnimating) {
+      if (MediaQuery.disableAnimationsOf(context)) {
+        clock.stop();
+        clock.value = clock.value >= 1 ? 0 : math.min(1, clock.value + .1);
+      } else if (clock.isAnimating) {
         clock.stop();
       } else {
         if (clock.value == 1) clock.reset();
@@ -300,11 +303,13 @@ class _ExperimentState extends State<_ExperimentView>
                         onPressed: sample.duration.isFinite
                             ? () => play(sample)
                             : null,
-                        child: Text(clock.isAnimating
-                            ? 'Pause'
-                            : clock.value == 1
-                                ? 'Rejouer'
-                                : 'Animer')),
+                        child: Text(MediaQuery.disableAnimationsOf(context)
+                            ? "Pas à pas"
+                            : clock.isAnimating
+                                ? 'Pause'
+                                : clock.value == 1
+                                    ? 'Rejouer'
+                                    : 'Animer')),
                     OutlinedButton(
                         onPressed: reset, child: const Text('Réinitialiser'))
                   ])
@@ -331,7 +336,25 @@ class _ExperimentState extends State<_ExperimentView>
                         }),
                     child: Text(entry.value)),
             ]),
-            Semantics(liveRegion: true, child: Text(feedback))
+            Semantics(
+                liveRegion: true,
+                child: AnimatedSwitcher(
+                    duration: MediaQuery.disableAnimationsOf(context)
+                        ? Duration.zero
+                        : const Duration(milliseconds: 300),
+                    child: feedback.isEmpty
+                        ? const SizedBox.shrink()
+                        : Container(
+                            key: ValueKey(feedback),
+                            padding: const EdgeInsets.all(14),
+                            decoration: BoxDecoration(
+                                color: feedback.startsWith("Exact")
+                                    ? const Color(0xffdcf9ed)
+                                    : const Color(0xffffedd0),
+                                borderRadius: BorderRadius.circular(16)),
+                            child: Text(feedback,
+                                style: const TextStyle(
+                                    color: Color(0xff162348), height: 1.45)))))
           ]),
     ]);
   }
@@ -351,7 +374,24 @@ class _Diagram extends CustomPainter {
     canvas.save();
     canvas.scale(size.width / 360, size.height / 210);
     canvas.clipRect(const Rect.fromLTWH(0, 0, 360, 210));
-    canvas.drawColor(navy, BlendMode.srcOver);
+    const field = Rect.fromLTWH(0, 0, 360, 210);
+    canvas.drawRect(
+        field,
+        Paint()
+          ..shader = const LinearGradient(
+              begin: Alignment.topLeft,
+              end: Alignment.bottomRight,
+              colors: [
+                Color(0xff152047),
+                Color(0xff10294b),
+                Color(0xff181d46)
+              ]).createShader(field));
+    final speck = Paint()..color = const Color(0x21a3bfff);
+    for (int j = 0; j < 14; j++) {
+      for (int i = 0; i < 24; i++) {
+        canvas.drawCircle(Offset(7 + i * 15.0, 7 + j * 15.0), .65, speck);
+      }
+    }
     Paint stroke(Color c, double w) => Paint()
       ..color = c
       ..strokeWidth = w
@@ -363,6 +403,16 @@ class _Diagram extends CustomPainter {
     }
 
     void dot(double x, double y, double radius, Color color) {
+      if (radius <= 6) {
+        final halo = Rect.fromCircle(center: Offset(x, y), radius: radius * 3);
+        canvas.drawOval(
+            halo,
+            Paint()
+              ..shader = RadialGradient(colors: [
+                color.withValues(alpha: .5),
+                color.withValues(alpha: 0)
+              ]).createShader(halo));
+      }
       canvas.drawCircle(Offset(x, y), radius, Paint()..color = color);
     }
 
@@ -394,6 +444,12 @@ class _Diagram extends CustomPainter {
     if (s.model == 'lens') {
       final screen = 108 + s.b * 4.5, focus = 108 + s.a * 4.5;
       line(12, 105, 348, 105, dim, 1);
+      final lens = Path()
+        ..moveTo(108, 30)
+        ..quadraticBezierTo(80, 105, 108, 180)
+        ..quadraticBezierTo(136, 105, 108, 30)
+        ..close();
+      canvas.drawPath(lens, Paint()..color = blue.withValues(alpha: .24));
       line(108, 30, 108, 180, blue, 4);
       for (final d in [-1.0, 1.0]) {
         line(108, 30, 108 + 10 * d, 44, blue, 3);
@@ -487,6 +543,15 @@ class _Diagram extends CustomPainter {
             36 + s.range * 2.5, 172 - 10 * s.height, 36 + s.range * 5, 172);
       canvas.drawPath(path, stroke(blue, 2.5));
       final x = 36 + s.x * 5, y = 172 - s.y * 5;
+      // Trail points use the same ballistic trajectory at earlier times.
+      for (int i = 1; i <= 8; i++) {
+        final phase = s.phase - i * .017;
+        if (phase <= 0) break;
+        final previous = Offset(36 + s.range * 5 * phase,
+            172 - 20 * s.height * phase * (1 - phase));
+        canvas.drawCircle(previous, 4 - i * .35,
+            Paint()..color = amber.withValues(alpha: 1 - i * .11));
+      }
       arrow(x, y, s.vx * 1.35, 0);
       arrow(x, y, 0, -s.vy * 1.35);
       dot(x, y, 6, amber);

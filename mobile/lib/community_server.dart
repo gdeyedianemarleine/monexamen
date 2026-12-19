@@ -105,7 +105,7 @@ class _ServerPanelState extends State<_ServerPanel>
 
   Future<void> decide(_Doc row, bool publish) async {
     String opinion = '';
-    final ok = await showDialog<bool>(
+    final ok = await missionDialog<bool>(
         context: context,
         builder: (ctx) => AlertDialog(
               title: Text(publish

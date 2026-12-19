@@ -1,6 +1,10 @@
 # MISSION BEPC & BAC — prototype Flutter, studio et serveur
 
-## Version 0.4.0 · Banque pédagogique et annales
+## Version 0.5.0 · Solutions MISSION et parcours de révision
+
+Dans **Annales → BAC → Solutions MISSION**, 57 fiches donnent accès à 28 propositions originales de correction et à 12 planches graphiques. La banque du studio les propose dans le type **Corrigé**. Les contenus restent à valider. Les scans de physique appliquée F2 2010 et 2016 ne permettent pas tous les calculs numériques. Les [recherches concernant GC2](docs/gc2.md) restent ouvertes.
+
+La nouvelle présentation privilégie les raccourcis de révision, les illustrations vectorielles et les retours de quiz. L’utilisateur peut réduire les mouvements depuis les réglages d’accessibilité du système.
 
 Pour tester le [studio super administrateur](docs/banque.md), lancer `python3 studio.py` dans un terminal privé. Ouvrir http://127.0.0.1:8765/ et saisir la clé temporaire du super administrateur dans **Connexion**. La banque reçoit des PDF, des fichiers Word et du texte. Elle crée des exercices, devoirs, quiz et jeux révisables. Voir les [outils d’extraction et limites](docs/banque.md#configuration-et-limites).
 

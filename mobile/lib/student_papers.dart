@@ -25,9 +25,11 @@ class _PaperFilters {
   bool training = false;
   bool sessionsOnly = false;
   bool completeOnly = false;
+  bool localSolutions = false;
   _Paper? paper;
   void changeExam(String next) {
     exam = next;
+    localSolutions = false;
     series = null;
     year = null;
     subject = null;
@@ -108,6 +110,14 @@ class _Paper {
       evidence;
   final _SourceDocument doc;
   final List<_Correction> corrections;
+  final String proposal, limitation, figure;
+  String get caption => [
+        if (proposal.isNotEmpty)
+          limitation.isEmpty
+              ? 'Solution MISSION · hors ligne'
+              : 'Solution MISSION · données manquantes',
+        if (corrections.isNotEmpty || proposal.isEmpty) availability
+      ].join(' · ');
   String get nature => kind.toLowerCase().startsWith('exemple') ||
           kind.toLowerCase().startsWith('format')
       ? '$kind · support pédagogique hors annales'
@@ -128,7 +138,10 @@ class _Paper {
       this.corrections,
       this.warning,
       this.session,
-      this.evidence);
+      this.evidence,
+      this.proposal,
+      this.limitation,
+      this.figure);
   String get label => exam == 'BEPC' ? 'BEPC · 3e' : 'BAC · $series';
   factory _Paper.read(_Doc row, {bool strict = false}) {
     String read(String key) {
@@ -165,7 +178,10 @@ class _Paper {
         corrections,
         (row['warning'] as String?)?.trim() ?? '',
         (row['session'] as String?)?.trim() ?? '',
-        (row['evidence'] as String?)?.trim() ?? '');
+        (row['evidence'] as String?)?.trim() ?? '',
+        (row['proposal']?['text'] as String?)?.trim() ?? '',
+        (row['proposal']?['limit'] as String?)?.trim() ?? '',
+        (row['proposal']?['figure'] as String?)?.trim() ?? '');
   }
 }
 
@@ -273,6 +289,59 @@ extension _PaperBrowser on _StudentState {
         }),
       ];
 
+  List<Widget> solutionReader(_Paper p) {
+    final parts = p.proposal
+        .split(RegExp(r'^## ', multiLine: true))
+        .where((s) => s.trim().isNotEmpty)
+        .toList();
+    return [
+      panel('Solution MISSION',
+          'Proposition pédagogique à relire · non officielle. Compare ta démarche avec les étapes ci-dessous. Les réponses rédigées sont des exemples possibles.',
+          icon: Icons.auto_stories_rounded),
+      if (p.limitation.isNotEmpty)
+        panel('Données manquantes', p.limitation,
+            icon: Icons.warning_amber_rounded),
+      if (RegExp(r'^bac-[0-9]+[.]png$').hasMatch(p.figure))
+        panel('Tracé commenté', 'Pince pour agrandir ou déplace le graphique.',
+            child: ClipRRect(
+                borderRadius: BorderRadius.circular(12),
+                child: InteractiveViewer(
+                    maxScale: 5,
+                    child: Image.asset('assets/figures/${p.figure}',
+                        semanticLabel:
+                            'Graphique de correction · ${p.subject} ${p.year}',
+                        errorBuilder: (_, __, ___) => const Text(
+                            'Graphique indisponible dans cette version. Voir les étapes du tracé.'))))),
+      for (final part in parts.asMap().entries)
+        Card(
+            child: ExpansionTile(
+                key: PageStorageKey(
+                    '${p.series}-${p.year}-${p.title}-${part.key}'),
+                initiallyExpanded: part.key == 0,
+                leading: CircleAvatar(
+                    radius: 15,
+                    child: Text('${part.key + 1}',
+                        style: const TextStyle(fontSize: 13))),
+                title: Text(part.value.split('\n').first,
+                    style: const TextStyle(fontWeight: FontWeight.bold)),
+                childrenPadding: const EdgeInsets.fromLTRB(17, 0, 17, 20),
+                children: [
+              Align(
+                  alignment: Alignment.centerLeft,
+                  child: SelectableText(
+                      part.value.split('\n').skip(1).join('\n').trim(),
+                      key: const PageStorageKey("solution-body"),
+                      style: const TextStyle(
+                          height: 1.58,
+                          fontSize: 15.5,
+                          fontFamilyFallback: ['DejaVu'])))
+            ])),
+      if (p.corrections.isNotEmpty)
+        const Text('Documents de correction disponibles à la source',
+            style: TextStyle(fontWeight: FontWeight.w700)),
+    ];
+  }
+
   List<Widget> correctionBrowser(_Paper p) {
     final selected =
         step.clamp(0, p.corrections.isEmpty ? 0 : p.corrections.length - 1);
@@ -281,10 +350,11 @@ extension _PaperBrowser on _StudentState {
       panel(p.title, '${p.label} · ${p.subject} · ${p.year}\n${p.nature}',
           icon: Icons.fact_check_outlined),
       if (p.warning.isNotEmpty) paperWarning(p),
-      if (correction == null)
+      if (p.proposal.isNotEmpty) ...solutionReader(p),
+      if (correction == null && p.proposal.isEmpty)
         panel('Aucun corrigé ni barème référencé',
             'Aucune solution n’est associée à ce document dans le catalogue.')
-      else ...[
+      else if (correction != null) ...[
         if (p.corrections.length > 1)
           Wrap(spacing: 8, runSpacing: 4, children: [
             for (final entry in p.corrections.asMap().entries)
@@ -345,10 +415,13 @@ extension _PaperBrowser on _StudentState {
           panel('Identification de la session',
               [p.session, p.evidence].where((e) => e.isNotEmpty).join('\n')),
         ...sourceActions(p.doc),
-        panel('Corrigés et barèmes', p.availability,
-            child: action(
-                'Consulter les références de correction', () => go(46),
-                secondary: true)),
+        if (p.proposal.isNotEmpty)
+          action('Lire la solution MISSION', () => go(46)),
+        if (p.corrections.isNotEmpty || p.proposal.isEmpty)
+          panel('Corrigés et barèmes', p.availability,
+              child: action(
+                  'Consulter les références de correction', () => go(46),
+                  secondary: true)),
         link(41, 'Retour au catalogue'),
       ];
     }
@@ -372,6 +445,7 @@ extension _PaperBrowser on _StudentState {
             (v.subject == null || p.subject == v.subject) &&
             (!v.sessionsOnly || p.isSession) &&
             (!v.completeOnly || p.hasComplete) &&
+            (!v.localSolutions || p.proposal.isNotEmpty) &&
             '${p.title} ${p.subject} ${p.year} ${p.nature} ${p.label} ${p.doc.link.host}'
                 .toLowerCase()
                 .contains(query))
@@ -412,11 +486,27 @@ extension _PaperBrowser on _StudentState {
             selected: v.completeOnly,
             onSelected: (value) {
               v.completeOnly = value;
+              if (value) v.localSolutions = false;
               v.start = 0;
               v.paper = null;
               refresh(save: false);
             }),
+        if (refs.any((p) => p.proposal.isNotEmpty))
+          FilterChip(
+              label: const Text('Solutions MISSION'),
+              avatar: const Icon(Icons.offline_pin_outlined, size: 18),
+              selected: v.localSolutions,
+              onSelected: (value) {
+                v.localSolutions = value;
+                if (value) v.completeOnly = false;
+                v.start = 0;
+                v.paper = null;
+                refresh(save: false);
+              }),
       ]),
+      if (v.localSolutions)
+        const Text(
+            'Propositions rédigées pour la révision. Elles ne constituent pas un barème officiel.'),
       if (_skippedCorrections > 0)
         Text(
             '$_skippedCorrections références de correction invalides écartées.'),
@@ -469,7 +559,7 @@ extension _PaperBrowser on _StudentState {
             '${results.length} ${results.length == 1 ? 'référence' : 'références'} · page ${offset ~/ 8 + 1} sur ${(results.length + 7) ~/ 8}'),
         for (final p in results.skip(offset).take(8))
           tile(p.title,
-              '${p.label} · ${p.subject} · ${p.year}\n${p.nature} · ${p.doc.pageHint}\n${p.availability}',
+              '${p.label} · ${p.subject} · ${p.year}\n${p.nature} · ${p.doc.pageHint}\n${p.caption}',
               () {
             v.paper = p;
             go(45);

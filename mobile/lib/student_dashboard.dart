@@ -1,6 +1,13 @@
 part of 'student.dart';
 
 extension _Dashboard on _StudentState {
+  List<(int, String, String)> get _inbox => [
+        (21, 'Bienvenue', 'Cours disponibles'),
+        if (!s.flags.contains('mute'))
+          (15, 'Programme', 'Vérifie tes prochaines séances'),
+        (38, 'Révision', 'Retrouve les notions à retravailler')
+      ];
+
   List<Widget> dashboard() {
     final now = DateTime.now();
     final upcoming = s.agenda.keys.where((d) => d.isAfter(now)).toList()
@@ -10,30 +17,93 @@ extension _Dashboard on _StudentState {
         final diagnostic = s.diagnostic.length == _pretest.length
             ? '${s.diagnostic.reduce((a, b) => a + b)} / ${_pretest.length}'
             : 'Niveau inconnu';
+        final hits = s.attempts.where((a) => a.correct).length;
+        final unread =
+            _inbox.where((item) => !s.flags.contains('read${item.$1}')).length;
         return [
-          panel('Bonjour ${s.name}',
-              'Diagnostic · $diagnostic\n${s.attempts.where((a) => a.correct).length * 10} XP · ${s.attempts.length} essais',
-              icon: Icons.waving_hand_outlined,
-              child: action(
+          _StudyBanner(
+              'Bonjour ${s.name}',
+              s.history.isEmpty
+                  ? 'Choisis une matière pour commencer.'
+                  : s.history.values.last.label,
+              eyebrow: 'OBJECTIF  ·  ${s.profile}',
+              child: _Continue(
                   'Reprendre mes révisions',
                   () => s.history.isEmpty
                       ? go(21)
-                      : resume(s.history.values.last))),
+                      : resume(s.history.values.last),
+                  onDark: true)),
+          _Stats(items: [
+            (
+              Icons.auto_awesome_rounded,
+              '${hits * 10} XP',
+              'Exercices',
+              _indigo
+            ),
+            (Icons.task_alt_rounded, '${s.attempts.length}', 'Essais', _jade),
+            (
+              Icons.flag_rounded,
+              diagnostic,
+              'Diagnostic',
+              const Color(0xff935412)
+            ),
+          ]),
           if (s.results.isNotEmpty)
-            tile(
+            _Shortcut(
                 'Dernier quiz',
                 '${s.results.last.title} · ${s.results.last.points}/${s.results.last.max}',
+                Icons.fact_check_outlined,
+                _jade,
                 () => go(16)),
-          tile(
+          _Shortcut(
               'Ma prochaine séance',
               upcoming.isEmpty
                   ? 'Planifier ma semaine'
-                  : '${_date(upcoming.first)} · ${s.agenda[upcoming.first]}',
+                  : '${_date(upcoming.first)} · ${TimeOfDay.fromDateTime(upcoming.first).format(context)} · ${s.agenda[upcoming.first]}',
+              Icons.event_note_rounded,
+              _indigo,
               () => go(15)),
-          Wrap(spacing: 8, runSpacing: 8, children: [
-            for (final n in [14, 16, 17, 18, 19, 20, 13, 152])
-              link(n, n == 152 ? 'Laboratoire' : _titles[n])
+          Row(children: [
+            const Expanded(
+                child: Text('Mes raccourcis',
+                    style:
+                        TextStyle(fontSize: 19, fontWeight: FontWeight.w800))),
+            Badge.count(
+                count: unread,
+                isLabelVisible: unread > 0,
+                child: IconButton(
+                    tooltip: 'Boîte de réception',
+                    onPressed: () => go(14),
+                    icon: const Icon(Icons.notifications_none_rounded))),
           ]),
+          LayoutBuilder(builder: (context, c) {
+            final columns = MediaQuery.textScalerOf(context).scale(16) > 21 ||
+                    c.maxWidth < 290
+                ? 1
+                : c.maxWidth > 580
+                    ? 3
+                    : 2;
+            return Wrap(spacing: 10, runSpacing: 10, children: [
+              for (final item in const [
+                (16, Icons.insights_rounded),
+                (17, Icons.track_changes_rounded),
+                (152, Icons.science_outlined),
+                (18, Icons.bookmarks_outlined),
+                (19, Icons.history_rounded),
+                (20, Icons.download_for_offline_outlined),
+                (14, Icons.notifications_outlined),
+                (13, Icons.tune_rounded)
+              ])
+                SizedBox(
+                    width: (c.maxWidth - 10 * (columns - 1)) / columns,
+                    child: _Shortcut(
+                        item.$1 == 152 ? 'Laboratoire' : _titles[item.$1],
+                        '',
+                        item.$2,
+                        item.$1.isOdd ? _indigo : _jade,
+                        () => go(item.$1))),
+            ]);
+          }),
           action('Actualiser', refresh, secondary: true),
         ];
       case 12:
@@ -114,23 +184,47 @@ extension _Dashboard on _StudentState {
           link(12, 'Gérer ma session'),
         ];
       case 14:
+        final unread =
+            _inbox.where((item) => !s.flags.contains('read${item.$1}')).length;
         return [
-          check('mute', 'Masquer les rappels de séance'),
-          for (final notice in [
-            (21, 'Bienvenue', 'Cours disponibles'),
-            (15, 'Programme', 'Vérifie tes prochaines séances'),
-            (38, 'Révision', 'Retrouve les notions à retravailler')
-          ])
-            if (notice.$1 != 15 || !s.flags.contains('mute'))
-              tile(notice.$2,
-                  '${s.flags.contains('read${notice.$1}') ? 'Lu' : 'Nouveau'} · ${_date(now)} · ${notice.$3}',
-                  () {
-                s.flags.add('read${notice.$1}');
-                go(notice.$1);
-              },
-                  icon: s.flags.contains('read${notice.$1}')
-                      ? Icons.drafts_outlined
-                      : Icons.mail_outline),
+          _StudyBanner(
+              unread == 0
+                  ? 'Tout est lu'
+                  : unread == 1
+                      ? '1 nouveauté'
+                      : '$unread nouveautés',
+              'Retrouve ici tes rappels dans l’application.',
+              badge: unread == 0 ? 'success' : 'book'),
+          Card(
+              margin: EdgeInsets.zero,
+              child: Padding(
+                  padding: const EdgeInsets.symmetric(horizontal: 14),
+                  child: check('mute', 'Masquer les rappels de séance'))),
+          if (unread > 0)
+            Align(
+                alignment: Alignment.centerRight,
+                child: TextButton.icon(
+                    icon: const Icon(Icons.done_all_rounded),
+                    label: const Text('Tout marquer comme lu'),
+                    onPressed: () {
+                      for (final item in _inbox) {
+                        s.flags.add('read${item.$1}');
+                      }
+                      refresh();
+                    })),
+          for (final item in _inbox)
+            _Shortcut(
+                item.$2,
+                '${s.flags.contains('read${item.$1}') ? 'Lu' : 'Nouveau'} · ${item.$3}',
+                s.flags.contains('read${item.$1}')
+                    ? Icons.drafts_outlined
+                    : Icons.mark_email_unread_rounded,
+                s.flags.contains('read${item.$1}')
+                    ? const Color(0xff56627a)
+                    : _indigo, () {
+              s.flags.add('read${item.$1}');
+              go(item.$1);
+            }),
         ];
       case 15:
         final planned = DateTime.tryParse(draft['date'] ?? '') ??
@@ -185,13 +279,12 @@ extension _Dashboard on _StudentState {
         return [
           choices('period', ['7', '30', '90'], label: 'Période en jours'),
           if (data.isEmpty)
-            panel('Pas encore de résultats d’exercices',
-                'Fais une première tentative pour voir ta progression.')
+            _StudyBanner('Pas encore de résultats d’exercices',
+                'Fais une première tentative pour voir ta progression.',
+                child: _Continue('Commencer un exercice', () => go(31),
+                    onDark: true))
           else
-            panel('Réussite',
-                '${data.where((a) => a.correct).length} bonnes réponses sur ${data.length} essais',
-                child: LinearProgressIndicator(
-                    value: data.where((a) => a.correct).length / data.length)),
+            _ProgressSummary(data),
           for (final subject in data.map((e) => e.item.subject).toSet())
             tile(subject,
                 '${data.where((e) => e.item.subject == subject && e.correct).length} / ${data.where((e) => e.item.subject == subject).length} réponses justes',
@@ -292,5 +385,160 @@ extension _Dashboard on _StudentState {
       return null;
     }
     return result;
+  }
+}
+
+class _Stats extends StatelessWidget {
+  final List<(IconData, String, String, Color)> items;
+  const _Stats({required this.items});
+  @override
+  Widget build(BuildContext context) => LayoutBuilder(builder: (context, c) {
+        final wide =
+            MediaQuery.textScalerOf(context).scale(16) > 21 || c.maxWidth < 285;
+        final metrics = [
+          for (final item in items)
+            Container(
+                width: wide ? c.maxWidth : (c.maxWidth - 16) / 3,
+                padding:
+                    const EdgeInsets.symmetric(horizontal: 7, vertical: 14),
+                decoration: BoxDecoration(
+                    color: Theme.of(context).colorScheme.surface,
+                    borderRadius: BorderRadius.circular(18),
+                    border: Border.all(
+                        color: Theme.of(context)
+                            .colorScheme
+                            .outlineVariant
+                            .withValues(alpha: .5))),
+                child: Column(children: [
+                  Icon(item.$1,
+                      size: 23,
+                      color: Theme.of(context).brightness == Brightness.dark
+                          ? _gold
+                          : item.$4),
+                  const SizedBox(height: 7),
+                  Text(item.$2,
+                      textAlign: TextAlign.center,
+                      style: TextStyle(
+                          fontSize: item.$2.length < 9 ? 18 : 14,
+                          fontWeight: FontWeight.w800)),
+                  const SizedBox(height: 3),
+                  Text(item.$3, style: const TextStyle(fontSize: 12))
+                ]))
+        ];
+        if (wide) return Column(spacing: 8, children: metrics);
+        return IntrinsicHeight(
+            child: Row(
+                spacing: 8,
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: metrics));
+      });
+}
+
+class _Shortcut extends StatelessWidget {
+  const _Shortcut(this.title, this.detail, this.icon, this.tone, this.tap);
+  final String title, detail;
+  final IconData icon;
+  final Color tone;
+  final VoidCallback tap;
+  @override
+  Widget build(BuildContext context) {
+    final compact = detail.isEmpty;
+    final symbol = Container(
+        padding: const EdgeInsets.all(9),
+        decoration: BoxDecoration(
+            color: Color.alphaBlend(tone.withValues(alpha: .1), Colors.white),
+            borderRadius: BorderRadius.circular(13)),
+        child: Icon(icon, color: tone, size: 23));
+    final text = Text(title,
+        style: TextStyle(
+            fontSize: compact ? 14 : 16, fontWeight: FontWeight.w700));
+    return Card(
+        margin: EdgeInsets.zero,
+        clipBehavior: Clip.antiAlias,
+        child: InkWell(
+            onTap: tap,
+            child: Padding(
+                padding: const EdgeInsets.all(14),
+                child: compact
+                    ? Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                            Row(
+                                mainAxisAlignment:
+                                    MainAxisAlignment.spaceBetween,
+                                children: [
+                                  symbol,
+                                  const Icon(Icons.north_east_rounded, size: 16)
+                                ]),
+                            const SizedBox(height: 10),
+                            text
+                          ])
+                    : Row(children: [
+                        symbol,
+                        const SizedBox(width: 13),
+                        Expanded(
+                            child: Column(
+                                crossAxisAlignment: CrossAxisAlignment.start,
+                                children: [
+                              text,
+                              const SizedBox(height: 3),
+                              Text(detail,
+                                  style: const TextStyle(
+                                      fontSize: 14, height: 1.4))
+                            ])),
+                        const SizedBox(width: 8),
+                        const Icon(Icons.chevron_right_rounded, size: 21)
+                      ]))));
+  }
+}
+
+class _ProgressSummary extends StatelessWidget {
+  final List<_Attempt> attempts;
+  const _ProgressSummary(this.attempts);
+  @override
+  Widget build(BuildContext context) {
+    final hits = attempts.where((a) => a.correct).length;
+    final ratio = hits / attempts.length;
+    return Card(
+        margin: EdgeInsets.zero,
+        child: Padding(
+            padding: const EdgeInsets.all(18),
+            child: Wrap(
+                crossAxisAlignment: WrapCrossAlignment.center,
+                spacing: 18,
+                runSpacing: 14,
+                children: [
+                  SizedBox.square(
+                      dimension: 84,
+                      child: Stack(alignment: Alignment.center, children: [
+                        Positioned.fill(
+                            child: TweenAnimationBuilder<double>(
+                                tween: Tween(begin: 0.0, end: ratio),
+                                duration: _motion(context, 600),
+                                curve: Curves.easeOutCubic,
+                                builder: (context, t, _) =>
+                                    CircularProgressIndicator(
+                                        value: t,
+                                        backgroundColor:
+                                            const Color(0xffddecf1),
+                                        strokeCap: StrokeCap.round,
+                                        strokeWidth: 8,
+                                        color: _jade))),
+                        Text('${(ratio * 100).round()} %',
+                            style: const TextStyle(
+                                fontWeight: FontWeight.w800, fontSize: 16))
+                      ])),
+                  ConstrainedBox(
+                      constraints: const BoxConstraints(maxWidth: 190),
+                      child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            const Text('Réussite',
+                                style: TextStyle(
+                                    fontWeight: FontWeight.bold, fontSize: 18)),
+                            Text(
+                                '$hits bonnes réponses sur ${attempts.length} essais'),
+                          ]))
+                ])));
   }
 }

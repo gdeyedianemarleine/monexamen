@@ -123,8 +123,28 @@ def describe(key, lesson):
                 series=series)
 
 
+def proposals():
+    for row in json.loads(paper_catalog.read()):
+        if "proposal" not in row:
+            continue
+        item = row["proposal"]
+        yield dict(id="solution:" + item["id"] + ":" + row["series"],
+                   level=row["exam"], subject=row["subject"], series=row["series"],
+                   title="MISSION · " + row["year"] + " · " + row["title"], kind="Corrigé",
+                   reference=row["url"] + "#page=" + str(row["page"]),
+                   figure=item.get("figure"), limit=item.get("limit"),
+                   text="Proposition MISSION à relire · Corrigé non officiel\n\n" +
+                        (item["limit"] + "\n\n" if item.get("limit") else "") +
+                        (row.get("warning", "") + "\n\n" if row.get("warning") else "") +
+                        item["text"])
+
+
 def source(db, lookup, key):
     key = clean(key, 180)
+    if key.startswith("solution:"):
+        result = next((item for item in proposals() if item["id"] == key), None)
+        require(result, "Solution introuvable.")
+        return result
     if key in lookup:
         lesson = lookup[key]
         text = "\n\n".join(b["data"]["text"] for b in lesson["blocks"])
@@ -172,6 +192,7 @@ def handle(db, req, subjects, published):
     if action == "list":
         items = [dict(r) for r in db.execute("""SELECT id,title,subject,level,series,kind,reference
             FROM teaching_sources ORDER BY rowid DESC""")]
+        items.extend({k: v for k, v in item.items() if k != "text"} for item in proposals())
         items.extend(describe(k, v) for k, v in lookup.items())
         return {"sources": items}
     if action == "read":

@@ -540,6 +540,10 @@ class Handler(BaseHTTPRequestHandler):
             return self.respond(dict(role=role, lessons=rows))
         if self.controlled and not self.path.startswith("/app/"):
             raise Problem(404, "Introuvable")
+        if re.fullmatch(r"/figures/bac-[0-9]+[.]png", self.path):
+            path = WEB.parent / "mobile/assets" / self.path[1:]
+            check(path.is_file(), "Graphique absent.", 404)
+            return self.respond(path.read_bytes(), mime="image/png")
         if self.path == "/api/epreuves":
             import paper_catalog
             try:

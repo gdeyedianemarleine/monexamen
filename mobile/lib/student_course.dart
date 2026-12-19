@@ -80,7 +80,8 @@ extension _Course on _StudentState {
         return Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              if (visible) panel('Réponse', block['data']['answer']),
+              if (visible)
+                _Feedback(true, 'Réponse\n${block['data']['answer']}'),
               action(visible ? 'Masquer la réponse' : 'Retourner la carte', () {
                 draft[key] = visible ? 'hide' : 'show';
                 refresh();
@@ -181,9 +182,10 @@ extension _Course on _StudentState {
         ];
       case 23:
         return [
-          panel(title, doc['skill'], icon: Icons.school_outlined),
-          LinearProgressIndicator(value: (page + 1) / body.length),
-          panel('Bloc ${page + 1} / ${body.length}', content),
+          _StudyBanner(title, doc['skill'],
+              eyebrow: '${s.profile}  ·  ${s.subject}'),
+          _Prompt('Bloc ${page + 1} / ${body.length}', content,
+              position: page + 1, total: body.length, lesson: true),
           if (['card', 'lab', 'scale'].contains(body[page]['type']))
             interaction(body[page], title),
           if (body[page]['alt'] != '')
@@ -344,21 +346,20 @@ extension _Course on _StudentState {
         final d = q[i]['data'];
         final List? options = d['options'];
         return [
-          LinearProgressIndicator(value: i / q.length),
-          panel('Question ${i + 1} sur ${q.length}', d['text']),
+          _Prompt('Question ${i + 1} sur ${q.length}', d['text'],
+              total: q.length,
+              position: i + 1,
+              detail: '${q[i]['settings']['points']} pt'),
           if (options != null)
             for (final choice in options.asMap().entries)
-              ChoiceChip(
-                  label: Text(choice.value),
-                  selected: selected == choice.key,
-                  onSelected: (_) {
-                    selected = choice.key;
-                    refresh();
-                  })
+              _Answer(choice.key, choice.value, selected == choice.key, () {
+                selected = choice.key;
+                refresh();
+              })
           else
             field('response$i', 'Ta réponse', local: true),
           fold('Indice', doc['skill']),
-          action('Valider', () {
+          _Continue('Valider', () {
             if (quiz.length != i) return;
             final response = options != null
                 ? selected
@@ -375,17 +376,28 @@ extension _Course on _StudentState {
                   quiz.fold<int>(0, (a, b) => a + b), total, DateTime.now()));
               go(30);
             } else {
+              scroll.jumpTo(0);
               refresh();
             }
           }),
+          if (i > 0)
+            _Feedback(quiz.last > 0,
+                '${quiz.last > 0 ? "Bonne réponse !" : "À revoir"} · ${q[i - 1]['data']['feedback']}'),
         ];
       default:
+        final points = quiz.fold<int>(0, (a, b) => a + b);
+        final complete = quiz.length == q.length;
         return [
-          panel(
-              title,
-              quiz.length == q.length
-                  ? '${quiz.fold<int>(0, (a, b) => a + b)} / $total points'
-                  : 'Quiz en attente'),
+          _StudyBanner(
+              title, complete ? '$points / $total points' : 'Quiz en attente',
+              eyebrow: complete ? 'BILAN DU QUIZ' : s.subject,
+              badge: complete && points == total ? 'success' : 'book'),
+          if (complete)
+            _Feedback(
+                points == total,
+                points == total
+                    ? 'Toutes les réponses sont justes !'
+                    : 'Reprends les corrections avant ton prochain essai.'),
           for (final entry in quiz.asMap().entries)
             fold('${entry.key + 1}. ${entry.value} point(s)',
                 q[entry.key]['data']['feedback'],

@@ -167,6 +167,9 @@ extension _Exercise on _StudentState {
     switch (id) {
       case 31:
         return [
+          _StudyBanner('À toi de jouer',
+              '${available.length} questions pour préparer le ${s.exam}.',
+              eyebrow: 'ENTRAÎNEMENT'),
           field('searchEx', 'Rechercher une notion', live: true),
           Wrap(
               spacing: 8,
@@ -233,7 +236,7 @@ extension _Exercise on _StudentState {
         return [
           panel('Choisis ton niveau',
               'Commence par les multiples avant de travailler les équations.'),
-          choices('level', ['Tous', for (final b in _bank) b.level]),
+          choices('level', ['Tous', ..._bank.map((b) => b.level).toSet()]),
           for (final b
               in available.where((b) => b.level == s.value('level')).take(2))
             panel(b.topic, b.text),
@@ -241,24 +244,19 @@ extension _Exercise on _StudentState {
         ];
       case 34:
         return [
-          panel(ex.topic, ex.text),
+          _Prompt(ex.topic, ex.text, detail: '${ex.minutes} min'),
           Text(ex.answers.length == 1
               ? 'Choisis une seule réponse.'
               : 'Sélectionne toutes les réponses correctes.'),
           for (final option in ex.options.asMap().entries)
-            CheckboxListTile(
-                title: Text(option.value),
-                value: s.picks.contains(option.key),
-                onChanged: (v) {
-                  if (v == true) {
-                    if (ex.answers.length == 1) s.picks.clear();
-                    s.picks.add(option.key);
-                  } else {
-                    s.picks.remove(option.key);
-                  }
-                  refresh();
-                }),
-          action(
+            _Answer(option.key, option.value, s.picks.contains(option.key), () {
+              if (!s.picks.remove(option.key)) {
+                if (ex.answers.length == 1) s.picks.clear();
+                s.picks.add(option.key);
+              }
+              refresh();
+            }, multiple: ex.answers.length > 1),
+          _Continue(
               'Vérifier',
               s.picks.isEmpty || s.started == null
                   ? null
@@ -300,7 +298,7 @@ extension _Exercise on _StudentState {
         ];
       case 36:
         return [
-          panel(ex.topic, ex.text),
+          _Prompt(ex.topic, ex.text, detail: '${ex.minutes} min'),
           for (var i = 0; i < s.hints; i++)
             panel('Indice ${i + 1}', ex.steps[i]),
           action(
@@ -322,7 +320,10 @@ extension _Exercise on _StudentState {
         final result = s.attempts[s.focus], item = result.item;
         final next = available.toList();
         return [
-          panel(result.correct ? 'Bravo !' : 'À retravailler', result.summary),
+          _StudyBanner(
+              result.correct ? 'Bravo !' : 'À retravailler', result.summary,
+              badge: result.correct ? 'success' : 'book',
+              eyebrow: result.correct ? '+10 XP' : 'CORRECTION'),
           panel(item.text,
               'Réponse attendue · ${item.answers.map((i) => item.options[i]).join(', ')}\nTes choix · ${result.picks.map((i) => item.options[i]).join(', ')}'),
           for (final step in item.steps.asMap().entries)
@@ -341,7 +342,10 @@ extension _Exercise on _StudentState {
       case 38:
         final errors = s.attempts.where((a) => !a.correct);
         return [
-          if (errors.isEmpty) const Text('Pas d’erreur enregistrée.'),
+          if (errors.isEmpty)
+            const _StudyBanner('Pas d’erreur enregistrée.',
+                'Les questions à revoir apparaîtront ici.',
+                badge: 'success'),
           for (final a in errors)
             tile(a.item.topic, '${_date(a.date)} · Consulter la correction',
                 () => solution(s.attempts.indexOf(a))),
@@ -358,5 +362,209 @@ extension _Exercise on _StudentState {
           link(31),
         ];
     }
+  }
+}
+
+/// Énoncé commun au diagnostic, aux exercices et au lecteur.
+class _Prompt extends StatelessWidget {
+  const _Prompt(this.label, this.question,
+      {this.position = 0, this.total = 0, this.detail, this.lesson = false});
+  final String label, question;
+  final String? detail;
+  final int position, total;
+  final bool lesson;
+  @override
+  Widget build(BuildContext context) {
+    final tone = Theme.of(context).brightness == Brightness.dark
+        ? const Color(0xffafaaff)
+        : _indigo;
+    return Card(
+        margin: EdgeInsets.zero,
+        child: Padding(
+            padding: const EdgeInsets.all(19),
+            child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  Row(children: [
+                    CircleAvatar(
+                        radius: 18,
+                        backgroundColor: const Color(0xffebe9ff),
+                        child: Icon(
+                            lesson
+                                ? Icons.menu_book_rounded
+                                : Icons.psychology_alt_outlined,
+                            color: _indigo,
+                            size: 22)),
+                    const SizedBox(width: 10),
+                    Expanded(
+                        child: Text(label,
+                            style: TextStyle(
+                                color: tone,
+                                fontWeight: FontWeight.bold,
+                                fontSize: 14))),
+                    if (detail != null)
+                      Padding(
+                          padding: const EdgeInsets.only(left: 6),
+                          child: Text(detail!,
+                              style: TextStyle(
+                                  fontWeight: FontWeight.w600, color: tone)))
+                  ]),
+                  if (total > 0) ...[
+                    const SizedBox(height: 14),
+                    TweenAnimationBuilder<double>(
+                        duration: _motion(context, 260),
+                        curve: Curves.easeOutCubic,
+                        tween: Tween(begin: 0.0, end: position / total),
+                        builder: (context, t, _) => LinearProgressIndicator(
+                            value: t,
+                            color: tone,
+                            minHeight: 7,
+                            backgroundColor: tone.withValues(alpha: .12),
+                            borderRadius: BorderRadius.circular(6))),
+                  ],
+                  const SizedBox(height: 16),
+                  TweenAnimationBuilder<double>(
+                      key: ValueKey((position, question)),
+                      duration: _motion(context, 240),
+                      tween: Tween(begin: 0.0, end: 1.0),
+                      curve: Curves.easeOut,
+                      builder: (context, t, child) => Transform.translate(
+                          offset: Offset(0, 5 * (1 - t)),
+                          child: Opacity(opacity: .55 + .45 * t, child: child)),
+                      child: Text(question,
+                          style: TextStyle(
+                              fontSize: lesson ? 17 : 19,
+                              fontWeight:
+                                  lesson ? FontWeight.w400 : FontWeight.w700,
+                              height: lesson ? 1.55 : 1.34))),
+                ])));
+  }
+}
+
+class _Answer extends StatelessWidget {
+  const _Answer(this.index, this.value, this.chosen, this.onTap,
+      {this.multiple = false});
+  final int index;
+  final String value;
+  final bool chosen, multiple;
+  final VoidCallback onTap;
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final dark = theme.brightness == Brightness.dark;
+    final tone = dark ? const Color(0xffbab6ff) : _indigo;
+    final shape = BorderRadius.circular(17);
+    return Semantics(
+        button: true,
+        checked: chosen,
+        inMutuallyExclusiveGroup: !multiple,
+        child: AnimatedContainer(
+            duration: _motion(context, 180),
+            decoration: BoxDecoration(
+                color: chosen
+                    ? Color.alphaBlend(
+                        tone.withValues(alpha: .13), theme.colorScheme.surface)
+                    : theme.colorScheme.surface,
+                borderRadius: shape,
+                border: Border.all(
+                    width: chosen ? 2 : 1,
+                    color: chosen ? tone : theme.colorScheme.outlineVariant)),
+            child: Material(
+                type: MaterialType.transparency,
+                child: InkWell(
+                    borderRadius: shape,
+                    onTap: onTap,
+                    child: Padding(
+                        padding: EdgeInsets.symmetric(
+                            vertical: chosen ? 11 : 12,
+                            horizontal: chosen ? 13 : 14),
+                        child: Row(children: [
+                          ExcludeSemantics(
+                              child: AnimatedContainer(
+                                  duration: _motion(context, 180),
+                                  width: 33,
+                                  height: 33,
+                                  decoration: BoxDecoration(
+                                      color: chosen
+                                          ? _indigo
+                                          : const Color(0xffeeeffb),
+                                      borderRadius: BorderRadius.circular(
+                                          multiple ? 10 : 18)),
+                                  alignment: Alignment.center,
+                                  child: Text(String.fromCharCode(65 + index),
+                                      style: TextStyle(
+                                          fontWeight: FontWeight.w800,
+                                          color: chosen
+                                              ? Colors.white
+                                              : _indigo)))),
+                          const SizedBox(width: 13),
+                          Expanded(
+                              child: Text(value,
+                                  style: TextStyle(
+                                      fontWeight: chosen
+                                          ? FontWeight.w700
+                                          : FontWeight.w500,
+                                      height: 1.4,
+                                      fontSize: 16))),
+                          const SizedBox(width: 8),
+                          AnimatedScale(
+                              scale: chosen ? 1 : .85,
+                              duration: _motion(context, 180),
+                              curve: Curves.easeOutBack,
+                              child: Icon(
+                                  chosen
+                                      ? Icons.check_circle_rounded
+                                      : multiple
+                                          ? Icons
+                                              .check_box_outline_blank_rounded
+                                          : Icons
+                                              .radio_button_unchecked_rounded,
+                                  color: chosen
+                                      ? tone
+                                      : theme.colorScheme.outline))
+                        ]))))));
+  }
+}
+
+class _Feedback extends StatelessWidget {
+  const _Feedback(this.correct, this.text);
+  final bool correct;
+  final String text;
+  @override
+  Widget build(BuildContext context) {
+    final color = correct ? _jade : const Color(0xff8d4c0d);
+    return Semantics(
+        liveRegion: true,
+        child: TweenAnimationBuilder<double>(
+            tween: Tween(begin: 0.0, end: 1.0),
+            duration: _motion(context, 280),
+            curve: Curves.easeOutCubic,
+            builder: (context, t, child) => Opacity(
+                opacity: t,
+                child: Transform.translate(
+                    offset: Offset(0, 8 * (1 - t)), child: child)),
+            child: Container(
+                padding: const EdgeInsets.all(14),
+                decoration: BoxDecoration(
+                    color: correct
+                        ? const Color(0xffd9f7ed)
+                        : const Color(0xffffedce),
+                    borderRadius: BorderRadius.circular(15)),
+                child: Row(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Icon(
+                          correct
+                              ? Icons.check_circle_rounded
+                              : Icons.tips_and_updates_outlined,
+                          color: color),
+                      const SizedBox(width: 11),
+                      Expanded(
+                          child: Text(text,
+                              style: TextStyle(
+                                  fontWeight: FontWeight.w600,
+                                  color: color,
+                                  height: 1.45)))
+                    ]))));
   }
 }

@@ -288,7 +288,13 @@ export function mountBank(root, { subjects, request, openDraft, toast }) {
         el(
           "span",
           "pill",
-          browsing ? [s.kind, s.year].filter(Boolean).join(" · ") : s.kind,
+          browsing
+            ? [s.kind, s.year].filter(Boolean).join(" · ")
+            : s.id.startsWith("solution:")
+              ? s.limit
+                ? "Solution à compléter"
+                : "Solution MISSION"
+              : s.kind,
         ),
         el(
           "small",
@@ -327,21 +333,39 @@ export function mountBank(root, { subjects, request, openDraft, toast }) {
         };
         details.append(el("label", "bank-check", box, name));
         const read = button("Lire", "", () => {
-          if (item.querySelector("pre")) {
+          if (item.querySelector(".bank-reading")) {
             item.querySelector(".bank-reading").remove();
             read.textContent = "Lire";
             return;
           }
           run(async () => {
             const { source } = await request({ action: "read", id: s.id });
-            item.append(
-              el(
-                "div",
-                "bank-reading",
-                link(source.reference),
-                el("pre", "", source.text),
-              ),
-            );
+            const reading = el("div", "bank-reading", link(source.reference));
+            if (source.id.startsWith("solution:")) {
+              if (/^bac-[0-9]+[.]png$/.test(source.figure)) {
+                const image = el("img", "bank-figure");
+                image.alt = "Graphique de correction " + source.title;
+                image.src = "/figures/" + source.figure;
+                const zoom = el("a", "", image);
+                zoom.href = image.src;
+                zoom.target = "_blank";
+                zoom.rel = "noopener noreferrer";
+                reading.append(zoom);
+              }
+              const [intro, ...sections] = source.text.split(/^## /m);
+              reading.append(el("p", "bank-intro", intro));
+              for (const section of sections) {
+                const [heading, ...lines] = section.trim().split("\n");
+                const details = el(
+                  "details",
+                  "bank-section",
+                  el("summary", "", heading),
+                  el("p", "", lines.join("\n")),
+                );
+                reading.append(details);
+              }
+            } else reading.append(el("pre", "", source.text));
+            item.append(reading);
             read.textContent = "Fermer";
           });
         });

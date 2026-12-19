@@ -1,4 +1,6 @@
-import 'package:mission_reader/student.dart' show preloadStudentLessons;
+import 'package:mission_reader/design.dart';
+import 'package:mission_reader/student.dart'
+    show preloadStudentLessons, preloadStudentPapers;
 import 'dart:io';
 import 'dart:ui' as ui;
 import 'package:flutter/rendering.dart';
@@ -14,6 +16,7 @@ void main() {
   const output = String.fromEnvironment('MISSION_GALLERY');
   setUpAll(() async {
     await preloadStudentLessons();
+    await preloadStudentPapers();
     final roboto = FontLoader('Roboto')
       ..addFont(rootBundle.load('assets/fonts/Roboto-Regular.ttf'))
       ..addFont(rootBundle.load('assets/fonts/Roboto-Bold.ttf'));
@@ -38,10 +41,7 @@ void main() {
       await tester.pumpWidget(RepaintBoundary(
           key: boundary,
           child: MaterialApp(
-              theme: ThemeData(
-                  fontFamily: 'Roboto',
-                  fontFamilyFallback: const ['DejaVu'],
-                  colorSchemeSeed: const Color(0xFF4338CA)),
+              theme: missionTheme(),
               debugShowCheckedModeBanner: false,
               home: screenFor(id, (_) {}))));
       await tester.pump(const Duration(milliseconds: 350));

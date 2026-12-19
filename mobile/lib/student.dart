@@ -1,3 +1,4 @@
+import 'design.dart';
 import 'dart:async';
 import 'dart:convert';
 import 'account.dart' show account;
@@ -92,7 +93,20 @@ const _icons = [
   Icons.edit_outlined,
   Icons.history_edu_outlined
 ];
-const _series = ['A1', 'A2', 'C', 'D'];
+const _series = [
+  'A1',
+  'A2',
+  'C',
+  'D',
+  'A',
+  'B',
+  'E',
+  'F',
+  'F1',
+  'F2',
+  'F4',
+  'GC2'
+];
 const _days = ['Lun', 'Mar', 'Mer', 'Jeu', 'Ven', 'Sam', 'Dim'];
 String _date(DateTime value) => '${value.day}/${value.month}/${value.year}';
 
@@ -248,9 +262,7 @@ class _StudentState extends State<_Student> with WidgetsBindingObserver {
   }
 
   void notice(String message) {
-    ScaffoldMessenger.of(context)
-      ..hideCurrentSnackBar()
-      ..showSnackBar(SnackBar(content: Text(message)));
+    missionToast(context, message);
   }
 
   void toggle(String key) {
@@ -309,10 +321,7 @@ class _StudentState extends State<_Student> with WidgetsBindingObserver {
       maxLines: lines,
       maxLength: lines > 1 ? 2000 : 100,
       keyboardType: number ? TextInputType.number : TextInputType.text,
-      decoration: InputDecoration(
-          labelText: label,
-          border: const OutlineInputBorder(),
-          counterText: ''),
+      decoration: InputDecoration(labelText: label, counterText: ''),
       onChanged: (v) {
         values[key] = v;
         if (key == "searchEx") s.values.remove("offset");
@@ -413,15 +422,8 @@ class _StudentState extends State<_Student> with WidgetsBindingObserver {
     if (!initialized)
       return const Scaffold(body: Center(child: CircularProgressIndicator()));
     final dark = s.flags.contains('dark');
-    final theme = ThemeData(
-      useMaterial3: true,
-      colorScheme: ColorScheme.fromSeed(
-          seedColor: const Color(0xff4338ca),
-          brightness: dark ? Brightness.dark : Brightness.light,
-          contrastLevel: s.flags.contains('contrast') ? 1 : 0),
-      scaffoldBackgroundColor:
-          dark ? const Color(0xff101327) : const Color(0xfff6f7fc),
-    );
+    final theme =
+        missionTheme(dark: dark, contrast: s.flags.contains('contrast'));
     return Theme(
         data: theme,
         child: PopScope(
@@ -453,43 +455,59 @@ class _StudentState extends State<_Student> with WidgetsBindingObserver {
                                   padding:
                                       const EdgeInsets.fromLTRB(18, 12, 18, 40),
                                   children: [
-                                    Container(
-                                        padding: const EdgeInsets.symmetric(
-                                            horizontal: 18, vertical: 16),
-                                        decoration: BoxDecoration(
-                                            borderRadius:
-                                                BorderRadius.circular(20),
-                                            gradient: const LinearGradient(
-                                                colors: [
-                                                  Color(0xff322694),
-                                                  Color(0xff5847d9)
+                                    if (!const {
+                                      1,
+                                      3,
+                                      4,
+                                      6,
+                                      11,
+                                      14,
+                                      31,
+                                      16,
+                                      23,
+                                      29,
+                                      30,
+                                      34,
+                                      37
+                                    }.contains(id))
+                                      Container(
+                                          padding: const EdgeInsets.symmetric(
+                                              horizontal: 18, vertical: 16),
+                                          decoration: BoxDecoration(
+                                              borderRadius:
+                                                  BorderRadius.circular(20),
+                                              gradient: const LinearGradient(
+                                                  colors: [
+                                                    Color(0xff322694),
+                                                    Color(0xff5847d9)
+                                                  ])),
+                                          child: Row(children: [
+                                            Icon(_icons[group],
+                                                color: Colors.white, size: 32),
+                                            const SizedBox(width: 14),
+                                            Expanded(
+                                                child: Column(
+                                                    crossAxisAlignment:
+                                                        CrossAxisAlignment
+                                                            .start,
+                                                    children: [
+                                                  Text(_groups[group],
+                                                      style: const TextStyle(
+                                                          color: Colors.white,
+                                                          fontWeight:
+                                                              FontWeight.bold,
+                                                          fontSize: 17)),
+                                                  Text(
+                                                      '${s.profile}  •  ${s.value('year', '2026–2027')}',
+                                                      style: const TextStyle(
+                                                          color: Color(
+                                                              0xffeeeaff))),
                                                 ])),
-                                        child: Row(children: [
-                                          Icon(_icons[group],
-                                              color: Colors.white, size: 32),
-                                          const SizedBox(width: 14),
-                                          Expanded(
-                                              child: Column(
-                                                  crossAxisAlignment:
-                                                      CrossAxisAlignment.start,
-                                                  children: [
-                                                Text(_groups[group],
-                                                    style: const TextStyle(
-                                                        color: Colors.white,
-                                                        fontWeight:
-                                                            FontWeight.bold,
-                                                        fontSize: 17)),
-                                                Text(
-                                                    '${s.profile}  •  ${s.value('year', '2026–2027')}',
-                                                    style: const TextStyle(
-                                                        color:
-                                                            Color(0xffeeeaff))),
-                                              ])),
-                                          Text(
-                                              'E${id.toString().padLeft(3, '0')}',
-                                              style: const TextStyle(
-                                                  color: Colors.white)),
-                                        ])),
+                                            Text(
+                                                'E${id.toString().padLeft(3, '0')}',
+                                                style: const TextStyle(
+                                                    color: Colors.white)),
+                                          ])),
                                     if (s.failed || s.unreadable)
                                       const Text(
                                           'Sauvegarde locale indisponible. Les nouveaux progrès peuvent être perdus.'),

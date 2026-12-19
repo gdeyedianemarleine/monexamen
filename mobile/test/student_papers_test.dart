@@ -28,6 +28,13 @@ class _Fixture extends CachingAssetBundle {
           'series': series,
           'subject': 'Électricité',
           'title': 'Document $series',
+          if (series == 'F2')
+            'proposal': {
+              'id': 'bac-48',
+              'text':
+                  '## Démarche\nMesurer le courant.\n## Résultat\nUn milliampère.',
+              'limit': 'Une annexe manque.'
+            },
           'kind': ['F1', 'F2', 'GC2'].contains(series) ? 'annale' : 'exemple',
           if (series == 'F1')
             'warning': 'Contrôle la formule avant utilisation.',
@@ -112,6 +119,20 @@ void main() {
     await t.tap(button);
     await t.pumpAndSettle();
   }
+
+  testWidgets('Corrigé MISSION hors ligne et références distinctes', (t) async {
+    await open(t);
+    await tap(t, 'BAC');
+    await tap(t, 'Solutions MISSION');
+    expect(find.text('Document F1'), findsNothing);
+    await tap(t, 'Document F2');
+    await tap(t, 'Lire la solution MISSION');
+    expect(find.text('Une annexe manque.'), findsOneWidget);
+    expect(find.text('Démarche'), findsOneWidget);
+    await tap(t, 'Résultat');
+    expect(find.text('Un milliampère.'), findsOneWidget);
+    expect(find.text('Corrigé complet'), findsNothing);
+  });
 
   testWidgets('Séries distinctes, absence explicite et lien paginé', (t) async {
     String? copied;

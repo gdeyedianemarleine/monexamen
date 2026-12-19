@@ -1,3 +1,4 @@
+import 'design.dart';
 // Interactive student workspaces. Private demonstration data is never posted.
 import 'dart:async';
 import 'dart:convert';
@@ -338,8 +339,8 @@ class _Panel extends State<_Workspace> {
                             padding: const EdgeInsets.all(20),
                             decoration: BoxDecoration(
                                 gradient: LinearGradient(colors: [
-                                  accent,
-                                  Color.lerp(accent, Colors.black, .25)!
+                                  Color.lerp(accent, ink, .50)!,
+                                  accent
                                 ]),
                                 borderRadius: BorderRadius.circular(22)),
                             child: DefaultTextStyle.merge(
@@ -373,7 +374,9 @@ class _Panel extends State<_Workspace> {
                               padding: const EdgeInsets.only(top: 12),
                               child: Semantics(
                                   liveRegion: true,
-                                  child: card([text(notice)]))),
+                                  child: Reveal(
+                                      key: ValueKey(notice),
+                                      child: card([text(notice)])))),
                         for (final w in content)
                           Padding(
                               padding: const EdgeInsets.only(top: 14),

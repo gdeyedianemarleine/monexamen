@@ -23,11 +23,15 @@ extension _Access on _StudentState {
   Widget secretField() => TextField(
       controller: secret,
       obscureText: !revealed,
+      textInputAction: TextInputAction.done,
+      onSubmitted: (_) {
+        if (id != 4 || draft['consent'] == 'yes') authenticate();
+      },
       enableSuggestions: false,
       autocorrect: false,
       decoration: InputDecoration(
           labelText: id == 6 ? 'Nouveau mot de passe' : 'Mot de passe',
-          border: const OutlineInputBorder(),
+          prefixIcon: const Icon(Icons.lock_outline_rounded),
           suffixIcon: IconButton(
               tooltip: 'Afficher ou masquer',
               onPressed: () {
@@ -105,13 +109,13 @@ extension _Access on _StudentState {
     switch (id) {
       case 1:
         return [
-          panel(
+          _StudyBanner(
               'MISSION BEPC & BAC',
               account.id != null
                   ? 'Session ouverte.'
                   : 'Bienvenue dans ton espace de révision.',
-              icon: Icons.school_outlined),
-          action(
+              eyebrow: 'BIENVENUE'),
+          _Continue(
               'Continuer',
               () => go(account.id != null
                   ? 11
@@ -160,9 +164,11 @@ extension _Access on _StudentState {
               step == 2 ? 'Créer un compte' : 'Suivant',
               () => step == 2
                   ? finishTour(4)
-                  : pages.nextPage(
-                      duration: const Duration(milliseconds: 220),
-                      curve: Curves.easeOut)),
+                  : MediaQuery.disableAnimationsOf(context)
+                      ? pages.jumpToPage(step + 1)
+                      : pages.nextPage(
+                          duration: const Duration(milliseconds: 220),
+                          curve: Curves.easeOut)),
           action('Passer à la connexion', () => finishTour(3), secondary: true),
         ];
       case 3:
@@ -175,7 +181,7 @@ extension _Access on _StudentState {
             action('Se déconnecter', busy ? null : logout),
           ];
         return [
-          panel(
+          _StudyBanner(
               id == 4
                   ? 'Un compte avec pseudonyme'
                   : id == 6
@@ -183,43 +189,79 @@ extension _Access on _StudentState {
                       : 'Retrouver mon espace',
               id == 6
                   ? 'Saisis le code unique reçu lors de la création de ton compte puis choisis un nouveau mot de passe.'
-                  : 'Utilise un pseudonyme, jamais ton vrai nom. Les informations de connexion sont transmises au serveur. Les progrès restent sur cet appareil.',
-              icon: Icons.lock_outline),
-          field('login', 'Identifiant', local: true),
-          if (id == 6)
-            TextFormField(
-              obscureText: true,
-              enableSuggestions: false,
-              autocorrect: false,
-              decoration: const InputDecoration(
-                  labelText: 'Code de récupération',
-                  border: OutlineInputBorder()),
-              onChanged: (v) => draft['code'] = v,
-            ),
-          secretField(),
-          const Text(
-              'Identifiant de 3 à 32 caractères (lettres sans accent, chiffres, - ou _). Mot de passe de 10 à 128 caractères.'),
-          if (id == 4)
-            CheckboxListTile(
-                title: const Text(
-                    'Je comprends que le profil et les réponses sont enregistrés sans chiffrement dans cet appareil.'),
-                value: draft['consent'] == 'yes',
-                onChanged: (v) {
-                  draft['consent'] = v == true ? 'yes' : 'no';
-                  refresh(save: false);
-                }),
-          action(
-              id == 3
-                  ? 'Se connecter'
+                  : 'Utilise un pseudonyme, jamais ton vrai nom.',
+              badge: 'access',
+              eyebrow: id == 6
+                  ? 'RÉCUPÉRATION'
                   : id == 4
-                      ? 'Créer mon compte'
-                      : 'Réinitialiser le mot de passe',
-              busy ? null : authenticate),
-          if (id == 3) ...[
-            link(4),
-            link(6, 'Mot de passe oublié ?'),
-            link(11, 'Continuer sans compte')
-          ] else
+                      ? 'INSCRIPTION'
+                      : 'CONNEXION'),
+          Card(
+              margin: EdgeInsets.zero,
+              child: Padding(
+                  padding: const EdgeInsets.all(18),
+                  child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        TextFormField(
+                            key: const ValueKey('login'),
+                            initialValue: draft['login'],
+                            enableSuggestions: false,
+                            autocorrect: false,
+                            textInputAction: TextInputAction.next,
+                            decoration: const InputDecoration(
+                                labelText: 'Identifiant',
+                                prefixIcon: Icon(Icons.person_outline_rounded)),
+                            onChanged: (value) => draft['login'] = value),
+                        const SizedBox(height: 16),
+                        if (id == 6)
+                          TextFormField(
+                            obscureText: true,
+                            enableSuggestions: false,
+                            autocorrect: false,
+                            decoration: const InputDecoration(
+                                labelText: 'Code de récupération',
+                                border: OutlineInputBorder()),
+                            onChanged: (v) => draft['code'] = v,
+                          ),
+                        if (id == 6) const SizedBox(height: 16),
+                        secretField(),
+                        const SizedBox(height: 10),
+                        const Text(
+                            'Identifiant de 3 à 32 caractères (lettres sans accent, chiffres, - ou _). Mot de passe de 10 à 128 caractères.',
+                            style: TextStyle(fontSize: 12, height: 1.5)),
+                        if (id == 4)
+                          CheckboxListTile(
+                              title: const Text(
+                                  'Je comprends que le profil et les réponses sont enregistrés sans chiffrement dans cet appareil.'),
+                              value: draft['consent'] == 'yes',
+                              onChanged: (v) {
+                                draft['consent'] = v == true ? 'yes' : 'no';
+                                refresh(save: false);
+                              }),
+                        const SizedBox(height: 16),
+                        _Continue(
+                            id == 3
+                                ? 'Se connecter'
+                                : id == 4
+                                    ? 'Créer mon compte'
+                                    : 'Réinitialiser le mot de passe',
+                            busy ? null : authenticate,
+                            loading: busy),
+                        if (id == 3)
+                          TextButton(
+                              onPressed: () => go(6),
+                              child: const Text('Mot de passe oublié ?')),
+                      ]))),
+          const Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Icon(Icons.privacy_tip_outlined, size: 18),
+            SizedBox(width: 8),
+            Expanded(
+                child: Text(
+                    'Les informations de connexion sont transmises au serveur. Tes progrès restent sur cet appareil sauf sauvegarde volontaire.',
+                    style: TextStyle(fontSize: 12, height: 1.45)))
+          ]),
+          if (id == 3) ...[link(4), link(11, 'Continuer sans compte')] else
             link(3),
         ];
       case 5:
@@ -275,8 +317,9 @@ extension _Access on _StudentState {
       default:
         if (s.diagnostic.length == _pretest.length)
           return [
-            panel('Diagnostic terminé',
-                '${s.diagnostic.where((v) => v == 1).length} sur ${_pretest.length} réponses justes.'),
+            _StudyBanner('Diagnostic terminé',
+                '${s.diagnostic.where((v) => v == 1).length} sur ${_pretest.length} réponses justes.',
+                badge: 'success'),
             action('Découvrir mon espace', () => go(11)),
             action('Recommencer', () {
               s.diagnostic.clear();
@@ -286,9 +329,8 @@ extension _Access on _StudentState {
         final index = s.diagnostic.length;
         final question = _pretest[index];
         return [
-          LinearProgressIndicator(value: s.diagnostic.length / _pretest.length),
-          panel('Question ${s.diagnostic.length + 1} sur ${_pretest.length}',
-              question.$1),
+          _Prompt('Question ${index + 1} sur ${_pretest.length}', question.$1,
+              position: index + 1, total: _pretest.length),
           for (final option in question.$2.asMap().entries)
             action(option.value, () {
               if (s.diagnostic.length != index) return;
@@ -357,4 +399,305 @@ extension _Access on _StudentState {
       }),
     ];
   }
+}
+
+const _ink = Color(0xff162348);
+const _indigo = Color(0xff5145cd);
+const _jade = Color(0xff08776e);
+const _gold = Color(0xffffc95e);
+
+Duration _motion(BuildContext context, int ms) =>
+    MediaQuery.disableAnimationsOf(context)
+        ? Duration.zero
+        : Duration(milliseconds: ms);
+
+/// Une chouette étudiante, dessinée à l’échelle du bandeau, avec des détails
+/// différents pour l’accueil, l’accès au compte et les bilans.
+class _Scholar extends CustomPainter {
+  const _Scholar(this.badge);
+  final String badge;
+  @override
+  void paint(Canvas canvas, Size size) {
+    canvas.scale(size.width / 156, size.height / 156);
+    final brush = Paint()
+      ..strokeCap = StrokeCap.round
+      ..strokeJoin = StrokeJoin.round;
+    void fill(Path path, Color color) => canvas.drawPath(
+        path,
+        brush
+          ..style = PaintingStyle.fill
+          ..color = color);
+    void oval(double x, double y, double w, double h, Color c) =>
+        canvas.drawOval(
+            Rect.fromCenter(center: Offset(x, y), width: w, height: h),
+            brush
+              ..style = PaintingStyle.fill
+              ..color = c);
+    void line(Offset a, Offset b, double width, Color c) => canvas.drawLine(
+        a,
+        b,
+        brush
+          ..color = c
+          ..strokeWidth = width
+          ..style = PaintingStyle.stroke);
+    void star(double x, double y, double r) {
+      fill(
+          Path()
+            ..moveTo(x, y - r)
+            ..quadraticBezierTo(x + 1, y - 1, x + r * .8, y)
+            ..quadraticBezierTo(x + 1, y + 1, x, y + r)
+            ..quadraticBezierTo(x - 1, y + 1, x - r * .8, y)
+            ..quadraticBezierTo(x - 1, y - 1, x, y - r),
+          _gold);
+    }
+
+    const snow = Color(0xfff8fbff),
+        aqua = Color(0xff72e7dc),
+        iris = Color(0xffb2b5ff);
+    oval(77, 78, 126, 126, const Color(0x20ffffff));
+    oval(77, 141, 101, 13, const Color(0x33111a41));
+    star(20, 43, 10);
+    star(142, 76, 8);
+    star(111, 13, 5);
+    oval(12, 97, 5, 5, aqua);
+    oval(131, 30, 6, 6, aqua);
+    // Silhouette, ventre et ailes.
+    oval(78, 94, 90, 91, _ink);
+    oval(78, 104, 64, 65, aqua);
+    for (final x in [61.0, 76.0, 91.0]) {
+      line(Offset(x - 3, 100), Offset(x, 103), 3, _jade);
+      line(Offset(x, 103), Offset(x + 3, 100), 3, _jade);
+    }
+    for (final right in [false, true]) {
+      canvas.save();
+      if (right) {
+        canvas.translate(156, 0);
+        canvas.scale(-1, 1);
+      }
+      fill(
+          Path()
+            ..moveTo(48, 82)
+            ..quadraticBezierTo(20, 90, 22, 123)
+            ..quadraticBezierTo(49, 118, 48, 82),
+          const Color(0xff303b81));
+      fill(
+          Path()
+            ..moveTo(33, 63)
+            ..lineTo(31, 32)
+            ..lineTo(68, 50)
+            ..close(),
+          _ink);
+      canvas.restore();
+    }
+    oval(78, 67, 98, 69, _ink);
+    for (final x in [57.0, 99.0]) {
+      oval(x, 69, 49, 48, snow);
+      oval(x, 69, 42, 42, _gold);
+      oval(x, 69, 36, 36, snow);
+      if (badge == 'success') {
+        canvas.drawArc(
+            Rect.fromCenter(center: Offset(x, 73), width: 16, height: 14),
+            3.38,
+            2.66,
+            false,
+            brush
+              ..strokeWidth = 4
+              ..style = PaintingStyle.stroke
+              ..color = _ink);
+      } else {
+        oval(x - 2, 69, 17, 21, _ink);
+        oval(x - 5, 65, 6, 6, snow);
+      }
+    }
+    fill(
+        Path()
+          ..moveTo(70, 80)
+          ..lineTo(86, 80)
+          ..lineTo(78, 91)
+          ..close(),
+        const Color(0xffff9343));
+    // Mortier et pompon.
+    fill(
+        Path()
+          ..moveTo(50, 26)
+          ..lineTo(106, 26)
+          ..lineTo(106, 46)
+          ..quadraticBezierTo(77, 38, 50, 46)
+          ..close(),
+        const Color(0xff303b81));
+    fill(
+        Path()
+          ..moveTo(21, 27)
+          ..lineTo(76, 9)
+          ..lineTo(134, 27)
+          ..lineTo(76, 42)
+          ..close(),
+        _ink);
+    line(const Offset(76, 26), const Offset(126, 33), 2.5, _gold);
+    line(const Offset(126, 33), const Offset(126, 54), 2.5, _gold);
+    oval(126, 55, 7, 12, _gold);
+    if (badge == 'access') {
+      canvas.drawRRect(
+          RRect.fromRectAndRadius(
+              const Rect.fromLTWH(65, 99, 26, 25), const Radius.circular(12)),
+          brush
+            ..style = PaintingStyle.stroke
+            ..strokeWidth = 6
+            ..color = snow);
+      canvas.drawRRect(
+          RRect.fromRectAndRadius(
+              const Rect.fromLTWH(54, 110, 48, 33), const Radius.circular(7)),
+          brush
+            ..style = PaintingStyle.fill
+            ..color = _gold);
+      oval(78, 123, 8, 8, _ink);
+      line(const Offset(78, 125), const Offset(78, 132), 4, _ink);
+    } else if (badge == 'success') {
+      oval(78, 122, 46, 46, _gold);
+      oval(78, 122, 36, 36, const Color(0xffffa744));
+      line(const Offset(67, 122), const Offset(75, 129), 5, snow);
+      line(const Offset(75, 129), const Offset(89, 114), 5, snow);
+      star(29, 134, 9);
+      star(130, 110, 9);
+    } else {
+      for (final right in [false, true]) {
+        canvas.save();
+        if (right) {
+          canvas.translate(156, 0);
+          canvas.scale(-1, 1);
+        }
+        fill(
+            Path()
+              ..moveTo(30, 104)
+              ..lineTo(78, 115)
+              ..lineTo(78, 146)
+              ..lineTo(30, 135)
+              ..close(),
+            iris);
+        fill(
+            Path()
+              ..moveTo(35, 99)
+              ..quadraticBezierTo(60, 99, 78, 112)
+              ..lineTo(78, 142)
+              ..quadraticBezierTo(59, 131, 35, 130)
+              ..close(),
+            snow);
+        for (final y in [110.0, 118.0])
+          line(Offset(44, y), Offset(68, y + 5), 2.5, iris);
+        oval(33, 118, 13, 21, _ink);
+        canvas.restore();
+      }
+    }
+  }
+
+  @override
+  bool shouldRepaint(_Scholar oldDelegate) => oldDelegate.badge != badge;
+}
+
+class _StudyBanner extends StatelessWidget {
+  const _StudyBanner(this.title, this.description,
+      {this.badge = 'book', this.eyebrow, this.child});
+  final String title, description, badge;
+  final String? eyebrow;
+  final Widget? child;
+  @override
+  Widget build(BuildContext context) {
+    final teal = badge == 'success';
+    return Container(
+        decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(26),
+            gradient: LinearGradient(
+                begin: Alignment.topLeft,
+                end: Alignment.bottomRight,
+                colors: teal
+                    ? const [Color(0xff06595f), _jade]
+                    : const [Color(0xff282360), _indigo])),
+        padding: const EdgeInsets.all(19),
+        child: LayoutBuilder(builder: (context, space) {
+          final compact = space.maxWidth < 218 ||
+              MediaQuery.textScalerOf(context).scale(16) > 23;
+          final side = compact
+              ? 80.0
+              : (space.maxWidth * .36).clamp(92.0, 148.0).toDouble();
+          final art = ExcludeSemantics(
+              child: TweenAnimationBuilder<double>(
+                  duration: _motion(context, 460),
+                  curve: Curves.easeOutCubic,
+                  tween: Tween(begin: 0.0, end: 1.0),
+                  builder: (context, t, child) => Transform.translate(
+                      offset: Offset(0, 10 * (1 - t)),
+                      child:
+                          Transform.rotate(angle: (t - 1) * .12, child: child)),
+                  child: RepaintBoundary(
+                      child: CustomPaint(
+                          size: Size.square(side), painter: _Scholar(badge)))));
+          final heading =
+              Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            if (eyebrow != null) ...[
+              Text(eyebrow!,
+                  style: const TextStyle(
+                      color: _gold,
+                      letterSpacing: 1.1,
+                      fontWeight: FontWeight.w800,
+                      fontSize: 11)),
+              const SizedBox(height: 7)
+            ],
+            Text(title,
+                style: TextStyle(
+                    fontWeight: FontWeight.w800,
+                    fontSize: space.maxWidth > 380 ? 26 : 21,
+                    letterSpacing: -.5,
+                    height: 1.18,
+                    color: Colors.white)),
+            if (description.isNotEmpty) ...[
+              const SizedBox(height: 7),
+              Text(description,
+                  style: const TextStyle(
+                      color: Color(0xfff3f3ff), height: 1.4, fontSize: 14))
+            ]
+          ]);
+          return Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                if (compact) ...[Center(child: art), heading] else
+                  Row(children: [
+                    Expanded(child: heading),
+                    const SizedBox(width: 6),
+                    art
+                  ]),
+                if (child != null) ...[const SizedBox(height: 14), child!]
+              ]);
+        }));
+  }
+}
+
+/// Commande principale avec état d’attente et retour tactile natif.
+class _Continue extends StatelessWidget {
+  const _Continue(this.label, this.onPressed,
+      {this.onDark = false, this.loading = false});
+  final String label;
+  final VoidCallback? onPressed;
+  final bool onDark, loading;
+  @override
+  Widget build(BuildContext context) => FilledButton(
+      style: FilledButton.styleFrom(
+          backgroundColor: onDark ? _gold : _indigo,
+          foregroundColor: onDark ? _ink : Colors.white,
+          padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 15),
+          shape:
+              RoundedRectangleBorder(borderRadius: BorderRadius.circular(16))),
+      onPressed: onPressed,
+      child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+        Flexible(
+            child: Text(label,
+                textAlign: TextAlign.center,
+                style: const TextStyle(
+                    fontWeight: FontWeight.w700, fontSize: 15))),
+        const SizedBox(width: 10),
+        if (loading)
+          const SizedBox.square(
+              dimension: 18, child: CircularProgressIndicator(strokeWidth: 2))
+        else
+          const Icon(Icons.arrow_forward_rounded, size: 20)
+      ]));
 }

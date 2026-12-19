@@ -1,3 +1,4 @@
+import 'design.dart';
 import 'package:flutter/material.dart';
 import 'catalog.dart';
 import 'lab.dart';
@@ -61,109 +62,341 @@ class _DirectoryState extends State<Directory> {
     ];
     return Scaffold(
       appBar: AppBar(
-        title: const Text('MISSION BEPC & BAC',
-            style: TextStyle(fontWeight: FontWeight.w800, fontSize: 18)),
-        leading: Icon(Icons.auto_stories_rounded, color: color.primary),
+        toolbarHeight: 68,
+        leading: Padding(
+            padding: const EdgeInsets.only(left: 14, top: 13, bottom: 13),
+            child: Container(
+                decoration: BoxDecoration(
+                    borderRadius: BorderRadius.circular(14),
+                    gradient: const LinearGradient(
+                        colors: [iris, Color(0xff30218f)],
+                        begin: Alignment.topLeft,
+                        end: Alignment.bottomRight)),
+                child: const Icon(Icons.auto_stories_rounded,
+                    color: Colors.white, size: 24))),
+        title: const FittedBox(
+            fit: BoxFit.scaleDown,
+            child: Text('MISSION BEPC & BAC',
+                style: TextStyle(
+                    fontSize: 17,
+                    fontWeight: FontWeight.w900,
+                    letterSpacing: -.6))),
+        actions: [
+          IconButton(
+              tooltip: 'Notifications',
+              onPressed: () => go(14),
+              icon: const Icon(Icons.notifications_none_rounded)),
+          Padding(
+              padding: const EdgeInsets.only(right: 10),
+              child: IconButton.filledTonal(
+                  tooltip: 'Connexion',
+                  onPressed: () => go(3),
+                  icon: const Icon(Icons.person_outline_rounded)))
+        ],
       ),
-      body: Center(
-          child: ConstrainedBox(
-        constraints: const BoxConstraints(maxWidth: 980),
-        child: ListView(padding: const EdgeInsets.all(16), children: [
-          Container(
-            padding: const EdgeInsets.all(22),
-            decoration: BoxDecoration(
-              borderRadius: BorderRadius.circular(24),
-              gradient: const LinearGradient(
-                  colors: [Color(0xff312e81), Color(0xff5441d8)]),
-            ),
-            child:
-                Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              const Text('MON ESPACE DE RÉVISION',
-                  style: TextStyle(
-                      color: Color(0xffffdf89),
-                      letterSpacing: 1.5,
-                      fontWeight: FontWeight.bold,
-                      fontSize: 12)),
-              const SizedBox(height: 10),
-              const Text('Que veux-tu apprendre aujourd’hui ?',
-                  style: TextStyle(
-                      color: Colors.white,
-                      fontWeight: FontWeight.w800,
-                      fontSize: 26,
-                      height: 1.15)),
-              const SizedBox(height: 18),
-              Wrap(spacing: 10, runSpacing: 10, children: [
-                FilledButton.icon(
-                    style: FilledButton.styleFrom(
-                        backgroundColor: Colors.white,
-                        foregroundColor: color.primary),
-                    onPressed: () => go(151),
-                    icon: const Icon(Icons.menu_book),
-                    label: const Text('Mes leçons')),
-                FilledButton.tonalIcon(
-                    onPressed: () => go(152),
-                    icon: const Icon(Icons.science_outlined),
-                    label: const Text('Laboratoire')),
-              ]),
-            ]),
-          ),
-          const SizedBox(height: 24),
-          Text('Explorer les parcours',
-              style: Theme.of(context).textTheme.titleLarge),
-          const SizedBox(height: 6),
-          const Text(
-              'Comptes sur serveur et entraînement local. Les achats restent simulés. Utilise un pseudonyme et des données fictives.'),
-          const SizedBox(height: 14),
-          TextField(
-              controller: searchField,
-              onChanged: (s) => setState(() => search = s),
-              decoration: InputDecoration(
-                  prefixIcon: const Icon(Icons.search),
-                  hintText: 'Écran ou numéro, ex. E023',
-                  suffixIcon: search.isEmpty
-                      ? null
-                      : IconButton(
-                          tooltip: 'Effacer',
-                          icon: const Icon(Icons.close),
-                          onPressed: () {
-                            searchField.clear();
-                            setState(() => search = '');
-                          }))),
-          const SizedBox(height: 10),
-          DropdownButton<int>(
-              isExpanded: true,
-              value: group,
-              items: [
-                const DropdownMenuItem(
-                    value: -1, child: Text('Tous les parcours')),
-                for (var i = 0; i < groups.length; i++)
-                  DropdownMenuItem(
-                      value: i,
-                      child: Text(groups[i], overflow: TextOverflow.ellipsis))
-              ],
-              onChanged: (v) => setState(() => group = v ?? -1)),
-          if (filtered.isEmpty) const Text('Aucun écran trouvé.'),
-          for (var g = 0; g < groups.length; g++)
-            if (filtered.any((i) => i ~/ 10 == g))
-              Card(
-                  child: ExpansionTile(
-                      key: ValueKey('$g-$group-$search'),
-                      initiallyExpanded: group >= 0 || search.isNotEmpty,
-                      title: Text(groups[g]),
-                      leading: CircleAvatar(
-                          child: Text(String.fromCharCode(65 + g))),
+      body: SafeArea(
+          child: Center(
+              child: ConstrainedBox(
+                  constraints: const BoxConstraints(maxWidth: 980),
+                  child: ListView(
+                      padding: const EdgeInsets.fromLTRB(17, 8, 17, 48),
                       children: [
-                    for (final i in filtered.where((i) => i ~/ 10 == g))
-                      ListTile(
-                          leading: Text(
-                              'E${(i + 1).toString().padLeft(3, "0")}',
-                              style: TextStyle(color: color.primary)),
-                          title: Text(titles[i]),
-                          trailing: const Icon(Icons.chevron_right),
-                          onTap: () => go(i + 1)),
-                  ])),
-        ]),
-      )),
+                        Reveal(
+                            child: Container(
+                                clipBehavior: Clip.antiAlias,
+                                decoration: BoxDecoration(
+                                    borderRadius: BorderRadius.circular(28),
+                                    gradient: const LinearGradient(
+                                        begin: Alignment.topLeft,
+                                        end: Alignment.bottomRight,
+                                        colors: [
+                                          Color(0xff211e68),
+                                          Color(0xff4938c3),
+                                          Color(0xff7153da)
+                                        ]),
+                                    boxShadow: const [
+                                      BoxShadow(
+                                          color: Color(0x265143ca),
+                                          offset: Offset(0, 9),
+                                          blurRadius: 19)
+                                    ]),
+                                child: LayoutBuilder(builder: (context, box) {
+                                  final wide = box.maxWidth > 610;
+                                  final compact = box.maxWidth < 294 ||
+                                      MediaQuery.textScalerOf(context)
+                                              .scale(16) >
+                                          21;
+                                  return Stack(
+                                      alignment: Alignment.centerRight,
+                                      children: [
+                                        if (!compact)
+                                          Positioned(
+                                              top: wide ? 1 : 8,
+                                              right: wide ? 28 : -6,
+                                              width: wide
+                                                  ? 274
+                                                  : box.maxWidth * .42,
+                                              height: wide ? 226 : 151,
+                                              child: const StudyArt()),
+                                        Padding(
+                                            padding:
+                                                EdgeInsets.all(wide ? 32 : 20),
+                                            child: Column(
+                                                crossAxisAlignment:
+                                                    CrossAxisAlignment.start,
+                                                children: [
+                                                  const Text(
+                                                      'MON ESPACE DE RÉVISION',
+                                                      style: TextStyle(
+                                                          color:
+                                                              Color(0xffffd991),
+                                                          fontSize: 10.5,
+                                                          fontWeight:
+                                                              FontWeight.w800,
+                                                          letterSpacing: 1.25)),
+                                                  const SizedBox(height: 12),
+                                                  Padding(
+                                                      padding: EdgeInsets.only(
+                                                          right: compact
+                                                              ? 0
+                                                              : wide
+                                                                  ? 260
+                                                                  : box.maxWidth *
+                                                                      .32),
+                                                      child: Text(
+                                                          'Que veux-tu apprendre aujourd’hui ?',
+                                                          style: TextStyle(
+                                                              color:
+                                                                  Colors.white,
+                                                              fontWeight:
+                                                                  FontWeight
+                                                                      .w900,
+                                                              fontSize: wide
+                                                                  ? 37
+                                                                  : 25,
+                                                              height: 1.09,
+                                                              letterSpacing:
+                                                                  -.85))),
+                                                  const SizedBox(height: 22),
+                                                  Wrap(
+                                                      spacing: 8,
+                                                      runSpacing: 10,
+                                                      children: [
+                                                        FilledButton.icon(
+                                                            style: FilledButton.styleFrom(
+                                                                padding: const EdgeInsets
+                                                                    .symmetric(
+                                                                    horizontal:
+                                                                        14),
+                                                                backgroundColor:
+                                                                    sun,
+                                                                foregroundColor:
+                                                                    ink),
+                                                            onPressed: () =>
+                                                                go(151),
+                                                            icon: const Icon(
+                                                                Icons
+                                                                    .menu_book_rounded,
+                                                                size: 19),
+                                                            label: const Text(
+                                                                'Mes leçons')),
+                                                        OutlinedButton.icon(
+                                                            style: OutlinedButton.styleFrom(
+                                                                padding: const EdgeInsets
+                                                                    .symmetric(
+                                                                    horizontal:
+                                                                        11),
+                                                                side: const BorderSide(
+                                                                    color: Colors
+                                                                        .white54),
+                                                                foregroundColor:
+                                                                    Colors
+                                                                        .white),
+                                                            onPressed: () =>
+                                                                go(152),
+                                                            icon: const Icon(
+                                                                Icons
+                                                                    .science_outlined,
+                                                                size: 19),
+                                                            label: const Text(
+                                                                'Laboratoire')),
+                                                      ])
+                                                ]))
+                                      ]);
+                                }))),
+                        const SizedBox(height: 24),
+                        const Text('Accès rapide',
+                            style: TextStyle(
+                                fontSize: 19,
+                                fontWeight: FontWeight.w800,
+                                letterSpacing: -.4)),
+                        const SizedBox(height: 12),
+                        Reveal(
+                            millis: 580,
+                            child: LayoutBuilder(builder: (_, box) {
+                              final cols = box.maxWidth < 305 ||
+                                      MediaQuery.textScalerOf(context)
+                                              .scale(16) >
+                                          20
+                                  ? 2
+                                  : 4;
+                              return Wrap(spacing: 8, runSpacing: 9, children: [
+                                for (final tile in const [
+                                  (
+                                    11,
+                                    'Accueil',
+                                    Icons.space_dashboard_rounded,
+                                    iris,
+                                    Color(0xffece9ff)
+                                  ),
+                                  (
+                                    34,
+                                    'Quiz',
+                                    Icons.bolt_rounded,
+                                    Color(0xffa2490e),
+                                    Color(0xffffeed6)
+                                  ),
+                                  (
+                                    41,
+                                    'Annales',
+                                    Icons.auto_stories_rounded,
+                                    jade,
+                                    Color(0xffddf6ef)
+                                  ),
+                                  (
+                                    16,
+                                    'Progrès',
+                                    Icons.insights_rounded,
+                                    Color(0xffaf3664),
+                                    Color(0xffffe6f0)
+                                  )
+                                ])
+                                  SizedBox(
+                                      width: (box.maxWidth - 8 * (cols - 1)) /
+                                          cols,
+                                      child: Material(
+                                          color: Colors.white,
+                                          borderRadius:
+                                              BorderRadius.circular(19),
+                                          child: InkWell(
+                                              borderRadius:
+                                                  BorderRadius.circular(19),
+                                              onTap: () => go(tile.$1),
+                                              child: Padding(
+                                                  padding: const EdgeInsets
+                                                      .symmetric(
+                                                      vertical: 13,
+                                                      horizontal: 3),
+                                                  child: Column(children: [
+                                                    DecoratedBox(
+                                                        decoration: BoxDecoration(
+                                                            color: tile.$5,
+                                                            borderRadius:
+                                                                BorderRadius
+                                                                    .circular(
+                                                                        13)),
+                                                        child: Padding(
+                                                            padding:
+                                                                const EdgeInsets
+                                                                    .all(10),
+                                                            child: Icon(tile.$3,
+                                                                color: tile.$4,
+                                                                size: 22))),
+                                                    const SizedBox(height: 8),
+                                                    Text(tile.$2,
+                                                        style: const TextStyle(
+                                                            fontWeight:
+                                                                FontWeight.w700,
+                                                            fontSize: 13))
+                                                  ])))))
+                              ]);
+                            })),
+                        const SizedBox(height: 26),
+                        const Text('Explorer les parcours',
+                            style: TextStyle(
+                                fontSize: 20,
+                                fontWeight: FontWeight.w800,
+                                letterSpacing: -.4)),
+                        const SizedBox(height: 12),
+                        TextField(
+                            controller: searchField,
+                            onChanged: (s) => setState(() => search = s),
+                            decoration: InputDecoration(
+                                prefixIcon: const Icon(Icons.search_rounded),
+                                hintText: 'Écran ou numéro, ex. E023',
+                                suffixIcon: search.isEmpty
+                                    ? null
+                                    : IconButton(
+                                        tooltip: 'Effacer',
+                                        icon: const Icon(Icons.close),
+                                        onPressed: () {
+                                          searchField.clear();
+                                          setState(() => search = '');
+                                        }))),
+                        const SizedBox(height: 10),
+                        DropdownButton<int>(
+                            isExpanded: true,
+                            padding: const EdgeInsets.symmetric(horizontal: 12),
+                            borderRadius: BorderRadius.circular(20),
+                            value: group,
+                            items: [
+                              const DropdownMenuItem(
+                                  value: -1, child: Text('Tous les parcours')),
+                              for (int i = 0; i < groups.length; i++)
+                                DropdownMenuItem(
+                                    value: i,
+                                    child: Text(groups[i],
+                                        overflow: TextOverflow.ellipsis))
+                            ],
+                            onChanged: (v) => setState(() => group = v ?? -1)),
+                        const Padding(
+                            padding: EdgeInsets.symmetric(vertical: 9),
+                            child: Text(
+                                'Espace de test · Achats simulés. Utilise un pseudonyme et des données fictives.',
+                                style: TextStyle(
+                                    fontSize: 12, color: Color(0xff556078)))),
+                        if (filtered.isEmpty) const Text('Aucun écran trouvé.'),
+                        for (int g = 0; g < groups.length; g++)
+                          if (filtered.any((i) => i ~/ 10 == g))
+                            Card(
+                                child: ExpansionTile(
+                                    key: ValueKey('$g-$group-$search'),
+                                    initiallyExpanded:
+                                        group >= 0 || search.isNotEmpty,
+                                    title: Text(groups[g],
+                                        style: const TextStyle(
+                                            fontWeight: FontWeight.w700)),
+                                    leading: Icon(const [
+                                      Icons.fingerprint_rounded,
+                                      Icons.home_rounded,
+                                      Icons.school_rounded,
+                                      Icons.edit_note_rounded,
+                                      Icons.folder_copy_rounded,
+                                      Icons.auto_awesome_rounded,
+                                      Icons.assignment_rounded,
+                                      Icons.emoji_events_rounded,
+                                      Icons.handyman_rounded,
+                                      Icons.storefront_rounded,
+                                      Icons.family_restroom_rounded,
+                                      Icons.co_present_rounded,
+                                      Icons.apartment_rounded,
+                                      Icons.admin_panel_settings_rounded,
+                                      Icons.shield_rounded
+                                    ][g]),
+                                    children: [
+                                  for (final i
+                                      in filtered.where((i) => i ~/ 10 == g))
+                                    ListTile(
+                                        leading: Text(
+                                            'E${(i + 1).toString().padLeft(3, "0")}',
+                                            style: TextStyle(
+                                                color: color.primary)),
+                                        title: Text(titles[i]),
+                                        trailing:
+                                            const Icon(Icons.chevron_right),
+                                        onTap: () => go(i + 1))
+                                ])),
+                      ])))),
     );
   }
 }

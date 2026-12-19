@@ -85,10 +85,45 @@ def validate(rows):
     return rows
 
 
+def attach_proposals(rows, solutions):
+    """Join by exact scan, starting page, session, discipline and series."""
+    keys = "series year subject url page".split()
+    def identity(item):
+        return tuple(item.get(k) for k in keys)
+
+    available = {identity(r): r for r in rows if r["kind"] == "annale"}
+    seen = set()
+    for solution in solutions:
+        fields(solution, "id text")
+        sid = solution["id"]
+        require(re.fullmatch(r"bac-[0-9]+", sid) and sid not in seen, "Identifiant de correction invalide")
+        seen.add(sid)
+        text = solution["text"]
+        require(text.startswith("## ") and 300 <= len(text) <= 100000, "Correction à vérifier")
+        require(solution.get("papers"), "Aucune épreuve associée")
+        for entry in solution["papers"]:
+            row = available.get(identity(entry))
+            require(row is not None and "proposal" not in row, "Sujet absent ou corrigé en double")
+            proposal = dict(id=sid, text=text)
+            if "limit" in solution:
+                fields(solution, "limit")
+                proposal["limit"] = solution["limit"]
+            if "figure" in solution:
+                require(solution["figure"] == sid + ".png", "Figure inattendue")
+                proposal["figure"] = solution["figure"]
+            row["proposal"] = proposal
+    return rows
+
+
 def read(path=SOURCE):
     raw = Path(path).read_bytes()
     require(len(raw) <= LIMIT, "Catalogue trop volumineux")
-    validate(json.loads(raw))
+    rows = validate(json.loads(raw))
+    if Path(path).resolve() == SOURCE.resolve():
+        proposals = json.loads(SOURCE.with_name("propositions.json").read_bytes())
+        attach_proposals(rows, proposals)
+        raw = (json.dumps(rows, ensure_ascii=False, indent=2) + "\n").encode()
+        require(len(raw) <= LIMIT, "Catalogue enrichi trop volumineux")
     return raw
 
 

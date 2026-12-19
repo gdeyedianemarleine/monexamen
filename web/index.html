@@ -32,12 +32,18 @@
   <dialog>
     <form method="dialog">
       <h2>Accès pédagogique</h2>
+      <p>
+        Utilisez votre clé privée pour retrouver votre espace. Elle reste en
+        mémoire pendant la session.
+      </p>
       <label
         >Clé auteur, relecteur ou super administrateur<input
           type="password"
           id="key"
+          autofocus
           autocomplete="off"
       /></label>
+      <label><input type="checkbox" id="reveal-key" /> Afficher la clé</label>
       <footer>
         <button value="cancel">Annuler</button
         ><button class="primary" value="ok">Se connecter</button>

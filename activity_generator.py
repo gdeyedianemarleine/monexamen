@@ -111,10 +111,14 @@ def _excerpts(source):
             in ("definition", "text", "summary", "example", "guided", *_QUIZ)
         )
     else:
+        text = source.get("text", "")
+        if str(source.get("id", "")).startswith("solution:"):
+            # Ignore editorial warnings and section headings when selecting clues.
+            text = text[text.index("## "):] if "## " in text else ""
         # Écarter toute la ligne avant la segmentation, y compris si la question
         # ou son explication contient plusieurs phrases.
         texts = (
-            line for line in source.get("text", "").splitlines() if "|" not in line
+            line for line in text.splitlines() if "|" not in line and not line.startswith("## ")
         )
     for text in texts:
         for line in re.split(r"(?<=[.!?])\s+|[\r\n]+", text):

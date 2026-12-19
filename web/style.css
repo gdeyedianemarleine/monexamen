@@ -306,3 +306,198 @@ pre {
     grid-template-columns: 1.6fr 1fr;
   }
 }
+
+/* Surfaces, focus clavier et transitions du studio */
+[hidden] {
+  display: none !important;
+}
+body {
+  background:
+    radial-gradient(ellipse at 5% 0%, #e8e8ff 0, transparent 36rem), #f4f6fc;
+  color: #162348;
+  min-height: 100vh;
+}
+header {
+  background: #ffffffef;
+  backdrop-filter: blur(18px);
+  box-shadow: 0 3px 25px #17234b08;
+}
+nav button {
+  border: 0;
+  background: transparent;
+}
+button,
+input,
+textarea,
+select {
+  border-radius: 13px;
+  min-height: 44px;
+}
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible,
+a:focus-visible {
+  outline: 3px solid #6656e3;
+  outline-offset: 3px;
+}
+button.primary,
+#login {
+  background: #5145cd;
+  color: white;
+  border-color: #5145cd;
+  box-shadow: 0 4px 9px #5145cd1c;
+}
+button.primary:hover,
+#login:hover {
+  background: #342694;
+}
+section,
+article {
+  border-radius: 21px;
+  box-shadow: 0 8px 26px #14205606;
+}
+dialog {
+  border: 0;
+  padding: 28px;
+  border-radius: 26px;
+  box-shadow: 0 30px 80px #121d5242;
+}
+dialog form:before {
+  display: block;
+  content: "STUDIO   /   MISSION";
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #5145cd;
+  font-size: 12px;
+  margin-bottom: 9px;
+}
+dialog form p {
+  font-size: 14px;
+  color: #526080;
+}
+dialog::backdrop {
+  background: #111b456b;
+  backdrop-filter: blur(8px);
+}
+dialog footer {
+  justify-content: flex-end;
+}
+#toast:not(:empty) {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  border: 1px solid #c6c6ff25;
+  background: #162348f5;
+  box-shadow: 0 12px 32px #12173938;
+  width: max-content;
+  max-width: min(94vw, 540px);
+  border-radius: 18px;
+  bottom: max(22px, env(safe-area-inset-bottom));
+}
+#toast:not(:empty):before {
+  content: "i";
+  color: #162348;
+  border-radius: 50%;
+  background: #ffc95e;
+  text-align: center;
+  font: 700 15px/22px serif;
+  min-width: 22px;
+}
+.option {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  border-radius: 15px;
+  line-height: 1.4;
+  padding: 13px;
+}
+#activity {
+  counter-reset: option;
+}
+.option:before {
+  counter-increment: option;
+  content: counter(option, upper-alpha);
+  display: grid;
+  place-items: center;
+  background: #efeaff;
+  color: #4338ca;
+  min-width: 30px;
+  height: 30px;
+  border-radius: 10px;
+}
+.correct {
+  border-left: 4px solid #08776e;
+}
+@media (prefers-reduced-motion: no-preference) {
+  button,
+  input,
+  textarea,
+  select,
+  .bank-item {
+    transition:
+      box-shadow 0.2s,
+      transform 0.16s,
+      border-color 0.2s,
+      background-color 0.2s;
+  }
+  button:not(:disabled):active {
+    transform: scale(0.97);
+  }
+  .option:hover,
+  .bank-item:hover {
+    border-color: #b5aff5;
+    box-shadow: 0 9px 22px #362e9412;
+  }
+  dialog[open],
+  .feedback,
+  .bank-reading,
+  .bank-form,
+  .bank-layout,
+  .bank-section[open] p {
+    animation: arrive 0.38s cubic-bezier(0.2, 0.8, 0.1, 1);
+  }
+  #toast:not(:empty) {
+    animation: arrive 0.32s ease-out;
+  }
+}
+@keyframes arrive {
+  from {
+    opacity: 0;
+    translate: 0 14px;
+    scale: 0.98;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+    scale: 1;
+  }
+}
+@media (max-width: 620px) {
+  nav {
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    scrollbar-width: thin;
+    padding: 4px 0 8px;
+  }
+  nav button {
+    white-space: nowrap;
+  }
+  #login {
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+  .pair {
+    grid-template-columns: 1fr;
+  }
+}
+#reveal-key {
+  width: 17px;
+  height: 17px;
+  min-height: 0;
+  display: inline-block;
+  vertical-align: middle;
+  margin: 0 6px 0 0;
+  accent-color: #5145cd;
+}

@@ -99,10 +99,21 @@ on("login", () => {
       current = { content: example };
       library();
     }
-  } else $("dialog").showModal();
+  } else {
+    $("dialog").returnValue = "";
+    $("#key").type = "password";
+    $("#reveal-key").checked = false;
+    $("dialog").showModal();
+  }
 });
+$("#reveal-key").onchange = () => {
+  $("#key").type = $("#reveal-key").checked ? "text" : "password";
+};
 $("dialog").onclose = async () => {
-  if ($("dialog").returnValue !== "ok") return;
+  if ($("dialog").returnValue !== "ok") {
+    $("#key").value = "";
+    return;
+  }
   token = $("#key").value.trim();
   $("#key").value = "";
   try {

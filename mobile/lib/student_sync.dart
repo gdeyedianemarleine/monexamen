@@ -135,7 +135,7 @@ extension _ProgressUI on _StudentState {
 
   Future<bool> confirmTransfer(
       String title, String message, String button) async {
-    final accepted = await showDialog<bool>(
+    final accepted = await missionDialog<bool>(
         context: context,
         builder: (ctx) => AlertDialog(
                 title: Text(title),

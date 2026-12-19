@@ -1,3 +1,4 @@
+import 'design.dart';
 import 'curriculum.dart';
 import 'account.dart';
 import 'dart:convert';
@@ -14,10 +15,7 @@ typedef Json = Map<String, dynamic>;
 const pilot = bool.fromEnvironment('MISSION_PILOT');
 void main() => runApp(MaterialApp(
       title: 'MISSION BEPC & BAC',
-      theme: ThemeData(
-          fontFamily: 'Roboto',
-          fontFamilyFallback: const ['DejaVu'],
-          colorSchemeSeed: const Color(0xFF4338CA)),
+      theme: missionTheme(),
       debugShowCheckedModeBanner: false,
       home:
           pilot ? const Library() : Directory(library: (_) => const Library()),
@@ -301,11 +299,14 @@ class _LessonState extends State<Lesson> {
     if (correct != null) {
       final answer =
           d['options'] == null ? d['answer'] : d['options'][d['answer']];
-      return Card(
-          child: Padding(
-              padding: const EdgeInsets.all(16),
-              child: Text(
-                  "${correct ? 'Bravo !' : 'À revoir'}\n$answer\n${d['feedback']}")));
+      return Reveal(
+          child: Card(
+              color:
+                  correct ? const Color(0xffdaf6ec) : const Color(0xffffeed1),
+              child: Padding(
+                  padding: const EdgeInsets.all(16),
+                  child: Text(
+                      "${correct ? 'Bravo !' : 'À revoir'}\n$answer\n${d['feedback']}"))));
     }
     switch (b['type']) {
       case 'lab':
@@ -347,7 +348,13 @@ class _LessonState extends State<Lesson> {
                     onPressed: () => setState(() {
                           results[id] = entry.key == d['answer'];
                         }),
-                    child: Text(entry.value)),
+                    child: Row(children: [
+                      CircleAvatar(
+                          radius: 15,
+                          child: Text(String.fromCharCode(65 + entry.key))),
+                      const SizedBox(width: 12),
+                      Expanded(child: Text(entry.value))
+                    ])),
             ]);
       default:
         return const SizedBox.shrink();
@@ -365,50 +372,82 @@ class _LessonState extends State<Lesson> {
     }
     return Scaffold(
       appBar: AppBar(title: Text(doc['title'])),
-      body: ListView(padding: const EdgeInsets.all(24), children: [
-        Text('Étape ${index + 1} / ${blocks.length} · $score / $total pts'),
-        LinearProgressIndicator(value: (index + 1) / blocks.length),
-        const SizedBox(height: 24),
-        AnimatedSwitcher(
-          duration: MediaQuery.disableAnimationsOf(context)
-              ? Duration.zero
-              : const Duration(milliseconds: 160),
-          child: Column(
-              key: ValueKey(index),
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                Text(headings[b['type']]!,
-                    style: Theme.of(context).textTheme.headlineSmall),
-                const SizedBox(height: 16),
-                Text(b['data']['text'],
-                    style: Theme.of(context).textTheme.bodyLarge),
-                if (b['alt'] != '')
+      body: Center(
+          child: ConstrainedBox(
+              constraints: const BoxConstraints(maxWidth: 780),
+              child: ListView(padding: const EdgeInsets.all(20), children: [
+                Text(
+                    'Étape ${index + 1} / ${blocks.length} · $score / $total pts'),
+                const SizedBox(height: 10),
+                TweenAnimationBuilder<double>(
+                    tween: Tween(begin: 0, end: (index + 1) / blocks.length),
+                    duration: MediaQuery.disableAnimationsOf(context)
+                        ? Duration.zero
+                        : const Duration(milliseconds: 420),
+                    curve: Curves.easeOutCubic,
+                    builder: (_, value, child) =>
+                        LinearProgressIndicator(value: value)),
+                const SizedBox(height: 24),
+                AnimatedSwitcher(
+                  duration: MediaQuery.disableAnimationsOf(context)
+                      ? Duration.zero
+                      : const Duration(milliseconds: 160),
+                  child: Card(
+                      key: ValueKey(index),
+                      child: Padding(
+                          padding: const EdgeInsets.all(18),
+                          child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.stretch,
+                              children: [
+                                Icon(
+                                    switch (b['type']) {
+                                      'summary' => Icons.emoji_events_rounded,
+                                      'gap' ||
+                                      'choice' ||
+                                      'boolean' =>
+                                        Icons.quiz_rounded,
+                                      'card' => Icons.style_rounded,
+                                      _ => Icons.auto_stories_rounded
+                                    },
+                                    color: iris,
+                                    size: 34),
+                                const SizedBox(height: 12),
+                                Text(headings[b['type']]!,
+                                    style: Theme.of(context)
+                                        .textTheme
+                                        .headlineSmall),
+                                const SizedBox(height: 16),
+                                Text(b['data']['text'],
+                                    style:
+                                        Theme.of(context).textTheme.bodyLarge),
+                                if (b['alt'] != '')
+                                  ExpansionTile(
+                                      title: const Text('Alternative'),
+                                      children: [Text(b['alt'])]),
+                                const SizedBox(height: 16),
+                                activity(b),
+                              ]))),
+                ),
+                if (widget.row['ref'] case final Json ref)
                   ExpansionTile(
-                      title: const Text('Alternative'),
-                      children: [Text(b['alt'])]),
-                const SizedBox(height: 16),
-                activity(b),
-              ]),
-        ),
-        if (widget.row['ref'] case final Json ref)
-          ExpansionTile(
-              title: Text(statuses[ref['status']]!),
-              subtitle: Text(ref['scope']),
-              children: [
-                Text(ref['topic']),
-                for (final url in ref['urls']) SourceLink(url),
-              ]),
-        const SizedBox(height: 24),
-        Wrap(alignment: WrapAlignment.spaceBetween, children: [
-          TextButton(
-              onPressed: index == 0 ? null : () => go(index - 1),
-              child: const Text('Retour')),
-          FilledButton(
-              onPressed: () => go(index + 1),
-              child:
-                  Text(index + 1 == blocks.length ? 'Recommencer' : 'Suivant')),
-        ]),
-      ]),
+                      title: Text(statuses[ref['status']]!),
+                      subtitle: Text(ref['scope']),
+                      children: [
+                        Text(ref['topic']),
+                        for (final url in ref['urls']) SourceLink(url),
+                      ]),
+                const SizedBox(height: 24),
+                Wrap(alignment: WrapAlignment.spaceBetween, children: [
+                  TextButton(
+                      onPressed: index == 0 ? null : () => go(index - 1),
+                      child: const Text('Retour')),
+                  FilledButton(
+                      onPressed: () => go(index + 1),
+                      child: Text(index + 1 == blocks.length
+                          ? 'Recommencer'
+                          : 'Suivant')),
+                ]),
+              ]))),
     );
   }
 }
