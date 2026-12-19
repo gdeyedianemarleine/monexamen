@@ -1,8 +1,10 @@
-# Sources et corrigés • version 0.3.0
+# Sources et corrigés • version 0.4.0
 
-La version 0.3.0 référence 200 fiches de session sur Fomesoutra. Le BEPC compte 64 fiches accompagnées d’un corrigé complet. Sur 136 fiches du BAC, 85 ont un corrigé complet, 3 proposent des corrigés par sujet au choix et 48 restent sans correction. Les épreuves communes sont indexées dans plusieurs séries. Les sujets au choix sont parfois publiés séparément. Les 200 fiches renvoient à 127 URL de PDF, corrections comprises.
+La version 0.4.0 référence 231 fiches de session sur Fomesoutra. Le BEPC compte 64 fiches accompagnées d’un corrigé complet. Sur 167 fiches du BAC, 110 ont un corrigé complet, 9 ont des corrigés partiels et 48 restent sans correction. Les épreuves communes sont indexées dans plusieurs séries. Les sujets au choix sont parfois publiés séparément. Les 231 fiches renvoient à 140 URL de PDF, corrections comprises.
 
-La série GC2 reste à documenter. Les fiches F, F1, F2 et F4 n’ont pas de corrigé associé. Deux scans de sujets incomplets (SES B 2013 et physique appliquée F2 2016) et une page de corrigé dégradée (espagnol LV1 2026) font l’objet d’un avertissement.
+Le [registre des pièces manquantes](../content/dpfc/manquants.csv) détaille les 48 absences et les 9 corrections partielles. En français 2019, seul le premier sujet dispose d’un corrigé pédagogique identifié. En histoire-géographie 2023, le scan avec diagramme saute le feuillet manuscrit 2/12. En français 2023 et 2025, les trois options sont couvertes ensemble. Un corrigé complet peut donc être réparti entre plusieurs liens.
+
+La série GC2 reste à documenter. L’[annuaire du ministère technique](https://formation-professionnelle.gouv.ci/?page_id=9227), le site de la DECO, les pages de la DPFC et les trois plans de Fomesoutra consultés n’ont pas permis d’identifier une épreuve portant cette mention. G2 et les documents de brevet de technicien en génie civil ne sont pas attribués à GC2. Les sujets régionaux de Bouaflé et de Gagnoa ont été écartés. Les fiches F, F1, F2 et F4 n’ont pas de corrigé associé. Deux scans de sujets incomplets (SES B 2013 et physique appliquée F2 2016) et une page de corrigé dégradée (espagnol LV1 2026) font l’objet d’un avertissement.
 
 La recette présente également 41 fiches tirées de 25 documents DPFC. Les 36 exemples et 5 formats comprennent 19 fiches avec corrigé complet, 3 avec corrigé partiel et 18 avec barème seul. Une référence d’histoire-géographie ne dispose pas de correction spécifique. Un exemple commun à plusieurs séries a une fiche par série mentionnée. Ces chiffres ne représentent donc pas un nombre de sujets nationaux distincts.
 
@@ -26,6 +28,7 @@ Après vérification éditoriale, exécuter à la racine du projet les commandes
 
 ```sh
 python3 paper_catalog.py > content/dpfc/couverture_epreuves.csv
+python3 paper_catalog.py --missing > content/dpfc/manquants.csv
 python3 prepare.py
 python3 -m unittest -q test_papers
 ```

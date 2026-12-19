@@ -25,6 +25,11 @@ class Papers(unittest.TestCase):
         paper_catalog.coverage(self.papers, out)
         self.assertEqual(out.getvalue(), Path("content/dpfc/couverture_epreuves.csv").read_text())
 
+    def test_missing_register(self):
+        output = io.StringIO()
+        paper_catalog.missing(self.papers, output)
+        self.assertEqual(output.getvalue(), Path("content/dpfc/manquants.csv").read_text())
+
     def test_all_series_and_no_cross_counting(self):
         sample = dict(
             self.papers[0],

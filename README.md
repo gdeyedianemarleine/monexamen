@@ -1,6 +1,8 @@
 # MISSION BEPC & BAC — prototype Flutter, studio et serveur
 
-## Version 0.3.0 · Recette et pilote
+## Version 0.4.0 · Banque pédagogique et annales
+
+Pour tester le [studio super administrateur](docs/banque.md), lancer `python3 studio.py` dans un terminal privé. Ouvrir http://127.0.0.1:8765/ et saisir la clé temporaire du super administrateur dans **Connexion**. La banque reçoit des PDF, des fichiers Word et du texte. Elle crée des exercices, devoirs, quiz et jeux révisables. Voir les [outils d’extraction et limites](docs/banque.md#configuration-et-limites).
 
 Consulter [la procédure de qualification](docs/pilote.md) avant tout essai réseau. La recette permet une sauvegarde volontaire des résultats en E013 et la dictée dans les navigateurs compatibles en E057. Les écrans E041 à E046 distinguent les [références DPFC et leurs corrections](docs/epreuves.md) des sujets de session référencés sur Fomesoutra. Consulter la [couverture par série](content/dpfc/couverture_epreuves.csv). Le lecteur pilote restreint la diffusion aux versions publiées et inscrites au registre de validation. Aucun contenu ne dispose d’un visa institutionnel fourni avec le projet.
 

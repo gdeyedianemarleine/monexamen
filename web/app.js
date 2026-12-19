@@ -1,3 +1,4 @@
+import { mountBank } from "./bank.js";
 import { mountLab } from "./lab.js";
 const experiments = {
   ohm: "Loi d’Ohm",
@@ -20,7 +21,10 @@ const esc = (v) =>
     .replaceAll("&", "&amp;")
     .replaceAll("<", "&lt;")
     .replaceAll('"', "&quot;");
-const { subjects, types } = await (await fetch("/catalog.json")).json();
+const { subjects, technicalSubjects, types } = await (
+  await fetch("/catalog.json")
+).json();
+subjects.push(...technicalSubjects);
 const example = await (await fetch("/example.json")).json();
 const btn = (id, text, cls = "") =>
   `<button id="${id}" class="${cls}">${text}</button>`;
@@ -53,8 +57,8 @@ function toast(msg) {
   clearTimeout(timer);
   timer = setTimeout(() => ($("#toast").textContent = ""), 4500);
 }
-async function api(payload) {
-  const res = await fetch("/api/lessons", {
+async function api(payload, path = "/api/lessons") {
+  const res = await fetch(path, {
     method: payload ? "POST" : "GET",
     headers: {
       ...(token ? { Authorization: "Bearer " + token } : {}),
@@ -69,9 +73,12 @@ async function api(payload) {
 async function refresh() {
   const data = await api();
   role = data.role;
+  $("#bank").hidden = role !== "superadmin";
   lessons = data.lessons;
   $("#login").textContent = role
-    ? (role === "author" ? "Auteur" : "Relecteur") + " · Déconnexion"
+    ? { author: "Auteur", reviewer: "Relecteur", superadmin: "Super admin" }[
+        role
+      ] + " · Déconnexion"
     : "Connexion";
 }
 function leave() {
@@ -86,6 +93,8 @@ on("login", () => {
     if (leave()) {
       token = "";
       role = null;
+      $("#bank").hidden = true;
+      root.replaceChildren();
       dirty = false;
       current = { content: example };
       library();
@@ -99,7 +108,8 @@ $("dialog").onclose = async () => {
   try {
     if (!token) throw Error("Clé requise.");
     await refresh();
-    if (role === "author" && mode === "editor") editor();
+    if (role === "superadmin" && !dirty) $("#bank").click();
+    else if (role === "author" && mode === "editor") editor();
     else if (!root.inert && leave()) {
       dirty = false;
       library();
@@ -118,10 +128,40 @@ on("library", () => {
 on("studio", () => {
   if (!root.inert && mode !== "editor" && leave()) edit({ content: example });
 });
+on("bank", async () => {
+  if (role !== "superadmin" || root.inert || !leave()) return;
+  dirty = false;
+  mode = "bank";
+  tabs(false);
+  const pane = document.createElement("div");
+  root.replaceChildren(pane);
+  const session = token;
+  try {
+    await mountBank(pane, {
+      subjects,
+      toast,
+      request: async (body) => {
+        if (!pane.isConnected || session !== token)
+          throw Error("Session terminée.");
+        return api(body, "/api/sources");
+      },
+      openDraft(content) {
+        if (pane.isConnected && session === token) {
+          edit({ content });
+          dirty = true;
+          toast("Brouillon généré. Vérifiez les réponses avant la soumission.");
+        }
+      },
+    });
+  } catch (e) {
+    toast(e.message);
+  }
+});
 function tabs(studio) {
+  $("#bank").className = mode === "bank" ? "active" : "";
   $("#samples").className = mode === "samples" ? "active" : "";
   $("#lab").className = mode === "lab" ? "active" : "";
-  if (mode === "samples" || mode === "lab") {
+  if (mode === "samples" || mode === "lab" || mode === "bank") {
     $("#studio").className = $("#library").className = "";
     return;
   }
@@ -381,7 +421,7 @@ async function library() {
   lessons.forEach((row, i) => {
     const latest = lessons.find((r) => r.id === row.id) === row;
     const el = document.createElement("article");
-    el.innerHTML = `<span class="pill">${esc(row.content.subject)} · ${row.content.level}</span><h2>${esc(row.content.title) || "Sans titre"}</h2><p>V${row.version} · ${stateNames[row.state] || "Publié"}</p><p>${esc(row.note || "")}</p><footer>${btn("read" + i, "Lire", "primary")}${role === "author" && latest && row.state !== "pending" ? btn("edit" + i, "Modifier") : ""}</footer>`;
+    el.innerHTML = `<span class="pill">${esc(row.content.subject)} · ${row.content.level}</span><h2>${esc(row.content.title) || "Sans titre"}</h2><p>V${row.version} · ${stateNames[row.state] || "Publié"}</p><p>${esc(row.note || "")}</p><footer>${btn("read" + i, "Lire", "primary")}${["author", "superadmin"].includes(role) && latest && row.state !== "pending" ? btn("edit" + i, "Modifier") : ""}</footer>`;
     $(".list").append(el);
     on("edit" + i, () => edit(row));
     on("read" + i, () => read(row));

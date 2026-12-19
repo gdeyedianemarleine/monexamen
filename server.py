@@ -33,6 +33,9 @@ def validate_config():
         raise ValueError(
             "Définir MISSION_AUTHOR et MISSION_REVIEWER avec deux clés distinctes."
         )
+    admin = os.getenv("MISSION_SUPERADMIN")
+    if admin and (admin in (a, b) or not re.fullmatch(r"[!-~]{32,128}", admin)):
+        raise ValueError("MISSION_SUPERADMIN exige une clé distincte de 32 à 128 caractères ASCII visibles.")
     if mode == "controlled":
         if not all(re.fullmatch(r"[!-~]{32,128}", key) for key in (a, b)):
             raise ValueError("Clés de 32 à 128 caractères ASCII visibles requises.")
@@ -147,7 +150,7 @@ def validate(doc, strict=True):
         "Schéma de cours incompatible.",
     )
     check(
-        doc["subject"] in CAT["subjects"] and doc["level"] in ["BEPC", "BAC"],
+        doc["subject"] in CAT["subjects"] + CAT["technicalSubjects"] and doc["level"] in ["BEPC", "BAC"],
         "Discipline ou examen inconnu.",
     )
     for key in ["title", "skill", "source"]:
@@ -275,7 +278,7 @@ def change(db, role, req):
     action, uid, rev = req["action"], req["id"], req["revision"]
     check(action in ["save", "submit", "publish", "return"], "Action inconnue.")
     review = action in ["publish", "return"]
-    check(role == ("reviewer" if review else "author"), "Accès refusé.", 403)
+    check(role == "reviewer" if review else role in ("author", "superadmin"), "Accès refusé.", 403)
     check(
         isinstance(uid, str)
         and (uid == "" or re.fullmatch(r"[A-Za-z0-9_-]{1,128}", uid))
@@ -512,7 +515,7 @@ class Handler(BaseHTTPRequestHandler):
     def role(self):
         auth = self.headers.get("Authorization", "")
         if auth:
-            for role in ROLES:
+            for role in (ROLES if self.controlled else (*ROLES, "superadmin")):
                 key = os.getenv("MISSION_" + role.upper())
                 if key and hmac.compare_digest(
                     auth.encode(), ("Bearer " + key).encode()
@@ -564,6 +567,8 @@ class Handler(BaseHTTPRequestHandler):
                 mime=mimetypes.guess_type(path.name)[0] or "application/octet-stream",
             )
         files = {
+            "/bank.js": ("bank.js", "text/javascript"),
+            "/bank.css": ("bank.css", "text/css"),
             "/lab.js": ("lab.js", "text/javascript"),
             "/lab.css": ("lab.css", "text/css"),
             "/": ("index.html", "text/html"),
@@ -579,6 +584,22 @@ class Handler(BaseHTTPRequestHandler):
 
     def write(self):
         auth = self.headers.get("Authorization", "")
+        if self.path == "/api/sources":
+            check(not self.controlled, "Introuvable", 404)
+            check(self.role() == "superadmin", "Accès super administrateur requis.", 403)
+            import source_bank
+            req = self.body(11_200_000)
+            if req.get("action") in ("extract", "extractPaper"):
+                budget.consume(self.client_ip(), "extract", 20)
+            with closing(connect()) as db, db:
+                try:
+                    published = catalog(db, None) if req.get("action") in ("list", "read", "generate") else []
+                    result = source_bank.handle(db, req, CAT["subjects"] + CAT["technicalSubjects"], published)
+                    if "content" in result:
+                        validate(result["content"])
+                except ValueError as e:
+                    raise Problem(422, str(e)) from None
+            return self.respond(result)
         if self.path == "/api/accounts":
             body = self.body(4096)
             if body.get("action") in (

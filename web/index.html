@@ -6,6 +6,7 @@
   /><title>Mission BEPC & BAC · Studio pédagogique</title
   ><link href="/style.css" rel="stylesheet" />
   <link href="/lab.css" rel="stylesheet" />
+  <link href="/bank.css" rel="stylesheet" />
   <header>
     <b class="brand"
       ><svg width="36" height="36" viewBox="0 0 36 36">
@@ -23,6 +24,7 @@
       ><button id="library">Bibliothèque</button>
       <button id="samples">Cours modèles</button
       ><button id="lab">Laboratoire</button>
+      <button id="bank" hidden>Base pédagogique</button>
     </nav>
     <button id="login">Connexion</button>
   </header>
@@ -31,7 +33,7 @@
     <form method="dialog">
       <h2>Accès pédagogique</h2>
       <label
-        >Clé auteur ou relecteur<input
+        >Clé auteur, relecteur ou super administrateur<input
           type="password"
           id="key"
           autocomplete="off"

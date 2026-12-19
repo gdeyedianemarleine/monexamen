@@ -1613,6 +1613,30 @@
   {
     "exam": "BAC",
     "series": "A",
+    "subject": "Français",
+    "title": "BAC A 2024 · Émergence économique et imaginaire littéraire",
+    "url": "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2023-5/17497-sujet-bac-2024-francais-serie-a2-by-tehua/file",
+    "kind": "annale",
+    "year": "2024",
+    "session": "Session 2024",
+    "page": 1,
+    "format": "pdf",
+    "evidence": "Page 1 du scan Fomesoutra. En-tête de la Direction des examens et concours de Côte d’Ivoire, session 2024, Français, série A.",
+    "corrections": [
+      {
+        "kind": "corrigé",
+        "page": 1,
+        "end": 22,
+        "url": "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2023-5/17583-bareme-sujet-bac-2024-francais-toutes-series-by-tehua/file",
+        "note": "Résumé et production écrite sur l’émergence p. 1 à 6. Commentaire du récit de Dany Laferrière p. 7 à 16. Dissertation sur la citation d’Oscar Wilde p. 17 à 22.",
+        "evidence": "Les scans du sujet et des trois formulaires de correction indiquent les séries ABCDEH. Les trois volets correspondent aux textes et à la citation de la session 2024.",
+        "format": "pdf"
+      }
+    ]
+  },
+  {
+    "exam": "BAC",
+    "series": "A",
     "year": "2023",
     "subject": "Français",
     "title": "Plaidoyer pour la paix, poésie et écriture de la société",
@@ -1621,7 +1645,35 @@
     "page": 1,
     "session": "Session 2023",
     "evidence": "Sujet RCI de la Direction des examens et concours, session 2023, séries A-B-C-D-E-H, durée 4 h. Trois sujets au choix sur quatre pages.",
-    "corrections": [],
+    "corrections": [
+      {
+        "url": "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2023-a2/12766-sujet-fr-bac-2023-bareme-ci/file",
+        "kind": "corrigé",
+        "page": 3,
+        "end": 8,
+        "note": "Sujet 1 · Questions, résumé et production écrite. Barème et indications de rédaction.",
+        "evidence": "La feuille du service du baccalauréat datée du 3 juillet 2023 cite « Un plaidoyer pour la paix » du dalaï-lama et reprend les questions du premier sujet.",
+        "format": "pdf"
+      },
+      {
+        "url": "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2023-a2/12766-sujet-fr-bac-2023-bareme-ci/file",
+        "kind": "corrigé",
+        "page": 18,
+        "end": 27,
+        "note": "Sujet 2 · Commentaire composé. Feuilles dans le désordre, barème page 26 et conclusion page 27.",
+        "evidence": "Le feuillet du 3 juillet 2023 en page 19 cite Maxime N’Debeka et reprend les deux axes du sujet sur la condition de la femme et l’hommage du poète.",
+        "format": "pdf"
+      },
+      {
+        "url": "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2023-a2/12766-sujet-fr-bac-2023-bareme-ci/file",
+        "kind": "corrigé",
+        "page": 10,
+        "end": 16,
+        "note": "Sujet 3 · Dissertation littéraire. Proposition de plan, exemples et barème chiffré.",
+        "evidence": "Le feuillet de dissertation du 3 juillet 2023 cite le même passage de Sartre sur la peinture impartiale de la société. Le sujet est reproduit en page 9.",
+        "format": "pdf"
+      }
+    ],
     "format": "pdf"
   },
   {
@@ -1635,8 +1687,42 @@
     "page": 1,
     "session": "Session 2023",
     "evidence": "Sujet RCI de la Direction des examens et concours, session 2023, séries A-B-C-D, durée 3 h 30. Coefficient 3 pour les séries A et B.",
-    "corrections": [],
+    "corrections": [
+      {
+        "url": "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2023-a2/12760-bareme-hg-bac-2023-toutes-series-ci/file",
+        "kind": "corrigé partiel",
+        "page": 1,
+        "end": 11,
+        "note": "Réponses en histoire, diagramme sur les exportations sud-coréennes en page 2 du PDF, dissertation et deux options de l’exercice 2. La numérotation manuscrite passe de 1/12 à 3/12.",
+        "evidence": "La grille du service du baccalauréat du 3 juillet 2023, séries A-B-C-D, traite l’exploitation forestière ivoirienne, la puissance américaine et la loi-cadre de 1956.",
+        "format": "pdf"
+      }
+    ],
     "format": "pdf"
+  },
+  {
+    "exam": "BAC",
+    "series": "A",
+    "subject": "Français",
+    "title": "BAC A 2022 · Faim en Afrique, travail et rôle du poète",
+    "url": "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2022-5/17320-epreuve-et-corrige-bac-2022-francais-series-abcdeh-cote-divoire-avec-bareme-by-tehua/file",
+    "kind": "annale",
+    "year": "2022",
+    "session": "Session 2022",
+    "page": 1,
+    "format": "pdf",
+    "evidence": "Page 1 du scan Fomesoutra. En-tête de la Direction des examens et concours de Côte d’Ivoire, session 2022, Français, série A.",
+    "corrections": [
+      {
+        "kind": "corrigé",
+        "page": 4,
+        "end": 28,
+        "url": "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2022-5/17320-epreuve-et-corrige-bac-2022-francais-series-abcdeh-cote-divoire-avec-bareme-by-tehua/file",
+        "note": "Questions, résumé et production écrite p. 4 à 10. Commentaire de Gabrielle Roy p. 11 à 19. Dissertation sur la mission du poète p. 20 à 28.",
+        "evidence": "Les trois formulaires de correction avec barème du 4 juillet 2022 indiquent les séries ABCDEH. Les textes de David Beasley et Gabrielle Roy et la citation sur le poète correspondent aux trois options.",
+        "format": "pdf"
+      }
+    ]
   },
   {
     "exam": "BAC",
@@ -1649,7 +1735,17 @@
     "page": 1,
     "session": "Session 2019",
     "evidence": "En-tête RCI de la Direction des examens et concours, session 2019. Séries A-B-C-D-E-H, durée 4 h, trois pages. Dissertation sur une citation de Roland Barthes.",
-    "corrections": [],
+    "corrections": [
+      {
+        "url": "https://www.fomesoutra.com/cours/7289-le-resume-de-texte-rever-la-paix/file",
+        "kind": "corrigé partiel",
+        "page": 3,
+        "end": 8,
+        "note": "Sujet 1 uniquement. Fiche pédagogique de terminale, sans mention de la session. Réponses, idées du résumé et exemple de production écrite.",
+        "evidence": "La fiche reproduit « Rêver la paix » de Jaurès, les questions sur la thèse et les deux propositions, le résumé au quart des 714 mots et la même citation sur la science. La correction débute page 3.",
+        "format": "pdf"
+      }
+    ],
     "format": "pdf"
   },
   {
@@ -1978,6 +2074,30 @@
         "end": 11,
         "note": "Réponses de lecture et de langue, critères de correction des deux sujets de rédaction.",
         "evidence": "Les feuilles anglais LV1 du service du baccalauréat portent la session 2022 et le titre du texte sur les inégalités de genre.",
+        "format": "pdf"
+      }
+    ],
+    "format": "pdf"
+  },
+  {
+    "exam": "BAC",
+    "series": "A1",
+    "year": "2022",
+    "subject": "Philosophie",
+    "title": "La technique menace-t-elle l’homme ? · Texte de Bergson",
+    "url": "https://www.fomesoutra.com/docs-par-nos-ambassadeurs/8640-corriges-et-baremes-des-sujets-de-philo-bac-toutes-series-ci/file",
+    "kind": "annale",
+    "page": 1,
+    "session": "Session 2022",
+    "evidence": "En-tête RCI de la Direction des examens et concours, session 2022, philosophie A1-A2, durée 4 h et coefficient 5. Sujet en pages 1 et 2.",
+    "corrections": [
+      {
+        "url": "https://www.fomesoutra.com/docs-par-nos-ambassadeurs/8640-corriges-et-baremes-des-sujets-de-philo-bac-toutes-series-ci/file",
+        "kind": "corrigé",
+        "page": 3,
+        "end": 8,
+        "note": "Exercices, dissertation sur la technique et commentaire du texte de Bergson. Les pages 9 à 16 concernent les séries C-D-E.",
+        "evidence": "La feuille du service du baccalauréat porte la session 2022 et les séries A1-A2. Les axes de réflexion traitent la technique puis la conscience et le choix chez Bergson.",
         "format": "pdf"
       }
     ],
@@ -2460,6 +2580,30 @@
   },
   {
     "exam": "BAC",
+    "series": "A2",
+    "year": "2022",
+    "subject": "Philosophie",
+    "title": "La technique menace-t-elle l’homme ? · Texte de Bergson",
+    "url": "https://www.fomesoutra.com/docs-par-nos-ambassadeurs/8640-corriges-et-baremes-des-sujets-de-philo-bac-toutes-series-ci/file",
+    "kind": "annale",
+    "page": 1,
+    "session": "Session 2022",
+    "evidence": "En-tête RCI de la Direction des examens et concours, session 2022, philosophie A1-A2, durée 4 h et coefficient 5. Sujet en pages 1 et 2.",
+    "corrections": [
+      {
+        "url": "https://www.fomesoutra.com/docs-par-nos-ambassadeurs/8640-corriges-et-baremes-des-sujets-de-philo-bac-toutes-series-ci/file",
+        "kind": "corrigé",
+        "page": 3,
+        "end": 8,
+        "note": "Exercices, dissertation sur la technique et commentaire du texte de Bergson. Les pages 9 à 16 concernent les séries C-D-E.",
+        "evidence": "La feuille du service du baccalauréat porte la session 2022 et les séries A1-A2. Les axes de réflexion traitent la technique puis la conscience et le choix chez Bergson.",
+        "format": "pdf"
+      }
+    ],
+    "format": "pdf"
+  },
+  {
+    "exam": "BAC",
     "series": "B",
     "year": "2026",
     "subject": "Français",
@@ -2560,6 +2704,30 @@
   {
     "exam": "BAC",
     "series": "B",
+    "subject": "Français",
+    "title": "BAC B 2024 · Émergence économique et imaginaire littéraire",
+    "url": "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2023-5/17497-sujet-bac-2024-francais-serie-a2-by-tehua/file",
+    "kind": "annale",
+    "year": "2024",
+    "session": "Session 2024",
+    "page": 1,
+    "format": "pdf",
+    "evidence": "Page 1 du scan Fomesoutra. En-tête de la Direction des examens et concours de Côte d’Ivoire, session 2024, Français, série B.",
+    "corrections": [
+      {
+        "kind": "corrigé",
+        "page": 1,
+        "end": 22,
+        "url": "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2023-5/17583-bareme-sujet-bac-2024-francais-toutes-series-by-tehua/file",
+        "note": "Résumé et production écrite sur l’émergence p. 1 à 6. Commentaire du récit de Dany Laferrière p. 7 à 16. Dissertation sur la citation d’Oscar Wilde p. 17 à 22.",
+        "evidence": "Les scans du sujet et des trois formulaires de correction indiquent les séries ABCDEH. Les trois volets correspondent aux textes et à la citation de la session 2024.",
+        "format": "pdf"
+      }
+    ]
+  },
+  {
+    "exam": "BAC",
+    "series": "B",
     "year": "2023",
     "subject": "Français",
     "title": "Plaidoyer pour la paix, poésie et écriture de la société",
@@ -2568,7 +2736,35 @@
     "page": 1,
     "session": "Session 2023",
     "evidence": "Sujet RCI de la Direction des examens et concours, session 2023, séries A-B-C-D-E-H, durée 4 h. Trois sujets au choix sur quatre pages.",
-    "corrections": [],
+    "corrections": [
+      {
+        "url": "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2023-a2/12766-sujet-fr-bac-2023-bareme-ci/file",
+        "kind": "corrigé",
+        "page": 3,
+        "end": 8,
+        "note": "Sujet 1 · Questions, résumé et production écrite. Barème et indications de rédaction.",
+        "evidence": "La feuille du service du baccalauréat datée du 3 juillet 2023 cite « Un plaidoyer pour la paix » du dalaï-lama et reprend les questions du premier sujet.",
+        "format": "pdf"
+      },
+      {
+        "url": "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2023-a2/12766-sujet-fr-bac-2023-bareme-ci/file",
+        "kind": "corrigé",
+        "page": 18,
+        "end": 27,
+        "note": "Sujet 2 · Commentaire composé. Feuilles dans le désordre, barème page 26 et conclusion page 27.",
+        "evidence": "Le feuillet du 3 juillet 2023 en page 19 cite Maxime N’Debeka et reprend les deux axes du sujet sur la condition de la femme et l’hommage du poète.",
+        "format": "pdf"
+      },
+      {
+        "url": "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2023-a2/12766-sujet-fr-bac-2023-bareme-ci/file",
+        "kind": "corrigé",
+        "page": 10,
+        "end": 16,
+        "note": "Sujet 3 · Dissertation littéraire. Proposition de plan, exemples et barème chiffré.",
+        "evidence": "Le feuillet de dissertation du 3 juillet 2023 cite le même passage de Sartre sur la peinture impartiale de la société. Le sujet est reproduit en page 9.",
+        "format": "pdf"
+      }
+    ],
     "format": "pdf"
   },
   {
@@ -2582,8 +2778,42 @@
     "page": 1,
     "session": "Session 2023",
     "evidence": "Sujet RCI de la Direction des examens et concours, session 2023, séries A-B-C-D, durée 3 h 30. Coefficient 3 pour les séries A et B.",
-    "corrections": [],
+    "corrections": [
+      {
+        "url": "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2023-a2/12760-bareme-hg-bac-2023-toutes-series-ci/file",
+        "kind": "corrigé partiel",
+        "page": 1,
+        "end": 11,
+        "note": "Réponses en histoire, diagramme sur les exportations sud-coréennes en page 2 du PDF, dissertation et deux options de l’exercice 2. La numérotation manuscrite passe de 1/12 à 3/12.",
+        "evidence": "La grille du service du baccalauréat du 3 juillet 2023, séries A-B-C-D, traite l’exploitation forestière ivoirienne, la puissance américaine et la loi-cadre de 1956.",
+        "format": "pdf"
+      }
+    ],
     "format": "pdf"
+  },
+  {
+    "exam": "BAC",
+    "series": "B",
+    "subject": "Français",
+    "title": "BAC B 2022 · Faim en Afrique, travail et rôle du poète",
+    "url": "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2022-5/17320-epreuve-et-corrige-bac-2022-francais-series-abcdeh-cote-divoire-avec-bareme-by-tehua/file",
+    "kind": "annale",
+    "year": "2022",
+    "session": "Session 2022",
+    "page": 1,
+    "format": "pdf",
+    "evidence": "Page 1 du scan Fomesoutra. En-tête de la Direction des examens et concours de Côte d’Ivoire, session 2022, Français, série B.",
+    "corrections": [
+      {
+        "kind": "corrigé",
+        "page": 4,
+        "end": 28,
+        "url": "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2022-5/17320-epreuve-et-corrige-bac-2022-francais-series-abcdeh-cote-divoire-avec-bareme-by-tehua/file",
+        "note": "Questions, résumé et production écrite p. 4 à 10. Commentaire de Gabrielle Roy p. 11 à 19. Dissertation sur la mission du poète p. 20 à 28.",
+        "evidence": "Les trois formulaires de correction avec barème du 4 juillet 2022 indiquent les séries ABCDEH. Les textes de David Beasley et Gabrielle Roy et la citation sur le poète correspondent aux trois options.",
+        "format": "pdf"
+      }
+    ]
   },
   {
     "exam": "BAC",
@@ -2610,7 +2840,17 @@
     "page": 1,
     "session": "Session 2019",
     "evidence": "En-tête RCI de la Direction des examens et concours, session 2019. Séries A-B-C-D-E-H, durée 4 h, trois pages. Dissertation sur une citation de Roland Barthes.",
-    "corrections": [],
+    "corrections": [
+      {
+        "url": "https://www.fomesoutra.com/cours/7289-le-resume-de-texte-rever-la-paix/file",
+        "kind": "corrigé partiel",
+        "page": 3,
+        "end": 8,
+        "note": "Sujet 1 uniquement. Fiche pédagogique de terminale, sans mention de la session. Réponses, idées du résumé et exemple de production écrite.",
+        "evidence": "La fiche reproduit « Rêver la paix » de Jaurès, les questions sur la thèse et les deux propositions, le résumé au quart des 714 mots et la même citation sur la science. La correction débute page 3.",
+        "format": "pdf"
+      }
+    ],
     "format": "pdf"
   },
   {
@@ -2798,30 +3038,30 @@
     "evidence": "Scan Fomesoutra, p. 1. En-tête du baccalauréat ivoirien, session 2025, Français, série C.",
     "corrections": [
       {
-        "url": "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-c/2025-5/21705-bac-2025-cote-divoire-sujet-bareme-francais-dissertation-litteraireserie-abcdh-by-tehua-1/file",
-        "page": 4,
-        "end": 10,
-        "kind": "corrigé partiel",
-        "note": "Sujet 3. Dissertation sur la création littéraire selon Henri Queffélec et barème chiffré p. 10.",
-        "evidence": "Formulaire de correction avec barème du baccalauréat 2025, série C, reproduit par Fomesoutra. Sujet 3. Dissertation sur la création littéraire selon Henri Queffélec et barème chiffré p. 10.",
-        "format": "pdf"
-      },
-      {
         "url": "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-d/2025-4/21715-bac-2025-cote-divoire-sujet-bareme-francais-resume-de-texte-serie-serie-abcdh-by-tehua/file",
-        "kind": "corrigé partiel",
+        "kind": "corrigé",
         "page": 4,
         "end": 8,
-        "note": "Sujet 1. Questions, résumé et production écrite sur le texte de Jacques Ellul.",
-        "evidence": "Formulaire de correction avec barème du 16 juin 2025, séries ABCDEH. Sujet 1. Questions, résumé et production écrite sur le texte de Jacques Ellul.",
+        "note": "Sujet 1 au choix. Questions, résumé et production écrite sur le texte de Jacques Ellul.",
+        "evidence": "Formulaire de correction avec barème du 16 juin 2025, séries ABCDEH. Sujet 1. Questions, résumé et production écrite sur le texte de Jacques Ellul. Les 5 feuillets du corrigé de cette option sont présents.",
         "format": "pdf"
       },
       {
         "url": "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-c/2025-5/21704-bac-2025-cote-divoire-sujet-bareme-francais-commentaire-compose-serie-abcdh-by-tehua-1/file",
-        "kind": "corrigé partiel",
+        "kind": "corrigé",
         "page": 4,
         "end": 12,
-        "note": "Sujet 2. Commentaire composé sur Fimokaha dans La Ronde des hyènes. Barème p. 12.",
-        "evidence": "Formulaire de correction avec barème du 16 juin 2025, séries ABCDEH. Sujet 2. Commentaire composé sur Fimokaha dans La Ronde des hyènes. Barème p. 12.",
+        "note": "Sujet 2 au choix. Commentaire composé sur Fimokaha dans La Ronde des hyènes. Barème p. 12.",
+        "evidence": "Formulaire de correction avec barème du 16 juin 2025, séries ABCDEH. Sujet 2. Commentaire composé sur Fimokaha dans La Ronde des hyènes. Barème p. 12. Les 9 feuillets du corrigé de cette option sont présents.",
+        "format": "pdf"
+      },
+      {
+        "url": "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-c/2025-5/21705-bac-2025-cote-divoire-sujet-bareme-francais-dissertation-litteraireserie-abcdh-by-tehua-1/file",
+        "page": 4,
+        "end": 10,
+        "kind": "corrigé",
+        "note": "Sujet 3 au choix. Dissertation sur la création littéraire selon Henri Queffélec et barème chiffré p. 10.",
+        "evidence": "Formulaire de correction avec barème du baccalauréat 2025, série C, reproduit par Fomesoutra. Sujet 3. Dissertation sur la création littéraire selon Henri Queffélec et barème chiffré p. 10. Les 7 feuillets du corrigé de cette option sont présents.",
         "format": "pdf"
       }
     ],
@@ -2950,6 +3190,30 @@
   {
     "exam": "BAC",
     "series": "C",
+    "subject": "Français",
+    "title": "BAC C 2024 · Émergence économique et imaginaire littéraire",
+    "url": "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2023-5/17497-sujet-bac-2024-francais-serie-a2-by-tehua/file",
+    "kind": "annale",
+    "year": "2024",
+    "session": "Session 2024",
+    "page": 1,
+    "format": "pdf",
+    "evidence": "Page 1 du scan Fomesoutra. En-tête de la Direction des examens et concours de Côte d’Ivoire, session 2024, Français, série C.",
+    "corrections": [
+      {
+        "kind": "corrigé",
+        "page": 1,
+        "end": 22,
+        "url": "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2023-5/17583-bareme-sujet-bac-2024-francais-toutes-series-by-tehua/file",
+        "note": "Résumé et production écrite sur l’émergence p. 1 à 6. Commentaire du récit de Dany Laferrière p. 7 à 16. Dissertation sur la citation d’Oscar Wilde p. 17 à 22.",
+        "evidence": "Les scans du sujet et des trois formulaires de correction indiquent les séries ABCDEH. Les trois volets correspondent aux textes et à la citation de la session 2024.",
+        "format": "pdf"
+      }
+    ]
+  },
+  {
+    "exam": "BAC",
+    "series": "C",
     "subject": "Histoire-Géographie",
     "title": "BAC C 2024 · Décolonisation et économie ivoirienne",
     "year": "2024",
@@ -3044,7 +3308,17 @@
     "url": "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-d/2023-2/12731-bac-2023-fr-serie-d-by-tehua/file",
     "kind": "annale",
     "evidence": "Scan Fomesoutra, p. 1. En-tête du baccalauréat ivoirien, session 2023, Français, série C.",
-    "corrections": [],
+    "corrections": [
+      {
+        "url": "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2023-a2/12766-sujet-fr-bac-2023-bareme-ci/file",
+        "page": 3,
+        "end": 27,
+        "kind": "corrigé",
+        "format": "pdf",
+        "note": "Les trois sujets au choix sont traités. Questions, résumé et production écrite p. 3 à 8. Dissertation sur Sartre p. 10 à 16. Commentaire du poème p. 18 à 27, dans le désordre. Le commentaire commence p. 19 et son barème figure p. 26.",
+        "evidence": "La reproduction de l’épreuve du 3 juillet 2023 reprend le texte sur la paix, la citation de Sartre et le poème sur la condition féminine. Les formulaires de correction indiquent les séries ABCDEH."
+      }
+    ],
     "format": "pdf"
   },
   {
@@ -3058,7 +3332,17 @@
     "url": "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-d/2023-2/12734-sujet-hg-bac-2023-serie-d-by-tehua/file",
     "kind": "annale",
     "evidence": "Scan Fomesoutra, p. 1. En-tête du baccalauréat ivoirien, session 2023, Histoire-Géographie, série C.",
-    "corrections": [],
+    "corrections": [
+      {
+        "url": "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2023-a2/12760-bareme-hg-bac-2023-toutes-series-ci/file",
+        "page": 1,
+        "end": 11,
+        "kind": "corrigé partiel",
+        "format": "pdf",
+        "note": "La feuille manuscrite 2/12 manque au scan. Les réponses demandées figurent dans le PDF, y compris le diagramme titré et légendé p. 2, la dissertation sur la forêt et les deux sujets d’histoire au choix.",
+        "evidence": "Corrigé et barème du 3 juillet 2023, séries ABCD. Concordance du texte à trous sur les indépendances, du diagramme des exportations sud-coréennes, de la dissertation sur la forêt ivoirienne et des sujets sur les États-Unis et la loi-cadre."
+      }
+    ],
     "format": "pdf"
   },
   {
@@ -3126,6 +3410,30 @@
   {
     "exam": "BAC",
     "series": "C",
+    "subject": "Français",
+    "title": "BAC C 2022 · Faim en Afrique, travail et rôle du poète",
+    "url": "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2022-5/17320-epreuve-et-corrige-bac-2022-francais-series-abcdeh-cote-divoire-avec-bareme-by-tehua/file",
+    "kind": "annale",
+    "year": "2022",
+    "session": "Session 2022",
+    "page": 1,
+    "format": "pdf",
+    "evidence": "Page 1 du scan Fomesoutra. En-tête de la Direction des examens et concours de Côte d’Ivoire, session 2022, Français, série C.",
+    "corrections": [
+      {
+        "kind": "corrigé",
+        "page": 4,
+        "end": 28,
+        "url": "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2022-5/17320-epreuve-et-corrige-bac-2022-francais-series-abcdeh-cote-divoire-avec-bareme-by-tehua/file",
+        "note": "Questions, résumé et production écrite p. 4 à 10. Commentaire de Gabrielle Roy p. 11 à 19. Dissertation sur la mission du poète p. 20 à 28.",
+        "evidence": "Les trois formulaires de correction avec barème du 4 juillet 2022 indiquent les séries ABCDEH. Les textes de David Beasley et Gabrielle Roy et la citation sur le poète correspondent aux trois options.",
+        "format": "pdf"
+      }
+    ]
+  },
+  {
+    "exam": "BAC",
+    "series": "C",
     "subject": "Mathématiques",
     "title": "BAC C 2022 · Géométrie et fonctions logarithmiques",
     "year": "2022",
@@ -3172,7 +3480,17 @@
     "url": "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-c/2022-3/17310-epreuve-bac-2022-physique-chimie-serie-c-e-cote-divoire-by-tehua/file",
     "kind": "annale",
     "evidence": "Scan Fomesoutra, p. 1. En-tête du baccalauréat ivoirien, session 2022, Physique-Chimie, série C.",
-    "corrections": [],
+    "corrections": [
+      {
+        "url": "https://www.fomesoutra.com/bac/sujets-d-examen-combines/8709-bilan-scientifique-bac-2022-maths-pc-et-svt-bonu-maths-2021-2019-by-m-tehua/file",
+        "page": 40,
+        "end": 48,
+        "kind": "corrigé",
+        "format": "pdf",
+        "note": "Les quatre exercices sont corrigés. La courbe de dosage de la vitamine C figure p. 43 et l’annexe sur l’induction p. 45. Recueil volumineux, environ 33 Mo.",
+        "evidence": "Le recueil Bilan scientifique reproduit le sujet p. 36 à 39, puis neuf feuillets de correction du 7 juillet 2022, séries C et E. Le dosage de la vitamine C et le dispositif à deux bobines correspondent aux exercices 2 et 3."
+      }
+    ],
     "format": "pdf"
   },
   {
@@ -3202,6 +3520,30 @@
   {
     "exam": "BAC",
     "series": "C",
+    "subject": "Mathématiques",
+    "title": "BAC C 2021 · Géométrie dans l’espace et probabilités",
+    "url": "https://www.fomesoutra.com/bac/sujets-bac-blanc-toutes-series/16002-sujet-maths-bac-c-d-2019-et-2021-bareme-by-tehua/file",
+    "kind": "annale",
+    "year": "2021",
+    "session": "Session 2021",
+    "page": 21,
+    "format": "pdf",
+    "evidence": "Page 21 du scan Fomesoutra. En-tête de la Direction des examens et concours de Côte d’Ivoire, session 2021, Mathématiques, série C.",
+    "corrections": [
+      {
+        "kind": "corrigé",
+        "page": 24,
+        "end": 34,
+        "url": "https://www.fomesoutra.com/bac/sujets-bac-blanc-toutes-series/16002-sujet-maths-bac-c-d-2019-et-2021-bareme-by-tehua/file",
+        "note": "Le sujet occupe les pages 21 à 23. Les six exercices sont corrigés, avec la grille du dernier exercice puis la courbe de l’exercice 5 p. 34.",
+        "evidence": "Les onze feuillets de correction de la série C du 6 juillet 2021 couvrent les six exercices, dont le plan de l’espace, la fonction logarithmique et la situation probabiliste.",
+        "format": "pdf"
+      }
+    ]
+  },
+  {
+    "exam": "BAC",
+    "series": "C",
     "subject": "Français",
     "title": "BAC C 2019 · Résumé, commentaire et dissertation",
     "year": "2019",
@@ -3210,7 +3552,17 @@
     "url": "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-d/2019-4/17153-bac-a-b-c-d-e-h-francais-2019-by-tehua/file",
     "kind": "annale",
     "evidence": "Scan Fomesoutra, p. 1. En-tête du baccalauréat ivoirien, session 2019, Français, série C.",
-    "corrections": [],
+    "corrections": [
+      {
+        "url": "https://www.fomesoutra.com/cours/7289-le-resume-de-texte-rever-la-paix/file",
+        "kind": "corrigé partiel",
+        "page": 3,
+        "end": 8,
+        "note": "Sujet 1 uniquement. Fiche pédagogique de terminale, sans mention de la session. Réponses, idées du résumé et exemple de production écrite.",
+        "evidence": "La fiche reproduit « Rêver la paix » de Jaurès, les questions sur la thèse et les deux propositions, le résumé au quart des 714 mots et la même citation sur la science. La correction débute page 3. L’épreuve mentionne ABCDEH et la fiche pédagogique mentionne explicitement C, D et E.",
+        "format": "pdf"
+      }
+    ],
     "format": "pdf"
   },
   {
@@ -3387,30 +3739,30 @@
     "evidence": "Scan Fomesoutra, p. 1. En-tête du baccalauréat ivoirien, session 2025, Français, série D.",
     "corrections": [
       {
-        "url": "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-c/2025-5/21705-bac-2025-cote-divoire-sujet-bareme-francais-dissertation-litteraireserie-abcdh-by-tehua-1/file",
-        "page": 4,
-        "end": 10,
-        "kind": "corrigé partiel",
-        "note": "Sujet 3. Dissertation sur la création littéraire selon Henri Queffélec et barème chiffré p. 10.",
-        "evidence": "Formulaire de correction avec barème du baccalauréat 2025, série D, reproduit par Fomesoutra. Sujet 3. Dissertation sur la création littéraire selon Henri Queffélec et barème chiffré p. 10.",
-        "format": "pdf"
-      },
-      {
         "url": "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-d/2025-4/21715-bac-2025-cote-divoire-sujet-bareme-francais-resume-de-texte-serie-serie-abcdh-by-tehua/file",
-        "kind": "corrigé partiel",
+        "kind": "corrigé",
         "page": 4,
         "end": 8,
-        "note": "Sujet 1. Questions, résumé et production écrite sur le texte de Jacques Ellul.",
-        "evidence": "Formulaire de correction avec barème du 16 juin 2025, séries ABCDEH. Sujet 1. Questions, résumé et production écrite sur le texte de Jacques Ellul.",
+        "note": "Sujet 1 au choix. Questions, résumé et production écrite sur le texte de Jacques Ellul.",
+        "evidence": "Formulaire de correction avec barème du 16 juin 2025, séries ABCDEH. Sujet 1. Questions, résumé et production écrite sur le texte de Jacques Ellul. Les 5 feuillets du corrigé de cette option sont présents.",
         "format": "pdf"
       },
       {
         "url": "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-c/2025-5/21704-bac-2025-cote-divoire-sujet-bareme-francais-commentaire-compose-serie-abcdh-by-tehua-1/file",
-        "kind": "corrigé partiel",
+        "kind": "corrigé",
         "page": 4,
         "end": 12,
-        "note": "Sujet 2. Commentaire composé sur Fimokaha dans La Ronde des hyènes. Barème p. 12.",
-        "evidence": "Formulaire de correction avec barème du 16 juin 2025, séries ABCDEH. Sujet 2. Commentaire composé sur Fimokaha dans La Ronde des hyènes. Barème p. 12.",
+        "note": "Sujet 2 au choix. Commentaire composé sur Fimokaha dans La Ronde des hyènes. Barème p. 12.",
+        "evidence": "Formulaire de correction avec barème du 16 juin 2025, séries ABCDEH. Sujet 2. Commentaire composé sur Fimokaha dans La Ronde des hyènes. Barème p. 12. Les 9 feuillets du corrigé de cette option sont présents.",
+        "format": "pdf"
+      },
+      {
+        "url": "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-c/2025-5/21705-bac-2025-cote-divoire-sujet-bareme-francais-dissertation-litteraireserie-abcdh-by-tehua-1/file",
+        "page": 4,
+        "end": 10,
+        "kind": "corrigé",
+        "note": "Sujet 3 au choix. Dissertation sur la création littéraire selon Henri Queffélec et barème chiffré p. 10.",
+        "evidence": "Formulaire de correction avec barème du baccalauréat 2025, série D, reproduit par Fomesoutra. Sujet 3. Dissertation sur la création littéraire selon Henri Queffélec et barème chiffré p. 10. Les 7 feuillets du corrigé de cette option sont présents.",
         "format": "pdf"
       }
     ],
@@ -3539,6 +3891,30 @@
   {
     "exam": "BAC",
     "series": "D",
+    "subject": "Français",
+    "title": "BAC D 2024 · Émergence économique et imaginaire littéraire",
+    "url": "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2023-5/17497-sujet-bac-2024-francais-serie-a2-by-tehua/file",
+    "kind": "annale",
+    "year": "2024",
+    "session": "Session 2024",
+    "page": 1,
+    "format": "pdf",
+    "evidence": "Page 1 du scan Fomesoutra. En-tête de la Direction des examens et concours de Côte d’Ivoire, session 2024, Français, série D.",
+    "corrections": [
+      {
+        "kind": "corrigé",
+        "page": 1,
+        "end": 22,
+        "url": "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2023-5/17583-bareme-sujet-bac-2024-francais-toutes-series-by-tehua/file",
+        "note": "Résumé et production écrite sur l’émergence p. 1 à 6. Commentaire du récit de Dany Laferrière p. 7 à 16. Dissertation sur la citation d’Oscar Wilde p. 17 à 22.",
+        "evidence": "Les scans du sujet et des trois formulaires de correction indiquent les séries ABCDEH. Les trois volets correspondent aux textes et à la citation de la session 2024.",
+        "format": "pdf"
+      }
+    ]
+  },
+  {
+    "exam": "BAC",
+    "series": "D",
     "subject": "Histoire-Géographie",
     "title": "BAC D 2024 · Décolonisation et économie ivoirienne",
     "year": "2024",
@@ -3643,7 +4019,17 @@
     "url": "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-d/2023-2/12731-bac-2023-fr-serie-d-by-tehua/file",
     "kind": "annale",
     "evidence": "Scan Fomesoutra, p. 1. En-tête du baccalauréat ivoirien, session 2023, Français, série D.",
-    "corrections": [],
+    "corrections": [
+      {
+        "url": "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2023-a2/12766-sujet-fr-bac-2023-bareme-ci/file",
+        "page": 3,
+        "end": 27,
+        "kind": "corrigé",
+        "format": "pdf",
+        "note": "Les trois sujets au choix sont traités. Questions, résumé et production écrite p. 3 à 8. Dissertation sur Sartre p. 10 à 16. Commentaire du poème p. 18 à 27, dans le désordre. Le commentaire commence p. 19 et son barème figure p. 26.",
+        "evidence": "La reproduction de l’épreuve du 3 juillet 2023 reprend le texte sur la paix, la citation de Sartre et le poème sur la condition féminine. Les formulaires de correction indiquent les séries ABCDEH."
+      }
+    ],
     "format": "pdf"
   },
   {
@@ -3657,7 +4043,17 @@
     "url": "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-d/2023-2/12734-sujet-hg-bac-2023-serie-d-by-tehua/file",
     "kind": "annale",
     "evidence": "Scan Fomesoutra, p. 1. En-tête du baccalauréat ivoirien, session 2023, Histoire-Géographie, série D.",
-    "corrections": [],
+    "corrections": [
+      {
+        "url": "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2023-a2/12760-bareme-hg-bac-2023-toutes-series-ci/file",
+        "page": 1,
+        "end": 11,
+        "kind": "corrigé partiel",
+        "format": "pdf",
+        "note": "La feuille manuscrite 2/12 manque au scan. Les réponses demandées figurent dans le PDF, y compris le diagramme titré et légendé p. 2, la dissertation sur la forêt et les deux sujets d’histoire au choix.",
+        "evidence": "Corrigé et barème du 3 juillet 2023, séries ABCD. Concordance du texte à trous sur les indépendances, du diagramme des exportations sud-coréennes, de la dissertation sur la forêt ivoirienne et des sujets sur les États-Unis et la loi-cadre."
+      }
+    ],
     "format": "pdf"
   },
   {
@@ -3749,6 +4145,30 @@
   {
     "exam": "BAC",
     "series": "D",
+    "subject": "Français",
+    "title": "BAC D 2022 · Faim en Afrique, travail et rôle du poète",
+    "url": "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2022-5/17320-epreuve-et-corrige-bac-2022-francais-series-abcdeh-cote-divoire-avec-bareme-by-tehua/file",
+    "kind": "annale",
+    "year": "2022",
+    "session": "Session 2022",
+    "page": 1,
+    "format": "pdf",
+    "evidence": "Page 1 du scan Fomesoutra. En-tête de la Direction des examens et concours de Côte d’Ivoire, session 2022, Français, série D.",
+    "corrections": [
+      {
+        "kind": "corrigé",
+        "page": 4,
+        "end": 28,
+        "url": "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2022-5/17320-epreuve-et-corrige-bac-2022-francais-series-abcdeh-cote-divoire-avec-bareme-by-tehua/file",
+        "note": "Questions, résumé et production écrite p. 4 à 10. Commentaire de Gabrielle Roy p. 11 à 19. Dissertation sur la mission du poète p. 20 à 28.",
+        "evidence": "Les trois formulaires de correction avec barème du 4 juillet 2022 indiquent les séries ABCDEH. Les textes de David Beasley et Gabrielle Roy et la citation sur le poète correspondent aux trois options.",
+        "format": "pdf"
+      }
+    ]
+  },
+  {
+    "exam": "BAC",
+    "series": "D",
     "subject": "Mathématiques",
     "title": "BAC D 2022 · Similitude, intégrales et jeu d’adresse",
     "year": "2022",
@@ -3835,6 +4255,30 @@
   {
     "exam": "BAC",
     "series": "D",
+    "subject": "Mathématiques",
+    "title": "BAC D 2021 · Similitude et dépenses publicitaires",
+    "url": "https://www.fomesoutra.com/bac/espace-prepa-bac/11890-sujet-corrige-et-bareme-de-maths-bac-d-2021-pdf/file",
+    "kind": "annale",
+    "year": "2021",
+    "session": "Session 2021",
+    "page": 1,
+    "format": "pdf",
+    "evidence": "Page 1 du scan Fomesoutra. En-tête de la Direction des examens et concours de Côte d’Ivoire, session 2021, Mathématiques, série D.",
+    "corrections": [
+      {
+        "kind": "corrigé",
+        "page": 4,
+        "end": 11,
+        "url": "https://www.fomesoutra.com/bac/espace-prepa-bac/11890-sujet-corrige-et-bareme-de-maths-bac-d-2021-pdf/file",
+        "note": "Les six exercices sont corrigés. L’annexe 2 sur les images successives par similitude figure p. 10, l’annexe 1 sur la courbe p. 11.",
+        "evidence": "Le formulaire de correction du 6 juillet 2021 porte la série D. L’arbre de probabilités, les cinq points de la similitude et le tableau des frais publicitaires correspondent aux exercices 3, 5 et 6.",
+        "format": "pdf"
+      }
+    ]
+  },
+  {
+    "exam": "BAC",
+    "series": "D",
     "subject": "Français",
     "title": "BAC D 2019 · Résumé, commentaire et dissertation",
     "year": "2019",
@@ -3843,7 +4287,17 @@
     "url": "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-d/2019-4/17153-bac-a-b-c-d-e-h-francais-2019-by-tehua/file",
     "kind": "annale",
     "evidence": "Scan Fomesoutra, p. 1. En-tête du baccalauréat ivoirien, session 2019, Français, série D.",
-    "corrections": [],
+    "corrections": [
+      {
+        "url": "https://www.fomesoutra.com/cours/7289-le-resume-de-texte-rever-la-paix/file",
+        "kind": "corrigé partiel",
+        "page": 3,
+        "end": 8,
+        "note": "Sujet 1 uniquement. Fiche pédagogique de terminale, sans mention de la session. Réponses, idées du résumé et exemple de production écrite.",
+        "evidence": "La fiche reproduit « Rêver la paix » de Jaurès, les questions sur la thèse et les deux propositions, le résumé au quart des 714 mots et la même citation sur la science. La correction débute page 3. L’épreuve mentionne ABCDEH et la fiche pédagogique mentionne explicitement C, D et E.",
+        "format": "pdf"
+      }
+    ],
     "format": "pdf"
   },
   {
@@ -3871,7 +4325,17 @@
     "url": "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-d/2019-4/17155-bac-d-maths-2019-by-tehua/file",
     "kind": "annale",
     "evidence": "Scan Fomesoutra, p. 1. En-tête du baccalauréat ivoirien, session 2019, Mathématiques, série D.",
-    "corrections": [],
+    "corrections": [
+      {
+        "url": "https://www.fomesoutra.com/bac/sujets-bac-blanc-toutes-series/16002-sujet-maths-bac-c-d-2019-et-2021-bareme-by-tehua/file",
+        "page": 14,
+        "end": 20,
+        "kind": "corrigé",
+        "format": "pdf",
+        "note": "Arbre de probabilités, progression annuelle des achats de noix de cajou de 5 % et problème en trois parties. La courbe est reproduite p. 20.",
+        "evidence": "Le recueil reproduit le sujet de mathématiques D de 2019 p. 11 à 13 et son corrigé avec barème p. 14 à 20. Les achats passent de 5 000 à 5 250 tonnes comme à l’exercice 2."
+      }
+    ],
     "format": "pdf"
   },
   {
@@ -4024,30 +4488,30 @@
     "evidence": "Scan Fomesoutra, p. 1. En-tête du baccalauréat ivoirien, session 2025, Français, série E.",
     "corrections": [
       {
-        "url": "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-c/2025-5/21705-bac-2025-cote-divoire-sujet-bareme-francais-dissertation-litteraireserie-abcdh-by-tehua-1/file",
-        "page": 4,
-        "end": 10,
-        "kind": "corrigé partiel",
-        "note": "Sujet 3. Dissertation sur la création littéraire selon Henri Queffélec et barème chiffré p. 10.",
-        "evidence": "Formulaire de correction avec barème du baccalauréat 2025, série E, reproduit par Fomesoutra. Sujet 3. Dissertation sur la création littéraire selon Henri Queffélec et barème chiffré p. 10.",
-        "format": "pdf"
-      },
-      {
         "url": "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-d/2025-4/21715-bac-2025-cote-divoire-sujet-bareme-francais-resume-de-texte-serie-serie-abcdh-by-tehua/file",
-        "kind": "corrigé partiel",
+        "kind": "corrigé",
         "page": 4,
         "end": 8,
-        "note": "Sujet 1. Questions, résumé et production écrite sur le texte de Jacques Ellul.",
-        "evidence": "Formulaire de correction avec barème du 16 juin 2025, séries ABCDEH. Sujet 1. Questions, résumé et production écrite sur le texte de Jacques Ellul.",
+        "note": "Sujet 1 au choix. Questions, résumé et production écrite sur le texte de Jacques Ellul.",
+        "evidence": "Formulaire de correction avec barème du 16 juin 2025, séries ABCDEH. Sujet 1. Questions, résumé et production écrite sur le texte de Jacques Ellul. Les 5 feuillets du corrigé de cette option sont présents.",
         "format": "pdf"
       },
       {
         "url": "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-c/2025-5/21704-bac-2025-cote-divoire-sujet-bareme-francais-commentaire-compose-serie-abcdh-by-tehua-1/file",
-        "kind": "corrigé partiel",
+        "kind": "corrigé",
         "page": 4,
         "end": 12,
-        "note": "Sujet 2. Commentaire composé sur Fimokaha dans La Ronde des hyènes. Barème p. 12.",
-        "evidence": "Formulaire de correction avec barème du 16 juin 2025, séries ABCDEH. Sujet 2. Commentaire composé sur Fimokaha dans La Ronde des hyènes. Barème p. 12.",
+        "note": "Sujet 2 au choix. Commentaire composé sur Fimokaha dans La Ronde des hyènes. Barème p. 12.",
+        "evidence": "Formulaire de correction avec barème du 16 juin 2025, séries ABCDEH. Sujet 2. Commentaire composé sur Fimokaha dans La Ronde des hyènes. Barème p. 12. Les 9 feuillets du corrigé de cette option sont présents.",
+        "format": "pdf"
+      },
+      {
+        "url": "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-c/2025-5/21705-bac-2025-cote-divoire-sujet-bareme-francais-dissertation-litteraireserie-abcdh-by-tehua-1/file",
+        "page": 4,
+        "end": 10,
+        "kind": "corrigé",
+        "note": "Sujet 3 au choix. Dissertation sur la création littéraire selon Henri Queffélec et barème chiffré p. 10.",
+        "evidence": "Formulaire de correction avec barème du baccalauréat 2025, série E, reproduit par Fomesoutra. Sujet 3. Dissertation sur la création littéraire selon Henri Queffélec et barème chiffré p. 10. Les 7 feuillets du corrigé de cette option sont présents.",
         "format": "pdf"
       }
     ],
@@ -4104,6 +4568,30 @@
   {
     "exam": "BAC",
     "series": "E",
+    "subject": "Français",
+    "title": "BAC E 2024 · Émergence économique et imaginaire littéraire",
+    "url": "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2023-5/17497-sujet-bac-2024-francais-serie-a2-by-tehua/file",
+    "kind": "annale",
+    "year": "2024",
+    "session": "Session 2024",
+    "page": 1,
+    "format": "pdf",
+    "evidence": "Page 1 du scan Fomesoutra. En-tête de la Direction des examens et concours de Côte d’Ivoire, session 2024, Français, série E.",
+    "corrections": [
+      {
+        "kind": "corrigé",
+        "page": 1,
+        "end": 22,
+        "url": "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2023-5/17583-bareme-sujet-bac-2024-francais-toutes-series-by-tehua/file",
+        "note": "Résumé et production écrite sur l’émergence p. 1 à 6. Commentaire du récit de Dany Laferrière p. 7 à 16. Dissertation sur la citation d’Oscar Wilde p. 17 à 22.",
+        "evidence": "Les scans du sujet et des trois formulaires de correction indiquent les séries ABCDEH. Les trois volets correspondent aux textes et à la citation de la session 2024.",
+        "format": "pdf"
+      }
+    ]
+  },
+  {
+    "exam": "BAC",
+    "series": "E",
     "subject": "Physique-Chimie",
     "title": "BAC E 2024 · Satellite et résonance du circuit RLC",
     "year": "2024",
@@ -4126,7 +4614,17 @@
     "url": "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-d/2023-2/12731-bac-2023-fr-serie-d-by-tehua/file",
     "kind": "annale",
     "evidence": "Scan Fomesoutra, p. 1. En-tête du baccalauréat ivoirien, session 2023, Français, série E.",
-    "corrections": [],
+    "corrections": [
+      {
+        "url": "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2023-a2/12766-sujet-fr-bac-2023-bareme-ci/file",
+        "page": 3,
+        "end": 27,
+        "kind": "corrigé",
+        "format": "pdf",
+        "note": "Les trois sujets au choix sont traités. Questions, résumé et production écrite p. 3 à 8. Dissertation sur Sartre p. 10 à 16. Commentaire du poème p. 18 à 27, dans le désordre. Le commentaire commence p. 19 et son barème figure p. 26.",
+        "evidence": "La reproduction de l’épreuve du 3 juillet 2023 reprend le texte sur la paix, la citation de Sartre et le poème sur la condition féminine. Les formulaires de correction indiquent les séries ABCDEH."
+      }
+    ],
     "format": "pdf"
   },
   {
@@ -4170,6 +4668,30 @@
   {
     "exam": "BAC",
     "series": "E",
+    "subject": "Français",
+    "title": "BAC E 2022 · Faim en Afrique, travail et rôle du poète",
+    "url": "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2022-5/17320-epreuve-et-corrige-bac-2022-francais-series-abcdeh-cote-divoire-avec-bareme-by-tehua/file",
+    "kind": "annale",
+    "year": "2022",
+    "session": "Session 2022",
+    "page": 1,
+    "format": "pdf",
+    "evidence": "Page 1 du scan Fomesoutra. En-tête de la Direction des examens et concours de Côte d’Ivoire, session 2022, Français, série E.",
+    "corrections": [
+      {
+        "kind": "corrigé",
+        "page": 4,
+        "end": 28,
+        "url": "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2022-5/17320-epreuve-et-corrige-bac-2022-francais-series-abcdeh-cote-divoire-avec-bareme-by-tehua/file",
+        "note": "Questions, résumé et production écrite p. 4 à 10. Commentaire de Gabrielle Roy p. 11 à 19. Dissertation sur la mission du poète p. 20 à 28.",
+        "evidence": "Les trois formulaires de correction avec barème du 4 juillet 2022 indiquent les séries ABCDEH. Les textes de David Beasley et Gabrielle Roy et la citation sur le poète correspondent aux trois options.",
+        "format": "pdf"
+      }
+    ]
+  },
+  {
+    "exam": "BAC",
+    "series": "E",
     "subject": "Philosophie",
     "title": "BAC E 2022 · Vérité scientifique et liberté politique",
     "year": "2022",
@@ -4192,7 +4714,17 @@
     "url": "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-c/2022-3/17310-epreuve-bac-2022-physique-chimie-serie-c-e-cote-divoire-by-tehua/file",
     "kind": "annale",
     "evidence": "Scan Fomesoutra, p. 1. En-tête du baccalauréat ivoirien, session 2022, Physique-Chimie, série E.",
-    "corrections": [],
+    "corrections": [
+      {
+        "url": "https://www.fomesoutra.com/bac/sujets-d-examen-combines/8709-bilan-scientifique-bac-2022-maths-pc-et-svt-bonu-maths-2021-2019-by-m-tehua/file",
+        "page": 40,
+        "end": 48,
+        "kind": "corrigé",
+        "format": "pdf",
+        "note": "Les quatre exercices sont corrigés. La courbe de dosage de la vitamine C figure p. 43 et l’annexe sur l’induction p. 45. Recueil volumineux, environ 33 Mo.",
+        "evidence": "Le recueil Bilan scientifique reproduit le sujet p. 36 à 39, puis neuf feuillets de correction du 7 juillet 2022, séries C et E. Le dosage de la vitamine C et le dispositif à deux bobines correspondent aux exercices 2 et 3."
+      }
+    ],
     "format": "pdf"
   },
   {
@@ -4206,7 +4738,17 @@
     "url": "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-d/2019-4/17153-bac-a-b-c-d-e-h-francais-2019-by-tehua/file",
     "kind": "annale",
     "evidence": "Scan Fomesoutra, p. 1. En-tête du baccalauréat ivoirien, session 2019, Français, série E.",
-    "corrections": [],
+    "corrections": [
+      {
+        "url": "https://www.fomesoutra.com/cours/7289-le-resume-de-texte-rever-la-paix/file",
+        "kind": "corrigé partiel",
+        "page": 3,
+        "end": 8,
+        "note": "Sujet 1 uniquement. Fiche pédagogique de terminale, sans mention de la session. Réponses, idées du résumé et exemple de production écrite.",
+        "evidence": "La fiche reproduit « Rêver la paix » de Jaurès, les questions sur la thèse et les deux propositions, le résumé au quart des 714 mots et la même citation sur la science. La correction débute page 3. L’épreuve mentionne ABCDEH et la fiche pédagogique mentionne explicitement C, D et E.",
+        "format": "pdf"
+      }
+    ],
     "format": "pdf"
   },
   {
@@ -4268,6 +4810,34 @@
   {
     "exam": "BAC",
     "series": "F",
+    "year": "2011",
+    "subject": "Français",
+    "title": "Français · BAC F 2011",
+    "session": "Session 2011",
+    "kind": "annale",
+    "page": 1,
+    "url": "https://www.fomesoutra.com/bac/sujets-de-terminale-g/sujets-de-francaise-niveau-terminale-g1-et-g2/842-sujet-de-francais-bac-f-g-2011/file",
+    "evidence": "Page 1, en-tête RCI, Direction des examens et concours, baccalauréat session 2011, français, séries F et G, coefficient 2, durée 4 h.",
+    "corrections": [],
+    "format": "pdf"
+  },
+  {
+    "exam": "BAC",
+    "series": "F",
+    "year": "2010",
+    "subject": "Français",
+    "title": "Français · BAC F 2010",
+    "session": "Session 2010",
+    "kind": "annale",
+    "page": 1,
+    "url": "https://www.fomesoutra.com/bac/sujets-de-terminale-g/sujets-de-francaise-niveau-terminale-g1-et-g2/841-sujets-de-francais-bac-f-g-2010/file",
+    "evidence": "Page 1, en-tête RCI, Direction des examens et concours, baccalauréat session 2010, français, séries F et G, coefficient 2, durée 4 h.",
+    "corrections": [],
+    "format": "pdf"
+  },
+  {
+    "exam": "BAC",
+    "series": "F",
     "year": "2010",
     "subject": "Philosophie",
     "title": "Philosophie · BAC F 2010",
@@ -4296,6 +4866,76 @@
   {
     "exam": "BAC",
     "series": "F1",
+    "year": "2023",
+    "subject": "Mathématiques",
+    "title": "Mathématiques · BAC F1 2023",
+    "session": "Session 2023",
+    "kind": "annale",
+    "page": 1,
+    "url": "https://www.fomesoutra.com/bac/espace-prepa-bac/27792-prepa-bac-sujet-de-maths-serie-f-2019-2023-by-tehua/file",
+    "evidence": "Pages 1 et 2 du recueil, en-tête RCI, Direction des examens et concours, baccalauréat session 2023, mathématiques, séries F1, F2, F3 et F4, coefficient 4, durée 4 h.",
+    "corrections": [],
+    "format": "pdf"
+  },
+  {
+    "exam": "BAC",
+    "series": "F1",
+    "year": "2022",
+    "subject": "Mathématiques",
+    "title": "Mathématiques · BAC F1 2022",
+    "session": "Session 2022",
+    "kind": "annale",
+    "page": 3,
+    "url": "https://www.fomesoutra.com/bac/espace-prepa-bac/27792-prepa-bac-sujet-de-maths-serie-f-2019-2023-by-tehua/file",
+    "evidence": "Pages 3 et 4 du recueil, en-tête RCI, Direction des examens et concours, baccalauréat session 2022, mathématiques, séries F1, F2, F3 et F4, coefficient 4, durée 4 h.",
+    "corrections": [],
+    "format": "pdf"
+  },
+  {
+    "exam": "BAC",
+    "series": "F1",
+    "year": "2021",
+    "subject": "Mathématiques",
+    "title": "Mathématiques · BAC F1 2021",
+    "session": "Session 2021",
+    "kind": "annale",
+    "page": 5,
+    "url": "https://www.fomesoutra.com/bac/espace-prepa-bac/27792-prepa-bac-sujet-de-maths-serie-f-2019-2023-by-tehua/file",
+    "evidence": "Pages 5 et 6 du recueil, en-tête RCI, Direction des examens et concours, baccalauréat session 2021, mathématiques, séries F1, F2, F3 et F4, coefficient 4, durée 3 h.",
+    "corrections": [],
+    "format": "pdf"
+  },
+  {
+    "exam": "BAC",
+    "series": "F1",
+    "year": "2020",
+    "subject": "Mathématiques",
+    "title": "Mathématiques · BAC F1 2020",
+    "session": "Session 2020",
+    "kind": "annale",
+    "page": 7,
+    "url": "https://www.fomesoutra.com/bac/espace-prepa-bac/27792-prepa-bac-sujet-de-maths-serie-f-2019-2023-by-tehua/file",
+    "evidence": "Pages 7 et 8 du recueil, en-tête RCI, Direction des examens et concours, baccalauréat session 2020, mathématiques, séries F1, F2, F3 et F4, coefficient 4, durée 4 h.",
+    "corrections": [],
+    "format": "pdf"
+  },
+  {
+    "exam": "BAC",
+    "series": "F1",
+    "year": "2019",
+    "subject": "Mathématiques",
+    "title": "Mathématiques · BAC F1 2019",
+    "session": "Session 2019",
+    "kind": "annale",
+    "page": 9,
+    "url": "https://www.fomesoutra.com/bac/espace-prepa-bac/27792-prepa-bac-sujet-de-maths-serie-f-2019-2023-by-tehua/file",
+    "evidence": "Pages 9 et 10 du recueil, en-tête RCI, Direction des examens et concours, baccalauréat session 2019, mathématiques, séries F1, F2, F3 et F4, coefficient 4, durée 4 h.",
+    "corrections": [],
+    "format": "pdf"
+  },
+  {
+    "exam": "BAC",
+    "series": "F1",
     "year": "2015",
     "subject": "Mathématiques",
     "title": "Mathématiques · BAC F1 2015",
@@ -4318,6 +4958,76 @@
     "page": 1,
     "url": "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/series-techniques/2026-6/28047-bac-2026-maths-serie-f-sujet-rci-by-tehua/file",
     "evidence": "Page 1, en-tête RCI, Direction des examens et concours, baccalauréat session 2026, mathématiques, épreuve commune F1, F2, F3 et F4, coefficient 4, durée 4 h.",
+    "corrections": [],
+    "format": "pdf"
+  },
+  {
+    "exam": "BAC",
+    "series": "F2",
+    "year": "2023",
+    "subject": "Mathématiques",
+    "title": "Mathématiques · BAC F2 2023",
+    "session": "Session 2023",
+    "kind": "annale",
+    "page": 1,
+    "url": "https://www.fomesoutra.com/bac/espace-prepa-bac/27792-prepa-bac-sujet-de-maths-serie-f-2019-2023-by-tehua/file",
+    "evidence": "Pages 1 et 2 du recueil, en-tête RCI, Direction des examens et concours, baccalauréat session 2023, mathématiques, séries F1, F2, F3 et F4, coefficient 4, durée 4 h.",
+    "corrections": [],
+    "format": "pdf"
+  },
+  {
+    "exam": "BAC",
+    "series": "F2",
+    "year": "2022",
+    "subject": "Mathématiques",
+    "title": "Mathématiques · BAC F2 2022",
+    "session": "Session 2022",
+    "kind": "annale",
+    "page": 3,
+    "url": "https://www.fomesoutra.com/bac/espace-prepa-bac/27792-prepa-bac-sujet-de-maths-serie-f-2019-2023-by-tehua/file",
+    "evidence": "Pages 3 et 4 du recueil, en-tête RCI, Direction des examens et concours, baccalauréat session 2022, mathématiques, séries F1, F2, F3 et F4, coefficient 4, durée 4 h.",
+    "corrections": [],
+    "format": "pdf"
+  },
+  {
+    "exam": "BAC",
+    "series": "F2",
+    "year": "2021",
+    "subject": "Mathématiques",
+    "title": "Mathématiques · BAC F2 2021",
+    "session": "Session 2021",
+    "kind": "annale",
+    "page": 5,
+    "url": "https://www.fomesoutra.com/bac/espace-prepa-bac/27792-prepa-bac-sujet-de-maths-serie-f-2019-2023-by-tehua/file",
+    "evidence": "Pages 5 et 6 du recueil, en-tête RCI, Direction des examens et concours, baccalauréat session 2021, mathématiques, séries F1, F2, F3 et F4, coefficient 4, durée 3 h.",
+    "corrections": [],
+    "format": "pdf"
+  },
+  {
+    "exam": "BAC",
+    "series": "F2",
+    "year": "2020",
+    "subject": "Mathématiques",
+    "title": "Mathématiques · BAC F2 2020",
+    "session": "Session 2020",
+    "kind": "annale",
+    "page": 7,
+    "url": "https://www.fomesoutra.com/bac/espace-prepa-bac/27792-prepa-bac-sujet-de-maths-serie-f-2019-2023-by-tehua/file",
+    "evidence": "Pages 7 et 8 du recueil, en-tête RCI, Direction des examens et concours, baccalauréat session 2020, mathématiques, séries F1, F2, F3 et F4, coefficient 4, durée 4 h.",
+    "corrections": [],
+    "format": "pdf"
+  },
+  {
+    "exam": "BAC",
+    "series": "F2",
+    "year": "2019",
+    "subject": "Mathématiques",
+    "title": "Mathématiques · BAC F2 2019",
+    "session": "Session 2019",
+    "kind": "annale",
+    "page": 9,
+    "url": "https://www.fomesoutra.com/bac/espace-prepa-bac/27792-prepa-bac-sujet-de-maths-serie-f-2019-2023-by-tehua/file",
+    "evidence": "Pages 9 et 10 du recueil, en-tête RCI, Direction des examens et concours, baccalauréat session 2019, mathématiques, séries F1, F2, F3 et F4, coefficient 4, durée 4 h.",
     "corrections": [],
     "format": "pdf"
   },
@@ -4375,6 +5085,76 @@
     "page": 1,
     "url": "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/series-techniques/2026-6/28047-bac-2026-maths-serie-f-sujet-rci-by-tehua/file",
     "evidence": "Page 1, en-tête RCI, Direction des examens et concours, baccalauréat session 2026, mathématiques, épreuve commune F1, F2, F3 et F4, coefficient 4, durée 4 h.",
+    "corrections": [],
+    "format": "pdf"
+  },
+  {
+    "exam": "BAC",
+    "series": "F4",
+    "year": "2023",
+    "subject": "Mathématiques",
+    "title": "Mathématiques · BAC F4 2023",
+    "session": "Session 2023",
+    "kind": "annale",
+    "page": 1,
+    "url": "https://www.fomesoutra.com/bac/espace-prepa-bac/27792-prepa-bac-sujet-de-maths-serie-f-2019-2023-by-tehua/file",
+    "evidence": "Pages 1 et 2 du recueil, en-tête RCI, Direction des examens et concours, baccalauréat session 2023, mathématiques, séries F1, F2, F3 et F4, coefficient 4, durée 4 h.",
+    "corrections": [],
+    "format": "pdf"
+  },
+  {
+    "exam": "BAC",
+    "series": "F4",
+    "year": "2022",
+    "subject": "Mathématiques",
+    "title": "Mathématiques · BAC F4 2022",
+    "session": "Session 2022",
+    "kind": "annale",
+    "page": 3,
+    "url": "https://www.fomesoutra.com/bac/espace-prepa-bac/27792-prepa-bac-sujet-de-maths-serie-f-2019-2023-by-tehua/file",
+    "evidence": "Pages 3 et 4 du recueil, en-tête RCI, Direction des examens et concours, baccalauréat session 2022, mathématiques, séries F1, F2, F3 et F4, coefficient 4, durée 4 h.",
+    "corrections": [],
+    "format": "pdf"
+  },
+  {
+    "exam": "BAC",
+    "series": "F4",
+    "year": "2021",
+    "subject": "Mathématiques",
+    "title": "Mathématiques · BAC F4 2021",
+    "session": "Session 2021",
+    "kind": "annale",
+    "page": 5,
+    "url": "https://www.fomesoutra.com/bac/espace-prepa-bac/27792-prepa-bac-sujet-de-maths-serie-f-2019-2023-by-tehua/file",
+    "evidence": "Pages 5 et 6 du recueil, en-tête RCI, Direction des examens et concours, baccalauréat session 2021, mathématiques, séries F1, F2, F3 et F4, coefficient 4, durée 3 h.",
+    "corrections": [],
+    "format": "pdf"
+  },
+  {
+    "exam": "BAC",
+    "series": "F4",
+    "year": "2020",
+    "subject": "Mathématiques",
+    "title": "Mathématiques · BAC F4 2020",
+    "session": "Session 2020",
+    "kind": "annale",
+    "page": 7,
+    "url": "https://www.fomesoutra.com/bac/espace-prepa-bac/27792-prepa-bac-sujet-de-maths-serie-f-2019-2023-by-tehua/file",
+    "evidence": "Pages 7 et 8 du recueil, en-tête RCI, Direction des examens et concours, baccalauréat session 2020, mathématiques, séries F1, F2, F3 et F4, coefficient 4, durée 4 h.",
+    "corrections": [],
+    "format": "pdf"
+  },
+  {
+    "exam": "BAC",
+    "series": "F4",
+    "year": "2019",
+    "subject": "Mathématiques",
+    "title": "Mathématiques · BAC F4 2019",
+    "session": "Session 2019",
+    "kind": "annale",
+    "page": 9,
+    "url": "https://www.fomesoutra.com/bac/espace-prepa-bac/27792-prepa-bac-sujet-de-maths-serie-f-2019-2023-by-tehua/file",
+    "evidence": "Pages 9 et 10 du recueil, en-tête RCI, Direction des examens et concours, baccalauréat session 2019, mathématiques, séries F1, F2, F3 et F4, coefficient 4, durée 4 h.",
     "corrections": [],
     "format": "pdf"
   },

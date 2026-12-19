@@ -1,0 +1,280 @@
+.bank {
+  --ink: #292361;
+  --line: #dde1ef;
+  color: #191e40;
+  overflow-wrap: anywhere;
+}
+.bank-kicker {
+  letter-spacing: 0.12em;
+  color: #584bc7;
+  font-size: 11px;
+}
+.bank h1 {
+  margin: 0;
+  line-height: 1.2;
+}
+.bank-tabs,
+.bank-actions,
+.bank-upload,
+.bank-meta,
+.bank-chosen,
+.bank-check {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.bank button {
+  min-height: 40px;
+}
+.bank button[aria-pressed="true"] {
+  background: #4338ca;
+  color: white;
+  border-color: #4338ca;
+}
+.bank-status:empty {
+  display: none;
+}
+.bank-status {
+  background: #fff3dc;
+  padding: 12px 18px;
+  border-radius: 12px;
+  margin: 16px 0;
+  color: #7d4209;
+}
+.bank-body {
+  margin-top: 24px;
+}
+.bank-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(285px, 31%);
+  gap: 22px;
+}
+.bank-filters,
+.bank-fields {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px 12px;
+}
+.bank-filters,
+.bank-form,
+.bank-panel {
+  background: #fff;
+  border: 1px solid var(--line);
+  padding: 20px;
+  border-radius: 18px;
+}
+.bank-filters {
+  margin-bottom: 10px;
+}
+.bank-filters label:first-child {
+  grid-column: 1/-1;
+}
+.bank-filters label,
+.bank-fields label,
+.bank-upload label {
+  margin: 0;
+  min-width: 0;
+}
+.bank input,
+.bank select,
+.bank textarea {
+  min-width: 0;
+}
+.bank :focus-visible {
+  outline: 3px solid #8275e6;
+  outline-offset: 2px;
+}
+.bank-panel {
+  position: sticky;
+  top: 14px;
+  max-height: calc(100vh - 30px);
+  overflow: auto;
+  margin: 0;
+  border-top: 4px solid #5745df;
+}
+.bank-panel h2 {
+  margin: 0;
+}
+.bank-panel p {
+  margin: 12px 0;
+  color: #525b7b;
+}
+.bank-panel .primary {
+  width: 100%;
+  margin: 8px 0;
+}
+.bank-chosen {
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+  padding: 4px 0;
+}
+.bank-chosen span {
+  flex: 1;
+  font-size: 14px;
+  font-weight: 600;
+}
+.bank-item {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: center;
+  padding: 18px;
+  margin: 10px 0;
+  border-radius: 14px;
+}
+.bank-item.is-picked {
+  background: #f3f1ff;
+  border-color: #998df4;
+  box-shadow: inset 3px 0 #5545cc;
+}
+.bank-item:has(input:disabled) {
+  background: #f6f7fb;
+  color: #626782;
+}
+.bank-meta {
+  margin-bottom: 8px;
+}
+.bank-check {
+  cursor: pointer;
+  flex-wrap: nowrap;
+  margin: 0;
+  gap: 12px;
+  color: inherit;
+  font-size: 15px;
+}
+.bank-check input[type="checkbox"] {
+  width: 19px;
+  height: 19px;
+  margin: 0;
+  flex: none;
+  accent-color: #493ac8;
+}
+.bank-check:has(input:disabled) {
+  cursor: not-allowed;
+}
+.bank-actions {
+  justify-content: flex-end;
+  max-width: 270px;
+}
+.bank-actions .bank-danger {
+  color: #a13047;
+}
+.bank-reading {
+  grid-column: 1/-1;
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+}
+.bank-reading pre {
+  white-space: pre-wrap;
+  font: inherit;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+  max-height: 340px;
+  overflow: auto;
+  margin-bottom: 0;
+}
+.bank-link {
+  color: #4338ca;
+  font-weight: 600;
+  font-size: 14px;
+  text-underline-offset: 3px;
+}
+.bank-empty {
+  padding: 36px 12px;
+  text-align: center;
+  color: #50587a;
+}
+.bank-note {
+  display: block;
+  margin-top: 8px;
+}
+.bank-form {
+  max-width: 850px;
+  margin: auto;
+  padding: clamp(16px, 3vw, 32px);
+}
+.bank-upload {
+  background: #f4f3ff;
+  border: 1px dashed #b1aaf2;
+  border-radius: 12px;
+  padding: 16px;
+  align-items: flex-end;
+}
+.bank-upload label {
+  flex: 1 1 240px;
+}
+.bank-upload input {
+  padding: 8px;
+}
+.bank-upload input::file-selector-button {
+  border: 0;
+  border-radius: 5px;
+  background: #dedbff;
+  color: var(--ink);
+  padding: 6px;
+  cursor: pointer;
+}
+.bank-rights {
+  margin: 18px 0;
+  font-size: 14px;
+  font-weight: 500;
+}
+.bank textarea {
+  line-height: 1.6;
+}
+#bank-more {
+  width: 100%;
+}
+@media (max-width: 920px) {
+  .bank-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .bank-layout aside {
+    grid-row: 1;
+  }
+  .bank-panel {
+    position: static;
+    max-height: none;
+    padding: 16px;
+  }
+  .bank-panel label {
+    display: inline-block;
+    width: 48%;
+    vertical-align: top;
+    margin: 0;
+  }
+  .bank-panel label + label {
+    margin-left: 4%;
+  }
+  .bank-panel .mini {
+    display: block;
+  }
+  .bank-tabs {
+    margin-top: 10px;
+  }
+}
+@media (max-width: 600px) {
+  .bank-filters,
+  .bank-fields {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .bank-tabs {
+    gap: 5px;
+  }
+  .bank-tabs button {
+    font-size: 13px;
+    padding: 8px;
+  }
+  .bank-item {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 14px;
+  }
+  .bank-actions {
+    justify-content: flex-start;
+    max-width: none;
+  }
+  .bank-form .primary {
+    width: 100%;
+  }
+}

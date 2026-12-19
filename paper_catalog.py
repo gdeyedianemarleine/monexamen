@@ -116,5 +116,23 @@ def coverage(rows, output):
         writer.writerow(["BEPC" if series == "3e" else "BAC", series, *counts])
 
 
+def missing(rows, output):
+    writer = csv.writer(output, lineterminator="\n")
+    writer.writerow(["Examen", "Série", "Session", "Discipline", "Sujet", "État", "Source"])
+    for series in ("3e", *SERIES):
+        items = [r for r in rows if r["kind"] == "annale" and r["series"] == series]
+        if not items:
+            writer.writerow(["BEPC" if series == "3e" else "BAC", series, "", "", "", "Sujets à identifier", ""])
+        for r in items:
+            supplements = r.get("corrections", [])
+            if any(c["kind"] == "corrigé" for c in supplements):
+                continue
+            status = "Corrigé absent"
+            if supplements:
+                status = "Corrigé partiel" if any(c["kind"] == "corrigé partiel" for c in supplements) else "Barème seul"
+            writer.writerow([r["exam"], series, r["session"], r["subject"], r["title"], status, r["url"]])
+
+
 if __name__ == "__main__":
-    coverage(json.loads(read()), sys.stdout)
+    report = missing if "--missing" in sys.argv else coverage
+    report(json.loads(read()), sys.stdout)
