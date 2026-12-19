@@ -1,0 +1,32 @@
+name: Validation Flutter
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  lecteur-web:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: mobile
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: '3.38.9'
+          cache: true
+      - run: flutter pub get --enforce-lockfile
+      - run: flutter analyze --no-pub
+      - run: flutter test --no-pub
+      - run: flutter build web --release --base-href /app/ --no-web-resources-cdn --no-pub
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mission-lecteur-web
+          path: mobile/build/web/
+          if-no-files-found: error

@@ -1,0 +1,55 @@
+name: APK de démonstration
+on:
+  push:
+    branches: [main]
+    paths:
+      - mobile/**
+      - .github/workflows/*.yml
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - mobile/**
+      - .github/workflows/android.yml
+permissions:
+  contents: read
+jobs:
+  android:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    defaults:
+      run:
+        working-directory: mobile
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: '3.38.9'
+          cache: true
+      - name: Préparer les outils sous les licences déjà configurées
+        run: |
+          sdkmanager 'platforms;android-36' 'build-tools;36.0.0' 'build-tools;35.0.0' 'ndk;27.3.13750724' 'cmake;3.22.1' </dev/null
+          test -x "$ANDROID_HOME/build-tools/36.0.0/apksigner"
+          test -e "$ANDROID_HOME/ndk/27.3.13750724/source.properties"
+      - run: flutter pub get --enforce-lockfile
+      - run: flutter analyze --no-pub
+      - run: flutter test --no-pub
+      - run: flutter build apk --release --no-pub
+      - name: Vérifier la signature et les architectures
+        run: |
+          apk=build/app/outputs/flutter-apk/app-release.apk
+          "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --verbose "$apk"
+          "$ANDROID_HOME/build-tools/36.0.0/aapt" dump badging "$apk" | grep -F "package: name='ci.missionbepcbac.mission_reader'"
+          "$ANDROID_HOME/build-tools/36.0.0/zipalign" -c -P 16 4 "$apk"
+          python3 android/verify_apk.py "$apk"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mission-android-demo
+          path: mobile/build/app/outputs/flutter-apk/app-release.apk
+          if-no-files-found: error
