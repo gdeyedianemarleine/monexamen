@@ -1,4 +1,4 @@
-name: APK de démonstration
+name: APK Android
 on:
   push:
     branches: [main]
@@ -6,6 +6,12 @@ on:
       - mobile/**
       - .github/workflows/android.yml
   workflow_dispatch:
+    inputs:
+      mode:
+        description: Version Android à compiler
+        type: choice
+        default: recette
+        options: [recette, demo]
   pull_request:
     paths:
       - mobile/**
@@ -16,6 +22,8 @@ jobs:
   android:
     runs-on: ubuntu-24.04
     timeout-minutes: 40
+    env:
+      MISSION_ANDROID_MODE: ${{ github.event_name == 'pull_request' && 'demo' || inputs.mode || 'recette' }}
     defaults:
       run:
         working-directory: mobile
@@ -45,7 +53,12 @@ jobs:
       - run: flutter pub get --enforce-lockfile
       - run: flutter analyze --no-pub
       - run: flutter test --no-pub
-      - run: flutter build apk --release --no-pub
+      - name: Compiler la version connectée avec signature de test
+        if: env.MISSION_ANDROID_MODE == 'recette'
+        run: flutter build apk --release --no-pub --dart-define=MISSION_LIVE=true --dart-define=MISSION_API=https://monexamen.vercel.app/api/lessons
+      - name: Compiler la démonstration
+        if: env.MISSION_ANDROID_MODE == 'demo'
+        run: flutter build apk --release --no-pub
       - name: Vérifier la signature et les architectures
         run: |
           apk=build/app/outputs/flutter-apk/app-release.apk
@@ -53,8 +66,10 @@ jobs:
           "$ANDROID_HOME/build-tools/36.0.0/aapt" dump badging "$apk" | grep -F "package: name='ci.missionbepcbac.mission_reader'"
           "$ANDROID_HOME/build-tools/36.0.0/zipalign" -c -P 16 4 "$apk"
           python3 android/verify_apk.py "$apk"
+          cd build/app/outputs/flutter-apk
+          sha256sum app-release.apk > app-release.apk.sha256
       - uses: actions/upload-artifact@v6
         with:
-          name: mission-android-demo
-          path: mobile/build/app/outputs/flutter-apk/app-release.apk
+          name: mission-android-${{ env.MISSION_ANDROID_MODE }}
+          path: mobile/build/app/outputs/flutter-apk/app-release.apk*
           if-no-files-found: error
