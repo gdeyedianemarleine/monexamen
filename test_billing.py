@@ -1,4 +1,7 @@
 """Checkout contract tests on isolated SQLite, with no external request."""
+import hmac
+import time
+import uuid
 import json
 import os
 import sqlite3
@@ -9,11 +12,24 @@ from unittest.mock import patch
 import accounts
 import billing
 
-CONFIG = dict(CINETPAY_ENABLED="1", CINETPAY_SITE_ID="12345", CINETPAY_APIKEY="test-only",
-              CINETPAY_NOTIFY_URL="https://school.invalid/api/billing/notify",
-              CINETPAY_RETURN_URL="https://school.invalid/app/")
-URL = "https://checkout.cinetpay.com/payment/example"
+CONFIG = dict(GENIUSPAY_ENABLED="1", GENIUSPAY_SECRET_KEY="sk_live_test_fixture_only",
+              GENIUSPAY_WEBHOOK_SECRET="whsec_test_fixture_only",
+              GENIUSPAY_RETURN_URL="https://school.invalid/app/")
+URL = "https://pay.geniuspay.ci/order?token=example"
 AUTH = "Bearer " + "a" * 43
+
+
+def signed(raw, delivery="delivery-1", age=0):
+    stamp = str(int(time.time()) - age)
+    mac = hmac.digest(CONFIG["GENIUSPAY_WEBHOOK_SECRET"].encode(),
+                      stamp.encode() + b"." + raw, "sha256").hex()
+    return {"X-GeniusPay-Signature": f"t={stamp},v1={mac}",
+            "X-GeniusPay-Timestamp": stamp, "X-GeniusPay-Delivery": delivery}
+
+
+def receipt(ref, status="completed", amount=500):
+    return dict(transaction_id=str(uuid.uuid5(uuid.NAMESPACE_URL, ref)), reference=ref,
+                amount=amount, currency="XOF", status=status, checkout_url=URL)
 
 
 class BillingTests(unittest.TestCase):
@@ -32,34 +48,44 @@ class BillingTests(unittest.TestCase):
         self.conn = self.enterContext(patch("billing.HTTPSConnection")).return_value
         self.conn.getresponse.return_value.status = 200
 
-    def reply(self, code="00", **data):
-        wire = json.dumps(dict(code=code, data=data)).encode()
-        self.conn.getresponse.return_value.read.return_value = wire
+    def reply(self, **updates):
+        def response(max_size):
+            method, path, data, headers = self.conn.request.call_args.args
+            self.assertEqual(headers["Authorization"], "Bearer " + CONFIG["GENIUSPAY_SECRET_KEY"])
+            if method == "POST":
+                self.assertEqual(path, "/v2/payments/initiate")
+                payload = json.loads(data)
+                info = receipt(payload["reference"], "pending_checkout", payload["amount"])
+            else:
+                self.assertIsNone(data)
+                self.assertEqual(path, "/v2/payments/" + self.ref)
+                info = receipt(self.ref)
+            info.update(updates)
+            return json.dumps(info).encode()
+        self.conn.getresponse.return_value.read.side_effect = response
 
     def call(self, action="status", auth=AUTH, **kwargs):
         return billing.handle(self.db, dict(action=action, **kwargs), auth)
 
     def start(self, plan="7 jours"):
-        self.reply("201", payment_url=URL)
+        self.reply()
         self.order = self.call("create", plan=plan)
         self.ref = self.order["ref"]
-        self.form = dict(cpm_site_id="12345", cpm_trans_id=self.ref)
-        self.data = dict(status="ACCEPTED", metadata=self.ref, amount="500", currency="XOF")
+        self.body = json.dumps(dict(transaction_ref=self.ref, event_type="transaction.completed",
+                                    new_status="completed")).encode()
         return self.ref
 
-    def payload(self, endpoint):
-        method, path, data, _ = self.conn.request.call_args.args
-        self.assertEqual((method, path), ("POST", endpoint))
-        return json.loads(data)
-
     def test_disabled(self):
-        del os.environ["CINETPAY_APIKEY"]
-        self.assertEqual(self.call(), dict(enabled=False, active=False, orders=[], expires=0))
-        with self.assertRaises(accounts.AccountError) as err:
-            self.call("create", plan="7 jours")
-        self.assertEqual(err.exception.args[0], 503)
-        with self.assertRaises(accounts.AccountError):
-            billing.notify(self.db, {})
+        for key in CONFIG:
+            with patch.dict(os.environ, {key: ""}):
+                self.assertEqual(self.call(), dict(enabled=False, active=False, orders=[], expires=0))
+                with self.assertRaises(accounts.AccountError) as err:
+                    self.call("create", plan="7 jours")
+                self.assertEqual(err.exception.args[0], 503)
+                with self.assertRaises(accounts.AccountError):
+                    billing.notify(self.db, b"", {})
+        with patch.dict(os.environ, GENIUSPAY_SECRET_KEY="sk_sandbox_example"):
+            self.assertFalse(self.call()["enabled"])
         self.conn.request.assert_not_called()
 
     def test_owner_amount_and_retry(self):
@@ -68,9 +94,10 @@ class BillingTests(unittest.TestCase):
             with self.assertRaises(accounts.AccountError):
                 self.call("create", **request)
         ref = self.start()
-        data = self.payload("/v2/payment")
-        self.assertEqual((data["amount"], data["currency"], data["metadata"],
-                          data["transaction_id"]), (500, "XOF", ref, ref))
+        data = json.loads(self.conn.request.call_args.args[2])
+        self.assertEqual((data["amount"], data["currency"], data["country_code"],
+                          data["reference"]), (500, "XOF", "CI", ref))
+        self.assertEqual(uuid.UUID(data["idempotency_key"]).version, 4)
         self.assertEqual(self.order["paymentUrl"], URL)
         self.assertEqual(self.call("create", plan="7 jours"), self.order)
         self.assertNotIn("paymentUrl", self.call())
@@ -80,52 +107,67 @@ class BillingTests(unittest.TestCase):
             self.call("verify", auth=other, ref=ref)
         self.assertEqual(self.conn.request.call_count, 1)
 
-    def test_bad_initialization(self):
-        for url in ["http://checkout.cinetpay.com/abc", "https://checkout.cinetpay.com.bad/abc",
-                    "https://checkout.cinetpay.com@bad/abc", URL + "\n", None]:
-            self.reply("201", payment_url=url)
+    def test_bad_initialization_and_retry(self):
+        for url in ["http://pay.geniuspay.ci/abc", "https://pay.geniuspay.ci.bad/abc",
+                    "https://pay.geniuspay.ci@bad/abc", URL + "\n", None]:
+            self.reply(checkout_url=url)
             with self.assertRaises(accounts.AccountError):
                 self.call("create", plan="30 jours")
-        self.assertEqual(self.call()["orders"], [])
         self.conn.getresponse.side_effect = TimeoutError()
         with self.assertRaises(accounts.AccountError):
             self.call("create", plan="30 jours")
-        self.assertEqual(self.call()["orders"], [])
+        self.conn.getresponse.side_effect = None
+        self.start("30 jours")
+        self.assertEqual(len(self.call()["orders"]), 1)
+        self.assertEqual(len({c.args[2] for c in self.conn.request.call_args_list}), 1)
+
+    def test_signature_and_replay(self):
+        # Vector published at docs.geniuspay.ci/geniuspay-v3-guide-ia.md §7.
+        raw = b'{"event_type":"transaction.completed","transaction_ref":"CMD-1","new_status":"completed","amount":5000,"currency":"XOF"}'
+        self.now.return_value = 1764943200
+        billing._signature(raw, {"X-GeniusPay-Timestamp": "1764943200",
+            "X-GeniusPay-Signature": "t=1764943200,v1=b95bdc61fef3f3f415ae15674f452968613af5f794b51baa556c84bd7ba7ba7e"},
+            "whsec_test_secret")
+        self.start()
+        for headers in [{}, signed(self.body, age=301), signed(self.body, age=-301),
+                        signed(self.body + b" "), {**signed(self.body), "X-GeniusPay-Timestamp":"9"}]:
+            with self.assertRaises(accounts.AccountError) as exc:
+                billing.notify(self.db, self.body, headers)
+            self.assertEqual(exc.exception.args[0], 401)
+        self.assertEqual(self.conn.request.call_count, 1)
+        self.reply(status="processing")
+        billing.notify(self.db, self.body, signed(self.body))
+        self.reply()
+        billing.notify(self.db, self.body, signed(self.body))
+        self.assertEqual(self.conn.request.call_count, 2)
+        self.assertFalse(self.call()["active"])
 
     def test_fake_notice_never_enough(self):
         ref = self.start()
-        for form in [{}, dict(self.form, cpm_site_id="13"), dict(self.form, cpm_trans_id="x")]:
+        for bad in (dict(amount=499), dict(amount=500.01), dict(status="UNKNOWN"),
+                    dict(currency="XAF"), dict(reference="wrong"), dict(environment="sandbox"),
+                    dict(transaction_id=str(uuid.uuid4())), dict(public_reference="GPS-demo")):
+            self.reply(**bad)
             with self.assertRaises(accounts.AccountError):
-                billing.notify(self.db, form)
-        self.reply("623", status="WAITING_FOR_CUSTOMER")
-        billing.notify(self.db, dict(self.form, cpm_result="00", status="ACCEPTED"))
-        self.assertEqual(self.payload("/v2/payment/check"),
-                         dict(apikey="test-only", site_id="12345", transaction_id=ref))
-        self.assertFalse(self.call()["active"])
-        for bad in (dict(amount="499"), dict(amount="500.01"), dict(status="UNKNOWN"),
-                    dict(currency="XAF"), dict(site_id="2"), dict(metadata="wrong"),
-                    dict(transaction_id="wrong"), dict(metadata=None), dict(code="201")):
-            self.reply(**dict(self.data, **bad))
-            with self.assertRaises(accounts.AccountError):
-                billing.notify(self.db, self.form)
+                billing.notify(self.db, self.body, signed(self.body))
             self.assertFalse(self.call()["active"])
-        self.reply("600", **dict(self.data, status="REFUSED"))
+        self.reply(status="failed")
         self.assertEqual(self.call("verify", ref=ref)["orders"][0]["status"], "REFUSED")
         self.assertFalse(self.call()["active"])
 
     def test_grant_once_and_stack(self):
         ref = self.start()
-        self.reply(**self.data)
-        billing.notify(self.db, self.form)
+        self.reply()
+        billing.notify(self.db, self.body, signed(self.body))
         expiry = self.now() + 7 * 86400
         for _ in range(2):
-            billing.notify(self.db, self.form)
+            billing.notify(self.db, self.body, signed(self.body))
             status = self.call("verify", ref=ref)
             self.assertEqual(status["expires"], expiry)
             self.assertTrue(status["active"])
         self.assertEqual(self.conn.request.call_count, 2)
         ref = self.start("30 jours")
-        self.reply(status="ACCEPTED", amount="1500.00", currency="XOF", transaction_id=ref)
+        self.reply(amount=1500)
         expiry += 30 * 86400
         self.assertEqual(self.call("verify", ref=ref)["expires"], expiry)
         self.now.return_value = expiry
@@ -134,7 +176,7 @@ class BillingTests(unittest.TestCase):
     def test_calendar_year(self):
         self.now.return_value = int(datetime(2024, 2, 29, tzinfo=timezone.utc).timestamp())
         ref = self.start("12 mois")
-        self.reply(**dict(self.data, amount=10000))
+        self.reply(amount=10000)
         expected = datetime(2025, 2, 28, tzinfo=timezone.utc).timestamp()
         self.assertEqual(self.call("verify", ref=ref)["expires"], expected)
 
@@ -149,8 +191,7 @@ class BillingHTTPTests(unittest.TestCase):
         self.request = test_hardening.HardeningTests.request.__get__(self)
         self.enterContext(patch.dict(os.environ, {
             **CONFIG, "MISSION_LIVE": "1", "MISSION_VISAS": "{}", "DATABASE_URL": "",
-            "CINETPAY_NOTIFY_URL": "https://school.test/api/billing/notify",
-            "CINETPAY_RETURN_URL": "https://school.test/app/",
+            "GENIUSPAY_RETURN_URL": "https://school.test/app/",
         }))
         server.validate_config()
         self.db = self.enterContext(closing(server.connect()))
@@ -176,7 +217,7 @@ class BillingHTTPTests(unittest.TestCase):
         return self.request("/api/billing", "POST", json.dumps(dict(action=action, **fields)),
                             expect=expect, **self.auth)
 
-    @patch("billing._post")
+    @patch("billing._request")
     def test_no_sales_without_exact_pass_approval(self, provider):
         self.approve("free")
         self.assertFalse(self.post("status")["enabled"])
@@ -193,32 +234,29 @@ class BillingHTTPTests(unittest.TestCase):
     def test_webhook_and_direct_verification(self):
         from concurrent.futures import ThreadPoolExecutor
         from threading import Barrier
-        from urllib.parse import urlencode
 
         self.approve("free", "pass")
         self.request("/api/premium", expect=401)
         self.request("/api/premium", expect=403, **self.auth)
         public = self.request("/api/lessons")["lessons"]
         self.assertEqual([row["id"] for row in public], ["free"])
-        refs = []
         barrier = Barrier(2)
 
-        def provider(path, payload):
-            if path == "":
-                refs.append(payload["transaction_id"])
-                return dict(code="201", data=dict(payment_url=URL))
-            barrier.wait(5)  # Both callers must read PENDING before either confirms.
-            return dict(code="00", data=dict(amount=500, currency="XOF",
-                                             status="ACCEPTED", metadata=refs[0]))
+        def provider(config, ref, payload=None):
+            if payload:
+                return receipt(ref, "pending_checkout")
+            barrier.wait(5)
+            return receipt(ref)
 
-        with patch("billing._post", side_effect=provider):
+        with patch("billing._request", side_effect=provider):
             order = self.post("create", plan="7 jours")
             self.request("/api/premium", expect=403, **self.auth)
-            form = urlencode(dict(cpm_site_id="12345", cpm_trans_id=order["ref"]))
+            raw = json.dumps(dict(transaction_ref=order["ref"], event_type="transaction.completed",
+                                  new_status="completed")).encode()
+            self.request("/api/billing/notify", "POST", raw, expect=401)
             with ThreadPoolExecutor(2) as pool:
                 verify = pool.submit(self.post, "verify", ref=order["ref"])
-                ack = self.request("/api/billing/notify", "POST", form,
-                                   **{"Content-Type": "application/x-www-form-urlencoded"})
+                ack = self.request("/api/billing/notify", "POST", raw, **signed(raw))
                 self.assertEqual(ack, {"ok": True})
                 self.assertTrue(verify.result()["active"])
             confirmed = self.post("status")
@@ -234,3 +272,12 @@ class BillingHTTPTests(unittest.TestCase):
             self.db.commit()
             self.assertFalse(self.post("status")["active"])
             self.request("/api/premium", expect=403, **self.auth)
+
+class MerchantConfigTest(unittest.TestCase):
+    def test_vercel_merchant_alias(self):
+        env = dict(CONFIG)
+        env["GENIUSPAY_API_SECRET"] = env.pop("GENIUSPAY_SECRET_KEY")
+        with patch.dict(os.environ, env, clear=True):
+            self.assertEqual(billing._config()["key"], CONFIG["GENIUSPAY_SECRET_KEY"])
+            os.environ["GENIUSPAY_ENABLED"] = "0"
+            self.assertIsNone(billing._config())

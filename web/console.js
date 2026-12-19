@@ -71,13 +71,24 @@ $("#login").onsubmit = async (event) => {
   $("#login button").disabled = true;
   notice("Connexion…");
   try {
+    if ($("#space").value === "support") {
+      await request("/api/support",{action:"queue"});
+      user.role = "support";
+      $("#signin").hidden = true;
+      $("#role").textContent = "Assistance";
+      $("#lessons").hidden = $("#corrections").hidden = true;
+      $("nav").hidden = root.hidden = $("#logout").hidden = $("#support").hidden = false;
+      $("#support").click();
+      return;
+    }
+    $("#lessons").hidden = $("#corrections").hidden = false;
     const data = await request("/api/lessons");
     if (!["author", "reviewer"].includes(data.role)) throw Error("Accès réservé aux auteurs et relecteurs.");
     user.role = data.role;
     user.rows = data.lessons;
     $("#signin").hidden = true;
     $("#role").textContent = user.role === "author" ? "Auteur" : "Relecteur";
-    $("#support").hidden = user.role !== "reviewer";
+    $("#support").hidden = true;
     $("nav").hidden = root.hidden = $("#logout").hidden = false;
     lessons();
   } catch (e) {
@@ -104,7 +115,7 @@ function start(tab) {
 }
 
 $("#support").onclick = () => {
-  if (session?.role !== "reviewer" || !leave()) return;
+  if (session?.role !== "support" || !leave()) return;
   const pane = start("support");
   mountSupport(pane, {
     request(body) {

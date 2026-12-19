@@ -1,0 +1,3072 @@
+[
+  {
+    "title": "Équations et balance",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "L’atelier résout des équations du premier degré. La leçon 8 demande également les inéquations.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
+    ]
+  },
+  {
+    "title": "Pythagore et diagonales",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Le calcul de longueurs par Pythagore exploite la leçon 4 sur le triangle rectangle. Les autres propriétés restent à traiter.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
+    ]
+  },
+  {
+    "title": "Dérivée et tangente",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "La dérivabilité est explicite en C, leçon 4, et D, leçon 3. Les pages A1 et A2 mentionnent l’étude de fonctions sans nommer la tangente.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15",
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17"
+    ]
+  },
+  {
+    "title": "Suites géométriques et croissance",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Les suites numériques sont inscrites dans les quatre séries. Cet atelier se limite aux suites géométriques.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13",
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14",
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15",
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17"
+    ]
+  },
+  {
+    "title": "Loi d’Ohm et puissance",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "L’atelier articule puissance et conducteur ohmique. Il reste à approfondir l’énergie électrique.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=4",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=4"
+    ]
+  },
+  {
+    "title": "Lentilles et foyer",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Le foyer et la vergence concernent les lentilles. La correction des défauts visuels est une autre étape.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=4",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=4"
+    ]
+  },
+  {
+    "title": "Projectile et énergie mécanique",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "La chute sous pesanteur uniforme illustre les mouvements dans un champ uniforme. Le cas électrique demande une autre activité.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=10",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=10",
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=11"
+    ]
+  },
+  {
+    "title": "Concentration et dosage acido-basique",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Les deux séries indiquent le dosage acido-basique. L’atelier étudie uniquement une réaction de rapport 1 à 1.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=10",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=10",
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=11"
+    ]
+  },
+  {
+    "title": "Les échanges respiratoires",
+    "decision": "ready",
+    "status": "appui",
+    "reason": "Le transport des gaz peut préparer l’étude de la circulation sanguine. Les échanges alvéolaires ne sont pas intitulés comme tels en 3e.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
+    ]
+  },
+  {
+    "title": "Réseaux alimentaires",
+    "decision": "hold",
+    "status": "non_repere",
+    "reason": "Aucune leçon de 3e repérée sur les réseaux trophiques. La relation sols-plantes ne traite pas à elle seule ces réseaux. Retenir en appui la version « Sol et croissance des plantes » uniquement après recentrage.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
+    ]
+  },
+  {
+    "title": "Méiose et ségrégation",
+    "decision": "ready",
+    "status": "appui",
+    "reason": "La ségrégation d’allèles chez une plante prépare les prévisions et les croisements. Les exercices humains et à deux caractères restent distincts.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=12",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=12",
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13",
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14"
+    ]
+  },
+  {
+    "title": "Lire une courbe de photosynthèse",
+    "decision": "hold",
+    "status": "non_repere",
+    "reason": "Les progressions de terminale consultées ne nomment pas la photosynthèse. La production d’énergie cellulaire en C ne suffit pas à justifier cet alignement. Retenir en appui la version « Respiration cellulaire et consommation de dioxygène » uniquement après recentrage.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=12",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=12",
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13",
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14"
+    ]
+  },
+  {
+    "title": "L’accord avec avoir",
+    "decision": "ready",
+    "status": "appui",
+    "reason": "Le participe passé est étudié en semaine 19. L’atelier entraîne l’accord avec un COD antéposé, sans couvrir le cas particulier de en prévu en semaine 29.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_1er%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=12",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_1er%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=12",
+      "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_1er%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=13"
+    ]
+  },
+  {
+    "title": "Résumer un texte informatif",
+    "decision": "ready",
+    "status": "appui",
+    "reason": "Le support est informatif. La progression exige de résumer un texte argumentatif, ce qui demande aussi d’identifier la thèse et les arguments.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_1er%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=12",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_1er%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=12"
+    ]
+  },
+  {
+    "title": "Du procédé à l’interprétation",
+    "decision": "ready",
+    "status": "appui",
+    "reason": "Relier citation, procédé et effet prépare le commentaire composé. L’atelier ne réalise pas une séquence complète sur le groupement théâtral.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=12",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=12",
+      "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=15"
+    ]
+  },
+  {
+    "title": "Dissertation et concession",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "La concession travaille une étape de rédaction de la dissertation littéraire du premier trimestre.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=11",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=11",
+      "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=14"
+    ]
+  },
+  {
+    "title": "Daily routines",
+    "decision": "ready",
+    "status": "appui",
+    "reason": "Les habitudes scolaires servent à pratiquer la communication orale. Le présent simple ne constitue pas une unité autonome de cette progression.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_1er%20cycle%20PROGRESSIONS_DPFC_2026_2027.pdf#page=7",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_1er%20cycle%20PROGRESSIONS_DPFC_2026_2027.pdf#page=7"
+    ]
+  },
+  {
+    "title": "A trip last weekend",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Le récit de vacances correspond à la première unité. La pratique orale doit compléter ce travail du prétérit.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_1er%20cycle%20PROGRESSIONS_DPFC_2026_2027.pdf#page=7",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_1er%20cycle%20PROGRESSIONS_DPFC_2026_2027.pdf#page=7"
+    ]
+  },
+  {
+    "title": "Imagining another past",
+    "decision": "hold",
+    "status": "non_repere",
+    "reason": "Les unités thématiques de terminale ne spécifient pas le conditionnel passé irréel. Ne pas confondre ce point avec le thème du futur. Retenir en appui la version « What the future holds • présenter une prévision » uniquement après recentrage.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=7",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=7",
+      "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=8",
+      "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=9",
+      "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=10"
+    ]
+  },
+  {
+    "title": "Reporting an interview",
+    "decision": "hold",
+    "status": "non_repere",
+    "reason": "Le discours rapporté en anglais ne figure pas comme objectif explicite des unités consultées. Retenir en appui la version « Contemporary Africa • comprendre une interview » uniquement après recentrage.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=7",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=7",
+      "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=8",
+      "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=9",
+      "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=10"
+    ]
+  },
+  {
+    "title": "Presentarse en clase",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Leçon 2 sur les civilités et la présentation de soi au présent de l’indicatif.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=4",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=4"
+    ]
+  },
+  {
+    "title": "Ser et estar en ville",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Leçon 1 sur l’identification et la localisation avec ser et estar.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=4",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=4"
+    ]
+  },
+  {
+    "title": "Expresar un deseo",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "L’expression du souhait et la révision du subjonctif sont repérées. Les autres états d’âme ne sont pas couverts.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=10",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=10",
+      "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=11"
+    ]
+  },
+  {
+    "title": "Narrar un recuerdo",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "La révision des temps et le récit de faits au passé permettent de comparer imparfait et prétérit simple.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=10",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=10"
+    ]
+  },
+  {
+    "title": "Ich bin, du bist",
+    "decision": "ready",
+    "status": "appui",
+    "reason": "Les semaines 1 et 2 révisent les civilités et la conjugaison au présent. Le cours se limite à sein.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=6",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=6"
+    ]
+  },
+  {
+    "title": "Un objet à l’accusatif",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Les déterminants à l’accusatif figurent explicitement dans les rappels de septembre. Le datif intervient ensuite.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=6",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=6"
+    ]
+  },
+  {
+    "title": "Justifier avec weil",
+    "decision": "hold",
+    "status": "non_repere",
+    "reason": "Les subordonnées causales avec weil ne sont pas explicitement repérées en terminale. La page 7 évoque la subordination en troisième. Retenir en appui la version « Konflikte in der Schule • proposer une médiation » uniquement après recentrage.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=15",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=15",
+      "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=16",
+      "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=17"
+    ]
+  },
+  {
+    "title": "Raconter au Perfekt",
+    "decision": "hold",
+    "status": "non_repere",
+    "reason": "Le parfait apparaît en troisième, pages 6 à 8. En terminale, la page 16 mentionne le plus-que-parfait, un autre temps. Retenir en appui la version « Vor dem Gespräch • ordonner deux faits passés » uniquement après recentrage.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=15",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=15",
+      "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=16",
+      "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=17"
+    ]
+  },
+  {
+    "title": "Lire une échelle cartographique",
+    "decision": "hold",
+    "status": "non_repere",
+    "reason": "L’échelle est un outil de cartographie. Elle ne figure pas parmi les leçons économiques de géographie de troisième. Retenir en appui la version « Du verger au port • les atouts du territoire ivoirien » uniquement après recentrage.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=8",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=8",
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=9"
+    ]
+  },
+  {
+    "title": "Une chronologie de l’indépendance",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "La leçon 2 porte sur l’accession de la Côte d’Ivoire à l’indépendance. La frise couvre des repères, pas l’ensemble des processus.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=8",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=8"
+    ]
+  },
+  {
+    "title": "Confronter deux sources",
+    "decision": "ready",
+    "status": "appui",
+    "reason": "La critique des sources prépare les commentaires de document du calendrier. L’exemple de marché fictif doit être transposé à un document historique du chapitre.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14"
+    ]
+  },
+  {
+    "title": "Densité et contrastes territoriaux",
+    "decision": "hold",
+    "status": "non_repere",
+    "reason": "La densité n’est pas un chapitre repéré de la page de géographie de terminale. Les données fictives restent un exercice de méthode. Retenir en appui la version « Services et emploi dans l’économie française » uniquement après recentrage.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14",
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=15"
+    ]
+  },
+  {
+    "title": "Respect et égalité de traitement",
+    "decision": "ready",
+    "status": "appui",
+    "reason": "La non-discrimination peut éclairer les enjeux de protection des personnes vulnérables. Il reste à étudier les instruments et mécanismes explicitement prévus.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=8",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=8"
+    ]
+  },
+  {
+    "title": "Délibérer en classe",
+    "decision": "ready",
+    "status": "appui",
+    "reason": "La délibération est une entrée vers la démocratie. Un échange de classe ne couvre pas les modalités du scrutin électoral.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=8",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=8"
+    ]
+  },
+  {
+    "title": "Prévenir l’escalade d’un conflit",
+    "decision": "hold",
+    "status": "non_repere",
+    "reason": "La médiation d’un conflit de salle ne traite pas directement les alliances Mandé et Gour ni les autres leçons de troisième. Retenir en appui la version « Alliances entre Mandé et Gour et cohésion sociale » uniquement après recentrage.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=8",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=8",
+      "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=9"
+    ]
+  },
+  {
+    "title": "Vie privée et information",
+    "decision": "hold",
+    "status": "non_repere",
+    "reason": "Le partage de photos et les données personnelles ne sont pas nommés dans les quatorze leçons de troisième. Retenir en appui la version « Dépistage du VIH et confidentialité » uniquement après recentrage.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=8",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=8",
+      "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=9"
+    ]
+  },
+  {
+    "title": "Du thème à la thèse",
+    "decision": "ready",
+    "status": "appui",
+    "reason": "Identifier la thèse est une étape du commentaire philosophique. Cette compétence n’occupe pas à elle seule la séquence de rédaction.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=5",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=5",
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=7"
+    ]
+  },
+  {
+    "title": "Contre-exemples et portée",
+    "decision": "ready",
+    "status": "appui",
+    "reason": "Le contre-exemple est un outil de discussion en dissertation. Le libellé de la progression ne le détaille pas.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=5",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=5",
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=7"
+    ]
+  },
+  {
+    "title": "Construire une problématique",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "La formulation du problème exerce une étape de la dissertation prévue pour les deux groupes de séries.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=5",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=5",
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=7"
+    ]
+  },
+  {
+    "title": "Justice et égalité",
+    "decision": "ready",
+    "status": "appui",
+    "reason": "L’équité propose un angle pour étudier la vie en société. La ligne officielle ne détaille pas cette notion.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=5",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=5",
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=7"
+    ]
+  },
+  {
+    "title": "Valeurs et contraste",
+    "decision": "ready",
+    "status": "appui",
+    "reason": "Les contrastes de valeurs soutiennent la lisibilité du dépliant sans traiter toute sa conception ni la symbolique des couleurs.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=11",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=11"
+    ]
+  },
+  {
+    "title": "Cadrage et point de vue",
+    "decision": "ready",
+    "status": "appui",
+    "reason": "La sélection du cadre prépare les images de bande dessinée. Il reste à organiser la séquence graphique et narrative.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=11",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=11"
+    ]
+  },
+  {
+    "title": "Perspective à un point de fuite",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Leçon 2 sur les techniques de représentation en perspective. L’atelier traite la vue frontale à un point de fuite.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=20",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=20"
+    ]
+  },
+  {
+    "title": "Hiérarchie visuelle et composition",
+    "decision": "ready",
+    "status": "appui",
+    "reason": "L’organisation de l’affiche peut servir à présenter des produits. L’exercice sur l’exposition d’élèves doit être adapté à ce sujet.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=21",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=21"
+    ]
+  },
+  {
+    "title": "Durées et mesure à 4/4",
+    "decision": "ready",
+    "status": "appui",
+    "reason": "Les équivalences de durée aident à lire les motifs rythmiques. Le travail à 4/4 ne traite pas spécifiquement les quatre doubles croches.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=5",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=5",
+      "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=6"
+    ]
+  },
+  {
+    "title": "Repères en clé de sol",
+    "decision": "ready",
+    "status": "appui",
+    "reason": "La lecture en clé de sol prépare le solfège. Elle n’épuise pas l’étude de la tonalité mineure.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=5",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=5"
+    ]
+  },
+  {
+    "title": "Pulsation composée à 6/8",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "La leçon 9 porte sur la mesure à 6/8. Le regroupement des croches répond à son volet rythmique.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=9",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=9"
+    ]
+  },
+  {
+    "title": "Tempo et durée d’une phrase",
+    "decision": "hold",
+    "status": "non_repere",
+    "reason": "Le calcul de durée à tempo constant n’est pas nommé dans les leçons de terminale consultées. Retenir en appui la version « Du tempo à la mesure composée » uniquement après recentrage.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=9",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=9",
+      "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=10"
+    ]
+  },
+  {
+    "title": "Observer un relais",
+    "decision": "hold",
+    "status": "non_repere",
+    "reason": "Les exemples de vitesse et d’endurance des pages 7 et 8 ne prévoient pas la transmission du témoin. Retenir en appui la version « Observer la fin d’un 60 mètres » uniquement après recentrage.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=7",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=7",
+      "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=8",
+      "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=9",
+      "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=10",
+      "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=11"
+    ]
+  },
+  {
+    "title": "Se démarquer dans un jeu collectif",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Le démarquage est explicite dans les tactiques de football. L’analyse sur tableau ne remplace pas une séance encadrée.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=11",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=11"
+    ]
+  },
+  {
+    "title": "Vitesse moyenne et allure",
+    "decision": "ready",
+    "status": "appui",
+    "reason": "Le calcul de vitesse aide à interpréter les temps de course. Les habiletés motrices prévues exigent une pratique encadrée.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=2",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=2",
+      "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=4"
+    ]
+  },
+  {
+    "title": "Analyser une stratégie de jeu",
+    "decision": "ready",
+    "status": "appui",
+    "reason": "Le taux de réussite est une proposition d’indicateur pour observer les passes et le tournoi de handball. Le document ne prescrit pas cet indicateur.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=7",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=7",
+      "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=8"
+    ]
+  },
+  {
+    "title": "Colonisation et résistances",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Troisième · Le mouvement impérialiste et la colonisation en Côte d’Ivoire. Distinguer proclamation et contrôle effectif.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=8",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=8"
+    ]
+  },
+  {
+    "title": "La marche vers l’indépendance",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Troisième · L’accession de la Côte d’Ivoire à l’indépendance. Ordonner trois étapes de l’émancipation politique.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=8",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=8"
+    ]
+  },
+  {
+    "title": "Comprendre une crise politique",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Troisième · Causes et caractères des crises sociopolitiques de l’Afrique indépendante. Distinguer cause structurelle et événement déclencheur.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=8",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=8"
+    ]
+  },
+  {
+    "title": "Rwanda de 1990 à 1994",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Troisième · La crise rwandaise de la guerre au génocide des Tutsi. Différencier conflit armé et génocide.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=8",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=8"
+    ]
+  },
+  {
+    "title": "Une guerre mondiale et totale",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Troisième · Les causes, les caractères et les conséquences de la deuxième guerre mondiale. Relier expansion militaire et mobilisation des sociétés.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=8",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=8"
+    ]
+  },
+  {
+    "title": "Agir pour la paix",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Troisième · L’Organisation des Nations Unies. Identifier les missions de l’ONU.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=8",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=8"
+    ]
+  },
+  {
+    "title": "De l’OUA à l’UA",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Troisième · L’Union Africaine. Reconnaître la succession de deux organisations africaines.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=8",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=8"
+    ]
+  },
+  {
+    "title": "Des ressources aux activités",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Troisième · Les atouts du développement économique de la Côte d’Ivoire. Relier les atouts naturels et humains à une production.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=9",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=9"
+    ]
+  },
+  {
+    "title": "Du cacao au chocolat",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Troisième · Les secteurs d’activités économiques de la Côte d’Ivoire. Classer les activités d’une filière.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=9",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=9"
+    ]
+  },
+  {
+    "title": "Réduire la dépendance économique",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Troisième · Les problèmes du développement économique de la Côte d’Ivoire. Mesurer l’effet d’une baisse des prix d’exportation.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=9",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=9"
+    ]
+  },
+  {
+    "title": "Comparer deux économies africaines",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Troisième · Étude économique de l’Afrique. Comparer des structures de production plutôt que des montants isolés.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=9",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=9"
+    ]
+  },
+  {
+    "title": "L’Afrique et les échanges mondiaux",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Troisième · La place de l’Afrique dans la mondialisation. Identifier et classer des flux transfrontaliers.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=9",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=9"
+    ]
+  },
+  {
+    "title": "Décider au Conseil de sécurité",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Terminale · L’ONU. Analyser les conditions d’adoption d’une résolution.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14"
+    ]
+  },
+  {
+    "title": "Les deux blocs et leurs limites",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Terminale · L’ère de la bipolarisation de 1947 à 1991. Expliquer les alliances rivales de la guerre froide.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14"
+    ]
+  },
+  {
+    "title": "Des puissances multiples",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Terminale · De la fin de la guerre froide vers un monde multipolaire. Comparer plusieurs critères de puissance.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14"
+    ]
+  },
+  {
+    "title": "Les mobilisations anticoloniales",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Terminale · La montée des nationalismes en Afrique. Relier les acteurs nationalistes à leurs moyens d’action.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14"
+    ]
+  },
+  {
+    "title": "Autonomie et souveraineté ivoiriennes",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Terminale · L’accession de la Côte d’Ivoire à l’indépendance. Interpréter les évolutions institutionnelles de 1956 à 1960.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14"
+    ]
+  },
+  {
+    "title": "La décolonisation algérienne",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Terminale · L’accession de l’Algérie à l’indépendance. Articuler guerre et négociation dans la décolonisation.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14"
+    ]
+  },
+  {
+    "title": "L’intégration continentale",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Terminale · L’Union Africaine. Distinguer objectifs et capacités d’intervention de l’UA.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14"
+    ]
+  },
+  {
+    "title": "Valeurs et pratiques politiques",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Terminale · Croyances et valeurs dominantes dans le monde occidental. Distinguer un idéal proclamé de ses applications historiques.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14"
+    ]
+  },
+  {
+    "title": "Patrimoines africains en mouvement",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Terminale · Les mutations contemporaines de la civilisation négro-africaine. Analyser continuités et transformations culturelles.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14"
+    ]
+  },
+  {
+    "title": "Localiser une unité de transformation",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Terminale · Les fondements du développement économique de la Côte d’Ivoire. Mettre en relation facteurs naturels et infrastructures.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=15",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=15"
+    ]
+  },
+  {
+    "title": "Mesurer la valeur ajoutée",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Terminale · Les secteurs d’activités économiques de la Côte d’Ivoire. Éviter les doubles comptes entre agriculture et industrie.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=15",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=15"
+    ]
+  },
+  {
+    "title": "Disparités territoriales",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Terminale · Les problèmes de développement économique de la Côte d’Ivoire. Comparer croissance globale et accès aux services.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=15",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=15"
+    ]
+  },
+  {
+    "title": "Les atouts économiques de la France",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Terminale · Les fondements de l’économie de la France. Expliquer un avantage de situation.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=15",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=15"
+    ]
+  },
+  {
+    "title": "Les emplois de services",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Terminale · La France, une économie dominée par le tertiaire. Identifier les effets de la tertiarisation.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=15",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=15"
+    ]
+  },
+  {
+    "title": "L’intégration ouest-africaine",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Terminale · La CEDEAO, une organisation régionale à caractère économique. Relier un instrument régional à ses effets économiques.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=15",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=15"
+    ]
+  },
+  {
+    "title": "Les partenariats entre l’Europe et les pays ACP",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Terminale · Les relations UE/ACP, une forme de coopération Nord-Sud. Situer les accords successifs de coopération.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=15",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=15"
+    ]
+  },
+  {
+    "title": "Une histoire en quatre cases",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Troisième · Bande dessinée. Mettre en scène un problème collectif et sa résolution dans une courte bande dessinée.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=11",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=11"
+    ]
+  },
+  {
+    "title": "Une photographie, deux lectures",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Troisième · Relation texte/image. Distinguer l’ancrage et le relais dans une affiche de sensibilisation.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=11",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=11"
+    ]
+  },
+  {
+    "title": "Composer un camaïeu de bleus",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Terminale · Lexique de la couleur. Créer une gamme de valeurs et la répartir dans une composition en camaïeu.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=20",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=20"
+    ]
+  },
+  {
+    "title": "Un jardin accessible au lycée",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Terminale · Architecture paysagère et bien-être de l’individu. Composer un plan d’espace extérieur conciliant circulation, confort et protection de la végétation.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=21",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=21"
+    ]
+  },
+  {
+    "title": "La sensible en la mineur harmonique",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Troisième · La tonalité de la Min. (harmonique). Construire la gamme de la mineur harmonique et identifier sa sensible.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=5",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=5"
+    ]
+  },
+  {
+    "title": "Quatre doubles croches régulières",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Troisième · Les quatre doubles croches. Répartir quatre doubles croches égales dans une pulsation à la noire.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=6",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=6"
+    ]
+  },
+  {
+    "title": "Le lied et le poème symphonique",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Terminale · Le lied et le poème symphonique. Distinguer deux façons de relier un texte littéraire et une œuvre musicale romantique.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=9",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=9"
+    ]
+  },
+  {
+    "title": "Écouter le jazz et décrire une improvisation",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Terminale · La musique afro-américaine, le jazz. Distinguer thème, variation improvisée et accompagnement dans un exemple de jazz.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=10",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=10"
+    ]
+  },
+  {
+    "title": "Observer un 60 mètres",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Troisième · Courses courtes, vitesse. Analyser la réaction au signal et le maintien de l’allure à l’arrivée à partir de temps de passage.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=8",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=8"
+    ]
+  },
+  {
+    "title": "Les appuis du triple saut",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Troisième · Triple saut. Reconnaître l’ordre des appuis sur une séquence illustrée de triple saut.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=10",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=10"
+    ]
+  },
+  {
+    "title": "Étalonner la course d’élan sur papier",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Terminale · Saut en longueur. Mesurer la régularité de plusieurs marques d’appel et argumenter une proposition de réglage.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=6",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=6"
+    ]
+  },
+  {
+    "title": "Lire le surnombre au handball",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Terminale · Handball. Identifier un avantage numérique local et justifier un choix de passe à partir d’un schéma.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=7",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=7"
+    ]
+  },
+  {
+    "title": "School work • demander de l’aide",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · School work. Demander une explication poliment en anglais puis vérifier une consigne.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_1er%20cycle%20PROGRESSIONS_DPFC_2026_2027.pdf#page=7",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_1er%20cycle%20PROGRESSIONS_DPFC_2026_2027.pdf#page=7"
+    ]
+  },
+  {
+    "title": "Village life • écouter et comparer",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Village life. Relever deux informations dans un témoignage oral et produire une comparaison.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_1er%20cycle%20PROGRESSIONS_DPFC_2026_2027.pdf#page=8",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_1er%20cycle%20PROGRESSIONS_DPFC_2026_2027.pdf#page=8"
+    ]
+  },
+  {
+    "title": "Freedom and civil rights • défendre un point de vue",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle A · FREEDOM AND CIVIL RIGHTS. Construire en anglais un argument en distinguant concession, thèse et justification.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=7",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=7"
+    ]
+  },
+  {
+    "title": "Managing resources • prévoir une économie d’eau",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C et D · MANAGING RESOURCES. Présenter une prévision chiffrée en anglais avec la première forme conditionnelle.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=9",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=9"
+    ]
+  },
+  {
+    "title": "Hay • décrire une carte",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Uso de hay. Signaler en espagnol la présence d’un ou de plusieurs éléments sur une carte.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=4",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=4"
+    ]
+  },
+  {
+    "title": "Gustar • partager ses goûts",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Fórmulas para preguntar y expresar los gustos. Demander et exprimer un goût en accordant gustar avec ce qui plaît.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=5",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=5"
+    ]
+  },
+  {
+    "title": "Cuando • annoncer un voyage futur",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle · Expresión del futuro en la subordinada. Choisir le présent du subjonctif dans une subordonnée temporelle qui annonce une action à venir.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=10",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=10"
+    ]
+  },
+  {
+    "title": "Consejos • proposer sans imposer",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle · Expresiones del consejo. Donner en espagnol un conseil adapté à un camarade en distinguant infinitif et subjonctif.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=11",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=11"
+    ]
+  },
+  {
+    "title": "Erster Kontakt • aider au datif",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Deklination des Begleitwortes und des Nomens im Dativ. Employer l’article défini au datif avec helfen lors d’une première rencontre.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=6",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=6"
+    ]
+  },
+  {
+    "title": "Auf dem Markt • demander le prix",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Auf dem Markt. Demander le prix d’un produit en allemand puis vérifier un montant total.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=7",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=7"
+    ]
+  },
+  {
+    "title": "Im Restaurant • commander poliment",
+    "decision": "ready",
+    "status": "appui",
+    "reason": "2nde · Konsumverhalten – Im Restaurant. La situation de restauration réactive un acquis de seconde avant le BAC.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=9",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=9"
+    ]
+  },
+  {
+    "title": "Medien und Kultur • distinguer fait et opinion",
+    "decision": "ready",
+    "status": "appui",
+    "reason": "1re · Afrikas Bild in den Medien. La lecture des médias reprend un thème de première avant le BAC.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=13",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=13"
+    ]
+  },
+  {
+    "title": "Des faits pour le journal du collège",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Troisième · L’article de journal. Rédiger une brève en distinguant constat, témoignage et jugement.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_1er%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=13",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_1er%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=13"
+    ]
+  },
+  {
+    "title": "Coordonner pour relier des idées",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Troisième · La coordination. Choisir une conjonction de coordination adaptée au lien logique entre deux propositions.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_1er%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=12",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_1er%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=12"
+    ]
+  },
+  {
+    "title": "Du sujet littéraire à la question directrice",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Terminale A · La Dissertation littéraire. Analyser la portée d’un sujet et formuler une question de dissertation littéraire.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=11",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=11"
+    ]
+  },
+  {
+    "title": "Réduire un argument sans en inverser le sens",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Terminales C et D · Résumé du texte argumentatif. Conserver le point de vue et les relations logiques en condensant un texte argumentatif.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=15",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=15"
+    ]
+  },
+  {
+    "title": "Répartir une aide selon les besoins",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Troisième · Les organisations humanitaires. Identifier une action humanitaire impartiale et expliquer comment respecter la dignité des personnes.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=8",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=8"
+    ]
+  },
+  {
+    "title": "Organiser un vote secret",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Troisième · Le scrutin électoral. Reconstituer les étapes d’un scrutin et distinguer secret du vote et transparence du dépouillement.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=8",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=8"
+    ]
+  },
+  {
+    "title": "Préserver les équipements collectifs",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Troisième · La gestion des biens publics. Proposer des mesures de protection et de suivi d’un bien public.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=8",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=8"
+    ]
+  },
+  {
+    "title": "Économiser l’eau au collège",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Troisième · La gestion de l’eau. Évaluer une perte d’eau et proposer une réponse collective réalisable.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=9",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=9"
+    ]
+  },
+  {
+    "title": "Un souvenir suffit-il à écrire l’histoire ?",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Terminales A1-A2 · L’histoire et l’humanité. Distinguer mémoire vécue et construction critique d’un savoir historique.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=5",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=5"
+    ]
+  },
+  {
+    "title": "Le temps gagné rend-il heureux ?",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Terminales C-D-E · Progrès et bonheur. Examiner si une amélioration technique constitue une condition suffisante du bonheur.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=7",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=7"
+    ]
+  },
+  {
+    "title": "Les mots et les conditions du vrai",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Terminales A1-A2 · Langage et vérité. Différencier l’ambiguïté d’un énoncé et sa fausseté.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=6",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=6"
+    ]
+  },
+  {
+    "title": "Une hypothèse à l’épreuve des faits",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Terminales C-D-E · La connaissance scientifique. Distinguer observation, hypothèse explicative et conséquence vérifiable.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=8",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=8"
+    ]
+  },
+  {
+    "title": "Développer un carré",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Calcul littéral. Développer le carré d’une somme et vérifier le résultat par une aire.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
+    ]
+  },
+  {
+    "title": "Simplifier une racine",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Racines carrées. Extraire un carré parfait d’une racine carrée positive.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
+    ]
+  },
+  {
+    "title": "Trouver une primitive imposée",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle D · Primitives. Déterminer la primitive d’un polynôme qui prend une valeur donnée en zéro.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17"
+    ]
+  },
+  {
+    "title": "Distinguer masse et poids",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Masse et poids d’un corps. Calculer le poids d’un objet à partir de sa masse et de l’intensité de la pesanteur.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=4",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=4"
+    ]
+  },
+  {
+    "title": "Comparer deux treuils",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Travail et puissance mécaniques. Relier un travail mécanique à la puissance moyenne et à la durée.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=4",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=4"
+    ]
+  },
+  {
+    "title": "Vitesse instantanée sur une droite",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle D · Cinématique du point. Déduire la vitesse algébrique et l’accélération d’une loi horaire.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=11",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=11"
+    ]
+  },
+  {
+    "title": "Le trajet des nutriments",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · La digestion des aliments. Distinguer digestion et absorption intestinale à partir du parcours de l’amidon.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
+    ]
+  },
+  {
+    "title": "Suivre le sang dans le cœur",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · La circulation sanguine. Ordonner les étapes des circulations pulmonaire et générale.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
+    ]
+  },
+  {
+    "title": "Régulation de la glycémie",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle D · Le maintien de la constance du milieu intérieur. Expliquer un retour de la glycémie vers une plage d’équilibre après un repas.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14"
+    ]
+  },
+  {
+    "title": "Comparer moyenne et médiane",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Statistique. Calculer et interpréter deux indicateurs de position pour une série ordonnée.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
+    ]
+  },
+  {
+    "title": "Restreindre un univers de probabilité",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle D · Probabilité conditionnelle et variable aléatoire. Extraire une probabilité conditionnelle d’un tableau d’effectifs.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17"
+    ]
+  },
+  {
+    "title": "Mesurer une aire par intégration",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle D · Calcul intégral. Calculer l’aire sous une fonction continue positive à partir d’une primitive.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17"
+    ]
+  },
+  {
+    "title": "Lire une consommation électrique",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Puissance et énergie électriques. Calculer une énergie en kilowattheures et le coût associé à un tarif simple.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=4",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=4"
+    ]
+  },
+  {
+    "title": "Période d’un oscillateur à ressort",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle D · Oscillations mécaniques libres. Relier la période propre à la masse et à la raideur d’un ressort idéal.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=11",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=11"
+    ]
+  },
+  {
+    "title": "Reconnaître un alcool",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle D · Les alcools. Identifier le groupe hydroxyle et classer un alcool à partir de sa formule semi-développée.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=11",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=11"
+    ]
+  },
+  {
+    "title": "Comparer la perméabilité de deux sols",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Les caractéristiques d’un sol. Interpréter des observations d’écoulement pour comparer deux sols.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
+    ]
+  },
+  {
+    "title": "Fréquence et cycle cardiaque",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle D · Le fonctionnement du cœur. Relier la durée d’un cycle à la fréquence et interpréter le rôle des valvules.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14"
+    ]
+  },
+  {
+    "title": "Préserver la couche fertile",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle D · L’amélioration et la protection des sols. Comparer des indicateurs d’érosion et proposer une protection adaptée.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14"
+    ]
+  },
+  {
+    "title": "Évaluer le gain espéré",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle A1 · Probabilité et variable aléatoire. Construire une loi de probabilité et calculer une espérance.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13"
+    ]
+  },
+  {
+    "title": "Déterminer deux tarifs",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle A1 · Systèmes d’équations linéaires dans ℝ × ℝ. Résoudre un système de deux équations et interpréter sa solution.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13"
+    ]
+  },
+  {
+    "title": "Lire une tendance dans un nuage",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle A2 · Statistique à deux variables. Calculer un point moyen et distinguer une tendance statistique d’un lien causal.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14"
+    ]
+  },
+  {
+    "title": "Prévoir une épargne régulière",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle A2 · Suites numériques. Écrire le terme général d’une suite arithmétique en repérant le rang initial.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14"
+    ]
+  },
+  {
+    "title": "Placer un barycentre sur une droite",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C · Barycentre et lignes de niveaux. Calculer les coordonnées du barycentre de deux points pondérés et interpréter sa position.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15"
+    ]
+  },
+  {
+    "title": "Résoudre une équation différentielle",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C · Équations différentielles. Déterminer la solution de y′ = ay avec une condition initiale.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=16",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=16"
+    ]
+  },
+  {
+    "title": "Comparer des attractions gravitationnelles",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C · Interaction gravitationnelle. Prévoir la variation de la force gravitationnelle quand la distance change.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=10",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=10"
+    ]
+  },
+  {
+    "title": "Relier pH et concentration",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C · Solutions aqueuses. Notion de pH. Interpréter l’échelle logarithmique du pH dans une solution aqueuse diluée.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=10",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=10"
+    ]
+  },
+  {
+    "title": "Identifier une réaction émotionnelle",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle A · Les réactions émotionnelles chez l’Homme. Distinguer situation déclenchante, émotion ressentie et manifestations corporelles.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=12",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=12"
+    ]
+  },
+  {
+    "title": "Reconnaître les indices d’une lignée",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle A · L’évolution de la lignée humaine. Interpréter des caractères anatomiques et une représentation ramifiée de l’évolution humaine.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=12",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=12"
+    ]
+  },
+  {
+    "title": "Suivre un message nerveux",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C · La communication nerveuse. Distinguer propagation le long de l’axone et transmission dans une synapse chimique.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13"
+    ]
+  },
+  {
+    "title": "Comprendre un piège pétrolier",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C · La mise en place des gisements pétrolifères en Côte d’Ivoire. Identifier les conditions géologiques nécessaires à une accumulation d’hydrocarbures.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13"
+    ]
+  },
+  {
+    "title": "Révision · Factoriser par un facteur commun",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Calcul littéral. Factoriser par un facteur commun.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
+    ]
+  },
+  {
+    "title": "Révision · Calculer une longueur avec Thalès",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Thalès dans le triangle. Calculer une longueur avec Thalès.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
+    ]
+  },
+  {
+    "title": "Révision · Additionner des radicaux semblables",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Racines carrées. Additionner des radicaux semblables.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
+    ]
+  },
+  {
+    "title": "Révision · Choisir le cosinus",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Triangle rectangle. Choisir le cosinus.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
+    ]
+  },
+  {
+    "title": "Révision · Calculer une variation en pourcentage",
+    "decision": "ready",
+    "status": "appui",
+    "reason": "3e · Calcul numérique. Le pourcentage illustre une méthode de calcul numérique.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
+    ]
+  },
+  {
+    "title": "Révision · Transporter un angle inscrit",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Angles inscrits. Transporter un angle inscrit.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
+    ]
+  },
+  {
+    "title": "Révision · Diviser une inégalité",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Équations et inéquations. Diviser une inégalité.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
+    ]
+  },
+  {
+    "title": "Révision · Volumes de pyramides et de cônes",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Pyramides et cônes. Volumes de pyramides et de cônes.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
+    ]
+  },
+  {
+    "title": "Révision · Calculer une moyenne pondérée",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Statistique. Calculer une moyenne pondérée.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
+    ]
+  },
+  {
+    "title": "Révision · Relier vecteur, droite et fonction affine",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Coordonnées des vecteurs. Relier vecteur, droite et fonction affine.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
+    ]
+  },
+  {
+    "title": "Révision · Conserver les valeurs interdites",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle A1 · Polynômes et fonctions rationnelles. Conserver les valeurs interdites.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13"
+    ]
+  },
+  {
+    "title": "Révision · Mesurer le risque avec la variance",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle A1 · Probabilité et variable aléatoire. Mesurer le risque avec la variance.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13"
+    ]
+  },
+  {
+    "title": "Révision · Calculer la valeur moyenne d’une fonction",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle A1 · Primitives et intégration. Calculer la valeur moyenne d’une fonction.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13"
+    ]
+  },
+  {
+    "title": "Révision · Isoler une inconnue dans une exponentielle",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle A1 · Logarithme népérien. Isoler une inconnue dans une exponentielle.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13"
+    ]
+  },
+  {
+    "title": "Révision · Comparer une suite et des observations",
+    "decision": "ready",
+    "status": "appui",
+    "reason": "Tle A1 · Suites numériques. Les écarts mesurés servent à discuter un modèle de suite.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13"
+    ]
+  },
+  {
+    "title": "Révision · Résoudre un système par substitution",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle A1 · Systèmes linéaires dans R × R. Résoudre un système par substitution.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13"
+    ]
+  },
+  {
+    "title": "Révision · Repérer le maximum d’un trinôme",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle A2 · Polynômes et fonctions rationnelles. Repérer le maximum d’un trinôme.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14"
+    ]
+  },
+  {
+    "title": "Révision · Utiliser l’événement contraire",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle A2 · Probabilité. Utiliser l’événement contraire.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14"
+    ]
+  },
+  {
+    "title": "Révision · Transformer une somme de logarithmes",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle A2 · Logarithme népérien. Transformer une somme de logarithmes.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14"
+    ]
+  },
+  {
+    "title": "Révision · Estimer une progression géométrique",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle A2 · Suites numériques. Estimer une progression géométrique.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14"
+    ]
+  },
+  {
+    "title": "Révision · Identifier des droites parallèles",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle A2 · Systèmes linéaires dans R × R. Identifier des droites parallèles.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14"
+    ]
+  },
+  {
+    "title": "Révision · Construire une ligne de niveau",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C · Barycentre et lignes de niveau. Construire une ligne de niveau.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15"
+    ]
+  },
+  {
+    "title": "Révision · Prolonger une fonction par continuité",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C · Limites et continuité. Prolonger une fonction par continuité.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15"
+    ]
+  },
+  {
+    "title": "Révision · Prouver une divisibilité",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C · Divisibilité dans Z. Prouver une divisibilité.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15"
+    ]
+  },
+  {
+    "title": "Révision · Étudier une variation par la dérivée",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C · Dérivabilité et étude de fonctions. Étudier une variation par la dérivée.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15"
+    ]
+  },
+  {
+    "title": "Révision · Déterminer l’équation d’un plan",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C · Géométrie analytique de l’espace. Déterminer l’équation d’un plan.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15"
+    ]
+  },
+  {
+    "title": "Révision · Reconnaître une dérivée logarithmique",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C · Primitives. Reconnaître une dérivée logarithmique.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15"
+    ]
+  },
+  {
+    "title": "Révision · Reconnaître une ellipse",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C · Coniques. Reconnaître une ellipse.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15"
+    ]
+  },
+  {
+    "title": "Révision · Périodicité des puissances de i",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C · Nombres complexes. Périodicité des puissances de i.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15"
+    ]
+  },
+  {
+    "title": "Révision · Décaler une suite récurrente",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C · Suites numériques. Décaler une suite récurrente.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15"
+    ]
+  },
+  {
+    "title": "Révision · Composer deux symétries centrales",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C · Isométries du plan. Composer deux symétries centrales.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15"
+    ]
+  },
+  {
+    "title": "Révision · Calculer l’aire entre deux courbes",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C · Calcul intégral. Calculer l’aire entre deux courbes.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15"
+    ]
+  },
+  {
+    "title": "Révision · Lire une similitude directe",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C · Similitudes directes. Lire une similitude directe.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=16",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=16"
+    ]
+  },
+  {
+    "title": "Révision · Calculer une probabilité totale",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C · Probabilité conditionnelle et variable aléatoire. Calculer une probabilité totale.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=16",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=16"
+    ]
+  },
+  {
+    "title": "Révision · Reconnaître un angle droit avec les affixes",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C · Nombres complexes et géométrie du plan. Reconnaître un angle droit avec les affixes.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=16",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=16"
+    ]
+  },
+  {
+    "title": "Révision · Trouver la pente d’un ajustement",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C · Statistique à deux variables. Trouver la pente d’un ajustement.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=16",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=16"
+    ]
+  },
+  {
+    "title": "Révision · Résoudre une équation du second ordre",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C · Équations différentielles. Résoudre une équation du second ordre.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=16",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=16"
+    ]
+  },
+  {
+    "title": "Révision · Lever une indétermination avec le conjugué",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle D · Limites et continuité. Lever une indétermination avec le conjugué.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17"
+    ]
+  },
+  {
+    "title": "Révision · Remonter un arbre de probabilités",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle D · Probabilité conditionnelle et variable aléatoire. Remonter un arbre de probabilités.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17"
+    ]
+  },
+  {
+    "title": "Révision · Optimiser l’aire d’un rectangle",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle D · Dérivabilité et étude de fonctions. Optimiser l’aire d’un rectangle.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17"
+    ]
+  },
+  {
+    "title": "Révision · Intégrer une exponentielle composée",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle D · Exponentielles et puissances. Intégrer une exponentielle composée.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17"
+    ]
+  },
+  {
+    "title": "Révision · Sommer une progression géométrique",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle D · Suites numériques. Sommer une progression géométrique.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17"
+    ]
+  },
+  {
+    "title": "Révision · Diviser deux nombres complexes",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle D · Nombres complexes. Diviser deux nombres complexes.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17"
+    ]
+  },
+  {
+    "title": "Révision · Intégrer par parties",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle D · Calcul intégral. Intégrer par parties.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17"
+    ]
+  },
+  {
+    "title": "Révision · Traduire une égalité de distances",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle D · Nombres complexes et géométrie du plan. Traduire une égalité de distances.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17"
+    ]
+  },
+  {
+    "title": "Révision · Interpréter une corrélation linéaire",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle D · Statistiques à deux variables. Interpréter une corrélation linéaire.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17"
+    ]
+  },
+  {
+    "title": "Révision · Chercher une valeur d’équilibre",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle D · Équations différentielles. Chercher une valeur d’équilibre.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17"
+    ]
+  },
+  {
+    "title": "Révision · Poids et puissance de levage",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Travail et puissance. Poids et puissance de levage.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=4",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=4"
+    ]
+  },
+  {
+    "title": "Révision · Atomes et bilan de réaction",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Alcanes. Atomes et bilan de réaction.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=4",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=4"
+    ]
+  },
+  {
+    "title": "Révision · Mise au point et correction visuelle",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Lentilles. Mise au point et correction visuelle.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=4",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=4"
+    ]
+  },
+  {
+    "title": "Révision · Reconnaître une réduction",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Réduction des oxydes. Reconnaître une réduction.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=4",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=4"
+    ]
+  },
+  {
+    "title": "Révision · Énergie consommée en courant continu",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Puissance et énergie électriques. Énergie consommée en courant continu.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=4",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=4"
+    ]
+  },
+  {
+    "title": "Révision · Gravitation et orbite circulaire",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C · Gravitation. Gravitation et orbite circulaire.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=10",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=10"
+    ]
+  },
+  {
+    "title": "Révision · Induction et variation du flux",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C · Induction. Induction et variation du flux.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=10",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=10"
+    ]
+  },
+  {
+    "title": "Révision · Résonance d’un circuit RLC série",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C · Résonance. Résonance d’un circuit RLC série.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=10",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=10"
+    ]
+  },
+  {
+    "title": "Révision · Onde lumineuse et photon",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C · Modèle corpusculaire. Onde lumineuse et photon.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=10",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=10"
+    ]
+  },
+  {
+    "title": "Révision · Demi-vie et décroissance",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C · Réactions spontanées. Demi-vie et décroissance.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=10",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=10"
+    ]
+  },
+  {
+    "title": "Révision · Lire un groupe carbonyle",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C · Aldéhydes et cétones. Lire un groupe carbonyle.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=10",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=10"
+    ]
+  },
+  {
+    "title": "Révision · Couple acide-base et tampon",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C · Réactions et solutions tampons. Couple acide-base et tampon.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=10",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=10"
+    ]
+  },
+  {
+    "title": "Révision · Période d’un oscillateur libre",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle D · Oscillations mécaniques libres. Période d’un oscillateur libre.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=11",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=11"
+    ]
+  },
+  {
+    "title": "Révision · Force de Laplace et orientation",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle D · Loi de Laplace. Force de Laplace et orientation.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=11",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=11"
+    ]
+  },
+  {
+    "title": "Révision · Échange d’énergie dans un circuit LC",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle D · Oscillations libres LC. Échange d’énergie dans un circuit LC.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=11",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=11"
+    ]
+  },
+  {
+    "title": "Révision · Conservation lors d’une émission alpha",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle D · Réactions spontanées. Conservation lors d’une émission alpha.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=11",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=11"
+    ]
+  },
+  {
+    "title": "Révision · Amines et alcools",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle D · Amines. Amines et alcools.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=11",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=11"
+    ]
+  },
+  {
+    "title": "Révision · Estimer un pH après dilution",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle D · Acide fort et base forte. Estimer un pH après dilution.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=11",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=11"
+    ]
+  },
+  {
+    "title": "Révision · Du repas aux organes",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Digestion. Du repas aux organes.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
+    ]
+  },
+  {
+    "title": "Révision · Prévention et information fiable",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Infection au VIH. Prévention et information fiable.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
+    ]
+  },
+  {
+    "title": "Révision · Sol et circulation de l’eau",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Caractéristiques d’un sol. Sol et circulation de l’eau.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
+    ]
+  },
+  {
+    "title": "Révision · Protéger un sol de l’érosion",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Protection et amélioration. Protéger un sol de l’érosion.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
+    ]
+  },
+  {
+    "title": "Révision · Émotion et réponses du corps",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle A · Réactions émotionnelles. Émotion et réponses du corps.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=12",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=12"
+    ]
+  },
+  {
+    "title": "Révision · Reconstituer une parenté évolutive",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle A · Évolution de la lignée humaine. Reconstituer une parenté évolutive.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=12",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=12"
+    ]
+  },
+  {
+    "title": "Révision · Prévoir les groupes sanguins ABO",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle A · Hérédité du sexe et du groupe sanguin. Prévoir les groupes sanguins ABO.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=12",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=12"
+    ]
+  },
+  {
+    "title": "Révision · De l’information génétique à la protéine",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle A · Biosynthèse des protéines. De l’information génétique à la protéine.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=12",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=12"
+    ]
+  },
+  {
+    "title": "Révision · Coordination des cycles ovarien et utérin",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C · Cycles sexuels féminins. Coordination des cycles ovarien et utérin.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13"
+    ]
+  },
+  {
+    "title": "Révision · ATP et dépense d’énergie",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C · Production d’énergie. ATP et dépense d’énergie.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13"
+    ]
+  },
+  {
+    "title": "Révision · Mémoire immunitaire et protection",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C · Défenses immunitaires. Mémoire immunitaire et protection.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13"
+    ]
+  },
+  {
+    "title": "Révision · Transmission à la synapse",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C · Communication nerveuse. Transmission à la synapse.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13"
+    ]
+  },
+  {
+    "title": "Révision · Du pétrole en place au volume récupérable",
+    "decision": "ready",
+    "status": "appui",
+    "reason": "Tle C · Mise en place et exploitation des gisements. Le taux de récupération est ici un outil de calcul appliqué au gisement.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13"
+    ]
+  },
+  {
+    "title": "Révision · Pollinisation et fécondation",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle D · Reproduction des spermaphytes. Pollinisation et fécondation.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14"
+    ]
+  },
+  {
+    "title": "Révision · Deux caractères indépendants",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle D · Transmission de deux caractères. Deux caractères indépendants.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14"
+    ]
+  },
+  {
+    "title": "Révision · Régulation de la glycémie",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle D · Constance du milieu intérieur. Régulation de la glycémie.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14"
+    ]
+  },
+  {
+    "title": "Révision · VIH et coordination des défenses",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle D · Infection au VIH. VIH et coordination des défenses.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14"
+    ]
+  },
+  {
+    "title": "Révision · Commande nerveuse et muscle strié",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle D · Muscle strié. Commande nerveuse et muscle strié.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14"
+    ]
+  },
+  {
+    "title": "Révision · Bilan de fertilité d’un sol",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle D · Amélioration et protection des sols. Bilan de fertilité d’un sol.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14"
+    ]
+  },
+  {
+    "title": "Révision · Justifier son avis dans un dialogue",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Dialogue oral. Justifier son avis dans un dialogue.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_1er%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=11",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_1er%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=11"
+    ]
+  },
+  {
+    "title": "Révision · Alléger un résumé grâce aux pronoms",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Pronominalisation. Alléger un résumé grâce aux pronoms.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_1er%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=12",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_1er%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=12"
+    ]
+  },
+  {
+    "title": "Révision · Rapporter un résultat avec précision",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Comparatif et superlatif de l’adverbe. Rapporter un résultat avec précision.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_1er%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=13",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_1er%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=13"
+    ]
+  },
+  {
+    "title": "Révision · Repérer le regard du narrateur",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle A · Genre romanesque. Repérer le regard du narrateur.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=11",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=11"
+    ]
+  },
+  {
+    "title": "Révision · Interpréter le silence au théâtre",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle A · Théâtre. Interpréter le silence au théâtre.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=12",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=12"
+    ]
+  },
+  {
+    "title": "Révision · Faire entendre une anaphore poétique",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle A · Œuvre poétique. Faire entendre une anaphore poétique.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=13",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=13"
+    ]
+  },
+  {
+    "title": "Révision · Distinguer récit et chronologie",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C-D · Œuvre narrative. Distinguer récit et chronologie.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=14",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=14"
+    ]
+  },
+  {
+    "title": "Révision · Comparer deux scènes de pouvoir",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C-D · Groupement de textes théâtraux. Comparer deux scènes de pouvoir.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=15",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=15"
+    ]
+  },
+  {
+    "title": "Révision · Passer du résumé à la discussion",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C-D · Résumé et production écrite. Passer du résumé à la discussion.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=16",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=16"
+    ]
+  },
+  {
+    "title": "Révision · Introducing a school health club",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Présentations orales et écrites. Introducing a school health club.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_1er%20cycle%20PROGRESSIONS_DPFC_2026_2027.pdf#page=7",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_1er%20cycle%20PROGRESSIONS_DPFC_2026_2027.pdf#page=7"
+    ]
+  },
+  {
+    "title": "Révision · Interviewing a shopkeeper about the holidays",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Femmes au travail. Interviewing a shopkeeper about the holidays.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_1er%20cycle%20PROGRESSIONS_DPFC_2026_2027.pdf#page=7",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_1er%20cycle%20PROGRESSIONS_DPFC_2026_2027.pdf#page=7"
+    ]
+  },
+  {
+    "title": "Révision · Writing a travel note about clothes",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Voyages et transports. Writing a travel note about clothes.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_1er%20cycle%20PROGRESSIONS_DPFC_2026_2027.pdf#page=7",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_1er%20cycle%20PROGRESSIONS_DPFC_2026_2027.pdf#page=7"
+    ]
+  },
+  {
+    "title": "Révision · Reading a cosmetics label before writing",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Mode et cosmétiques. Reading a cosmetics label before writing.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_1er%20cycle%20PROGRESSIONS_DPFC_2026_2027.pdf#page=8",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_1er%20cycle%20PROGRESSIONS_DPFC_2026_2027.pdf#page=8"
+    ]
+  },
+  {
+    "title": "Révision · Listening for a right and an obstacle",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Droits humains. Listening for a right and an obstacle.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_1er%20cycle%20PROGRESSIONS_DPFC_2026_2027.pdf#page=8",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_1er%20cycle%20PROGRESSIONS_DPFC_2026_2027.pdf#page=8"
+    ]
+  },
+  {
+    "title": "Révision · Following a digital hygiene notice",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Hygiène et santé. Following a digital hygiene notice.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_1er%20cycle%20PROGRESSIONS_DPFC_2026_2027.pdf#page=8",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_1er%20cycle%20PROGRESSIONS_DPFC_2026_2027.pdf#page=8"
+    ]
+  },
+  {
+    "title": "Révision · Public services and equal access",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle A · Libertés et droits civiques. Public services and equal access.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=7",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=7"
+    ]
+  },
+  {
+    "title": "Révision · Making a fair claim from a survey",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle A · Démographie. Making a fair claim from a survey.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=8",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=8"
+    ]
+  },
+  {
+    "title": "Révision · Comparing energy use across two terms",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C-D · Gestion des ressources. Comparing energy use across two terms.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=9",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=9"
+    ]
+  },
+  {
+    "title": "Révision · Reporting an innovation in contemporary Africa",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C-D · Afrique contemporaine. Reporting an innovation in contemporary Africa.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=10",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=10"
+    ]
+  },
+  {
+    "title": "Révision · Identificar y localizar una ciudad",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Monde hispanique, ser et estar. Identificar y localizar una ciudad.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=4",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=4"
+    ]
+  },
+  {
+    "title": "Révision · Dar una opinión y justificar un consejo",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Ordres et conseils. Dar una opinión y justificar un consejo.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=5",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=5"
+    ]
+  },
+  {
+    "title": "Révision · Contar un encuentro entre dos culturas",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle · Échange d’informations et récit. Contar un encuentro entre dos culturas.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=10",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=10"
+    ]
+  },
+  {
+    "title": "Révision · Expresar esperanza en una intervención",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle · Souhait, peine et espoir. Expresar esperanza en una intervención.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=11",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=11"
+    ]
+  },
+  {
+    "title": "Révision · Begrüßen und sich bedanken",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Premier contact et datif. Begrüßen und sich bedanken.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=6",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=6"
+    ]
+  },
+  {
+    "title": "Révision · Eine Reise nach Man begründen",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Voyage à Man, subordination et déclinaison adjectivale. Eine Reise nach Man begründen.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=7",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=7"
+    ]
+  },
+  {
+    "title": "Révision · Zur Feier einladen und den Ort angeben",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Invitation, génitif et prépositions mixtes. Zur Feier einladen und den Ort angeben.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=8",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=8"
+    ]
+  },
+  {
+    "title": "Révision · Klimaschutz als Bedingung formulieren",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle · Condition, formulation impersonnelle et relatives. Klimaschutz als Bedingung formulieren.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=15",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=15"
+    ]
+  },
+  {
+    "title": "Révision · Einen Konflikt zeitlich ordnen",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle · Plus-que-parfait et discours indirect. Einen Konflikt zeitlich ordnen.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=16",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=16"
+    ]
+  },
+  {
+    "title": "Révision · Konsum begründen mit um und ohne",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle · But et constructions avec ohne. Konsum begründen mit um und ohne.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=17",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=17"
+    ]
+  },
+  {
+    "title": "Révision · Repérer une rupture historique",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Indépendance de la Côte d’Ivoire. Repérer une rupture historique.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=8",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=8"
+    ]
+  },
+  {
+    "title": "Révision · Construire une frise de la coopération internationale",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · ONU. Construire une frise de la coopération internationale.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=8",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=8"
+    ]
+  },
+  {
+    "title": "Révision · Un diagramme pour lire une économie",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Atouts, secteurs et difficultés du développement ivoirien. Un diagramme pour lire une économie.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=9",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=9"
+    ]
+  },
+  {
+    "title": "Révision · Comparer les alliances de la guerre froide",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle · Bipolarisation. Comparer les alliances de la guerre froide.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14"
+    ]
+  },
+  {
+    "title": "Révision · Comparer deux voies de décolonisation",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle · Indépendances ivoirienne et algérienne. Comparer deux voies de décolonisation.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14"
+    ]
+  },
+  {
+    "title": "Révision · Étudier une transformation culturelle",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle · Mutations de la civilisation négro-africaine. Étudier une transformation culturelle.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=14"
+    ]
+  },
+  {
+    "title": "Révision · Mesurer une relation commerciale",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle · Relations UE-ACP. Mesurer une relation commerciale.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=15",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=15"
+    ]
+  },
+  {
+    "title": "Révision · Protéger un enfant et demander de l’aide",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Protection contre les violences faites aux personnes vulnérables. Protéger un enfant et demander de l’aide.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=8",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=8"
+    ]
+  },
+  {
+    "title": "Révision · Distinguer vote, justice et impôt",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Institutions juridictionnelles. Distinguer vote, justice et impôt.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=8",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=8"
+    ]
+  },
+  {
+    "title": "Révision · Suivre un stock de matériel public",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Biens publics. Suivre un stock de matériel public.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=8",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=8"
+    ]
+  },
+  {
+    "title": "Révision · Chiffrer un projet collectif et coopérer",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Projet d’entreprise. Chiffrer un projet collectif et coopérer.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=9",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=9"
+    ]
+  },
+  {
+    "title": "Révision · Choisir une démarche de santé responsable",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Dépistage du VIH. Choisir une démarche de santé responsable.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=9",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=9"
+    ]
+  },
+  {
+    "title": "Révision · Préserver une réserve et ses points d’eau",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Parcs nationaux et réserves forestières. Préserver une réserve et ses points d’eau.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=9",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=9"
+    ]
+  },
+  {
+    "title": "Révision · Dégager le problème d’un texte",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle A1-A2 · Commentaire de texte. Dégager le problème d’un texte.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=5",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=5"
+    ]
+  },
+  {
+    "title": "Révision · Comprendre autrui sans réduire sa pensée",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle A1-A2 · Connaissance de l’homme. Comprendre autrui sans réduire sa pensée.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=5",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=5"
+    ]
+  },
+  {
+    "title": "Révision · Évaluer le progrès dans l’histoire",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle A1-A2 · Progrès et bonheur. Évaluer le progrès dans l’histoire.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=5",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=5"
+    ]
+  },
+  {
+    "title": "Révision · Distinguer une définition d’une preuve",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle A1-A2 · Connaissance scientifique. Distinguer une définition d’une preuve.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=6",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=6"
+    ]
+  },
+  {
+    "title": "Révision · Expliquer la fonction d’une objection",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C-D-E · Dissertation. Expliquer la fonction d’une objection.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=7",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=7"
+    ]
+  },
+  {
+    "title": "Révision · Règle commune et liberté de conscience",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C-D-E · Dieu et religion. Règle commune et liberté de conscience.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=7",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=7"
+    ]
+  },
+  {
+    "title": "Révision · Mesurer les moyens et discuter les fins",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C-D-E · Progrès et bonheur. Mesurer les moyens et discuter les fins.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=7",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=7"
+    ]
+  },
+  {
+    "title": "Révision · Du constat à l’explication causale",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle C-D-E · Connaissance scientifique. Du constat à l’explication causale.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=8",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=8"
+    ]
+  },
+  {
+    "title": "Révision · Du dessin à la légende",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Rapport texte-image. Du dessin à la légende.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=11",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=11"
+    ]
+  },
+  {
+    "title": "Révision · Une affiche au service de l’eau",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Protection de l’eau. Une affiche au service de l’eau.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=12",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=12"
+    ]
+  },
+  {
+    "title": "Révision · Décomposer une forme ou s’en détacher",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Arts africains et cubisme. Décomposer une forme ou s’en détacher.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=13",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=13"
+    ]
+  },
+  {
+    "title": "Révision · La couleur et la profondeur d’une séquence",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle · Lexique de la couleur. La couleur et la profondeur d’une séquence.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=20",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=20"
+    ]
+  },
+  {
+    "title": "Révision · Présenter un objet dans son contexte",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle · Produits manufacturés. Présenter un objet dans son contexte.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=21",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=21"
+    ]
+  },
+  {
+    "title": "Révision · Comparer deux créations ivoiriennes",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle · Aires culturelles ivoiriennes. Comparer deux créations ivoiriennes.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=22",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=22"
+    ]
+  },
+  {
+    "title": "Révision · Entrer après un demi-soupir",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Demi-soupir et croche. Entrer après un demi-soupir.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=5",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=5"
+    ]
+  },
+  {
+    "title": "Révision · Quatre notes en ré mineur harmonique",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Ré mineur harmonique. Quatre notes en ré mineur harmonique.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=6",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=6"
+    ]
+  },
+  {
+    "title": "Révision · Compter un motif à six croches",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle · Mesure à 6/8. Compter un motif à six croches.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=9",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=9"
+    ]
+  },
+  {
+    "title": "Révision · Comparer rythme et timbre à l’écoute",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle · Deux doubles croches et croche. Comparer rythme et timbre à l’écoute.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=10",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=10"
+    ]
+  },
+  {
+    "title": "Révision · Lire le calendrier sportif de troisième",
+    "decision": "ready",
+    "status": "appui",
+    "reason": "3e · Poids. La lecture du calendrier de troisième sert à identifier une activité, sans évaluer le geste.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=7",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=7"
+    ]
+  },
+  {
+    "title": "Révision · Endurance et tours de piste",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Course longue. Endurance et tours de piste.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=7",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=7"
+    ]
+  },
+  {
+    "title": "Révision · Mesurer un sprint et décrire un enchaînement",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Gymnastique au sol. Mesurer un sprint et décrire un enchaînement.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=8",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=8"
+    ]
+  },
+  {
+    "title": "Révision · Identifier les phases d’un mouvement",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Saut en hauteur. Identifier les phases d’un mouvement.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=9",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=9"
+    ]
+  },
+  {
+    "title": "Révision · Comparer longueur et triple saut",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Triple saut. Comparer longueur et triple saut.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=10",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=10"
+    ]
+  },
+  {
+    "title": "Révision · Observer un lancer et une passe",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "3e · Football, passes et démarquage. Observer un lancer et une passe.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=11",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=11"
+    ]
+  },
+  {
+    "title": "Révision · Répartir les cycles de terminale",
+    "decision": "ready",
+    "status": "appui",
+    "reason": "Tle · Hauteur. Le décompte des séances porte sur un exemple de calendrier, sans évaluer le geste.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=2",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=2"
+    ]
+  },
+  {
+    "title": "Révision · Comparer deux profils d’endurance",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle · Endurance. Comparer deux profils d’endurance.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=3",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=3"
+    ]
+  },
+  {
+    "title": "Révision · Fréquence et amplitude des foulées",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle · Vitesse. Fréquence et amplitude des foulées.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=4",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=4"
+    ]
+  },
+  {
+    "title": "Révision · Construire une grille pour le duel et la hauteur",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle · Lutte africaine ou judo. Construire une grille pour le duel et la hauteur.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=5",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=5"
+    ]
+  },
+  {
+    "title": "Révision · Comparer les longueurs des trois bonds",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle · Triple saut. Comparer les longueurs des trois bonds.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=6",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=6"
+    ]
+  },
+  {
+    "title": "Révision · Choisir un indicateur en handball et au poids",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle · Handball, passes et démarquage. Choisir un indicateur en handball et au poids.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=7",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=7"
+    ]
+  },
+  {
+    "title": "Révision · Organiser un tournoi de handball",
+    "decision": "ready",
+    "status": "direct",
+    "reason": "Tle · Tournoi de handball. Organiser un tournoi de handball.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=8",
+    "urls": [
+      "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf#page=8"
+    ]
+  }
+]

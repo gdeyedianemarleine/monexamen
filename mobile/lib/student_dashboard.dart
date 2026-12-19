@@ -8,6 +8,58 @@ extension _Dashboard on _StudentState {
         (38, 'Révision', 'Retrouve les notions à retravailler')
       ];
 
+  Future<void> eraseAccount() async {
+    String password = '';
+    final confirm = await showDialog<bool>(
+        context: context,
+        builder: (ctx) => AlertDialog(
+                title: const Text('Supprimer définitivement ce compte ?'),
+                content: SingleChildScrollView(
+                    child: Column(mainAxisSize: MainAxisSize.min, children: [
+                  const Text(
+                      'Le profil, les sessions, les liens, les classes créées, les tickets et la sauvegarde seront supprimés. Les autres appareils peuvent garder des copies locales. Les traces comptables restent conservées séparément.'),
+                  TextField(
+                      obscureText: true,
+                      enableSuggestions: false,
+                      autocorrect: false,
+                      onChanged: (v) => password = v,
+                      decoration: const InputDecoration(
+                          labelText: 'Mot de passe actuel'))
+                ])),
+                actions: [
+                  TextButton(
+                      onPressed: () => Navigator.pop(ctx, false),
+                      child: const Text('Annuler')),
+                  TextButton(
+                      onPressed: () => Navigator.pop(ctx, true),
+                      child: const Text('Supprimer définitivement'))
+                ]));
+    if (confirm != true || !mounted || !s.current) return;
+    busy = true;
+    refresh(save: false);
+    try {
+      await account.erase(password);
+      try {
+        await s.erase();
+      } catch (_) {
+        if (mounted)
+          notice(
+              'Compte supprimé. Efface les données locales depuis les réglages de ton appareil.');
+      }
+      _activeSession = null;
+      if (mounted) resetRoutes(0);
+    } catch (_) {
+      if (mounted) {
+        busy = false;
+        refresh(save: false);
+        notice(
+            'Suppression non confirmée. Vérifie le mot de passe et la connexion.');
+      }
+    } finally {
+      password = '';
+    }
+  }
+
   List<Widget> dashboard() {
     final now = DateTime.now();
     final upcoming = s.agenda.keys.where((d) => d.isAfter(now)).toList()
@@ -144,7 +196,12 @@ extension _Dashboard on _StudentState {
               s.saveProgress
                   ? 'Progrès, notes et brouillons locaux sans chiffrement. Toute personne ayant accès au stockage de cet appareil pourrait les lire. Évite les données sensibles.'
                   : 'Seuls les réglages visuels, la visite et les copies demandées restent sur cet appareil.'),
+          panel('Qui peut voir mes données ?',
+              'Utilise un pseudonyme. Les comptes, sauvegardes volontaires et tickets sont traités par Vercel et stockés sur Neon à Francfort. Une association famille ou classe peut partager les résultats sauvegardés. Vérifie le destinataire avant de donner un code et retire les accès inutiles. Évite toute information privée dans tes messages.'),
           if (account.id != null) progressControls(),
+          if (account.id != null)
+            action('Supprimer mon compte', busy ? null : eraseAccount,
+                secondary: true),
           action('Effacer mes données élève locales', () async {
             final yes = await showDialog<bool>(
                 context: context,
@@ -278,7 +335,13 @@ extension _Dashboard on _StudentState {
             .toList();
         return [
           choices('period', ['7', '30', '90'], label: 'Période en jours'),
-          if (data.isEmpty)
+          if (live) ...[
+            if (s.results.isEmpty)
+              const Text(
+                  'À la fin de chaque leçon, enregistre ton résultat pour le retrouver ici.'),
+            link(21, 'Ouvrir les leçons'),
+            link(13, 'Gérer mes sauvegardes'),
+          ] else if (data.isEmpty)
             _StudyBanner('Pas encore de résultats d’exercices',
                 'Fais une première tentative pour voir ta progression.',
                 child: _Continue('Commencer un exercice', () => go(31),
@@ -297,9 +360,7 @@ extension _Dashboard on _StudentState {
               .where((r) => now.difference(r.date).inDays < count))
             panel(result.title,
                 '${result.subject} · ${result.exam} · ${_date(result.date)} · ${result.points}/${result.max}'),
-          link(38),
-          link(40),
-          link(31),
+          if (!live) ...[link(38), link(40), link(31)],
         ];
       case 17:
         return goalForm(15);

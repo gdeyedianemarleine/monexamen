@@ -6,7 +6,7 @@ from urllib.parse import parse_qsl, urlsplit
 import server
 
 
-ROUTES = {"corrections", "accounts", "support", "billing", "billing/notify", "progress",
+ROUTES = {"community", "corrections", "accounts", "support", "billing", "billing/notify", "progress",
           "lessons", "premium", "validate", "healthz"}
 
 
@@ -26,7 +26,7 @@ def route(path):
 def configured():
     if os.getenv("MISSION_MODE") != "controlled" or os.getenv("MISSION_LIVE") != "1":
         return False
-    if os.getenv("VERCEL_ENV") != "production" and os.getenv("CINETPAY_ENABLED") == "1":
+    if os.getenv("VERCEL_ENV") != "production" and os.getenv("GENIUSPAY_ENABLED") == "1":
         return False
     try:
         server.validate_config()

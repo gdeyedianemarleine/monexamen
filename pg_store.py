@@ -1,4 +1,4 @@
-"""PostgreSQL storage for the five Mission API modules.
+"""PostgreSQL storage for the Mission API modules.
 
 This adapter covers their fixed SQL statements, not general SQLite syntax.
 Use a dedicated database/schema with a trusted search_path. All dynamic values
@@ -8,6 +8,8 @@ are bound by psycopg. SQLite-only utilities still use their own storage.
 import re
 import sqlite3
 from contextlib import contextmanager
+
+from community_api import SCHEMA as COMMUNITY_SCHEMA
 
 # Both bootstrap and writes take the same transaction-level lock. Unlike
 # session locks this works through a transaction pool and releases on rollback.
@@ -58,12 +60,23 @@ CREATE INDEX IF NOT EXISTS billing_learner ON billing_orders(learner,created DES
 CREATE TABLE IF NOT EXISTS mission_schema_v1 (installed_at timestamptz DEFAULT now());
 """
 
+# Idempotent v2 migration for existing v1 databases and new installations.
+_SCHEMA_V2 = ";\n".join(COMMUNITY_SCHEMA) + """;
+CREATE TABLE IF NOT EXISTS genius_transactions(
+    ref TEXT PRIMARY KEY, payment_id TEXT UNIQUE, attempt TEXT NOT NULL UNIQUE
+);
+CREATE TABLE IF NOT EXISTS genius_deliveries(delivery TEXT PRIMARY KEY);
+CREATE TABLE IF NOT EXISTS mission_schema_v2 (installed_at timestamptz DEFAULT now());
+"""
+
 # Only SQLite schema statements for these objects may be skipped. PostgreSQL
-# enforces the support deletion trigger through the foreign key above.
+# enforces the deletion triggers through cascading foreign keys.
 _LOCAL_DDL = re.compile(
     r"CREATE (?:TABLE|INDEX|TRIGGER) IF NOT EXISTS "
     r"(?:versions|lesson_audit|learners|sessions|sessions_learner|sessions_expiry|"
     r"throttles|throttles_deadline|progress|support_tickets|support_learner|"
+    r"community_(?:links|guardian|classes|members|learner|invites|issuer|expiry|"
+    r"audit|recent|drop_class|drop_learner)|genius_transactions|genius_deliveries|"
     r"support_queue|support_erase_on_learner_delete|billing_orders|billing_learner)\b",
     re.I,
 )
@@ -137,6 +150,8 @@ def _database_errors():
 
 
 class _Store:
+    postgres = True
+
     def __init__(self, connection):
         self.raw = connection
 
@@ -167,6 +182,8 @@ class _Store:
         if _LOCAL_DDL.match(sql):
             return None
         with _database_errors():
+            if sql == "BEGIN":
+                return self.raw.execute("BEGIN ISOLATION LEVEL REPEATABLE READ")
             if sql == "BEGIN IMMEDIATE":
                 if self.raw.info.transaction_status != TransactionStatus.IDLE:
                     raise sqlite3.OperationalError("Transaction déjà ouverte.")
@@ -193,12 +210,19 @@ def connect(url):
             row_factory=_rows,
         )
         try:
-            check = "SELECT to_regclass('mission_schema_v1')"
+            check = "SELECT to_regclass('mission_schema_v2')"
             if raw.execute(check).fetchone()[0] is None:
                 with raw.transaction():
                     raw.execute(_LOCK)
                     if raw.execute(check).fetchone()[0] is None:
-                        raw.execute(_SCHEMA)
+                        if (
+                            raw.execute(
+                                "SELECT to_regclass('mission_schema_v1')"
+                            ).fetchone()[0]
+                            is None
+                        ):
+                            raw.execute(_SCHEMA)
+                        raw.execute(_SCHEMA_V2)
             return _Store(raw)
         except BaseException:
             raw.close()

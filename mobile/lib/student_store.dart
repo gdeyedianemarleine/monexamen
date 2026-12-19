@@ -81,10 +81,21 @@ class _Session {
   Future<void> erase() async {
     await _writes;
     final prefs = _prefs;
-    if (prefs == null ||
-        !await prefs.remove(storageKey) ||
-        !await prefs.remove(archiveKey)) {
-      throw Exception('Effacement local incomplet.');
+    if (prefs == null) throw Exception('Effacement indisponible.');
+    final prefix = owner == null ? '$endpoint/' : '$owner/';
+    final work = 'mission.tools.v2.${owner ?? "guest"}.';
+    clearWorkspace(owner);
+    final keys = prefs
+        .getKeys()
+        .where((key) =>
+            key == storageKey ||
+            key == archiveKey ||
+            key.startsWith(prefix) ||
+            key.startsWith(work))
+        .toList();
+    for (final key in keys) {
+      if (!await prefs.remove(key))
+        throw Exception('Effacement local incomplet.');
     }
   }
 
@@ -290,4 +301,18 @@ _Session _sessionForUser() {
 @visibleForTesting
 Future<void> restartStudentSession() async {
   _activeSession = null;
+}
+
+Future<bool> recordLiveResult(
+    String? owner, Map<String, dynamic> doc, int points, int maximum) async {
+  if (account.id != owner || maximum < 1 || points < 0 || points > maximum)
+    return false;
+  final profile = _sessionForUser();
+  await profile.loading;
+  if (!profile.current || !profile.saveProgress || profile.unreadable)
+    return false;
+  profile.results.add(_QuizScore(doc['title'], doc['subject'], doc['level'],
+      points, maximum, DateTime.now()));
+  await profile.save();
+  return !profile.failed;
 }

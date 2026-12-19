@@ -1,4 +1,5 @@
-import 'api_config.dart' show live;
+import 'api_config.dart' show live, endpoint;
+import 'tools.dart' show clearWorkspace;
 import 'design.dart';
 import 'dart:async';
 import 'dart:convert';

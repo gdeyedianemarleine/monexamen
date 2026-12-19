@@ -36,6 +36,19 @@ class Account extends ChangeNotifier {
   Future<http.Response> support({Map<String, dynamic>? body}) =>
       _authenticated('support', 'POST', body ?? {'action': 'list'});
 
+  Future<http.Response> community({required Map<String, dynamic> body}) =>
+      _authenticated('community', 'POST', body);
+
+  Future<void> erase(String password) async {
+    final response = await _authenticated(
+        'accounts', 'POST', {'action': 'erase', 'secret': password});
+    if (response.statusCode != 200 ||
+        jsonDecode(utf8.decode(response.bodyBytes))['erased'] != true) {
+      throw StateError('Vérifie ton mot de passe et ta connexion.');
+    }
+    _clear();
+  }
+
   Future<http.Response> premium() => _authenticated('premium', 'GET', null);
 
   Future<http.Response> billing({Map<String, dynamic>? body}) =>
@@ -65,18 +78,19 @@ class Account extends ChangeNotifier {
   Future<String> _request(String action, String alias, String secret,
       [String code = '']) async {
     final uri = _resource('accounts');
+    final request = http.Request('POST', uri)
+      ..followRedirects = false
+      ..headers['Content-Type'] = 'application/json'
+      ..bodyBytes = utf8.encode(jsonEncode({
+        'action': action,
+        'alias': alias.trim(),
+        'secret': secret,
+        'code': code.trim()
+      }));
+    if (_session != null) request.headers['Authorization'] = 'Bearer $_session';
     final response = await client
-        .post(uri,
-            headers: {
-              'Content-Type': 'application/json',
-              if (_session != null) 'Authorization': 'Bearer $_session',
-            },
-            body: jsonEncode({
-              'action': action,
-              'alias': alias.trim(),
-              'secret': secret,
-              'code': code.trim()
-            }))
+        .send(request)
+        .then(http.Response.fromStream)
         .timeout(const Duration(seconds: 15));
     if (action == 'logout' && response.statusCode == 200) return '';
     final data = jsonDecode(utf8.decode(response.bodyBytes));

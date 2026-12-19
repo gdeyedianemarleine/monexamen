@@ -26,3 +26,7 @@ Après réussite, les fichiers attendus sous `mobile/build/ios/` sont les suivan
 Le workflow GitHub Actions `Validation iOS` exécute ce même script sur macOS à la demande ou lorsqu’une proposition de modification concerne le code mobile ou le workflow. Ses résultats sont conservés sept jours. Il ne soumet rien à l’App Store.
 
 Flutter 3.38.9 interrompt l’export après l’archive avec `--no-codesign`. Pour distribuer une IPA, il reste à remplacer les ressources provisoires, à enregistrer l’identifiant de l’application, à sélectionner une équipe Apple Developer et à configurer les certificats et profils dans Xcode. Les secrets de signature doivent rester en dehors du dépôt.
+
+## Signature sur un Mac provisionné
+
+Le [guide des appareils et de la distribution](../../docs/appareils.md) décrit les contrôles de profil et d’identité, la recette physique sur iPhone et l’export local d’une IPA signée avec `distribute.py`. La chaîne sans signature ci-dessus reste indépendante.

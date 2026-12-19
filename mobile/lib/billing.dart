@@ -44,9 +44,9 @@ DateTime _date(int seconds) {
 
 Uri checkedCheckout(String raw) {
   final uri = Uri.parse(raw);
-  if (!raw.startsWith('https://checkout.cinetpay.com/') ||
+  if (!raw.startsWith('https://pay.geniuspay.ci/') ||
       uri.scheme != 'https' ||
-      uri.authority != 'checkout.cinetpay.com' ||
+      uri.authority != 'pay.geniuspay.ci' ||
       raw.contains(RegExp(r'[\s\\]')) ||
       uri.hasFragment) {
     throw const FormatException('Adresse de paiement invalide.');

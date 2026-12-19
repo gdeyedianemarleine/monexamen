@@ -1,6 +1,9 @@
 """Production catalogue. A release decision applies to one immutable document."""
 from datetime import date
 import json
+import hashlib
+from functools import lru_cache
+from pathlib import Path
 import os
 import re
 import time
@@ -24,9 +27,30 @@ def visas():
     return entries
 
 
+@lru_cache(maxsize=1)
+def review_manifest(expected):
+    """Opt in to an exact release of free MISSION revision exercises."""
+    if not expected:
+        return {}
+    raw = (Path(__file__).resolve().parent / "content/release.json").read_bytes()
+    if hashlib.sha256(raw).hexdigest() != expected:
+        raise ValueError("Registre de révision incompatible.")
+    return json.loads(raw)
+
+
 def released(rows, access):
     entries = visas()
-    return [r for r in rows if entries.get(digest(r["content"]), {}).get("access") == access]
+    revisions = review_manifest(os.getenv("MISSION_REVIEW_SHA256"))
+    selected = []
+    for row in rows:
+        key = digest(row["content"])
+        if key in entries:
+            if entries[key]["access"] == access:
+                selected.append(row)
+        elif access == "free" and key in revisions:
+            meta = revisions[key]
+            selected.append({**row, "ref": meta["ref"], "order": meta["number"]})
+    return sorted(selected, key=lambda r: r.get("order", 0))
 
 
 def premium(db, auth, rows):

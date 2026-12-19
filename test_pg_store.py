@@ -102,18 +102,20 @@ class PostgresTest(unittest.TestCase):
             self.assertEqual(db.execute("SELECT count(*) FROM lesson_audit").fetchone()[0], 2)
 
     def test_billing_without_network(self):
-        config = dict(apikey="dummy", site_id="123")
-        checkout = "https://checkout.cinetpay.com/payment/example"
+        from test_billing import receipt
+        config = dict(url="https://school.invalid/app/")
+
+        def provider(config, ref, payload=None):
+            return receipt(ref, "pending_checkout" if payload else "completed")
+
         with closing(self.connect()) as db, db, patch("billing._config", return_value=config):
             auth = self.register(db)
             req = dict(action="create", plan="7 jours")
-            with patch("billing._post", return_value=dict(code="201", data={"payment_url": checkout})):
+            with patch("billing._request", side_effect=provider):
                 order = billing.handle(db, req, auth)
-            ref = order["ref"]
-            self.assertEqual(order["orders"][0]["ref"], ref)
-            self.assertEqual(order["orders"][0]["currency"], "XOF")
-            data = dict(status="ACCEPTED", amount=500, currency="XOF", transaction_id=ref)
-            with patch("billing._post", return_value=dict(code="00", data=data)):
+                ref = order["ref"]
+                self.assertEqual(order["orders"][0]["ref"], ref)
+                self.assertEqual(order["orders"][0]["currency"], "XOF")
                 status = billing.handle(db, dict(action="verify", ref=ref), auth)
             self.assertTrue(status["active"])
             self.assertEqual(status["orders"][0]["status"], "ACCEPTED")

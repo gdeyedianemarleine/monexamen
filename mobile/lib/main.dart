@@ -1,3 +1,4 @@
+import 'student.dart' show recordLiveResult;
 import 'design.dart';
 import 'curriculum.dart';
 import 'account.dart';
@@ -189,6 +190,11 @@ class _LibraryState extends State<Library> {
         ]),
         body: ListView(padding: const EdgeInsets.all(20), children: [
           if (busy) const LinearProgressIndicator(),
+          if (live)
+            const Padding(
+                padding: EdgeInsets.only(bottom: 14),
+                child: Text(
+                    'Révisions MISSION • Les références DPFC indiquent les notions étudiées. Ces activités ne sont pas des épreuves officielles.')),
           if (message.isNotEmpty) Text(message),
           TextField(
               decoration: const InputDecoration(
@@ -298,6 +304,18 @@ class _LessonState extends State<Lesson> {
   Json get doc => widget.row['content'];
   List<Json> get blocks => (doc['blocks'] as List).cast<Json>();
   final String? _profile = account.id;
+  bool saved = false, saving = false;
+  bool get remember {
+    if (_profile != null) return _profile == account.id;
+    try {
+      final raw = widget.store.getString('student.v2.guest');
+      return raw != null &&
+          (jsonDecode(raw)['flags'] as List).contains('rememberGuest');
+    } catch (_) {
+      return false;
+    }
+  }
+
   String get key =>
       "${_profile == null ? '' : '$_profile/'}$endpoint/${widget.row['id']}/${widget.row['version']}";
   int index = 0;
@@ -310,7 +328,7 @@ class _LessonState extends State<Lesson> {
   void initState() {
     super.initState();
     if (live) account.addListener(_onSessionChanged);
-    final resume = widget.store.getString(key);
+    final resume = remember ? widget.store.getString(key) : null;
     final found = blocks.indexWhere((b) => b['id'] == resume);
     if (found >= 0) index = found;
   }
@@ -328,13 +346,16 @@ class _LessonState extends State<Lesson> {
 
   void go(int position) {
     setState(() {
-      if (position == blocks.length) results.clear();
+      if (position == blocks.length) {
+        results.clear();
+        saved = false;
+      }
       index = position % blocks.length;
       quantity = 3;
       flipped = false;
       response.clear();
     });
-    widget.store.setString(key, blocks[index]['id']);
+    if (remember) widget.store.setString(key, blocks[index]['id']);
   }
 
   Widget activity(Json b) {
@@ -488,12 +509,47 @@ class _LessonState extends State<Lesson> {
                         for (final url in ref['urls']) SourceLink(url),
                       ]),
                 const SizedBox(height: 24),
+                if (live && index == blocks.length - 1 && total > 0) ...[
+                  if (remember)
+                    FilledButton.tonalIcon(
+                        icon: Icon(saved
+                            ? Icons.check_circle_outline
+                            : Icons.bookmark_add_outlined),
+                        label: Text(saved
+                            ? 'Résultat enregistré'
+                            : 'Enregistrer mon résultat'),
+                        onPressed: saved ||
+                                saving ||
+                                blocks.any((item) =>
+                                    (item['settings']['points'] ?? 0) > 0 &&
+                                    !results.containsKey(item['id']))
+                            ? null
+                            : () async {
+                                setState(() => saving = true);
+                                final ok = await recordLiveResult(
+                                    _profile, doc, score, total);
+                                if (!mounted) return;
+                                setState(() {
+                                  saved = ok;
+                                  saving = false;
+                                });
+                                missionToast(
+                                    context,
+                                    ok
+                                        ? 'Retrouve ce score dans Mes résultats.'
+                                        : 'Enregistrement indisponible.');
+                              })
+                  else
+                    const Text(
+                        'Active la mémorisation dans les préférences pour conserver ce score.'),
+                  const SizedBox(height: 12),
+                ],
                 Wrap(alignment: WrapAlignment.spaceBetween, children: [
                   TextButton(
                       onPressed: index == 0 ? null : () => go(index - 1),
                       child: const Text('Retour')),
                   FilledButton(
-                      onPressed: () => go(index + 1),
+                      onPressed: saving ? null : () => go(index + 1),
                       child: Text(index + 1 == blocks.length
                           ? 'Recommencer'
                           : 'Suivant')),

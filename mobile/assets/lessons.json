@@ -10572,7 +10572,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Tu prépares une courte présentation sur « Les problèmes du développement économique de la Côte d’Ivoire ». Ton groupe te demande de résoudre cette question. Quelle hypothèse permet ce calcul ?"
+          "text": "Tu prépares une courte présentation sur « Les problèmes du développement économique de la Côte d’Ivoire ». Ton groupe te demande de résoudre cette question. Le prix unitaire passe de 100 à 80 et la recette baisse aussi de 20 %. Quelle hypothèse sur les ventes permet ce calcul ?"
         }
       },
       {
@@ -10632,7 +10632,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quelle hypothèse permet ce calcul ?",
+          "text": "Le prix unitaire passe de 100 à 80 et la recette baisse aussi de 20 %. Quelle hypothèse sur les ventes permet ce calcul ?",
           "answer": "La quantité reste fixe"
         }
       },
@@ -10675,7 +10675,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quelle hypothèse permet ce calcul ?",
+          "text": "Le prix unitaire passe de 100 à 80 et la recette baisse aussi de 20 %. Quelle hypothèse sur les ventes permet ce calcul ?",
           "answer": 0,
           "options": [
             "La quantité reste fixe",
@@ -10694,7 +10694,7 @@
           "points": 1
         },
         "data": {
-          "text": "Quel est le pourcentage de diminution dans cet exemple ? Écris le nombre sans le signe %.",
+          "text": "Le prix passe de 100 à 80. Quel est le pourcentage de diminution ? Écris le nombre sans le signe %.",
           "answer": "20",
           "feedback": "La perte de 20 est divisée par la valeur initiale de 100, puis multipliée par 100."
         }
@@ -10736,7 +10736,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Tu prépares une courte présentation sur « Étude économique de l’Afrique ». Ton groupe te demande de résoudre cette question. Où la part agricole est-elle la plus forte ?"
+          "text": "Tu prépares une courte présentation sur « Étude économique de l’Afrique ». Ton groupe te demande de résoudre cette question. L’agriculture représente 20 sur 100 dans le premier pays et 30 sur 300 dans le second. Où la part agricole est-elle la plus forte ?"
         }
       },
       {
@@ -10796,7 +10796,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Où la part agricole est-elle la plus forte ?",
+          "text": "L’agriculture représente 20 sur 100 dans le premier pays et 30 sur 300 dans le second. Où la part agricole est-elle la plus forte ?",
           "answer": "Dans le premier pays"
         }
       },
@@ -10839,7 +10839,7 @@
           "points": 2
         },
         "data": {
-          "text": "Où la part agricole est-elle la plus forte ?",
+          "text": "L’agriculture représente 20 sur 100 dans le premier pays et 30 sur 300 dans le second. Où la part agricole est-elle la plus forte ?",
           "answer": 1,
           "options": [
             "Dans le second",
@@ -10858,7 +10858,7 @@
           "points": 1
         },
         "data": {
-          "text": "En pourcentage, quelle est la part du second pays ? Écris le nombre sans le signe %.",
+          "text": "Quelle part en pourcentage représentent 30 sur 300 dans le second pays ? Écris le nombre sans le signe %.",
           "answer": "10",
           "feedback": "Le quotient 30 divisé par 300 vaut 0,1."
         }
@@ -11064,7 +11064,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Tu prépares une courte présentation sur « L’ONU ». Ton groupe te demande de résoudre cette question. Quel vote peut empêcher la décision malgré douze voix favorables ?"
+          "text": "Tu prépares une courte présentation sur « L’ONU ». Ton groupe te demande de résoudre cette question. Au Conseil de sécurité de l’ONU, quel vote peut empêcher une décision de fond malgré douze voix favorables ?"
         }
       },
       {
@@ -11124,7 +11124,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quel vote peut empêcher la décision malgré douze voix favorables ?",
+          "text": "Au Conseil de sécurité de l’ONU, quel vote peut empêcher une décision de fond malgré douze voix favorables ?",
           "answer": "Le vote négatif d’un permanent"
         }
       },
@@ -11167,7 +11167,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quel vote peut empêcher la décision malgré douze voix favorables ?",
+          "text": "Au Conseil de sécurité de l’ONU, quel vote peut empêcher une décision de fond malgré douze voix favorables ?",
           "answer": 2,
           "options": [
             "L’abstention d’un permanent",
@@ -11186,7 +11186,7 @@
           "points": 1
         },
         "data": {
-          "text": "Combien de voix favorables sont requises au minimum ?",
+          "text": "Au Conseil de sécurité de l’ONU, combien de voix favorables sont requises au minimum pour une décision de fond sans veto ?",
           "answer": "9",
           "feedback": "Le seuil de neuf voix doit être combiné à l’absence de veto."
         }
@@ -12212,7 +12212,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Tu prépares une courte présentation sur « Croyances et valeurs dominantes dans le monde occidental ». Ton groupe te demande de résoudre cette question. Quelle conclusion ces deux dates autorisent-elles ?"
+          "text": "Tu prépares une courte présentation sur « Croyances et valeurs dominantes dans le monde occidental ». Ton groupe te demande de résoudre cette question. En France, l’égalité en droits est proclamée en 1789. Les femmes obtiennent le droit de vote en 1944. Que montre cet écart ?"
         }
       },
       {
@@ -12272,7 +12272,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quelle conclusion ces deux dates autorisent-elles ?",
+          "text": "En France, l’égalité en droits est proclamée en 1789. Les femmes obtiennent le droit de vote en 1944. Que montre cet écart ?",
           "answer": "L’application d’un principe peut être progressive"
         }
       },
@@ -12315,7 +12315,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quelle conclusion ces deux dates autorisent-elles ?",
+          "text": "En France, l’égalité en droits est proclamée en 1789. Les femmes obtiennent le droit de vote en 1944. Que montre cet écart ?",
           "answer": 1,
           "options": [
             "Tous votaient déjà en 1789",
@@ -12540,7 +12540,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Tu prépares une courte présentation sur « Les fondements du développement économique de la Côte d’Ivoire ». Ton groupe te demande de résoudre cette question. Quel site minimise ces deux postes ?"
+          "text": "Tu prépares une courte présentation sur « Les fondements du développement économique de la Côte d’Ivoire ». Ton groupe te demande de résoudre cette question. Le premier site coûte 40 pour la collecte et 80 pour l’exportation. Le second coûte respectivement 65 et 30. Quel site minimise le coût total ?"
         }
       },
       {
@@ -12600,7 +12600,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quel site minimise ces deux postes ?",
+          "text": "Le premier site coûte 40 pour la collecte et 80 pour l’exportation. Le second coûte respectivement 65 et 30. Quel site minimise le coût total ?",
           "answer": "Le second"
         }
       },
@@ -12643,7 +12643,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quel site minimise ces deux postes ?",
+          "text": "Le premier site coûte 40 pour la collecte et 80 pour l’exportation. Le second coûte respectivement 65 et 30. Quel site minimise le coût total ?",
           "answer": 0,
           "options": [
             "Le second",
@@ -12662,7 +12662,7 @@
           "points": 1
         },
         "data": {
-          "text": "Quel est l’écart entre les deux totaux ?",
+          "text": "Quel est l’écart entre les coûts totaux de 120 et 95 unités ?",
           "answer": "25",
           "feedback": "La différence entre 120 et 95 est égale à 25."
         }
@@ -12868,7 +12868,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Tu prépares une courte présentation sur « Les problèmes de développement économique de la Côte d’Ivoire ». Ton groupe te demande de résoudre cette question. Quelle commune a le taux le plus élevé ?"
+          "text": "Tu prépares une courte présentation sur « Les problèmes de développement économique de la Côte d’Ivoire ». Ton groupe te demande de résoudre cette question. Dans la première commune, 80 ménages sur 100 ont accès au service, contre 120 sur 200 dans la seconde. Quelle commune a le taux d’accès le plus élevé ?"
         }
       },
       {
@@ -12928,7 +12928,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quelle commune a le taux le plus élevé ?",
+          "text": "Dans la première commune, 80 ménages sur 100 ont accès au service, contre 120 sur 200 dans la seconde. Quelle commune a le taux d’accès le plus élevé ?",
           "answer": "La première"
         }
       },
@@ -12971,7 +12971,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quelle commune a le taux le plus élevé ?",
+          "text": "Dans la première commune, 80 ménages sur 100 ont accès au service, contre 120 sur 200 dans la seconde. Quelle commune a le taux d’accès le plus élevé ?",
           "answer": 1,
           "options": [
             "La seconde",
@@ -12990,7 +12990,7 @@
           "points": 1
         },
         "data": {
-          "text": "Quel est l’écart en points de pourcentage ?",
+          "text": "Quel est l’écart en points de pourcentage entre 80 % et 60 % ?",
           "answer": "20",
           "feedback": "On soustrait 60 à 80 pour obtenir l’écart en points."
         }
@@ -13246,7 +13246,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Dans un exemple fictif de 500 emplois, 375 sont tertiaires. La part vaut 375 ÷ 500 × 100, soit 75 %. Ce calcul illustre une méthode, sans fournir une statistique nationale."
+          "text": "Un conducteur de bus fournit un service de transport. Son emploi relève du tertiaire. Dans un exemple fictif de 500 emplois, 375 sont tertiaires. La part vaut 375 ÷ 500 × 100, soit 75 %. Ce calcul illustre une méthode, sans fournir une statistique nationale."
         }
       },
       {
@@ -13306,7 +13306,7 @@
             "Conducteur de bus",
             "Ouvrier de fabrication"
           ],
-          "feedback": "Dans un exemple fictif de 500 emplois, 375 sont tertiaires. La part vaut 375 ÷ 500 × 100, soit 75 %. Ce calcul illustre une méthode, sans fournir une statistique nationale."
+          "feedback": "Un conducteur de bus fournit un service de transport. Son emploi relève du tertiaire. Dans un exemple fictif de 500 emplois, 375 sont tertiaires. La part vaut 375 ÷ 500 × 100, soit 75 %. Ce calcul illustre une méthode, sans fournir une statistique nationale."
         }
       },
       {
@@ -13318,7 +13318,7 @@
           "points": 1
         },
         "data": {
-          "text": "Combien d’emplois ne sont pas tertiaires dans cet exemple ?",
+          "text": "Sur 500 emplois, 375 sont tertiaires. Combien d’emplois ne sont pas tertiaires ?",
           "answer": "125",
           "feedback": "On retranche 375 des 500 emplois fictifs."
         }
@@ -27012,7 +27012,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Lequel de ces points appartient au plan 2x − y + z = 3 ?"
+          "text": "Question de départ • Parmi les points (1, 0, 0), (0, 2, 3) et (2, 2, 1), lequel appartient au plan 2x − y + z = 3 ?"
         }
       },
       {
@@ -27052,8 +27052,8 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Lequel de ces points appartient au plan 2x − y + z = 3 ?",
-          "answer": "(2, 2, 1) — Les trois substitutions donnent respectivement 4 − 2 + 1 = 3, 2 et 1. Seul le premier point vérifie l’équation."
+          "text": "Parmi les points (1, 0, 0), (0, 2, 3) et (2, 2, 1), lequel appartient au plan 2x − y + z = 3 ?",
+          "answer": "(2, 2, 1) — Pour (2, 2, 1), on obtient 2 × 2 − 2 + 1 = 3. Pour (1, 0, 0), on trouve 2 et pour (0, 2, 3), on trouve 1. Seul (2, 2, 1) vérifie donc l’équation."
         }
       },
       {
@@ -27065,14 +27065,14 @@
           "points": 2
         },
         "data": {
-          "text": "Lequel de ces points appartient au plan 2x − y + z = 3 ?",
+          "text": "Parmi les points (1, 0, 0), (0, 2, 3) et (2, 2, 1), lequel appartient au plan 2x − y + z = 3 ?",
           "answer": 2,
           "options": [
             "(1, 0, 0)",
             "(0, 2, 3)",
             "(2, 2, 1)"
           ],
-          "feedback": "Les trois substitutions donnent respectivement 4 − 2 + 1 = 3, 2 et 1. Seul le premier point vérifie l’équation."
+          "feedback": "Pour (2, 2, 1), on obtient 2 × 2 − 2 + 1 = 3. Pour (1, 0, 0), on trouve 2 et pour (0, 2, 3), on trouve 1. Seul (2, 2, 1) vérifie donc l’équation."
         }
       },
       {
@@ -27542,7 +27542,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Avec A(1, 0), B(4, 2), le vecteur AB vaut (3, 2). La translation finale a pour vecteur (6, 4), et le point (2, 1) devient (8, 5)."
+          "text": "Appliquons la symétrie de centre A(1, 0), puis celle de centre B(4, 2). Le vecteur AB vaut (3, 2). La translation a pour vecteur (6, 4) et le point (2, 1) devient (8, 5). Inverser l’ordre des deux symétries inverse le sens de la translation."
         }
       },
       {
@@ -29242,7 +29242,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Une charge de 4 kg monte de 3 m en 6 s, avec g = 10 N/kg. Son poids vaut 40 N. La traction fournit 120 J, soit 20 W en moyenne."
+          "text": "Une charge de 4 kg s’élève de 3 m en 6 s. La montée est verticale, à vitesse constante et sans frottement. On prend g = 10 N/kg. Son poids vaut 40 N. La traction fournit 120 J, soit 20 W en moyenne."
         }
       },
       {
@@ -31112,7 +31112,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quelle affirmation est exacte concernant la prévention et le dépistage du VIH ?"
+          "text": "Question de départ • Que doit-on retenir du rôle de la pilule contraceptive dans la prévention du VIH ?"
         }
       },
       {
@@ -31152,8 +31152,8 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quelle affirmation est exacte concernant la prévention et le dépistage du VIH ?",
-          "answer": "Une pilule contraceptive ne protège pas du VIH. — Une contraception hormonale prévient une grossesse. Le dépistage est nécessaire pour connaître son statut vis-à-vis du VIH."
+          "text": "Que doit-on retenir du rôle de la pilule contraceptive dans la prévention du VIH ?",
+          "answer": "Une pilule contraceptive ne protège pas du VIH. — La pilule réduit le risque de grossesse. Elle ne protège pas contre la transmission du VIH. Le dépistage est nécessaire pour connaître son statut vis-à-vis du VIH."
         }
       },
       {
@@ -31165,14 +31165,14 @@
           "points": 2
         },
         "data": {
-          "text": "Quelle affirmation est exacte concernant la prévention et le dépistage du VIH ?",
+          "text": "Que doit-on retenir du rôle de la pilule contraceptive dans la prévention du VIH ?",
           "answer": 0,
           "options": [
             "Une pilule contraceptive ne protège pas du VIH.",
             "Toute contraception protège du VIH.",
             "L’apparence permet de connaître son statut VIH."
           ],
-          "feedback": "Une contraception hormonale prévient une grossesse. Le dépistage est nécessaire pour connaître son statut vis-à-vis du VIH."
+          "feedback": "La pilule réduit le risque de grossesse. Elle ne protège pas contre la transmission du VIH. Le dépistage est nécessaire pour connaître son statut vis-à-vis du VIH."
         }
       },
       {
@@ -38912,7 +38912,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Dans le calendrier DPFC de 4e et 3e, le football suit la gymnastique du printemps. La préparation générale ouvre l’année. Parmi les choix, quel cycle se place après la vitesse et avant cette reprise de gymnastique ?"
+          "text": "Question de départ • Dans l’exemple de progression DPFC de 4e et 3e pour 2026–2027, quel cycle se déroule du 15 février au 19 mars, entre la course de vitesse et la reprise de la gymnastique au sol ?"
         }
       },
       {
@@ -38952,7 +38952,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Dans le calendrier DPFC de 4e et 3e, le football suit la gymnastique du printemps. La préparation générale ouvre l’année. Parmi les choix, quel cycle se place après la vitesse et avant cette reprise de gymnastique ?",
+          "text": "Dans l’exemple de progression DPFC de 4e et 3e pour 2026–2027, quel cycle se déroule du 15 février au 19 mars, entre la course de vitesse et la reprise de la gymnastique au sol ?",
           "answer": "Le lancer de poids — La vitesse est placée en janvier et début février. Le cycle suivant, à partir de mi-février, concerne le lancer de poids."
         }
       },
@@ -38965,7 +38965,7 @@
           "points": 2
         },
         "data": {
-          "text": "Dans le calendrier DPFC de 4e et 3e, le football suit la gymnastique du printemps. La préparation générale ouvre l’année. Parmi les choix, quel cycle se place après la vitesse et avant cette reprise de gymnastique ?",
+          "text": "Dans l’exemple de progression DPFC de 4e et 3e pour 2026–2027, quel cycle se déroule du 15 février au 19 mars, entre la course de vitesse et la reprise de la gymnastique au sol ?",
           "answer": 1,
           "options": [
             "Le football",

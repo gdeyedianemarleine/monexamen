@@ -5,7 +5,7 @@ from ipaddress import ip_address
 from threading import BoundedSemaphore, Lock
 from accounts import authenticate, AccountError
 import mimetypes
-from urllib.parse import urlsplit, unquote, parse_qsl
+from urllib.parse import urlsplit, unquote
 import hmac
 import json
 import os
@@ -66,19 +66,27 @@ def validate_config():
             raise ValueError("MISSION_LIVE exige le mode controlled.")
         from live_catalog import visas
         visas()
-    if os.getenv("CINETPAY_ENABLED") == "1":
+    reserved = [a, b, admin]
+    for name in ("MISSION_ADMIN", "MISSION_SUPPORT"):
+        key = os.getenv(name)
+        if key:
+            if key in reserved or not re.fullmatch(r"[!-~]{32,128}", key):
+                raise ValueError("Chaque rôle exige une clé forte distincte.")
+            reserved.append(key)
+    if os.getenv("GENIUSPAY_ENABLED") == "1":
         if mode != "controlled" or os.getenv("MISSION_LIVE") != "1":
             raise ValueError("Paiements réservés au service HTTPS actif.")
-        if os.getenv("CINETPAY_NOTIFY_URL") != origin + "/api/billing/notify":
-            raise ValueError("Adresse de notification incorrecte.")
-        if os.getenv("CINETPAY_RETURN_URL") != origin + "/app/":
+        if os.getenv("GENIUSPAY_RETURN_URL") != origin + "/app/":
             raise ValueError("Adresse de retour incorrecte.")
-        if not os.getenv("CINETPAY_APIKEY") or not os.getenv("CINETPAY_SITE_ID"):
+        import billing
+        if not billing.merchant_key().startswith("sk_live_") or not os.getenv(
+            "GENIUSPAY_WEBHOOK_SECRET", "").startswith("whsec_"):
             raise ValueError("Compte marchand incomplet.")
     return port
 
 
 class ThreadingHTTPServer(_HTTPServer):
+    request_queue_size = 32
     """Bound concurrent connections before spawning worker threads."""
 
     def __init__(self, *args, **kwargs):
@@ -377,6 +385,9 @@ class Handler(BaseHTTPRequestHandler):
             "Content-Length",
             "X-Real-IP",
             "X-Forwarded-Proto",
+            "X-GeniusPay-Signature",
+            "X-GeniusPay-Timestamp",
+            "X-GeniusPay-Delivery",
         ):
             check(len(self.headers.get_all(k, [])) <= 1, "En-tête en double.", 400)
         check(
@@ -532,6 +543,17 @@ class Handler(BaseHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(result)
 
+    def restricted_role(self, key):
+        if not self.controlled or os.getenv("MISSION_LIVE") != "1":
+            return self.role()
+        expected = os.getenv("MISSION_" + key)
+        auth = self.headers.get("Authorization", "")
+        if not expected or not hmac.compare_digest(auth.encode(), ("Bearer " + expected).encode()):
+            budget.consume(self.client_ip(), "invalid_role", 12)
+            raise Problem(401, "Clé de service requise.")
+        # Dedicated service key, mapped to the handler's internal reviewer permission.
+        return "reviewer"
+
     def role(self):
         auth = self.headers.get("Authorization", "")
         if auth:
@@ -638,10 +660,19 @@ class Handler(BaseHTTPRequestHandler):
 
     def write(self):
         auth = self.headers.get("Authorization", "")
+        if self.path == "/api/community":
+            import community_api
+            body = self.body(8192)
+            role = self.restricted_role("ADMIN") if body.get("action") in (
+                "admin", "adminDelete", "adminRevoke"
+            ) else None
+            with closing(connect()) as db, db:
+                result = community_api.handle(db, auth, body, role)
+            return self.respond(result)
         if self.path == "/api/support":
             import support_api
             body = self.body(32768)
-            role = self.role() if body.get("action") in ("queue", "reply") else None
+            role = self.restricted_role("SUPPORT") if body.get("action") in ("queue", "reply") else None
             with closing(connect()) as db, db:
                 result = support_api.handle(db, auth, body, role)
             return self.respond(result)
@@ -663,12 +694,9 @@ class Handler(BaseHTTPRequestHandler):
             return self.respond(result)
         if self.path == "/api/billing/notify":
             import billing
-            raw = self.payload(16384, "application/x-www-form-urlencoded")
-            fields = parse_qsl(raw, keep_blank_values=True, strict_parsing=True,
-                               errors="strict", max_num_fields=80)
-            check(fields and len(fields) == len(dict(fields)), "Formulaire invalide.", 400)
+            raw = self.payload(65536, "application/json")
             with closing(connect()) as db, db:
-                result = billing.notify(db, dict(fields))
+                result = billing.notify(db, raw, self.headers)
             return self.respond(result)
         if self.path == "/api/sources":
             check(not self.controlled, "Introuvable", 404)
@@ -688,6 +716,12 @@ class Handler(BaseHTTPRequestHandler):
             return self.respond(result)
         if self.path == "/api/accounts":
             body = self.body(4096)
+            if body.get("action") == "erase":
+                from privacy import erase
+                budget.consume(self.client_ip(), "erase", 5)
+                with closing(connect()) as db, db:
+                    result = erase(db, auth, body)
+                return self.respond(result)
             if body.get("action") in (
                 "register",
                 "login",

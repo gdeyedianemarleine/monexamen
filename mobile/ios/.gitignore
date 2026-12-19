@@ -32,3 +32,12 @@ Runner/GeneratedPluginRegistrant.*
 !default.mode2v3
 !default.pbxuser
 !default.perspectivev3
+
+# Profils, clés et archives de distribution hors sources.
+*.mobileprovision
+*.p12
+*.pfx
+*.pem
+*.key
+*.ipa
+*.xcarchive/

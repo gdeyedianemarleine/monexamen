@@ -141,6 +141,10 @@ _Session _createSession() {
 }
 
 _Session _session = _createSession();
+void clearWorkspace(String? owner) {
+  if (_session.owner == owner) _session = _Session(owner);
+}
+
 String _date(DateTime d) =>
     '${d.day.toString().padLeft(2, "0")}/${d.month.toString().padLeft(2, "0")}/${d.year}';
 String _format(num n) => n

@@ -13,7 +13,10 @@ void main() {
     final rows = decodeLibrary(jsonEncode({
       'lessons': [row]
     }));
-    SharedPreferences.setMockInitialValues({'$endpoint/demo/1': 'choice'});
+    SharedPreferences.setMockInitialValues({
+      'student.v2.guest': '{"flags":["rememberGuest"]}',
+      '$endpoint/demo/1': 'choice',
+    });
     final prefs = await SharedPreferences.getInstance();
     await tester
         .pumpWidget(MaterialApp(home: Lesson(row: rows.single, store: prefs)));

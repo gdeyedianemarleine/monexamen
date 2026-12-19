@@ -7,8 +7,11 @@ import 'lab.dart';
 import 'student.dart';
 import 'tools.dart';
 import 'community.dart';
+import 'community_live.dart';
 
-bool liveRoute(int id) => const {
+bool liveRoute(int id) =>
+    liveCommunityRoutes.contains(id) ||
+    const {
       3,
       4,
       5,
@@ -19,6 +22,7 @@ bool liveRoute(int id) => const {
       12,
       13,
       15,
+      16,
       17,
       41,
       45,
@@ -47,6 +51,7 @@ Widget screenFor(int id, void Function(int) go) {
   RangeError.checkValueInInterval(id, 1, 150);
   if (id <= 50) return studentScreen(id, go);
   if (id <= 100) return toolsScreen(id, go);
+  if (live && liveCommunityRoutes.contains(id)) return communityLive(id, go);
   return communityScreen(id, go);
 }
 
@@ -411,12 +416,14 @@ class _DirectoryState extends State<Directory> {
                                       trailing: const Icon(Icons.chevron_right),
                                       onTap: () =>
                                           go(account.id == null ? 3 : 12)))),
+                          CommunityShortcuts(go: go),
                           for (final option in const [
                             (
                               13,
                               'Préférences et sauvegarde',
                               Icons.cloud_sync_outlined
                             ),
+                            (16, 'Mes résultats', Icons.insights_rounded),
                             (17, 'Mes objectifs', Icons.flag_outlined),
                             (88, 'Mon cahier', Icons.edit_note_outlined)
                           ])

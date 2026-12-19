@@ -33,8 +33,9 @@
       <section id="signin">
         <p class="eyebrow">CONSOLE PÉDAGOGIQUE</p>
         <h1>Connexion</h1>
-        <p>Utilisez votre clé d’auteur ou de relecteur. Elle reste en mémoire jusqu’à la déconnexion ou au rechargement de la page.</p>
+        <p>Utilisez votre clé d’auteur, de relecteur ou d’assistance. Elle reste en mémoire jusqu’à la déconnexion ou au rechargement de la page.</p>
         <form id="login" autocomplete="off">
+          <label>Espace<select id="space"><option value="content">Équipe pédagogique</option><option value="support">Assistance aux élèves</option></select></label>
           <label>Clé privée<input type="password" id="key" required autocomplete="off" spellcheck="false" autocapitalize="none"></label>
           <button class="primary" type="submit">Se connecter</button>
         </form>

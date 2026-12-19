@@ -1,0 +1,182 @@
+{
+  "Réseaux alimentaires": {
+    "title": "Sol et croissance des plantes",
+    "skill": "Relier la croissance des plantes aux propriétés du sol.",
+    "situation": "Dans un jardin scolaire, deux groupes de plants de même variété reçoivent la même lumière et le même arrosage. Les plants du sol A poussent davantage. Ce sol conserve plus d’eau disponible pour les racines.",
+    "question": "Quelle hypothèse sur les relations entre sol et plante est compatible avec les observations ?",
+    "options": [
+      "La lumière est plus forte dans le groupe A.",
+      "La disponibilité en eau du sol A peut favoriser la croissance.",
+      "La variété explique à elle seule la différence."
+    ],
+    "answer": 1,
+    "feedback": "L’eau accessible aux racines peut limiter la croissance. La variété et la lumière sont identiques. Il faudrait contrôler aussi les autres propriétés des sols pour isoler la cause.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5",
+    "reason": "D19 p. 5, troisième, relations sols-plantes, semaine 24. La circulation entre espèces relève du prolongement."
+  },
+  "Lire une courbe de photosynthèse": {
+    "title": "Respiration cellulaire et consommation de dioxygène",
+    "skill": "Interpréter un graphique de consommation de dioxygène en lien avec la production d’énergie.",
+    "situation": "Un graphique fictif indique que, dans une enceinte fermée contenant des cellules en respiration aérobie, la quantité de dioxygène passe de 18 à 12 unités en trois minutes. Le témoin sans cellules reste à 18.",
+    "question": "Quelle consommation moyenne de dioxygène par minute est associée à la respiration de ces cellules ?",
+    "options": [
+      "2 unités",
+      "6 unités",
+      "10 unités"
+    ],
+    "answer": 0,
+    "feedback": "La diminution est de 18 − 12 = 6 unités en trois minutes, donc 6 ÷ 3 = 2 par minute. La respiration aérobie utilise du dioxygène et permet la production d’ATP. Le témoin est stable.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13",
+    "reason": "D19 p. 13, terminale C, production d’énergie par la cellule. La photosynthèse relève d’un rappel de première C, D19 p. 10."
+  },
+  "Imagining another past": {
+    "title": "What the future holds • présenter une prévision",
+    "skill": "Distinguer en anglais une prévision d’un constat passé.",
+    "situation": "Le club de langues prépare une émission sur les transports de demain. Une enquête annonce deux nouvelles lignes de bus pour l’an prochain.",
+    "question": "Which sentence expresses a prediction about next year?",
+    "options": [
+      "We opened two bus routes last year.",
+      "We have just opened two bus routes.",
+      "We will probably open two bus routes next year."
+    ],
+    "answer": 2,
+    "feedback": "Will probably annonce un avenir jugé probable. Last year situe un fait passé et have just opened une ouverture récente.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=7",
+    "reason": "D03 p. 7, terminale A, unité 4 sur les perspectives d’avenir. Le passé hypothétique reste complémentaire."
+  },
+  "Reporting an interview": {
+    "title": "Contemporary Africa • comprendre une interview",
+    "skill": "Restituer en anglais une information précise sur une initiative africaine contemporaine.",
+    "situation": "In an interview, a designer in Bouaké says, “Our team designed a solar lamp this year. We want to test it in schools next year.”",
+    "question": "Which statement accurately reports what the team has already done?",
+    "options": [
+      "It has tested the lamp in every school.",
+      "It has designed a solar lamp.",
+      "It has sold lamps to all students."
+    ],
+    "answer": 1,
+    "feedback": "La conception de la lampe est achevée. Les essais sont envisagés pour l’année suivante et aucune vente n’est annoncée.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=7",
+    "reason": "D03 p. 7, terminale A, unité 6 Contemporary Africa. La restitution porte sur le sens de l’entretien."
+  },
+  "Justifier avec weil": {
+    "title": "Konflikte in der Schule • proposer une médiation",
+    "skill": "Reconnaître en allemand une proposition de médiation lors d’un conflit scolaire.",
+    "situation": "Zwei Schüler streiten über die Aufgaben in einer Gruppe. Eine Mitschülerin möchte beide Seiten hören.",
+    "question": "Welche Aussage hilft bei der Streitschlichtung?",
+    "options": [
+      "Erzählt bitte nacheinander, was passiert ist.",
+      "Nur einer von euch darf sprechen.",
+      "Ich will eure Meinung nicht hören."
+    ],
+    "answer": 0,
+    "feedback": "Nacheinander signifie « à tour de rôle ». Cette formulation permet aux deux élèves de parler. Les autres écartent une voix ou refusent toute écoute.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=16",
+    "reason": "D01 p. 16, terminale, médiation et conflits scolaires. La subordination causale constitue un prolongement."
+  },
+  "Raconter au Perfekt": {
+    "title": "Vor dem Gespräch • ordonner deux faits passés",
+    "skill": "Employer le plus-que-parfait allemand pour situer un fait avant un autre événement passé.",
+    "situation": "Avant de rencontrer le médiateur, Jana avait déjà parlé à son professeur. Les deux événements sont révolus.",
+    "question": "Welches Hilfsverb ergänzt den Satz im Plusquamperfekt? Als Jana zum Gespräch kam, … sie schon mit ihrem Lehrer gesprochen.",
+    "options": [
+      "hat",
+      "wird",
+      "hatte"
+    ],
+    "answer": 2,
+    "feedback": "Hatte gesprochen associe le prétérit de haben au participe passé. Le dialogue avec le professeur précède l’arrivée de Jana. Hat gesprochen serait au Perfekt.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=16",
+    "reason": "D01 p. 16, terminale, antériorité et médiation. Le Perfekt révisé en troisième prépare cette construction."
+  },
+  "Lire une échelle cartographique": {
+    "title": "Du verger au port • les atouts du territoire ivoirien",
+    "skill": "Identifier comment un aménagement favorise les échanges en Côte d’Ivoire.",
+    "situation": "Une carte indique un verger et deux itinéraires vers le port d’Abidjan. Une nouvelle route praticable en toute saison réduit les interruptions de transport pendant les pluies.",
+    "question": "Quel atout humain explique directement cette amélioration ?",
+    "options": [
+      "La pluviométrie",
+      "Le réseau routier aménagé",
+      "La fertilité naturelle du sol"
+    ],
+    "answer": 1,
+    "feedback": "La route est une infrastructure construite qui facilite la régularité des livraisons. La pluie et le sol sont des facteurs naturels.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=9",
+    "reason": "D15 p. 9, troisième, atouts du développement économique ivoirien. Le calcul à l’échelle complète la lecture de carte."
+  },
+  "Densité et contrastes territoriaux": {
+    "title": "Services et emploi dans l’économie française",
+    "skill": "Évaluer la place du secteur tertiaire à partir d’un effectif et d’un total.",
+    "situation": "Dans un bassin d’emploi fictif en France, 300 personnes travaillent dans les services, 150 dans l’industrie et 50 dans l’agriculture. Ces chiffres servent uniquement à illustrer le calcul.",
+    "question": "Quelle part des emplois de ce bassin relève du tertiaire ?",
+    "options": [
+      "30 %",
+      "50 %",
+      "60 %"
+    ],
+    "answer": 2,
+    "feedback": "Le total atteint 500 emplois. Les services occupent 300 ÷ 500 × 100 = 60 % du total local. Cet exemple ne fournit aucune statistique nationale.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=15",
+    "reason": "D15 p. 15, terminale, prédominance du tertiaire en France. La comparaison de densités reste une extension de méthode."
+  },
+  "Prévenir l’escalade d’un conflit": {
+    "title": "Alliances entre Mandé et Gour et cohésion sociale",
+    "skill": "Expliquer comment une alliance interethnique peut faciliter une médiation.",
+    "situation": "Dans un récit de classe, deux groupes souhaitent résoudre un désaccord sans violence. Des personnes reconnues des deux côtés rappellent des liens de solidarité entre Mandé et Gour et proposent une rencontre volontaire.",
+    "question": "Quel rôle joue ici le rappel de l’alliance ?",
+    "options": [
+      "Il oblige un groupe à céder tous ses droits.",
+      "Il crée un terrain de confiance pour le dialogue.",
+      "Il interdit tout recours aux institutions."
+    ],
+    "answer": 1,
+    "feedback": "Les liens rappelés rendent possible une écoute réciproque. Ils ne suppriment aucun droit et ne dispensent pas des moyens de protection nécessaires en cas de danger.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=9",
+    "reason": "D05 p. 9, troisième, leçon 10 sur les alliances entre Mandé et Gour. Le récit illustre un rôle possible sans généraliser les pratiques."
+  },
+  "Vie privée et information": {
+    "title": "Dépistage du VIH et confidentialité",
+    "skill": "Identifier où demander des renseignements fiables sur le dépistage en protégeant la vie privée.",
+    "situation": "Un élève souhaite comprendre le dépistage du VIH. Il ne veut pas exposer sa situation dans les échanges publics de la classe.",
+    "question": "Quel conseil respecte son besoin d’information et de confidentialité ?",
+    "options": [
+      "Demander un entretien privé avec un professionnel de santé qualifié.",
+      "Interroger toute la classe sur ses résultats personnels.",
+      "Déduire son statut à partir d’une photographie."
+    ],
+    "answer": 0,
+    "feedback": "Un professionnel peut expliquer le test, ses délais et les conditions de confidentialité. L’apparence ne permet pas de connaître le statut sérologique. Aucun résultat personnel n’a à être partagé avec la classe.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=9",
+    "reason": "D05 p. 9, troisième, leçon 12 sur le test de dépistage du VIH. Le traitement des données en ligne reste un complément."
+  },
+  "Tempo et durée d’une phrase": {
+    "title": "Du tempo à la mesure composée",
+    "skill": "Regrouper des croches en deux pulsations dans une mesure à 6/8.",
+    "situation": "Une phrase comporte quatre mesures complètes à 6/8. Toutes les croches sont régulières. On retient une pulsation par groupe de trois croches.",
+    "question": "Combien de pulsations de noire pointée contient cette phrase ?",
+    "options": [
+      "4",
+      "24",
+      "8"
+    ],
+    "answer": 2,
+    "feedback": "Chaque mesure contient deux groupes de trois croches, soit deux noires pointées. Quatre mesures donnent huit pulsations. Le tempo modifierait la durée en secondes, sans changer ce nombre.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=9",
+    "reason": "D06 p. 9, terminale, leçon 9 sur la mesure à 6/8. La conversion en secondes prolonge le comptage."
+  },
+  "Observer un relais": {
+    "title": "Observer la fin d’un 60 mètres",
+    "skill": "Repérer sur une séquence filmée l’attitude attendue à l’arrivée d’une course de vitesse.",
+    "situation": "Sur une séquence filmée de 60 mètres, A ralentit avant la ligne, B garde son allure dans son axe jusqu’au franchissement et C s’écarte de son couloir.",
+    "question": "Quel coureur maintient son allure et son axe jusqu’à la ligne ?",
+    "options": [
+      "A",
+      "B",
+      "C"
+    ],
+    "answer": 1,
+    "feedback": "B conserve l’axe de course et son allure au franchissement. A ralentit trop tôt et C dévie. Cet exercice d’observation ne remplace pas la pratique encadrée.",
+    "source": "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=8",
+    "reason": "D08 p. 8, quatrième et troisième, séances 3 et 4 de vitesse. Le passage de témoin est un prolongement distinct."
+  }
+}

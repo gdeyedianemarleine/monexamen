@@ -160,11 +160,23 @@ class _Ink extends CustomPainter {
 
 extension _WorkshopPages on _Panel {
   _Desk get desk => s.desk;
+  bool _rememberDesk(SharedPreferences prefs) {
+    if (!identical(s, _session) || s.owner != account.id) return false;
+    if (s.owner != null) return true;
+    try {
+      final raw = prefs.getString('student.v2.guest');
+      return raw != null &&
+          (jsonDecode(raw)['flags'] as List).contains('rememberGuest');
+    } catch (_) {
+      return false;
+    }
+  }
+
   Future<void> restoreDesk() async {
     if (desk.restored) return;
     try {
-      final raw =
-          (await SharedPreferences.getInstance()).getString(s.key('note'));
+      final prefs = await SharedPreferences.getInstance();
+      final raw = _rememberDesk(prefs) ? prefs.getString(s.key('note')) : null;
       if (raw != null) {
         final data = jsonDecode(raw);
         s.values['note'] = data['text'];
@@ -193,8 +205,15 @@ extension _WorkshopPages on _Panel {
             ]
         ]
       });
-      final ok = await (await SharedPreferences.getInstance())
-          .setString(s.key('note'), raw);
+      final prefs = await SharedPreferences.getInstance();
+      if (!_rememberDesk(prefs)) {
+        if (mounted && announce) {
+          report(
+              'Note en mémoire uniquement. Active la mémorisation du mode invité dans ton profil pour la conserver.');
+        }
+        return;
+      }
+      final ok = await prefs.setString(s.key('note'), raw);
       if (!ok) throw Exception();
       if (announce) report('Texte et dessin enregistrés localement.');
     } catch (_) {

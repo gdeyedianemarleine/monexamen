@@ -1,5 +1,9 @@
 # MISSION BEPC & BAC — prototype Flutter, studio et serveur
 
+## Version 0.7.0 · Révisions et espaces partagés
+
+Le [registre pédagogique](docs/validation.md) distingue 264 correspondances directes et 39 activités d’appui dans 13 disciplines. Les 303 révisions originales incluent 12 remplacements. Aucun visa institutionnel n’est revendiqué. Les [espaces partagés](docs/community-live.md) fonctionnent sur invitation. Consulter les [contrôles techniques](docs/audit.md) et la [recette sur appareils](docs/appareils.md) avant tout élargissement du pilote.
+
 ## Version 0.6.0 · Services connectés
 
 [Application Web](https://monexamen.vercel.app/app/) · [Console pédagogique](https://monexamen.vercel.app/console.html) · [Déploiement et limites](docs/vercel.md) · [Assistance](docs/support.md) · [Paiement](docs/billing.md)

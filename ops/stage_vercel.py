@@ -8,10 +8,10 @@ base = Path(__file__).resolve().parents[1]
 dest = Path(sys.argv[1]).resolve()
 dest.mkdir(mode=0o700)
 for name in [
-    "content/dpfc/propositions.json",
+    "content/dpfc/propositions.json", "content/release.json",
     ".python-version", "requirements.txt", "api/mission.py", "web/catalog.json",
     "accounts.py", "approvals.py", "server.py", "support_api.py", "billing.py",
-    "progress.py", "pg_store.py", "live_catalog.py",
+    "community_api.py", "privacy.py", "progress.py", "pg_store.py", "live_catalog.py",
 ]:
     (dest / name).parent.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(base / name, dest / name)

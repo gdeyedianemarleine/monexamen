@@ -24,7 +24,7 @@ class VercelTests(unittest.TestCase):
         for key, value in [("DATABASE_URL", ""), ("DATABASE_URL", "postgresql://db.test/app"),
                            ("MISSION_ORIGIN", "http://school.test"), ("MISSION_MODE", "local"),
                            ("MISSION_LIVE", "0"), ("MISSION_VISAS", '{"invalid": 1}'),
-                           ("CINETPAY_ENABLED", "1"), ("MISSION_AUTHOR", "")]:
+                           ("GENIUSPAY_ENABLED", "1"), ("MISSION_AUTHOR", "")]:
             with self.subTest(key=key), patch.dict(os.environ, {key: value}):
                 self.assertFalse(configured())
 

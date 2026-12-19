@@ -1,4 +1,4 @@
-# Site connecté 0.6
+# Site connecté 0.7
 
 Le projet Vercel monexamen sert [l’espace élève](https://monexamen.vercel.app/app/) et [la console](https://monexamen.vercel.app/console.html). La base dédiée monexamen-db est une instance Neon PostgreSQL en région Francfort. Le premier déploiement utilise la CLI depuis une archive filtrée distincte des sources GitHub. Un push GitHub exécute les tests et les compilations, sans déployer automatiquement sur ce projet.
 
@@ -12,10 +12,16 @@ Dans Vercel, ouvrir le projet puis Settings → Environment Variables → Produc
 | MISSION_ORIGIN | https://monexamen.vercel.app sans barre finale |
 | DATABASE_URL | URL PostgreSQL avec TLS fournie par Neon |
 | MISSION_AUTHOR, MISSION_REVIEWER | Deux clés distinctes et aléatoires de 64 caractères hexadécimaux |
+| MISSION_ADMIN, MISSION_SUPPORT | Clés indépendantes pour l’administration et le traitement des tickets |
+| MISSION_REVIEW_SHA256 | Empreinte de content/release.json pour les révisions gratuites |
 | MISSION_VISAS | Objet JSON vide au départ |
-| CINETPAY_ENABLED | 0 jusqu’à validation commerciale, hébergement compatible et qualification du compte marchand |
+| GENIUSPAY_ENABLED | 0 jusqu’à validation commerciale, hébergement compatible et qualification du compte marchand |
 
 L’API refuse de fonctionner si la configuration de stockage Vercel manque. Elle ne crée aucune base SQLite éphémère. Les données locales des anciennes versions ne sont pas transférées. Le schéma est créé sur la base dédiée au premier accès. Le compte PostgreSQL doit disposer des droits correspondants. Pour une exploitation durable, séparer le rôle de migration du rôle applicatif, tester sauvegarde et restauration, surveiller les erreurs et mettre en place des limites distribuées en amont. Les quotas en mémoire ne s’appliquent qu’à une instance.
+
+## Révisions gratuites
+
+Exécuter `python release_lessons.py` puis vérifier le manifeste et les [références](validation.md). Le catalogue de révisions utilise les empreintes exactes des cours publiés et la valeur de `sha256sum content/release.json` configurée dans Vercel. Pour désactiver ce canal, retirer MISSION_REVIEW_SHA256 puis redéployer. L’accès par visa reste indépendant.
 
 ## Parcours éditorial
 
@@ -25,7 +31,7 @@ L’API refuse de fonctionner si la configuration de stockage Vercel manque. Ell
 4. Après validation documentée par la personne compétente, ajouter dans MISSION_VISAS une entrée par empreinte. Chaque valeur contient les champs `visa` (référence de la décision), `date` (AAAA-MM-JJ) et `access` (free ou pass). Redéployer. Une nouvelle version nécessite une nouvelle décision. Retirer une entrée puis redéployer coupe les nouvelles lectures.
 5. Contrôler le catalogue public et le catalogue réservé. Les cartes du studio local et les corrections en attente restent exclues. Les références bibliographiques renvoient aux sites des éditeurs.
 
-L’autorisation de lecture des cours réservés est contrôlée par le serveur. La [procédure CinetPay](billing.md) détaille les conditions de vente. L’offre gratuite Hobby est destinée aux usages non commerciaux. Aucun encaissement ne doit être activé dans cette configuration. Les [tickets](support.md) sont traités dans la console relecteur. Utiliser uniquement des pseudonymes et ne transmettre aucune donnée personnelle dans les tickets de recette.
+L’autorisation de lecture des cours réservés est contrôlée par le serveur. La [procédure Genius Pay](billing.md) détaille les conditions de vente. L’offre gratuite Hobby est destinée aux usages non commerciaux. Aucun encaissement ne doit être activé dans cette configuration. Les [tickets](support.md) sont traités dans la console avec la clé d’assistance. Utiliser uniquement des pseudonymes et ne transmettre aucune donnée personnelle dans les tickets de recette.
 
 ## Déployer une mise à jour
 

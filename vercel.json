@@ -6,7 +6,7 @@
   "functions": {
     "api/mission.py": {
       "maxDuration": 30,
-      "includeFiles": "{web/catalog.json,content/dpfc/propositions.json,mobile/assets/figures/*.png}",
+      "includeFiles": "{web/catalog.json,content/dpfc/propositions.json,content/release.json,mobile/assets/figures/*.png}",
       "excludeFiles": "{mobile/build/**,mobile/.dart_tool/**,mobile/android/**,mobile/ios/**,docs/**,public/**,test_*.py}"
     }
   },
@@ -57,6 +57,10 @@
     {
       "source": "/api/corrections",
       "destination": "/api/mission?endpoint=corrections"
+    },
+    {
+      "source": "/api/community",
+      "destination": "/api/mission?endpoint=community"
     }
   ],
   "headers": [

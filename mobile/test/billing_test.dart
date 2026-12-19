@@ -30,7 +30,7 @@ void main() {
   test('Le lien doit correspondre au guichet sécurisé et à la commande', () {
     final data = response()
       ..addAll({
-        'paymentUrl': 'https://checkout.cinetpay.com/path?token=abc',
+        'paymentUrl': 'https://pay.geniuspay.ci/path?token=abc',
         'ref': 'TX-314'
       });
     final pass = PassSnapshot.fromJson(data, createdPlan: '7 jours');
@@ -43,9 +43,9 @@ void main() {
             createdPlan: '7 jours'),
         throwsFormatException);
     for (final invalid in [
-      'https://checkout.cinetpay.com.other/path',
-      'http://checkout.cinetpay.com/pay',
-      'https://checkout.cinetpay.com@other/pay',
+      'https://pay.geniuspay.ci.other/path',
+      'http://pay.geniuspay.ci/pay',
+      'https://pay.geniuspay.ci@other/pay',
       'https://other.com/pay',
       'javascript:alert(1)'
     ]) {
@@ -154,7 +154,7 @@ void main() {
         creates++;
         data.addAll({
           'ref': 'TX-314',
-          'paymentUrl': 'https://checkout.cinetpay.com/payment/test'
+          'paymentUrl': 'https://pay.geniuspay.ci/payment/test'
         });
       } else {
         expect(payload, {'action': 'status'});
@@ -180,7 +180,7 @@ void main() {
       await t.pumpAndSettle();
       expect(route, 94);
       expect(creates, 1);
-      expect(find.text('Payer sur CinetPay · 500 FCFA'), findsOneWidget);
+      expect(find.text('Payer sur GeniusPay · 500 FCFA'), findsOneWidget);
       expect(find.text('Pass actif'), findsNothing);
     } finally {
       await t.pumpWidget(const SizedBox.shrink());

@@ -411,7 +411,7 @@ extension _PassPages on _Panel {
             title('Pass $plan'),
             big('${passRates[plan]} FCFA'),
             text(
-                'Accès aux cours réservés publiés dans la bibliothèque pour $plan, sans reconduction automatique. Règlement sur CinetPay. Aucun numéro ni code secret à saisir dans MISSION. Le pass dépend de la confirmation du serveur.'),
+                'Accès aux cours réservés publiés dans la bibliothèque pour $plan, sans reconduction automatique. Règlement sur GeniusPay. Aucun numéro ni code secret à saisir dans MISSION. Le pass dépend de la confirmation du serveur.'),
             if (pending != null) ...[
               text(
                   'Une demande existe pour cette offre. Si vous avez déjà payé, vérifiez son statut avant de continuer pour éviter un double paiement.'),
@@ -433,7 +433,7 @@ extension _PassPages on _Panel {
               text(
                   'Un retour de paiement ne confirme pas la transaction. Actualisez son statut après le règlement.'),
               if (canBuy && p.checkout?.checkoutRef == order!.ref)
-                button('Payer sur CinetPay · ${order.amount} FCFA', () {
+                button('Payer sur GeniusPay · ${order.amount} FCFA', () {
                   try {
                     p.checkout!.openCheckout();
                   } catch (_) {
