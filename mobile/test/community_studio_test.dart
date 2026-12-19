@@ -16,6 +16,7 @@ void main() {
     addTearDown(tester.view.reset);
     await tester.pumpWidget(MaterialApp(home: communityScreen(113, (_) {})));
     await tester.pumpAndSettle();
+    final auth = <bool>[];
     final writes = <Map<String, dynamic>>[];
     final secret = 'mock-key-${DateTime.now().microsecondsSinceEpoch}';
     await tester.enterText(find.byKey(const ValueKey('community-key')), secret);
@@ -28,20 +29,23 @@ void main() {
       http.runWithClient(
           () => button.onPressed!(),
           () => MockClient((request) async {
-                expect(request.headers['authorization'], 'Bearer $secret');
+                auth.add(request.headers.entries.any((e) =>
+                    e.key.toLowerCase() == 'authorization' &&
+                    e.value == 'Bearer $secret'));
                 if (request.method == 'GET')
                   return http.Response(
                       jsonEncode({'role': 'author', 'lessons': []}), 200);
-                final Map<String, dynamic> data = jsonDecode(request.body);
+                final Map<String, dynamic> data =
+                    jsonDecode(utf8.decode(request.bodyBytes));
                 writes.add(data);
-                return http.Response(
-                    jsonEncode({
+                return http.Response.bytes(
+                    utf8.encode(jsonEncode({
                       'id': 'x',
                       'revision': writes.length,
                       'state': writes.length == 1 ? 'draft' : 'pending',
                       'content': data['content'],
                       'version': 1
-                    }),
+                    })),
                     200);
               }));
       await tester.pumpAndSettle();
@@ -50,6 +54,7 @@ void main() {
     await press('Se connecter');
     await press('Enregistrer sur le serveur');
     await press('Soumettre pour relecture');
+    expect(auth, [true, true, true]);
     expect(writes.length, 2);
     expect(writes.last['revision'], 1);
     expect(writes.last['id'], 'x');
