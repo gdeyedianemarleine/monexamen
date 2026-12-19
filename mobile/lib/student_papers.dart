@@ -191,9 +191,11 @@ int _skippedPapers = 0;
 Future<void> preloadStudentPapers({AssetBundle? bundle}) async {
   if (_papers != null && bundle == null) return;
   try {
-    final rows = jsonDecode(
-            await (bundle ?? rootBundle).loadString('assets/epreuves.json'))
-        as List;
+    final rows = live
+        ? await loadPaperFeed()
+        : jsonDecode(
+                await (bundle ?? rootBundle).loadString('assets/epreuves.json'))
+            as List;
     final valid = <_Paper>[];
     _skippedCorrections = 0;
     for (final row in rows) {
@@ -390,8 +392,11 @@ extension _PaperBrowser on _StudentState {
     final v = examsView;
     if (all == null)
       return [
-        panel('Index indisponible',
-            'Les références n’ont pas pu être chargées. Les exercices locaux restent accessibles.'),
+        panel(
+            'Index indisponible',
+            live
+                ? 'Vérifie ta connexion et réessaie.'
+                : 'Les références n’ont pas pu être chargées. Les exercices locaux restent accessibles.'),
         action('Actualiser les références', busy ? null : updatePaperFeed),
         action('Réessayer', () async {
           await preloadStudentPapers();

@@ -1,0 +1,43 @@
+# Site connecté 0.6
+
+Le projet Vercel monexamen sert [l’espace élève](https://monexamen.vercel.app/app/) et [la console](https://monexamen.vercel.app/console.html). La base dédiée monexamen-db est une instance Neon PostgreSQL en région Francfort. Le premier déploiement utilise la CLI depuis une archive filtrée distincte des sources GitHub. Un push GitHub exécute les tests et les compilations, sans déployer automatiquement sur ce projet.
+
+## Configuration
+
+Dans Vercel, ouvrir le projet puis Settings → Environment Variables → Production. Les variables ne doivent jamais être exposées à Flutter ni enregistrées dans Git. Les comptes autorisés du projet peuvent consulter les clés de rôle dans les paramètres. Limiter cet accès et renouveler chaque clé après changement de personnel. Une modification des variables nécessite un nouveau déploiement.
+
+| Variable | Usage |
+| --- | --- |
+| MISSION_MODE, MISSION_LIVE | controlled et 1 |
+| MISSION_ORIGIN | https://monexamen.vercel.app sans barre finale |
+| DATABASE_URL | URL PostgreSQL avec TLS fournie par Neon |
+| MISSION_AUTHOR, MISSION_REVIEWER | Deux clés distinctes et aléatoires de 64 caractères hexadécimaux |
+| MISSION_VISAS | Objet JSON vide au départ |
+| CINETPAY_ENABLED | 0 jusqu’à validation commerciale, hébergement compatible et qualification du compte marchand |
+
+L’API refuse de fonctionner si la configuration de stockage Vercel manque. Elle ne crée aucune base SQLite éphémère. Les données locales des anciennes versions ne sont pas transférées. Le schéma est créé sur la base dédiée au premier accès. Le compte PostgreSQL doit disposer des droits correspondants. Pour une exploitation durable, séparer le rôle de migration du rôle applicatif, tester sauvegarde et restauration, surveiller les erreurs et mettre en place des limites distribuées en amont. Les quotas en mémoire ne s’appliquent qu’à une instance.
+
+## Parcours éditorial
+
+1. Lancer le studio local avec `python3 studio.py` et préparer le document dans la banque pédagogique. Vérifier les droits de diffusion et le contenu, puis exporter le cours JSON.
+2. Dans la console en ligne, saisir la clé auteur. Importer le JSON et soumettre la leçon.
+3. Le relecteur se connecte séparément, corrige par renvoi ou publie. Copier l’empreinte SHA-256 de chaque version publiée.
+4. Après validation documentée par la personne compétente, ajouter dans MISSION_VISAS une entrée par empreinte. Chaque valeur contient les champs `visa` (référence de la décision), `date` (AAAA-MM-JJ) et `access` (free ou pass). Redéployer. Une nouvelle version nécessite une nouvelle décision. Retirer une entrée puis redéployer coupe les nouvelles lectures.
+5. Contrôler le catalogue public et le catalogue réservé. Les cartes du studio local et les corrections en attente restent exclues. Les références bibliographiques renvoient aux sites des éditeurs.
+
+L’autorisation de lecture des cours réservés est contrôlée par le serveur. La [procédure CinetPay](billing.md) détaille les conditions de vente. L’offre gratuite Hobby est destinée aux usages non commerciaux. Aucun encaissement ne doit être activé dans cette configuration. Les [tickets](support.md) sont traités dans la console relecteur. Utiliser uniquement des pseudonymes et ne transmettre aucune donnée personnelle dans les tickets de recette.
+
+## Déployer une mise à jour
+
+Avec Flutter 3.38.9, Python 3.12 et la CLI Vercel connectée à l’équipe propriétaire, lancer à la racine du dépôt les commandes suivantes. Choisir un dossier de sortie inexistant.
+
+```sh
+bash ops/vercel-build.sh
+python3 ops/stage_vercel.py ../mission-release
+cd ../mission-release
+vercel link --project monexamen --yes
+vercel deploy --prod --yes
+curl --fail https://monexamen.vercel.app/api/healthz
+```
+
+Vérifier aussi /api/lessons, /references.json, /app/ et /console.html. La fonction /api/healthz exécute une requête PostgreSQL. La console est publique à l’ouverture, toutes les opérations privées vérifient la clé côté serveur. Avant un déploiement national, prévoir une identité nominative, une authentification multifacteur, des règles de conservation et suppression des données des mineurs, la revue des transferts internationaux et des essais de charge. Le mode connecté limite la navigation aux parcours intégrés. Les scénarios parents, écoles, administration avancée et examens nationaux restent dans la version de démonstration.

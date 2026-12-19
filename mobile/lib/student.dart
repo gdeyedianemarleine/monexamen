@@ -1,3 +1,4 @@
+import 'api_config.dart' show live;
 import 'design.dart';
 import 'dart:async';
 import 'dart:convert';
@@ -433,7 +434,7 @@ class _StudentState extends State<_Student> with WidgetsBindingObserver {
                 child: Scaffold(
                   appBar: AppBar(
                       leading: IconButton(
-                          tooltip: 'Toutes les interfaces',
+                          tooltip: live ? 'Accueil' : 'Toutes les interfaces',
                           icon: const Icon(Icons.grid_view_rounded),
                           onPressed: () => go(0)),
                       title: Text(_titles[id],
@@ -531,7 +532,7 @@ class _StudentState extends State<_Student> with WidgetsBindingObserver {
                                         textAlign: TextAlign.center,
                                         style: TextStyle(fontSize: 12)),
                                   ])))),
-                  bottomNavigationBar: recoveryCode != null
+                  bottomNavigationBar: live || recoveryCode != null
                       ? null
                       : NavigationBar(
                           selectedIndex: group,

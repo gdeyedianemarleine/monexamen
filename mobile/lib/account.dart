@@ -30,14 +30,25 @@ class Account extends ChangeNotifier {
   }
 
   /// GET without a body, otherwise versioned PUT. No redirects or token export.
-  Future<http.Response> progress({Map<String, dynamic>? body}) async {
+  Future<http.Response> progress({Map<String, dynamic>? body}) =>
+      _authenticated('progress', body == null ? 'GET' : 'PUT', body);
+
+  Future<http.Response> support({Map<String, dynamic>? body}) =>
+      _authenticated('support', 'POST', body ?? {'action': 'list'});
+
+  Future<http.Response> premium() => _authenticated('premium', 'GET', null);
+
+  Future<http.Response> billing({Map<String, dynamic>? body}) =>
+      _authenticated('billing', 'POST', body ?? {'action': 'status'});
+
+  Future<http.Response> _authenticated(
+      String resource, String method, Map<String, dynamic>? body) async {
     final token = _session;
     if (token == null) throw StateError('Session fermée.');
-    final request =
-        http.Request(body == null ? 'GET' : 'PUT', _resource('progress'))
-          ..followRedirects = false
-          ..headers['Authorization'] = 'Bearer $token'
-          ..headers['Accept'] = 'application/json';
+    final request = http.Request(method, _resource(resource))
+      ..followRedirects = false
+      ..headers['Authorization'] = 'Bearer $token'
+      ..headers['Accept'] = 'application/json';
     if (body != null) {
       request.headers['Content-Type'] = 'application/json';
       request.bodyBytes = utf8.encode(jsonEncode(body));

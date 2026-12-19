@@ -12,3 +12,7 @@ key.properties
 local.properties
 
 registre.csv
+
+.vercel/
+/public/
+.env.*

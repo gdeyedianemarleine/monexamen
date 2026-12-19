@@ -1,6 +1,6 @@
 import 'dart:convert';
 import 'package:http/http.dart' as http;
-import 'api_config.dart' show endpoint;
+import 'api_config.dart' show endpoint, live;
 
 const _sources = {
   'dpfc-ci.net',
@@ -23,7 +23,8 @@ void _checkLink(dynamic item) {
 
 /// Public catalogue only. No account credentials are sent.
 Future<List<dynamic>> loadPaperFeed({http.Client? client}) async {
-  final uri = Uri.parse(endpoint).resolve('epreuves');
+  final uri =
+      Uri.parse(endpoint).resolve(live ? '/references.json' : 'epreuves');
   if (uri.scheme != 'https' &&
       !(uri.scheme == 'http' &&
           const ['localhost', '127.0.0.1', '::1'].contains(uri.host))) {

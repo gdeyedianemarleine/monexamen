@@ -2,7 +2,7 @@
 
 Le lecteur utilise le catalogue embarqué au moment de la compilation. Une publication ultérieure du studio ne rafraîchit pas encore cet index. L’assistant extrait les passages des cours disponibles. Ses réponses ne sont pas générées. La recherche s’effectue sur l’appareil et tolère les accents et certains pluriels. Elle classe les documents selon les termes communs au titre, à la compétence et aux passages, puis privilégie les blocs correspondant au mode demandé.
 
-La copie d’examen, le cahier et les transactions de test sont enregistrés dans les préférences de l’appareil sous une clé propre au compte. Le mode invité partage un espace invité sur cet appareil. Les autres données de travail, notamment le dialogue et les défis, restent en mémoire jusqu’au changement de profil ou à la fermeture. Les préférences locales ne sont pas un coffre-fort chiffré. N’y déposer aucune information sensible.
+La copie d’examen, le cahier et les transactions de test sont enregistrés dans les préférences de l’appareil sous une clé propre au compte. Le mode invité partage un espace invité sur cet appareil. Le dialogue et les défis restent en mémoire jusqu’au changement de profil ou à la fermeture. Les demandes d’assistance envoyées sont conservées sur le serveur. Les préférences locales ne sont pas un coffre-fort chiffré. N’y déposer aucune information sensible.
 
 ## Guide de révision
 
@@ -78,21 +78,29 @@ Les quatre vues de classement montrent les tentatives du profil courant avec sé
 | E089 | Comparer deux pistes d’études sans promesse d’admission. |
 | E090 | Rechercher un écran par numéro ou libellé et un cours par titre, discipline ou compétence. |
 
-## Commerce en bac à sable
+## Abonnements et assistance
 
-Les opérations ne contactent aucun prestataire. Aucune donnée de paiement, aucun numéro ni aucun secret ne sont demandés pour une commande. Les montants et les statuts manuels permettent de tester le parcours et n’accordent aucun droit réel.
+Le parcours standard consulte les droits du compte élève auprès du serveur. Le paiement sur le Web dépend de la configuration du service. Sans activation, le lecteur ne propose aucun achat. Le mode de démonstration des pass se sélectionne à la compilation avec `--dart-define=MISSION_PASS_DEMO=true` hors mode `MISSION_LIVE`. Ses transactions restent fictives et ne donnent aucun droit. **E100 utilise le service d’assistance dans les deux modes.**
 
 | Écran | Fonction disponible et limite |
 |---|---|
-| E091 | Consulter les ressources gratuites et la recherche locale. |
-| E092 | Comparer trois tarifs hypothétiques et choisir la durée. |
-| E093 | Créer une commande fictive sur compte de test fixe. Une commande identique en attente est réutilisée. |
-| E094 | Choisir un événement de test sans possibilité de paiement réel. |
-| E095 | Copier un justificatif sans valeur comptable après confirmation fictive. |
-| E096 | Filtrer les opérations locales par statut et période. |
-| E097 | Appliquer ou retirer la réduction de test MISSION10. |
-| E098 | Essayer les règles d’invitation avec des codes de test fixes, sans crédit. |
-| E099 | Estimer une échéance puis continuer ou renoncer. |
-| E100 | Enregistrer un ticket fictif sur l’appareil. Aucune transmission au support. |
+| E091 | Consulter les droits et la disponibilité des achats. |
+| E092 | Comparer les durées et les tarifs des offres disponibles. |
+| E093 | Préparer le paiement du pass choisi. Saisir les informations de règlement uniquement chez le prestataire. |
+| E094 | Consulter le statut et demander une vérification au serveur. Le retour du prestataire ne suffit pas à confirmer l’achat. |
+| E095 | Consulter le justificatif et copier la référence d’une transaction confirmée. |
+| E096 | Filtrer les transactions du compte par statut et accéder au détail. |
+| E097 | Essayer le code MISSION10 en démonstration uniquement. |
+| E098 | Tester une invitation locale en démonstration uniquement. |
+| E099 | Consulter les droits et choisir un nouveau pass sans renouvellement automatique. |
+| E100 | Envoyer une demande au support, lire les réponses et supprimer une demande après confirmation. |
 
-Les parcours ciblés se vérifient depuis mobile avec la commande `flutter test test/tools_test.dart`.
+### E100 · Assistance
+
+Avec un compte élève connecté, ouvrir **Aide commerciale**. Le lecteur charge les demandes de ce compte. Saisir un sujet de 1 à 100 caractères et un message de 1 à 2 000 caractères, puis choisir **Envoyer ma demande**. Ne jamais inclure de mot de passe, code de récupération, coordonnées bancaires ou autres données sensibles. Aucun justificatif de transaction n’est joint automatiquement.
+
+Le serveur accepte jusqu’à cinq demandes ouvertes et conserve au maximum cinquante demandes par compte. Choisir **Actualiser** puis ouvrir la demande pour lire la réponse. Une suppression confirmée efface la demande et sa réponse. Les brouillons ne sont pas enregistrés sur l’appareil. Si l’envoi échoue, le texte reste disponible tant que l’écran est ouvert. En cas de doute, actualiser la liste avant de renouveler l’envoi.
+
+Le lecteur utilise `POST /api/support` avec le jeton de session élève. Les actions sont `list`, `create` et `delete`. Le mode invité propose uniquement la connexion et l’inscription. Aucun ancien ticket de démonstration n’est transmis au serveur.
+
+Depuis `mobile`, exécuter `flutter test test/tools_support_test.dart` pour les scénarios d’assistance avec transport HTTP simulé, ou `flutter test test/tools_test.dart` pour les autres parcours ciblés.

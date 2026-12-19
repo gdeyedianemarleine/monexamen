@@ -23,11 +23,14 @@ class _Pass {
   _Order? selected;
   bool discount = false;
   final log = <String>[];
-  final tickets = <String>[];
+  int request = 0;
+  PassSnapshot? live, checkout;
+  String? current, failure;
 }
 
 extension _PassPages on _Panel {
   Future<void> restorePass() async {
+    if (!passDemo) return loadBilling();
     final p = s.pass;
     if (p.restored) return;
     try {
@@ -42,7 +45,7 @@ extension _PassPages on _Panel {
           p.history.add(order);
         }
         p.log.addAll(List<String>.from(data['invites']));
-        p.tickets.addAll(List<String>.from(data['tickets']));
+
         p.selected = p.history.firstOrNull;
       }
     } catch (_) {
@@ -66,7 +69,6 @@ extension _PassPages on _Panel {
           }
       ],
       'invites': p.log,
-      'tickets': p.tickets
     });
     p.writing = p.writing.then((_) async {
       if (!await (await SharedPreferences.getInstance())
@@ -77,6 +79,7 @@ extension _PassPages on _Panel {
   }
 
   List<Widget> passPages() {
+    if (!passDemo) return livePages();
     final p = s.pass;
     if (!p.restored) return [text('Ouverture du bac à sable…')];
     final plan = getValue('plan', _plans.first);
@@ -269,26 +272,225 @@ extension _PassPages on _Panel {
           ])
         ];
       default:
+        return [link(100)];
+    }
+  }
+
+  Future<void> loadBilling({String? plan, String? verify}) async {
+    final p = s.pass;
+    if (account.id == null || s.owner != account.id || passDemo) return;
+    if (p.live == null && (plan != null || verify != null)) return;
+    final stamp = ++p.request;
+    p.live = null;
+    p.failure = null;
+    update();
+    try {
+      final result = await PassSnapshot.request(plan: plan, verify: verify);
+      if (!mounted || stamp != p.request || s.owner != account.id) return;
+      p.live = result;
+      if (result.checkoutRef != null) {
+        p.current = result.checkoutRef;
+        p.checkout = result;
+      }
+      if (!result.enabled ||
+          !result.orders.any((order) =>
+              order.ref == p.checkout?.checkoutRef &&
+              order.status == 'PENDING')) {
+        p.checkout = null;
+      }
+      update();
+      if (plan != null) go(94);
+    } catch (error) {
+      if (!mounted || stamp != p.request || s.owner != account.id) return;
+      p.failure = switch (error) {
+        BillingFailure(status: 401 || 403) =>
+          'Session expirée. Reconnectez-vous.',
+        BillingFailure(status: 503) =>
+          'Vérification momentanément indisponible.',
+        _ => 'Impossible de confirmer le statut auprès du serveur.',
+      };
+      if (plan != null || verify != null) {
+        p.failure =
+            '${p.failure} Consultez vos transactions avant toute nouvelle tentative.';
+      }
+      update();
+    }
+  }
+
+  List<Widget> livePages() {
+    final p = s.pass;
+    if (account.id == null) {
+      return [
+        card([
+          title('Retrouvez votre pass'),
+          text('Connectez-vous pour consulter vos droits et vos transactions.'),
+          link(3, 'Se connecter'),
+          link(151, 'Cours gratuits'),
+        ])
+      ];
+    }
+    final state = p.live;
+    if (state == null) {
+      return [
+        if (p.failure == null)
+          text('Consultation du statut…')
+        else
+          card([
+            text(p.failure!),
+            button('Actualiser', () => loadBilling()),
+            link(3, 'Se reconnecter'),
+            link(96),
+          ]),
+      ];
+    }
+    final order = p.current == null
+        ? state.orders.firstOrNull
+        : state.orders.where((v) => v.ref == p.current).firstOrNull;
+    final plan = getValue('livePlan', passRates.keys.first);
+    final rights = card([
+      title(state.active ? 'Pass actif' : 'Aucun pass actif'),
+      if (state.active)
+        text(
+            'Échéance · ${_date(state.expires)} à ${state.expires.toIso8601String().substring(11, 16)} UTC'),
+      button('Actualiser', () => loadBilling()),
+      row([
+        link(96),
+        link(151, state.active ? 'Ouvrir les cours réservés' : 'Cours gratuits')
+      ]),
+    ]);
+    final canBuy = passWeb && state.enabled;
+    final details = [
+      if (order != null) ...[
+        title('Pass ${order.plan} · ${order.label}'),
+        text('${order.amount} FCFA · ${_date(order.created)} UTC'),
+        SelectableText('Référence · ${order.ref}'),
+      ] else
+        text('Aucune transaction sélectionnée.'),
+    ];
+    switch (id) {
+      case 91:
+        return [
+          rights,
+          if (canBuy) row([link(92, 'Comparer les pass'), link(99)]),
+          if (passWeb && !state.enabled) text('Paiement indisponible.'),
+          link(100),
+        ];
+      case 92:
+      case 93:
+      case 99:
+        if (!canBuy)
+          return [
+            rights,
+            text(passWeb
+                ? 'Les achats sont désactivés.'
+                : 'Consultation des droits et justificatifs uniquement.'),
+            link(100),
+          ];
+        if (id != 93)
+          return [
+            if (id == 99) rights,
+            text(
+                'Le pass ouvre les cours réservés publiés dans la bibliothèque pendant la durée choisie.'),
+            text(
+                'Paiement unique en francs CFA, sans renouvellement automatique.'),
+            for (final item in passRates.entries)
+              card([
+                title('Pass ${item.key}'),
+                big('${item.value} FCFA'),
+                button('Choisir ce pass', () {
+                  put('livePlan', item.key);
+                  go(93);
+                }),
+              ]),
+          ];
+        final pending = state.orders
+            .where((o) => o.plan == plan && o.status == 'PENDING')
+            .firstOrNull;
         return [
           card([
-            title('Assistance de démonstration'),
-            text(order?.ref ?? 'Sans transaction liée'),
-            choices('category', ['Facturation', 'Offre', 'Autre']),
-            input('support', 'Message fictif', lines: 3),
-            input('evidence', 'Description de la preuve fictive'),
-            button('Créer un ticket local', () {
-              if (getValue('support').trim().isEmpty) {
-                report('Ajoutez un message.');
-                return;
-              }
-              p.tickets.insert(0,
-                  'T-${p.tickets.length + 1} • ${order?.ref ?? "Offre"} • ${getValue("category", "Facturation")} · ${getValue("support")} · ${getValue("evidence")}');
-              savePass();
-              put('support', '');
-              put('evidence', '');
-            }, primary: true),
-            for (final ticket in p.tickets) text('$ticket · non transmis')
+            title('Pass $plan'),
+            big('${passRates[plan]} FCFA'),
+            text(
+                'Accès aux cours réservés publiés dans la bibliothèque pour $plan, sans reconduction automatique. Règlement sur CinetPay. Aucun numéro ni code secret à saisir dans MISSION. Le pass dépend de la confirmation du serveur.'),
+            if (pending != null) ...[
+              text(
+                  'Une demande existe pour cette offre. Si vous avez déjà payé, vérifiez son statut avant de continuer pour éviter un double paiement.'),
+              button('Consulter la demande', () {
+                p.current = pending.ref;
+                go(94);
+              }),
+            ],
+            button('Préparer le paiement', () => loadBilling(plan: plan),
+                primary: true),
+            link(91, 'Annuler'),
           ])
+        ];
+      case 94:
+        return [
+          card([
+            ...details,
+            if (order?.status == 'PENDING') ...[
+              text(
+                  'Un retour de paiement ne confirme pas la transaction. Actualisez son statut après le règlement.'),
+              if (canBuy && p.checkout?.checkoutRef == order!.ref)
+                button('Payer sur CinetPay · ${order.amount} FCFA', () {
+                  try {
+                    p.checkout!.openCheckout();
+                  } catch (_) {
+                    report(
+                        'Ouverture impossible. Vérifiez les paramètres du navigateur.');
+                  }
+                }, primary: true),
+              if (state.enabled)
+                button('Vérifier le paiement',
+                    () => loadBilling(verify: order!.ref))
+              else
+                button('Actualiser', () => loadBilling()),
+            ],
+            if (order?.status == 'ACCEPTED') link(95),
+            if (state.active) link(151, 'Ouvrir les cours réservés'),
+            row([link(91), link(96), link(100)]),
+          ])
+        ];
+      case 95:
+        if (order == null || order.status != 'ACCEPTED')
+          return [text('Aucun reçu confirmé pour cette sélection.'), link(96)];
+        return [
+          card([
+            title('Justificatif de transaction'),
+            ...details,
+            if (order.expires.millisecondsSinceEpoch > 0)
+              text('Échéance enregistrée · ${_date(order.expires)} UTC'),
+            button('Copier la référence', () => copy(order.ref)),
+            if (state.active) link(151, 'Ouvrir les cours réservés'),
+            row([link(96), link(100)]),
+          ])
+        ];
+      case 96:
+        final filter = getValue('liveFilter', 'Tous');
+        final matches =
+            state.orders.where((o) => filter == 'Tous' || filter == o.label);
+        return [
+          row([link(91), button('Actualiser', () => loadBilling())]),
+          choices('liveFilter', ['Tous', 'En attente', 'Confirmé', 'Refusé']),
+          if (matches.isEmpty) text('Aucune transaction correspondante.'),
+          for (final item in matches)
+            card([
+              title('${item.amount} FCFA · ${item.label}'),
+              text('Pass ${item.plan} · ${_date(item.created)} UTC'),
+              button('Détails', () {
+                p.current = item.ref;
+                go(item.status == 'ACCEPTED' ? 95 : 94);
+              }),
+            ]),
+        ];
+      default:
+        return [
+          text(id == 97
+              ? 'Aucun code promotionnel disponible.'
+              : 'Les invitations ne sont pas disponibles.'),
+          link(91),
+          link(100),
         ];
     }
   }

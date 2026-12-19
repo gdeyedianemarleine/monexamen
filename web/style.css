@@ -501,3 +501,64 @@ dialog footer {
   margin: 0 6px 0 0;
   accent-color: #5145cd;
 }
+
+.support-grid {
+  display: grid;
+  grid-template-columns: minmax(285px, 1fr) minmax(0, 2fr);
+  gap: 22px;
+  align-items: start;
+}
+.support-list {
+  max-height: 56vh;
+  overflow-y: auto;
+  margin: 6px 0 16px;
+}
+.support-list button {
+  display: block;
+  text-align: left;
+  width: 100%;
+  margin: 6px 0;
+  overflow-wrap: anywhere;
+}
+.support-list strong {
+  display: block;
+  margin-top: 5px;
+}
+.support-list button[aria-pressed="true"] {
+  background: #f3f2ff;
+  border-color: #5145cd;
+}
+.support-list .pill {
+  margin-right: 8px;
+}
+.support-list .support-closed {
+  color: #176154;
+  background: #e0f5ef;
+}
+.support-text {
+  white-space: pre-wrap;
+  margin-bottom: 24px;
+}
+.support-answer {
+  border-left: 4px solid #08776e;
+  padding-left: 14px;
+}
+#support-detail h2 {
+  margin-top: 6px;
+}
+#support-detail [role="alert"]:not(:empty) {
+  color: #a1271b;
+  margin-top: 12px;
+}
+@media (max-width: 760px) {
+  .support-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+  .support-list {
+    max-height: 27vh;
+  }
+  .support-grid > section {
+    padding: 14px;
+  }
+}

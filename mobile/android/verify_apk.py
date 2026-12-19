@@ -17,7 +17,7 @@ def verify(apk):
         if len(set(package.namelist())) != len(package.namelist()):
             raise ValueError("Entrée ZIP en double")
         for path in package.namelist():
-            if path.endswith((".keystore", ".jks", "key.properties")):
+            if path.lower().endswith((".keystore", ".jks", "key.properties", ".p12", ".pfx", ".pem", ".key")):
                 raise ValueError(f"Fichier interdit dans le paquet, {path}")
         for abi in ("arm64-v8a", "armeabi-v7a", "x86_64"):
             for name in ("libapp.so", "libflutter.so"):

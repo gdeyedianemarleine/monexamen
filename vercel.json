@@ -1,0 +1,85 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "bash ops/vercel-build.sh",
+  "outputDirectory": "public",
+  "functions": {
+    "api/mission.py": {
+      "maxDuration": 30,
+      "includeFiles": "web/catalog.json",
+      "excludeFiles": "{mobile/**,content/**,docs/**,public/**,test_*.py}"
+    }
+  },
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/app/",
+      "permanent": false
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/api/lessons",
+      "destination": "/api/mission?endpoint=lessons"
+    },
+    {
+      "source": "/api/validate",
+      "destination": "/api/mission?endpoint=validate"
+    },
+    {
+      "source": "/api/support",
+      "destination": "/api/mission?endpoint=support"
+    },
+    {
+      "source": "/api/billing",
+      "destination": "/api/mission?endpoint=billing"
+    },
+    {
+      "source": "/api/billing/notify",
+      "destination": "/api/mission?endpoint=billing/notify"
+    },
+    {
+      "source": "/api/accounts",
+      "destination": "/api/mission?endpoint=accounts"
+    },
+    {
+      "source": "/api/progress",
+      "destination": "/api/mission?endpoint=progress"
+    },
+    {
+      "source": "/api/premium",
+      "destination": "/api/mission?endpoint=premium"
+    },
+    {
+      "source": "/api/healthz",
+      "destination": "/api/mission?endpoint=healthz"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self' blob: data:; script-src 'self' blob: 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; frame-ancestors 'none'; base-uri 'self'; object-src 'none'"
+        }
+      ]
+    }
+  ]
+}

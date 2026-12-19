@@ -5,7 +5,7 @@ from ipaddress import ip_address
 from threading import BoundedSemaphore, Lock
 from accounts import authenticate, AccountError
 import mimetypes
-from urllib.parse import urlsplit, unquote
+from urllib.parse import urlsplit, unquote, parse_qsl
 import hmac
 import json
 import os
@@ -52,16 +52,29 @@ def validate_config():
             for label in parts.hostname.split(".")
         ):
             raise ValueError("Hôte ou port HTTPS invalide.")
-        db = Path(os.getenv("MISSION_DB", ""))
-        if not db.is_absolute() or db.is_dir():
-            raise ValueError(
-                "MISSION_DB doit nommer un fichier SQLite avec chemin absolu."
-            )
-        if any(
-            db.resolve().is_relative_to(root.resolve())
-            for root in (WEB, WEB.parent / "mobile/build")
-        ):
-            raise ValueError("La base doit rester hors des ressources publiques.")
+        if not (os.getenv("MISSION_LIVE") == "1" and os.getenv("DATABASE_URL")):
+            db = Path(os.getenv("MISSION_DB", ""))
+            if not db.is_absolute() or db.is_dir():
+                raise ValueError("MISSION_DB doit nommer un fichier SQLite avec chemin absolu.")
+            if any(db.resolve().is_relative_to(root.resolve())
+                   for root in (WEB, WEB.parent / "mobile/build", WEB.parent / "public")):
+                raise ValueError("La base doit rester hors des ressources publiques.")
+    if os.getenv("MISSION_LIVE", "0") not in ("0", "1"):
+        raise ValueError("MISSION_LIVE invalide.")
+    if os.getenv("MISSION_LIVE") == "1":
+        if mode != "controlled":
+            raise ValueError("MISSION_LIVE exige le mode controlled.")
+        from live_catalog import visas
+        visas()
+    if os.getenv("CINETPAY_ENABLED") == "1":
+        if mode != "controlled" or os.getenv("MISSION_LIVE") != "1":
+            raise ValueError("Paiements réservés au service HTTPS actif.")
+        if os.getenv("CINETPAY_NOTIFY_URL") != origin + "/api/billing/notify":
+            raise ValueError("Adresse de notification incorrecte.")
+        if os.getenv("CINETPAY_RETURN_URL") != origin + "/app/":
+            raise ValueError("Adresse de retour incorrecte.")
+        if not os.getenv("CINETPAY_APIKEY") or not os.getenv("CINETPAY_SITE_ID"):
+            raise ValueError("Compte marchand incomplet.")
     return port
 
 
@@ -244,6 +257,9 @@ def validate(doc, strict=True):
 
 
 def connect():
+    if os.getenv("MISSION_LIVE") == "1" and os.getenv("DATABASE_URL"):
+        import pg_store
+        return pg_store.connect(os.environ["DATABASE_URL"])
     db = sqlite3.connect(DB, timeout=3)
     db.row_factory = sqlite3.Row
     db.execute("""CREATE TABLE IF NOT EXISTS versions (
@@ -409,21 +425,25 @@ class Handler(BaseHTTPRequestHandler):
             if self.command != "GET":
                 budget.consume(self.client_ip(), "writes", 120)
 
-    def body(self, maximum):
+    def payload(self, maximum, mime):
         size = self.headers.get("Content-Length", "")
         check(re.fullmatch(r"[0-9]{1,10}", size), "Taille manquante ou invalide.", 400)
         length = int(size)
         check(0 < length <= maximum, "Taille invalide.", 413)
-        # Browser imports use fetch with an untyped string on the read-only
-        # /api/validate endpoint. All mutations require JSON.
+
         if self.path != "/api/validate":
             check(
-                self.headers.get_content_type() == "application/json",
-                "JSON attendu.",
+                self.headers.get_content_type() == mime,
+                "Format de données incorrect.",
                 415,
             )
         wire = self.rfile.read(length)
         check(len(wire) == length, "Corps incomplet.", 400)
+
+        return wire.decode("utf-8")
+
+    def body(self, maximum):
+        wire = self.payload(maximum, "application/json")
 
         def unique(items):
             doc = dict(items)
@@ -435,7 +455,7 @@ class Handler(BaseHTTPRequestHandler):
             raise ValueError("Nombre invalide")
 
         parsed = json.loads(
-            wire.decode("utf-8"), object_pairs_hook=unique, parse_constant=invalid
+            wire, object_pairs_hook=unique, parse_constant=invalid
         )
         check(isinstance(parsed, dict), "Objet JSON attendu.", 400)
         json.dumps(parsed, ensure_ascii=False, allow_nan=False).encode()
@@ -525,19 +545,41 @@ class Handler(BaseHTTPRequestHandler):
             raise Problem(401, "Clé incorrecte.")
 
     def read(self):
+        if self.path == "/api/billing/notify":
+            return self.respond({"status": "ok"})
         if self.path == "/healthz":
             self.operation = "health"
             return self.respond({"status": "ok"})
         if self.path == "/api/progress":
             return self.progress()
+        if self.path == "/references.json" and self.controlled and os.getenv("MISSION_LIVE") == "1":
+            return self.respond((WEB.parent / "public/references.json").read_bytes())
+        if self.path == "/api/premium" and self.controlled and os.getenv("MISSION_LIVE") == "1":
+            from live_catalog import premium
+            with closing(connect()) as db, db:
+                rows = premium(db, self.headers.get("Authorization", ""), catalog(db, None))
+            return self.respond(dict(role=None, lessons=rows))
         if self.path == "/api/lessons":
             role = self.role()
             with closing(connect()) as db, db:
                 rows = catalog(db, role)
             if self.controlled and role is None:
-                from approvals import visible
-                rows = visible(rows)
+                if os.getenv("MISSION_LIVE") == "1":
+                    from live_catalog import released
+                    rows = released(rows, "free")
+                else:
+                    from approvals import visible
+                    rows = visible(rows)
+            elif self.controlled and role:
+                from approvals import digest
+                for row in rows:
+                    row["sha256"] = digest(row["content"])
             return self.respond(dict(role=role, lessons=rows))
+        if self.path in ("/console.html", "/console.js", "/console.css", "/support.js") and (
+            not self.controlled or os.getenv("MISSION_LIVE") == "1"
+        ):
+            path = WEB / self.path[1:]
+            return self.respond(path.read_bytes(), mime=mimetypes.guess_type(path.name)[0])
         if self.controlled and not self.path.startswith("/app/"):
             raise Problem(404, "Introuvable")
         if re.fullmatch(r"/figures/bac-[0-9]+[.]png", self.path):
@@ -556,6 +598,8 @@ class Handler(BaseHTTPRequestHandler):
             )
         if self.path.startswith("/app/"):
             folder = "pilot" if self.controlled else "web"
+            if self.controlled and os.getenv("MISSION_LIVE") == "1":
+                folder = "live"
             base = (WEB.parent / "mobile/build" / folder).resolve()
             relative = unquote(urlsplit(self.path).path[5:]) or "index.html"
             path = (base / relative).resolve()
@@ -571,6 +615,7 @@ class Handler(BaseHTTPRequestHandler):
                 mime=mimetypes.guess_type(path.name)[0] or "application/octet-stream",
             )
         files = {
+            "/support.js": ("support.js", "text/javascript"),
             "/bank.js": ("bank.js", "text/javascript"),
             "/bank.css": ("bank.css", "text/css"),
             "/lab.js": ("lab.js", "text/javascript"),
@@ -588,6 +633,38 @@ class Handler(BaseHTTPRequestHandler):
 
     def write(self):
         auth = self.headers.get("Authorization", "")
+        if self.path == "/api/support":
+            import support_api
+            body = self.body(32768)
+            role = self.role() if body.get("action") in ("queue", "reply") else None
+            with closing(connect()) as db, db:
+                result = support_api.handle(db, auth, body, role)
+            return self.respond(result)
+        if self.path == "/api/billing":
+            import billing
+            body = self.body(4096)
+            if body.get("action") in ("create", "verify"):
+                budget.consume(self.client_ip(), "billing", 20)
+            with closing(connect()) as db, db:
+                can_sell = False
+                if self.controlled and os.getenv("MISSION_LIVE") == "1":
+                    from live_catalog import released
+                    can_sell = bool(released(catalog(db, None), "pass"))
+                if body.get("action") == "create" and not can_sell:
+                    raise Problem(503, "Aucun cours réservé disponible.")
+                result = billing.handle(db, body, auth)
+                if not can_sell:
+                    result["enabled"] = False
+            return self.respond(result)
+        if self.path == "/api/billing/notify":
+            import billing
+            raw = self.payload(16384, "application/x-www-form-urlencoded")
+            fields = parse_qsl(raw, keep_blank_values=True, strict_parsing=True,
+                               errors="strict", max_num_fields=80)
+            check(fields and len(fields) == len(dict(fields)), "Formulaire invalide.", 400)
+            with closing(connect()) as db, db:
+                result = billing.notify(db, dict(fields))
+            return self.respond(result)
         if self.path == "/api/sources":
             check(not self.controlled, "Introuvable", 404)
             check(self.role() == "superadmin", "Accès super administrateur requis.", 403)

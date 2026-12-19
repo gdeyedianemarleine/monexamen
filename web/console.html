@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex,nofollow">
+    <meta name="referrer" content="no-referrer">
+    <title>Console privée · Mission BEPC &amp; BAC</title>
+    <link rel="stylesheet" href="/console.css">
+    <script type="module" src="/console.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <svg width="38" height="38" viewBox="0 0 36 36" aria-hidden="true">
+          <rect width="36" height="36" rx="11" fill="#493bd1"/>
+          <path fill="white" d="M6 10Q13 9 17 14V28Q13 23 6 24M30 10Q23 9 19 14V28Q23 23 30 24"/>
+          <circle cx="18" cy="8" r="3" fill="#ffc251"/>
+        </svg>
+        MISSION BEPC &amp; BAC
+      </div>
+      <nav hidden aria-label="Console">
+        <button id="lessons">Cours</button>
+        <button id="support" hidden>Assistance</button>
+      </nav>
+      <div class="row">
+        <span id="role">Accès privé</span>
+        <button id="logout" hidden>Déconnexion</button>
+      </div>
+    </header>
+    <main>
+      <section id="signin">
+        <p class="eyebrow">CONSOLE PÉDAGOGIQUE</p>
+        <h1>Connexion</h1>
+        <p>Utilisez votre clé d’auteur ou de relecteur. Elle reste en mémoire jusqu’à la déconnexion ou au rechargement de la page.</p>
+        <form id="login" autocomplete="off">
+          <label>Clé privée<input type="password" id="key" required autocomplete="off" spellcheck="false" autocapitalize="none"></label>
+          <button class="primary" type="submit">Se connecter</button>
+        </form>
+        <noscript>Activez JavaScript pour utiliser la console.</noscript>
+      </section>
+      <p role="status" id="notice"></p>
+      <div id="workspace" hidden></div>
+    </main>
+  </body>
+</html>

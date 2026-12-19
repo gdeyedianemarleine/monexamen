@@ -1,3 +1,5 @@
+import 'api_config.dart' show live;
+import 'account.dart' show account;
 import 'design.dart';
 import 'package:flutter/material.dart';
 import 'catalog.dart';
@@ -5,6 +7,41 @@ import 'lab.dart';
 import 'student.dart';
 import 'tools.dart';
 import 'community.dart';
+
+bool liveRoute(int id) => const {
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      12,
+      13,
+      15,
+      17,
+      41,
+      45,
+      46,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      99,
+      100,
+      151,
+      152
+    }.contains(id);
 
 Widget screenFor(int id, void Function(int) go) {
   RangeError.checkValueInInterval(id, 1, 150);
@@ -35,6 +72,10 @@ class _DirectoryState extends State<Directory> {
   void go(int id) {
     if (!mounted) return;
     final nav = Navigator.of(context);
+    if (live) {
+      if (id == 21 || id == 31 || id == 90) id = 151;
+      if (!liveRoute(id)) id = 0;
+    }
     if (id == 0) {
       nav.popUntil((r) => r.isFirst);
       return;
@@ -83,14 +124,16 @@ class _DirectoryState extends State<Directory> {
                     letterSpacing: -.6))),
         actions: [
           IconButton(
-              tooltip: 'Notifications',
-              onPressed: () => go(14),
-              icon: const Icon(Icons.notifications_none_rounded)),
+              tooltip: live ? 'Mon agenda' : 'Notifications',
+              onPressed: () => go(live ? 15 : 14),
+              icon: const Icon(live
+                  ? Icons.event_outlined
+                  : Icons.notifications_none_rounded)),
           Padding(
               padding: const EdgeInsets.only(right: 10),
               child: IconButton.filledTonal(
                   tooltip: 'Connexion',
-                  onPressed: () => go(3),
+                  onPressed: () => go(live && account.id != null ? 12 : 3),
                   icon: const Icon(Icons.person_outline_rounded)))
         ],
       ),
@@ -241,36 +284,67 @@ class _DirectoryState extends State<Directory> {
                                   ? 2
                                   : 4;
                               return Wrap(spacing: 8, runSpacing: 9, children: [
-                                for (final tile in const [
-                                  (
-                                    11,
-                                    'Accueil',
-                                    Icons.space_dashboard_rounded,
-                                    iris,
-                                    Color(0xffece9ff)
-                                  ),
-                                  (
-                                    34,
-                                    'Quiz',
-                                    Icons.bolt_rounded,
-                                    Color(0xffa2490e),
-                                    Color(0xffffeed6)
-                                  ),
-                                  (
-                                    41,
-                                    'Annales',
-                                    Icons.auto_stories_rounded,
-                                    jade,
-                                    Color(0xffddf6ef)
-                                  ),
-                                  (
-                                    16,
-                                    'Progrès',
-                                    Icons.insights_rounded,
-                                    Color(0xffaf3664),
-                                    Color(0xffffe6f0)
-                                  )
-                                ])
+                                for (final tile in live
+                                    ? const [
+                                        (
+                                          15,
+                                          'Agenda',
+                                          Icons.calendar_month_rounded,
+                                          iris,
+                                          Color(0xffece9ff)
+                                        ),
+                                        (
+                                          81,
+                                          'Outils',
+                                          Icons.calculate_outlined,
+                                          Color(0xffa2490e),
+                                          Color(0xffffeed6)
+                                        ),
+                                        (
+                                          91,
+                                          'Pass',
+                                          Icons.workspace_premium_outlined,
+                                          jade,
+                                          Color(0xffddf6ef)
+                                        ),
+                                        (
+                                          100,
+                                          'Aide',
+                                          Icons.support_agent,
+                                          Color(0xffaf3664),
+                                          Color(0xffffe6f0)
+                                        )
+                                      ]
+                                    : const [
+                                        (
+                                          11,
+                                          'Accueil',
+                                          Icons.space_dashboard_rounded,
+                                          iris,
+                                          Color(0xffece9ff)
+                                        ),
+                                        (
+                                          34,
+                                          'Quiz',
+                                          Icons.bolt_rounded,
+                                          Color(0xffa2490e),
+                                          Color(0xffffeed6)
+                                        ),
+                                        (
+                                          41,
+                                          'Annales',
+                                          Icons.auto_stories_rounded,
+                                          jade,
+                                          Color(0xffddf6ef)
+                                        ),
+                                        (
+                                          16,
+                                          'Progrès',
+                                          Icons.insights_rounded,
+                                          Color(0xffaf3664),
+                                          Color(0xffffe6f0)
+                                        )
+                                      ])
                                   SizedBox(
                                       width: (box.maxWidth - 8 * (cols - 1)) /
                                           cols,
@@ -312,90 +386,134 @@ class _DirectoryState extends State<Directory> {
                               ]);
                             })),
                         const SizedBox(height: 26),
-                        const Text('Explorer les parcours',
-                            style: TextStyle(
-                                fontSize: 20,
-                                fontWeight: FontWeight.w800,
-                                letterSpacing: -.4)),
-                        const SizedBox(height: 12),
-                        TextField(
-                            controller: searchField,
-                            onChanged: (s) => setState(() => search = s),
-                            decoration: InputDecoration(
-                                prefixIcon: const Icon(Icons.search_rounded),
-                                hintText: 'Écran ou numéro, ex. E023',
-                                suffixIcon: search.isEmpty
-                                    ? null
-                                    : IconButton(
-                                        tooltip: 'Effacer',
-                                        icon: const Icon(Icons.close),
-                                        onPressed: () {
-                                          searchField.clear();
-                                          setState(() => search = '');
-                                        }))),
-                        const SizedBox(height: 10),
-                        DropdownButton<int>(
-                            isExpanded: true,
-                            padding: const EdgeInsets.symmetric(horizontal: 12),
-                            borderRadius: BorderRadius.circular(20),
-                            value: group,
-                            items: [
-                              const DropdownMenuItem(
-                                  value: -1, child: Text('Tous les parcours')),
-                              for (int i = 0; i < groups.length; i++)
-                                DropdownMenuItem(
-                                    value: i,
-                                    child: Text(groups[i],
-                                        overflow: TextOverflow.ellipsis))
-                            ],
-                            onChanged: (v) => setState(() => group = v ?? -1)),
-                        const Padding(
-                            padding: EdgeInsets.symmetric(vertical: 9),
-                            child: Text(
-                                'Espace de test · Achats simulés. Utilise un pseudonyme et des données fictives.',
-                                style: TextStyle(
-                                    fontSize: 12, color: Color(0xff556078)))),
-                        if (filtered.isEmpty) const Text('Aucun écran trouvé.'),
-                        for (int g = 0; g < groups.length; g++)
-                          if (filtered.any((i) => i ~/ 10 == g))
-                            Card(
-                                child: ExpansionTile(
-                                    key: ValueKey('$g-$group-$search'),
-                                    initiallyExpanded:
-                                        group >= 0 || search.isNotEmpty,
-                                    title: Text(groups[g],
-                                        style: const TextStyle(
-                                            fontWeight: FontWeight.w700)),
-                                    leading: Icon(const [
-                                      Icons.fingerprint_rounded,
-                                      Icons.home_rounded,
-                                      Icons.school_rounded,
-                                      Icons.edit_note_rounded,
-                                      Icons.folder_copy_rounded,
-                                      Icons.auto_awesome_rounded,
-                                      Icons.assignment_rounded,
-                                      Icons.emoji_events_rounded,
-                                      Icons.handyman_rounded,
-                                      Icons.storefront_rounded,
-                                      Icons.family_restroom_rounded,
-                                      Icons.co_present_rounded,
-                                      Icons.apartment_rounded,
-                                      Icons.admin_panel_settings_rounded,
-                                      Icons.shield_rounded
-                                    ][g]),
-                                    children: [
-                                  for (final i
-                                      in filtered.where((i) => i ~/ 10 == g))
-                                    ListTile(
-                                        leading: Text(
-                                            'E${(i + 1).toString().padLeft(3, "0")}',
-                                            style: TextStyle(
-                                                color: color.primary)),
-                                        title: Text(titles[i]),
-                                        trailing:
-                                            const Icon(Icons.chevron_right),
-                                        onTap: () => go(i + 1))
-                                ])),
+                        if (live) ...[
+                          Card(
+                              child: ListTile(
+                                  leading: const Icon(
+                                      Icons.auto_stories_rounded,
+                                      color: iris),
+                                  title: const Text('Annales BEPC et BAC'),
+                                  subtitle: const Text(
+                                      'Sujets, barèmes et corrigés des éditeurs'),
+                                  trailing: const Icon(Icons.chevron_right),
+                                  onTap: () => go(41))),
+                          ListenableBuilder(
+                              listenable: account,
+                              builder: (_, child) => Card(
+                                  child: ListTile(
+                                      leading: const Icon(
+                                          Icons.account_circle_outlined),
+                                      title:
+                                          Text(account.alias ?? 'Se connecter'),
+                                      subtitle: Text(account.id == null
+                                          ? 'Retrouve ton espace élève'
+                                          : 'Gérer mon profil et ma session'),
+                                      trailing: const Icon(Icons.chevron_right),
+                                      onTap: () =>
+                                          go(account.id == null ? 3 : 12)))),
+                          for (final option in const [
+                            (
+                              13,
+                              'Préférences et sauvegarde',
+                              Icons.cloud_sync_outlined
+                            ),
+                            (17, 'Mes objectifs', Icons.flag_outlined),
+                            (88, 'Mon cahier', Icons.edit_note_outlined)
+                          ])
+                            ListTile(
+                                leading: Icon(option.$3),
+                                title: Text(option.$2),
+                                onTap: () => go(option.$1)),
+                        ] else ...[
+                          const Text('Explorer les parcours',
+                              style: TextStyle(
+                                  fontSize: 20,
+                                  fontWeight: FontWeight.w800,
+                                  letterSpacing: -.4)),
+                          const SizedBox(height: 12),
+                          TextField(
+                              controller: searchField,
+                              onChanged: (s) => setState(() => search = s),
+                              decoration: InputDecoration(
+                                  prefixIcon: const Icon(Icons.search_rounded),
+                                  hintText: 'Écran ou numéro, ex. E023',
+                                  suffixIcon: search.isEmpty
+                                      ? null
+                                      : IconButton(
+                                          tooltip: 'Effacer',
+                                          icon: const Icon(Icons.close),
+                                          onPressed: () {
+                                            searchField.clear();
+                                            setState(() => search = '');
+                                          }))),
+                          const SizedBox(height: 10),
+                          DropdownButton<int>(
+                              isExpanded: true,
+                              padding:
+                                  const EdgeInsets.symmetric(horizontal: 12),
+                              borderRadius: BorderRadius.circular(20),
+                              value: group,
+                              items: [
+                                const DropdownMenuItem(
+                                    value: -1,
+                                    child: Text('Tous les parcours')),
+                                for (int i = 0; i < groups.length; i++)
+                                  DropdownMenuItem(
+                                      value: i,
+                                      child: Text(groups[i],
+                                          overflow: TextOverflow.ellipsis))
+                              ],
+                              onChanged: (v) =>
+                                  setState(() => group = v ?? -1)),
+                          const Padding(
+                              padding: EdgeInsets.symmetric(vertical: 9),
+                              child: Text(
+                                  'Espace de test · Certaines fonctions sont simulées. Utilise un pseudonyme et des données fictives.',
+                                  style: TextStyle(
+                                      fontSize: 12, color: Color(0xff556078)))),
+                          if (filtered.isEmpty)
+                            const Text('Aucun écran trouvé.'),
+                          for (int g = 0; g < groups.length; g++)
+                            if (filtered.any((i) => i ~/ 10 == g))
+                              Card(
+                                  child: ExpansionTile(
+                                      key: ValueKey('$g-$group-$search'),
+                                      initiallyExpanded:
+                                          group >= 0 || search.isNotEmpty,
+                                      title: Text(groups[g],
+                                          style: const TextStyle(
+                                              fontWeight: FontWeight.w700)),
+                                      leading: Icon(const [
+                                        Icons.fingerprint_rounded,
+                                        Icons.home_rounded,
+                                        Icons.school_rounded,
+                                        Icons.edit_note_rounded,
+                                        Icons.folder_copy_rounded,
+                                        Icons.auto_awesome_rounded,
+                                        Icons.assignment_rounded,
+                                        Icons.emoji_events_rounded,
+                                        Icons.handyman_rounded,
+                                        Icons.storefront_rounded,
+                                        Icons.family_restroom_rounded,
+                                        Icons.co_present_rounded,
+                                        Icons.apartment_rounded,
+                                        Icons.admin_panel_settings_rounded,
+                                        Icons.shield_rounded
+                                      ][g]),
+                                      children: [
+                                    for (final i
+                                        in filtered.where((i) => i ~/ 10 == g))
+                                      ListTile(
+                                          leading: Text(
+                                              'E${(i + 1).toString().padLeft(3, "0")}',
+                                              style: TextStyle(
+                                                  color: color.primary)),
+                                          title: Text(titles[i]),
+                                          trailing:
+                                              const Icon(Icons.chevron_right),
+                                          onTap: () => go(i + 1))
+                                  ])),
+                        ]
                       ])))),
     );
   }

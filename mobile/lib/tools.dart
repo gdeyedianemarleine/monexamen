@@ -7,6 +7,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'lab.dart';
+import 'billing.dart';
 import 'speech_field.dart';
 import 'account.dart' show account;
 import 'catalog.dart' as catalog;
@@ -17,6 +18,7 @@ part 'tools_exam.dart';
 part 'tools_challenge.dart';
 part 'tools_workshop.dart';
 part 'tools_pass.dart';
+part 'tools_support.dart';
 
 const _titles = [
   'Centre IA',
@@ -96,10 +98,12 @@ const _messages = [
   'Entraînement local • heure UTC d’Abidjan • hors classement',
   'Activités et résultats personnels • aucune publication',
   'Espace de pratique personnel',
-  'Simulation • montants fictifs • aucun débit ni droit réel',
+  passDemo
+      ? 'Simulation • montants fictifs • aucun débit ni droit réel'
+      : 'Seul le statut vérifié par le serveur fait foi.',
 ];
 
-/// One screen per route, with a shared local demonstration session.
+/// Discard data from the previous learner when the active account changes.
 Widget toolsScreen(int id, void Function(int) go) => ListenableBuilder(
     listenable: account,
     builder: (_, child) {
@@ -180,7 +184,7 @@ class _Panel extends State<_Workspace> {
     if (group == 0 || id == 90 || id == 61) this.initSearch();
     if (group == 1 || (id >= 71 && id <= 74)) this.initExam();
     if (id == 88) this.restoreDesk();
-    if (group == 4) this.restorePass();
+    if (group == 4 && id != 100) this.restorePass();
   }
 
   @override
@@ -312,6 +316,7 @@ class _Panel extends State<_Workspace> {
       1 => this.examPages(),
       2 => this.challengePages(),
       3 => this.workshopPages(),
+      4 when id == 100 => <Widget>[_SupportPanel(panel: this)],
       _ => this.passPages(),
     };
     return Scaffold(
@@ -353,7 +358,10 @@ class _Panel extends State<_Workspace> {
                                         CrossAxisAlignment.start,
                                     children: [
                                       Row(children: [
-                                        Icon(_icons[group],
+                                        Icon(
+                                            id == 100
+                                                ? Icons.support_agent
+                                                : _icons[group],
                                             color: Colors.white),
                                         const SizedBox(width: 8),
                                         Text(
@@ -365,9 +373,11 @@ class _Panel extends State<_Workspace> {
                                               fontWeight: FontWeight.w800,
                                               fontSize: 26)),
                                       const SizedBox(height: 8),
-                                      Text(id == 57
-                                          ? 'Dictée facultative dans le navigateur • vérifie le texte avant de le transmettre au guide.'
-                                          : _messages[group]),
+                                      Text(id == 100
+                                          ? "Écris à l’assistance et retrouve ici les réponses de l’équipe."
+                                          : id == 57
+                                              ? 'Dictée facultative dans le navigateur • vérifie le texte avant de le transmettre au guide.'
+                                              : _messages[group]),
                                     ]))),
                         if (notice.isNotEmpty)
                           Padding(

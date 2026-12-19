@@ -71,9 +71,12 @@ async function api(payload, path = "/api/lessons") {
   return result;
 }
 async function refresh() {
+  const session = token;
   const data = await api();
+  if (session !== token) return;
   role = data.role;
   $("#bank").hidden = role !== "superadmin";
+  $("#support").hidden = role !== "reviewer";
   lessons = data.lessons;
   $("#login").textContent = role
     ? { author: "Auteur", reviewer: "Relecteur", superadmin: "Super admin" }[
@@ -94,6 +97,7 @@ on("login", () => {
       token = "";
       role = null;
       $("#bank").hidden = true;
+      $("#support").hidden = true;
       root.replaceChildren();
       dirty = false;
       current = { content: example };
@@ -168,11 +172,41 @@ on("bank", async () => {
     toast(e.message);
   }
 });
+on("support", async () => {
+  if (role !== "reviewer" || root.inert || !leave()) return;
+  dirty = false;
+  mode = "support";
+  tabs(false);
+  const session = token;
+  const pane = document.createElement("div");
+  root.replaceChildren(pane);
+  pane.textContent = "Ouverture de l’assistance…";
+  const active = () => pane.isConnected && session === token;
+  try {
+    const { mountSupport } = await import("./support.js");
+    if (!active()) return;
+    mountSupport(pane, {
+      request: async (body) => {
+        if (!active()) throw Error("Session terminée.");
+        const result = await api(body, "/api/support");
+        if (!active()) throw Error("Session terminée.");
+        return result;
+      },
+      setDirty(value) {
+        if (active()) dirty = value;
+      },
+      leave,
+    });
+  } catch {
+    if (active()) pane.textContent = "Assistance indisponible. Réouvrez cet onglet.";
+  }
+});
 function tabs(studio) {
+  $("#support").className = mode === "support" ? "active" : "";
   $("#bank").className = mode === "bank" ? "active" : "";
   $("#samples").className = mode === "samples" ? "active" : "";
   $("#lab").className = mode === "lab" ? "active" : "";
-  if (mode === "samples" || mode === "lab" || mode === "bank") {
+  if (["samples", "lab", "bank", "support"].includes(mode)) {
     $("#studio").className = $("#library").className = "";
     return;
   }
@@ -424,6 +458,7 @@ async function library() {
     root.textContent = e.message;
     return;
   }
+  if (mode !== "library") return;
   root.innerHTML =
     '<h1>Bibliothèque</h1><p class="muted">' +
     (role ? "Historique des versions" : "Leçons publiées") +

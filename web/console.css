@@ -1,0 +1,80 @@
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+body {
+  margin: 0;
+  color: #172447;
+  background: radial-gradient(ellipse at 8% 0%, #e8e8ff 0, transparent 40rem), #f5f6fb;
+  min-height: 100vh;
+  font: 15px/1.55 system-ui, sans-serif;
+}
+header, nav, footer, .row, .brand {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+header, footer, .row { justify-content: space-between }
+header { padding: 16px 5%; border-bottom: 1px solid #e2e5ef; background: white }
+.brand { font-weight: 800; letter-spacing: -.4px; font-size: 17px }
+main { width: min(1160px, 92%); margin: 36px auto 90px }
+section, article {
+  background: white;
+  border: 1px solid #e2e6f1;
+  border-radius: 20px;
+  padding: clamp(16px, 3vw, 28px);
+  box-shadow: 0 8px 28px #16214406;
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+#signin { max-width: 455px; margin: 11vh auto 0; padding: clamp(22px, 5vw, 40px) }
+h1, h2, h3, p { margin: 0 0 12px }
+h1 { font-size: clamp(26px, 4vw, 34px); letter-spacing: -1px; line-height: 1.25 }
+h2 { font-size: 21px }
+h3 { font-size: 17px }
+#signin p, .muted, small, label, #role { color: #566181 }
+label, small, #role { font-size: 13px; font-weight: 600 }
+#signin .eyebrow { color: #493bd1; letter-spacing: 1.5px; font-size: 12px; font-weight: 800 }
+button, input, textarea, select {
+  color: inherit;
+  background: white;
+  border: 1px solid #d4daeb;
+  padding: 10px 14px;
+  border-radius: 12px;
+  min-height: 44px;
+  font: inherit;
+  max-width: 100%;
+}
+button { font-size: 14px; font-weight: 650; cursor: pointer }
+button:hover, button[aria-pressed=true], .pill { background: #efeeff; color: #4338ca; border-color: #958bf8 }
+button.primary { background: #493bd1; color: white; border-color: #493bd1 }
+button.primary:hover { background: #3527ae }
+button:disabled { opacity: .48; cursor: default }
+:focus-visible { outline: 3px solid #766cf2; outline-offset: 3px }
+label { display: block; margin: 15px 0 }
+input, textarea, select { display: block; width: 100%; margin-top: 6px; color: #172447; font-size: 16px; font-weight: 400 }
+textarea { resize: vertical; min-height: 92px }
+#login button { width: 100% }
+#notice:not(:empty) { border-radius: 12px; background: #dbf5ed; color: #125c4c; padding: 14px; margin: 15px auto; overflow-wrap: anywhere }
+#notice.error, [role=alert]:not(:empty) { background: #fff0ec; color: #982d1e; padding: 12px; border-radius: 10px }
+#signin:not([hidden]) + #notice { max-width: 455px }
+.support-grid { display: grid; grid-template-columns: minmax(300px, 1fr) minmax(0, 2fr); gap: 20px; align-items: start; margin-top: 24px }
+.support-list { max-height: 58vh; overflow-y: auto; margin: 12px 0 }
+.support-list button { display: block; width: 100%; text-align: left; margin-bottom: 7px; overflow-wrap: anywhere }
+.support-list strong { display: block; margin-top: 5px }
+.pill { font-size: 12px; border-radius: 7px; padding: 4px 8px; margin-right: 7px; display: inline-block }
+.support-closed, .support-answer { color: #145c50; background: #e3f6f1 }
+.support-text, pre, .note { white-space: pre-wrap; overflow-wrap: anywhere }
+.support-answer, .note, pre { padding: 14px; border-radius: 12px }
+.note, pre { background: #f5f6fc }
+summary { cursor: pointer; font-weight: 650 }
+details { margin: 18px 0 }
+pre { font-size: 13px; max-height: 500px; overflow: auto }
+hr { border: 0; border-top: 1px solid #e1e5f0; margin: 22px 0 }
+@media (max-width: 760px) {
+  .support-grid { grid-template-columns: minmax(0, 1fr) }
+  .support-list { max-height: 28vh }
+  main { margin-top: 24px }
+  header { gap: 14px }
+  nav { order: 3; width: 100% }
+  #signin { margin-top: 6vh }
+}

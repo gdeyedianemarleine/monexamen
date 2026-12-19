@@ -1,5 +1,11 @@
 # MISSION BEPC & BAC — prototype Flutter, studio et serveur
 
+## Version 0.6.0 · Services connectés
+
+[Application Web](https://monexamen.vercel.app/app/) · [Console pédagogique](https://monexamen.vercel.app/console.html) · [Déploiement et limites](docs/vercel.md) · [Assistance](docs/support.md) · [Paiement](docs/billing.md)
+
+La version connectée utilise PostgreSQL sur Vercel et isole les parcours de démonstration. Les cours réservés sont contrôlés côté serveur. Les achats sont désactivés par défaut. La recette locale conserve les 150 vues.
+
 ## Version 0.5.0 · Solutions MISSION et parcours de révision
 
 Dans **Annales → BAC → Solutions MISSION**, 57 fiches donnent accès à 28 propositions originales de correction et à 12 planches graphiques. La banque du studio les propose dans le type **Corrigé**. Les contenus restent à valider. Les scans de physique appliquée F2 2010 et 2016 ne permettent pas tous les calculs numériques. Les [recherches concernant GC2](docs/gc2.md) restent ouvertes.

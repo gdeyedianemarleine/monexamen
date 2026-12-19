@@ -96,7 +96,9 @@ void main() {
     await press(t, 'Confirmé');
     await press(t, 'Reçu');
     expect(find.textContaining('Aucune valeur comptable'), findsOneWidget);
-  });
+  },
+      skip: !const bool.fromEnvironment('MISSION_PASS_DEMO') ||
+          const bool.fromEnvironment('MISSION_LIVE'));
   testWidgets('Références réelles et niveaux du catalogue', (t) async {
     await openTool(t, 52);
     await t.enterText(find.byType(TextField).first, 'équations balance');

@@ -1,0 +1,13 @@
+.env*
+*.sqlite*
+*.keystore
+*.jks
+*.mobileprovision
+*.p12
+key.properties
+mobile/build
+mobile/.dart_tool
+mobile/android
+mobile/ios
+__pycache__
+public

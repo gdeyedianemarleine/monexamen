@@ -1,5 +1,6 @@
 import 'package:flutter/foundation.dart';
 
+const live = bool.fromEnvironment('MISSION_LIVE');
 const configuredApi = String.fromEnvironment('MISSION_API');
 final endpoint = configuredApi.isNotEmpty
     ? configuredApi

@@ -88,7 +88,22 @@ class _LibraryState extends State<Library> {
   @override
   void initState() {
     super.initState();
+    if (live) account.addListener(clearPrivate);
     load();
+  }
+
+  void clearPrivate() {
+    if (mounted)
+      setState(() {
+        rows = rows.where((r) => r['reserved'] != true).toList();
+        subject = '';
+      });
+  }
+
+  @override
+  void dispose() {
+    account.removeListener(clearPrivate);
+    super.dispose();
   }
 
   Future<void> load() async {
@@ -98,7 +113,7 @@ class _LibraryState extends State<Library> {
     });
     try {
       store = await SharedPreferences.getInstance();
-      if (!pilot && samples.isEmpty) {
+      if (!pilot && !live && samples.isEmpty) {
         final data = await rootBundle.loadString('assets/lessons.json');
         final ref =
             jsonDecode(await rootBundle.loadString('assets/curriculum.json'));
@@ -123,15 +138,34 @@ class _LibraryState extends State<Library> {
       if (res.statusCode != 200) throw Exception();
       final raw = utf8.decode(res.bodyBytes);
       rows = decodeLibrary(raw);
-      if (!pilot && !await store!.setString(endpoint, raw)) {
+      if (live && account.id != null) {
+        final owner = account.id;
+        try {
+          final paid = await account.premium();
+          if (!mounted || owner != account.id) return;
+          if (paid.statusCode == 200) {
+            rows = [
+              ...rows,
+              for (final row in decodeLibrary(utf8.decode(paid.bodyBytes)))
+                {...row, 'reserved': true}
+            ];
+          } else if (paid.statusCode != 403) {
+            message =
+                'Accès au pass indisponible. Actualise ou reconnecte-toi.';
+          }
+        } catch (_) {
+          message = 'Impossible de vérifier le pass. Réessaie dans un instant.';
+        }
+      }
+      if (!pilot && !live && !await store!.setString(endpoint, raw)) {
         message = 'Copie locale indisponible.';
       }
     } catch (e) {
-      if (pilot) rows = [];
+      if (pilot || live) rows = [];
       message = e is FormatException
           ? 'Format incompatible. Vérifie la version du lecteur.'
           : 'Synchronisation indisponible.';
-      final cached = pilot ? null : store?.getString(endpoint);
+      final cached = pilot || live ? null : store?.getString(endpoint);
       if (cached != null) {
         try {
           rows = decodeLibrary(cached);
@@ -185,7 +219,7 @@ class _LibraryState extends State<Library> {
                   selected: exam == level,
                   onSelected: (_) => setState(() => level = exam))
           ]),
-          if (!pilot)
+          if (!pilot && !live)
             DropdownButton<String>(
                 value: status,
                 isExpanded: true,
@@ -196,7 +230,7 @@ class _LibraryState extends State<Library> {
                     DropdownMenuItem(value: e.key, child: Text(e.value))
                 ],
                 onChanged: (v) => setState(() => status = v ?? '')),
-          if (!pilot)
+          if (!pilot && !live)
             OutlinedButton.icon(
                 onPressed: progression.isEmpty
                     ? null
@@ -220,7 +254,9 @@ class _LibraryState extends State<Library> {
                 icon: const Icon(Icons.menu_book),
                 label: const Text('Progressions DPFC')),
           if (!busy && ![...rows, ...samples].any(matches))
-            const Text('Aucune leçon pour cette sélection.'),
+            Text(live && rows.isEmpty && message.isEmpty
+                ? 'Les cours sont en attente de validation. Les annales et le laboratoire sont accessibles depuis l’accueil.'
+                : 'Aucune leçon pour cette sélection.'),
           for (final collection in [rows, samples]) ...[
             if (collection.any(matches))
               Padding(
@@ -233,6 +269,9 @@ class _LibraryState extends State<Library> {
             for (final row in collection.where(matches))
               Card(
                   child: ListTile(
+                leading: row['reserved'] == true
+                    ? const Icon(Icons.workspace_premium)
+                    : null,
                 title: Text(row['content']['title']),
                 subtitle: Text(
                     "${row['content']['subject']} · ${row['content']['level']}\n${statuses[row['ref']?['status']] ?? 'Publié'}"),
@@ -270,13 +309,19 @@ class _LessonState extends State<Lesson> {
   @override
   void initState() {
     super.initState();
+    if (live) account.addListener(_onSessionChanged);
     final resume = widget.store.getString(key);
     final found = blocks.indexWhere((b) => b['id'] == resume);
     if (found >= 0) index = found;
   }
 
+  void _onSessionChanged() {
+    if (mounted && account.id != _profile) setState(() {});
+  }
+
   @override
   void dispose() {
+    account.removeListener(_onSessionChanged);
     response.dispose();
     super.dispose();
   }
@@ -363,6 +408,12 @@ class _LessonState extends State<Lesson> {
 
   @override
   Widget build(BuildContext context) {
+    if (live && account.id != _profile) {
+      return Scaffold(
+          appBar: AppBar(),
+          body: const Center(
+              child: Text('Session terminée. Rouvre la bibliothèque.')));
+    }
     final b = blocks[index];
     int score = 0, total = 0;
     for (final item in blocks) {

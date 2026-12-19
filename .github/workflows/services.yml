@@ -6,6 +6,14 @@ jobs:
   services:
     runs-on: ubuntu-24.04
     timeout-minutes: 8
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: ci-ephemeral
+        ports:
+          - 5432:5432
+        options: --health-cmd "pg_isready -U postgres" --health-interval 5s --health-timeout 5s --health-retries 8
     steps:
       - uses: actions/checkout@v6
         with:
@@ -13,7 +21,11 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
       - run: python -m unittest -q
+        env:
+          TEST_DATABASE_URL: postgresql://postgres:ci-ephemeral@127.0.0.1/postgres
+      - run: python -m unittest discover -s mobile/android -p test_production.py
       - run: |
           python content/build.py
           python prepare.py

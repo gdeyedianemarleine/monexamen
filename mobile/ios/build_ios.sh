@@ -16,11 +16,16 @@ flutter analyze --no-pub
 flutter test --no-pub
 
 api="${MISSION_API:-}"
+live=false
+if [[ -n "$api" ]]; then
+  [[ "$api" =~ ^https://[A-Za-z0-9.-]+/api/lessons$ ]] || exit 2
+  live=true
+fi
 if [[ -n "$api" && "$api" != https://* ]]; then
   echo "MISSION_API doit utiliser HTTPS." >&2
   exit 2
 fi
-flutter build ios --simulator --debug --no-pub --dart-define="MISSION_API=$api"
+flutter build ios --simulator --debug --no-pub --dart-define="MISSION_API=$api" --dart-define="MISSION_LIVE=$live"
 sim_app=build/ios/iphonesimulator/Runner.app
 python3 ios/verify_ios.py --simulator "$sim_app"
 
@@ -41,7 +46,7 @@ xcodebuild test -workspace ios/Runner.xcworkspace -scheme Runner \
   -parallel-testing-enabled NO
 
 # The pinned Flutter tool stops at the Xcode archive when signing is disabled.
-flutter build ipa --release --no-codesign --no-pub --dart-define="MISSION_API=$api"
+flutter build ipa --release --no-codesign --no-pub --dart-define="MISSION_API=$api" --dart-define="MISSION_LIVE=$live"
 archive=build/ios/archive/Runner.xcarchive
 python3 ios/verify_ios.py --simulator "$sim_app" --archive "$archive"
 ditto -c -k --keepParent "$sim_app" build/ios/mission-simulateur.zip
