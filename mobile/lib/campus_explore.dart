@@ -1,0 +1,252 @@
+part of 'campus.dart';
+
+class _Explore extends StatefulWidget {
+  const _Explore(
+      {super.key,
+      required this.rows,
+      required this.initialSubject,
+      required this.kind,
+      required this.saved,
+      required this.recent,
+      required this.onKind,
+      required this.onStart,
+      required this.onLesson,
+      required this.onFavorite,
+      required this.reload,
+      required this.change,
+      required this.open});
+  final List<_Row> rows;
+  final List<String> saved, recent;
+  final String initialSubject, kind;
+  final void Function(String, String) onKind;
+  final void Function(List<_Row>, String) onStart;
+  final ValueChanged<_Row> onLesson, onFavorite;
+  final VoidCallback reload, change;
+  final ValueChanged<String> open;
+  @override
+  State<_Explore> createState() => _ExploreState();
+}
+
+class _ExploreState extends State<_Explore> {
+  late String subject = widget.initialSubject;
+  String query = '', order = 'Programme';
+  final search = TextEditingController();
+  @override
+  void dispose() {
+    search.dispose();
+    super.dispose();
+  }
+
+  String plain(String value) => value
+      .toLowerCase()
+      .replaceAll(RegExp('[éèêë]'), 'e')
+      .replaceAll(RegExp('[àâ]'), 'a')
+      .replaceAll('ô', 'o')
+      .replaceAll('ç', 'c')
+      .replaceAll(RegExp('[ïî]'), 'i');
+  @override
+  Widget build(BuildContext context) {
+    final categories = widget.rows
+        .map((r) => r['content']['subject'] as String)
+        .toSet()
+        .toList()
+      ..sort();
+    final index = _kinds.indexOf(widget.kind);
+    final lesson = index == 0;
+    final list = widget.rows.where((r) {
+      final c = r['content'];
+      if (subject.isNotEmpty && subject != c['subject']) return false;
+      if (!lesson &&
+          !(c['blocks'] as List)
+              .any((b) => ['choice', 'boolean', 'gap'].contains(b['type'])))
+        return false;
+      if (order == 'Favoris' && !widget.saved.contains(r['id'].toString()))
+        return false;
+      if (order == 'Récents' && !widget.recent.contains(r['id'].toString()))
+        return false;
+      return plain([c['title'], c['subject'], c['skill'], r['ref']?['topic']]
+              .join(' '))
+          .contains(query);
+    }).toList();
+    if (order == 'A – Z')
+      list.sort((a, b) =>
+          plain(a['content']['title']).compareTo(plain(b['content']['title'])));
+    if (order == 'Récents')
+      list.sort((a, b) => widget.recent
+          .indexOf(a['id'].toString())
+          .compareTo(widget.recent.indexOf(b['id'].toString())));
+    final label = subject.isEmpty ? 'Toutes les matières' : subject;
+    return CustomScrollView(slivers: [
+      SliverToBoxAdapter(
+          child: Padding(
+              padding: const EdgeInsets.fromLTRB(18, 14, 18, 6),
+              child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Row(children: [
+                      Expanded(
+                          child: Text('Explorer',
+                              style:
+                                  Theme.of(context).textTheme.headlineSmall)),
+                      TextButton.icon(
+                          onPressed: widget.change,
+                          icon: const Icon(Icons.school_outlined),
+                          label: Text(study.label)),
+                      IconButton(
+                          onPressed: widget.reload,
+                          tooltip: 'Actualiser',
+                          icon: const Icon(Icons.refresh))
+                    ]),
+                    const SizedBox(height: 12),
+                    TextField(
+                        controller: search,
+                        decoration: InputDecoration(
+                            hintText: 'Une notion, une matière…',
+                            prefixIcon: const Icon(Icons.search),
+                            suffixIcon: query.isEmpty
+                                ? null
+                                : IconButton(
+                                    tooltip: 'Effacer',
+                                    icon: const Icon(Icons.clear),
+                                    onPressed: () {
+                                      search.clear();
+                                      setState(() => query = '');
+                                    })),
+                        onChanged: (v) =>
+                            setState(() => query = plain(v.trim()))),
+                    const SizedBox(height: 12),
+                    Wrap(spacing: 7, runSpacing: 2, children: [
+                      for (var i = 0; i < _kinds.length; i++)
+                        ChoiceChip(
+                            showCheckmark: false,
+                            selectedColor: ink,
+                            labelStyle: TextStyle(
+                                color: index == i ? Colors.white : ink,
+                                fontWeight: FontWeight.w600),
+                            avatar: Icon(_icons[i],
+                                size: 18,
+                                color: index == i ? Colors.white : ink),
+                            label: Text(_kinds[i]),
+                            selected: index == i,
+                            onSelected: (_) =>
+                                widget.onKind(_kinds[i], subject))
+                    ]),
+                    const SizedBox(height: 10),
+                    DropdownButtonFormField<String>(
+                        initialValue: subject,
+                        isExpanded: true,
+                        decoration: const InputDecoration(
+                            labelText: 'Matière', isDense: true),
+                        items: [
+                          for (final s in ['', ...categories])
+                            DropdownMenuItem(
+                                value: s,
+                                child: Text(s == '' ? 'Toutes les matières' : s,
+                                    overflow: TextOverflow.ellipsis))
+                        ],
+                        onChanged: (s) => setState(() => subject = s ?? '')),
+                    if (study.exam == 'BAC')
+                      Padding(
+                          padding: const EdgeInsets.only(top: 8),
+                          child: Text(
+                              ['B', 'F', 'F1', 'F2', 'F4', 'GC2']
+                                      .contains(study.series)
+                                  ? 'Révisions communes uniquement. Le programme spécifique de cette série reste à compléter.'
+                                  : 'Les révisions incluent des appuis communs à plusieurs séries.',
+                              style: Theme.of(context).textTheme.bodySmall)),
+                    if (!lesson && list.isNotEmpty)
+                      Padding(
+                          padding: const EdgeInsets.only(top: 12),
+                          child: SizedBox(
+                              width: double.infinity,
+                              child: FilledButton.icon(
+                                  onPressed: () => widget.onStart(list, label),
+                                  icon: Icon(_icons[index]),
+                                  label: Text([
+                                    '',
+                                    'S’entraîner',
+                                    'Composer un devoir',
+                                    'Lancer une interrogation',
+                                    'Jouer • Cap sur Orion'
+                                  ][index])))),
+                    Row(children: [
+                      Expanded(
+                          child: Text(
+                              list.length.toString() +
+                                  (lesson ? ' cours' : ' thèmes'),
+                              style: const TextStyle(
+                                  fontWeight: FontWeight.w800))),
+                      PopupMenuButton<String>(
+                          tooltip: 'Trier les activités',
+                          initialValue: order,
+                          onSelected: (v) => setState(() => order = v),
+                          itemBuilder: (_) => [
+                                for (final mode in [
+                                  'Programme',
+                                  'A – Z',
+                                  'Favoris',
+                                  'Récents'
+                                ])
+                                  PopupMenuItem(value: mode, child: Text(mode))
+                              ],
+                          child: Padding(
+                              padding: const EdgeInsets.symmetric(vertical: 14),
+                              child: Row(children: [
+                                const Icon(Icons.sort, size: 20),
+                                const SizedBox(width: 6),
+                                Text(order)
+                              ])))
+                    ]),
+                    if (list.isEmpty)
+                      Center(
+                          child: Column(children: [
+                        const SizedBox(height: 22),
+                        const Icon(Icons.travel_explore, size: 40, color: iris),
+                        const Text('Aucun résultat pour ces filtres.'),
+                        TextButton(
+                            onPressed: () => widget.open('Annales'),
+                            child: const Text('Consulter les annales'))
+                      ]))
+                  ]))),
+      SliverList.builder(
+          itemCount: list.length,
+          itemBuilder: (context, i) {
+            final row = list[i], doc = row['content'];
+            final bookmark = widget.saved.contains(row['id'].toString());
+            return Padding(
+                padding: const EdgeInsets.fromLTRB(16, 0, 16, 10),
+                child: Material(
+                    color: mist,
+                    borderRadius: BorderRadius.circular(20),
+                    clipBehavior: Clip.antiAlias,
+                    child: ListTile(
+                        contentPadding: const EdgeInsets.fromLTRB(16, 8, 6, 8),
+                        leading: CircleAvatar(
+                            backgroundColor: Colors.white,
+                            foregroundColor: iris,
+                            child: Icon(_icons[index])),
+                        title: Text(doc['title'],
+                            style:
+                                const TextStyle(fontWeight: FontWeight.bold)),
+                        subtitle: Text([
+                          doc['subject'],
+                          if (row['reserved'] == true) 'Pass',
+                          if (row['ref']?['status'] == 'appui') 'Appui'
+                        ].join(' · ')),
+                        trailing: IconButton(
+                            tooltip: bookmark
+                                ? 'Retirer des favoris'
+                                : 'Ajouter aux favoris',
+                            icon: Icon(
+                                bookmark
+                                    ? Icons.bookmark_rounded
+                                    : Icons.bookmark_border_rounded,
+                                color: iris),
+                            onPressed: () => widget.onFavorite(row)),
+                        onTap: () => lesson
+                            ? widget.onLesson(row)
+                            : widget.onStart([row], doc['subject']))));
+          }),
+    ]);
+  }
+}

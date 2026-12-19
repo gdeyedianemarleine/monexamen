@@ -279,8 +279,13 @@ extension _PaperBrowser on _StudentState {
         panel(doc.pageHint,
             'Source · ${doc.link.host}\nTu peux copier ce lien dans ton navigateur. ${doc.isPdf ? 'Si le lecteur ignore le repère, ouvre la page ${doc.page} du PDF.' : 'Pagination indicative, susceptible de changer selon le logiciel de lecture.'}',
             child: SelectableText(doc.link.toString())),
-        if (canOpenPaper && doc.link.scheme == 'https')
-          action('Ouvrir le document source', () => openPaper(doc.link)),
+        if (canOpenPaper && isPaperUri(doc.link))
+          action('Ouvrir le document source', () async {
+            final opened = await openPaper(doc.link);
+            if (!opened && mounted)
+              notice(
+                  'Ouverture impossible. Copie le lien dans ton navigateur.');
+          }),
         action('Copier le lien ${doc.format}', () async {
           try {
             await Clipboard.setData(ClipboardData(text: doc.link.toString()));

@@ -84,7 +84,7 @@ class PassSnapshot {
 
   void openCheckout() {
     if (!passWeb || _link == null) throw StateError('Paiement indisponible.');
-    openPaper(_link);
+    openWebCheckout(_link);
   }
 
   static Future<PassSnapshot> request({String? plan, String? verify}) async {

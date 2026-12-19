@@ -43,6 +43,10 @@
       "destination": "/api/mission?endpoint=accounts"
     },
     {
+      "source": "/api/study",
+      "destination": "/api/mission?endpoint=study"
+    },
+    {
       "source": "/api/progress",
       "destination": "/api/mission?endpoint=progress"
     },

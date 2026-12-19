@@ -1,3 +1,4 @@
+import 'api_config.dart' show live;
 import 'design.dart';
 // Interactive student workspaces. Private demonstration data is never posted.
 import 'dart:async';
@@ -402,7 +403,7 @@ class _Panel extends State<_Workspace> {
                               for (int n = 51 + group * 10;
                                   n <= 60 + group * 10;
                                   n++)
-                                if (n != id)
+                                if (n != id && !(live && (n == 97 || n == 98)))
                                   ListTile(
                                       title: Text(_titles[n - 51]),
                                       trailing: const Icon(Icons.chevron_right),

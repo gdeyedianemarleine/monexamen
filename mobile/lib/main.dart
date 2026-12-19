@@ -1,3 +1,7 @@
+import 'lab3d.dart';
+import 'practice.dart';
+import 'welcome.dart';
+import 'campus.dart';
 import 'student.dart' show recordLiveResult;
 import 'design.dart';
 import 'curriculum.dart';
@@ -18,8 +22,11 @@ void main() => runApp(MaterialApp(
       title: 'MISSION BEPC & BAC',
       theme: missionTheme(),
       debugShowCheckedModeBanner: false,
-      home:
-          pilot ? const Library() : Directory(library: (_) => const Library()),
+      home: live
+          ? const WelcomeFlow(child: Campus())
+          : pilot
+              ? const Library()
+              : Directory(library: (_) => const Library()),
     ));
 
 const headings = {
@@ -358,6 +365,50 @@ class _LessonState extends State<Lesson> {
     if (remember) widget.store.setString(key, blocks[index]['id']);
   }
 
+  Future<void> editNote() async {
+    final noteKey = '$key/note';
+    String note = widget.store.getString(noteKey) ?? '';
+    final next = await showModalBottomSheet<String>(
+        context: context,
+        isScrollControlled: true,
+        showDragHandle: true,
+        useSafeArea: true,
+        builder: (context) => SingleChildScrollView(
+            padding: EdgeInsets.fromLTRB(
+                22, 0, 22, MediaQuery.viewInsetsOf(context).bottom + 24),
+            child:
+                Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Text('Mes notes', style: Theme.of(context).textTheme.titleLarge),
+              Text(doc['title']),
+              const SizedBox(height: 16),
+              TextFormField(
+                  initialValue: note,
+                  minLines: 4,
+                  maxLines: 8,
+                  maxLength: 3000,
+                  decoration:
+                      const InputDecoration(hintText: 'Ce que je retiens…'),
+                  onChanged: (v) => note = v),
+              const Text(
+                  'Sur cet appareil uniquement. Évite les informations personnelles.'),
+              const SizedBox(height: 12),
+              FilledButton(
+                  onPressed: () => Navigator.pop(context, note.trim()),
+                  child: const Text('Enregistrer'))
+            ])));
+    if (!mounted || next == null || account.id != _profile || _profile == null)
+      return;
+    final ok = next.isEmpty
+        ? await widget.store.remove(noteKey)
+        : await widget.store.setString(noteKey, next);
+    if (mounted)
+      missionToast(
+          context,
+          ok
+              ? (next.isEmpty ? 'Note effacée' : 'Note enregistrée')
+              : 'Enregistrement indisponible');
+  }
+
   Widget activity(Json b) {
     final Json d = b['data'];
     final String id = b['id'];
@@ -443,7 +494,13 @@ class _LessonState extends State<Lesson> {
       if (results[item['id']] == true) score += points;
     }
     return Scaffold(
-      appBar: AppBar(title: Text(doc['title'])),
+      appBar: AppBar(title: Text(doc['title']), actions: [
+        if (live)
+          IconButton(
+              tooltip: 'Notes du cours',
+              onPressed: editNote,
+              icon: const Icon(Icons.edit_note_rounded)),
+      ]),
       body: Center(
           child: ConstrainedBox(
               constraints: const BoxConstraints(maxWidth: 780),
@@ -500,6 +557,12 @@ class _LessonState extends State<Lesson> {
                                 activity(b),
                               ]))),
                 ),
+                if (live && doc['subject'] == 'Physique-Chimie')
+                  OutlinedButton.icon(
+                      icon: const Icon(Icons.view_in_ar),
+                      label: const Text('Expérimenter en 3D'),
+                      onPressed: () => Navigator.push(context,
+                          MaterialPageRoute(builder: (_) => const Lab3D()))),
                 if (widget.row['ref'] case final Json ref)
                   ExpansionTile(
                       title: Text(statuses[ref['status']]!),
@@ -510,6 +573,16 @@ class _LessonState extends State<Lesson> {
                       ]),
                 const SizedBox(height: 24),
                 if (live && index == blocks.length - 1 && total > 0) ...[
+                  OutlinedButton.icon(
+                      icon: const Icon(Icons.sports_esports_outlined),
+                      label: const Text('Revoir cette leçon en jouant'),
+                      onPressed: () => Navigator.push(
+                          context,
+                          MaterialPageRoute(
+                              builder: (_) => Practice(
+                                  rows: [widget.row],
+                                  kind: 'Jeux',
+                                  subject: doc['subject'])))),
                   if (remember)
                     FilledButton.tonalIcon(
                         icon: Icon(saved

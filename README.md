@@ -1,5 +1,8 @@
 # MISSION BEPC & BAC — prototype Flutter, studio et serveur
 
+
+## Version 0.8.0 · [Parcours personnalisé, évaluations et laboratoire 3D](docs/parcours.md)
+
 ## Version 0.7.0 · Révisions et espaces partagés
 
 Le [registre pédagogique](docs/validation.md) distingue 264 correspondances directes et 39 activités d’appui dans 13 disciplines. Les 303 révisions originales incluent 12 remplacements. Aucun visa institutionnel n’est revendiqué. Les [espaces partagés](docs/community-live.md) fonctionnent sur invitation. Consulter les [contrôles techniques](docs/audit.md) et la [recette sur appareils](docs/appareils.md) avant tout élargissement du pilote.

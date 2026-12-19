@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'paper_link_stub.dart'
+    if (dart.library.js_interop) 'paper_link_web.dart';
 
 const statuses = {
   'revision': 'Révision ciblée',
@@ -13,21 +15,52 @@ class SourceLink extends StatelessWidget {
   final String url;
   const SourceLink(this.url, {super.key});
   @override
-  Widget build(BuildContext context) => ListTile(
-        contentPadding: EdgeInsets.zero,
-        title: Text('DPFC · Page ${Uri.parse(url).fragment.split('=').last}'),
-        subtitle: SelectableText(url),
-        trailing: IconButton(
-          icon: const Icon(Icons.copy),
-          tooltip: 'Copier le lien du PDF',
-          onPressed: () async {
-            await Clipboard.setData(ClipboardData(text: url));
-            if (context.mounted)
-              ScaffoldMessenger.of(context)
-                  .showSnackBar(const SnackBar(content: Text('Lien copié')));
-          },
-        ),
-      );
+  Widget build(BuildContext context) {
+    final uri = Uri.tryParse(url);
+    final page = uri?.fragment.split('=').last;
+    void notify(String text) {
+      if (context.mounted) {
+        ScaffoldMessenger.of(context)
+            .showSnackBar(SnackBar(content: Text(text)));
+      }
+    }
+
+    return ListTile(
+      contentPadding: EdgeInsets.zero,
+      title: Text(page == null || page.isEmpty ? 'DPFC' : 'DPFC · Page $page'),
+      subtitle: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          SelectableText(url),
+          Wrap(children: [
+            if (canOpenPaper && uri != null && isPaperUri(uri))
+              TextButton.icon(
+                icon: const Icon(Icons.open_in_new),
+                onPressed: () async {
+                  if (!await openPaper(uri)) {
+                    notify(
+                        'Ouverture impossible. Copie le lien dans ton navigateur.');
+                  }
+                },
+                label: const Text('Ouvrir'),
+              ),
+            TextButton.icon(
+              icon: const Icon(Icons.copy),
+              onPressed: () async {
+                try {
+                  await Clipboard.setData(ClipboardData(text: url));
+                  notify('Lien copié');
+                } on PlatformException {
+                  notify('Sélectionne le lien pour le copier.');
+                }
+              },
+              label: const Text('Copier le lien du PDF'),
+            ),
+          ]),
+        ],
+      ),
+    );
+  }
 }
 
 class Progression extends StatefulWidget {

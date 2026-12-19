@@ -39,6 +39,12 @@ class Account extends ChangeNotifier {
   Future<http.Response> community({required Map<String, dynamic> body}) =>
       _authenticated('community', 'POST', body);
 
+  Future<http.Response> studyRequest(Map<String, dynamic> body) async {
+    final response = await _authenticated('study', 'POST', body);
+    if (response.statusCode == 401) _clear();
+    return response;
+  }
+
   Future<void> erase(String password) async {
     final response = await _authenticated(
         'accounts', 'POST', {'action': 'erase', 'secret': password});

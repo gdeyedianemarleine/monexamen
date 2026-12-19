@@ -12,13 +12,26 @@ from accounts import authenticate, AccountError
 from approvals import digest
 
 
+SERIES = frozenset("A A1 A2 B C D E F F1 F2 F4 GC2".split())
+
+
+def valid_scope(entry):
+    if "series" not in entry:
+        return True
+    scope = entry["series"]
+    return (isinstance(scope, list) and 0 < len(scope) <= len(SERIES)
+            and all(isinstance(item, str) and item in SERIES for item in scope)
+            and len(set(scope)) == len(scope))
+
+
 def visas():
     entries = json.loads(os.getenv("MISSION_VISAS", "{}"))
     if not isinstance(entries, dict):
         raise ValueError("Registre invalide.")
     for key, entry in entries.items():
         if (not re.fullmatch("[a-f0-9]{64}", key) or not isinstance(entry, dict)
-                or set(entry) != {"visa", "date", "access"}
+                or set(entry) - {"series"} != {"visa", "date", "access"}
+                or not valid_scope(entry)
                 or not isinstance(entry["visa"], str) or not entry["visa"].strip()
                 or not isinstance(entry["date"], str)
                 or date.fromisoformat(entry["date"]) > date.today()
@@ -46,7 +59,12 @@ def released(rows, access):
         key = digest(row["content"])
         if key in entries:
             if entries[key]["access"] == access:
-                selected.append(row)
+                result = dict(row)
+                if key in revisions:
+                    result.update(ref=revisions[key]["ref"], order=revisions[key]["number"])
+                if "series" in entries[key]:
+                    result["series"] = entries[key]["series"]
+                selected.append(result)
         elif access == "free" and key in revisions:
             meta = revisions[key]
             selected.append({**row, "ref": meta["ref"], "order": meta["number"]})

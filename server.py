@@ -411,6 +411,7 @@ class Handler(BaseHTTPRequestHandler):
             self.operation = {
                 "accounts": "account",
                 "progress": "progress",
+                "study": "study",
                 "lessons": "catalog",
                 "validate": "validate",
             }.get(self.path[5:], "api")
@@ -660,6 +661,12 @@ class Handler(BaseHTTPRequestHandler):
 
     def write(self):
         auth = self.headers.get("Authorization", "")
+        if self.path == "/api/study":
+            import study_api
+            body = self.body(4096)
+            with closing(connect()) as db, db:
+                result = study_api.handle(db, auth, body)
+            return self.respond(result)
         if self.path == "/api/community":
             import community_api
             body = self.body(8192)

@@ -2,11 +2,11 @@ import 'dart:math' as math;
 import 'dart:ui' as ui;
 import 'package:flutter/material.dart';
 
-const ink = Color(0xff162348);
-const iris = Color(0xff5145cd);
+const ink = Color(0xff181626);
+const iris = Color(0xff6746f6);
 const jade = Color(0xff08776e);
 const sun = Color(0xffffc95e);
-const mist = Color(0xfff4f6fc);
+const mist = Color(0xfff8f8fc);
 const edge = Color(0xffdce2f1);
 
 ThemeData missionTheme({bool dark = false, bool contrast = false}) {

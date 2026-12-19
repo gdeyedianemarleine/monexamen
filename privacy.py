@@ -21,8 +21,10 @@ def erase(db, auth, body):
         raise AccountError(401, "Session expirée.")
     import support_api
     import community_api
+    import study_api
     support_api._initialize(db)
     community_api.erase(db, uid)
+    study_api.erase(db, uid)
     db.execute("""CREATE TABLE IF NOT EXISTS progress(
         learner TEXT PRIMARY KEY, version INTEGER NOT NULL, data TEXT NOT NULL)""")
     db.execute("DELETE FROM progress WHERE learner=?", (uid,))

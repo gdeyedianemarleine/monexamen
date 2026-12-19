@@ -1,3 +1,4 @@
+import 'study.dart';
 import 'api_config.dart' show live, endpoint;
 import 'tools.dart' show clearWorkspace;
 import 'design.dart';
@@ -162,6 +163,14 @@ class _StudentState extends State<_Student> with WidgetsBindingObserver {
       _issued = null;
     }
     if (!s.ready) await s.loading;
+    if (live && s.current && study.exam.isNotEmpty) {
+      s.values['exam'] = study.exam;
+      s.values['series'] = study.series;
+      if (id == 41) {
+        examsView.changeExam(study.exam);
+        examsView.series = study.series.isEmpty ? null : study.series;
+      }
+    }
     if (group == 2 || group == 3 || id == 18 || id == 19 || id == 11)
       await loadCourses();
     if (id >= 41 && id <= 46) {

@@ -10,6 +10,7 @@ import sqlite3
 from contextlib import contextmanager
 
 from community_api import SCHEMA as COMMUNITY_SCHEMA
+from study_api import SCHEMA as STUDY_SCHEMA
 
 # Both bootstrap and writes take the same transaction-level lock. Unlike
 # session locks this works through a transaction pool and releases on rollback.
@@ -67,6 +68,10 @@ CREATE TABLE IF NOT EXISTS genius_transactions(
 );
 CREATE TABLE IF NOT EXISTS genius_deliveries(delivery TEXT PRIMARY KEY);
 CREATE TABLE IF NOT EXISTS mission_schema_v2 (installed_at timestamptz DEFAULT now());
+"""
+
+_SCHEMA_V3 = ";\n".join(STUDY_SCHEMA) + """;
+CREATE TABLE IF NOT EXISTS mission_schema_v3 (installed_at timestamptz DEFAULT now());
 """
 
 # Only SQLite schema statements for these objects may be skipped. PostgreSQL
@@ -210,19 +215,21 @@ def connect(url):
             row_factory=_rows,
         )
         try:
-            check = "SELECT to_regclass('mission_schema_v2')"
-            if raw.execute(check).fetchone()[0] is None:
+            migrations = (_SCHEMA, _SCHEMA_V2, _SCHEMA_V3)
+
+            def installed(version):
+                name = f"mission_schema_v{version}"
+                return (
+                    raw.execute("SELECT to_regclass(%s)", (name,)).fetchone()[0]
+                    is not None
+                )
+
+            if not installed(len(migrations)):
                 with raw.transaction():
                     raw.execute(_LOCK)
-                    if raw.execute(check).fetchone()[0] is None:
-                        if (
-                            raw.execute(
-                                "SELECT to_regclass('mission_schema_v1')"
-                            ).fetchone()[0]
-                            is None
-                        ):
-                            raw.execute(_SCHEMA)
-                        raw.execute(_SCHEMA_V2)
+                    for version, migration in enumerate(migrations, 1):
+                        if not installed(version):
+                            raw.execute(migration)
             return _Store(raw)
         except BaseException:
             raw.close()
