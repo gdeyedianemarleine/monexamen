@@ -2508,5 +2508,257 @@
       "A1",
       "A2"
     ]
+  },
+  "93d2206cd82ccce623d2d272d3cc20db44b9fd406e600c1429b006518d8a7b65": {
+    "number": 582,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC G1 · Entraînement MISSION",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://help.libreoffice.org/latest/fr/text/swriter/guide/form_letters_main.html"
+      ]
+    },
+    "series": [
+      "G1"
+    ]
+  },
+  "c3a6bcf8206d7df867b7042c4a32c8c8d8a1262f8dd77139131bb2bf95a39f69": {
+    "number": 583,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC G1 · Entraînement MISSION",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://help.libreoffice.org/latest/fr/text/scalc/guide/relativ_absolut_ref.html"
+      ]
+    },
+    "series": [
+      "G1"
+    ]
+  },
+  "2676f64b6ec4c144432c74772b33d2d032517fcc93d89c908b554919c05960c1": {
+    "number": 584,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC G1 · Entraînement MISSION",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://help.libreoffice.org/latest/fr/text/scalc/guide/validity.html"
+      ]
+    },
+    "series": [
+      "G1"
+    ]
+  },
+  "a0b3a936285b6ecda6f428dea3582c4cf1148c50b2e467bb5e76e8732355da33": {
+    "number": 585,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC G1 · Entraînement MISSION",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://help.libreoffice.org/latest/fr/text/scalc/guide/database_filter.html"
+      ]
+    },
+    "series": [
+      "G1"
+    ]
+  },
+  "de4af72bce851359b83150805014839f3f8641f4643a7b9258be862ad5ecfe8c": {
+    "number": 586,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC G2 · Entraînement MISSION",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://openstax.org/books/principles-managerial-accounting/pages/4-5-compute-the-cost-of-a-job-using-job-order-costing"
+      ]
+    },
+    "series": [
+      "G2"
+    ]
+  },
+  "136cb6149a2aa96f34f408febdda384badf9c5cfd2919faa0d9c54a15e86c6c9": {
+    "number": 587,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC G2 · Entraînement MISSION",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://openstax.org/books/principles-managerial-accounting/pages/7-3-prepare-financial-budgets"
+      ]
+    },
+    "series": [
+      "G2"
+    ]
+  },
+  "56a2160e0fb3c3bdd4e9b696fd25d11e97a6f485f2b8759c0d50f9e3b251e7ff": {
+    "number": 588,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC G2 · Entraînement MISSION",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://openstax.org/books/principles-managerial-accounting/pages/8-2-compute-and-evaluate-materials-variances"
+      ]
+    },
+    "series": [
+      "G2"
+    ]
+  },
+  "e2f0e1de5a5fac1c9fd9673b6136345632f913d0dd5a985e3073baac0c042ba0": {
+    "number": 589,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC G2 · Entraînement MISSION",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://openstax.org/books/principles-managerial-accounting/pages/10-2-evaluate-and-determine-whether-to-accept-or-reject-a-special-order"
+      ]
+    },
+    "series": [
+      "G2"
+    ]
+  },
+  "6625e08c7b392114844e2f149f6c1bf7fa1c5a899c2036b6d66df119299ebfed": {
+    "number": 590,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC GC2 · Appui transversal",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://www.statlect.com/mathematical-tools/combinations"
+      ]
+    },
+    "series": [
+      "GC2"
+    ]
+  },
+  "477a732aba27f9e44a7dfdb9132bfc9f7f425ae8f9d3da359e6f8fd24ebdec53": {
+    "number": 591,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC GC2 · Appui transversal",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://www.statlect.com/fundamentals-of-probability/conditional-probability"
+      ]
+    },
+    "series": [
+      "GC2"
+    ]
+  },
+  "41e838157bcc21c7825352126680768191ec412ce34a121e1b4a3c5adc6b7c2d": {
+    "number": 592,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC GC2 · Appui transversal",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://www.statlect.com/fundamentals-of-probability/independent-events"
+      ]
+    },
+    "series": [
+      "GC2"
+    ]
+  },
+  "a04dc0c207c31f3386eba12918d2cc2281c658c06631f89a0651c2cdaef4ebc5": {
+    "number": 593,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC GC2 · Appui transversal",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://www.statlect.com/fundamentals-of-probability/expected-value"
+      ]
+    },
+    "series": [
+      "GC2"
+    ]
+  },
+  "0e1ef9b1f73b2e1a15294cb704c55ca73188b76b695f03744b68b23fa373f296": {
+    "number": 594,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC B · Entraînement MISSION",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://openstax.org/books/principles-economics-3e/pages/12-1-the-economics-of-pollution"
+      ]
+    },
+    "series": [
+      "B"
+    ]
+  },
+  "8d08f8ed369d7b5835aef1a14962d67e8b4e21fc4d9553669a7bfe3fcbbeccec": {
+    "number": 595,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC F · Appui transversal",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://openstax.org/books/college-physics-2e/pages/17-3-sound-intensity-and-sound-level"
+      ]
+    },
+    "series": [
+      "F"
+    ]
+  },
+  "9012e33db96c4be9a8faff8e3a1287e426584c6e5b6992cbf1d2b225da827f42": {
+    "number": 596,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC F1 · Entraînement MISSION",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://openstax.org/books/college-physics-2e/pages/10-4-rotational-kinetic-energy-work-and-energy-revisited"
+      ]
+    },
+    "series": [
+      "F1"
+    ]
+  },
+  "cdecf57595a8e68e753a21c036d454c6577f43aac7409f6e77fc431416f6ddf0": {
+    "number": 597,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC F2 · Entraînement MISSION",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://openstax.org/books/college-physics-2e/pages/22-6-the-hall-effect"
+      ]
+    },
+    "series": [
+      "F2"
+    ]
+  },
+  "f7c114664b9be690dbc24abbee4bbe86aa154dab87a57ef2a98948fc0e8dba22": {
+    "number": 598,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC F3 · Entraînement MISSION",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://openstax.org/books/college-physics-2e/pages/23-9-inductance"
+      ]
+    },
+    "series": [
+      "F3"
+    ]
+  },
+  "c1d6196a2b31f09c3500a04cf942f13b64c29090653a9de5f12edf61f6ff4a8f": {
+    "number": 599,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC F4 · Entraînement MISSION",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://openstax.org/books/college-physics-2e/pages/11-7-archimedes-principle"
+      ]
+    },
+    "series": [
+      "F4"
+    ]
   }
 }

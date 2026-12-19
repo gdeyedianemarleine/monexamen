@@ -22,9 +22,9 @@ Les activités générées dans ce studio restent locales. Pour lire les trois
 exercices déjà mis en ligne, cherchez « Partiel de décembre » dans Explorer
 sur https://monexamen.vercel.app/app/ avec le niveau 3e BEPC.
 
-Les 862 extraits ne sont pas des transcriptions certifiées. Une partie provient
+Les 890 extraits ne sont pas des transcriptions certifiées. Une partie provient
 de la reconnaissance optique. Vérifiez les signes, les fractions, les tableaux
-et les dessins sur les pages d’origine. Les 581 activités sont déjà intégrées.
+et les dessins sur les pages d’origine. Les 599 activités sont déjà intégrées.
 Aucun compte élève ni mot de passe de production ne figure dans cette copie.
 
 Pour quitter, déconnectez-vous puis utilisez Ctrl+C dans le terminal. Sauvegardez
@@ -46,3 +46,11 @@ Un élément vide ou non pris en charge est signalé. Les réceptions sont
 réutilisées à la prochaine exécution. Les lots déjà traités ne doivent pas
 être importés deux fois. Pour utiliser un autre dossier public, configurez
 MISSION_DRIVE_FOLDER avec son identifiant avant le lancement.
+
+ANNALES G1 ET G2
+
+Le dossier bibliotheque-privee/Annales-G contient les sujets et corrigés en PDF.
+Dans la base pédagogique, recherchez « BAC G2 2026 » puis « Sélectionner le duo ».
+Les deux barèmes incomplets de 2026 sont consultables séparément. La génération
+utilise la solution rédigée pour le sujet complet. Relisez les réponses, surtout
+les calculs et les graphiques. Les solutions MISSION ne sont pas officielles.

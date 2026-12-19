@@ -5,10 +5,10 @@
     "build_number": "11",
     "package_name": "mission_reader"
   },
-  "sha256": "aa3f9cff91d03466f6ca2450dbdf5b5a4d4fb12e78f4b9a8f55d97115df0361a",
+  "sha256": "427c9b470cc9da5c489b345d528508b2be4f38f7d40d7ea76e82938cb92b23a3",
   "localImages": true,
   "viewport": "390 × 844",
-  "catalog": 581,
+  "catalog": 599,
   "permissions": true,
   "routes": 150,
   "interactions": 150,
