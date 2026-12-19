@@ -64,8 +64,66 @@ SCHEMA = (
 )
 
 
+WORK_SCHEMA = (
+    """CREATE TABLE IF NOT EXISTS community_tasks(
+        id TEXT PRIMARY KEY NOT NULL,
+        class_id TEXT NOT NULL REFERENCES community_classes(id) ON DELETE CASCADE,
+        author TEXT NOT NULL REFERENCES community_members(id) ON DELETE CASCADE,
+        category TEXT NOT NULL, title TEXT NOT NULL, prompt TEXT NOT NULL,
+        created BIGINT NOT NULL, due BIGINT NOT NULL, closed INTEGER NOT NULL DEFAULT 0,
+        UNIQUE(class_id,title))""",
+    """CREATE TABLE IF NOT EXISTS community_papers(
+        id TEXT PRIMARY KEY NOT NULL,
+        task TEXT NOT NULL REFERENCES community_tasks(id) ON DELETE CASCADE,
+        student TEXT NOT NULL REFERENCES community_members(id) ON DELETE CASCADE,
+        answer TEXT NOT NULL, submitted BIGINT NOT NULL, UNIQUE(task,student))""",
+    """CREATE TABLE IF NOT EXISTS community_feedback(
+        paper TEXT PRIMARY KEY NOT NULL REFERENCES community_papers(id) ON DELETE CASCADE,
+        assessor TEXT NOT NULL REFERENCES community_members(id) ON DELETE CASCADE,
+        score INTEGER NOT NULL CHECK(score BETWEEN 0 AND 20),
+        note TEXT NOT NULL, graded BIGINT NOT NULL)""",
+    """CREATE TABLE IF NOT EXISTS community_goals(
+        link TEXT PRIMARY KEY NOT NULL REFERENCES community_links(id) ON DELETE CASCADE,
+        target INTEGER NOT NULL, state TEXT NOT NULL)""",
+)
+
+_SQLITE_CLEANUP = (
+    """CREATE TRIGGER IF NOT EXISTS community_drop_task AFTER DELETE ON community_tasks
+       BEGIN DELETE FROM community_papers WHERE task=OLD.id; END""",
+    """CREATE TRIGGER IF NOT EXISTS community_drop_paper AFTER DELETE ON community_papers
+       BEGIN DELETE FROM community_feedback WHERE paper=OLD.id; END""",
+    """CREATE TRIGGER IF NOT EXISTS community_drop_member AFTER DELETE ON community_members
+       BEGIN
+         DELETE FROM community_tasks WHERE author=OLD.id;
+         DELETE FROM community_papers WHERE student=OLD.id;
+         DELETE FROM community_feedback WHERE assessor=OLD.id;
+       END""",
+    """CREATE TRIGGER IF NOT EXISTS community_drop_link AFTER DELETE ON community_links
+       BEGIN DELETE FROM community_goals WHERE link=OLD.id; END""",
+)
+
+_WORK = {
+    "work": "id",
+    "taskView": "id",
+    "publishTask": "id category title prompt due",
+    "submitPaper": "id answer",
+    "gradePaper": "id score note",
+    "closeTask": "id",
+    "deleteTask": "id",
+}
+FIELDS.update(_WORK)
+FIELDS.update(
+    {
+        "renameClass": "id school name",
+        "proposeGoal": "id target",
+        "answerGoal": "id accept",
+        "removeGoal": "id",
+    }
+)
+
+
 def _initialize(db):
-    for sql in SCHEMA:
+    for sql in SCHEMA + WORK_SCHEMA + _SQLITE_CLEANUP:
         db.execute(sql)
     db.execute("""CREATE TABLE IF NOT EXISTS progress(
         learner TEXT PRIMARY KEY, version INTEGER NOT NULL, data TEXT NOT NULL)""")
@@ -226,7 +284,17 @@ def _summary(db, user):
         if role == "student" and viewer != "student":
             member["report"] = report(uid)
         group["members"].append(member)
-    return dict(parents=parents, children=children, classes=list(classes.values()))
+    goals = [
+        dict(r)
+        for r in db.execute(
+            """SELECT g.link,g.target,g.state FROM community_goals g
+        JOIN community_links l ON l.id=g.link WHERE l.guardian=? OR l.child=?""",
+            (user, user),
+        )
+    ]
+    return dict(
+        parents=parents, children=children, classes=list(classes.values()), goals=goals
+    )
 
 
 def _admin(db, now, offset):
@@ -254,6 +322,19 @@ def _admin(db, now, offset):
         (now - AUDIT_TTL,),
     )
     return dict(
+        teaching=dict(
+            db.execute(
+                """SELECT
+            (SELECT count(*) FROM community_tasks) AS tasks,
+            (SELECT count(*) FROM community_papers) AS papers,
+            (SELECT count(*) FROM community_feedback) AS grades,
+            (SELECT count(*) FROM community_members WHERE role='teacher') AS teachers,
+            (SELECT count(*) FROM community_members WHERE role='student') AS students,
+            (SELECT count(*) FROM community_members WHERE role='owner') AS owners,
+            (SELECT count(*) FROM community_invites WHERE expires>?) AS invitations""",
+                (now,),
+            ).fetchone()
+        ),
         accounts=counts[0],
         sessions=counts[1],
         links=counts[2],
@@ -365,6 +446,252 @@ def _create(db, user, body, auth):
     return cid
 
 
+def _content(raw, auth):
+    _check(isinstance(raw, str), 422, "Texte requis.")
+    text = raw.replace("\r\n", "\n").strip()
+    _check(
+        0 < len(text) <= 1500
+        and auth.removeprefix("Bearer ") not in text
+        and all(ch == "\n" or unicodedata.category(ch)[0] != "C" for ch in text),
+        422,
+        "Saisissez un texte de 1 à 1 500 caractères.",
+    )
+    return text
+
+
+def _task_rows(db, cid, member, teaching, selected):
+    # No other learner's answer, identity or score is returned to students.
+    scope = "" if teaching else " AND p.student=?"
+    params = (cid,) if teaching else (member, cid)
+    rows = db.execute(
+        """SELECT t.id,t.category,t.title,t.created,t.due,t.closed,t.author,
+            count(p.id) AS submitted,count(f.paper) AS graded
+            FROM community_tasks t
+            LEFT JOIN community_papers p ON p.task=t.id"""
+        + scope
+        + """
+            LEFT JOIN community_feedback f ON f.paper=p.id
+            WHERE t.class_id=? GROUP BY t.id,t.category,t.title,t.created,t.due,t.closed,t.author
+            ORDER BY t.created DESC,t.id""",
+        params,
+    )
+    tasks = []
+    for row in rows:
+        task = dict(row)
+        task["mine"] = task.pop("author") == member
+        tasks.append(task)
+    view = {"tasks": tasks}
+    if selected:
+        prompt = db.execute(
+            "SELECT prompt FROM community_tasks WHERE id=? AND class_id=?",
+            (selected, cid),
+        ).fetchone()
+        _check(prompt)
+        papers = db.execute(
+            """SELECT p.id,l.alias,p.answer,p.submitted,f.score,f.note,f.graded
+               FROM community_papers p
+               JOIN community_members m ON m.id=p.student
+               JOIN learners l ON l.id=m.learner
+               LEFT JOIN community_feedback f ON f.paper=p.id
+               WHERE p.task=?""" + scope + " ORDER BY p.submitted,p.id",
+            (selected,) if teaching else (selected, member),
+        )
+        view.update(
+            selected=selected, prompt=prompt[0], papers=[dict(p) for p in papers]
+        )
+    return view
+
+
+def _classwork(db, user, auth, body, now):
+    action, ref = body["action"], body["id"]
+    selected = None
+    cid = ref
+    if action not in ("work", "publishTask"):
+        if action == "gradePaper":
+            paper = db.execute(
+                "SELECT task FROM community_papers WHERE id=?", (ref,)
+            ).fetchone()
+            _check(paper)
+            selected = paper[0]
+        else:
+            selected = ref
+        task = db.execute(
+            "SELECT class_id,author,category,due,closed FROM community_tasks WHERE id=?",
+            (selected,),
+        ).fetchone()
+        _check(task)
+        cid = task[0]
+    row = db.execute(
+        "SELECT id,role FROM community_members WHERE class_id=? AND learner=?",
+        (cid, user),
+    ).fetchone()
+    _check(row)
+    member, role = row
+    teaching = role in ("owner", "teacher")
+    if action == "publishTask":
+        _check(teaching, 403, "Réservé à l’équipe pédagogique de cette classe.")
+        _limit(db, 60, "SELECT count(*) FROM community_tasks WHERE class_id=?", cid)
+        title = _label(body["title"], auth)
+        _check(
+            not db.execute(
+                "SELECT 1 FROM community_tasks WHERE class_id=? AND title=?",
+                (cid, title),
+            ).fetchone(),
+            409,
+            "Ce titre existe déjà dans cette classe.",
+        )
+        category = body["category"]
+        due = body["due"]
+        _check(
+            category in ("lesson", "exercise", "exam", "resource"),
+            422,
+            "Type d’activité invalide.",
+        )
+        _check(
+            type(due) is int
+            and (
+                due == 0
+                or (category in ("exercise", "exam") and now < due <= now + 366 * 86400)
+            ),
+            422,
+            "Choisissez une échéance future dans les 366 jours.",
+        )
+        ref = selected = secrets.token_hex(16)
+        db.execute(
+            """INSERT INTO community_tasks(id,class_id,author,category,title,prompt,created,due)
+            VALUES(?,?,?,?,?,?,?,?)""",
+            (
+                ref,
+                cid,
+                member,
+                category,
+                title,
+                _content(body["prompt"], auth),
+                now,
+                due,
+            ),
+        )
+    elif action == "submitPaper":
+        _check(role == "student", 403, "Réservé aux élèves inscrits.")
+        _check(
+            task[2] in ("exercise", "exam")
+            and not task[4]
+            and (not task[3] or now < task[3]),
+            409,
+            "Cette activité ne reçoit plus de copies.",
+        )
+        _check(
+            not db.execute(
+                "SELECT 1 FROM community_papers WHERE task=? AND student=?",
+                (selected, member),
+            ).fetchone(),
+            409,
+            "Copie déjà remise.",
+        )
+        ref = secrets.token_hex(16)
+        db.execute(
+            "INSERT INTO community_papers VALUES(?,?,?,?,?)",
+            (ref, selected, member, _content(body["answer"], auth), now),
+        )
+    elif action == "gradePaper":
+        _check(teaching, 403, "Correction réservée à l’équipe de cette classe.")
+        score = body["score"]
+        _check(
+            type(score) is int and 0 <= score <= 20,
+            422,
+            "Note entière de 0 à 20 attendue.",
+        )
+        _check(
+            not db.execute(
+                "SELECT 1 FROM community_feedback WHERE paper=?", (ref,)
+            ).fetchone(),
+            409,
+            "Cette copie a déjà été corrigée.",
+        )
+        db.execute(
+            "INSERT INTO community_feedback VALUES(?,?,?,?,?)",
+            (ref, member, score, _content(body["note"], auth), now),
+        )
+    elif action in ("closeTask", "deleteTask"):
+        _check(
+            role == "owner" or member == task[1],
+            403,
+            "Réservé au responsable ou à l’auteur.",
+        )
+        if action == "deleteTask":
+            db.execute("DELETE FROM community_tasks WHERE id=?", (selected,))
+            selected = None
+        else:
+            _check(
+                task[2] in ("exercise", "exam") and not task[4],
+                409,
+                "Clôture impossible.",
+            )
+            db.execute("UPDATE community_tasks SET closed=1 WHERE id=?", (selected,))
+    return ref, _task_rows(db, cid, member, teaching, selected)
+
+
+def _goal(db, user, body):
+    ref = body["id"]
+    link = db.execute(
+        """SELECT child,guardian FROM community_links
+         WHERE id=? AND (child=? OR guardian=?)""",
+        (ref, user, user),
+    ).fetchone()
+    _check(link)
+    if body["action"] == "proposeGoal":
+        _check(link[1] == user, 403, "Proposition réservée au parent associé.")
+        target = body["target"]
+        _check(
+            type(target) is int and 1 <= target <= 100,
+            422,
+            "Objectif de 1 à 100 tentatives.",
+        )
+        _check(
+            not db.execute(
+                "SELECT 1 FROM community_goals WHERE link=?", (ref,)
+            ).fetchone(),
+            409,
+            "Un objectif est déjà associé à ce lien.",
+        )
+        db.execute("INSERT INTO community_goals VALUES(?,?,'pending')", (ref, target))
+    elif body["action"] == "answerGoal":
+        _check(link[0] == user, 403, "Réponse réservée à l’élève.")
+        _check(type(body["accept"]) is bool, 422, "Réponse attendue.")
+        state = "accepted" if body["accept"] else "declined"
+        _check(
+            db.execute(
+                """UPDATE community_goals SET state=?
+            WHERE link=? AND state='pending'""",
+                (state, ref),
+            ).rowcount,
+            409,
+            "Proposition indisponible.",
+        )
+    else:
+        _check(db.execute("DELETE FROM community_goals WHERE link=?", (ref,)).rowcount)
+
+
+def _rename(db, user, auth, body):
+    cid = body["id"]
+    school, name = (_label(body[k], auth) for k in ("school", "name"))
+    _check(
+        not db.execute(
+            """SELECT id FROM community_classes WHERE owner=? AND school=? AND name=?
+        AND id<>?""",
+            (user, school, name, cid),
+        ).fetchone(),
+        409,
+        "Cette classe existe déjà.",
+    )
+    _check(
+        db.execute(
+            """UPDATE community_classes SET school=?,name=? WHERE owner=? AND id=?""",
+            (school, name, user, cid),
+        ).rowcount
+    )
+
+
 def handle(db, auth, body, role=None):
     """Role is supplied only by the HTTP authorization layer."""
     action = _validate(body, role)
@@ -374,7 +701,11 @@ def handle(db, auth, body, role=None):
         accounts.initialize(db)
         _initialize(db)
     with db:
-        db.execute("BEGIN" if action in ("summary", "admin") else "BEGIN IMMEDIATE")
+        db.execute(
+            "BEGIN"
+            if action in ("summary", "admin", "work", "taskView")
+            else "BEGIN IMMEDIATE"
+        )
         if role is None:
             user = accounts.authenticate(db, {"action": "session"}, auth, "")["id"]
         else:
@@ -384,10 +715,23 @@ def handle(db, auth, body, role=None):
             return _admin(db, now, body.get("offset", 0))
         if action == "summary":
             return _summary(db, user)
+        if action in ("work", "taskView"):
+            return _classwork(db, user, auth, body, now)[1]
         db.execute("DELETE FROM community_invites WHERE expires<=?", (now,))
         extra = {}
         target = body.get("id", "")
-        if action in ("parentCode", "cancelParentCode", "classCode", "cancelClassCode"):
+        if action in _WORK:
+            target, extra = _classwork(db, user, auth, body, now)
+        elif action in ("proposeGoal", "answerGoal", "removeGoal"):
+            _goal(db, user, body)
+        elif action == "renameClass":
+            _rename(db, user, auth, body)
+        elif action in (
+            "parentCode",
+            "cancelParentCode",
+            "classCode",
+            "cancelClassCode",
+        ):
             extra = _invite(db, user, body, now)
         elif action in ("linkParent", "joinClass"):
             target = _join(db, user, action, body["code"], now)
@@ -426,4 +770,6 @@ def handle(db, auth, body, role=None):
         db.execute("DELETE FROM community_audit WHERE at<?", (now - AUDIT_TTL,))
         if action in ADMIN:
             return _admin(db, now, 0)
+        if action in _WORK:
+            return extra
         return {**_summary(db, user), **extra}

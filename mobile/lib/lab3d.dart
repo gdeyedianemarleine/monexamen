@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'lab3d_model.dart';
+import 'lab3d_scenario.dart';
 import 'lab3d_painter.dart';
 import 'lab3d_assistant.dart';
 
@@ -21,6 +22,95 @@ class _LabState extends State<Lab3D> with SingleTickerProviderStateMixin {
       vsync: this, value: p.scene == LabScene.orbit ? 0.78 : 0.39);
   late LabPhysics p = LabPhysics(LabScene.from(widget.initialModel));
   final coachKey = GlobalKey();
+  final sceneKey = GlobalKey();
+  LabScenario? scenario;
+  bool? prediction;
+  void clearScenario() {
+    scenario = null;
+    prediction = null;
+    reveal = false;
+    response = null;
+  }
+
+  Future<void> generate(BuildContext localContext) async {
+    FocusScope.of(context).unfocus();
+    setState(() => clock.stop());
+    final result = await showModalBottomSheet<LabScenario>(
+        context: localContext,
+        isScrollControlled: true,
+        showDragHandle: true,
+        builder: (_) => ScenarioPicker(p.scene));
+    if (!mounted || result == null) return;
+    setState(() {
+      clearScenario();
+      update(result.start);
+      scenario = result;
+      resetCamera();
+      clock.value = p.scene == LabScene.orbit ? 0.78 : 0.39;
+      rate = 1;
+    });
+    final target = sceneKey.currentContext;
+    if (target != null) Scrollable.ensureVisible(target);
+  }
+
+  Widget mission(LabScenario task) {
+    final compare = task.goal == 'compare';
+    final correct = compare ? prediction == task.increasing : task.reached(p);
+    return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+      Row(children: [
+        Expanded(
+            child: title(
+                correct ? Icons.check_circle_outline : Icons.flag_outlined,
+                correct
+                    ? 'Défi réussi !'
+                    : task.online
+                        ? 'Scénario IA • à vérifier'
+                        : 'Scénario local')),
+        icon('Quitter le scénario', Icons.close, clearScenario)
+      ]),
+      Text(task.context, style: const TextStyle(color: _muted)),
+      const SizedBox(height: 8),
+      Text(task.task),
+      if (compare) ...[
+        Wrap(spacing: 8, children: [
+          for (final answer in [true, false])
+            ChoiceChip(
+                label: Text(answer ? 'Elle augmente' : 'Elle diminue'),
+                selected: prediction == answer,
+                onSelected: (_) => setState(() {
+                      prediction = answer;
+                      update(task.end);
+                      clock.value = 0;
+                    })),
+        ]),
+        if (prediction != null) ...[
+          Semantics(
+              liveRegion: true,
+              child: Text(
+                  '${correct ? 'Exact !' : 'Revois les deux essais.'} ${task.comparison}',
+                  style: const TextStyle(color: _mint))),
+          Wrap(spacing: 8, children: [
+            for (final entry
+                in {'Essai A': task.start, 'Essai B': task.end}.entries)
+              OutlinedButton(
+                  onPressed: () => setState(() {
+                        update(entry.value);
+                        clock.value = 0;
+                      }),
+                  child: Text(entry.key)),
+          ]),
+        ]
+      ] else ...[
+        if (correct)
+          Text(task.comparison, style: const TextStyle(color: _mint)),
+        if (reveal) Text(task.hint, style: const TextStyle(color: _mint)),
+        TextButton(
+            onPressed: () => setState(() => reveal = !reveal),
+            child: Text(reveal ? 'Masquer l’indice' : 'Voir un indice')),
+      ]
+    ]);
+  }
+
   final input = TextEditingController();
   double yaw = 0.36, pitch = 0.33, zoom = 1, scaleStart = 1, rate = 1;
   String? response;
@@ -49,7 +139,7 @@ class _LabState extends State<Lab3D> with SingleTickerProviderStateMixin {
     final changed = next.scene != p.scene;
     p = next;
     if (changed) {
-      reveal = false;
+      clearScenario();
       clock.value = p.scene == LabScene.orbit ? 0.78 : 0.39;
       resetCamera();
     }
@@ -57,7 +147,13 @@ class _LabState extends State<Lab3D> with SingleTickerProviderStateMixin {
   }
 
   void resetCamera() {
-    yaw = p.scene == LabScene.orbit ? 2.65 : 0.36;
+    final azimuth = switch (scenario?.camera) {
+      'left' => -0.54,
+      'front' => 0.0,
+      'right' => 0.54,
+      _ => 0.36
+    };
+    yaw = p.scene == LabScene.orbit ? 3.14 - azimuth : azimuth;
     pitch = 0.33;
     zoom = 1;
   }
@@ -68,6 +164,7 @@ class _LabState extends State<Lab3D> with SingleTickerProviderStateMixin {
   }
 
   void reset() {
+    clearScenario();
     clock.value = 0;
     rate = 1;
     update(LabPhysics(p.scene));
@@ -89,6 +186,7 @@ class _LabState extends State<Lab3D> with SingleTickerProviderStateMixin {
       }
       switch (intent) {
         case LabIntent.projectile || LabIntent.orbit || LabIntent.pendulum:
+          clearScenario();
           update(LabPhysics(LabScene.from(intent.name)));
           response = 'Expérience sélectionnée • ${p.scene.title}';
         case LabIntent.play:
@@ -107,7 +205,7 @@ class _LabState extends State<Lab3D> with SingleTickerProviderStateMixin {
         case LabIntent.explain:
           response = p.scene.explanation;
         case LabIntent.hint:
-          response = p.scene.hint;
+          response = scenario?.hint ?? p.scene.hint;
         default:
           response =
               'Essaie « pendule », « angle 45° », « lance », « pause », « formule » ou « indice ».';
@@ -152,9 +250,16 @@ class _LabState extends State<Lab3D> with SingleTickerProviderStateMixin {
                   style: const TextStyle(
                       color: Colors.white, fontWeight: FontWeight.w600)),
               onSelected: (_) => setState(() {
+                    clearScenario();
                     update(LabPhysics(s));
                     response = null;
                   })),
+        Builder(
+            builder: (local) => ActionChip(
+                avatar: const Icon(Icons.auto_awesome_outlined,
+                    size: 18, color: _mint),
+                label: const Text('Créer un scénario'),
+                onPressed: () => generate(local))),
       ]);
   Widget camera() => ClipRRect(
       borderRadius: BorderRadius.circular(22),
@@ -182,7 +287,8 @@ class _LabState extends State<Lab3D> with SingleTickerProviderStateMixin {
                               child: RepaintBoundary(
                                   child: CustomPaint(
                                       painter: ExperimentPainter(
-                                          p, clock, yaw, pitch, zoom))))),
+                                          p, clock, yaw, pitch, zoom,
+                                          light: scenario?.light ?? 'azur'))))),
                       Positioned(
                           top: 8,
                           left: 14,
@@ -376,19 +482,24 @@ class _LabState extends State<Lab3D> with SingleTickerProviderStateMixin {
         dial(false),
         const Divider(),
         const SizedBox(height: 8),
-        title(p.solved ? Icons.check_circle : Icons.flag_outlined,
-            p.solved ? 'Défi réussi !' : 'Défi'),
-        const SizedBox(height: 7),
-        Text(p.scene.challenge),
-        if (reveal)
-          Padding(
-              padding: const EdgeInsets.only(top: 8),
-              child: Text(p.scene.hint, style: const TextStyle(color: _mint))),
-        Align(
-            alignment: Alignment.centerLeft,
-            child: TextButton(
-                onPressed: () => setState(() => reveal = !reveal),
-                child: Text(reveal ? 'Masquer l’indice' : 'Voir un indice'))),
+        if (scenario != null)
+          mission(scenario!)
+        else ...[
+          title(p.solved ? Icons.check_circle : Icons.flag_outlined,
+              p.solved ? 'Défi réussi !' : 'Défi'),
+          const SizedBox(height: 7),
+          Text(p.scene.challenge),
+          if (reveal)
+            Padding(
+                padding: const EdgeInsets.only(top: 8),
+                child:
+                    Text(p.scene.hint, style: const TextStyle(color: _mint))),
+          Align(
+              alignment: Alignment.centerLeft,
+              child: TextButton(
+                  onPressed: () => setState(() => reveal = !reveal),
+                  child: Text(reveal ? 'Masquer l’indice' : 'Voir un indice'))),
+        ],
       ]);
   @override
   Widget build(BuildContext context) {
@@ -434,7 +545,15 @@ class _LabState extends State<Lab3D> with SingleTickerProviderStateMixin {
                                   crossAxisAlignment:
                                       CrossAxisAlignment.stretch,
                                   children: [
-                                    camera(),
+                                    KeyedSubtree(
+                                        key: sceneKey, child: camera()),
+                                    if (scenario != null)
+                                      Padding(
+                                          padding: const EdgeInsets.fromLTRB(
+                                              8, 10, 8, 0),
+                                          child: Text(scenario!.task,
+                                              style: const TextStyle(
+                                                  color: _mint))),
                                     gap,
                                     measurements(),
                                     gap,
@@ -453,7 +572,7 @@ class _LabState extends State<Lab3D> with SingleTickerProviderStateMixin {
                                     'Modèle et limites'),
                                 gap,
                                 Text(
-                                    '${p.scene.explanation}${p.scene == LabScene.orbit ? ' La grille représente les parallèles et méridiens.' : ' g = 9,81 m/s².'} Les dimensions des objets sont illustratives.',
+                                    '${p.scene.explanation}${p.scene == LabScene.orbit ? ' Globe illustratif, sans précision cartographique. La grille représente les parallèles et méridiens.' : ' g = 9,81 m/s².'} Les dimensions des objets sont illustratives.',
                                     style: const TextStyle(
                                         height: 1.5, color: _muted))
                               ]);

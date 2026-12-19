@@ -60,6 +60,217 @@ Future<void> asUser(WidgetTester t, Json Function(Json) callback,
 }
 
 void main() {
+  testWidgets(
+      'La relecture du catalogue requiert une clé distincte et un motif de retour',
+      (t) async {
+    final row = {
+      'id': 'lesson',
+      'revision': 2,
+      'state': 'pending',
+      'content': {'title': 'Le mouvement'}
+    };
+    bool sent = false;
+    await asUser(t, (body) => {}, () async {
+      await http.runWithClient(() async {
+        await open(t, 117);
+        await t.enterText(find.byType(TextField), 'review-secret');
+        await press(t, 'Charger les soumissions');
+        expect(find.text('Le mouvement'), findsOneWidget);
+        await press(t, 'Renvoyer à l’auteur');
+        expect(sent, isFalse);
+        await t.enterText(find.byType(TextField), 'Vérifier la source');
+        await press(t, 'Renvoyer à l’auteur');
+        await press(t, 'Confirmer');
+        expect(sent, isTrue);
+        expect(find.text('0 version(s) en attente'), findsOneWidget);
+      },
+          () => MockClient((req) async {
+                expect(req.url.path, '/api/lessons');
+                expect(req.headers['Authorization'], 'Bearer review-secret');
+                if (req.method == 'POST') {
+                  final body = jsonDecode(utf8.decode(req.bodyBytes)) as Json;
+                  expect(body['action'], 'return');
+                  expect(body['note'], 'Vérifier la source');
+                  expect(body['revision'], 2);
+                  sent = true;
+                  return result({...row, 'state': 'draft'});
+                }
+                return result({
+                  'role': 'reviewer',
+                  'lessons': [if (!sent) row]
+                });
+              }));
+    });
+  });
+
+  testWidgets('Le professeur prévisualise puis publie un devoir', (t) async {
+    bool published = false;
+    await asUser(t, (body) {
+      if (body['action'] == 'summary')
+        return {
+          'classes': [
+            {
+              'id': 'cl',
+              'name': '3e',
+              'school': 'École',
+              'role': 'owner',
+              'members': []
+            }
+          ]
+        };
+      if (body['action'] == 'publishTask') {
+        expect(body, {
+          'id': 'cl',
+          'action': 'publishTask',
+          'title': 'Somme',
+          'prompt': '2 + 3 ?',
+          'due': 0,
+          'category': 'exam'
+        });
+        published = true;
+      }
+      return {
+        'tasks': [
+          if (published)
+            {
+              'id': 'ex',
+              'category': 'exam',
+              'title': 'Somme',
+              'created': 1,
+              'due': 0,
+              'mine': true,
+              'closed': 0,
+              'submitted': 0,
+              'graded': 0
+            }
+        ],
+        if (published) ...{'selected': 'ex', 'prompt': '2 + 3 ?', 'papers': []}
+      };
+    }, () async {
+      await open(t, 115);
+      await press(t, 'Ouvrir');
+      await press(t, 'Créer · Devoir');
+      await t.enterText(find.byType(TextField).first, 'Somme');
+      await t.enterText(find.byType(TextField).at(1), '2 + 3 ?');
+      await t.pumpAndSettle();
+      await press(t, 'Prévisualiser');
+      expect(published, isFalse);
+      await press(t, 'Confirmer');
+      expect(published, isTrue);
+      expect(find.text('Clôturer'), findsOneWidget);
+    });
+  });
+
+  for (final teacher in [false, true]) {
+    testWidgets(
+        teacher
+            ? 'Correction d’une copie avec note et avis'
+            : 'Remise d’une copie sans accès aux autres élèves', (t) async {
+      final sent = <String>[];
+      final role = teacher ? 'teacher' : 'student';
+      await asUser(t, (body) {
+        sent.add(body['action']);
+        if (body['action'] == 'summary')
+          return {
+            'classes': [
+              {
+                'id': 'cl',
+                'name': '3e B',
+                'school': 'École',
+                'role': role,
+                'members': []
+              }
+            ]
+          };
+        final submitted = teacher || sent.contains('submitPaper');
+        final graded = sent.contains('gradePaper');
+        if (body['action'] == 'submitPaper')
+          expect(body, {'action': 'submitPaper', 'id': 'ex', 'answer': 'cinq'});
+        if (body['action'] == 'gradePaper')
+          expect(body, {
+            'action': 'gradePaper',
+            'id': 'copy',
+            'score': 20,
+            'note': 'Correct'
+          });
+        return {
+          'tasks': [
+            {
+              'id': 'ex',
+              'category': 'exam',
+              'title': 'Somme',
+              'created': 1,
+              'due': 0,
+              'mine': false,
+              'closed': 0,
+              'submitted': submitted ? 1 : 0,
+              'graded': graded ? 1 : 0
+            }
+          ],
+          if (body['action'] != 'work') ...{
+            'selected': 'ex',
+            'prompt': '2 + 3 ?',
+            'papers': [
+              if (submitted)
+                {
+                  'id': 'copy',
+                  'alias': 'lea',
+                  'submitted': 2,
+                  'answer': 'cinq',
+                  if (graded) ...{'score': 20, 'note': 'Correct', 'graded': 3}
+                }
+            ]
+          }
+        };
+      }, () async {
+        await open(t, teacher ? 118 : 125);
+        await press(t, 'Ouvrir');
+        await press(t, 'Consulter');
+        if (teacher) {
+          await press(t, 'Corriger cette copie');
+          await t.enterText(find.byType(TextField).first, '20');
+          await t.enterText(find.byType(TextField).last, 'Correct');
+          await t.pumpAndSettle();
+          await press(t, 'Transmettre');
+          expect(sent.last, 'gradePaper');
+          expect(find.text('20 / 20'), findsOneWidget);
+        } else {
+          expect(find.text('Supprimer'), findsNothing);
+          await press(t, 'Rendre ma copie');
+          await t.enterText(find.byType(TextField), 'cinq');
+          await t.pumpAndSettle();
+          await press(t, 'Remettre');
+          expect(sent.last, 'submitPaper');
+          expect(find.text('En attente de correction.'), findsOneWidget);
+          expect(find.text('Rendre ma copie'), findsNothing);
+        }
+      });
+    });
+  }
+  testWidgets('Objectif partagé soumis au consentement de l’élève', (t) async {
+    bool ok = false;
+    await asUser(t, (body) {
+      if (body['action'] == 'answerGoal') {
+        expect(body['id'], 'link');
+        ok = body['accept'];
+      }
+      return {
+        'parents': [
+          {'id': 'link', 'alias': 'Parent'}
+        ],
+        'goals': [
+          {'link': 'link', 'state': ok ? 'accepted' : 'pending', 'target': 50}
+        ]
+      };
+    }, () async {
+      await open(t, 106);
+      expect(ok, isFalse);
+      await press(t, 'Accepter');
+      expect(ok, isTrue);
+      expect(find.text('50 tentatives · Accepté'), findsOneWidget);
+    });
+  });
+
   testWidgets('Accès personnel protégé et navigation live', (t) async {
     for (final id in [13, 16, ...liveCommunityRoutes]) {
       expect(liveRoute(id), isTrue);

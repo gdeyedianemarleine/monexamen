@@ -27,7 +27,11 @@ class SourceLink extends StatelessWidget {
 
     return ListTile(
       contentPadding: EdgeInsets.zero,
-      title: Text(page == null || page.isEmpty ? 'DPFC' : 'DPFC · Page $page'),
+      title: Text(uri?.host != 'dpfc-ci.net'
+          ? (uri?.host ?? 'Source')
+          : page == null || page.isEmpty
+              ? 'DPFC'
+              : 'DPFC · Page $page'),
       subtitle: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
@@ -54,7 +58,9 @@ class SourceLink extends StatelessWidget {
                   notify('Sélectionne le lien pour le copier.');
                 }
               },
-              label: const Text('Copier le lien du PDF'),
+              label: Text(uri?.path.toLowerCase().endsWith('.pdf') == true
+                  ? 'Copier le lien du PDF'
+                  : 'Copier le lien'),
             ),
           ]),
         ],

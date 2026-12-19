@@ -7,30 +7,63 @@ import 'api_config.dart' show endpoint;
 import 'community_api.dart';
 import 'design.dart';
 
+part 'community_live_work.dart';
+part 'community_live_follow.dart';
+
 typedef _Json = Map<String, dynamic>;
 
 const _families = {
   101: 'Vue d’ensemble',
   102: 'Associer',
   103: 'Résultats',
+  104: 'Rapport',
+  105: 'Alertes',
+  106: 'Objectifs',
+  107: 'Offre famille',
   108: 'Accès',
+  109: 'Confidentialité',
+  110: 'Mon compte',
+};
+const _teaching = {
+  111: 'Mon activité',
+  112: 'Mes cours',
+  113: 'Studio de leçon',
+  114: 'Exercice',
+  115: 'Devoir',
+  116: 'Ressources',
+  117: 'Relecture',
+  118: 'Correction',
+  119: 'Analyse',
+  120: 'Mon rôle',
 };
 const _schools = {
   121: 'Mes classes',
   122: 'Créer ou rejoindre',
   123: 'Élèves',
   124: 'Enseignants',
+  125: 'Travaux',
+  126: 'Notes',
   127: 'Résultats',
+  128: 'Listes CSV',
+  129: 'Capacité',
+  130: 'Réglages',
 };
 const _staff = {131: 'Pilotage', 136: 'Modération', 147: 'Journal'};
 final liveCommunityRoutes = {
   ..._families.keys,
   ..._schools.keys,
+  ..._teaching.keys,
   ..._staff.keys,
 };
 
 const _areas = {
   101: ('Famille', 'Partage encadré', Icons.family_restroom_rounded, iris),
+  111: (
+    'Enseignement',
+    'Devoirs et corrections',
+    Icons.edit_note_rounded,
+    Color(0xff7440bd)
+  ),
   121: ('Établissements', 'Classes et résultats', Icons.domain_rounded, jade),
   131: (
     'Administration',
@@ -55,7 +88,7 @@ class CommunityShortcuts extends StatelessWidget {
           return Wrap(spacing: 10, children: [
             for (final item in _areas.entries)
               SizedBox(
-                  width: wide ? (box.maxWidth - 20) / 3 : box.maxWidth,
+                  width: wide ? (box.maxWidth - 10) / 2 : box.maxWidth,
                   child: Card(
                       clipBehavior: Clip.antiAlias,
                       child: InkWell(
@@ -118,20 +151,27 @@ class _SpaceState extends State<_Space> with WidgetsBindingObserver {
       ? 131
       : family
           ? 101
-          : 121;
+          : _teaching.containsKey(page)
+              ? 111
+              : 121;
   Color get accent => _areas[start]!.$4;
   Map<int, String> get tabs => staff
       ? _staff
       : family
           ? _families
-          : _schools;
+          : start == 111
+              ? _teaching
+              : _schools;
   final code = TextEditingController();
   final school = TextEditingController();
   final name = TextEditingController();
   final secret = TextEditingController();
   String adminKey = '';
   final gateway = LessonGateway(Uri.parse(endpoint).resolve('community'));
-  _Json? summary;
+  _Json? summary, work;
+  String? classId;
+  int threshold = 60;
+  final dismissed = <String>{};
   String? issued, issuedFor, error;
   int offset = 0, generation = 0;
   bool busy = false;
@@ -192,10 +232,48 @@ class _SpaceState extends State<_Space> with WidgetsBindingObserver {
     super.dispose();
   }
 
+  Future<void> requestWork(String action, String id,
+      [_Json fields = const {}]) async {
+    if (busy || !mounted) return;
+    final stamp = ++generation;
+    setState(() {
+      busy = true;
+      error = null;
+    });
+    try {
+      final data = await userRequest({'action': action, 'id': id, ...fields});
+      if (!mounted || stamp != generation) return;
+      if (data['tasks'] is! List) throw const FormatException();
+      work = data;
+      if (!['work', 'taskView'].contains(action))
+        missionToast(context, 'Modification enregistrée.');
+    } catch (e) {
+      if (!mounted || stamp != generation) return;
+      error = e is LessonFailure
+          ? e.message
+          : 'Connexion interrompue. Actualisez avant de réessayer.';
+      if (e is LessonFailure && [401, 403, 404].contains(e.status)) {
+        work = null;
+        classId = null;
+        summary = null;
+      }
+    } finally {
+      if (mounted && stamp == generation) setState(() => busy = false);
+    }
+  }
+
+  void resetClass() => setState(() {
+        classId = null;
+        work = null;
+      });
+  void applyThreshold(int value) => setState(() => threshold = value);
+  void dismiss(String value) => setState(() => dismissed.add(value));
   void switchTo(int n) {
     if (busy || page == n) return;
     setState(() {
       page = n;
+      work = null;
+      classId = null;
       search = '';
       event = '';
       error = null;
@@ -264,6 +342,8 @@ class _SpaceState extends State<_Space> with WidgetsBindingObserver {
       data.remove('code');
       data.remove('expires');
       summary = data;
+      work = null;
+      classId = null;
       if (action == 'createClass') {
         school.clear();
         name.clear();
@@ -451,8 +531,8 @@ class _SpaceState extends State<_Space> with WidgetsBindingObserver {
         parent
             ? 'Votre pseudonyme sera visible par cet enfant. Vous pourrez consulter ses compteurs sauvegardés. Les deux comptes pourront retirer le lien.'
             : teacher
-                ? 'Le responsable et les autres enseignants verront votre pseudonyme. Vous pourrez consulter les pseudonymes et les compteurs des élèves. Vérifiez la provenance de cette invitation.'
-                : 'Le responsable de la classe et ses enseignants verront vos données de suivi ($shareFields). Vous pourrez quitter la classe à tout moment. Acceptez uniquement un code de votre établissement.',
+                ? 'Le responsable et les autres enseignants verront votre pseudonyme. Vous pourrez consulter les pseudonymes, les compteurs, les copies et les corrections des élèves. Vérifiez la provenance de cette invitation.'
+                : 'Le responsable de la classe et ses enseignants verront vos données de suivi ($shareFields), vos copies et les corrections de classe. Vous pourrez quitter la classe à tout moment. Acceptez uniquement un code de votre établissement.',
         parent ? 'linkParent' : 'joinClass',
         args: {'code': value},
         next: parent ? 103 : 121,
@@ -479,7 +559,7 @@ class _SpaceState extends State<_Space> with WidgetsBindingObserver {
               'Retirer le lien',
               () => confirm(
                   'Retirer le lien avec ${item['alias']} ?',
-                  'Le parent perdra son accès au bilan. Une nouvelle invitation sera nécessaire pour rétablir le lien.',
+                  'Le parent perdra son accès au bilan. Vos activités, copies et corrections associées seront supprimées, y compris les copies des élèves sur vos activités. Une nouvelle invitation sera nécessaire pour rétablir le lien.',
                   'unlink',
                   args: {'id': item['id']},
                   done: 'Lien supprimé.',
@@ -491,6 +571,7 @@ class _SpaceState extends State<_Space> with WidgetsBindingObserver {
   List<Widget> familyPages() {
     final parents = rows('parents');
     final children = rows('children');
+    if (page >= 104 && page != 108) return followPages(parents, children);
     switch (page) {
       case 101:
         return [
@@ -616,7 +697,7 @@ class _SpaceState extends State<_Space> with WidgetsBindingObserver {
       if (page == 121) ...[
         if (student)
           const Text(
-              'Le responsable et les enseignants ont accès à votre pseudonyme et à vos compteurs sauvegardés.')
+              'Le responsable et les enseignants ont accès à votre pseudonyme, à vos compteurs sauvegardés et à vos copies et corrections dans cette classe.')
         else
           actions([
             stat('Élèves', students.length),
@@ -624,6 +705,7 @@ class _SpaceState extends State<_Space> with WidgetsBindingObserver {
           ]),
         reference('Référence de classe', group['id']),
         actions([
+          btn('Travaux de classe', () => openClass(group, 125)),
           if (!student) ...[
             btn('Effectif', () => switchTo(123)),
             btn('Équipe', () => switchTo(124)),
@@ -638,7 +720,7 @@ class _SpaceState extends State<_Space> with WidgetsBindingObserver {
               'Supprimer la classe',
               () => confirm(
                   'Supprimer ${group['name']} ?',
-                  'Toutes les adhésions et invitations de cette classe seront supprimées. Cette action est irréversible.',
+                  'Toutes les activités, copies, corrections, adhésions et invitations de cette classe seront supprimées. Cette action est irréversible.',
                   'deleteClass',
                   args: {'id': group['id']},
                   remove: true,
@@ -649,7 +731,7 @@ class _SpaceState extends State<_Space> with WidgetsBindingObserver {
               'Quitter la classe',
               () => confirm(
                   'Quitter ${group['name']} ?',
-                  'Le partage lié à cette adhésion prendra fin. Une nouvelle invitation sera nécessaire pour revenir.',
+                  'Le partage lié à cette adhésion prendra fin. Vos activités, copies et corrections associées seront supprimées, y compris les copies des élèves sur vos activités. Une nouvelle invitation sera nécessaire pour revenir.',
                   'removeMember',
                   args: {'id': mine['id']},
                   remove: true,
@@ -658,6 +740,7 @@ class _SpaceState extends State<_Space> with WidgetsBindingObserver {
       ] else if (student)
         btn('Mes résultats', () => widget.go(16))
       else ...[
+        if (page == 127 && students.isNotEmpty) export(students.toList()),
         if (owner && page != 127)
           invitation(group, teachers ? 'teacher' : 'student'),
         if (roster.isEmpty)
@@ -680,7 +763,7 @@ class _SpaceState extends State<_Space> with WidgetsBindingObserver {
                         'Retirer de la classe',
                         () => confirm(
                             'Retirer ${member['alias']} ?',
-                            'Le partage associé à cette adhésion dans ${group['name']} prendra fin.',
+                            'Le partage associé à cette adhésion dans ${group['name']} prendra fin. Les activités de ce membre avec leurs copies, ses propres copies et ses corrections seront supprimées.',
                             'removeMember',
                             args: {'id': member['id']},
                             remove: true,
@@ -694,6 +777,9 @@ class _SpaceState extends State<_Space> with WidgetsBindingObserver {
 
   List<Widget> classPages() {
     final classes = rows('classes');
+    if (start == 111 || page == 125 || page == 126)
+      return teachingPages(classes);
+    if (page >= 128) return settingsPages(classes);
     if (page == 122)
       return [
         linkForm(false),
@@ -748,6 +834,15 @@ class _SpaceState extends State<_Space> with WidgetsBindingObserver {
   }
 
   static const operations = {
+    'publishTask': 'Publication dans une classe',
+    'submitPaper': 'Remise de copie',
+    'gradePaper': 'Correction de copie',
+    'deleteTask': 'Suppression d’activité',
+    'closeTask': 'Clôture de devoir',
+    'proposeGoal': 'Proposition d’objectif',
+    'answerGoal': 'Réponse à un objectif',
+    'removeGoal': 'Retrait d’objectif',
+    'renameClass': 'Modification de classe',
     'adminDelete': 'Suppression administrative de classe',
     'adminRevoke': 'Révocation administrative de lien',
     'parentCode': 'Création d’une invitation parent',
@@ -790,6 +885,19 @@ class _SpaceState extends State<_Space> with WidgetsBindingObserver {
         ]),
         panel([
           heading('Périmètre de contrôle'),
+          if (data['teaching'] case final _Json counts)
+            actions([
+              for (final item in const {
+                'tasks': 'Activités',
+                'papers': 'Copies',
+                'grades': 'Corrections',
+                'teachers': 'Adhésions enseignantes',
+                'students': 'Adhésions élèves',
+                'owners': 'Responsabilités',
+                'invitations': 'Codes actifs'
+              }.entries)
+                stat(item.value, counts[item.key])
+            ]),
           const Text(
               'Le tableau présente les effectifs, les références des liens et les opérations de partage. Les comptes individuels et les résultats des élèves restent séparés de cet espace.'),
         ]),
@@ -856,7 +964,7 @@ class _SpaceState extends State<_Space> with WidgetsBindingObserver {
               'Supprimer la classe',
               () => confirm(
                   'Supprimer cette classe ?',
-                  '${group['school']} · ${group['name']}\n${group['id']}\nToutes les invitations et adhésions seront supprimées définitivement.',
+                  '${group['school']} · ${group['name']}\n${group['id']}\nToutes les activités, copies, corrections, invitations et adhésions seront supprimées définitivement.',
                   'adminDelete',
                   args: {'id': group['id']},
                   remove: true,
@@ -870,7 +978,7 @@ class _SpaceState extends State<_Space> with WidgetsBindingObserver {
               'Révoquer le lien',
               () => confirm(
                   'Révoquer ce lien familial ?',
-                  '${link['id']}\nLe parent ne pourra plus consulter ce bilan. Une nouvelle invitation sera nécessaire.',
+                  '${link['id']}\nLe parent ne pourra plus consulter ce bilan. Vos activités, copies et corrections associées seront supprimées, y compris les copies des élèves sur vos activités. Une nouvelle invitation sera nécessaire.',
                   'adminRevoke',
                   args: {'id': link['id']},
                   remove: true,
@@ -963,7 +1071,13 @@ class _SpaceState extends State<_Space> with WidgetsBindingObserver {
                 child: ConstrainedBox(
                     constraints: const BoxConstraints(maxWidth: 770),
                     child: ListView(
-                        key: ValueKey((page, issued != null, offset)),
+                        key: ValueKey((
+                          page,
+                          issued != null,
+                          offset,
+                          classId,
+                          work?['selected']
+                        )),
                         padding: const EdgeInsets.fromLTRB(16, 6, 16, 60),
                         children: [
                           Reveal(child: banner()),

@@ -10,8 +10,15 @@ bool get canOpenPaper =>
     defaultTargetPlatform == TargetPlatform.android ||
     defaultTargetPlatform == TargetPlatform.iOS;
 
+bool isMissionFilm(Uri link) => const {
+      'https://monexamen.vercel.app/media/tir.mp4',
+      'https://monexamen.vercel.app/media/tangente.mp4',
+      'https://monexamen.vercel.app/media/proportion.mp4',
+    }.contains(link.toString());
+
 Future<bool> openPaper(Uri link) async {
-  if (!canOpenPaper || !isPaperUri(link)) return false;
+  if (!canOpenPaper || (!isPaperUri(link) && !isMissionFilm(link)))
+    return false;
   try {
     return await _channel.invokeMethod<bool>('open', link.toString()) ?? false;
   } on MissingPluginException {

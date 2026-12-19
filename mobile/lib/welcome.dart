@@ -40,6 +40,7 @@ enum _Stage {
 }
 
 class _WelcomeFlowState extends State<WelcomeFlow> {
+  _Intent nextMode = _Intent.login;
   _Stage stage = _Stage.splash;
   String recovery = '';
   int request = 0;
@@ -102,6 +103,7 @@ class _WelcomeFlowState extends State<WelcomeFlow> {
 
   void authenticated(String? code) {
     if (account.id == null) return;
+    nextMode = _Intent.login;
     if (code == null) {
       sync();
       return;
@@ -133,6 +135,7 @@ class _WelcomeFlowState extends State<WelcomeFlow> {
         _Stage.splash => const _Splash(),
         _Stage.tour => _Intro(onDone: finishTour),
         _Stage.access => _AccessForm(
+            initial: nextMode,
             onSuccess: authenticated,
             onTour: () => setState(() => stage = _Stage.tour)),
         _Stage.saveCode => _RecoveryCard(code: recovery, onDone: sync),
@@ -468,4 +471,37 @@ class _IntroState extends State<_Intro> {
                             child: _cta(step == 2 ? 'Commencer' : 'Suivant',
                                 () => jump(step + 1)))),
                   ])))));
+}
+
+Widget onboardingTour() =>
+    Builder(builder: (context) => _Intro(onDone: () => Navigator.pop(context)));
+
+Future<void> returnToEntry(BuildContext context, int id) async {
+  final state = context.findAncestorStateOfType<_WelcomeFlowState>();
+  if (state == null) return;
+  final next = id == 4
+      ? _Intent.register
+      : id == 6 || id == 5
+          ? _Intent.recover
+          : _Intent.login;
+  final choice = await showDialog<bool>(
+      context: context,
+      builder: (ctx) => AlertDialog(
+              title: const Text('Quitter la session ?'),
+              content: Text(id == 5
+                  ? 'Le code de récupération est affiché une seule fois après inscription ou réinitialisation. Utilise ton code pour renouveler ton accès.'
+                  : 'Cette action te déconnectera du compte actuel.'),
+              actions: [
+                TextButton(
+                    onPressed: () => Navigator.pop(ctx, false),
+                    child: const Text('Annuler')),
+                FilledButton(
+                    onPressed: () => Navigator.pop(ctx, true),
+                    child: const Text('Continuer'))
+              ]));
+  if (choice != true || !context.mounted) return;
+  state.nextMode = next;
+  try {
+    await account.logout();
+  } catch (_) {/* Local credentials are cleared by logout. */}
 }

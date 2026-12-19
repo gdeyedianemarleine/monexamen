@@ -25,7 +25,9 @@ class _Pass {
   final log = <String>[];
   int request = 0;
   PassSnapshot? live, checkout;
-  String? current, failure;
+  String? current, failure, coupon, couponPlan;
+  int? couponAmount;
+  String draft = "";
 }
 
 extension _PassPages on _Panel {
@@ -285,7 +287,10 @@ extension _PassPages on _Panel {
     p.failure = null;
     update();
     try {
-      final result = await PassSnapshot.request(plan: plan, verify: verify);
+      final result = await PassSnapshot.request(
+          plan: plan,
+          verify: verify,
+          coupon: plan == p.couponPlan ? p.coupon : null);
       if (!mounted || stamp != p.request || s.owner != account.id) return;
       p.live = result;
       if (result.checkoutRef != null) {
@@ -368,10 +373,63 @@ extension _PassPages on _Panel {
         text('Aucune transaction sélectionnée.'),
     ];
     switch (id) {
+      case 97:
+        return [
+          card([
+            title('Vérifier un coupon'),
+            TextField(
+                maxLength: 32,
+                decoration:
+                    const InputDecoration(labelText: 'Code de campagne'),
+                onChanged: (v) => p.draft = v.trim().toUpperCase()),
+            button('Vérifier', () async {
+              final code = p.draft;
+              try {
+                final res = await account
+                    .billing(body: {'action': 'coupon', 'code': code});
+                if (!mounted || account.id != s.owner || code != p.draft)
+                  return;
+                if (res.statusCode != 200) {
+                  report(res.statusCode == 422
+                      ? 'Code inconnu ou expiré.'
+                      : 'Vérification indisponible.');
+                  return;
+                }
+                final data = jsonDecode(utf8.decode(res.bodyBytes));
+                p.couponPlan = data['plan'];
+                p.couponAmount = data['amount'];
+                p.coupon = code;
+                put('livePlan', data['plan']);
+                update();
+              } catch (_) {
+                if (mounted) report('Vérification indisponible.');
+              }
+            }),
+            if (p.couponPlan != null) ...[
+              text('Pass ${p.couponPlan} · ${p.couponAmount} FCFA'),
+              if (canBuy)
+                link(93, 'Utiliser ce tarif')
+              else
+                text('Achat indisponible.')
+            ],
+          ])
+        ];
+      case 98:
+        return [
+          card([
+            title('Inviter un camarade'),
+            text(
+                'Seul le lien public est partagé. Aucun identifiant personnel ni avantage financier.'),
+            const SelectableText('https://monexamen.vercel.app/app/'),
+            button('Copier le lien',
+                () => copy('https://monexamen.vercel.app/app/'))
+          ])
+        ];
       case 91:
         return [
           rights,
           if (canBuy) row([link(92, 'Comparer les pass'), link(99)]),
+          row([link(97), link(98)]),
           if (passWeb && !state.enabled) text('Paiement indisponible.'),
           link(100),
         ];
@@ -409,7 +467,13 @@ extension _PassPages on _Panel {
         return [
           card([
             title('Pass $plan'),
-            big('${passRates[plan]} FCFA'),
+            big('${p.couponPlan == plan ? p.couponAmount : passRates[plan]} FCFA'),
+            if (p.couponPlan == plan)
+              button('Retirer le coupon', () {
+                p.coupon = null;
+                p.couponPlan = null;
+                update();
+              }),
             text(
                 'Accès aux cours réservés publiés dans la bibliothèque pour $plan, sans reconduction automatique. Règlement sur GeniusPay. Aucun numéro ni code secret à saisir dans MISSION. Le pass dépend de la confirmation du serveur.'),
             if (pending != null) ...[

@@ -5,13 +5,15 @@ enum _Intent { login, register, recover }
 class _AccessForm extends StatefulWidget {
   final ValueChanged<String?> onSuccess;
   final VoidCallback onTour;
-  const _AccessForm({required this.onSuccess, required this.onTour});
+  final _Intent initial;
+  const _AccessForm(
+      {required this.initial, required this.onSuccess, required this.onTour});
   @override
   State<_AccessForm> createState() => _AccessFormState();
 }
 
 class _AccessFormState extends State<_AccessForm> {
-  _Intent mode = _Intent.login;
+  late _Intent mode = widget.initial;
   final alias = TextEditingController();
   final password = TextEditingController();
   final repeat = TextEditingController();

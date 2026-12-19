@@ -166,7 +166,7 @@ class _StudentState extends State<_Student> with WidgetsBindingObserver {
     if (live && s.current && study.exam.isNotEmpty) {
       s.values['exam'] = study.exam;
       s.values['series'] = study.series;
-      if (id == 41) {
+      if (id >= 41 && id <= 44 && (_paperFilters[s] == null || id == 41)) {
         examsView.changeExam(study.exam);
         examsView.series = study.series.isEmpty ? null : study.series;
       }

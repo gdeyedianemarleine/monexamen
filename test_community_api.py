@@ -23,6 +23,81 @@ import test_pg_store
 
 
 class CommunityCases:
+    def test_publish_submit_grade_access_limits(self):
+        cid = self.group()
+        self.join(cid, "Child")
+        self.join(cid, "Other")
+        self.join(cid, "Teacher", "teacher")
+        fields = dict(id=cid, category="exam", title="Calcul", prompt="2 + 3 ?", due=0)
+        self.denied(403, "Child", "publishTask", **fields)
+        self.denied(422, "Owner", "publishTask", **{**fields, "due": 1})
+        view = self.request("Teacher", "publishTask", **fields)
+        tid = view["selected"]
+        self.denied(409, "Teacher", "publishTask", **fields)
+        self.denied(404, "Friend", "taskView", id=tid)
+        self.denied(404, "Friend", "work", id=cid)
+        self.denied(403, "Owner", "submitPaper", id=tid, answer="5")
+        self.denied(422, "Child", "submitPaper", id=tid, answer="x" * 1501)
+        paper = self.request("Child", "submitPaper", id=tid, answer="cinq")["papers"][0]
+        self.denied(409, "Child", "submitPaper", id=tid, answer="6")
+        student = self.request("Other", "taskView", id=tid)
+        self.assertEqual(student["papers"], [])
+        self.assertEqual(student["tasks"][0]["submitted"], 0)
+        grade = dict(id=paper["id"], score=20, note="Très bien")
+        self.denied(403, "Other", "gradePaper", **grade)
+        self.denied(422, "Teacher", "gradePaper", **{**grade, "score": 21})
+        self.request("Owner", "gradePaper", **grade)
+        self.denied(409, "Teacher", "gradePaper", **grade)
+        self.assertEqual(
+            self.request("Child", "taskView", id=tid)["papers"][0]["score"], 20
+        )
+        self.request("Teacher", "closeTask", id=tid)
+        self.denied(409, "Other", "submitPaper", id=tid, answer="4")
+        admin = self.request("Admin", "admin")
+        self.assertEqual(admin["teaching"]["grades"], 1)
+        self.assertNotIn("cinq", str(admin))
+        self.assertNotIn("Très bien", str(admin))
+        member = self.request("Child")["classes"][0]["members"][0]["id"]
+        self.request("Child", "removeMember", id=member)
+        self.assertEqual(self.request("Teacher", "taskView", id=tid)["papers"], [])
+        self.denied(404, "Child", "taskView", id=tid)
+        self.assertEqual(self.request("Admin", "admin")["teaching"]["grades"], 0)
+        self.request("Owner", "deleteClass", id=cid)
+        self.assertEqual(self.request("Admin", "admin")["teaching"]["tasks"], 0)
+
+    def test_class_ownership_and_parent_goal(self):
+        cid = self.group()
+        self.join(cid, "Teacher", "teacher")
+        self.join(cid, "Child")
+        fields = dict(id=cid, school="Lycée", name="Tle C")
+        self.denied(404, "Teacher", "renameClass", **fields)
+        self.request("Owner", "renameClass", **fields)
+        self.assertEqual(self.request("Child")["classes"][0]["name"], "Tle C")
+        tid = self.request(
+            "Owner",
+            "publishTask",
+            id=cid,
+            category="lesson",
+            title="Leçon",
+            prompt="Lire.",
+            due=0,
+        )["selected"]
+        self.denied(403, "Teacher", "deleteTask", id=tid)
+        self.denied(409, "Child", "submitPaper", id=tid, answer="4")
+        self.request("Owner", "deleteTask", id=tid)
+        link = self.family()["id"]
+        self.denied(403, "Child", "proposeGoal", id=link, target=2)
+        self.request("Guard", "proposeGoal", id=link, target=30)
+        self.assertEqual(self.request("Friend")["goals"], [])
+        self.denied(403, "Guard", "answerGoal", id=link, accept=True)
+        self.request("Child", "answerGoal", id=link, accept=False)
+        self.assertEqual(self.request("Guard")["goals"][0]["state"], "declined")
+        self.request("Child", "removeGoal", id=link)
+        self.request("Guard", "proposeGoal", id=link, target=5)
+        self.request("Child", "answerGoal", id=link, accept=True)
+        self.request("Guard", "unlink", id=link)
+        self.assertEqual(self.request("Child")["goals"], [])
+
     def users(self):
         self.auth = {}
         self.ids = {}

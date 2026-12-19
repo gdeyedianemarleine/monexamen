@@ -111,9 +111,31 @@ def _status(db, learner, config):
                 orders=[dict(row) for row in orders])
 
 
-def _create(db, learner, plan, config):
+def campaigns():
+    """Public coupon campaigns. Only the server chooses the final price."""
+    try:
+        items = json.loads(os.getenv("MISSION_COUPONS", "{}"))
+        if not isinstance(items, dict):
+            return {}
+        return {code: item for code, item in items.items()
+                if re.fullmatch("[A-Z0-9-]{4,32}", code)
+                and isinstance(item, dict) and set(item) == {"plan", "amount", "expires"}
+                and isinstance(item["plan"], str) and item["plan"] in PRICES
+                and type(item["amount"]) is int and 100 <= item["amount"] < PRICES[item["plan"]]
+                and type(item["expires"]) is int and time.time() < item["expires"] <= 253402300799}
+    except ValueError:
+        return {}
+
+
+def _create(db, learner, plan, config, coupon=None):
     if not isinstance(plan, str) or plan not in PRICES:
         raise AccountError(400, "Pass inconnu.")
+    amount = PRICES[plan]
+    if coupon is not None:
+        item = campaigns().get(coupon) if isinstance(coupon,str) else None
+        if not item or item["plan"] != plan:
+            raise AccountError(422,"Coupon inconnu ou expiré.")
+        amount = item["amount"]
     now = int(time.time())
     db.execute("BEGIN IMMEDIATE")
     prior = db.execute(
@@ -121,7 +143,7 @@ def _create(db, learner, plan, config):
            JOIN genius_transactions g ON g.ref=b.ref
            WHERE b.learner=? AND b.site=? AND b.plan=? AND b.amount=?
            AND b.status='PENDING' AND b.created>? ORDER BY b.created DESC LIMIT 1""",
-        (learner, SITE, plan, PRICES[plan], now - 900),
+        (learner, SITE, plan, amount, now - 900),
     ).fetchone()
     if prior and prior["url"]:
         db.commit()
@@ -134,16 +156,16 @@ def _create(db, learner, plan, config):
         db.execute(
             """INSERT INTO billing_orders(ref,learner,site,plan,amount,created)
                VALUES(?,?,?,?,?,?)""",
-            (ref, learner, SITE, plan, PRICES[plan], now),
+            (ref, learner, SITE, plan, amount, now),
         )
         db.execute("INSERT INTO genius_transactions(ref,attempt) VALUES(?,?)", (ref, attempt))
     db.commit()
     data = _request(config, ref, dict(
-        reference=ref, idempotency_key=attempt, amount=PRICES[plan], currency="XOF",
+        reference=ref, idempotency_key=attempt, amount=amount, currency="XOF",
         country_code="CI", success_url=config["url"], cancel_url=config["url"],
         fee_bearer="merchant",
     ))
-    payment_id = _checked(data, ref, PRICES[plan])
+    payment_id = _checked(data, ref, amount)
     url = data.get("checkout_url")
     if data.get("status") != "pending_checkout" or not _https(url, checkout=True):
         raise AccountError(502, "Guichet GeniusPay indisponible.")
@@ -212,6 +234,15 @@ def handle(db, body, auth):
     _init(db)
     action = body.get("action") if isinstance(body, dict) else None
     fields = {"status": {"action"}, "verify": {"action", "ref"}, "create": {"action", "plan"}}
+    if action == "coupon" and set(body)=={"action","code"}:
+        item = campaigns().get(body["code"]) if isinstance(body["code"],str) else None
+        if item is None:
+            raise AccountError(422,"Coupon inconnu ou expiré.")
+        return item
+    if action == "create" and "coupon" in body:
+        if not isinstance(body["coupon"],str):
+            raise AccountError(422,"Coupon incorrect.")
+        fields["create"].add("coupon")
     if not isinstance(action, str) or fields.get(action) != set(body):
         raise AccountError(400, "Requête de paiement invalide.")
     config = _config()
@@ -220,7 +251,7 @@ def handle(db, body, auth):
     if not config:
         raise AccountError(503, "Paiement non configuré.")
     if action == "create":
-        ref, url = _create(db, learner, body["plan"], config)
+        ref, url = _create(db, learner, body["plan"], config, body.get("coupon"))
         return dict(_status(db, learner, config), ref=ref, paymentUrl=url)
     _verify(db, body["ref"], config, learner)
     return _status(db, learner, config)

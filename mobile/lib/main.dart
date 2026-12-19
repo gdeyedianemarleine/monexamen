@@ -565,11 +565,15 @@ class _LessonState extends State<Lesson> {
                           MaterialPageRoute(builder: (_) => const Lab3D()))),
                 if (widget.row['ref'] case final Json ref)
                   ExpansionTile(
-                      title: Text(statuses[ref['status']]!),
-                      subtitle: Text(ref['scope']),
+                      title:
+                          Text(statuses[ref['status']] ?? 'Référence du cours'),
+                      subtitle: Text(ref['scope']?.toString() ?? ''),
                       children: [
-                        Text(ref['topic']),
-                        for (final url in ref['urls']) SourceLink(url),
+                        Text(ref['topic']?.toString() ?? ''),
+                        if (ref['urls'] is List)
+                          for (final url
+                              in (ref['urls'] as List).whereType<String>())
+                            SourceLink(url),
                       ]),
                 const SizedBox(height: 24),
                 if (live && index == blocks.length - 1 && total > 0) ...[

@@ -1,4 +1,4 @@
-import 'api_config.dart' show live;
+import 'media_import.dart';
 import 'design.dart';
 // Interactive student workspaces. Private demonstration data is never posted.
 import 'dart:async';
@@ -8,9 +8,12 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'lab.dart';
+import 'lab3d.dart';
 import 'billing.dart';
 import 'speech_field.dart';
 import 'account.dart' show account;
+import 'practice.dart';
+import 'study.dart' show study;
 import 'catalog.dart' as catalog;
 
 part 'tools_tutor.dart';
@@ -112,8 +115,50 @@ Widget toolsScreen(int id, void Function(int) go) => ListenableBuilder(
       return _Workspace(key: ValueKey((account.id, id)), id: id, go: go);
     });
 
+/// Active catalogue only. Never mix published content and the bundled pilot.
+Widget courseWorkspace(int id, ValueChanged<int> go, List<_Doc> documents) {
+  final owner = account.id;
+  final label = study.label;
+  final key = (owner, label, Object.hashAll(documents));
+  return ListenableBuilder(
+      listenable: Listenable.merge([account, study]),
+      builder: (_, child) {
+        if (owner != account.id || label != study.label) {
+          return const Scaffold(
+              body: Center(child: Text("Le parcours a changé.")));
+        }
+        if (_session.owner != owner) _session = _Session(owner);
+        if (_session.liveKey != key) {
+          _session.liveKey = key;
+          final active =
+              _session.connected = _Session(owner, connectedMode: true);
+          final first =
+              documents.isEmpty ? '' : documents.first['subject'] as String;
+          active.values.addAll({
+            'subject': first,
+            'level': study.exam,
+            'examLevel': study.exam,
+            'examSubject': first
+          });
+        }
+        return _Workspace(
+            key: ValueKey((key, id)),
+            id: id,
+            go: go,
+            documents: documents,
+            session: _session.connected);
+      });
+}
+
 class _Workspace extends StatefulWidget {
-  const _Workspace({super.key, required this.id, required this.go});
+  const _Workspace(
+      {super.key,
+      required this.id,
+      required this.go,
+      this.documents,
+      this.session});
+  final List<_Doc>? documents;
+  final _Session? session;
   final int id;
   final void Function(int) go;
   @override
@@ -121,14 +166,17 @@ class _Workspace extends StatefulWidget {
 }
 
 class _Session {
-  _Session(this.owner);
+  _Session(this.owner, {this.connectedMode = false});
+  final bool connectedMode;
+  Object? liveKey;
+  _Session? connected;
   final String? owner;
   String key(String item) => 'mission.tools.v2.${owner ?? "guest"}.$item';
 
   final Map<String, String> values = {};
   final Map<String, bool> flags = {};
   final tutor = _Tutor();
-  late final exam = _Exam(key("exam"));
+  late final exam = _Exam(key("exam"), memoryOnly: connectedMode);
   final challenges = _Challenges();
   final desk = _Desk();
   final pass = _Pass();
@@ -158,7 +206,20 @@ double? _number(String input) {
 }
 
 class _Panel extends State<_Workspace> {
-  final s = _session;
+  late final s = widget.session ?? _session;
+  bool get connected => widget.documents != null;
+  List<_Doc>? get library => widget.documents ?? _books;
+  List<String> get subjects => connected
+      ? {for (final doc in widget.documents!) doc['subject'] as String}.toList()
+      : _subjects;
+  void practice(_Doc document) {
+    Navigator.of(context).push(MaterialPageRoute<void>(
+        builder: (_) => Practice(
+            rows: [document],
+            kind: 'Exercices',
+            subject: document['subject'])));
+  }
+
   int get id => widget.id;
   int get group => (id - 51) ~/ 10;
   Color get accent => _colors[group];
@@ -186,7 +247,7 @@ class _Panel extends State<_Workspace> {
   @override
   void initState() {
     super.initState();
-    if (group == 0 || id == 90 || id == 61) this.initSearch();
+    if (!connected && (group == 0 || id == 90 || id == 61)) this.initSearch();
     if (group == 1 || (id >= 71 && id <= 74)) this.initExam();
     if (id == 88) this.restoreDesk();
     if (group == 4 && id != 100) this.restorePass();
@@ -249,7 +310,7 @@ class _Panel extends State<_Workspace> {
   }
 
   Widget link(int n, [String? label]) =>
-      button(label ?? _titles[n - 51], () => go(n));
+      button(label ?? heading(n), () => go(n));
   Widget input(String key, String label,
       {int lines = 1,
       String initial = '',
@@ -314,8 +375,30 @@ class _Panel extends State<_Workspace> {
     }
   }
 
+  String heading(int index) => connected
+      ? switch (index) {
+          51 => 'Recherche dans mes cours',
+          54 => 'Photo d’un énoncé',
+          55 => 'Relire ma transcription',
+          56 => 'Analyse de texte',
+          58 => 'Archives du guide',
+          59 => 'Passages cités',
+          60 => 'Préférences du guide',
+          63 => 'Inscription personnelle',
+          70 => 'Signaler une question',
+          _ => _titles[index - 51]
+        }
+      : _titles[index - 51];
+
   @override
   Widget build(BuildContext context) {
+    // A page below a pushed route may have stale answers when the learner returns.
+    if (connected && ModalRoute.isCurrentOf(context) == true) {
+      for (final entry in editors.entries) {
+        final saved = s.values[entry.key] ?? '';
+        if (entry.value.text != saved) entry.value.text = saved;
+      }
+    }
     final content = switch (group) {
       0 => this.tutorPages(),
       1 => this.examPages(),
@@ -329,8 +412,9 @@ class _Panel extends State<_Workspace> {
           leading: IconButton(
               onPressed: () => go(0),
               icon: const Icon(Icons.grid_view_rounded),
-              tooltip: 'Index'),
-          title: Text(_groups[group]),
+              tooltip: connected ? 'Accueil' : 'Index'),
+          title:
+              Text(connected && group == 0 ? 'Guide de cours' : _groups[group]),
           actions: [
             IconButton(
                 tooltip: 'Rechercher',
@@ -369,11 +453,12 @@ class _Panel extends State<_Workspace> {
                                                 : _icons[group],
                                             color: Colors.white),
                                         const SizedBox(width: 8),
-                                        Text(
-                                            'E${id.toString().padLeft(3, "0")}   /   MISSION')
+                                        Expanded(
+                                            child: Text(
+                                                'E${id.toString().padLeft(3, "0")}   /   MISSION'))
                                       ]),
                                       const SizedBox(height: 12),
-                                      Text(_titles[id - 51],
+                                      Text(heading(id),
                                           style: const TextStyle(
                                               fontWeight: FontWeight.w800,
                                               fontSize: 26)),
@@ -382,7 +467,9 @@ class _Panel extends State<_Workspace> {
                                           ? "Écris à l’assistance et retrouve ici les réponses de l’équipe."
                                           : id == 57
                                               ? 'Dictée facultative dans le navigateur • vérifie le texte avant de le transmettre au guide.'
-                                              : _messages[group]),
+                                              : connected && group == 1
+                                                  ? 'Entraînement privé · copie en mémoire pendant cette session · heure d’Abidjan'
+                                                  : _messages[group]),
                                     ]))),
                         if (notice.isNotEmpty)
                           Padding(
@@ -403,9 +490,9 @@ class _Panel extends State<_Workspace> {
                               for (int n = 51 + group * 10;
                                   n <= 60 + group * 10;
                                   n++)
-                                if (n != id && !(live && (n == 97 || n == 98)))
+                                if (n != id)
                                   ListTile(
-                                      title: Text(_titles[n - 51]),
+                                      title: Text(heading(n)),
                                       trailing: const Icon(Icons.chevron_right),
                                       onTap: () => go(n)),
                             ]),

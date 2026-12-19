@@ -1,5 +1,11 @@
 # Filtrer les révisions et les sujets par série
 
+## Compléments 0.9
+
+Le [registre supplémentaire](../content/technical.json) cible explicitement 12 leçons par série. Le catalogue public comprend désormais 375 révisions. Les séries B, F, F1, F2, F4 et GC2 ont chacune 71 entrées, soit 59 appuis communs et 12 compléments. F regroupe des bases techniques transversales. GC2 propose des mathématiques appliquées sans présumer de son intitulé officiel. Les sources, les thèmes et les limites sont décrits pour [B, F et F1](tech_b.md) ainsi que [F2, F4 et GC2](tech_gc.md). Les ajouts ne sont pas de nouvelles annales.
+
+## Base de comparaison 0.8
+
 Le [filtre Flutter](../mobile/lib/series.dart) sépare les 118 activités BEPC des 185 activités BAC du [registre MISSION](../content/release.json). Les 303 activités incluent les [douze versions recentrées](../content/recentrage.json). Les décomptes ci-dessous sont ceux du registre contrôlé. Le nombre affiché évolue avec les publications et les autres filtres.
 
 | Choix BAC | Révisions avec série indiquée | Ressources sans série précisée | Total visible | Fiches d’annales |

@@ -25,3 +25,7 @@ papers = json.loads((root / 'mobile/assets/epreuves.json').read_text())
 for paper in papers:
     paper.pop('proposal', None)
 (out / 'references.json').write_text(json.dumps(papers, ensure_ascii=False))
+
+for film in ("tir","tangente","proportion"):
+    (out / "media").mkdir(exist_ok=True)
+    shutil.copyfile(root / "web/media" / (film+".mp4"),out / "media" / (film+".mp4"))

@@ -87,7 +87,8 @@ class PassSnapshot {
     openWebCheckout(_link);
   }
 
-  static Future<PassSnapshot> request({String? plan, String? verify}) async {
+  static Future<PassSnapshot> request(
+      {String? plan, String? verify, String? coupon}) async {
     if (account.id == null ||
         (plan != null &&
             (!passWeb || !passRates.containsKey(plan) || verify != null))) {
@@ -100,6 +101,7 @@ class PassSnapshot {
               ? 'verify'
               : 'status',
       if (plan != null) 'plan': plan,
+      if (coupon != null && plan != null) 'coupon': coupon,
       if (verify != null) 'ref': verify,
     });
     if (response.statusCode < 200 || response.statusCode >= 300) {

@@ -1,5 +1,27 @@
 # Parcours E051 à E100
 
+## Version connectée du campus
+
+Les écrans E051 à E080 reçoivent les versions publiées des cours déjà filtrées par examen, série et droit d’accès. La liste se met à jour au chargement du catalogue du campus. Un catalogue vide reste vide. Le changement de compte réinitialise l’espace de travail. Les conversations et copies d’entraînement sont conservées uniquement en mémoire, séparées du catalogue pilote. La fermeture, le remplacement du catalogue ou le changement de parcours peut les faire disparaître.
+
+| Écrans | Parcours connecté et limites |
+|---|---|
+| E051–053 | Le guide classe les extraits locaux selon les mots-clés et l’intention. La spécialité dépend des disciplines publiées. La relance « un exemple » ou « encore un indice » cherche un autre passage du même cours. Aucune génération de réponse. |
+| E054–057 | Photo, recadrage, relecture et import de texte sur le Web. Reconnaissance de texte selon le navigateur, ou transcription manuelle. Dictée Web facultative. Les conditions propres à la dictée sont indiquées plus bas. |
+| E058–060 | Historique en mémoire, citations des blocs d’origine et choix de la démarche. Les extraits donnent accès aux exercices de la leçon. Le laboratoire 3D est proposé pour les modèles compatibles. |
+| E061–064 | Choix d’une matière, jusqu’à 15 questions issues des cours, créneau personnel en heure d’Abidjan et acceptation des consignes. Le créneau ne déclenche aucun rappel. |
+| E065–069 | Épreuve de 15 minutes sur l’horloge de l’appareil. La remise fige les réponses. Chaque réponse juste rapporte la même fraction de 20. Historique de la session sur E061. Aucune transmission des copies et aucune certification. |
+| E070 | L’élève voit le sujet et le message exacts avant de demander au support de vérifier une question. Seule l’action d’envoi crée un ticket via `POST /api/support`. Les réponses de l’élève ne sont pas jointes. Les suites se consultent dans E100. |
+| E071–074 | Records personnels ex æquo, moyennes par discipline, activité et parcours. Le dernier écran compare les seuls parcours du compte. Aucun classement national, régional ou scolaire disponible. |
+| E075 | Choisir une matière pour une partie de Mission Orion. Un score de 80 % ou plus valide un défi. Le bilan de jeu passe par `study.record` comme les autres exercices. |
+| E076–080 | Badges, trophées, niveaux, statistiques par matière et titre personnel calculés sur les résultats Jeux du parcours courant. Chaque jeu rapporte son pourcentage entier de réussite en XP. Un niveau vaut 300 XP. Les étoiles dépensées pour des indices ne modifient pas ce calcul. |
+
+Le service de profil renvoie au maximum les 200 derniers résultats du compte, toutes activités confondues. Moyennes et distinctions sont recalculées sur cette fenêtre et peuvent évoluer lorsqu’un ancien résultat en sort. Ces scores sont déclarés par le lecteur et ne constituent pas des résultats officiels. Le bouton d’actualisation relit le profil. Aucune autre identité d’élève n’est affichée.
+
+Depuis `mobile`, lancer `flutter test test/activities_live_test.dart`. Les tests parcourent les trente écrans sur une largeur de 320 pixels, contrôlent l’origine des extraits, la correction, les récompenses et l’envoi explicite au support avec un transport HTTP simulé.
+
+## Catalogue pilote et parcours locaux hors campus
+
 Le lecteur utilise le catalogue embarqué au moment de la compilation. Une publication ultérieure du studio ne rafraîchit pas encore cet index. L’assistant extrait les passages des cours disponibles. Ses réponses ne sont pas générées. La recherche s’effectue sur l’appareil et tolère les accents et certains pluriels. Elle classe les documents selon les termes communs au titre, à la compétence et aux passages, puis privilégie les blocs correspondant au mode demandé.
 
 La copie d’examen, le cahier et les transactions de test sont enregistrés dans les préférences de l’appareil sous une clé propre au compte. Le mode invité partage un espace invité sur cet appareil. Le dialogue et les défis restent en mémoire jusqu’au changement de profil ou à la fermeture. Les demandes d’assistance envoyées sont conservées sur le serveur. Les préférences locales ne sont pas un coffre-fort chiffré. N’y déposer aucune information sensible.
@@ -11,13 +33,23 @@ La copie d’examen, le cahier et les transactions de test sont enregistrés dan
 | E051 | Parcourir les titres du niveau et de la matière sélectionnés, sans quota. |
 | E052 | Poser une question par mots-clés, choisir la démarche, interrompre la lecture progressive et signaler localement. |
 | E053 | Sélectionner parmi les 13 disciplines, BEPC ou BAC et trois intentions de recherche. |
-| E054 | Recopier un énoncé depuis une photo. Caméra non connectée. |
-| E055 | Corriger et confirmer le texte puis inspecter les termes. OCR indisponible. |
-| E056 | Coller du texte brut et retenir les paragraphes utiles, jusqu’à vingt. Pas de lecteur PDF dans cet écran. |
+| E054 | Choisir une photo sur le Web ou recopier un énoncé. |
+| E055 | Vérifier le recadrage et corriger la transcription avant de confirmer les termes. |
+| E056 | Importer un fichier .txt sur le Web ou coller du texte brut et retenir les paragraphes utiles, jusqu’à vingt. Pas de lecteur PDF dans cet écran. |
 | E057 | Dicter en français dans un navigateur compatible, arrêter, corriger et confirmer. La saisie manuelle reste toujours disponible. |
 | E058 | Rechercher, renommer, supprimer ou reprendre un fil pendant la session. |
 | E059 | Consulter jusqu’à trois passages de la dernière question avec titre, niveau, bloc, source et contexte. Une recherche infructueuse ne crée aucune citation. |
 | E060 | Régler le mode de réponse et l’historique des nouveaux fils. Français uniquement. |
+
+### Fichiers locaux sur le Web
+
+Dans E054 ou E055, choisir une image JPEG, PNG ou WebP de 8 Mio au plus. Le navigateur crée un aperçu en mémoire de 1 600 pixels maximum sur le plus grand côté. Tourner la photo avant d’ajuster les curseurs de largeur et de hauteur, car une rotation rétablit le cadre entier. Retirer les noms et coordonnées. La commande **Retirer la photo** libère le brouillon d’image sans effacer le texte recopié.
+
+La commande **Lire le texte avec le navigateur** apparaît uniquement si le navigateur expose `TextDetector` en contexte sécurisé. L’application soumet au détecteur natif le seul cadrage affiché. Le texte reconnu doit être relu et accepté avant de remplacer le formulaire. Si cette API est absente ou échoue, recopier le passage au clavier. Aucun service distant de reconnaissance n’est configuré dans l’application.
+
+Dans E056, choisir un fichier `.txt` en UTF-8 de 64 Kio au plus. Vérifier son contenu, appuyer sur **Utiliser ce texte**, puis choisir les paragraphes utiles. Ces commandes ne téléversent aucun fichier. La recherche se déroule sur l’appareil. Hors Web, le clavier et le collage restent possibles.
+
+Depuis `mobile`, lancer `python3 test/media_import_browser.py` avec Chromium et Playwright pour tester la sélection de fichiers, la rotation, le recadrage et les rejets. Le test simule uniquement le détecteur de texte, sans évaluer sa précision sur des énoncés réels.
 
 ### Dictée facultative sur le Web
 
@@ -90,8 +122,8 @@ Le parcours standard consulte les droits du compte élève auprès du serveur. L
 | E094 | Consulter le statut et demander une vérification au serveur. Le retour du prestataire ne suffit pas à confirmer l’achat. |
 | E095 | Consulter le justificatif et copier la référence d’une transaction confirmée. |
 | E096 | Filtrer les transactions du compte par statut et accéder au détail. |
-| E097 | Essayer le code MISSION10 en démonstration uniquement. |
-| E098 | Tester une invitation locale en démonstration uniquement. |
+| E097 | En ligne, appliquer une remise définie côté serveur dans MISSION_COUPONS. MISSION10 reste un exemple hors ligne. |
+| E098 | Copier le lien public en ligne. Aucune prime de parrainage. |
 | E099 | Consulter les droits et choisir un nouveau pass sans renouvellement automatique. |
 | E100 | Envoyer une demande au support, lire les réponses et supprimer une demande après confirmation. |
 

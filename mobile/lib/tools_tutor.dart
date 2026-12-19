@@ -10,6 +10,7 @@ class _Thread {
 }
 
 class _Tutor {
+  final photo = PhotoDraft();
   final reports = <String>[];
   final archive = <_Thread>[];
   _Thread? active;
@@ -64,13 +65,40 @@ extension _TutorPages on _Panel {
     thread.messages.add('Toi • $question');
     put('prompt', '');
     final mode = getValue('help', 'Indice');
-    thread.references = findToolLessons(_books ?? [], question,
-        subject: subject, level: level, mode: mode);
+    final follow = connected &&
+        thread.references.isNotEmpty &&
+        RegExp(r'^(?:encore )?(?:un |une |autre |un autre )?(?:exemple|indice|explication|rappel)[ .!?]*$')
+            .hasMatch(_normal(question));
+    if (follow) {
+      final old = thread.references.first;
+      final types = _normal(question).contains('exemple')
+          ? ['example', 'guided']
+          : _normal(question).contains('indice')
+              ? ['remedy', 'discovery', 'guided']
+              : ['summary', 'definition', 'text'];
+      final passages = (old.document['blocks'] as List).whereType<_Doc>().where(
+          (b) =>
+              types.contains(b['type']) &&
+              b['data']['text'] is String &&
+              b != old.block);
+      if (passages.isEmpty) {
+        thread.messages.add(
+            'Guide • Aucun autre passage de ce type dans « ${old.title} ». Consulte le contexte ou précise ta question.');
+        update();
+        return;
+      }
+      thread.references = [
+        LessonMatch(old.document, passages.first, old.score)
+      ];
+    } else {
+      thread.references = findToolLessons(library ?? [], question,
+          subject: subject, level: level, mode: mode);
+    }
     final answer = thread.references.isEmpty
         ? 'Aucun passage correspondant. Précise le chapitre ou change de matière et de niveau.'
         : '${thread.references.first.title} • ${thread.references.first.excerpt}';
     final words = answer.split(' ');
-    if (motion(50) == Duration.zero) {
+    if (connected || motion(50) == Duration.zero) {
       thread.messages.add('Guide • $answer');
       update();
       return;
@@ -87,16 +115,33 @@ extension _TutorPages on _Panel {
   }
 
   List<Widget> tutorPages() {
+    if (connected && subjects.isEmpty)
+      return [
+        card([
+          title('Aucun cours disponible pour ce parcours.'),
+          link(151, 'Consulter la bibliothèque')
+        ])
+      ];
     final a = tutor;
     final busy = timer?.isActive == true;
     final fallback = link(151, 'Accéder aux leçons disponibles');
     final level = getValue('level', 'BEPC');
-    final available = (_books ?? <_Doc>[])
+    final available = (library ?? <_Doc>[])
         .where((d) => d['subject'] == subject && d['level'] == level);
     final scope = card([
-      title('Index embarqué · ${_books?.length ?? 0} leçons'),
-      text('Recherche sans quota • $subject • $level'),
-      if (available.isEmpty) ...[
+      title(connected
+          ? '${available.length} leçons · $subject'
+          : 'Index embarqué · ${library?.length ?? 0} leçons'),
+      text(connected
+          ? 'Recherche locale par mots-clés • extraits des cours de ${study.label} • aucune réponse générée'
+          : 'Recherche sans quota • $subject • $level'),
+      if (connected && available.isNotEmpty)
+        ExpansionTile(title: const Text('Explorer les chapitres'), children: [
+          for (final book in available)
+            ListTile(
+                title: Text(book['title']), onTap: () => forward(book['title']))
+        ])
+      else if (available.isEmpty) ...[
         text('Aucune leçon indexée dans ce parcours.'),
         link(53, 'Changer de parcours')
       ] else
@@ -130,7 +175,7 @@ extension _TutorPages on _Panel {
                 timer?.cancel();
                 update();
               }),
-            if (_books != null) ...[
+            if (library != null) ...[
               choices('help', ['Indice', 'Exemple', 'Explication']),
               input('prompt', 'Ta question', lines: 2),
               button('Demander une piste', busy ? null : ask, primary: true)
@@ -140,8 +185,18 @@ extension _TutorPages on _Panel {
               link(59, 'Consulter les extraits et sources'),
               title('Peux-tu refaire la démarche ?'),
               row([
-                button('Oui', () => go(31)),
-                button('Encore un indice', () => put('help', 'Indice'))
+                if (connected)
+                  button('Exercices de la leçon',
+                      () => practice(thread.references.first.document))
+                else
+                  button('Oui', () => go(31)),
+                button('Encore un indice', () {
+                  put('help', 'Indice');
+                  if (connected && thread.messages.isNotEmpty) {
+                    put('prompt', 'Encore un indice');
+                    ask();
+                  }
+                })
               ])
             ],
             row([
@@ -155,11 +210,14 @@ extension _TutorPages on _Panel {
                           a.active = null;
                           update();
                         }),
-              button('Signaler', () {
-                if (thread == null) return;
-                a.reports.add(thread.name);
-                report('Signalement local ajouté aux archives. Aucun envoi.');
-              })
+              if (connected)
+                link(100, 'Contacter l’assistance')
+              else
+                button('Signaler', () {
+                  if (thread == null) return;
+                  a.reports.add(thread.name);
+                  report('Signalement local ajouté aux archives. Aucun envoi.');
+                })
             ])
           ])
         ];
@@ -167,9 +225,10 @@ extension _TutorPages on _Panel {
         return [
           card([
             title('Spécialité'),
-            choices('subject', _subjects, onChange: chooseSubject),
-            choices('level', ['BEPC', 'BAC'],
-                onChange: (_) => chooseSubject(subject)),
+            choices('subject', subjects, onChange: chooseSubject),
+            if (!connected)
+              choices('level', ['BEPC', 'BAC'],
+                  onChange: (_) => chooseSubject(subject)),
             choices('help', ['Indice', 'Exemple', 'Explication']),
             button('Étudier · $subject', () => go(52), primary: true)
           ])
@@ -177,9 +236,9 @@ extension _TutorPages on _Panel {
       case 54:
         return [
           card([
-            title('Recopier un énoncé'),
-            text(
-                'Caméra et OCR indisponibles. Recopie la partie utile de la photo, sans nom ni coordonnées.'),
+            title('Importer ou recopier un énoncé'),
+            text('Retire les noms et coordonnées avant de poursuivre.'),
+            MediaImport(photo: a.photo, accept: (value) => put('scan', value)),
             input('scan', 'Énoncé', lines: 5),
             button('Relire', () => go(55), primary: true)
           ])
@@ -188,6 +247,7 @@ extension _TutorPages on _Panel {
         return [
           card([
             title('Vérifie les signes, nombres et unités'),
+            MediaImport(photo: a.photo, accept: (value) => put('scan', value)),
             input('scan', 'Texte corrigé', lines: 5, live: true),
             text(
                 'Termes de recherche • ${_terms(getValue("scan")).take(12).join(" · ")}'),
@@ -206,6 +266,12 @@ extension _TutorPages on _Panel {
         return [
           card([
             title('Étudier un texte'),
+            MediaImport(accept: (value) {
+              for (int i = 0; i < 20; i++) {
+                s.flags.remove('page$i');
+              }
+              put('document', value);
+            }),
             text(
                 'Colle les paragraphes séparés par une ligne vide. Les 20 premiers sont sélectionnables.'),
             input('document', 'Texte brut', lines: 5, live: true),
@@ -267,7 +333,23 @@ extension _TutorPages on _Panel {
         return [
           title('Références · $subject'),
           if (hits.isEmpty) text('Aucun passage associé à cette recherche.'),
-          for (final hit in hits) this.sourceCard(hit),
+          for (final hit in hits) ...[
+            this.sourceCard(hit),
+            if (connected)
+              button('Pratiquer · ${hit.title}', () => practice(hit.document)),
+            if (connected)
+              for (final model in (hit.document['blocks'] as List)
+                  .whereType<Map>()
+                  .where((b) => b['type'] == 'lab' && b['settings'] is Map)
+                  .map((b) => b['settings']['model'])
+                  .whereType<String>()
+                  .toSet())
+                if (const ['projectile', 'pendulum', 'orbit'].contains(model))
+                  button(
+                      'Expérimenter en 3D',
+                      () => Navigator.of(context).push(MaterialPageRoute<void>(
+                          builder: (_) => Lab3D(initialModel: model))))
+          ],
           link(52),
           fallback
         ];

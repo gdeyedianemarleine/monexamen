@@ -1,5 +1,6 @@
 # MISSION BEPC & BAC — prototype Flutter, studio et serveur
 
+## Version 0.9.0 · [Les 150 parcours, six séries et le laboratoire](docs/0.9.md)
 
 ## Version 0.8.0 · [Parcours personnalisé, évaluations et laboratoire 3D](docs/parcours.md)
 

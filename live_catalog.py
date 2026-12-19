@@ -51,9 +51,27 @@ def review_manifest(expected):
     return json.loads(raw)
 
 
+@lru_cache(maxsize=1)
+def technical_manifest(expected):
+    if not expected:
+        return {}
+    raw = Path(__file__).with_name("content").joinpath("technical.json").read_bytes()
+    if hashlib.sha256(raw).hexdigest() != expected:
+        raise ValueError("Registre technique incompatible.")
+    return json.loads(raw)
+
+
+FILMS = {
+    "Dérivée et tangente": "tangente",
+    "Projectile et énergie mécanique": "tir",
+    "Révision · Calculer une variation en pourcentage": "proportion",
+}
+
+
 def released(rows, access):
     entries = visas()
     revisions = review_manifest(os.getenv("MISSION_REVIEW_SHA256"))
+    technical = technical_manifest(os.getenv("MISSION_TECH_SHA256"))
     selected = []
     for row in rows:
         key = digest(row["content"])
@@ -65,9 +83,16 @@ def released(rows, access):
                 if "series" in entries[key]:
                     result["series"] = entries[key]["series"]
                 selected.append(result)
+        elif access == "free" and key in technical:
+            meta = technical[key]
+            selected.append({**row, "ref": meta["ref"], "series": meta["series"], "order": meta["number"]})
         elif access == "free" and key in revisions:
             meta = revisions[key]
             selected.append({**row, "ref": meta["ref"], "order": meta["number"]})
+    for row in selected:
+        film = FILMS.get(row["content"].get("title"))
+        if film and digest(row["content"]) in revisions:
+            row["video"] = f"https://monexamen.vercel.app/media/{film}.mp4"
     return sorted(selected, key=lambda r: r.get("order", 0))
 
 

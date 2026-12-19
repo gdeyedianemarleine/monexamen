@@ -14,7 +14,11 @@ import 'main.dart' show Lesson, decodeLibrary;
 import 'practice.dart';
 import 'series.dart';
 import 'study.dart';
-import 'welcome.dart' show StudyChoice;
+import 'welcome.dart' show StudyChoice, onboardingTour, returnToEntry;
+import 'campus_index.dart';
+import 'learning_live.dart';
+import 'activities_live.dart';
+import 'operations_live.dart';
 
 part 'campus_explore.dart';
 
@@ -27,6 +31,15 @@ const _icons = [
   Icons.timer_outlined,
   Icons.sports_esports_outlined
 ];
+
+bool connectedRoute(int id) =>
+    id >= 1 &&
+    id <= 150 &&
+    (const {1, 2, 11, 89, 90}.contains(id) ||
+        liveRoute(id) ||
+        learningRoutes.contains(id) ||
+        activityRoutes.contains(id) ||
+        operationsRoutes.contains(id));
 
 class Campus extends StatefulWidget {
   const Campus({super.key});
@@ -105,7 +118,39 @@ class _CampusState extends State<Campus> {
 
   void go(int id) {
     if (!current) return;
-    if ([0, 11, 3].contains(id)) {
+    if (id == 153) {
+      push(CampusIndex(go));
+      return;
+    }
+    if (id == 1) {
+      switchPage(0);
+      load();
+      return;
+    }
+    if (id == 2) {
+      push(onboardingTour());
+      return;
+    }
+    if (id >= 3 && id <= 6) {
+      returnToEntry(context, id);
+      return;
+    }
+    if (operationsRoutes.contains(id)) {
+      push(OperationsLive(id), name: '/$id');
+      return;
+    }
+    if (learningRoutes.contains(id) || activityRoutes.contains(id)) {
+      final filtered = rows
+          .where((r) => matchesSeries(r, study.exam, study.series))
+          .toList();
+      push(
+          learningRoutes.contains(id)
+              ? liveLearning(id, go, filtered)
+              : liveActivity(id, go, filtered),
+          name: '/$id');
+      return;
+    }
+    if ([0, 11].contains(id)) {
       switchPage(0);
       return;
     }
@@ -117,14 +162,11 @@ class _CampusState extends State<Campus> {
       switchPage(2);
       return;
     }
-    if (id == 21 || id == 151 || id == 90) {
+    if (id == 151 || id == 90) {
       browse('Cours');
       return;
     }
-    if (id == 31) {
-      browse('Exercices');
-      return;
-    }
+
     if (id == 152) {
       push(const Laboratory());
       return;
@@ -224,8 +266,12 @@ class _CampusState extends State<Campus> {
   @override
   Widget build(BuildContext context) {
     final wide = MediaQuery.sizeOf(context).width >= 920;
-    final filtered =
-        rows.where((r) => matchesSeries(r, study.exam, study.series)).toList();
+    final matching =
+        rows.where((r) => matchesSeries(r, study.exam, study.series));
+    final filtered = [
+      ...matching.where((r) => r['series'] is List),
+      ...matching.where((r) => r['series'] is! List),
+    ];
     final body = tab == 2
         ? _Profile(open: open, go: go, change: changeTrack)
         : loading
@@ -235,6 +281,9 @@ class _CampusState extends State<Campus> {
                     child: Column(mainAxisSize: MainAxisSize.min, children: [
                     const Icon(Icons.cloud_off_outlined, size: 48),
                     const Text('Le catalogue ne répond pas.'),
+                    TextButton(
+                        onPressed: () => go(20),
+                        child: const Text('Mes cours téléchargés')),
                     FilledButton(
                         onPressed: load, child: const Text('Réessayer'))
                   ]))
@@ -393,6 +442,18 @@ class _Profile extends StatelessWidget {
               title: Text(item.$1),
               trailing: const Icon(Icons.chevron_right),
               onTap: () => open(item.$1)),
+        ListTile(
+            leading: const Icon(Icons.notifications_outlined),
+            title: const Text('Notifications'),
+            onTap: () => go(14)),
+        ListTile(
+            leading: const Icon(Icons.download_outlined),
+            title: const Text('Cours téléchargés'),
+            onTap: () => go(20)),
+        FilledButton.icon(
+            onPressed: () => go(153),
+            icon: const Icon(Icons.apps_rounded),
+            label: const Text('Tous les espaces')),
         CommunityShortcuts(go: go),
         for (final item in [
           ('Mes objectifs', 17, Icons.flag_outlined),
@@ -475,6 +536,11 @@ class _Toolkit extends StatelessWidget {
                 subtitle: const Text('Décris ton expérience à l’assistant'),
                 onTap: () => open('Labo'))),
         for (final item in [
+          ('Tous les espaces', 153, Icons.apps_rounded),
+          ('Guide de révision', 51, Icons.chat_bubble_outline),
+          ('Examens blancs', 61, Icons.timer_outlined),
+          ('Mes défis', 75, Icons.emoji_events_outlined),
+          ('Diagnostic', 10, Icons.fact_check_outlined),
           ('Simulations guidées', 152, Icons.science_outlined),
           ('Cartes mémoire', 81, Icons.style_outlined),
           ('Carte mentale', 82, Icons.hub_outlined),

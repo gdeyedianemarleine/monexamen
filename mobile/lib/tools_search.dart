@@ -78,7 +78,10 @@ const _ignore = {
 };
 Set<String> _terms(String s) => _normal(s)
     .split(RegExp('[^a-z0-9]+'))
-    .where((w) => w.length > 2 && !_ignore.contains(w))
+    .where((w) =>
+        (w.length > 2 ||
+            const {'ph', 'o2', 'h2', 'po', 'co', 'fe', 'cu'}.contains(w)) &&
+        !_ignore.contains(w))
     .map((w) =>
         w.length >= 5 && w.endsWith('s') ? w.substring(0, w.length - 1) : w)
     .toSet();
@@ -90,7 +93,7 @@ class LessonMatch {
   String get excerpt => block['data']['text'];
   String get title => document['title'];
   String get citation =>
-      '$title • ${document["level"]} · ${block["id"]} · schéma ${block["schema"]}';
+      '$title • ${document["level"]} · ${block["id"] ?? block['type']}';
 }
 
 List<LessonMatch> findToolLessons(
@@ -157,7 +160,7 @@ extension _Search on _Panel {
         title(hit.title),
         text(hit.citation),
         SelectableText(hit.excerpt),
-        text(hit.document['source']),
+        if (hit.document['source'] is String) text(hit.document['source']),
         ExpansionTile(
             title: const Text('Consulter le passage dans son contexte'),
             children: [
@@ -174,7 +177,7 @@ extension _Search on _Panel {
                 ].contains(b['type']))
                   ListTile(
                       title: Text(b['data']['text']),
-                      subtitle: Text(b['id']),
+                      subtitle: Text(b['id'] ?? b['type']),
                       selected: b['id'] == hit.block['id']),
             ])
       ]);

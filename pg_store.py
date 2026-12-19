@@ -11,6 +11,8 @@ from contextlib import contextmanager
 
 from community_api import SCHEMA as COMMUNITY_SCHEMA
 from study_api import SCHEMA as STUDY_SCHEMA
+from community_api import WORK_SCHEMA
+from operations import SCHEMA as OPS_SCHEMA
 
 # Both bootstrap and writes take the same transaction-level lock. Unlike
 # session locks this works through a transaction pool and releases on rollback.
@@ -74,6 +76,10 @@ _SCHEMA_V3 = ";\n".join(STUDY_SCHEMA) + """;
 CREATE TABLE IF NOT EXISTS mission_schema_v3 (installed_at timestamptz DEFAULT now());
 """
 
+_SCHEMA_V4 = ";\n".join((*WORK_SCHEMA, *OPS_SCHEMA)) + """;
+CREATE TABLE IF NOT EXISTS mission_schema_v4 (installed_at timestamptz DEFAULT now());
+"""
+
 # Only SQLite schema statements for these objects may be skipped. PostgreSQL
 # enforces the deletion triggers through cascading foreign keys.
 _LOCAL_DDL = re.compile(
@@ -81,6 +87,7 @@ _LOCAL_DDL = re.compile(
     r"(?:versions|lesson_audit|learners|sessions|sessions_learner|sessions_expiry|"
     r"throttles|throttles_deadline|progress|support_tickets|support_learner|"
     r"community_(?:links|guardian|classes|members|learner|invites|issuer|expiry|"
+    r"tasks|papers|feedback|goals|drop_task|drop_paper|drop_member|drop_link|"
     r"audit|recent|drop_class|drop_learner)|genius_transactions|genius_deliveries|"
     r"support_queue|support_erase_on_learner_delete|billing_orders|billing_learner)\b",
     re.I,
@@ -215,7 +222,7 @@ def connect(url):
             row_factory=_rows,
         )
         try:
-            migrations = (_SCHEMA, _SCHEMA_V2, _SCHEMA_V3)
+            migrations = (_SCHEMA, _SCHEMA_V2, _SCHEMA_V3, _SCHEMA_V4)
 
             def installed(version):
                 name = f"mission_schema_v{version}"

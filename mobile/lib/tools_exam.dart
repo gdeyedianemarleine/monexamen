@@ -17,7 +17,17 @@ const _starter = [
 ];
 
 class _Exam {
-  _Exam(this.key);
+  _Exam(this.key, {this.memoryOnly = false}) {
+    if (memoryOnly) {
+      paper = '';
+      answers = [];
+      flags = [];
+      items = [];
+      loaded = true;
+    }
+  }
+  final bool memoryOnly;
+  bool sending = false;
   final String key;
   final records = <_Doc>[];
   String paper = 'Mathématiques • BEPC • Calcul';
@@ -29,6 +39,7 @@ class _Exam {
     if (active || content.isEmpty) return;
     current = 0;
     paper = name;
+    plan = null;
     items = content;
     enrolled = false;
     deadline = null;
@@ -67,7 +78,7 @@ class _Exam {
       items.length;
   int get blanks => answers.where((v) => v.trim().isEmpty).length;
   void seal() {
-    if (deadline == null || done) return;
+    if (deadline == null || done || items.isEmpty) return;
     receipt = 'LOCAL-${deadline!.microsecondsSinceEpoch}';
     records.add({
       'paper': paper,
@@ -105,6 +116,10 @@ class _Exam {
   }
 
   Future<void> save() async {
+    if (memoryOnly) {
+      lastSaved = 'en mémoire';
+      return;
+    }
     final raw = jsonEncode({
       'paper': paper,
       'plan': plan?.toIso8601String(),
@@ -169,10 +184,77 @@ extension _ExamPages on _Panel {
     update();
   }
 
+  List<Widget> reportQuestion(_Exam e) {
+    final selected = getValue('contest', 'Q1');
+    final index = int.parse(selected.substring(1)) - 1;
+    final excerpt = e.items[index].$1.split('\n').first;
+    final topic = 'Correction · ${e.paper} · $selected';
+    final body = '$excerpt\n${getValue("reason").trim()}';
+    return [
+      card([
+        title('Demander une vérification à l’assistance'),
+        if (e.ticket.isNotEmpty)
+          text('Demande reçue · ${e.ticket}')
+        else ...[
+          text(
+              'Seuls le sujet et le message affichés seront transmis. Ne joins aucune donnée personnelle. La vérification ne modifie pas la note locale.'),
+          choices('contest', [for (int i = 1; i <= e.items.length; i++) 'Q$i']),
+          input('reason', 'Motif', lines: 3, live: true),
+          title(topic),
+          text(body),
+          if (body.length > 2000 || topic.length > 100)
+            text(
+                'Message trop long. Raccourcis le motif ou contacte directement l’assistance.'),
+          button(
+              e.sending ? 'Envoi…' : 'Envoyer à l’assistance',
+              e.sending ||
+                      getValue('reason').trim().isEmpty ||
+                      body.length > 2000 ||
+                      topic.length > 100
+                  ? null
+                  : () async {
+                      e.sending = true;
+                      update();
+                      try {
+                        final response = await account.support(body: {
+                          'action': 'create',
+                          'subject': topic,
+                          'message': body
+                        });
+                        if (response.statusCode < 200 ||
+                            response.statusCode >= 300)
+                          throw const FormatException();
+                        e.ticket = jsonDecode(
+                            utf8.decode(response.bodyBytes))['ticket']['id'];
+                      } catch (_) {
+                        report(
+                            'Envoi non confirmé. Consulte les demandes avant de réessayer.');
+                      } finally {
+                        e.sending = false;
+                        update();
+                      }
+                    },
+              primary: true)
+        ],
+        link(100, 'Mes demandes'),
+      ])
+    ];
+  }
+
   List<Widget> examPages() {
     final e = exam;
     final i = e.current;
-    final q = e.items[i];
+    if (connected && id != 61 && e.items.isEmpty) {
+      return [
+        card([
+          title('Prépare ton épreuve'),
+          text(
+              'Choisis une discipline du parcours ${study.label} avant de réserver un créneau ou de composer.'),
+          link(61, 'Choisir une épreuve')
+        ])
+      ];
+    }
+    final q = e.items.isEmpty ? ('', '', '') : e.items[i];
     final time =
         '${e.left ~/ 60} min ${(e.left % 60).toString().padLeft(2, "0")} s';
     if (!e.loaded) return [text('Restauration de la session…')];
@@ -221,14 +303,18 @@ extension _ExamPages on _Panel {
       case 61:
         final level = getValue('examLevel', 'BEPC');
         final subject = getValue('examSubject', 'Mathématiques');
-        final docs = (_books ?? <_Doc>[])
+        final docs = (library ?? <_Doc>[])
             .where((b) => b['subject'] == subject && b['level'] == level);
         final paper = <(String, String, String)>[];
         for (final doc in docs) {
           for (final block in doc['blocks']) {
             final b = block['data'];
             final options = b['options'] as List?;
-            if (options != null) {
+            if ((block['type'] == 'choice' || block['type'] == 'boolean') &&
+                options != null &&
+                b['answer'] is int &&
+                b['answer'] >= 0 &&
+                b['answer'] < options.length) {
               final lines = [
                 for (int j = 0; j < options.length; j++)
                   '${j + 1}. ${options[j]}'
@@ -236,19 +322,23 @@ extension _ExamPages on _Panel {
               paper.add((
                 '${b["text"]}\n${lines.join("\n")}\nÉcris le numéro de la bonne réponse.',
                 '${b["answer"] + 1}',
-                '${options[b["answer"]]} · ${b["feedback"]}'
+                '${options[b["answer"]]} · ${b["feedback"] ?? ''} · ${doc['title']}'
               ));
             } else if (block['type'] == 'gap') {
               paper.add((
                 b['text'] as String,
                 b['answer'] as String,
-                b['feedback'] as String
+                '${b["feedback"] ?? ''} · ${doc["title"]}'
               ));
             }
           }
         }
+        if (connected && paper.length > 15) {
+          paper.shuffle();
+          paper.length = 15;
+        }
         void select(String label, List<(String, String, String)> list) {
-          if (e.active) return;
+          if (e.active || e.sending) return;
           e.select(label, list);
           for (final f in ['conditions', 'rule', 'finalExam']) {
             s.flags[f] = false;
@@ -260,35 +350,56 @@ extension _ExamPages on _Panel {
           go(63);
         }
         return [
-          card([
-            title(e.paper),
-            text('15 minutes · ${e.items.length} questions'),
-            if (e.done)
-              link(68)
-            else if (e.active)
-              link(65)
-            else
-              link(63, e.enrolled ? 'Ma convocation' : 'M’inscrire'),
-            link(62)
-          ]),
+          if (e.items.isNotEmpty)
+            card([
+              title(e.paper),
+              text(
+                  '15 minutes · ${e.items.length} question${e.items.length > 1 ? "s" : ""}'),
+              if (e.done)
+                link(68)
+              else if (e.active)
+                link(65)
+              else
+                link(63, e.enrolled ? 'Ma convocation' : 'M’inscrire'),
+              link(62)
+            ]),
           if (!e.active)
             card([
               title('Composer une nouvelle épreuve'),
-              text('Les notes précédentes sont conservées.'),
-              choices('examLevel', ['BEPC', 'BAC']),
-              choices('examSubject', _subjects),
+              text(connected
+                  ? '${study.label} · 15 minutes · jusqu’à 15 questions tirées des cours. Copie et notes conservées en mémoire jusqu’à la déconnexion ou au changement de catalogue ou de parcours.'
+                  : 'Les notes précédentes sont conservées.'),
+              if (!connected) choices('examLevel', ['BEPC', 'BAC']),
+              choices('examSubject', subjects),
               if (paper.isNotEmpty)
-                button('Choisir $subject · ${paper.length} questions',
+                button(
+                    'Choisir $subject · ${paper.length} question${paper.length > 1 ? "s" : ""}',
                     () => select('$subject • $level', paper),
                     primary: true)
               else
                 text('Aucune question disponible pour cette combinaison.'),
-              button(
-                  'Calcul numérique • 5 questions',
-                  () => select('Mathématiques • BEPC • Calcul',
-                      [for (final q in _starter) (q.$1, _format(q.$2), q.$3)]))
+              if (!connected)
+                button(
+                    'Calcul numérique • 5 questions',
+                    () => select('Mathématiques • BEPC • Calcul', [
+                          for (final q in _starter) (q.$1, _format(q.$2), q.$3)
+                        ]))
             ]),
-          link(71, 'Historique des notes')
+          if (!connected)
+            link(71, 'Historique des notes')
+          else if (e.records.isNotEmpty)
+            card([
+              title('Historique de cette session'),
+              for (final r in e.records.reversed)
+                ExpansionTile(
+                    title: Text('${r["paper"]} · ${_format(r["grade"])} / 20'),
+                    children: [
+                      for (int j = 0; j < r['questions'].length; j++)
+                        ListTile(
+                            title: Text(r['questions'][j]),
+                            subtitle: Text('Ta réponse • ${r["answers"][j]}'))
+                    ])
+            ])
         ];
       case 62:
         return [
@@ -321,7 +432,9 @@ extension _ExamPages on _Panel {
               }
               e.plan = slot;
               writeExam();
-              report('Créneau enregistré sur cet appareil.');
+              report(connected
+                  ? 'Créneau réservé en mémoire, sans rappel système.'
+                  : 'Créneau enregistré sur cet appareil.');
             }),
             if (e.plan != null)
               button('Annuler le créneau', () {
@@ -337,7 +450,10 @@ extension _ExamPages on _Panel {
             title(e.paper),
             text('Profil local · durée 15 minutes'),
             if (e.enrolled) ...[
-              big('Convocation M-01'),
+              big(connected ? 'Entraînement confirmé' : 'Convocation M-01'),
+              if (e.plan != null)
+                text(
+                    '${_date(e.plan!)} · ${e.plan!.toString().substring(11, 16)} UTC'),
               link(64)
             ] else ...[
               toggle('conditions',
@@ -367,14 +483,15 @@ extension _ExamPages on _Panel {
             else if (e.active)
               link(65)
             else ...[
-              button('Tester le stockage local', () async {
-                try {
-                  await e.save();
-                  report('Dernière écriture • ${e.lastSaved}');
-                } catch (_) {
-                  report('Stockage indisponible.');
-                }
-              }),
+              if (!connected)
+                button('Tester le stockage local', () async {
+                  try {
+                    await e.save();
+                    report('Dernière écriture • ${e.lastSaved}');
+                  } catch (_) {
+                    report('Stockage indisponible.');
+                  }
+                }),
               toggle('rule', 'J’ai lu le règlement.'),
               button(
                   'Démarrer le chronomètre',
@@ -472,7 +589,10 @@ extension _ExamPages on _Panel {
             progress(e.grade / 20),
             text('Reçu ${e.receipt} • hors classement'),
             link(69),
-            link(71, 'Voir mes résultats'),
+            if (!connected)
+              link(71, 'Voir mes résultats')
+            else
+              link(61, 'Voir mes copies'),
             link(61, 'Recommencer')
           ])
         ];
@@ -486,13 +606,14 @@ extension _ExamPages on _Panel {
               text('Ta réponse • ${e.answers[j].isEmpty ? "—" : e.answers[j]}'),
               text(
                   'Réponse attendue • ${e.items[j].$2}. ${e.items[j].$3} · ${_format(20 / e.items.length)} points.'),
-              button('Contester', () {
+              button(connected ? 'Signaler' : 'Contester', () {
                 put('contest', 'Q${j + 1}');
                 go(70);
               })
             ])
         ];
       default:
+        if (connected) return reportQuestion(e);
         return [
           card([
             title('Demande de réexamen'),

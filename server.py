@@ -661,6 +661,21 @@ class Handler(BaseHTTPRequestHandler):
 
     def write(self):
         auth = self.headers.get("Authorization", "")
+        if self.path == "/api/lab-ai":
+            import lab_ai
+            budget.consume(self.client_ip(), "lab_ai", 8)
+            body = self.body(2048)
+            with closing(connect()) as db:
+                result = lab_ai.handle(db, auth, body)
+            return self.respond(result)
+        if self.path == "/api/operations":
+            import operations
+            check(self.controlled and os.getenv("MISSION_LIVE") == "1","Accès réservé.",403)
+            self.restricted_role("ADMIN")
+            body = self.body(32768)
+            with closing(connect()) as db, db:
+                result = operations.handle(db, body)
+            return self.respond(result)
         if self.path == "/api/study":
             import study_api
             body = self.body(4096)
@@ -686,7 +701,7 @@ class Handler(BaseHTTPRequestHandler):
         if self.path == "/api/billing":
             import billing
             body = self.body(4096)
-            if body.get("action") in ("create", "verify"):
+            if body.get("action") in ("create", "verify", "coupon"):
                 budget.consume(self.client_ip(), "billing", 20)
             with closing(connect()) as db, db:
                 can_sell = False

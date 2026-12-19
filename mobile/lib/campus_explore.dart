@@ -151,7 +151,7 @@ class _ExploreState extends State<_Explore> {
                           child: Text(
                               ['B', 'F', 'F1', 'F2', 'F4', 'GC2']
                                       .contains(study.series)
-                                  ? 'Révisions communes uniquement. Le programme spécifique de cette série reste à compléter.'
+                                  ? 'Appuis communs et révisions complémentaires. La couverture de la série reste partielle.'
                                   : 'Les révisions incluent des appuis communs à plusieurs séries.',
                               style: Theme.of(context).textTheme.bodySmall)),
                     if (!lesson && list.isNotEmpty)
@@ -231,7 +231,11 @@ class _ExploreState extends State<_Explore> {
                         subtitle: Text([
                           doc['subject'],
                           if (row['reserved'] == true) 'Pass',
-                          if (row['ref']?['status'] == 'appui') 'Appui'
+                          if (row['ref']?['status'] == 'appui') 'Appui',
+                          if (row['series'] != null)
+                            study.series == 'GC2'
+                                ? 'Transversal GC2'
+                                : study.label
                         ].join(' · ')),
                         trailing: IconButton(
                             tooltip: bookmark

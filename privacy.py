@@ -25,6 +25,7 @@ def erase(db, auth, body):
     support_api._initialize(db)
     community_api.erase(db, uid)
     study_api.erase(db, uid)
+    db.execute("DELETE FROM throttles WHERE bucket=?", (accounts.digest("lab-ai/user/" + uid),))
     db.execute("""CREATE TABLE IF NOT EXISTS progress(
         learner TEXT PRIMARY KEY, version INTEGER NOT NULL, data TEXT NOT NULL)""")
     db.execute("DELETE FROM progress WHERE learner=?", (uid,))
