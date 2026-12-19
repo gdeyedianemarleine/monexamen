@@ -6,7 +6,6 @@ import hashlib
 import json
 import re
 import shutil
-import fitz
 
 ROOT = Path(__file__).resolve().parents[1]
 SOLUTIONS = {
@@ -25,6 +24,7 @@ def group(row):
 
 
 def render(path, dest, numbers):
+    import fitz
     with fitz.open(path) as doc:
         for i, n in enumerate(numbers, 1):
             page = doc[n-1]
@@ -99,6 +99,7 @@ def add_scans(public, sources):
 
 
 def add_solutions(classes, docs, solutions):
+    import fitz
     for row in source_rows():
         name = SOLUTIONS.get(Path(row["file"]).stem)
         if row["kind"] != "Annale" or not name:
