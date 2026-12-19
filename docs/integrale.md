@@ -1,0 +1,34 @@
+# MISSION Intégrale pour Android
+
+L’édition Flutter de test porte l’identifiant `ci.missionbepcbac.integrale`. Elle peut coexister avec l’application connectée et le lecteur HTML allégé. Elle ne demande aucune permission Internet. Le fichier d’installation pèse environ 1,5 Go. Prévoir plusieurs gigaoctets libres pour le téléchargement et l’installation. Une nouvelle signature de test peut empêcher l’installation par-dessus une version antérieure. Sauvegarder son travail avant toute désinstallation.
+
+## Repères pour essayer l’application
+
+Dans **Profil → Tous les espaces**, saisir un code complet comme **E026**. Les 150 entrées ont un libellé et une destination vérifiés par le test de navigation.
+
+| Accès | Contenu |
+|---|---|
+| E007 et E008 | Choisir le BEPC ou le BAC puis la série. Les filtres déterminent les leçons visibles parmi les 599 activités. |
+| E024 | Explorer trois capsules dessinées et calculées sur l’appareil. Mettre en pause et avancer par étapes. |
+| E026 | Rechercher les 338 documents par titre. Le lecteur ouvre les pages à la demande et permet le zoom. |
+| E041 à E046 | Filtrer le catalogue des épreuves et consulter les corrigés disponibles. Le nombre de références diffère du nombre de fichiers, car certains sont communs à plusieurs séries. |
+| E086, E087 et onglet Labo 3D | Essayer les cinq simulations et les scènes du tir, du pendule et de l’orbite. L’assistant local utilise des paramètres définis dans le code. |
+| E094 et onglet Jeux | Répondre aux questions de Cap sur Orion ou associer des cartes dans Les duos. |
+| E101 à E110 | Consulter volontairement les résultats du parcours en famille. Aucun compte parent distant. |
+| E111 à E120 | Préparer un brouillon, le tester, vérifier la source et copier le JSON. |
+| E121 à E130 | Préparer une séance et répartir des groupes sans liste nominative. |
+| E131 à E150 | Examiner les ressources embarquées, les activités et le stockage local. |
+
+Les fonctions qui exigent une connexion ont été adaptées à un usage local. Aucune transaction, publication sur le serveur, gestion d’autres utilisateurs ou synchronisation multisupport. Les résultats et certains brouillons persistent sur le téléphone. La lecture vocale native dépend des voix françaises installées. Le rapprochement avec les programmes ne constitue pas un visa pédagogique. Les tests automatisés ne remplacent pas des essais en mode avion sur des appareils physiques.
+
+## Produire le paquet
+
+Le workflow [MISSION Intégrale hors ligne](../.github/workflows/integrale.yml) se lance depuis Actions sur main. Utiliser uniquement le fichier final `MISSION-Integrale.apk` accompagné de son empreinte. Le premier APK construit par Gradle est intermédiaire et ne contient pas encore les images.
+
+1. `python3 ops/offline_lessons.py` régénère le catalogue à partir des trois registres. Une divergence bloque la compilation.
+2. `python3 ops/offline_scans.py fetch scans` récupère uniquement les pages et les deux index publics listés dans `offline/pages.json`. Les empreintes de chaque fichier sont vérifiées, y compris pour les fichiers provenant du cache.
+3. Dans mobile, exécuter `flutter pub get --enforce-lockfile`, puis `MISSION_ANDROID_MODE=offline flutter build apk --release --dart-define=MISSION_OFFLINE=true`.
+4. Toujours dans mobile, exécuter `flutter test --dart-define=MISSION_OFFLINE=true --dart-define=MISSION_TEST_SCANS="$(realpath ../scans)" test/*offline*test.dart`.
+5. Depuis la racine, exécuter `bash ops/offline_apk.sh scans dist`. Le script ajoute les pages, aligne les bibliothèques natives, signe avec le certificat Android de test et contrôle l’APK complet. Vérifier le téléchargement avec `sha256sum -c MISSION-Integrale.apk.sha256` dans son répertoire.
+
+Une actualisation des documents nécessite une nouvelle version de l’APK. Régénérer l’inventaire depuis le dossier des pages contrôlées avec `python3 ops/offline_scans.py index DOSSIER`, mettre à jour les catalogues, puis rejouer les tests avant diffusion.
