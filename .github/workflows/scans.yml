@@ -1,0 +1,21 @@
+name: Préparer les pages hors ligne
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['offline/pages.json']
+permissions:
+  contents: read
+jobs:
+  scans:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/cache@v4
+        with:
+          path: scans
+          key: pages-${{ hashFiles('offline/pages.json') }}
+      - run: python3 ops/offline_scans.py fetch scans
