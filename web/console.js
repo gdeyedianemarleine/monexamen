@@ -122,7 +122,12 @@ function lessons(selected = null) {
   const user = session;
   const author = user.role === "author";
   const rows = [...user.rows].sort((a, b) => b.version - a.version);
-  const latest = rows.filter((r, i) => rows.findIndex((x) => x.id === r.id) === i);
+  const seen = new Set();
+  const latest = rows.filter(row => {
+    if (seen.has(row.id)) return false;
+    seen.add(row.id);
+    return true;
+  });
   if (!author) latest.sort((a, b) => Number(b.state === "pending") - Number(a.state === "pending"));
   pane.innerHTML = `
     <div class="row">
@@ -134,6 +139,15 @@ function lessons(selected = null) {
       <section>
         <div class="row"><h2>Cours</h2><small>${latest.length} au total</small></div>
         ${author ? '<button id="new">+ Importer un cours</button>' : ""}
+        <div class="filters">
+          <input id="search" type="search" aria-label="Rechercher un cours" placeholder="Titre ou compétence" maxlength="120">
+          <select id="subject" aria-label="Discipline"><option value="">Toutes les disciplines</option></select>
+          <div>
+            <select id="level" aria-label="Examen"><option value="">Examen</option><option>BEPC</option><option>BAC</option></select>
+            <select id="state" aria-label="Statut"><option value="">Tous les statuts</option></select>
+          </div>
+          <div class="row"><small role="status" id="matches"></small><button id="reset">Réinitialiser</button></div>
+        </div>
         <div class="support-list"></div>
       </section>
       <article id="detail"></article>
@@ -321,11 +335,120 @@ function lessons(selected = null) {
   for (const row of latest) {
     const button = node("button", "");
     button.append(node("span", states[row.state], "pill"),
-      node("small", row.content.level + " · v" + row.version), node("strong", row.content.title));
+      node("small", row.content.level + " · " + row.content.subject + " · v" + row.version), node("strong", row.content.title));
     button.onclick = () => choose(row);
     list.append(button);
     items.set(row, button);
   }
-  if (!latest.length) list.append(node("p", "Aucun cours enregistré.", "muted"));
-  choose(latest.find((r) => r.id === selected) || (author ? null : latest[0]));
+  const subjects = [...new Set(latest.map(r => r.content.subject))].sort((a,b) => a.localeCompare(b,"fr"));
+  for (const name of subjects) $("#subject").add(new Option(name, name));
+  for (const [name,label] of Object.entries(states)) $("#state").add(new Option(label,name));
+  const controls = ["search","subject","level","state"].map(id => $("#" + id));
+  const normal = text => text.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  function filter() {
+    const [query, subject, level, state] = user.filters = controls.map(el => el.value);
+    const words = normal(query).trim().split(/\s+/);
+    let count = 0;
+    for (const row of latest) {
+      const course = row.content;
+      const match = (!subject || subject === course.subject) && (!level || level === course.level)
+        && (!state || state === row.state)
+        && words.every(word => normal(course.title + " " + course.skill).includes(word));
+      items.get(row).hidden = !match;
+      if (match) count++;
+    }
+    $("#matches").textContent = count ? count + (count === 1 ? " cours trouvé" : " cours trouvés") : "Aucun cours trouvé";
+    list.scrollTop = 0;
+  }
+  controls.forEach((el,i) => {
+    if (user.filters?.[i]) el.value = user.filters[i];
+    if (el.selectedIndex === -1) el.selectedIndex = 0;
+    el.oninput = filter;
+  });
+  $("#reset").onclick = () => {
+    for (const el of controls) el.value = "";
+    filter();
+  };
+  filter();
+  choose(latest.find(r => r.id === selected) || (author ? null : latest.find(r => !items.get(r).hidden)));
 }
+
+$("#corrections").onclick = async () => {
+  if (!session || !leave()) return;
+  const pane = start("corrections");
+  pane.innerHTML = '<h1>Corrigés du BAC</h1><p role="status">Chargement des propositions…</p>';
+  try {
+    const papers = await request("/api/corrections");
+    if (view !== pane) return;
+    pane.innerHTML = `
+      <h1>Corrigés du BAC</h1>
+      <p>Propositions de révision à vérifier. Les épreuves communes sont regroupées par session.</p>
+      <div class="support-grid">
+        <section>
+          <select id="track" aria-label="Série"><option value="">Toutes les séries</option></select>
+          <input type="search" id="topic" aria-label="Filtrer les sujets" placeholder="Discipline ou année">
+          <p id="count" role="status"></p>
+          <div class="support-list"></div>
+        </section>
+        <article id="solution"></article>
+      </div>`;
+    const track = $("#track"), topic = $("#topic"), detail = $("#solution");
+    const series = new Set(papers.flatMap(p => p.papers.map(r => r.series)));
+    for (const label of [...series].sort()) track.add(new Option(label,label));
+    const title = p => p.papers[0].subject + " · " + p.papers[0].year;
+    const normal = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+    const list = pane.querySelector(".support-list");
+    function choose(p, button) {
+      detail.replaceChildren();
+      for (const b of list.children) b.setAttribute("aria-pressed", String(b === button));
+      if (!p) return;
+      detail.append(node("h2",title(p)));
+      if (p.limit) detail.append(node("p",p.limit,"note"));
+      const links = node("div","","row");
+      for (const r of p.papers) {
+        const a = node("a","Sujet " + r.series + " · p. " + r.page);
+        const url = new URL(r.url);
+        if (url.protocol !== "https:" || !["www.fomesoutra.com","fomesoutra.com"].includes(url.hostname)) continue;
+        url.hash = "page=" + r.page;
+        a.href = url.href;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        links.append(a);
+      }
+      detail.append(links);
+      for (const chunk of p.text.split(/^## /m).filter(t => t.trim())) {
+        const [heading,...lines] = chunk.split("\n");
+        const panel = node("details","");
+        panel.append(node("summary",heading),node("p",lines.join("\n"),"support-text"));
+        detail.append(panel);
+      }
+      if (p.image) {
+        const img = new Image();
+        img.alt = "Planche de correction · " + title(p);
+        img.src = "data:image/png;base64," + p.image;
+        detail.append(img);
+      }
+    }
+    function filter() {
+      list.replaceChildren();
+      let n = 0;
+      for (const p of papers) {
+        const refs = p.papers.filter(r => !track.value || r.series === track.value);
+        if (!refs.length || !normal(title(p)).includes(normal(topic.value.trim()))) continue;
+        n += refs.length;
+        const b = node("button","");
+        b.append(node("small",p.papers.map(r => r.series).join(", ") + (p.limit ? " · Partiel" : "")),
+          node("strong",title(p)));
+        b.onclick = () => choose(p,b);
+        list.append(b);
+      }
+      $("#count").textContent = list.childElementCount + " corrigé(s) · " + n + " fiche(s)";
+      if (n) list.firstChild.click();
+      else detail.replaceChildren(node("p","Aucune correspondance."));
+    }
+    track.onchange = topic.oninput = filter;
+    filter();
+  } catch (e) {
+    if (view === pane) pane.replaceChildren(node("p",errorText(e),"note"));
+  }
+};

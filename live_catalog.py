@@ -39,3 +39,18 @@ def premium(db, auth, rows):
     ).fetchone():
         raise AccountError(403, "Pass actif requis.")
     return released(rows, "pass")
+
+
+def review_papers():
+    """Study proposals for educators only. No editorial decision is implied."""
+    from base64 import b64encode
+    from pathlib import Path
+    root = Path(__file__).resolve().parent
+    rows = json.loads((root / 'content/dpfc/propositions.json').read_text())
+    for row in rows:
+        if 'figure' in row:
+            if not re.fullmatch(r'bac-[0-9]+\.png', row['figure']):
+                raise ValueError("Figure inconnue.")
+            data = (root / 'mobile/assets/figures' / row['figure']).read_bytes()
+            row['image'] = b64encode(data).decode('ascii')
+    return rows

@@ -527,7 +527,7 @@ class Handler(BaseHTTPRequestHandler):
         else:
             self.send_header(
                 "Content-Security-Policy",
-                "default-src 'self'; style-src 'self' 'unsafe-inline'; frame-ancestors 'none'",
+                "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; frame-ancestors 'none'",
             )
         self.end_headers()
         self.wfile.write(result)
@@ -552,6 +552,11 @@ class Handler(BaseHTTPRequestHandler):
             return self.respond({"status": "ok"})
         if self.path == "/api/progress":
             return self.progress()
+        if self.path == "/api/corrections":
+            check(not self.controlled or os.getenv("MISSION_LIVE") == "1", "Introuvable.", 404)
+            check(self.role() in ROLES, "Accès pédagogique requis.", 401)
+            from live_catalog import review_papers
+            return self.respond(review_papers())
         if self.path == "/references.json" and self.controlled and os.getenv("MISSION_LIVE") == "1":
             return self.respond((WEB.parent / "public/references.json").read_bytes())
         if self.path == "/api/premium" and self.controlled and os.getenv("MISSION_LIVE") == "1":

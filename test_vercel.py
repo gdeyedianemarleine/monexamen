@@ -36,6 +36,14 @@ class VercelTests(unittest.TestCase):
                      "/api/mission?endpoint=../web/catalog.json", "/api/mission"]:
             self.assertIsNone(route(path))
 
+    def test_review_pack_is_private(self):
+        from live_catalog import review_papers
+        docs = review_papers()
+        self.assertEqual(len(docs), 28)
+        self.assertEqual(sum(len(x["papers"]) for x in docs), 57)
+        self.assertEqual(sum("image" in x for x in docs), 12)
+        self.assertLess(len(json.dumps(docs)), 4_000_000)
+
     def test_origin_and_proxy(self):
         service = server.ThreadingHTTPServer(("127.0.0.1", 0), handler)
         threading.Thread(target=service.serve_forever, kwargs={"poll_interval":0.02}, daemon=True).start()
@@ -50,5 +58,6 @@ class VercelTests(unittest.TestCase):
         self.assertEqual(call("/api/mission?endpoint=billing/notify"), (200, {"status":"ok"}))
         self.assertEqual(call("/api/mission?endpoint=lessons", "other.test")[0],403)
         self.assertEqual(call("/api/mission?endpoint=sources")[0],404)
+        self.assertEqual(call("/api/mission?endpoint=corrections")[0],401)
         with patch.dict(os.environ, {"DATABASE_URL":""}):
             self.assertEqual(call("/api/mission?endpoint=healthz")[0],503)

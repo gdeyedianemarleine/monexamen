@@ -8,12 +8,14 @@ base = Path(__file__).resolve().parents[1]
 dest = Path(sys.argv[1]).resolve()
 dest.mkdir(mode=0o700)
 for name in [
+    "content/dpfc/propositions.json",
     ".python-version", "requirements.txt", "api/mission.py", "web/catalog.json",
     "accounts.py", "approvals.py", "server.py", "support_api.py", "billing.py",
     "progress.py", "pg_store.py", "live_catalog.py",
 ]:
-    (dest / name).parent.mkdir(exist_ok=True)
+    (dest / name).parent.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(base / name, dest / name)
+shutil.copytree(base / "mobile/assets/figures",dest / "mobile/assets/figures")
 config = json.loads((base / "vercel.json").read_text())
 config["buildCommand"] = ""
 (dest / "vercel.json").write_text(json.dumps(config, indent=2))

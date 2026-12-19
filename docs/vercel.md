@@ -41,3 +41,9 @@ curl --fail https://monexamen.vercel.app/api/healthz
 ```
 
 Vérifier aussi /api/lessons, /references.json, /app/ et /console.html. La fonction /api/healthz exécute une requête PostgreSQL. La console est publique à l’ouverture, toutes les opérations privées vérifient la clé côté serveur. Avant un déploiement national, prévoir une identité nominative, une authentification multifacteur, des règles de conservation et suppression des données des mineurs, la revue des transferts internationaux et des essais de charge. Le mode connecté limite la navigation aux parcours intégrés. Les scénarios parents, écoles, administration avancée et examens nationaux restent dans la version de démonstration.
+
+## État de la première mise en ligne
+
+Les 303 activités des treize disciplines ont été soumises dans la console de relecture. Leurs empreintes correspondent aux contenus du dépôt au moment de l’import. Filtrer par discipline, examen et statut pour vérifier la file. L’onglet **Corrigés BAC** des deux rôles permet de comparer les 28 propositions et leurs douze illustrations avec les sujets en ligne. Les deux dossiers partiels de physique appliquée F2 sont signalés. Ces propositions ne donnent aucun visa aux leçons.
+
+Le catalogue public de 272 références concerne 231 fiches d’annales et 41 exemples ou formats. Les liens ouvrent les ressources des éditeurs. Les documents peuvent être regroupés entre plusieurs séries. Ne pas republier de document sans droit de diffusion. Les traitements liés à la scolarité, aux mineurs ou aux paiements nécessitent une validation distincte avant toute ouverture nationale.

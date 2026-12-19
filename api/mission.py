@@ -6,7 +6,7 @@ from urllib.parse import parse_qsl, urlsplit
 import server
 
 
-ROUTES = {"accounts", "support", "billing", "billing/notify", "progress",
+ROUTES = {"corrections", "accounts", "support", "billing", "billing/notify", "progress",
           "lessons", "premium", "validate", "healthz"}
 
 

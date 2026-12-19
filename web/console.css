@@ -78,3 +78,12 @@ hr { border: 0; border-top: 1px solid #e1e5f0; margin: 22px 0 }
   nav { order: 3; width: 100% }
   #signin { margin-top: 6vh }
 }
+.filters { margin-top: 14px }
+.filters > div { display: flex; gap: 8px }
+.filters select { min-width: 0 }
+.filters #level { flex: 2 }
+.filters #state { flex: 3 }
+.filters .row { margin-top: 10px }
+.filters #reset { font-size: 13px; padding: 6px 10px }
+
+#solution img { max-width: 100%; height: auto }

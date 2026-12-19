@@ -6,8 +6,8 @@
   "functions": {
     "api/mission.py": {
       "maxDuration": 30,
-      "includeFiles": "web/catalog.json",
-      "excludeFiles": "{mobile/**,content/**,docs/**,public/**,test_*.py}"
+      "includeFiles": "{web/catalog.json,content/dpfc/propositions.json,mobile/assets/figures/*.png}",
+      "excludeFiles": "{mobile/build/**,mobile/.dart_tool/**,mobile/android/**,mobile/ios/**,docs/**,public/**,test_*.py}"
     }
   },
   "redirects": [
@@ -53,6 +53,10 @@
     {
       "source": "/api/healthz",
       "destination": "/api/mission?endpoint=healthz"
+    },
+    {
+      "source": "/api/corrections",
+      "destination": "/api/mission?endpoint=corrections"
     }
   ],
   "headers": [
@@ -81,5 +85,8 @@
         }
       ]
     }
+  ],
+  "regions": [
+    "fra1"
   ]
 }
