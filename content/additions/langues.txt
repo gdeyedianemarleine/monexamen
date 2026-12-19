@@ -19,7 +19,7 @@ Relever deux informations dans un témoignage oral et produire une comparaison.
 Une correspondante décrit son village près de Korhogo. Ton groupe doit retrouver le moyen de transport le plus rapide pour aller au marché.
 Connaître les adjectifs fast, slow, long et les nombres de un à trente.
 Fais lire à un partenaire sans regarder le texte « I walk to the market in twenty minutes. By bike it takes ten minutes. » Note les deux durées.
-Pour comparer deux éléments avec un adjectif court, on ajoute souvent -er et on introduit le second élément par than. Pour les adjectifs qui finissent par e, on ajoute seulement r.
+Pour comparer deux éléments avec un adjectif court, on ajoute souvent -er et on introduit le second élément par than. Si le comparatif régulier se forme avec -er et que l’adjectif finit déjà par un e muet, on ajoute seulement -r, comme dans safe et safer.
 « Cycling is faster than walking. » Dix minutes à vélo contre vingt à pied sur le même trajet justifient faster.
 Comment forme-t-on le comparatif de safe ?|Safer. Le e final est déjà présent.
 Fais relire le message. Associe walk à twenty et bike à ten, puis exprime l’idée inverse en commençant par « Walking is slower ».
@@ -42,7 +42,7 @@ Souligne « space is limited » puis « everyone should be able to submit a text
 Rédige une prise de position de 70 mots sur la liberté d’expression dans un journal scolaire. Ajoute une objection et un exemple concret.
 Une concession reconnaît une difficulté. La thèse répond à la question et la justification donne une raison.
 Which connector introduces a concession?|Although|Because|Therefore|Although introduit une objection admise. Because marque la cause et therefore la conséquence.
-Complete with the connector of cause. Equal access matters … every voice deserves a hearing.|because|Le second segment justifie le premier, ce qui appelle because.
+Choose between although, because and therefore to give a reason. Equal access matters … every voice deserves a hearing.|because|Le second segment justifie le premier, ce qui appelle because.
 Si tu écris « Although …, but … », retire but et vérifie que la principale conserve son sujet et son verbe.
 Défends oralement ta position en trente secondes puis reformule loyalement l’objection d’un camarade.
 
@@ -90,7 +90,7 @@ Transforme « Me gusta el cuento » en mettant cuento au pluriel. Modifie aussi 
 Interroge un camarade sur deux activités et deux objets. Note ses réponses puis présente un goût commun.
 Repère ce qui plaît avant d’accorder le verbe. Le choix de me ou te dépend de la personne interrogée.
 ¿Qué pregunta es correcta?|¿Te gustan los libros?|¿Te gusta los libros?|¿Te gustas los libros?|Los libros est le sujet pluriel. Te marque la personne à qui les livres plaisent.
-Completa con gustar au présent. Me … cantar.|gusta|L’infinitif cantar appelle le singulier gusta.
+Completa con gustar en presente de indicativo. Me … cantar.|gusta|L’infinitif cantar appelle le singulier gusta.
 Si tu accordes avec la personne, reformule « les livres me plaisent » et identifie le sujet les livres.
 Compare tes goûts à ceux d’un ami en utilisant también ou pero.
 
@@ -106,7 +106,7 @@ Transforme « Cuando visito la ciudad, saco fotos » pour annoncer une visite fu
 Rédige un message à ton correspondant avec les actions prévues à ton arrivée puis au début des cours.
 Une action future introduite par cuando temporel se construit au subjonctif présent dans ce modèle.
 ¿Qué frase anuncia correctamente un viaje futuro?|Cuando llegue, te escribiré.|Cuando llegaré, te escribiré.|Cuando llegué, te escribiré.|Llegue présente une arrivée encore attendue. Llegué marque le passé et llegaré ne convient pas dans cette temporelle.
-Completa con visitar au mode attendu. Cuando yo … el museo mañana, tomaré notas.|visite|Mañana et tomaré indiquent une visite à venir. Visitar prend la terminaison -e au subjonctif présent.
+Completa con visitar en el modo adecuado. Cuando yo … el museo mañana, tomaré notas.|visite|Mañana et tomaré indiquent une visite à venir. Visitar prend la terminaison -e au subjonctif présent.
 Si tu reproduis deux futurs, entoure cuando et distingue l’événement attendu de sa conséquence.
 Réécris ton message sous forme de routine habituelle et justifie le changement de mode.
 
@@ -122,7 +122,7 @@ Transforme « Es bueno organizar el trabajo » en conseil adressé à tú. Utili
 Rédige trois lignes comportant un conseil général, une recommandation personnelle et une raison introduite par porque.
 Le choix de la structure détermine la forme verbale. Observe si le conseil est général ou adressé à quelqu’un.
 ¿Qué consejo está bien construido?|Te aconsejo que descanses.|Te aconsejo que descansas.|Te aconsejo que descansar.|Après aconsejar que, le verbe de l’action recommandée est au subjonctif.
-Completa con preparar au subjonctif. Te aconsejo que … un horario.|prepares|Pour tú, le verbe régulier preparar prend -es au présent du subjonctif.
+Completa con preparar en presente de subjuntivo. Te aconsejo que … un horario.|prepares|Pour tú, le verbe régulier preparar prend -es au présent du subjonctif.
 Si tu conserves l’infinitif après que, souligne le sujet implicite tú et conjugue le verbe.
 Réponds au message d’un camarade en proposant une autre stratégie de révision et une justification.
 
@@ -160,7 +160,7 @@ Rédige un dialogue de quatre répliques comprenant un prix, une quantité et un
 
 7|BAC|Im Restaurant • commander poliment|01|9|2nde|Konsumverhalten – Im Restaurant
 Passer une commande en allemand avec ich möchte et choisir l’article indéfini à l’accusatif.
-À la fin d’une sortie scolaire, tu commandes un plat et une boisson au restaurant.
+Révision des acquis de seconde avant le BAC. À la fin d’une sortie scolaire, tu commandes un plat et une boisson au restaurant.
 Identifier le genre de der Salat, die Suppe et das Wasser.
 Lis « Ich möchte einen Salat » et « Ich möchte eine Suppe ». Pourquoi l’article masculin se termine-t-il par -en ?
 Ich möchte exprime ici un souhait poli. L’objet commandé est à l’accusatif. Avec l’article indéfini au singulier, le masculin devient einen, le féminin reste eine et le neutre reste ein.
@@ -176,7 +176,7 @@ Rédige un dialogue où une personne commande, le serveur propose une boisson pu
 
 7|BAC|Medien und Kultur • distinguer fait et opinion|01|13|1re|Afrikas Bild in den Medien
 Repérer un fait vérifiable et une opinion dans un court message médiatique allemand.
-Le journal scolaire compare deux légendes d’une exposition photographique sur une ville ivoirienne.
+Révision des acquis de première avant le BAC. Le journal scolaire compare deux légendes d’une exposition photographique sur une ville ivoirienne.
 Comprendre la phrase déclarative allemande, les nombres et quelques adjectifs d’appréciation.
 Lis « Die Ausstellung zeigt zwölf Fotos. Die Bilder sind wunderbar. » Quelle affirmation peut-on contrôler en comptant ?
 Un fait se vérifie à l’aide d’un document ou d’une observation. Un adjectif comme wunderbar marque ici une appréciation. Meiner Meinung nach annonce une opinion. Le verbe conjugué suit ce groupe lorsqu’il ouvre la phrase.

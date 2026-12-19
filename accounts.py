@@ -9,6 +9,7 @@ from threading import BoundedSemaphore
 
 SLOTS = BoundedSemaphore(3)
 TTL = 12 * 3600
+MAX_SESSIONS = 5
 
 
 class AccountError(Exception):
@@ -31,18 +32,23 @@ def initialize(db):
         password_hash BLOB NOT NULL, recovery_hash BLOB NOT NULL)""")
     db.execute("""CREATE TABLE IF NOT EXISTS sessions(
         hash BLOB PRIMARY KEY, learner TEXT NOT NULL, expires INTEGER NOT NULL)""")
+    db.execute("CREATE INDEX IF NOT EXISTS sessions_learner ON sessions(learner)")
+    db.execute("CREATE INDEX IF NOT EXISTS sessions_expiry ON sessions(expires)")
     db.execute("""CREATE TABLE IF NOT EXISTS throttles(
         bucket BLOB PRIMARY KEY, deadline INTEGER, attempts INTEGER)""")
+    db.execute("CREATE INDEX IF NOT EXISTS throttles_deadline ON throttles(deadline)")
 
 
 def authenticate(db, body, auth, address):
-    if not isinstance(body, dict):
+    if not isinstance(body, dict) or set(body) - {"action", "alias", "secret", "code"}:
         raise AccountError(400, "Requête invalide.")
     action = body.get("action")
     now = int(time.time())
     initialize(db)
     token = auth.removeprefix("Bearer ") if auth.startswith("Bearer ") else ""
     if action in ("logout", "session"):
+        if not re.fullmatch(r"[A-Za-z0-9_-]{43}", token):
+            raise AccountError(401, "Session absente ou invalide.")
         if action == "logout":
             db.execute("DELETE FROM sessions WHERE hash=?", (digest(token),))
             db.commit()
@@ -60,6 +66,13 @@ def authenticate(db, body, auth, address):
     alias, secret, code = (body.get(k, "") for k in ("alias", "secret", "code"))
     if not all(isinstance(v, str) for v in (alias, secret, code)):
         raise AccountError(400, "Champs invalides.")
+    if len(code) > 128:
+        raise AccountError(400, "Code trop long.")
+    try:
+        secret.encode()
+        code.encode()
+    except UnicodeError:
+        raise AccountError(400, "Texte invalide.")
     alias = alias.strip()
     if not re.fullmatch("[a-zA-Z0-9_-]{3,32}", alias):
         raise AccountError(
@@ -67,21 +80,27 @@ def authenticate(db, body, auth, address):
         )
     if not 10 <= len(secret) <= 128 or not secret.strip():
         raise AccountError(400, "Le mot de passe doit comporter 10 à 128 caractères.")
-    bucket = digest(address + "|" + alias.lower())
+    # Reserve the address quota before creating per-user counters. This bounds
+    # memory-hard work even when many different aliases are requested.
+    bucket = digest("pair|" + address + "|" + alias.lower())
+    alias_bucket = digest("name|" + alias.lower())
+    limits = ((digest("ip|" + address), 60), (bucket, 8), (alias_bucket, 32))
     db.execute("BEGIN IMMEDIATE")
     db.execute("DELETE FROM throttles WHERE deadline<=?", (now,))
     db.execute("DELETE FROM sessions WHERE expires<=?", (now,))
-    db.execute(
-        """INSERT INTO throttles VALUES (?,?,1) ON CONFLICT(bucket)
-               DO UPDATE SET attempts=attempts+1""",
-        (bucket, now + 300),
-    )
-    attempts = db.execute(
-        "SELECT attempts FROM throttles WHERE bucket=?", (bucket,)
-    ).fetchone()[0]
+    for key, limit in limits:
+        db.execute(
+            """INSERT INTO throttles VALUES (?,?,1) ON CONFLICT(bucket)
+                   DO UPDATE SET attempts=attempts+1""",
+            (key, now + 300),
+        )
+        attempts = db.execute(
+            "SELECT attempts FROM throttles WHERE bucket=?", (key,)
+        ).fetchone()[0]
+        if attempts > limit:
+            db.commit()
+            raise AccountError(429, "Trop de tentatives. Réessayez dans cinq minutes.")
     db.commit()
-    if attempts > 8:
-        raise AccountError(429, "Trop de tentatives. Réessayez dans cinq minutes.")
     if not SLOTS.acquire(blocking=False):
         raise AccountError(503, "Serveur occupé, réessayez.")
     try:
@@ -117,11 +136,22 @@ def authenticate(db, body, auth, address):
         db.execute(
             "INSERT INTO sessions VALUES (?,?,?)", (digest(session), uid, now + TTL)
         )
-        db.execute("DELETE FROM throttles WHERE bucket=?", (bucket,))
+        db.execute(
+            """DELETE FROM sessions WHERE learner=? AND rowid NOT IN (
+            SELECT rowid FROM sessions WHERE learner=? ORDER BY rowid DESC LIMIT ?
+            )""",
+            (uid, uid, MAX_SESSIONS),
+        )
+        db.execute(
+            "DELETE FROM throttles WHERE bucket IN (?,?)", (bucket, alias_bucket)
+        )
         db.commit()
         result = dict(id=uid, alias=row["alias"] if row else alias, token=session)
         if action != "login":
             result["code"] = recovery
         return result
+    except Exception:
+        db.rollback()
+        raise
     finally:
         SLOTS.release()

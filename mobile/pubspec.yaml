@@ -1,7 +1,7 @@
 name: mission_reader
 description: Lecteur de leçons MISSION BEPC & BAC
 publish_to: none
-version: 0.1.0+1
+version: 0.2.0+2
 environment:
   sdk: '>=3.4.0 <4.0.0'
 dependencies:
@@ -17,6 +17,7 @@ flutter:
   assets:
     - assets/lessons.json
     - assets/curriculum.json
+    - assets/epreuves.json
     - assets/fonts/Roboto_LICENSE.txt
     - assets/fonts/DejaVu_LICENSE.txt
   fonts:

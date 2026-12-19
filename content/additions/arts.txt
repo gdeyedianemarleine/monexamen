@@ -41,7 +41,7 @@ Comment obtenir un bleu lavé en peinture ?|Ajouter du blanc au bleu.
 Trace une bande divisée en cinq. Place le bleu initial au centre, deux mélanges éclaircis à gauche et deux assombris à droite.
 Crée une image de lagune en cinq valeurs. Observe-la à distance et vérifie que le premier plan reste distinct du ciel.
 Dans un camaïeu, les écarts de valeur structurent une composition dont les couleurs sont apparentées.
-Quelle gamme convient à un camaïeu de bleu ?|Bleu pâle, bleu moyen, bleu sombre|Rouge, vert, jaune|Bleu, orange, vert|La première série maintient la famille bleue et varie sa valeur.
+Quelle gamme convient à un camaïeu de bleu ?|Bleu pâle, bleu moyen, bleu sombre|Rouge, vert, jaune|Bleu, orange, vert|Le bleu pâle, le bleu moyen et le bleu sombre diffèrent par leur valeur et appartiennent tous à la famille des bleus.
 Un bleu assombri par le noir est un ton …|rabattu|Dans ce vocabulaire de peinture, l’ajout de noir rabat le ton tandis que le blanc le lave.
 Si deux formes se confondent, modifie leur écart de valeur puis compare à nouveau, sans changer de famille.
 Échange les valeurs du ciel et du premier plan et décris l’effet sur l’atmosphère de la scène.
@@ -57,7 +57,7 @@ Quel outil explique la signification des symboles du plan ?|La légende associe 
 Dessine un rectangle de 12 cm sur 8 cm. Indique deux accès opposés, un trajet continu et deux arbres repérés par des cercles.
 Ajoute un espace calme et une zone plantée. Justifie deux décisions en précisant qui en bénéficie et comment les plantations sont protégées.
 Le plan rend visibles les compromis entre la circulation, les usages et le milieu vivant.
-Comment protéger les plantations tout en conservant le trajet habituel ?|Disposer les massifs de part et d’autre du chemin|Installer un massif au milieu des deux accès|Masquer les entrées sur le dessin|La première proposition maintient un chemin lisible, ce qui limite le piétinement des massifs.
+Comment protéger les plantations tout en conservant le trajet habituel ?|Disposer les massifs de part et d’autre du chemin|Installer un massif au milieu des deux accès|Masquer les entrées sur le dessin|En laissant le trajet dégagé entre les massifs, on limite le piétinement des plantations.
 À l’échelle 1/100, combien de centimètres sur le plan représentent 7 m ? Écris un entier.|7|7 m valent 700 cm. On divise la longueur réelle par 100 pour obtenir 7 cm.
 Si le plan est encombré, trace les parcours avant d’ajouter le mobilier. Utilise un symbole constant par type d’élément.
 Compare deux variantes du plan avec un camarade en suivant le trajet porte par porte.
@@ -73,7 +73,7 @@ Quelle note sert de tonique ?|La, premier degré de cette gamme.
 Écris la gamme naturelle la–si–do–ré–mi–fa–sol–la puis entoure le septième degré et ajoute un dièse.
 Écris un motif de quatre notes qui rejoint la tonique par sa sensible. Nomme les deux dernières notes et leur écart.
 Le mineur harmonique relève le septième degré et maintient le sixième degré de la gamme mineure naturelle.
-Dans quel motif la sensible de la mineur harmonique est-elle écrite ?|Fa–sol♯–la|Fa–sol–la|Fa♯–sol–la|Seul le premier motif contient sol♯, situé juste sous la tonique.
+Dans quel motif la sensible de la mineur harmonique est-elle écrite ?|Fa–sol♯–la|Fa–sol–la|Fa♯–sol–la|Dans fa–sol♯–la, le sol♯ se situe un demi-ton sous la tonique. Les deux autres motifs contiennent sol naturel.
 Combien de demi-tons séparent sol♯ du la immédiatement supérieur ?|1|Sol naturel se trouve deux demi-tons sous la. Le dièse réduit cet écart à un demi-ton.
 Compte les touches successives, blanches et noires, sans inclure la note de départ.
 Transpose le même raisonnement à la gamme de ré mineur harmonique et cherche sa sensible.
@@ -105,7 +105,7 @@ Le piano d’un lied peut-il évoquer le cadre du récit ?|Oui, le rythme, le re
 Dans les deux notices, souligne les indices de formation instrumentale et encadre ceux qui précisent la place des mots.
 Écris deux projets musicaux sur le thème de l’orage. Décris l’un pour voix et piano et l’autre pour orchestre, puis explique comment chacun raconte.
 Cherche les interprètes, le traitement du texte et la relation à un programme littéraire avant de nommer le genre.
-Quel indice appuie le plus l’analyse d’un lied romantique allemand ?|Un poème en allemand chanté par une voix avec piano|Une fanfare jouant une marche sans texte|Un solo de batterie improvisé|Le premier exemple réunit texte poétique chanté, voix soliste et accompagnement pianistique, formation fréquente du lied.
+Quel indice appuie le plus l’analyse d’un lied romantique allemand ?|Un poème en allemand chanté par une voix avec piano|Une fanfare jouant une marche sans texte|Un solo de batterie improvisé|Le poème allemand chanté avec piano associe texte, voix et accompagnement pianistique, une configuration fréquente du lied romantique.
 Complète par le nom du genre allemand. Un poème pour voix et piano de Schubert peut être un …|lied|Schubert a composé de nombreux lieder, pluriel du mot allemand Lied.
 Ne reconnais pas un genre au seul titre. Consulte l’effectif et la manière dont le texte intervient.
 Prépare une fiche d’écoute d’un lied de Schubert en réservant une rubrique au rôle du piano.
@@ -122,7 +122,7 @@ Trace quatre colonnes. Écris T, S1, S2, T puis associe à chaque colonne le rô
 Imagine un court dialogue entre deux instruments sur une structure de huit mesures. Indique les entrées et le retour du thème.
 Improviser, c’est élaborer des idées musicales en temps réel, souvent en dialogue avec d’autres musiciens et des repères communs.
 Quel fait est compatible avec une improvisation structurée ?|Deux solos différents sur la même suite d’accords|La nécessité de supprimer toute pulsation|L’obligation de rejouer chaque note du premier solo|Les accords peuvent servir de cadre commun tout en laissant aux solistes une liberté mélodique et rythmique.
-Dans le schéma T, S1, S2, T, combien de fois le thème T est-il entendu ?|2|Il apparaît au début puis revient après les deux solos.
+Dans le schéma T, S1, S2, T, combien de fois le thème T est-il entendu ? Écris un chiffre.|2|Il apparaît au début puis revient après les deux solos.
 Si tu confonds changement de timbre et nouveau thème, compare le contour des mélodies avant de nommer les sections.
 Choisis avec le professeur un enregistrement autorisé et confronte sa structure au modèle. Certaines œuvres suivent un autre plan.
 
@@ -137,7 +137,7 @@ Quel élément le premier tronçon inclut-il si le chronomètre part au signal ?
 Compare 3,8 s, 6,9 s et 10 s. Les deux derniers tronçons durent chacun 3,1 s.
 Sur papier, analyse des passages à 4 s, 7,2 s et 10,6 s. Écris un fait observé et une hypothèse à vérifier avec l’enseignant.
 Compare des tronçons égaux et distingue les mesures des explications possibles. Toute pratique réelle relève de la séance encadrée.
-Pour des temps cumulés de 4 s, 7 s et 11 s, quel tronçon est le plus rapide ?|De 20 à 40 m|De 0 à 20 m|De 40 à 60 m|Les durées sont de 4, 3 et 4 secondes pour trois tronçons de même longueur.
+Pour des temps cumulés de 4 s, 7 s et 11 s aux repères de 20, 40 et 60 m, sur quel tronçon la vitesse moyenne est-elle la plus élevée ?|De 20 à 40 m|De 0 à 20 m|De 40 à 60 m|Les durées sont de 4, 3 et 4 secondes pour trois tronçons de même longueur.
 Avec des passages à 8 s puis 12 s, quelle est la durée du dernier tronçon en secondes ?|4|On calcule 12 moins 8, soit 4 secondes.
 Écris le zéro du départ puis place chaque durée cumulée sur une frise avant de soustraire.
 Crée une fiche d’observation de l’axe de course et du franchissement de la ligne. Ne relève aucun nom.
@@ -169,7 +169,7 @@ La moyenne suffit-elle à décrire la régularité ?|Non, des marques très disp
 Sur un axe gradué, reporte 6, 7 et 8 cm avant la limite. Encadre les valeurs extrêmes puis calcule leur différence.
 Compare les fiches 6, 7, 8 et 1, 7, 13. Indique pour laquelle une discussion sur un décalage régulier est la mieux fondée.
 Vérifie la dispersion avant de proposer un réglage au professeur. L’analyse reste sur papier et les essais techniques se font en séance encadrée.
-Quelle série a l’étendue la plus faible ?|9, 10, 11|2, 10, 18|6, 10, 14|Les étendues sont respectivement de 2, 16 et 8 cm. La première série est la plus groupée.
+Quelle série a l’étendue la plus faible ?|9, 10, 11|2, 10, 18|6, 10, 14|Pour 9, 10, 11, l’étendue est 11 − 9 = 2 cm. Les autres séries ont pour étendues 18 − 2 = 16 cm et 14 − 6 = 8 cm.
 Trois appels sont relevés à 8, 10 et 12 cm avant la limite. Quelle est la moyenne en cm ?|10|La somme vaut 30 cm. En divisant par trois on obtient 10 cm.
 Ne confonds pas une marque proche de la limite et une série régulière. Compare les essais entre eux.
 Construis une fiche anonyme avec les colonnes essai, position de l’appel, étendue puis observation.
@@ -185,7 +185,7 @@ Une supériorité numérique garantit-elle un but ?|Non, la précision, le place
 Sur ton dessin, relie A à B et A à C. Barre la ligne sur laquelle se place un défenseur et recherche une autre possibilité.
 Déplace un triangle rouge vers C. Explique pourquoi le choix initial peut changer et indique un partenaire disponible.
 Compte les joueurs de champ concernés, observe les intervalles puis vérifie la ligne de passe avant de décider.
-Dans quel cas une passe vers C est-elle la mieux justifiée ?|C est libre et la trajectoire est dégagée|Un adversaire coupe la ligne de passe|C est hors du terrain|Une cible disponible et une trajectoire non interceptée rendent la première option préférable dans ce schéma.
+Dans quel cas une passe vers C est-elle la mieux justifiée ?|C est libre et la trajectoire est dégagée|Un adversaire coupe la ligne de passe|C est hors du terrain|Pour recevoir le ballon, C doit être disponible. Une trajectoire dégagée réduit le risque d’interception.
 Dans un secteur avec quatre attaquants et trois défenseurs de champ, combien d’attaquants supplémentaires y a-t-il ?|1|La différence locale est de quatre moins trois, soit un joueur.
 Si tu ne vois pas le décalage, trace d’abord les positions défensives puis identifie les zones laissées libres.
 Présente une seconde variante en égalité numérique au tableau et compare les solutions possibles avec le professeur.

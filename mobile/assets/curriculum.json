@@ -970,7 +970,7 @@
     },
     "Développer un carré": {
       "status": "atelier",
-      "scope": "Troisième",
+      "scope": "3e",
       "topic": "Calcul littéral",
       "urls": [
         "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
@@ -978,7 +978,7 @@
     },
     "Simplifier une racine": {
       "status": "atelier",
-      "scope": "Troisième",
+      "scope": "3e",
       "topic": "Racines carrées",
       "urls": [
         "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
@@ -986,7 +986,7 @@
     },
     "Trouver une primitive imposée": {
       "status": "atelier",
-      "scope": "Terminale D",
+      "scope": "Tle D",
       "topic": "Primitives",
       "urls": [
         "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17"
@@ -994,7 +994,7 @@
     },
     "Distinguer masse et poids": {
       "status": "atelier",
-      "scope": "Troisième",
+      "scope": "3e",
       "topic": "Masse et poids d’un corps",
       "urls": [
         "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=4"
@@ -1002,7 +1002,7 @@
     },
     "Comparer deux treuils": {
       "status": "atelier",
-      "scope": "Troisième",
+      "scope": "3e",
       "topic": "Travail et puissance mécaniques",
       "urls": [
         "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=4"
@@ -1010,7 +1010,7 @@
     },
     "Vitesse instantanée sur une droite": {
       "status": "atelier",
-      "scope": "Terminale D",
+      "scope": "Tle D",
       "topic": "Cinématique du point",
       "urls": [
         "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=11"
@@ -1018,7 +1018,7 @@
     },
     "Le trajet des nutriments": {
       "status": "atelier",
-      "scope": "Troisième",
+      "scope": "3e",
       "topic": "La digestion des aliments",
       "urls": [
         "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
@@ -1026,7 +1026,7 @@
     },
     "Suivre le sang dans le cœur": {
       "status": "atelier",
-      "scope": "Troisième",
+      "scope": "3e",
       "topic": "La circulation sanguine",
       "urls": [
         "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
@@ -1034,7 +1034,7 @@
     },
     "Régulation de la glycémie": {
       "status": "atelier",
-      "scope": "Terminale D",
+      "scope": "Tle D",
       "topic": "Le maintien de la constance du milieu intérieur",
       "urls": [
         "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14"
@@ -1042,7 +1042,7 @@
     },
     "Comparer moyenne et médiane": {
       "status": "atelier",
-      "scope": "Troisième",
+      "scope": "3e",
       "topic": "Statistique",
       "urls": [
         "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
@@ -1050,7 +1050,7 @@
     },
     "Restreindre un univers de probabilité": {
       "status": "atelier",
-      "scope": "Terminale D",
+      "scope": "Tle D",
       "topic": "Probabilité conditionnelle et variable aléatoire",
       "urls": [
         "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17"
@@ -1058,7 +1058,7 @@
     },
     "Mesurer une aire par intégration": {
       "status": "atelier",
-      "scope": "Terminale D",
+      "scope": "Tle D",
       "topic": "Calcul intégral",
       "urls": [
         "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=17"
@@ -1066,7 +1066,7 @@
     },
     "Lire une consommation électrique": {
       "status": "atelier",
-      "scope": "Troisième",
+      "scope": "3e",
       "topic": "Puissance et énergie électriques",
       "urls": [
         "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=4"
@@ -1074,7 +1074,7 @@
     },
     "Période d’un oscillateur à ressort": {
       "status": "atelier",
-      "scope": "Terminale D",
+      "scope": "Tle D",
       "topic": "Oscillations mécaniques libres",
       "urls": [
         "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=11"
@@ -1082,7 +1082,7 @@
     },
     "Reconnaître un alcool": {
       "status": "atelier",
-      "scope": "Terminale D",
+      "scope": "Tle D",
       "topic": "Les alcools",
       "urls": [
         "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=11"
@@ -1090,7 +1090,7 @@
     },
     "Comparer la perméabilité de deux sols": {
       "status": "atelier",
-      "scope": "Troisième",
+      "scope": "3e",
       "topic": "Les caractéristiques d’un sol",
       "urls": [
         "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
@@ -1098,7 +1098,7 @@
     },
     "Fréquence et cycle cardiaque": {
       "status": "atelier",
-      "scope": "Terminale D",
+      "scope": "Tle D",
       "topic": "Le fonctionnement du cœur",
       "urls": [
         "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14"
@@ -1106,7 +1106,7 @@
     },
     "Préserver la couche fertile": {
       "status": "atelier",
-      "scope": "Terminale D",
+      "scope": "Tle D",
       "topic": "L’amélioration et la protection des sols",
       "urls": [
         "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14"
@@ -1280,7 +1280,7 @@
         "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
       ]
     },
-    "Révision · Relier vecteur, droite et tarif affine": {
+    "Révision · Relier vecteur, droite et fonction affine": {
       "status": "revision",
       "scope": "3e",
       "topic": "Repérer et modéliser dans le plan",
@@ -1824,7 +1824,7 @@
         "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13"
       ]
     },
-    "Révision · Teneur d’un gisement": {
+    "Révision · Du pétrole en place au volume récupérable": {
       "status": "revision",
       "scope": "Tle C",
       "topic": "C1 · Étudier la gestion des ressources",
@@ -2608,7 +2608,7 @@
       "page": 5,
       "url": "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5",
       "source": "D16",
-      "revision": "Révision · Relier vecteur, droite et tarif affine"
+      "revision": "Révision · Relier vecteur, droite et fonction affine"
     },
     {
       "id": "D16-P13-01",
@@ -3635,7 +3635,7 @@
       "page": 13,
       "url": "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13",
       "source": "D19",
-      "revision": "Révision · Teneur d’un gisement"
+      "revision": "Révision · Du pétrole en place au volume récupérable"
     },
     {
       "id": "D19-P14-01",

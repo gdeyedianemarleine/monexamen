@@ -18,7 +18,7 @@ class _Session {
   final picks = <int>{};
   final attempts = <_Attempt>[];
   final exams = <_Exam>[];
-  int hints = 0, focus = 0;
+  int hints = 0, focus = 0, cloudVersion = 0;
   String exercise = _bank.first.key;
   DateTime? started;
   final clocks = <String, DateTime>{};
@@ -90,6 +90,7 @@ class _Session {
 
   _Doc _snapshot() => {
         'schema': 2,
+        'cloudVersion': cloudVersion,
         'flags': flags
             .where((f) =>
                 saveProgress || ['dark', 'contrast', 'visited'].contains(f))
@@ -134,6 +135,7 @@ class _Session {
 
   void _restore(_Doc d) {
     if (d['schema'] != 2) throw const FormatException();
+    cloudVersion = d['cloudVersion'] ?? 0;
     flags.addAll((d['flags'] as List).cast<String>());
     if (!saveProgress) return;
     values.addAll(Map<String, String>.from(d['values']));

@@ -74,13 +74,14 @@ extension _Dashboard on _StudentState {
               s.saveProgress
                   ? 'Progrès, notes et brouillons locaux sans chiffrement. Toute personne ayant accès au stockage de cet appareil pourrait les lire. Évite les données sensibles.'
                   : 'Seuls les réglages visuels, la visite et les copies demandées restent sur cet appareil.'),
+          if (account.id != null) progressControls(),
           action('Effacer mes données élève locales', () async {
             final yes = await showDialog<bool>(
                 context: context,
                 builder: (ctx) => AlertDialog(
                         title: const Text('Effacer ce profil local ?'),
                         content: const Text(
-                            'Les résultats, notes, agenda et copies de cet espace seront supprimés. Le compte serveur reste actif.'),
+                            'Les résultats, notes, agenda et copies de cet espace seront supprimés. Le compte et sa sauvegarde distante restent sur le serveur.'),
                         actions: [
                           TextButton(
                               onPressed: () => Navigator.pop(ctx, false),

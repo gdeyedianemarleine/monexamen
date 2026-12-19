@@ -14,10 +14,20 @@ La copie d’examen, le cahier et les transactions de test sont enregistrés dan
 | E054 | Recopier un énoncé depuis une photo. Caméra non connectée. |
 | E055 | Corriger et confirmer le texte puis inspecter les termes. OCR indisponible. |
 | E056 | Coller du texte brut et retenir les paragraphes utiles, jusqu’à vingt. Pas de lecteur PDF dans cet écran. |
-| E057 | Corriger une dictée transcrite au préalable. Pas de micro ni de service vocal. |
+| E057 | Dicter en français dans un navigateur compatible, arrêter, corriger et confirmer. La saisie manuelle reste toujours disponible. |
 | E058 | Rechercher, renommer, supprimer ou reprendre un fil pendant la session. |
 | E059 | Consulter jusqu’à trois passages de la dernière question avec titre, niveau, bloc, source et contexte. Une recherche infructueuse ne crée aucune citation. |
 | E060 | Régler le mode de réponse et l’historique des nouveaux fils. Français uniquement. |
+
+### Dictée facultative sur le Web
+
+Ouvrir E057 en HTTPS ou sur localhost. Vérifier le texte de consentement et cocher la case pour cette dictée, puis appuyer sur **Dicter en français**. Selon le navigateur, le service de reconnaissance peut traiter la voix sur les serveurs de son fournisseur. Ne pas dicter de données personnelles. Refuser l’autorisation ou laisser la case décochée permet de travailler au clavier.
+
+Le lecteur utilise `SpeechRecognition` ou `webkitSpeechRecognition`. Il ne conserve aucun fichier audio. La transcription provisoire apparaît dans le champ. L’arrêt fige le texte reçu, coupe la reconnaissance et impose de redonner son accord avant de recommencer. L’écoute cesse également après une minute, quand la page est masquée ou quand on quitte cet écran. Le texte corrigé est transféré au champ de question d’E052 seulement après confirmation. La recherche nécessite une deuxième action dans le guide.
+
+La dictée est désactivée hors Web et lorsque le navigateur ou le contexte ne prend pas en charge cette API. Le service vocal peut aussi être indisponible malgré la présence de l’API. Les tests automatisés couvrent le formulaire et les événements du navigateur avec des données synthétiques. La qualité de transcription d’une voix réelle dépend du navigateur, de ses autorisations et du microphone.
+
+Depuis `mobile`, lancer `flutter test test/speech_test.dart` pour le formulaire et `python test/speech_browser.py` pour le pont JavaScript avec Dart, Playwright et Chromium.
 
 ## Entraînement local
 

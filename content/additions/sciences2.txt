@@ -9,7 +9,7 @@ La valeur espérée doit-elle figurer sur une carte ?|Non, une moyenne pondéré
 Remplace les gains de 6 par 3. Le calcul donne 3 × 2/5 − 2 × 3/5 = 0. Le jeu est alors équilibré en espérance.
 Trois cartes rapportent 4 points et une coûte 8 points. Calcule le gain moyen théorique puis explique le rôle de la carte négative.
 La somme des probabilités vaut 1. Les pertes gardent leur signe dans l’espérance.
-Dans le défi initial, quelle est la probabilité de perdre des points ?|3/5|2/5|1/2|Trois des cinq cartes équiprobables portent une perte.
+Deux cartes rapportent 6 points chacune et trois cartes font perdre 2 points chacune. Si on tire une des cinq cartes au hasard, quelle est la probabilité de perdre des points ?|3/5|2/5|1/2|Trois des cinq cartes équiprobables portent une perte.
 Un jeu rapporte 8 points ou coûte 2 points avec la même probabilité. Combien vaut son espérance en points ?|3|Les deux issues ont le même poids, donc E = (8 − 2)/2 = 3.
 Distingue le nombre de cartes du nombre de scores différents avant de calculer les probabilités.
 Détermine le gain à inscrire sur une seule carte gagnante pour équilibrer quatre cartes faisant perdre 3 points chacune.
@@ -58,7 +58,7 @@ Pour atteindre 40 000 F, il manque 25 000 F au départ. Divise par 2 500 et trou
 Calcule le premier mois où le solde atteint ou dépasse 33 000 F. Vérifie le solde du mois précédent.
 Compte les versements effectués depuis le montant de référence.
 Une suite arithmétique vérifie u₁ = 7 et r = 3. Que vaut u₄ ?|16|19|10|Il y a trois écarts entre les rangs 1 et 4. On calcule 7 + 3 × 3.
-Si u₀ = 50 et r = −4, que vaut u₅ ?|30|Cinq diminutions de 4 retirent 20 à la valeur initiale.
+Une suite arithmétique a pour premier terme u₀ = 50 et pour raison r = −4. Que vaut u₅ ?|30|Cinq diminutions de 4 retirent 20 à la valeur initiale.
 Écris les rangs au-dessus des termes pour éviter de compter le solde initial comme un versement.
 Compare cette épargne à un solde qui augmenterait chaque mois d’un même pourcentage.
 
@@ -90,7 +90,7 @@ Pour z′ = 3z et z(0) = 2, dérive 2e^(3t). On obtient 6e^(3t), égal à 3z(t).
 Détermine la solution de u′ = −2u pour u(0) = 5 puis vérifie sa limite lorsque t tend vers +∞.
 Le coefficient de y entre dans l’exposant. La condition initiale fixe le facteur multiplicatif.
 Quelle fonction vérifie y′ = 2y et y(0) = 3 ?|3e^(2t)|2e^(3t)|3 + 2t|Sa dérivée vaut 6e^(2t) et sa valeur en zéro vaut 3.
-Si y′ = −4y et y(0) = 3, quelle est la valeur de y′(0) ? Écris un entier signé.|-12|À l’instant initial, y′(0) = −4 × 3 = −12.
+Si y′ = −4y et y(0) = 3, quelle est la valeur de y′(0) ? Utilise le signe moins du clavier avant les chiffres si nécessaire.|-12|À l’instant initial, y′(0) = −4 × 3 = −12.
 Vérifie séparément l’équation différentielle et la condition initiale.
 Étudie le cas y′ = ay + b en retranchant une solution constante lorsque a est non nul.
 
@@ -122,7 +122,7 @@ Pour c = 10⁻⁴ mol/L, le logarithme du rapport c/c° vaut −4. Le signe oppo
 Classe par concentration croissante en ions oxonium trois échantillons de pH 2, 4 et 6.
 Plus la concentration en ions oxonium est élevée, plus le pH est faible dans ce modèle.
 Quelle solution contient le plus d’ions oxonium par litre ?|Celle de pH 2|Celle de pH 5|Celle de pH 7|Dans ces solutions diluées, 10⁻² est plus grand que 10⁻⁵ et 10⁻⁷.
-Pour c = 10⁻⁶ mol/L, quelle valeur entière de pH prévoit ce modèle ?|6|L’opposé du logarithme décimal de 10⁻⁶ est 6.
+Dans une solution aqueuse diluée de concentration en ions H₃O⁺ égale à 10⁻⁶ mol/L, quel est le pH arrondi à l’unité ?|6|L’opposé du logarithme décimal de 10⁻⁶ est 6.
 Place côte à côte les exposants de 10 et les pH correspondants pour repérer l’inversion de signe.
 Explique pourquoi la moyenne arithmétique de deux pH n’est généralement pas le pH du mélange.
 
@@ -138,7 +138,7 @@ Classe les éléments suivants. Un bruit soudain est un stimulus, la surprise un
 Imagine deux situations différentes où le même signe corporel pourrait apparaître. Explique pourquoi les conclusions restent prudentes.
 Une manifestation corporelle donne un indice mais le ressenti d’une personne nécessite son témoignage.
 Quelle observation décrit directement une modification physiologique ?|La fréquence cardiaque augmente|La salle est silencieuse|La personne dit avoir peur|La fréquence cardiaque est une grandeur mesurable du fonctionnement de l’organisme.
-Quel organe assure la propulsion du sang et peut accélérer son rythme ? Donne un nom sans article, avec la ligature œ.|cœur|Le rythme des contractions du cœur est notamment modulé par le système nerveux autonome.
+Une fréquence cardiaque passe de 70 à 95 battements par minute. De combien augmente-t-elle en battements par minute ? Écris un entier.|25|La hausse vaut 95 − 70 = 25 battements par minute. La mesure seule ne suffit pas à reconnaître une émotion.
 Prépare trois colonnes intitulées événement, ressenti et manifestation pour ne pas mélanger les observations.
 Repère dans un récit littéraire les indices corporels employés pour suggérer une émotion sans la nommer.
 
@@ -149,7 +149,7 @@ Lire une frise chronologique et reconnaître des caractères communs.
 Si deux espèces existent au même moment, leur ordre sur une illustration prouve-t-il que l’une descend de l’autre ?
 La parenté évolutive se représente par un arbre ramifié. Un nœud correspond à un ancêtre commun hypothétique. Plusieurs indices anatomiques, dont la structure du bassin et la position du trou occipital, éclairent l’étude de la bipédie.
 Si A et B se rejoignent au nœud N avant que leur branche ne rejoigne C vers le passé, A et B partagent un ancêtre commun plus récent entre eux qu’avec C.
-Une espèce actuelle de chimpanzé est-elle l’ancêtre direct des humains actuels ?|Non. Les deux lignées partagent des ancêtres communs.
+Une espèce actuelle de chimpanzé est-elle l’ancêtre direct des humains actuels ?|Non. La lignée humaine et celles des chimpanzés actuels partagent des ancêtres communs.
 Dessine une bifurcation séparant C du groupe A et B, puis une autre séparant A et B. Marque les deux ancêtres communs.
 Explique pourquoi une date fossile ne suffit pas, à elle seule, à établir une relation de descendance directe.
 Une lignée se replace dans un ensemble de branches. La parenté s’évalue avec des caractères comparés et des données chronologiques.

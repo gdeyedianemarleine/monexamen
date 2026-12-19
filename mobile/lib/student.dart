@@ -8,11 +8,13 @@ import 'package:flutter/services.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 part 'student_store.dart';
+part 'student_sync.dart';
 part 'student_access.dart';
 part 'student_dashboard.dart';
 part 'student_course.dart';
 part 'student_exercises.dart';
 part 'student_archive.dart';
+part 'student_papers.dart';
 
 /// Routes élève. Les apprentissages sont stockés sur cet appareil.
 Widget studentScreen(int id, void Function(int) go) =>
@@ -101,6 +103,10 @@ class _Student extends StatefulWidget {
 class _StudentState extends State<_Student> with WidgetsBindingObserver {
   final s = _sessionForUser();
   bool busy = false;
+  bool localPapers = false;
+  late final _PaperFilters examsView =
+      _paperFilters[s] ??= _PaperFilters(s.exam);
+  String syncStatus = '';
   String? recoveryCode;
   bool initialized = false;
   final draft = <String, String>{};
@@ -133,6 +139,11 @@ class _StudentState extends State<_Student> with WidgetsBindingObserver {
     if (!s.ready) await s.loading;
     if (group == 2 || group == 3 || id == 18 || id == 19 || id == 11)
       await loadCourses();
+    if (id >= 41 && id <= 45) {
+      localPapers = examsView.training;
+      examsView.training = false;
+      if (!localPapers && _papers == null) await preloadStudentPapers();
+    }
     if (!mounted || !s.current) return;
     if (id == 5) s.flags.remove('savedCode');
     if (group == 2 && id != 21) {
@@ -164,7 +175,8 @@ class _StudentState extends State<_Student> with WidgetsBindingObserver {
         s.started = DateTime.now();
       }
     }
-    if ([23, 24, 25, 26, 29, 34, 35, 45, 49].contains(id)) s.record(id);
+    if ([23, 24, 25, 26, 29, 34, 35, 49].contains(id) ||
+        id == 45 && localPapers) s.record(id);
     initialized = true;
     refresh(save: false);
   }
@@ -220,6 +232,8 @@ class _StudentState extends State<_Student> with WidgetsBindingObserver {
       resetRoutes(target);
       return;
     }
+    if (target >= 41 && target <= 45)
+      examsView.training = localPapers || id >= 46 || target == 45 && id < 41;
     persist();
     widget.go(target);
   }
@@ -485,7 +499,7 @@ class _StudentState extends State<_Student> with WidgetsBindingObserver {
                                     const SizedBox(height: 24),
                                     Text(
                                         s.saveProgress
-                                            ? 'Progrès conservés uniquement sur cet appareil'
+                                            ? 'Progrès locaux · Sauvegarde distante facultative dans Préférences'
                                             : 'Invité · Progrès temporaires · Réglages dans Préférences',
                                         textAlign: TextAlign.center,
                                         style: TextStyle(fontSize: 12)),

@@ -998,7 +998,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Une animation montre une balle de 0,2 kg lancée depuis le sol avec des composantes de vitesse de 6 m/s à l’horizontale et 10 m/s vers le haut."
+          "text": "Pour le calcul sur papier, on étudie une balle de 0,2 kg lancée depuis le sol avec des composantes de vitesse de 6 m/s à l’horizontale et 10 m/s vers le haut."
         }
       },
       {
@@ -2584,7 +2584,7 @@
             "Morale explicite, puis autres formes d’utilité",
             "Biographie de deux auteurs"
           ],
-          "feedback": "La première progression interroge directement la nécessité de la leçon morale."
+          "feedback": "Le plan qui oppose morale explicite et autres formes d’utilité interroge directement la nécessité de la leçon morale."
         }
       },
       {
@@ -3240,7 +3240,7 @@
             "Aya told that I am tired tomorrow.",
             "Aya said me was tired."
           ],
-          "feedback": "La première réponse garde le bon référent et situe la fatigue le lundi."
+          "feedback": "La formulation « she was tired that day » garde le bon référent et situe la fatigue le lundi."
         }
       },
       {
@@ -6356,7 +6356,7 @@
             "Nous étudierons le doute.",
             "Comment examiner sans rendre toute conclusion impossible ?"
           ],
-          "feedback": "La première phrase met en rapport l’exigence d’examen et la possibilité d’aboutir."
+          "feedback": "La question sur la possibilité de conclure met en rapport l’exigence d’examen et la possibilité d’aboutir."
         }
       },
       {

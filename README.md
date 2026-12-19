@@ -1,5 +1,9 @@
 # MISSION BEPC & BAC — prototype Flutter, studio et serveur
 
+## Version 0.2.0 · Recette et pilote
+
+Consulter [la procédure de qualification](docs/pilote.md) avant tout essai réseau. La recette permet une sauvegarde volontaire des résultats en E013 et la dictée dans les navigateurs compatibles en E057. Les écrans E041 à E045 séparent les 28 références DPFC des exercices originaux. Le lecteur pilote restreint la diffusion aux versions publiées et inscrites au registre de validation. Aucun contenu ne dispose d’un visa institutionnel fourni avec le projet.
+
 ## Choisir une version
 
 - [Android](mobile/ANDROID.md) compile un APK avec signature de test. Les leçons sont intégrées. Sur une machine de développement reliée en USB, lancer le serveur de publication puis utiliser `adb reverse tcp:8765 tcp:8765` pour utiliser les comptes et le studio depuis le téléphone.

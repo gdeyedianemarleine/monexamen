@@ -32,7 +32,7 @@ Construis sur papier l’image d’un objet placé à deux fois la distance foca
 
 2|BAC|Projectile et énergie mécanique
 Prévoir la trajectoire et contrôler le bilan énergétique d’un projectile.
-Une animation montre une balle de 0,2 kg lancée depuis le sol avec des composantes de vitesse de 6 m/s à l’horizontale et 10 m/s vers le haut.
+Pour le calcul sur papier, on étudie une balle de 0,2 kg lancée depuis le sol avec des composantes de vitesse de 6 m/s à l’horizontale et 10 m/s vers le haut.
 Projeter un vecteur et utiliser l’énergie cinétique Ec = mv²/2.
 Au sommet de la trajectoire, la balle s’arrête-t-elle complètement ? Sépare les deux composantes.
 Dans le référentiel terrestre supposé galiléen, sans frottements et avec g = 10 m/s² uniforme, x = v₀ₓt et y = v₀ᵧt − gt²/2 depuis l’origine. L’énergie mécanique mv²/2 + mgy se conserve pendant le vol.

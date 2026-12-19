@@ -1091,7 +1091,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Une animation montre une balle de 0,2 kg lancée depuis le sol avec des composantes de vitesse de 6 m/s à l’horizontale et 10 m/s vers le haut."
+          "text": "Pour le calcul sur papier, on étudie une balle de 0,2 kg lancée depuis le sol avec des composantes de vitesse de 6 m/s à l’horizontale et 10 m/s vers le haut."
         }
       },
       {
@@ -1149,7 +1149,7 @@
         "schema": 1,
         "type": "lab",
         "data": {
-          "text": "Compare la portée de deux tirs de même vitesse à 30° et à 60°."
+          "text": "Le simulateur utilise 1 kg et g = 9,81 m/s². Ses résultats numériques diffèrent du calcul précédent. Compare la portée de deux tirs de même vitesse à 30° et à 60°."
         },
         "settings": {
           "model": "projectile"
@@ -2796,7 +2796,7 @@
             "Morale explicite, puis autres formes d’utilité",
             "Biographie de deux auteurs"
           ],
-          "feedback": "La première progression interroge directement la nécessité de la leçon morale."
+          "feedback": "Le plan qui oppose morale explicite et autres formes d’utilité interroge directement la nécessité de la leçon morale."
         }
       },
       {
@@ -3490,7 +3490,7 @@
             "Aya told that I am tired tomorrow.",
             "Aya said me was tired."
           ],
-          "feedback": "La première réponse garde le bon référent et situe la fatigue le lundi."
+          "feedback": "La formulation « she was tired that day » garde le bon référent et situe la fatigue le lundi."
         }
       },
       {
@@ -6796,7 +6796,7 @@
             "Nous étudierons le doute.",
             "Comment examiner sans rendre toute conclusion impossible ?"
           ],
-          "feedback": "La première phrase met en rapport l’exigence d’examen et la possibilité d’aboutir."
+          "feedback": "La question sur la possibilité de conclure met en rapport l’exigence d’examen et la possibilité d’aboutir."
         }
       },
       {
@@ -10694,7 +10694,7 @@
           "points": 1
         },
         "data": {
-          "text": "Quel est le pourcentage de diminution dans cet exemple ?",
+          "text": "Quel est le pourcentage de diminution dans cet exemple ? Écris le nombre sans le signe %.",
           "answer": "20",
           "feedback": "La perte de 20 est divisée par la valeur initiale de 100, puis multipliée par 100."
         }
@@ -10858,7 +10858,7 @@
           "points": 1
         },
         "data": {
-          "text": "En pourcentage, quelle est la part du second pays ?",
+          "text": "En pourcentage, quelle est la part du second pays ? Écris le nombre sans le signe %.",
           "answer": "10",
           "feedback": "Le quotient 30 divisé par 300 vaut 0,1."
         }
@@ -12754,7 +12754,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Une unité fictive vend 900 unités de produits après avoir utilisé 500 unités d’intrants. Sa valeur ajoutée est de 400. Ce montant sert notamment à rémunérer le travail et ne correspond pas au bénéfice."
+          "text": "Une entreprise fictive produit et vend pour 900 F CFA de biens après avoir consommé pour 500 F CFA d’intrants. Sa valeur ajoutée est de 400 F CFA. Ce montant sert notamment à rémunérer le travail et ne correspond pas au bénéfice."
         }
       },
       {
@@ -12814,7 +12814,7 @@
             "Le prix de vente lui-même",
             "Les consommations intermédiaires"
           ],
-          "feedback": "Une unité fictive vend 900 unités de produits après avoir utilisé 500 unités d’intrants. Sa valeur ajoutée est de 400. Ce montant sert notamment à rémunérer le travail et ne correspond pas au bénéfice."
+          "feedback": "Une entreprise fictive produit et vend pour 900 F CFA de biens après avoir consommé pour 500 F CFA d’intrants. Sa valeur ajoutée est de 400 F CFA. Ce montant sert notamment à rémunérer le travail et ne correspond pas au bénéfice."
         }
       },
       {
@@ -13154,7 +13154,7 @@
           "points": 1
         },
         "data": {
-          "text": "Sur quelle mer se situe Le Havre ?",
+          "text": "Sur quelle mer se situe Le Havre ? Écris son nom sans article.",
           "answer": "Manche",
           "feedback": "Le port se trouve à l’embouchure de la Seine sur la Manche."
         }
@@ -14126,7 +14126,7 @@
             "Rouge, vert, jaune",
             "Bleu, orange, vert"
           ],
-          "feedback": "La première série maintient la famille bleue et varie sa valeur."
+          "feedback": "Le bleu pâle, le bleu moyen et le bleu sombre diffèrent par leur valeur et appartiennent tous à la famille des bleus."
         }
       },
       {
@@ -14290,7 +14290,7 @@
             "Installer un massif au milieu des deux accès",
             "Masquer les entrées sur le dessin"
           ],
-          "feedback": "La première proposition maintient un chemin lisible, ce qui limite le piétinement des massifs."
+          "feedback": "En laissant le trajet dégagé entre les massifs, on limite le piétinement des plantations."
         }
       },
       {
@@ -14454,7 +14454,7 @@
             "Fa–sol–la",
             "Fa♯–sol–la"
           ],
-          "feedback": "Seul le premier motif contient sol♯, situé juste sous la tonique."
+          "feedback": "Dans fa–sol♯–la, le sol♯ se situe un demi-ton sous la tonique. Les deux autres motifs contiennent sol naturel."
         }
       },
       {
@@ -14782,7 +14782,7 @@
             "Une fanfare jouant une marche sans texte",
             "Un solo de batterie improvisé"
           ],
-          "feedback": "Le premier exemple réunit texte poétique chanté, voix soliste et accompagnement pianistique, formation fréquente du lied."
+          "feedback": "Le poème allemand chanté avec piano associe texte, voix et accompagnement pianistique, une configuration fréquente du lied romantique."
         }
       },
       {
@@ -14958,7 +14958,7 @@
           "points": 1
         },
         "data": {
-          "text": "Dans le schéma T, S1, S2, T, combien de fois le thème T est-il entendu ?",
+          "text": "Dans le schéma T, S1, S2, T, combien de fois le thème T est-il entendu ? Écris un chiffre.",
           "answer": "2",
           "feedback": "Il apparaît au début puis revient après les deux solos."
         }
@@ -15103,7 +15103,7 @@
           "points": 2
         },
         "data": {
-          "text": "Pour des temps cumulés de 4 s, 7 s et 11 s, quel tronçon est le plus rapide ?",
+          "text": "Pour des temps cumulés de 4 s, 7 s et 11 s aux repères de 20, 40 et 60 m, sur quel tronçon la vitesse moyenne est-elle la plus élevée ?",
           "answer": 1,
           "options": [
             "De 0 à 20 m",
@@ -15438,7 +15438,7 @@
             "9, 10, 11",
             "6, 10, 14"
           ],
-          "feedback": "Les étendues sont respectivement de 2, 16 et 8 cm. La première série est la plus groupée."
+          "feedback": "Pour 9, 10, 11, l’étendue est 11 − 9 = 2 cm. Les autres séries ont pour étendues 18 − 2 = 16 cm et 14 − 6 = 8 cm."
         }
       },
       {
@@ -15602,7 +15602,7 @@
             "C est libre et la trajectoire est dégagée",
             "C est hors du terrain"
           ],
-          "feedback": "Une cible disponible et une trajectoire non interceptée rendent la première option préférable dans ce schéma."
+          "feedback": "Pour recevoir le ballon, C doit être disponible. Une trajectoire dégagée réduit le risque d’interception."
         }
       },
       {
@@ -15860,7 +15860,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Pour comparer deux éléments avec un adjectif court, on ajoute souvent -er et on introduit le second élément par than. Pour les adjectifs qui finissent par e, on ajoute seulement r."
+          "text": "Pour comparer deux éléments avec un adjectif court, on ajoute souvent -er et on introduit le second élément par than. Si le comparatif régulier se forme avec -er et que l’adjectif finit déjà par un e muet, on ajoute seulement -r, comme dans safe et safer."
         }
       },
       {
@@ -16106,7 +16106,7 @@
           "points": 1
         },
         "data": {
-          "text": "Complete with the connector of cause. Equal access matters … every voice deserves a hearing.",
+          "text": "Choose between although, because and therefore to give a reason. Equal access matters … every voice deserves a hearing.",
           "answer": "because",
           "feedback": "Le second segment justifie le premier, ce qui appelle because."
         }
@@ -16598,7 +16598,7 @@
           "points": 1
         },
         "data": {
-          "text": "Completa con gustar au présent. Me … cantar.",
+          "text": "Completa con gustar en presente de indicativo. Me … cantar.",
           "answer": "gusta",
           "feedback": "L’infinitif cantar appelle le singulier gusta."
         }
@@ -16762,7 +16762,7 @@
           "points": 1
         },
         "data": {
-          "text": "Completa con visitar au mode attendu. Cuando yo … el museo mañana, tomaré notas.",
+          "text": "Completa con visitar en el modo adecuado. Cuando yo … el museo mañana, tomaré notas.",
           "answer": "visite",
           "feedback": "Mañana et tomaré indiquent une visite à venir. Visitar prend la terminaison -e au subjonctif présent."
         }
@@ -16926,7 +16926,7 @@
           "points": 1
         },
         "data": {
-          "text": "Completa con preparar au subjonctif. Te aconsejo que … un horario.",
+          "text": "Completa con preparar en presente de subjuntivo. Te aconsejo que … un horario.",
           "answer": "prepares",
           "feedback": "Pour tú, le verbe régulier preparar prend -es au présent du subjonctif."
         }
@@ -17296,7 +17296,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "À la fin d’une sortie scolaire, tu commandes un plat et une boisson au restaurant."
+          "text": "Révision des acquis de seconde avant le BAC. À la fin d’une sortie scolaire, tu commandes un plat et une boisson au restaurant."
         }
       },
       {
@@ -17460,7 +17460,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Le journal scolaire compare deux légendes d’une exposition photographique sur une ville ivoirienne."
+          "text": "Révision des acquis de première avant le BAC. Le journal scolaire compare deux légendes d’une exposition photographique sur une ville ivoirienne."
         }
       },
       {
@@ -17674,7 +17674,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "« Mercredi 7 avril, le club de lecture du collège de Daloa a reçu 40 romans à la bibliothèque. Selon sa présidente, ce don pourrait stimuler les emprunts. » Le conditionnel marque l’incertitude."
+          "text": "« Mercredi 7 avril, le club de lecture du collège de Daloa a reçu 40 romans à la bibliothèque. Selon sa présidente, l’arrivée de ces livres pourrait stimuler les emprunts. » Le conditionnel marque l’incertitude."
         }
       },
       {
@@ -18062,7 +18062,7 @@
             "Quand le théâtre est-il apparu ?",
             "Pourquoi écrit-on des romans ?"
           ],
-          "feedback": "La première reprend la restriction portant sur le divertissement et conserve le genre demandé."
+          "feedback": "La question sur le plaisir théâtral et la critique interroge l’exclusivité du divertissement tout en conservant le genre demandé."
         }
       },
       {
@@ -18166,7 +18166,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "« Nous souhaitons ouvrir le samedi pour les lecteurs indisponibles en semaine. Malgré la contrainte de permanence, organisons un roulement volontaire. » Le « nous » et le projet sont conservés."
+          "text": "« Nous souhaitons ouvrir le samedi. Une permanence est nécessaire, mais de nombreux lecteurs sont absents en semaine. Nous proposons donc un roulement volontaire. » Le « nous », la concession et la proposition finale sont conservés."
         }
       },
       {
@@ -18280,7 +18280,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Après une inondation fictive, deux familles ont besoin de couvertures. La première dispose déjà d’un abri et de trois couvertures. La seconde a tout perdu. Le club dispose de deux couvertures."
+          "text": "Après une inondation fictive, deux familles demandent de l’aide. La première dispose déjà d’un abri et de trois couvertures. La seconde a tout perdu. Le club dispose de deux couvertures."
         }
       },
       {
@@ -18566,7 +18566,7 @@
           "points": 1
         },
         "data": {
-          "text": "Dans le cas des 30 bulletins, combien de suffrages sont exprimés ? Écris un entier.",
+          "text": "Sur 30 bulletins, 16 vont à A, 11 à B et 3 sont blancs. Si les blancs sont exclus, combien de suffrages sont exprimés ? Écris un entier.",
           "answer": "27",
           "feedback": "On additionne 16 et 11. Les trois bulletins blancs sont exclus du total selon la règle annoncée."
         }
@@ -19150,7 +19150,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Une personne utilise le temps gagné pour retrouver ses proches. Une autre reçoit davantage de tâches. Le même gain technique peut donc avoir des effets différents selon l’organisation de la vie."
+          "text": "Une personne utilise le temps gagné pour retrouver ses proches. Une autre reçoit davantage de tâches et déclare se sentir moins heureuse. Le même gain technique peut donc avoir des effets différents selon l’organisation de la vie."
         }
       },
       {
@@ -19210,7 +19210,7 @@
             "Le gain de temps seul ne garantit pas le bonheur.",
             "Le bonheur est mesurable en minutes."
           ],
-          "feedback": "Deux effets différents pour un gain identique suffisent à mettre en doute la garantie automatique."
+          "feedback": "Le cas de la personne qui gagne du temps et se déclare moins heureuse contredit l’idée que tout gain de temps garantit le bonheur."
         }
       },
       {
@@ -19583,7 +19583,7 @@
     "level": "BEPC",
     "title": "Développer un carré",
     "skill": "Développer le carré d’une somme et vérifier le résultat par une aire.",
-    "source": "Atelier original · Progression DPFC 2026–2027 · D16 p. 5 · Troisième · Calcul littéral",
+    "source": "Atelier original · Progression DPFC 2026–2027 · D16 p. 5 · 3e · Calcul littéral",
     "blocks": [
       {
         "id": "situation",
@@ -19642,7 +19642,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "La cour mesure (x + 3)² = x² + 6x + 9 m². Pour x = 4, on retrouve 16 + 24 + 9 = 49 m²."
+          "text": "En mètres carrés, la nouvelle aire vaut (x + 3)² = x² + 6x + 9. Pour x = 4, on retrouve 16 + 24 + 9 = 49 m²."
         }
       },
       {
@@ -19747,7 +19747,7 @@
     "level": "BEPC",
     "title": "Simplifier une racine",
     "skill": "Extraire un carré parfait d’une racine carrée positive.",
-    "source": "Atelier original · Progression DPFC 2026–2027 · D16 p. 5 · Troisième · Racines carrées",
+    "source": "Atelier original · Progression DPFC 2026–2027 · D16 p. 5 · 3e · Racines carrées",
     "blocks": [
       {
         "id": "situation",
@@ -19911,7 +19911,7 @@
     "level": "BAC",
     "title": "Trouver une primitive imposée",
     "skill": "Déterminer la primitive d’un polynôme qui prend une valeur donnée en zéro.",
-    "source": "Atelier original · Progression DPFC 2026–2027 · D16 p. 17 · Terminale D · Primitives",
+    "source": "Atelier original · Progression DPFC 2026–2027 · D16 p. 17 · Tle D · Primitives",
     "blocks": [
       {
         "id": "situation",
@@ -20042,7 +20042,7 @@
           "points": 1
         },
         "data": {
-          "text": "Si F′(x) = 2x et F(1) = 9, combien vaut F(0) ?",
+          "text": "Si F est dérivable sur ℝ avec F′(x) = 2x et F(1) = 9, combien vaut F(0) ?",
           "answer": "8",
           "feedback": "F(x) = x² + C et 1 + C = 9, donc F(0) = C = 8."
         }
@@ -20075,7 +20075,7 @@
     "level": "BEPC",
     "title": "Distinguer masse et poids",
     "skill": "Calculer le poids d’un objet à partir de sa masse et de l’intensité de la pesanteur.",
-    "source": "Atelier original · Progression DPFC 2026–2027 · D18 p. 4 · Troisième · Masse et poids d’un corps",
+    "source": "Atelier original · Progression DPFC 2026–2027 · D18 p. 4 · 3e · Masse et poids d’un corps",
     "blocks": [
       {
         "id": "situation",
@@ -20239,7 +20239,7 @@
     "level": "BEPC",
     "title": "Comparer deux treuils",
     "skill": "Relier un travail mécanique à la puissance moyenne et à la durée.",
-    "source": "Atelier original · Progression DPFC 2026–2027 · D18 p. 4 · Troisième · Travail et puissance mécaniques",
+    "source": "Atelier original · Progression DPFC 2026–2027 · D18 p. 4 · 3e · Travail et puissance mécaniques",
     "blocks": [
       {
         "id": "situation",
@@ -20403,7 +20403,7 @@
     "level": "BAC",
     "title": "Vitesse instantanée sur une droite",
     "skill": "Déduire la vitesse algébrique et l’accélération d’une loi horaire.",
-    "source": "Atelier original · Progression DPFC 2026–2027 · D18 p. 11 · Terminale D · Cinématique du point",
+    "source": "Atelier original · Progression DPFC 2026–2027 · D18 p. 11 · Tle D · Cinématique du point",
     "blocks": [
       {
         "id": "situation",
@@ -20515,7 +20515,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quelle grandeur vaut 2 m/s² à tout instant ici ?",
+          "text": "Pour x(t) = t² − 4t + 6, avec x en mètres et t en secondes, quelle grandeur vaut 2 m/s² à tout instant ?",
           "answer": 1,
           "options": [
             "La position",
@@ -20567,7 +20567,7 @@
     "level": "BEPC",
     "title": "Le trajet des nutriments",
     "skill": "Distinguer digestion et absorption intestinale à partir du parcours de l’amidon.",
-    "source": "Atelier original · Progression DPFC 2026–2027 · D19 p. 5 · Troisième · La digestion des aliments",
+    "source": "Atelier original · Progression DPFC 2026–2027 · D19 p. 5 · 3e · La digestion des aliments",
     "blocks": [
       {
         "id": "situation",
@@ -20731,7 +20731,7 @@
     "level": "BEPC",
     "title": "Suivre le sang dans le cœur",
     "skill": "Ordonner les étapes des circulations pulmonaire et générale.",
-    "source": "Atelier original · Progression DPFC 2026–2027 · D19 p. 5 · Troisième · La circulation sanguine",
+    "source": "Atelier original · Progression DPFC 2026–2027 · D19 p. 5 · 3e · La circulation sanguine",
     "blocks": [
       {
         "id": "situation",
@@ -20895,7 +20895,7 @@
     "level": "BAC",
     "title": "Régulation de la glycémie",
     "skill": "Expliquer un retour de la glycémie vers une plage d’équilibre après un repas.",
-    "source": "Atelier original · Progression DPFC 2026–2027 · D19 p. 14 · Terminale D · Le maintien de la constance du milieu intérieur",
+    "source": "Atelier original · Progression DPFC 2026–2027 · D19 p. 14 · Tle D · Le maintien de la constance du milieu intérieur",
     "blocks": [
       {
         "id": "situation",
@@ -21059,7 +21059,7 @@
     "level": "BEPC",
     "title": "Comparer moyenne et médiane",
     "skill": "Calculer et interpréter deux indicateurs de position pour une série ordonnée.",
-    "source": "Atelier original · Progression DPFC 2026–2027 · D16 p. 5 · Troisième · Statistique",
+    "source": "Atelier original · Progression DPFC 2026–2027 · D16 p. 5 · 3e · Statistique",
     "blocks": [
       {
         "id": "situation",
@@ -21223,7 +21223,7 @@
     "level": "BAC",
     "title": "Restreindre un univers de probabilité",
     "skill": "Extraire une probabilité conditionnelle d’un tableau d’effectifs.",
-    "source": "Atelier original · Progression DPFC 2026–2027 · D16 p. 17 · Terminale D · Probabilité conditionnelle et variable aléatoire",
+    "source": "Atelier original · Progression DPFC 2026–2027 · D16 p. 17 · Tle D · Probabilité conditionnelle et variable aléatoire",
     "blocks": [
       {
         "id": "situation",
@@ -21335,7 +21335,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quel calcul fournit la probabilité de faire du sport et de la musique parmi les 40 élèves ?",
+          "text": "Parmi 40 élèves, 24 font du sport, 16 de la musique et 10 les deux. Pour un élève tiré au hasard parmi les 40, quel calcul donne la probabilité de pratiquer les deux activités ?",
           "answer": 1,
           "options": [
             "10/24",
@@ -21387,7 +21387,7 @@
     "level": "BAC",
     "title": "Mesurer une aire par intégration",
     "skill": "Calculer l’aire sous une fonction continue positive à partir d’une primitive.",
-    "source": "Atelier original · Progression DPFC 2026–2027 · D16 p. 17 · Terminale D · Calcul intégral",
+    "source": "Atelier original · Progression DPFC 2026–2027 · D16 p. 17 · Tle D · Calcul intégral",
     "blocks": [
       {
         "id": "situation",
@@ -21551,7 +21551,7 @@
     "level": "BEPC",
     "title": "Lire une consommation électrique",
     "skill": "Calculer une énergie en kilowattheures et le coût associé à un tarif simple.",
-    "source": "Atelier original · Progression DPFC 2026–2027 · D18 p. 4 · Troisième · Puissance et énergie électriques",
+    "source": "Atelier original · Progression DPFC 2026–2027 · D18 p. 4 · 3e · Puissance et énergie électriques",
     "blocks": [
       {
         "id": "situation",
@@ -21715,7 +21715,7 @@
     "level": "BAC",
     "title": "Période d’un oscillateur à ressort",
     "skill": "Relier la période propre à la masse et à la raideur d’un ressort idéal.",
-    "source": "Atelier original · Progression DPFC 2026–2027 · D18 p. 11 · Terminale D · Oscillations mécaniques libres",
+    "source": "Atelier original · Progression DPFC 2026–2027 · D18 p. 11 · Tle D · Oscillations mécaniques libres",
     "blocks": [
       {
         "id": "situation",
@@ -21879,7 +21879,7 @@
     "level": "BAC",
     "title": "Reconnaître un alcool",
     "skill": "Identifier le groupe hydroxyle et classer un alcool à partir de sa formule semi-développée.",
-    "source": "Atelier original · Progression DPFC 2026–2027 · D18 p. 11 · Terminale D · Les alcools",
+    "source": "Atelier original · Progression DPFC 2026–2027 · D18 p. 11 · Tle D · Les alcools",
     "blocks": [
       {
         "id": "situation",
@@ -22043,7 +22043,7 @@
     "level": "BEPC",
     "title": "Comparer la perméabilité de deux sols",
     "skill": "Interpréter des observations d’écoulement pour comparer deux sols.",
-    "source": "Atelier original · Progression DPFC 2026–2027 · D19 p. 5 · Troisième · Les caractéristiques d’un sol",
+    "source": "Atelier original · Progression DPFC 2026–2027 · D19 p. 5 · 3e · Les caractéristiques d’un sol",
     "blocks": [
       {
         "id": "situation",
@@ -22092,7 +22092,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Dans des conditions identiques, un écoulement plus rapide indique une perméabilité plus grande. La taille et la connexion des pores influencent le passage de l’eau. Une mesure de courte durée ne suffit pas à établir la rétention finale."
+          "text": "À surface, épaisseur, état de saturation et charge hydraulique identiques, un débit stabilisé plus grand indique une perméabilité plus grande. La taille et la connexion des pores influencent le passage de l’eau. Une mesure de courte durée ne suffit pas à établir la rétention finale."
         }
       },
       {
@@ -22102,7 +22102,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "À épaisseur, surface et humidité initiale comparables, les débits moyens sont 70/5 = 14 et 25/5 = 5 mL/min. Le sol A laisse passer l’eau plus rapidement."
+          "text": "Les débits moyens observés sont 70/5 = 14 et 25/5 = 5 mL/min. Le sol A laisse passer l’eau plus rapidement."
         }
       },
       {
@@ -22155,7 +22155,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quel sol présente ici le plus grand débit moyen ?",
+          "text": "En cinq minutes, 70 mL traversent le sol A et 25 mL le sol B. Quel sol présente le plus grand débit moyen ?",
           "answer": 0,
           "options": [
             "Le sol A",
@@ -22207,7 +22207,7 @@
     "level": "BAC",
     "title": "Fréquence et cycle cardiaque",
     "skill": "Relier la durée d’un cycle à la fréquence et interpréter le rôle des valvules.",
-    "source": "Atelier original · Progression DPFC 2026–2027 · D19 p. 14 · Terminale D · Le fonctionnement du cœur",
+    "source": "Atelier original · Progression DPFC 2026–2027 · D19 p. 14 · Tle D · Le fonctionnement du cœur",
     "blocks": [
       {
         "id": "situation",
@@ -22371,7 +22371,7 @@
     "level": "BAC",
     "title": "Préserver la couche fertile",
     "skill": "Comparer des indicateurs d’érosion et proposer une protection adaptée.",
-    "source": "Atelier original · Progression DPFC 2026–2027 · D19 p. 14 · Terminale D · L’amélioration et la protection des sols",
+    "source": "Atelier original · Progression DPFC 2026–2027 · D19 p. 14 · Tle D · L’amélioration et la protection des sols",
     "blocks": [
       {
         "id": "situation",
@@ -22647,7 +22647,7 @@
           "points": 2
         },
         "data": {
-          "text": "Dans le défi initial, quelle est la probabilité de perdre des points ?",
+          "text": "Deux cartes rapportent 6 points chacune et trois cartes font perdre 2 points chacune. Si on tire une des cinq cartes au hasard, quelle est la probabilité de perdre des points ?",
           "answer": 1,
           "options": [
             "2/5",
@@ -23158,7 +23158,7 @@
           "points": 1
         },
         "data": {
-          "text": "Si u₀ = 50 et r = −4, que vaut u₅ ?",
+          "text": "Une suite arithmétique a pour premier terme u₀ = 50 et pour raison r = −4. Que vaut u₅ ?",
           "answer": "30",
           "feedback": "Cinq diminutions de 4 retirent 20 à la valeur initiale."
         }
@@ -23486,7 +23486,7 @@
           "points": 1
         },
         "data": {
-          "text": "Si y′ = −4y et y(0) = 3, quelle est la valeur de y′(0) ? Écris un entier signé.",
+          "text": "Si y′ = −4y et y(0) = 3, quelle est la valeur de y′(0) ? Utilise le signe moins du clavier avant les chiffres si nécessaire.",
           "answer": "-12",
           "feedback": "À l’instant initial, y′(0) = −4 × 3 = −12."
         }
@@ -23814,7 +23814,7 @@
           "points": 1
         },
         "data": {
-          "text": "Pour c = 10⁻⁶ mol/L, quelle valeur entière de pH prévoit ce modèle ?",
+          "text": "Dans une solution aqueuse diluée de concentration en ions H₃O⁺ égale à 10⁻⁶ mol/L, quel est le pH arrondi à l’unité ?",
           "answer": "6",
           "feedback": "L’opposé du logarithme décimal de 10⁻⁶ est 6."
         }
@@ -23978,9 +23978,9 @@
           "points": 1
         },
         "data": {
-          "text": "Quel organe assure la propulsion du sang et peut accélérer son rythme ? Donne un nom sans article, avec la ligature œ.",
-          "answer": "cœur",
-          "feedback": "Le rythme des contractions du cœur est notamment modulé par le système nerveux autonome."
+          "text": "Une fréquence cardiaque passe de 70 à 95 battements par minute. De combien augmente-t-elle en battements par minute ? Écris un entier.",
+          "answer": "25",
+          "feedback": "La hausse vaut 95 − 70 = 25 battements par minute. La mesure seule ne suffit pas à reconnaître une émotion."
         }
       },
       {
@@ -24081,7 +24081,7 @@
         "settings": {},
         "data": {
           "text": "Une espèce actuelle de chimpanzé est-elle l’ancêtre direct des humains actuels ?",
-          "answer": "Non. Les deux lignées partagent des ancêtres communs."
+          "answer": "Non. La lignée humaine et celles des chimpanzés actuels partagent des ancêtres communs."
         }
       },
       {
@@ -24612,7 +24612,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Dans cette configuration, si AM/AB = 2/3 et BC = 12 cm, combien mesure MN ?"
+          "text": "Question de départ • Dans ABC, M appartient à [AB], N à [AC] et (MN) est parallèle à (BC). Si AM/AB = 2/3 et BC = 12 cm, combien mesure MN ?"
         }
       },
       {
@@ -24652,7 +24652,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Dans cette configuration, si AM/AB = 2/3 et BC = 12 cm, combien mesure MN ?",
+          "text": "Dans ABC, M appartient à [AB], N à [AC] et (MN) est parallèle à (BC). Si AM/AB = 2/3 et BC = 12 cm, combien mesure MN ?",
           "answer": "8 cm — Les côtés correspondants vérifient MN/BC = 2/3. On obtient MN = 12 × 2/3 = 8 cm."
         }
       },
@@ -24665,7 +24665,7 @@
           "points": 2
         },
         "data": {
-          "text": "Dans cette configuration, si AM/AB = 2/3 et BC = 12 cm, combien mesure MN ?",
+          "text": "Dans ABC, M appartient à [AB], N à [AC] et (MN) est parallèle à (BC). Si AM/AB = 2/3 et BC = 12 cm, combien mesure MN ?",
           "answer": 2,
           "options": [
             "18 cm",
@@ -25399,7 +25399,7 @@
   },
   {
     "schema": 1,
-    "title": "Révision · Relier vecteur, droite et tarif affine",
+    "title": "Révision · Relier vecteur, droite et fonction affine",
     "subject": "Mathématiques",
     "level": "BEPC",
     "skill": "Repérer et modéliser dans le plan",
@@ -25612,7 +25612,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Si X prend 0 et 6 avec la même probabilité, quelle est sa variance ?"
+          "text": "Question de départ • Si X prend uniquement 0 et 6 avec la même probabilité, quelle est sa variance ?"
         }
       },
       {
@@ -25652,7 +25652,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Si X prend 0 et 6 avec la même probabilité, quelle est sa variance ?",
+          "text": "Si X prend uniquement 0 et 6 avec la même probabilité, quelle est sa variance ?",
           "answer": "9 — E(X) = 3 et E(X²) = 36/2 = 18. La variance est 18 − 3² = 9. L’écart type vaut 3."
         }
       },
@@ -25665,7 +25665,7 @@
           "points": 2
         },
         "data": {
-          "text": "Si X prend 0 et 6 avec la même probabilité, quelle est sa variance ?",
+          "text": "Si X prend uniquement 0 et 6 avec la même probabilité, quelle est sa variance ?",
           "answer": 1,
           "options": [
             "3",
@@ -26612,7 +26612,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quel lieu obtient-on si la norme de MA⃗ + MB⃗ vaut 10 cm ?"
+          "text": "Question de départ • Dans le plan, I est le milieu de [AB]. Quel est le lieu des points M tels que la norme de la somme des vecteurs MA et MB vaut 10 cm ?"
         }
       },
       {
@@ -26652,7 +26652,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quel lieu obtient-on si la norme de MA⃗ + MB⃗ vaut 10 cm ?",
+          "text": "Dans le plan, I est le milieu de [AB]. Quel est le lieu des points M tels que la norme de la somme des vecteurs MA et MB vaut 10 cm ?",
           "answer": "Le cercle de centre I et de rayon 5 cm — La norme de 2MI⃗ est égale à 2MI. L’égalité impose une distance fixe MI = 10/2 = 5 cm."
         }
       },
@@ -26665,7 +26665,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quel lieu obtient-on si la norme de MA⃗ + MB⃗ vaut 10 cm ?",
+          "text": "Dans le plan, I est le milieu de [AB]. Quel est le lieu des points M tels que la norme de la somme des vecteurs MA et MB vaut 10 cm ?",
           "answer": 2,
           "options": [
             "La médiatrice de [AB]",
@@ -26912,7 +26912,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quel minimum local présente cette même fonction ?"
+          "text": "Question de départ • Quel minimum local présente f(x) = x³ − 3x ?"
         }
       },
       {
@@ -26932,7 +26932,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Sur un intervalle, une dérivée strictement positive indique que la fonction croît strictement. Un changement de signe de positif à négatif en un point intérieur correspond à un maximum local."
+          "text": "Sur un intervalle, une dérivée strictement positive indique que la fonction croît strictement. Pour une fonction dérivable, le passage de sa dérivée du positif au négatif en un point intérieur indique un maximum local."
         }
       },
       {
@@ -26952,7 +26952,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quel minimum local présente cette même fonction ?",
+          "text": "Quel minimum local présente f(x) = x³ − 3x ?",
           "answer": "−2 en x = 1 — Au point 1, la dérivée passe du négatif au positif. On calcule f(1) = 1 − 3 = −2."
         }
       },
@@ -26965,7 +26965,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quel minimum local présente cette même fonction ?",
+          "text": "Quel minimum local présente f(x) = x³ − 3x ?",
           "answer": 0,
           "options": [
             "−2 en x = 1",
@@ -26982,7 +26982,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Sur un intervalle, une dérivée strictement positive indique que la fonction croît strictement. Un changement de signe de positif à négatif en un point intérieur correspond à un maximum local."
+          "text": "Sur un intervalle, une dérivée strictement positive indique que la fonction croît strictement. Pour une fonction dérivable, le passage de sa dérivée du positif au négatif en un point intérieur indique un maximum local."
         }
       },
       {
@@ -27512,7 +27512,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quel vecteur obtient-on en inversant l’ordre, avec les mêmes centres ?"
+          "text": "Question de départ • On applique d’abord la symétrie de centre B(4, 2), puis celle de centre A(1, 0). Quel est le vecteur de la translation obtenue ?"
         }
       },
       {
@@ -27552,8 +27552,8 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quel vecteur obtient-on en inversant l’ordre, avec les mêmes centres ?",
-          "answer": "(−6, −4) — La composition dans l’autre ordre donne 2BA⃗. Comme BA⃗ = −AB⃗, on trouve 2 × (−3, −2) = (−6, −4)."
+          "text": "On applique d’abord la symétrie de centre B(4, 2), puis celle de centre A(1, 0). Quel est le vecteur de la translation obtenue ?",
+          "answer": "(−6, −4) — La composition des symétries de centres B puis A donne le double du vecteur BA, soit 2 × (−3, −2) = (−6, −4)."
         }
       },
       {
@@ -27565,14 +27565,14 @@
           "points": 2
         },
         "data": {
-          "text": "Quel vecteur obtient-on en inversant l’ordre, avec les mêmes centres ?",
+          "text": "On applique d’abord la symétrie de centre B(4, 2), puis celle de centre A(1, 0). Quel est le vecteur de la translation obtenue ?",
           "answer": 2,
           "options": [
             "(6, 4)",
             "(−3, −2)",
             "(−6, −4)"
           ],
-          "feedback": "La composition dans l’autre ordre donne 2BA⃗. Comme BA⃗ = −AB⃗, on trouve 2 × (−3, −2) = (−6, −4)."
+          "feedback": "La composition des symétries de centres B puis A donne le double du vecteur BA, soit 2 × (−3, −2) = (−6, −4)."
         }
       },
       {
@@ -27812,7 +27812,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Avec 30 % des inscrits dans A et les mêmes taux de réussite, quelle est la probabilité totale de réussite ?"
+          "text": "Question de départ • Le groupe A réunit 30 % des inscrits. Le taux de réussite vaut 80 % dans A et 50 % hors de A. Quelle est la probabilité de réussite d’un inscrit tiré au hasard ?"
         }
       },
       {
@@ -27852,7 +27852,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Avec 30 % des inscrits dans A et les mêmes taux de réussite, quelle est la probabilité totale de réussite ?",
+          "text": "Le groupe A réunit 30 % des inscrits. Le taux de réussite vaut 80 % dans A et 50 % hors de A. Quelle est la probabilité de réussite d’un inscrit tiré au hasard ?",
           "answer": "59 % — Les taux ont des poids différents. On calcule 0,3 × 0,8 + 0,7 × 0,5 = 0,24 + 0,35 = 0,59."
         }
       },
@@ -27865,7 +27865,7 @@
           "points": 2
         },
         "data": {
-          "text": "Avec 30 % des inscrits dans A et les mêmes taux de réussite, quelle est la probabilité totale de réussite ?",
+          "text": "Le groupe A réunit 30 % des inscrits. Le taux de réussite vaut 80 % dans A et 50 % hors de A. Quelle est la probabilité de réussite d’un inscrit tiré au hasard ?",
           "answer": 1,
           "options": [
             "65 %",
@@ -27912,7 +27912,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Pour zA = 0, zB = 1 + i et zC = −1 + i, quel est le quotient étudié ?"
+          "text": "Question de départ • Pour zA = 0, zB = 1 + i et zC = −1 + i, que vaut (zC − zA)/(zB − zA) ?"
         }
       },
       {
@@ -27952,7 +27952,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Pour zA = 0, zB = 1 + i et zC = −1 + i, quel est le quotient étudié ?",
+          "text": "Pour zA = 0, zB = 1 + i et zC = −1 + i, que vaut (zC − zA)/(zB − zA) ?",
           "answer": "i — Le produit i(1 + i) vaut −1 + i. Le quotient vaut donc i et indique un quart de tour direct."
         }
       },
@@ -27965,7 +27965,7 @@
           "points": 2
         },
         "data": {
-          "text": "Pour zA = 0, zB = 1 + i et zC = −1 + i, quel est le quotient étudié ?",
+          "text": "Pour zA = 0, zB = 1 + i et zC = −1 + i, que vaut (zC − zA)/(zB − zA) ?",
           "answer": 0,
           "options": [
             "i",
@@ -28012,7 +28012,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quelle droite obtient-on pour une covariance de −8, une variance de x égale à 4 et un point moyen (2, 5) ?"
+          "text": "Question de départ • Quelle est la droite de régression de y en x pour une covariance de −8, une variance de x égale à 4 et un point moyen (2, 5) ?"
         }
       },
       {
@@ -28052,7 +28052,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quelle droite obtient-on pour une covariance de −8, une variance de x égale à 4 et un point moyen (2, 5) ?",
+          "text": "Quelle est la droite de régression de y en x pour une covariance de −8, une variance de x égale à 4 et un point moyen (2, 5) ?",
           "answer": "y = −2x + 9 — La pente vaut −8/4 = −2. La droite doit vérifier 5 = −2 × 2 + b, d’où b = 9."
         }
       },
@@ -28065,7 +28065,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quelle droite obtient-on pour une covariance de −8, une variance de x égale à 4 et un point moyen (2, 5) ?",
+          "text": "Quelle est la droite de régression de y en x pour une covariance de −8, une variance de x égale à 4 et un point moyen (2, 5) ?",
           "answer": 1,
           "options": [
             "y = −2x + 1",
@@ -28312,7 +28312,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Dans cet exemple, quelle est la probabilité qu’une pièce défectueuse vienne de A ?"
+          "text": "Question de départ • L’atelier A fournit 40 % des pièces, dont 5 % sont défectueuses. Chez B, qui fournit les 60 % restants, le taux de défaut est de 10 %. Quelle est la probabilité qu’une pièce choisie au hasard parmi les défectueuses vienne de A ?"
         }
       },
       {
@@ -28352,7 +28352,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Dans cet exemple, quelle est la probabilité qu’une pièce défectueuse vienne de A ?",
+          "text": "L’atelier A fournit 40 % des pièces, dont 5 % sont défectueuses. Chez B, qui fournit les 60 % restants, le taux de défaut est de 10 %. Quelle est la probabilité qu’une pièce choisie au hasard parmi les défectueuses vienne de A ?",
           "answer": "25 % — La probabilité de provenir de A et de présenter un défaut vaut 0,4 × 0,05 = 0,02. On divise par 0,08 pour obtenir 0,25."
         }
       },
@@ -28365,7 +28365,7 @@
           "points": 2
         },
         "data": {
-          "text": "Dans cet exemple, quelle est la probabilité qu’une pièce défectueuse vienne de A ?",
+          "text": "L’atelier A fournit 40 % des pièces, dont 5 % sont défectueuses. Chez B, qui fournit les 60 % restants, le taux de défaut est de 10 %. Quelle est la probabilité qu’une pièce choisie au hasard parmi les défectueuses vienne de A ?",
           "answer": 0,
           "options": [
             "25 %",
@@ -29212,7 +29212,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quelle puissance pour le même travail en 3 s ?"
+          "text": "Question de départ • Quelle puissance moyenne faut-il pour fournir un travail de 120 J en 3 s ?"
         }
       },
       {
@@ -29252,7 +29252,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quelle puissance pour le même travail en 3 s ?",
+          "text": "Quelle puissance moyenne faut-il pour fournir un travail de 120 J en 3 s ?",
           "answer": "40 W — 120 J divisés par 3 s donnent 40 W. Réduire la durée de moitié double la puissance."
         }
       },
@@ -29265,7 +29265,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quelle puissance pour le même travail en 3 s ?",
+          "text": "Quelle puissance moyenne faut-il pour fournir un travail de 120 J en 3 s ?",
           "answer": 0,
           "options": [
             "40 W",
@@ -29512,7 +29512,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quelle observation de ce bilan prouve la réduction de CuO ?"
+          "text": "Question de départ • Dans 2 CuO + C → 2 Cu + CO₂, quel changement montre que CuO est réduit ?"
         }
       },
       {
@@ -29552,7 +29552,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quelle observation de ce bilan prouve la réduction de CuO ?",
+          "text": "Dans 2 CuO + C → 2 Cu + CO₂, quel changement montre que CuO est réduit ?",
           "answer": "La formation de cuivre sans oxygène — Le cuivre passe de l’oxyde CuO au corps simple Cu. Le critère s’applique ici au transfert d’oxygène."
         }
       },
@@ -29565,7 +29565,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quelle observation de ce bilan prouve la réduction de CuO ?",
+          "text": "Dans 2 CuO + C → 2 Cu + CO₂, quel changement montre que CuO est réduit ?",
           "answer": 2,
           "options": [
             "La valeur du pH de l’eau",
@@ -29612,7 +29612,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quelle énergie pour 2 h aux mêmes réglages ?"
+          "text": "Question de départ • Quelle énergie consomme une résistance de 12 Ω alimentée sous une tension constante de 6 V pendant 2 h ?"
         }
       },
       {
@@ -29652,8 +29652,8 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quelle énergie pour 2 h aux mêmes réglages ?",
-          "answer": "6 Wh — La puissance reste 3 W. La durée de deux heures donne 3 × 2 = 6 Wh."
+          "text": "Quelle énergie consomme une résistance de 12 Ω alimentée sous une tension constante de 6 V pendant 2 h ?",
+          "answer": "6 Wh — Le courant vaut 6/12 = 0,5 A. La puissance vaut 6 × 0,5 = 3 W. Pendant deux heures, l’énergie consommée vaut 3 × 2 = 6 Wh."
         }
       },
       {
@@ -29665,14 +29665,14 @@
           "points": 2
         },
         "data": {
-          "text": "Quelle énergie pour 2 h aux mêmes réglages ?",
+          "text": "Quelle énergie consomme une résistance de 12 Ω alimentée sous une tension constante de 6 V pendant 2 h ?",
           "answer": 0,
           "options": [
             "6 Wh",
             "1,5 Wh",
             "12 Wh"
           ],
-          "feedback": "La puissance reste 3 W. La durée de deux heures donne 3 × 2 = 6 Wh."
+          "feedback": "Le courant vaut 6/12 = 0,5 A. La puissance vaut 6 × 0,5 = 3 W. Pendant deux heures, l’énergie consommée vaut 3 × 2 = 6 Wh."
         }
       },
       {
@@ -29812,7 +29812,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quelle tension induite par ce mécanisme si le flux demeure constant ?"
+          "text": "Question de départ • Quelle force électromotrice est induite dans une bobine fixe si le flux magnétique par spire demeure constant ?"
         }
       },
       {
@@ -29852,7 +29852,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quelle tension induite par ce mécanisme si le flux demeure constant ?",
+          "text": "Quelle force électromotrice est induite dans une bobine fixe si le flux magnétique par spire demeure constant ?",
           "answer": "0 V — Le flux peut être non nul. C’est sa variation qui intervient dans le calcul de la tension induite."
         }
       },
@@ -29865,7 +29865,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quelle tension induite par ce mécanisme si le flux demeure constant ?",
+          "text": "Quelle force électromotrice est induite dans une bobine fixe si le flux magnétique par spire demeure constant ?",
           "answer": 2,
           "options": [
             "1,5 V",
@@ -29912,7 +29912,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quelle puissance active est absorbée à cette résonance ?"
+          "text": "Question de départ • Un circuit RLC série est à la résonance d’intensité. Avec 8 V efficaces et une résistance totale de 40 Ω, quelle puissance active absorbe-t-il ?"
         }
       },
       {
@@ -29952,8 +29952,8 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quelle puissance active est absorbée à cette résonance ?",
-          "answer": "1,6 W — À la résonance, tension et courant sont en phase. P = UI = 8 × 0,20 = 1,6 W."
+          "text": "Un circuit RLC série est à la résonance d’intensité. Avec 8 V efficaces et une résistance totale de 40 Ω, quelle puissance active absorbe-t-il ?",
+          "answer": "1,6 W — À la résonance, tension et courant sont en phase. I = 8/40 = 0,20 A et P = UI = 8 × 0,20 = 1,6 W."
         }
       },
       {
@@ -29965,14 +29965,14 @@
           "points": 2
         },
         "data": {
-          "text": "Quelle puissance active est absorbée à cette résonance ?",
+          "text": "Un circuit RLC série est à la résonance d’intensité. Avec 8 V efficaces et une résistance totale de 40 Ω, quelle puissance active absorbe-t-il ?",
           "answer": 1,
           "options": [
             "40 W",
             "1,6 W",
             "0,20 W"
           ],
-          "feedback": "À la résonance, tension et courant sont en phase. P = UI = 8 × 0,20 = 1,6 W."
+          "feedback": "À la résonance, tension et courant sont en phase. I = 8/40 = 0,20 A et P = UI = 8 × 0,20 = 1,6 W."
         }
       },
       {
@@ -30012,7 +30012,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • À quelle longueur d’onde dans le vide un photon possède-t-il deux fois cette énergie ?"
+          "text": "Question de départ • Dans le vide, quelle longueur d’onde correspond à un photon deux fois plus énergétique qu’un photon de longueur d’onde 600 nm ?"
         }
       },
       {
@@ -30052,7 +30052,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "À quelle longueur d’onde dans le vide un photon possède-t-il deux fois cette énergie ?",
+          "text": "Dans le vide, quelle longueur d’onde correspond à un photon deux fois plus énergétique qu’un photon de longueur d’onde 600 nm ?",
           "answer": "300 nm — À constantes h et c fixées, E = hc/λ. Une énergie double correspond à une longueur d’onde deux fois plus petite."
         }
       },
@@ -30065,7 +30065,7 @@
           "points": 2
         },
         "data": {
-          "text": "À quelle longueur d’onde dans le vide un photon possède-t-il deux fois cette énergie ?",
+          "text": "Dans le vide, quelle longueur d’onde correspond à un photon deux fois plus énergétique qu’un photon de longueur d’onde 600 nm ?",
           "answer": 0,
           "options": [
             "300 nm",
@@ -30112,7 +30112,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quelle fraction initiale reste en moyenne après 24 jours ?"
+          "text": "Question de départ • Pour un radioisotope de demi-vie 8 jours, quelle fraction de l’effectif initial reste en moyenne après 24 jours ?"
         }
       },
       {
@@ -30152,7 +30152,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quelle fraction initiale reste en moyenne après 24 jours ?",
+          "text": "Pour un radioisotope de demi-vie 8 jours, quelle fraction de l’effectif initial reste en moyenne après 24 jours ?",
           "answer": "1/8 — 24 jours représentent trois demi-vies. Il faut multiplier trois fois par 1/2."
         }
       },
@@ -30165,7 +30165,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quelle fraction initiale reste en moyenne après 24 jours ?",
+          "text": "Pour un radioisotope de demi-vie 8 jours, quelle fraction de l’effectif initial reste en moyenne après 24 jours ?",
           "answer": 2,
           "options": [
             "1/3",
@@ -30312,7 +30312,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Que vaut approximativement le pH si le rapport base sur acide vaut 10 ?"
+          "text": "Question de départ • Dans une solution tampon diluée, le pKa vaut 4,8 et le rapport des concentrations de la base conjuguée et de l’acide vaut 10. Quel est le pH approximatif ?"
         }
       },
       {
@@ -30352,7 +30352,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Que vaut approximativement le pH si le rapport base sur acide vaut 10 ?",
+          "text": "Dans une solution tampon diluée, le pKa vaut 4,8 et le rapport des concentrations de la base conjuguée et de l’acide vaut 10. Quel est le pH approximatif ?",
           "answer": "5,8 — Le logarithme décimal de 10 vaut 1. On ajoute cette unité au pKa de 4,8."
         }
       },
@@ -30365,7 +30365,7 @@
           "points": 2
         },
         "data": {
-          "text": "Que vaut approximativement le pH si le rapport base sur acide vaut 10 ?",
+          "text": "Dans une solution tampon diluée, le pKa vaut 4,8 et le rapport des concentrations de la base conjuguée et de l’acide vaut 10. Quel est le pH approximatif ?",
           "answer": 2,
           "options": [
             "3,8",
@@ -30412,7 +30412,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Que devient T si on multiplie la masse par quatre sans changer k ?"
+          "text": "Question de départ • Pour un oscillateur à ressort sans frottement, que devient la période T si on multiplie la masse par quatre sans changer la raideur ?"
         }
       },
       {
@@ -30452,7 +30452,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Que devient T si on multiplie la masse par quatre sans changer k ?",
+          "text": "Pour un oscillateur à ressort sans frottement, que devient la période T si on multiplie la masse par quatre sans changer la raideur ?",
           "answer": "Elle double — La période dépend de la racine carrée de m. La racine de quatre vaut deux."
         }
       },
@@ -30465,7 +30465,7 @@
           "points": 2
         },
         "data": {
-          "text": "Que devient T si on multiplie la masse par quatre sans changer k ?",
+          "text": "Pour un oscillateur à ressort sans frottement, que devient la période T si on multiplie la masse par quatre sans changer la raideur ?",
           "answer": 0,
           "options": [
             "Elle double",
@@ -30512,7 +30512,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quelle force obtient-on lorsque le courant est parallèle au champ ?"
+          "text": "Question de départ • Quelle est la norme de la force de Laplace lorsque le courant est parallèle au champ magnétique uniforme ?"
         }
       },
       {
@@ -30542,7 +30542,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Dans une représentation virtuelle avec B = 0,2 T, ℓ = 0,10 m et I = 2 A perpendiculaire au champ, F = 0,2 × 2 × 0,10 = 0,04 N."
+          "text": "Dans une simulation, un conducteur de 0,10 m est perpendiculaire à un champ uniforme de 0,2 T. Pour un courant de 2 A, F = 0,2 × 2 × 0,10 = 0,04 N."
         }
       },
       {
@@ -30552,7 +30552,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quelle force obtient-on lorsque le courant est parallèle au champ ?",
+          "text": "Quelle est la norme de la force de Laplace lorsque le courant est parallèle au champ magnétique uniforme ?",
           "answer": "0 N — L’angle vaut 0° ou 180°. Dans les deux cas, le sinus est nul."
         }
       },
@@ -30565,7 +30565,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quelle force obtient-on lorsque le courant est parallèle au champ ?",
+          "text": "Quelle est la norme de la force de Laplace lorsque le courant est parallèle au champ magnétique uniforme ?",
           "answer": 0,
           "options": [
             "0 N",
@@ -30612,7 +30612,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Lorsque la tension du condensateur s’annule, quelle énergie porte la bobine ?"
+          "text": "Question de départ • Un circuit LC idéal contient 0,25 mJ au total. Lorsque la tension du condensateur s’annule, quelle énergie porte la bobine ?"
         }
       },
       {
@@ -30652,7 +30652,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Lorsque la tension du condensateur s’annule, quelle énergie porte la bobine ?",
+          "text": "Un circuit LC idéal contient 0,25 mJ au total. Lorsque la tension du condensateur s’annule, quelle énergie porte la bobine ?",
           "answer": "0,25 mJ — À tension nulle, le condensateur ne stocke plus d’énergie. La bobine porte donc toute l’énergie initiale dans le modèle sans pertes."
         }
       },
@@ -30665,7 +30665,7 @@
           "points": 2
         },
         "data": {
-          "text": "Lorsque la tension du condensateur s’annule, quelle énergie porte la bobine ?",
+          "text": "Un circuit LC idéal contient 0,25 mJ au total. Lorsque la tension du condensateur s’annule, quelle énergie porte la bobine ?",
           "answer": 2,
           "options": [
             "0 mJ",
@@ -30712,7 +30712,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Combien de neutrons le noyau fils de cet exemple contient-il ?"
+          "text": "Question de départ • Un noyau de nombres A = 212 et Z = 84 émet une particule alpha. Combien de neutrons contient le noyau fils ?"
         }
       },
       {
@@ -30732,7 +30732,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Lors d’une transformation nucléaire, on équilibre les nombres de masse A et les numéros atomiques Z de toutes les particules. Une émission alpha spontanée libère un noyau d’hélium dont A = 4 et Z = 2."
+          "text": "Dans une équation nucléaire, les sommes des nombres de masse et des charges électriques se conservent. Lors d’une émission alpha, la particule émise est un noyau d’hélium de nombre de masse 4 et de numéro atomique 2."
         }
       },
       {
@@ -30742,7 +30742,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Pour un noyau fictif de nombres A = 212 et Z = 84, le noyau fils d’une émission alpha a A = 208 et Z = 82. Les totaux sont conservés."
+          "text": "Après une émission alpha, un noyau de nombres A = 212 et Z = 84 donne un noyau fils de nombres A = 212 − 4 = 208 et Z = 84 − 2 = 82."
         }
       },
       {
@@ -30752,8 +30752,8 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Combien de neutrons le noyau fils de cet exemple contient-il ?",
-          "answer": "126 — Le nombre de neutrons vaut A − Z, donc 208 − 82 = 126. Le nombre 82 compte les protons."
+          "text": "Un noyau de nombres A = 212 et Z = 84 émet une particule alpha. Combien de neutrons contient le noyau fils ?",
+          "answer": "126 — Le noyau fils a pour nombres A = 212 − 4 = 208 et Z = 84 − 2 = 82. Il contient A − Z = 126 neutrons."
         }
       },
       {
@@ -30765,14 +30765,14 @@
           "points": 2
         },
         "data": {
-          "text": "Combien de neutrons le noyau fils de cet exemple contient-il ?",
+          "text": "Un noyau de nombres A = 212 et Z = 84 émet une particule alpha. Combien de neutrons contient le noyau fils ?",
           "answer": 0,
           "options": [
             "126",
             "82",
             "208"
           ],
-          "feedback": "Le nombre de neutrons vaut A − Z, donc 208 − 82 = 126. Le nombre 82 compte les protons."
+          "feedback": "Le noyau fils a pour nombres A = 212 − 4 = 208 et Z = 84 − 2 = 82. Il contient A − Z = 126 neutrons."
         }
       },
       {
@@ -30782,7 +30782,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Lors d’une transformation nucléaire, on équilibre les nombres de masse A et les numéros atomiques Z de toutes les particules. Une émission alpha spontanée libère un noyau d’hélium dont A = 4 et Z = 2."
+          "text": "Dans une équation nucléaire, les sommes des nombres de masse et des charges électriques se conservent. Lors d’une émission alpha, la particule émise est un noyau d’hélium de nombre de masse 4 et de numéro atomique 2."
         }
       },
       {
@@ -30912,7 +30912,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quel pH prévoit-on à 10⁻⁵ mol/L avec les mêmes hypothèses ?"
+          "text": "Question de départ • À 25 °C, quel pH prévoit-on pour une solution aqueuse diluée d’un acide fort monoprotique de concentration 10⁻⁵ mol/L, en négligeant l’autoprotolyse de l’eau ?"
         }
       },
       {
@@ -30952,7 +30952,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quel pH prévoit-on à 10⁻⁵ mol/L avec les mêmes hypothèses ?",
+          "text": "À 25 °C, quel pH prévoit-on pour une solution aqueuse diluée d’un acide fort monoprotique de concentration 10⁻⁵ mol/L, en négligeant l’autoprotolyse de l’eau ?",
           "answer": "5 — Le logarithme décimal de 10⁻⁵ vaut −5. Le signe moins dans la définition conduit à 5."
         }
       },
@@ -30965,7 +30965,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quel pH prévoit-on à 10⁻⁵ mol/L avec les mêmes hypothèses ?",
+          "text": "À 25 °C, quel pH prévoit-on pour une solution aqueuse diluée d’un acide fort monoprotique de concentration 10⁻⁵ mol/L, en négligeant l’autoprotolyse de l’eau ?",
           "answer": 1,
           "options": [
             "−5",
@@ -31112,7 +31112,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quelle affirmation est exacte ?"
+          "text": "Question de départ • Quelle affirmation est exacte concernant la prévention et le dépistage du VIH ?"
         }
       },
       {
@@ -31152,7 +31152,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quelle affirmation est exacte ?",
+          "text": "Quelle affirmation est exacte concernant la prévention et le dépistage du VIH ?",
           "answer": "Une pilule contraceptive ne protège pas du VIH. — Une contraception hormonale prévient une grossesse. Le dépistage est nécessaire pour connaître son statut vis-à-vis du VIH."
         }
       },
@@ -31165,7 +31165,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quelle affirmation est exacte ?",
+          "text": "Quelle affirmation est exacte concernant la prévention et le dépistage du VIH ?",
           "answer": 0,
           "options": [
             "Une pilule contraceptive ne protège pas du VIH.",
@@ -31212,7 +31212,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quel écart de rétention observe-t-on en faveur de B ?"
+          "text": "Question de départ • Sur 100 mL versés par sol, 70 mL se sont écoulés à travers A et 45 mL à travers B. Sans autre perte, combien de millilitres de plus B a-t-il retenus à cet instant ?"
         }
       },
       {
@@ -31242,7 +31242,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Un tableau indique que sur 100 mL reçus, un sol A laisse s’écouler 70 mL et un sol B 45 mL. Sans autre perte, ils retiennent respectivement 30 et 55 mL."
+          "text": "Deux sols reçoivent chacun 100 mL d’eau. Au même instant, A a laissé passer 70 mL et B, 45 mL. En négligeant toute autre perte, ils ont conservé respectivement 30 et 55 mL de l’apport."
         }
       },
       {
@@ -31252,7 +31252,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quel écart de rétention observe-t-on en faveur de B ?",
+          "text": "Sur 100 mL versés par sol, 70 mL se sont écoulés à travers A et 45 mL à travers B. Sans autre perte, combien de millilitres de plus B a-t-il retenus à cet instant ?",
           "answer": "25 mL — La différence vaut 55 − 30 = 25 mL. Ce résultat seul ne permet pas de choisir la meilleure terre pour une culture."
         }
       },
@@ -31265,7 +31265,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quel écart de rétention observe-t-on en faveur de B ?",
+          "text": "Sur 100 mL versés par sol, 70 mL se sont écoulés à travers A et 45 mL à travers B. Sans autre perte, combien de millilitres de plus B a-t-il retenus à cet instant ?",
           "answer": 1,
           "options": [
             "15 mL",
@@ -31312,7 +31312,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quelle réduction relative observe-t-on par rapport au sol nu ?"
+          "text": "Question de départ • À conditions comparables, une parcelle nue perd 80 g de terre et une parcelle couverte 20 g. De combien la perte est-elle réduite en pourcentage par rapport au sol nu ?"
         }
       },
       {
@@ -31352,7 +31352,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quelle réduction relative observe-t-on par rapport au sol nu ?",
+          "text": "À conditions comparables, une parcelle nue perd 80 g de terre et une parcelle couverte 20 g. De combien la perte est-elle réduite en pourcentage par rapport au sol nu ?",
           "answer": "75 % — Le rapport de la perte évitée à la perte initiale vaut 60/80 = 0,75. La parcelle couverte perd encore 25 % de la quantité de référence."
         }
       },
@@ -31365,7 +31365,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quelle réduction relative observe-t-on par rapport au sol nu ?",
+          "text": "À conditions comparables, une parcelle nue perd 80 g de terre et une parcelle couverte 20 g. De combien la perte est-elle réduite en pourcentage par rapport au sol nu ?",
           "answer": 1,
           "options": [
             "25 %",
@@ -31412,7 +31412,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quelle conclusion repose seulement sur la mesure ?"
+          "text": "Question de départ • Le rythme cardiaque passe de 72 à 96 battements par minute. Quelle conclusion repose seulement sur cette mesure ?"
         }
       },
       {
@@ -31452,7 +31452,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quelle conclusion repose seulement sur la mesure ?",
+          "text": "Le rythme cardiaque passe de 72 à 96 battements par minute. Quelle conclusion repose seulement sur cette mesure ?",
           "answer": "La fréquence cardiaque augmente. — La différence entre les deux mesures est positive. Plusieurs causes peuvent expliquer cette évolution et le contexte doit être étudié."
         }
       },
@@ -31465,7 +31465,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quelle conclusion repose seulement sur la mesure ?",
+          "text": "Le rythme cardiaque passe de 72 à 96 battements par minute. Quelle conclusion repose seulement sur cette mesure ?",
           "answer": 1,
           "options": [
             "La personne a nécessairement peur.",
@@ -31612,7 +31612,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Dans ce modèle, quelle est la probabilité du groupe O pour chaque naissance ?"
+          "text": "Question de départ • Pour des parents de génotypes AO et BO dans le modèle ABO classique, quelle est la probabilité du groupe O pour chaque naissance ?"
         }
       },
       {
@@ -31652,7 +31652,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Dans ce modèle, quelle est la probabilité du groupe O pour chaque naissance ?",
+          "text": "Pour des parents de génotypes AO et BO dans le modèle ABO classique, quelle est la probabilité du groupe O pour chaque naissance ?",
           "answer": "1/4 — Chaque parent transmet O avec une probabilité de 1/2. Les transmissions indépendantes donnent 1/2 × 1/2 = 1/4."
         }
       },
@@ -31665,7 +31665,7 @@
           "points": 2
         },
         "data": {
-          "text": "Dans ce modèle, quelle est la probabilité du groupe O pour chaque naissance ?",
+          "text": "Pour des parents de génotypes AO et BO dans le modèle ABO classique, quelle est la probabilité du groupe O pour chaque naissance ?",
           "answer": 2,
           "options": [
             "1/2",
@@ -31912,7 +31912,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quel rendement mécanique décrit ce bilan ?"
+          "text": "Question de départ • Un muscle fournit 25 J de travail mécanique extérieur pour une dépense énergétique de 100 J. Quel rendement mécanique décrit ce bilan ?"
         }
       },
       {
@@ -31952,7 +31952,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quel rendement mécanique décrit ce bilan ?",
+          "text": "Un muscle fournit 25 J de travail mécanique extérieur pour une dépense énergétique de 100 J. Quel rendement mécanique décrit ce bilan ?",
           "answer": "25 % — Le rendement rapporte le travail utile à la dépense totale. Ici 25/100 = 0,25. Ce chiffre illustre le document et ne constitue pas une constante biologique."
         }
       },
@@ -31965,7 +31965,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quel rendement mécanique décrit ce bilan ?",
+          "text": "Un muscle fournit 25 J de travail mécanique extérieur pour une dépense énergétique de 100 J. Quel rendement mécanique décrit ce bilan ?",
           "answer": 0,
           "options": [
             "25 %",
@@ -32012,7 +32012,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quelle explication correspond à cette différence pour un même antigène ?"
+          "text": "Question de départ • Une concentration donnée d’anticorps est atteinte en douze jours au premier contact avec un antigène, puis en cinq jours au second contact. Quelle explication est compatible avec cette accélération ?"
         }
       },
       {
@@ -32052,7 +32052,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quelle explication correspond à cette différence pour un même antigène ?",
+          "text": "Une concentration donnée d’anticorps est atteinte en douze jours au premier contact avec un antigène, puis en cinq jours au second contact. Quelle explication est compatible avec cette accélération ?",
           "answer": "La persistance de lymphocytes mémoire — Les cellules mémoire spécifiques peuvent être mobilisées rapidement. Les globules rouges assurent surtout le transport des gaz respiratoires."
         }
       },
@@ -32065,7 +32065,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quelle explication correspond à cette différence pour un même antigène ?",
+          "text": "Une concentration donnée d’anticorps est atteinte en douze jours au premier contact avec un antigène, puis en cinq jours au second contact. Quelle explication est compatible avec cette accélération ?",
           "answer": 0,
           "options": [
             "La persistance de lymphocytes mémoire",
@@ -32112,7 +32112,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quelle structure reconnaît le neurotransmetteur sur la cellule cible ?"
+          "text": "Question de départ • Une synapse chimique montre des vésicules libérant un neurotransmetteur du côté A et les récepteurs correspondants du côté B. Dans quel sens circule ce signal ?"
         }
       },
       {
@@ -32152,8 +32152,8 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quelle structure reconnaît le neurotransmetteur sur la cellule cible ?",
-          "answer": "Un récepteur spécifique — La liaison du neurotransmetteur à son récepteur modifie la réponse de la cellule cible. Son effet peut être excitateur ou inhibiteur."
+          "text": "Une synapse chimique montre des vésicules libérant un neurotransmetteur du côté A et les récepteurs correspondants du côté B. Dans quel sens circule ce signal ?",
+          "answer": "De A vers B — La terminaison A libère le messager dans la fente synaptique. Les récepteurs de B le reconnaissent. Pour le signal représenté, A est donc la cellule émettrice et B la cellule réceptrice."
         }
       },
       {
@@ -32165,14 +32165,14 @@
           "points": 2
         },
         "data": {
-          "text": "Quelle structure reconnaît le neurotransmetteur sur la cellule cible ?",
+          "text": "Une synapse chimique montre des vésicules libérant un neurotransmetteur du côté A et les récepteurs correspondants du côté B. Dans quel sens circule ce signal ?",
           "answer": 1,
           "options": [
-            "Une hématie",
-            "Un récepteur spécifique",
-            "Une fibre osseuse"
+            "De B vers A",
+            "De A vers B",
+            "Simultanément dans les deux sens"
           ],
-          "feedback": "La liaison du neurotransmetteur à son récepteur modifie la réponse de la cellule cible. Son effet peut être excitateur ou inhibiteur."
+          "feedback": "La terminaison A libère le messager dans la fente synaptique. Les récepteurs de B le reconnaissent. Pour le signal représenté, A est donc la cellule émettrice et B la cellule réceptrice."
         }
       },
       {
@@ -32192,14 +32192,14 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Justifie la réponse « Un récepteur spécifique » avec l’exemple, puis explique pourquoi « Une hématie » ne convient pas."
+          "text": "Justifie la réponse « De A vers B » avec l’exemple, puis explique pourquoi « De B vers A » ne convient pas."
         }
       }
     ]
   },
   {
     "schema": 1,
-    "title": "Révision · Teneur d’un gisement",
+    "title": "Révision · Du pétrole en place au volume récupérable",
     "subject": "Sciences de la Vie et de la Terre",
     "level": "BAC",
     "skill": "C1 · Étudier la gestion des ressources",
@@ -32212,7 +32212,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quelle masse est comptabilisée si 80 % de ce contenu théorique est récupéré ?"
+          "text": "Question de départ • Dans un gisement pétrolier fictif, 200 000 m³ sont en place. Si le taux de récupération est de 40 %, quel volume pourrait être extrait ?"
         }
       },
       {
@@ -32232,7 +32232,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Un gisement correspond à une concentration naturelle de substances présentant un intérêt économique potentiel. La teneur massique rapporte la masse du constituant recherché à la masse totale du minerai. L’exploitation doit aussi tenir compte des pertes et des impacts environnementaux."
+          "text": "Dans un bassin sédimentaire, des hydrocarbures peuvent migrer vers les pores d’une roche réservoir et s’accumuler sous une couverture étanche. Le taux de récupération estime la fraction du pétrole en place que l’on peut extraire dans des conditions données. Une étude des impacts sur le milieu accompagne le projet."
         }
       },
       {
@@ -32242,7 +32242,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Un document indique 500 tonnes de minerai à 2 % d’un métal. La masse théorique de ce métal est 500 × 0,02 = 10 tonnes."
+          "text": "Dans un exemple fictif de bassin côtier ivoirien, le volume en place est évalué à 500 000 m³. À 30 % de récupération, le volume récupérable est estimé à 500 000 × 0,30 = 150 000 m³."
         }
       },
       {
@@ -32252,8 +32252,8 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quelle masse est comptabilisée si 80 % de ce contenu théorique est récupéré ?",
-          "answer": "8 tonnes — Le taux de récupération s’applique aux 10 tonnes contenues et non à tout le minerai. Le calcul donne 10 × 0,80 = 8 tonnes."
+          "text": "Dans un gisement pétrolier fictif, 200 000 m³ sont en place. Si le taux de récupération est de 40 %, quel volume pourrait être extrait ?",
+          "answer": "80 000 m³ — On multiplie le volume en place par le taux de récupération. Le calcul donne 200 000 × 0,40 = 80 000 m³. Les 120 000 m³ restants représentent la fraction non récupérée dans ce scénario."
         }
       },
       {
@@ -32265,14 +32265,14 @@
           "points": 2
         },
         "data": {
-          "text": "Quelle masse est comptabilisée si 80 % de ce contenu théorique est récupéré ?",
+          "text": "Dans un gisement pétrolier fictif, 200 000 m³ sont en place. Si le taux de récupération est de 40 %, quel volume pourrait être extrait ?",
           "answer": 1,
           "options": [
-            "10 tonnes",
-            "8 tonnes",
-            "400 tonnes"
+            "120 000 m³",
+            "80 000 m³",
+            "200 000 m³"
           ],
-          "feedback": "Le taux de récupération s’applique aux 10 tonnes contenues et non à tout le minerai. Le calcul donne 10 × 0,80 = 8 tonnes."
+          "feedback": "On multiplie le volume en place par le taux de récupération. Le calcul donne 200 000 × 0,40 = 80 000 m³. Les 120 000 m³ restants représentent la fraction non récupérée dans ce scénario."
         }
       },
       {
@@ -32282,7 +32282,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Un gisement correspond à une concentration naturelle de substances présentant un intérêt économique potentiel. La teneur massique rapporte la masse du constituant recherché à la masse totale du minerai. L’exploitation doit aussi tenir compte des pertes et des impacts environnementaux."
+          "text": "Dans un bassin sédimentaire, des hydrocarbures peuvent migrer vers les pores d’une roche réservoir et s’accumuler sous une couverture étanche. Le taux de récupération estime la fraction du pétrole en place que l’on peut extraire dans des conditions données. Une étude des impacts sur le milieu accompagne le projet."
         }
       },
       {
@@ -32292,7 +32292,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Justifie la réponse « 8 tonnes » avec l’exemple, puis explique pourquoi « 10 tonnes » ne convient pas."
+          "text": "Justifie la réponse « 80 000 m³ » avec l’exemple, puis explique pourquoi « 120 000 m³ » ne convient pas."
         }
       }
     ]
@@ -32412,7 +32412,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quelle est la probabilité de présenter les deux phénotypes dominants ?"
+          "text": "Question de départ • Dans le croisement AaBb × AaBb, les deux gènes se transmettent indépendamment et chaque caractère présente une dominance complète. Quelle est la probabilité de présenter les deux phénotypes dominants ?"
         }
       },
       {
@@ -32432,7 +32432,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Lorsque deux loci s’assortissent indépendamment, la probabilité conjointe d’obtenir deux caractéristiques indépendantes est le produit de leurs probabilités. Le modèle suppose ici une dominance complète à chacun des loci et une viabilité identique des descendants."
+          "text": "Dans un croisement à deux caractères, si les deux gènes se transmettent indépendamment et que chacun détermine son caractère sans interaction avec l’autre, on multiplie les probabilités des phénotypes recherchés. On suppose ici une dominance complète et une viabilité identique des descendants."
         }
       },
       {
@@ -32452,7 +32452,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quelle est la probabilité de présenter les deux phénotypes dominants ?",
+          "text": "Dans le croisement AaBb × AaBb, les deux gènes se transmettent indépendamment et chaque caractère présente une dominance complète. Quelle est la probabilité de présenter les deux phénotypes dominants ?",
           "answer": "9/16 — Pour chaque caractère, la probabilité du phénotype dominant vaut 3/4. Leur produit vaut 9/16 si les loci s’assortissent indépendamment."
         }
       },
@@ -32465,7 +32465,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quelle est la probabilité de présenter les deux phénotypes dominants ?",
+          "text": "Dans le croisement AaBb × AaBb, les deux gènes se transmettent indépendamment et chaque caractère présente une dominance complète. Quelle est la probabilité de présenter les deux phénotypes dominants ?",
           "answer": 1,
           "options": [
             "3/16",
@@ -32482,7 +32482,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Lorsque deux loci s’assortissent indépendamment, la probabilité conjointe d’obtenir deux caractéristiques indépendantes est le produit de leurs probabilités. Le modèle suppose ici une dominance complète à chacun des loci et une viabilité identique des descendants."
+          "text": "Dans un croisement à deux caractères, si les deux gènes se transmettent indépendamment et que chacun détermine son caractère sans interaction avec l’autre, on multiplie les probabilités des phénotypes recherchés. On suppose ici une dominance complète et une viabilité identique des descendants."
         }
       },
       {
@@ -32512,7 +32512,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quel effet participe au retour après la hausse décrite ?"
+          "text": "Question de départ • La glycémie augmente après un repas. Quel effet de l’insuline contribue à son retour vers la valeur initiale ?"
         }
       },
       {
@@ -32552,7 +32552,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quel effet participe au retour après la hausse décrite ?",
+          "text": "La glycémie augmente après un repas. Quel effet de l’insuline contribue à son retour vers la valeur initiale ?",
           "answer": "Un stockage accru du glucose — Le stockage retire du glucose de la circulation et tend donc à diminuer sa concentration après la hausse."
         }
       },
@@ -32565,7 +32565,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quel effet participe au retour après la hausse décrite ?",
+          "text": "La glycémie augmente après un repas. Quel effet de l’insuline contribue à son retour vers la valeur initiale ?",
           "answer": 2,
           "options": [
             "Une libération hépatique accrue de glucose seule",
@@ -32712,7 +32712,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quelle modification explique ce raccourcissement dans le modèle des filaments glissants ?"
+          "text": "Question de départ • Un sarcomère passe de 2,5 à 2,0 micromètres. Quelle modification explique ce raccourcissement dans le modèle des filaments glissants ?"
         }
       },
       {
@@ -32752,7 +32752,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quelle modification explique ce raccourcissement dans le modèle des filaments glissants ?",
+          "text": "Un sarcomère passe de 2,5 à 2,0 micromètres. Quelle modification explique ce raccourcissement dans le modèle des filaments glissants ?",
           "answer": "Un chevauchement accru des filaments — Les filaments d’actine et de myosine glissent les uns par rapport aux autres. Leur longueur propre varie peu pendant cette phase."
         }
       },
@@ -32765,7 +32765,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quelle modification explique ce raccourcissement dans le modèle des filaments glissants ?",
+          "text": "Un sarcomère passe de 2,5 à 2,0 micromètres. Quelle modification explique ce raccourcissement dans le modèle des filaments glissants ?",
           "answer": 1,
           "options": [
             "La disparition de tous les filaments",
@@ -32812,7 +32812,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quel bilan obtient-on si les pertes par lessivage tombent à 8 kg/ha, toutes choses égales par ailleurs ?"
+          "text": "Question de départ • Pour un élément nutritif, une parcelle reçoit 45 kg/ha dans l’année et en perd 35 par récolte et 8 par lessivage. Quel bilan annuel obtient-on en négligeant les autres flux ?"
         }
       },
       {
@@ -32852,7 +32852,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quel bilan obtient-on si les pertes par lessivage tombent à 8 kg/ha, toutes choses égales par ailleurs ?",
+          "text": "Pour un élément nutritif, une parcelle reçoit 45 kg/ha dans l’année et en perd 35 par récolte et 8 par lessivage. Quel bilan annuel obtient-on en négligeant les autres flux ?",
           "answer": "+2 kg/ha — La somme des sorties devient 43 kg/ha. La différence 45 − 43 vaut +2 kg/ha. Ce bilan isolé ne suffit pas à établir la fertilité globale."
         }
       },
@@ -32865,7 +32865,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quel bilan obtient-on si les pertes par lessivage tombent à 8 kg/ha, toutes choses égales par ailleurs ?",
+          "text": "Pour un élément nutritif, une parcelle reçoit 45 kg/ha dans l’année et en perd 35 par récolte et 8 par lessivage. Quel bilan annuel obtient-on en négligeant les autres flux ?",
           "answer": 2,
           "options": [
             "−2 kg/ha",
@@ -32912,7 +32912,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quel élément soutient la seconde interprétation du départ ?"
+          "text": "Question de départ • Quel élément soutient l’idée que le départ du héros est courageux ?"
         }
       },
       {
@@ -32952,7 +32952,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quel élément soutient la seconde interprétation du départ ?",
+          "text": "Quel élément soutient l’idée que le départ du héros est courageux ?",
           "answer": "Le héros part chercher du secours. — La recherche de secours donne au départ un motif compatible avec le courage. Le nombre de voix décrit seulement la forme du dialogue."
         }
       },
@@ -32965,7 +32965,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quel élément soutient la seconde interprétation du départ ?",
+          "text": "Quel élément soutient l’idée que le départ du héros est courageux ?",
           "answer": 2,
           "options": [
             "Le dialogue comporte deux voix.",
@@ -33112,7 +33112,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quelle phrase emploie un superlatif justifié par les chiffres ?"
+          "text": "Question de départ • Awa lit 110 mots par minute, Sali 120 et Jo 130. Quelle phrase emploie un superlatif justifié par ces chiffres ?"
         }
       },
       {
@@ -33152,8 +33152,8 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quelle phrase emploie un superlatif justifié par les chiffres ?",
-          "answer": "Jo lit le plus vite des trois. — « Le plus vite des trois » compare Jo à l’ensemble des participants. La dernière phrase est vraie mais utilise un comparatif."
+          "text": "Awa lit 110 mots par minute, Sali 120 et Jo 130. Quelle phrase emploie un superlatif justifié par ces chiffres ?",
+          "answer": "Jo lit le plus vite des trois. — « Le plus vite des trois » compare Jo à l’ensemble des participants. « Jo lit plus vite que Sali » est vrai, mais « plus vite que » est un comparatif."
         }
       },
       {
@@ -33165,14 +33165,14 @@
           "points": 2
         },
         "data": {
-          "text": "Quelle phrase emploie un superlatif justifié par les chiffres ?",
+          "text": "Awa lit 110 mots par minute, Sali 120 et Jo 130. Quelle phrase emploie un superlatif justifié par ces chiffres ?",
           "answer": 0,
           "options": [
             "Jo lit le plus vite des trois.",
             "Sali lit le plus vite des trois.",
             "Jo lit plus vite que Sali."
           ],
-          "feedback": "« Le plus vite des trois » compare Jo à l’ensemble des participants. La dernière phrase est vraie mais utilise un comparatif."
+          "feedback": "« Le plus vite des trois » compare Jo à l’ensemble des participants. « Jo lit plus vite que Sali » est vrai, mais « plus vite que » est un comparatif."
         }
       },
       {
@@ -33212,7 +33212,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quel indice rapproche le lecteur du point de vue du personnage ?"
+          "text": "Question de départ • « Elle distingua une lumière derrière le portail. Qui pouvait veiller si tard ? » Quel indice rapproche le lecteur du point de vue du personnage ?"
         }
       },
       {
@@ -33252,7 +33252,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quel indice rapproche le lecteur du point de vue du personnage ?",
+          "text": "« Elle distingua une lumière derrière le portail. Qui pouvait veiller si tard ? » Quel indice rapproche le lecteur du point de vue du personnage ?",
           "answer": "La question qui traduit son ignorance — La question laisse le lecteur dans le même doute que le personnage. Le décor seul ne détermine pas le point de vue."
         }
       },
@@ -33265,7 +33265,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quel indice rapproche le lecteur du point de vue du personnage ?",
+          "text": "« Elle distingua une lumière derrière le portail. Qui pouvait veiller si tard ? » Quel indice rapproche le lecteur du point de vue du personnage ?",
           "answer": 1,
           "options": [
             "La simple présence d’un portail",
@@ -33312,7 +33312,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quel détail justifie une lecture de la peur dissimulée ?"
+          "text": "Question de départ • « Je ne tremble pas. (Elle serre le dossier de la chaise pour rester debout.) » Quel détail suggère une peur dissimulée ?"
         }
       },
       {
@@ -33352,7 +33352,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quel détail justifie une lecture de la peur dissimulée ?",
+          "text": "« Je ne tremble pas. (Elle serre le dossier de la chaise pour rester debout.) » Quel détail suggère une peur dissimulée ?",
           "answer": "Le besoin de prendre appui malgré le démenti — Le geste donne une information que la parole tente de cacher. Les parenthèses signalent une indication scénique sans en déterminer le sens."
         }
       },
@@ -33365,7 +33365,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quel détail justifie une lecture de la peur dissimulée ?",
+          "text": "« Je ne tremble pas. (Elle serre le dossier de la chaise pour rester debout.) » Quel détail suggère une peur dissimulée ?",
           "answer": 1,
           "options": [
             "Le nombre de mots de la didascalie",
@@ -33412,7 +33412,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quelle observation permet de nommer une anaphore ?"
+          "text": "Question de départ • « J’attends la pluie. J’attends la route. J’attends ton pas. » Quelle observation permet de nommer une anaphore ?"
         }
       },
       {
@@ -33452,7 +33452,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quelle observation permet de nommer une anaphore ?",
+          "text": "« J’attends la pluie. J’attends la route. J’attends ton pas. » Quelle observation permet de nommer une anaphore ?",
           "answer": "Les trois phrases commencent par « J’attends ». — Une anaphore repose sur le retour d’une même expression en tête d’unités successives. Le possessif contribue à l’interprétation affective."
         }
       },
@@ -33465,7 +33465,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quelle observation permet de nommer une anaphore ?",
+          "text": "« J’attends la pluie. J’attends la route. J’attends ton pas. » Quelle observation permet de nommer une anaphore ?",
           "answer": 2,
           "options": [
             "Les phrases comportent des noms.",
@@ -33512,7 +33512,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quel événement vient en premier dans la chronologie de l’histoire ?"
+          "text": "Question de départ • « Le matin du concours, Idriss refusa d’entrer. La veille, il avait promis à sa sœur de l’accompagner à l’hôpital. » Quel événement vient en premier dans la chronologie de l’histoire ?"
         }
       },
       {
@@ -33552,7 +33552,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quel événement vient en premier dans la chronologie de l’histoire ?",
+          "text": "« Le matin du concours, Idriss refusa d’entrer. La veille, il avait promis à sa sœur de l’accompagner à l’hôpital. » Quel événement vient en premier dans la chronologie de l’histoire ?",
           "answer": "La promesse faite à la sœur — Le repère « la veille » et le plus-que-parfait « avait promis » placent la promesse avant le refus, même si le narrateur la raconte ensuite."
         }
       },
@@ -33565,7 +33565,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quel événement vient en premier dans la chronologie de l’histoire ?",
+          "text": "« Le matin du concours, Idriss refusa d’entrer. La veille, il avait promis à sa sœur de l’accompagner à l’hôpital. » Quel événement vient en premier dans la chronologie de l’histoire ?",
           "answer": 1,
           "options": [
             "Le refus devant la salle",
@@ -33612,7 +33612,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quel critère permet de comparer ces deux répliques avec précision ?"
+          "text": "Question de départ • Quel critère permet de comparer « Fermez la porte ! » et « Pourrions-nous fermer la porte ? » avec précision ?"
         }
       },
       {
@@ -33652,7 +33652,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quel critère permet de comparer ces deux répliques avec précision ?",
+          "text": "Quel critère permet de comparer « Fermez la porte ! » et « Pourrions-nous fermer la porte ? » avec précision ?",
           "answer": "La manière de demander une action — Le mode verbal et la forme interrogative éclairent la relation aux interlocuteurs. Les deux autres informations sont absentes des extraits."
         }
       },
@@ -33665,7 +33665,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quel critère permet de comparer ces deux répliques avec précision ?",
+          "text": "Quel critère permet de comparer « Fermez la porte ! » et « Pourrions-nous fermer la porte ? » avec précision ?",
           "answer": 2,
           "options": [
             "La date de création des pièces",
@@ -33712,7 +33712,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quelle phrase relève de la discussion personnelle ?"
+          "text": "Question de départ • Un auteur affirme que seule la scène donne vie au théâtre parce qu’elle rend les gestes visibles. Quelle phrase introduit un autre point de vue ?"
         }
       },
       {
@@ -33742,7 +33742,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Texte de départ « Seule la scène donne vie au théâtre, car elle rend visibles les gestes. » Résumé possible « Le théâtre vit par les gestes scéniques. » Discussion possible « La lecture aussi sollicite l’imagination, car une didascalie permet au lecteur de se représenter un mouvement. »"
+          "text": "Texte de départ « Seule la scène donne vie au théâtre, car elle rend visibles les gestes. » Résumé possible « Seule la scène anime le théâtre en montrant les gestes. » Discussion possible « La lecture aussi sollicite l’imagination, car une didascalie permet au lecteur de se représenter un mouvement. »"
         }
       },
       {
@@ -33752,8 +33752,8 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quelle phrase relève de la discussion personnelle ?",
-          "answer": "La lecture aussi sollicite l’imagination. — La première réponse introduit une possibilité exclue par la thèse de départ. Les deux autres en reprennent le contenu."
+          "text": "Un auteur affirme que seule la scène donne vie au théâtre parce qu’elle rend les gestes visibles. Quelle phrase introduit un autre point de vue ?",
+          "answer": "La lecture aussi sollicite l’imagination. — L’argument sur l’imagination du lecteur propose une autre manière de donner vie au texte. Les deux énoncés sur les gestes reprennent des idées de l’auteur."
         }
       },
       {
@@ -33765,14 +33765,14 @@
           "points": 2
         },
         "data": {
-          "text": "Quelle phrase relève de la discussion personnelle ?",
+          "text": "Un auteur affirme que seule la scène donne vie au théâtre parce qu’elle rend les gestes visibles. Quelle phrase introduit un autre point de vue ?",
           "answer": 1,
           "options": [
             "La scène rend les gestes visibles.",
             "La lecture aussi sollicite l’imagination.",
             "Le théâtre vit par les gestes scéniques."
           ],
-          "feedback": "La première réponse introduit une possibilité exclue par la thèse de départ. Les deux autres en reprennent le contenu."
+          "feedback": "L’argument sur l’imagination du lecteur propose une autre manière de donner vie au texte. Les deux énoncés sur les gestes reprennent des idées de l’auteur."
         }
       },
       {
@@ -33932,7 +33932,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Pour poser une question sur un événement passé, emploie le mot interrogatif suivi de did, du sujet et de la base verbale. À l’oral, écoute le repère de temps avant de choisir ton auxiliaire."
+          "text": "Au prétérit simple, pour interroger sur un complément avec un verbe ordinaire comme work, place le mot interrogatif avant did, le sujet et la base verbale. Si le mot interrogatif est sujet, la forme habituelle est « Who worked here? ». À l’oral, écoute le repère de temps avant de choisir ton auxiliaire."
         }
       },
       {
@@ -33982,7 +33982,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Pour poser une question sur un événement passé, emploie le mot interrogatif suivi de did, du sujet et de la base verbale. À l’oral, écoute le repère de temps avant de choisir ton auxiliaire."
+          "text": "Au prétérit simple, pour interroger sur un complément avec un verbe ordinaire comme work, place le mot interrogatif avant did, le sujet et la base verbale. Si le mot interrogatif est sujet, la forme habituelle est « Who worked here? ». À l’oral, écoute le repère de temps avant de choisir ton auxiliaire."
         }
       },
       {
@@ -34032,7 +34032,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Pour raconter un trajet, indique le moyen de transport avec by suivi du nom sans article, par exemple by bus ou by train. Pour la marche, on écrit on foot. Relie les étapes avec first et then."
+          "text": "Pour nommer le moyen de transport en général, emploie by suivi du nom sans article, par exemple by bus ou by train. Pour la marche, on écrit on foot. Relie les étapes avec first et then."
         }
       },
       {
@@ -34082,7 +34082,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Pour raconter un trajet, indique le moyen de transport avec by suivi du nom sans article, par exemple by bus ou by train. Pour la marche, on écrit on foot. Relie les étapes avec first et then."
+          "text": "Pour nommer le moyen de transport en général, emploie by suivi du nom sans article, par exemple by bus ou by train. Pour la marche, on écrit on foot. Relie les étapes avec first et then."
         }
       },
       {
@@ -34953,7 +34953,7 @@
         "settings": {},
         "data": {
           "text": "¿Qué frase aconseja y explica el motivo?",
-          "answer": "Deberías escucharla porque conoce el problema. — La première proposition emploie deberías et l’infinitif escuchar avec le pronom la. Porque introduit la justification. Les autres formulations interrogent sur un goût ou donnent un ordre direct."
+          "answer": "Deberías escucharla porque conoce el problema. — « Deberías escucharla » associe deberías et l’infinitif escuchar avec le pronom la. Porque introduit la justification. Les autres formulations interrogent sur un goût ou donnent un ordre direct."
         }
       },
       {
@@ -34972,7 +34972,7 @@
             "¿Te gusta escuchar música?",
             "¡Escúchala ahora mismo!"
           ],
-          "feedback": "La première proposition emploie deberías et l’infinitif escuchar avec le pronom la. Porque introduit la justification. Les autres formulations interrogent sur un goût ou donnent un ordre direct."
+          "feedback": "« Deberías escucharla » associe deberías et l’infinitif escuchar avec le pronom la. Porque introduit la justification. Les autres formulations interrogent sur un goût ou donnent un ordre direct."
         }
       },
       {
@@ -35312,7 +35312,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Welche Begründung ist richtig? Ich kaufe das Hemd nicht, …"
+          "text": "Question de départ • Welche Begründung entspricht der schriftlichen Standardsprache? Ich kaufe das Hemd nicht, …"
         }
       },
       {
@@ -35332,7 +35332,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Dans une subordonnée introduite par weil, le verbe conjugué se place à la fin. Pour nier une action simple, on emploie souvent nicht devant le groupe que l’on veut nier."
+          "text": "En allemand écrit standard, dans une subordonnée simple introduite par weil, le verbe conjugué se place à la fin. Pour nier l’achat dans « Ich kaufe das Hemd nicht », place nicht après le complément défini das Hemd."
         }
       },
       {
@@ -35352,7 +35352,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Welche Begründung ist richtig? Ich kaufe das Hemd nicht, …",
+          "text": "Welche Begründung entspricht der schriftlichen Standardsprache? Ich kaufe das Hemd nicht, …",
           "answer": "weil es zu teuer ist. — Weil introduit une subordonnée. Son sujet es précède le groupe zu teuer et le verbe ist se place en dernière position."
         }
       },
@@ -35365,7 +35365,7 @@
           "points": 2
         },
         "data": {
-          "text": "Welche Begründung ist richtig? Ich kaufe das Hemd nicht, …",
+          "text": "Welche Begründung entspricht der schriftlichen Standardsprache? Ich kaufe das Hemd nicht, …",
           "answer": 0,
           "options": [
             "weil es zu teuer ist.",
@@ -35382,7 +35382,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Dans une subordonnée introduite par weil, le verbe conjugué se place à la fin. Pour nier une action simple, on emploie souvent nicht devant le groupe que l’on veut nier."
+          "text": "En allemand écrit standard, dans une subordonnée simple introduite par weil, le verbe conjugué se place à la fin. Pour nier l’achat dans « Ich kaufe das Hemd nicht », place nicht après le complément défini das Hemd."
         }
       },
       {
@@ -35442,7 +35442,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "« Wir feiern im Haus meiner Tante. Komm ins Haus! » La fête se tient dans la maison, puis l’invité est invité à y entrer. Meiner Tante précise à qui appartient la maison."
+          "text": "« Wir feiern im Haus meiner Tante. Komm ins Haus! » La première phrase situe la fête dans la maison. La seconde invite à y entrer. Meiner Tante précise à qui appartient la maison."
         }
       },
       {
@@ -35653,7 +35653,7 @@
         "settings": {},
         "data": {
           "text": "Welche Form steht im Plusquamperfekt? Die Schülerin … ihre Aussage vor dem Treffen schon …",
-          "answer": "hatte … geschrieben — Schreiben forme ses temps composés avec haben. Le prétérit de cet auxiliaire est hatte au singulier. Avec geschrieben, on obtient le plus-que-parfait."
+          "answer": "hatte … geschrieben — Schreiben forme ses temps composés avec haben. Avec die Schülerin, sujet à la troisième personne du singulier, le prétérit de cet auxiliaire est hatte. Avec geschrieben, on obtient le plus-que-parfait."
         }
       },
       {
@@ -35672,7 +35672,7 @@
             "hatte … geschrieben",
             "wird … schreiben"
           ],
-          "feedback": "Schreiben forme ses temps composés avec haben. Le prétérit de cet auxiliaire est hatte au singulier. Avec geschrieben, on obtient le plus-que-parfait."
+          "feedback": "Schreiben forme ses temps composés avec haben. Avec die Schülerin, sujet à la troisième personne du singulier, le prétérit de cet auxiliaire est hatte. Avec geschrieben, on obtient le plus-que-parfait."
         }
       },
       {
@@ -35812,7 +35812,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quelle source précise le changement politique de 1960 ?"
+          "text": "Question de départ • En Côte d’Ivoire, quelle source précise le changement de statut politique du 7 août 1960 ?"
         }
       },
       {
@@ -35852,7 +35852,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quelle source précise le changement politique de 1960 ?",
+          "text": "En Côte d’Ivoire, quelle source précise le changement de statut politique du 7 août 1960 ?",
           "answer": "Le texte de proclamation de l’indépendance — Le texte de proclamation exprime directement le nouveau statut politique. Une enquête sur ses effets sociaux demande d’autres sources."
         }
       },
@@ -35865,7 +35865,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quelle source précise le changement politique de 1960 ?",
+          "text": "En Côte d’Ivoire, quelle source précise le changement de statut politique du 7 août 1960 ?",
           "answer": 1,
           "options": [
             "Une carte des pluies",
@@ -35912,7 +35912,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Sur la même frise, quelle longueur représente 30 ans ?"
+          "text": "Question de départ • Sur une frise graduée à raison de 1 cm pour 6 ans, quelle longueur représente 30 ans ?"
         }
       },
       {
@@ -35942,7 +35942,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "La Charte des Nations Unies entre en vigueur en 1945. L’OUA apparaît en 1963, soit 18 ans plus tard. À raison de 1 cm pour 6 ans, les deux repères sont distants de 3 cm."
+          "text": "La Charte des Nations Unies entre en vigueur en 1945. L’Organisation de l’unité africaine (OUA) est fondée en 1963. Les millésimes diffèrent de 18 ans. À raison de 1 cm pour 6 ans, les deux repères sont distants de 3 cm."
         }
       },
       {
@@ -35952,7 +35952,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Sur la même frise, quelle longueur représente 30 ans ?",
+          "text": "Sur une frise graduée à raison de 1 cm pour 6 ans, quelle longueur représente 30 ans ?",
           "answer": "5 cm — La durée se divise par le nombre d’années représentées par un centimètre. On calcule 30 ÷ 6."
         }
       },
@@ -35965,7 +35965,7 @@
           "points": 2
         },
         "data": {
-          "text": "Sur la même frise, quelle longueur représente 30 ans ?",
+          "text": "Sur une frise graduée à raison de 1 cm pour 6 ans, quelle longueur représente 30 ans ?",
           "answer": 0,
           "options": [
             "5 cm",
@@ -36012,7 +36012,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quel angle représente une part de 40 % ?"
+          "text": "Question de départ • Dans un diagramme circulaire complet, quel angle représente une part de 40 % ?"
         }
       },
       {
@@ -36052,7 +36052,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quel angle représente une part de 40 % ?",
+          "text": "Dans un diagramme circulaire complet, quel angle représente une part de 40 % ?",
           "answer": "144° — La part décimale vaut 0,40. Son produit par 360° vaut 144°. Un angle de 180° correspondrait à 50 %."
         }
       },
@@ -36065,7 +36065,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quel angle représente une part de 40 % ?",
+          "text": "Dans un diagramme circulaire complet, quel angle représente une part de 40 % ?",
           "answer": 1,
           "options": [
             "40°",
@@ -36112,7 +36112,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quelle affirmation est compatible avec cette chronologie ?"
+          "text": "Question de départ • L’OTAN est créée en 1949 et le pacte de Varsovie signé en 1955. Quelle affirmation est compatible avec cette chronologie ?"
         }
       },
       {
@@ -36152,7 +36152,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quelle affirmation est compatible avec cette chronologie ?",
+          "text": "L’OTAN est créée en 1949 et le pacte de Varsovie signé en 1955. Quelle affirmation est compatible avec cette chronologie ?",
           "answer": "La création de l’OTAN précède le pacte de Varsovie — La comparaison repose sur les dates de création. L’ordre chronologique ne suffit pas à expliquer toutes les causes de la rivalité."
         }
       },
@@ -36165,7 +36165,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quelle affirmation est compatible avec cette chronologie ?",
+          "text": "L’OTAN est créée en 1949 et le pacte de Varsovie signé en 1955. Quelle affirmation est compatible avec cette chronologie ?",
           "answer": 2,
           "options": [
             "Les deux alliances sont créées en 1955",
@@ -36212,7 +36212,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quel critère distingue ces deux processus ?"
+          "text": "Question de départ • Quel critère distingue les processus d’indépendance de la Côte d’Ivoire et de l’Algérie ?"
         }
       },
       {
@@ -36242,7 +36242,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "En Côte d’Ivoire, les transformations institutionnelles conduisent à la souveraineté en 1960. En Algérie, les négociations de 1962 interviennent après plusieurs années de guerre."
+          "text": "En Côte d’Ivoire, les transformations institutionnelles conduisent à la souveraineté en 1960. En Algérie, les accords d’Évian de mars 1962 interviennent après plusieurs années de guerre."
         }
       },
       {
@@ -36252,7 +36252,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quel critère distingue ces deux processus ?",
+          "text": "Quel critère distingue les processus d’indépendance de la Côte d’Ivoire et de l’Algérie ?",
           "answer": "La place du conflit armé dans la transition — Le rôle de la guerre et de la négociation permet de comparer les moyens employés sans nier les tensions présentes dans chaque cas."
         }
       },
@@ -36265,11 +36265,11 @@
           "points": 2
         },
         "data": {
-          "text": "Quel critère distingue ces deux processus ?",
+          "text": "Quel critère distingue les processus d’indépendance de la Côte d’Ivoire et de l’Algérie ?",
           "answer": 2,
           "options": [
-            "L’existence du continent africain",
-            "Le seul nombre de lettres dans le nom du pays",
+            "Le fait que ces territoires se trouvent en Afrique",
+            "Le fait que les deux indépendances datent des années 1960",
             "La place du conflit armé dans la transition"
           ],
           "feedback": "Le rôle de la guerre et de la négociation permet de comparer les moyens employés sans nier les tensions présentes dans chaque cas."
@@ -36292,7 +36292,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Justifie la réponse « La place du conflit armé dans la transition » avec l’exemple, puis explique pourquoi « L’existence du continent africain » ne convient pas."
+          "text": "Justifie la réponse « La place du conflit armé dans la transition » avec l’exemple, puis explique pourquoi « Le fait que ces territoires se trouvent en Afrique » ne convient pas."
         }
       }
     ]
@@ -36312,7 +36312,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quel élément a clairement été transformé ?"
+          "text": "Question de départ • Une chanson transmise oralement par un aîné passe à la radio dans sa version originale. Quel élément a clairement changé ?"
         }
       },
       {
@@ -36352,7 +36352,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quel élément a clairement été transformé ?",
+          "text": "Une chanson transmise oralement par un aîné passe à la radio dans sa version originale. Quel élément a clairement changé ?",
           "answer": "Le mode de transmission — Dans cet exemple, la radio modifie le support. La mélodie est conservée et aucun changement de langue n’est indiqué."
         }
       },
@@ -36365,7 +36365,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quel élément a clairement été transformé ?",
+          "text": "Une chanson transmise oralement par un aîné passe à la radio dans sa version originale. Quel élément a clairement changé ?",
           "answer": 2,
           "options": [
             "La mélodie originale",
@@ -36512,7 +36512,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quelle réaction favorise une protection rapide et respectueuse ?"
+          "text": "Question de départ • Une camarade confie qu’elle craint des violences à son retour chez elle. Quelle réaction favorise une protection rapide et respectueuse ?"
         }
       },
       {
@@ -36552,7 +36552,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quelle réaction favorise une protection rapide et respectueuse ?",
+          "text": "Une camarade confie qu’elle craint des violences à son retour chez elle. Quelle réaction favorise une protection rapide et respectueuse ?",
           "answer": "Accompagner la camarade vers un adulte sûr — L’adulte compétent peut mobiliser les services appropriés. Une diffusion publique expose l’enfant et une confrontation improvisée peut accroître le danger."
         }
       },
@@ -36565,7 +36565,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quelle réaction favorise une protection rapide et respectueuse ?",
+          "text": "Une camarade confie qu’elle craint des violences à son retour chez elle. Quelle réaction favorise une protection rapide et respectueuse ?",
           "answer": 1,
           "options": [
             "Publier son témoignage pour obtenir des avis",
@@ -36712,7 +36712,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quel est le nombre de dictionnaires encore en prêt selon le registre ?"
+          "text": "Question de départ • Sur 11 dictionnaires prêtés, 4 sont revenus. Combien restent en prêt ?"
         }
       },
       {
@@ -36752,7 +36752,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quel est le nombre de dictionnaires encore en prêt selon le registre ?",
+          "text": "Sur 11 dictionnaires prêtés, 4 sont revenus. Combien restent en prêt ?",
           "answer": "7 — Les 4 retours diminuent les 11 prêts initiaux. Il reste donc 7 ouvrages en prêt. Les 41 autres devraient être sur place."
         }
       },
@@ -36765,7 +36765,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quel est le nombre de dictionnaires encore en prêt selon le registre ?",
+          "text": "Sur 11 dictionnaires prêtés, 4 sont revenus. Combien restent en prêt ?",
           "answer": 0,
           "options": [
             "7",
@@ -37112,7 +37112,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quelle question fait apparaître la tension du passage ?"
+          "text": "Question de départ • Une promesse réduit mes choix tout en m’engageant à respecter ma décision libre. Quelle question exprime cette tension ?"
         }
       },
       {
@@ -37152,8 +37152,8 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quelle question fait apparaître la tension du passage ?",
-          "answer": "Peut-on rester libre en se liant par une promesse ? — La première question articule deux aspects du passage, la restriction des choix et la fidélité à une décision libre. Les autres portent sur des détails extérieurs au raisonnement."
+          "text": "Une promesse réduit mes choix tout en m’engageant à respecter ma décision libre. Quelle question exprime cette tension ?",
+          "answer": "Peut-on rester libre en se liant par une promesse ? — La question sur la liberté confronte la restriction des choix à la fidélité à une décision libre. Les autres portent sur des détails extérieurs au raisonnement."
         }
       },
       {
@@ -37165,14 +37165,14 @@
           "points": 2
         },
         "data": {
-          "text": "Quelle question fait apparaître la tension du passage ?",
+          "text": "Une promesse réduit mes choix tout en m’engageant à respecter ma décision libre. Quelle question exprime cette tension ?",
           "answer": 2,
           "options": [
             "Combien de mots contient une promesse ?",
             "À quelle date le personnage a-t-il parlé ?",
             "Peut-on rester libre en se liant par une promesse ?"
           ],
-          "feedback": "La première question articule deux aspects du passage, la restriction des choix et la fidélité à une décision libre. Les autres portent sur des détails extérieurs au raisonnement."
+          "feedback": "La question sur la liberté confronte la restriction des choix à la fidélité à une décision libre. Les autres portent sur des détails extérieurs au raisonnement."
         }
       },
       {
@@ -37312,7 +37312,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quelle donnée compléterait le mieux l’enquête sur l’accès à la lecture ?"
+          "text": "Question de départ • Une ville imprime deux fois plus de livres. Quelle donnée aiderait à examiner si les habitants de chaque quartier accèdent à la lecture ?"
         }
       },
       {
@@ -37342,7 +37342,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Une ville double sa production de livres en dix ans. Les ventes restent concentrées dans deux quartiers. Le progrès de la capacité d’impression est établi, mais l’accès de toute la population à la lecture demande d’autres indicateurs."
+          "text": "Une ville double sa production de livres en dix ans. Les ventes restent concentrées dans deux quartiers. La hausse du nombre de livres produits est établie, mais l’accès de toute la population à la lecture demande d’autres indicateurs."
         }
       },
       {
@@ -37352,7 +37352,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quelle donnée compléterait le mieux l’enquête sur l’accès à la lecture ?",
+          "text": "Une ville imprime deux fois plus de livres. Quelle donnée aiderait à examiner si les habitants de chaque quartier accèdent à la lecture ?",
           "answer": "La fréquentation des bibliothèques par quartier — Des données réparties par quartier renseignent sur les écarts d’accès. Il faudrait encore les rapporter aux populations concernées et tenir compte des autres modes de lecture."
         }
       },
@@ -37365,7 +37365,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quelle donnée compléterait le mieux l’enquête sur l’accès à la lecture ?",
+          "text": "Une ville imprime deux fois plus de livres. Quelle donnée aiderait à examiner si les habitants de chaque quartier accèdent à la lecture ?",
           "answer": 1,
           "options": [
             "La couleur des couvertures",
@@ -37412,7 +37412,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Que faut-il pour examiner l’affirmation sur la majorité des trajets ?"
+          "text": "Question de départ • On appelle court tout trajet de moins de 15 minutes. Que faut-il pour estimer si une majorité des trajets du quartier sont courts ?"
         }
       },
       {
@@ -37452,7 +37452,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Que faut-il pour examiner l’affirmation sur la majorité des trajets ?",
+          "text": "On appelle court tout trajet de moins de 15 minutes. Que faut-il pour estimer si une majorité des trajets du quartier sont courts ?",
           "answer": "Des durées relevées sur un échantillon pertinent — La définition fixe le seuil de classement. Des observations représentatives sont nécessaires pour estimer la proportion de trajets situés sous ce seuil."
         }
       },
@@ -37465,7 +37465,7 @@
           "points": 2
         },
         "data": {
-          "text": "Que faut-il pour examiner l’affirmation sur la majorité des trajets ?",
+          "text": "On appelle court tout trajet de moins de 15 minutes. Que faut-il pour estimer si une majorité des trajets du quartier sont courts ?",
           "answer": 2,
           "options": [
             "Une répétition de la définition",
@@ -37512,7 +37512,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quel mot rend la thèse particulièrement vulnérable à ce contre-exemple ?"
+          "text": "Question de départ • Un gardien choisit en un instant une solution de repli mûrement préparée. Dans « Une décision rapide est toujours irréfléchie », quel mot permet à ce seul cas de contester la généralisation ?"
         }
       },
       {
@@ -37542,7 +37542,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Thèse proposée « Une décision rapide est toujours irréfléchie. » Un gardien expérimenté repère immédiatement un danger grâce à des années d’apprentissage. Cet exemple invite à distinguer rapidité d’exécution et absence de réflexion préalable."
+          "text": "Thèse proposée « Une décision rapide est toujours irréfléchie. » Un gardien a étudié plusieurs issues de secours avant une rencontre. Quand un passage se bloque, il choisit immédiatement l’issue de repli prévue. Cet exemple invite à distinguer rapidité d’exécution et absence de réflexion préalable."
         }
       },
       {
@@ -37552,7 +37552,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quel mot rend la thèse particulièrement vulnérable à ce contre-exemple ?",
+          "text": "Un gardien choisit en un instant une solution de repli mûrement préparée. Dans « Une décision rapide est toujours irréfléchie », quel mot permet à ce seul cas de contester la généralisation ?",
           "answer": "toujours — Le mot « toujours » étend la thèse à tous les cas. Un seul cas bien établi de décision rapide appuyée sur une réflexion préalable suffit à contester cette généralisation."
         }
       },
@@ -37565,7 +37565,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quel mot rend la thèse particulièrement vulnérable à ce contre-exemple ?",
+          "text": "Un gardien choisit en un instant une solution de repli mûrement préparée. Dans « Une décision rapide est toujours irréfléchie », quel mot permet à ce seul cas de contester la généralisation ?",
           "answer": 0,
           "options": [
             "toujours",
@@ -37612,7 +37612,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quelle conclusion découle de l’exemple ?"
+          "text": "Question de départ • Deux camarades refusent de tricher, l’un par conviction religieuse et l’autre par souci d’équité. Quelle conclusion en découle ?"
         }
       },
       {
@@ -37652,7 +37652,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quelle conclusion découle de l’exemple ?",
+          "text": "Deux camarades refusent de tricher, l’un par conviction religieuse et l’autre par souci d’équité. Quelle conclusion en découle ?",
           "answer": "Des convictions différentes peuvent conduire au même acte. — Les deux raisons données sont distinctes et compatibles avec le même refus de la tricherie. L’accord pratique peut donc coexister avec une diversité de convictions."
         }
       },
@@ -37665,7 +37665,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quelle conclusion découle de l’exemple ?",
+          "text": "Deux camarades refusent de tricher, l’un par conviction religieuse et l’autre par souci d’équité. Quelle conclusion en découle ?",
           "answer": 1,
           "options": [
             "Toute règle commune suppose une religion unique.",
@@ -37753,7 +37753,7 @@
         "settings": {},
         "data": {
           "text": "Quelle question porte directement sur la valeur de la fin poursuivie ?",
-          "answer": "Pourquoi faire de la vitesse le but principal de la lecture ? — La première question demande de justifier le choix du critère. Les deux autres servent à mesurer une performance une fois ce critère admis."
+          "answer": "Pourquoi faire de la vitesse le but principal de la lecture ? — Demander pourquoi la vitesse doit être le but de la lecture oblige à justifier ce critère. Les deux autres servent à mesurer une performance une fois ce critère admis."
         }
       },
       {
@@ -37772,7 +37772,7 @@
             "Combien de minutes dure le test ?",
             "Pourquoi faire de la vitesse le but principal de la lecture ?"
           ],
-          "feedback": "La première question demande de justifier le choix du critère. Les deux autres servent à mesurer une performance une fois ce critère admis."
+          "feedback": "Demander pourquoi la vitesse doit être le but de la lecture oblige à justifier ce critère. Les deux autres servent à mesurer une performance une fois ce critère admis."
         }
       },
       {
@@ -37812,7 +37812,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quelle formulation respecte la portée de cette enquête ?"
+          "text": "Question de départ • Dans une enquête, les élèves qui fréquentent davantage la bibliothèque réussissent mieux à un test. Quelle formulation respecte la portée de cette observation ?"
         }
       },
       {
@@ -37852,7 +37852,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quelle formulation respecte la portée de cette enquête ?",
+          "text": "Dans une enquête, les élèves qui fréquentent davantage la bibliothèque réussissent mieux à un test. Quelle formulation respecte la portée de cette observation ?",
           "answer": "La fréquentation et les résultats sont associés dans l’échantillon. — L’enquête décrit une association observée. Elle ne permet ni de garantir un résultat individuel ni d’exclure les autres explications possibles."
         }
       },
@@ -37865,7 +37865,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quelle formulation respecte la portée de cette enquête ?",
+          "text": "Dans une enquête, les élèves qui fréquentent davantage la bibliothèque réussissent mieux à un test. Quelle formulation respecte la portée de cette observation ?",
           "answer": 1,
           "options": [
             "La bibliothèque garantit la réussite de chaque élève.",
@@ -37932,7 +37932,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Dans un dépliant, une suite de cases raconte une action. Une couleur peut signaler une étape si son usage est cohérent. Un texte d’ancrage oriente le sens du dessin, un texte de relais apporte un fait que le dessin ne montre pas."
+          "text": "Un dépliant peut intégrer une bande dessinée dont les cases présentent les étapes d’une action. Une couleur peut signaler une étape si son usage est cohérent. Un texte d’ancrage oriente le sens du dessin, un texte de relais apporte un fait que le dessin ne montre pas."
         }
       },
       {
@@ -37982,7 +37982,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Dans un dépliant, une suite de cases raconte une action. Une couleur peut signaler une étape si son usage est cohérent. Un texte d’ancrage oriente le sens du dessin, un texte de relais apporte un fait que le dessin ne montre pas."
+          "text": "Un dépliant peut intégrer une bande dessinée dont les cases présentent les étapes d’une action. Une couleur peut signaler une étape si son usage est cohérent. Un texte d’ancrage oriente le sens du dessin, un texte de relais apporte un fait que le dessin ne montre pas."
         }
       },
       {
@@ -38012,7 +38012,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quel choix permet de vérifier que les usagers ont compris le message de l’affiche ?"
+          "text": "Question de départ • Une affiche demande de fermer le robinet après usage. Quel choix permet de vérifier que les usagers ont compris ce message ?"
         }
       },
       {
@@ -38052,7 +38052,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quel choix permet de vérifier que les usagers ont compris le message de l’affiche ?",
+          "text": "Une affiche demande de fermer le robinet après usage. Quel choix permet de vérifier que les usagers ont compris ce message ?",
           "answer": "Leur demander de décrire le geste à faire — Une reformulation correcte renseigne sur la compréhension. Le format et la palette décrivent uniquement le support."
         }
       },
@@ -38065,7 +38065,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quel choix permet de vérifier que les usagers ont compris le message de l’affiche ?",
+          "text": "Une affiche demande de fermer le robinet après usage. Quel choix permet de vérifier que les usagers ont compris ce message ?",
           "answer": 1,
           "options": [
             "Compter le nombre de couleurs utilisées",
@@ -38312,7 +38312,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quelle modification protège à la fois l’accès et la lecture du patrimoine ?"
+          "text": "Question de départ • Un panneau publicitaire masque le cartel d’une statue et gêne le passage. Quelle modification protège à la fois l’accès et la lecture du patrimoine ?"
         }
       },
       {
@@ -38352,7 +38352,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quelle modification protège à la fois l’accès et la lecture du patrimoine ?",
+          "text": "Un panneau publicitaire masque le cartel d’une statue et gêne le passage. Quelle modification protège à la fois l’accès et la lecture du patrimoine ?",
           "answer": "Placer le présentoir hors du chemin et du champ de lecture du cartel — Un présentoir en retrait préserve la circulation et les informations culturelles. Les deux autres projets suppriment l’un de ces usages."
         }
       },
@@ -38365,7 +38365,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quelle modification protège à la fois l’accès et la lecture du patrimoine ?",
+          "text": "Un panneau publicitaire masque le cartel d’une statue et gêne le passage. Quelle modification protège à la fois l’accès et la lecture du patrimoine ?",
           "answer": 1,
           "options": [
             "Masquer le cartel avec le prix du produit",
@@ -38912,7 +38912,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Dans cette proposition, quelle activité suit immédiatement le cycle de vitesse ?"
+          "text": "Question de départ • Dans le calendrier DPFC de 4e et 3e, le football suit la gymnastique du printemps. La préparation générale ouvre l’année. Parmi les choix, quel cycle se place après la vitesse et avant cette reprise de gymnastique ?"
         }
       },
       {
@@ -38952,7 +38952,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Dans cette proposition, quelle activité suit immédiatement le cycle de vitesse ?",
+          "text": "Dans le calendrier DPFC de 4e et 3e, le football suit la gymnastique du printemps. La préparation générale ouvre l’année. Parmi les choix, quel cycle se place après la vitesse et avant cette reprise de gymnastique ?",
           "answer": "Le lancer de poids — La vitesse est placée en janvier et début février. Le cycle suivant, à partir de mi-février, concerne le lancer de poids."
         }
       },
@@ -38965,7 +38965,7 @@
           "points": 2
         },
         "data": {
-          "text": "Dans cette proposition, quelle activité suit immédiatement le cycle de vitesse ?",
+          "text": "Dans le calendrier DPFC de 4e et 3e, le football suit la gymnastique du printemps. La préparation générale ouvre l’année. Parmi les choix, quel cycle se place après la vitesse et avant cette reprise de gymnastique ?",
           "answer": 1,
           "options": [
             "Le football",
@@ -39153,7 +39153,7 @@
         "settings": {},
         "data": {
           "text": "Quel relevé renseigne le mieux sur la liaison entre deux éléments gymniques ?",
-          "answer": "Une pause visible entre la rotation et le saut — Une pause décrit ce qui se passe entre deux éléments. Les autres mesures concernent une course ou un équipement."
+          "answer": "Une pause visible entre l’équilibre et le saut — Une pause décrit ce qui se passe entre deux éléments. Les autres mesures concernent une course ou un équipement."
         }
       },
       {
@@ -39170,7 +39170,7 @@
           "options": [
             "Le temps réalisé sur 60 m",
             "La longueur de la piste",
-            "Une pause visible entre la rotation et le saut"
+            "Une pause visible entre l’équilibre et le saut"
           ],
           "feedback": "Une pause décrit ce qui se passe entre deux éléments. Les autres mesures concernent une course ou un équipement."
         }
@@ -39192,7 +39192,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Justifie la réponse « Une pause visible entre la rotation et le saut » avec l’exemple, puis explique pourquoi « Le temps réalisé sur 60 m » ne convient pas."
+          "text": "Justifie la réponse « Une pause visible entre l’équilibre et le saut » avec l’exemple, puis explique pourquoi « Le temps réalisé sur 60 m » ne convient pas."
         }
       }
     ]
@@ -39212,7 +39212,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quel événement marque le début de la réception dans cette série ?"
+          "text": "Question de départ • Après le franchissement de l’élastique en saut en hauteur, quel événement marque le début de la réception ?"
         }
       },
       {
@@ -39252,7 +39252,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quel événement marque le début de la réception dans cette série ?",
+          "text": "Après le franchissement de l’élastique en saut en hauteur, quel événement marque le début de la réception ?",
           "answer": "Le premier contact avec le tapis après le franchissement — Le retour sur la surface de réception intervient après le passage de l’obstacle. La course d’élan précède l’impulsion."
         }
       },
@@ -39265,7 +39265,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quel événement marque le début de la réception dans cette série ?",
+          "text": "Après le franchissement de l’élastique en saut en hauteur, quel événement marque le début de la réception ?",
           "answer": 0,
           "options": [
             "Le premier contact avec le tapis après le franchissement",
@@ -39312,7 +39312,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quelle empreinte suit immédiatement un appel droit à la fin du premier bond du triple saut ?"
+          "text": "Question de départ • Dans un triple saut avec appel initial sur le pied droit, quel pied touche le sol à la fin du premier bond ?"
         }
       },
       {
@@ -39352,7 +39352,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quelle empreinte suit immédiatement un appel droit à la fin du premier bond du triple saut ?",
+          "text": "Dans un triple saut avec appel initial sur le pied droit, quel pied touche le sol à la fin du premier bond ?",
           "answer": "Pied droit — Le premier bond est un cloche-pied. Le contact suivant se fait sur le même pied. L’alternance arrive au deuxième bond."
         }
       },
@@ -39365,7 +39365,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quelle empreinte suit immédiatement un appel droit à la fin du premier bond du triple saut ?",
+          "text": "Dans un triple saut avec appel initial sur le pied droit, quel pied touche le sol à la fin du premier bond ?",
           "answer": 0,
           "options": [
             "Pied droit",
@@ -39512,7 +39512,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Question de départ • Quelle activité occupe la troisième période de cet exemple de terminale ?"
+          "text": "Question de départ • Dans l’exemple DPFC de terminale, deux activités séparent les périodes de gymnastique, le poids puis la hauteur. La gymnastique ouvre l’année. Quelle activité arrive en troisième période ?"
         }
       },
       {
@@ -39552,7 +39552,7 @@
         "alt": "",
         "settings": {},
         "data": {
-          "text": "Quelle activité occupe la troisième période de cet exemple de terminale ?",
+          "text": "Dans l’exemple DPFC de terminale, deux activités séparent les périodes de gymnastique, le poids puis la hauteur. La gymnastique ouvre l’année. Quelle activité arrive en troisième période ?",
           "answer": "Le saut en hauteur — La troisième période suit le lancer de poids et précède la seconde période de gymnastique. Elle concerne la hauteur."
         }
       },
@@ -39565,7 +39565,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quelle activité occupe la troisième période de cet exemple de terminale ?",
+          "text": "Dans l’exemple DPFC de terminale, deux activités séparent les périodes de gymnastique, le poids puis la hauteur. La gymnastique ouvre l’année. Quelle activité arrive en troisième période ?",
           "answer": 1,
           "options": [
             "Le triple saut",

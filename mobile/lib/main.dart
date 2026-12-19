@@ -11,6 +11,7 @@ import 'package:http/http.dart' as http;
 import 'package:shared_preferences/shared_preferences.dart';
 
 typedef Json = Map<String, dynamic>;
+const pilot = bool.fromEnvironment('MISSION_PILOT');
 void main() => runApp(MaterialApp(
       title: 'MISSION BEPC & BAC',
       theme: ThemeData(
@@ -18,7 +19,8 @@ void main() => runApp(MaterialApp(
           fontFamilyFallback: const ['DejaVu'],
           colorSchemeSeed: const Color(0xFF4338CA)),
       debugShowCheckedModeBanner: false,
-      home: Directory(library: (_) => const Library()),
+      home:
+          pilot ? const Library() : Directory(library: (_) => const Library()),
     ));
 
 const headings = {
@@ -98,7 +100,7 @@ class _LibraryState extends State<Library> {
     });
     try {
       store = await SharedPreferences.getInstance();
-      if (samples.isEmpty) {
+      if (!pilot && samples.isEmpty) {
         final data = await rootBundle.loadString('assets/lessons.json');
         final ref =
             jsonDecode(await rootBundle.loadString('assets/curriculum.json'));
@@ -123,14 +125,15 @@ class _LibraryState extends State<Library> {
       if (res.statusCode != 200) throw Exception();
       final raw = utf8.decode(res.bodyBytes);
       rows = decodeLibrary(raw);
-      if (!await store!.setString(endpoint, raw)) {
+      if (!pilot && !await store!.setString(endpoint, raw)) {
         message = 'Copie locale indisponible.';
       }
     } catch (e) {
+      if (pilot) rows = [];
       message = e is FormatException
           ? 'Format incompatible. Vérifie la version du lecteur.'
           : 'Synchronisation indisponible.';
-      final cached = store?.getString(endpoint);
+      final cached = pilot ? null : store?.getString(endpoint);
       if (cached != null) {
         try {
           rows = decodeLibrary(cached);
@@ -184,38 +187,40 @@ class _LibraryState extends State<Library> {
                   selected: exam == level,
                   onSelected: (_) => setState(() => level = exam))
           ]),
-          DropdownButton<String>(
-              value: status,
-              isExpanded: true,
-              items: [
-                const DropdownMenuItem(
-                    value: '', child: Text('Tous les cours')),
-                for (final e in statuses.entries)
-                  DropdownMenuItem(value: e.key, child: Text(e.value))
-              ],
-              onChanged: (v) => setState(() => status = v ?? '')),
-          OutlinedButton.icon(
-              onPressed: progression.isEmpty
-                  ? null
-                  : () => Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                          builder: (_) => Progression(
-                                  progression
-                                      .where((m) =>
-                                          (level.isEmpty ||
-                                              m['level'] == level) &&
-                                          (subject.isEmpty ||
-                                              m['subject'] == subject))
-                                      .toList(), onStudy: (title) {
-                                final row = samples.firstWhere((entry) =>
-                                    entry['content']['title'] == title);
-                                Navigator.of(context).push(MaterialPageRoute(
-                                    builder: (_) =>
-                                        Lesson(row: row, store: store!)));
-                              }))),
-              icon: const Icon(Icons.menu_book),
-              label: const Text('Progressions DPFC')),
+          if (!pilot)
+            DropdownButton<String>(
+                value: status,
+                isExpanded: true,
+                items: [
+                  const DropdownMenuItem(
+                      value: '', child: Text('Tous les cours')),
+                  for (final e in statuses.entries)
+                    DropdownMenuItem(value: e.key, child: Text(e.value))
+                ],
+                onChanged: (v) => setState(() => status = v ?? '')),
+          if (!pilot)
+            OutlinedButton.icon(
+                onPressed: progression.isEmpty
+                    ? null
+                    : () => Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                            builder: (_) => Progression(
+                                    progression
+                                        .where((m) =>
+                                            (level.isEmpty ||
+                                                m['level'] == level) &&
+                                            (subject.isEmpty ||
+                                                m['subject'] == subject))
+                                        .toList(), onStudy: (title) {
+                                  final row = samples.firstWhere((entry) =>
+                                      entry['content']['title'] == title);
+                                  Navigator.of(context).push(MaterialPageRoute(
+                                      builder: (_) =>
+                                          Lesson(row: row, store: store!)));
+                                }))),
+                icon: const Icon(Icons.menu_book),
+                label: const Text('Progressions DPFC')),
           if (!busy && ![...rows, ...samples].any(matches))
             const Text('Aucune leçon pour cette sélection.'),
           for (final collection in [rows, samples]) ...[

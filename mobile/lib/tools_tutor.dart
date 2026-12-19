@@ -222,14 +222,7 @@ extension _TutorPages on _Panel {
         ];
       case 57:
         return [
-          card([
-            title('Relire une dictée'),
-            text(
-                'Utilise une transcription déjà réalisée. Aucun service vocal connecté ni accès au micro.'),
-            input('dictated', 'Transcription', lines: 4),
-            button('Confirmer', () => forward(getValue('dictated')),
-                primary: true)
-          ])
+          card([title('Dicter une question'), SpeechField(confirm: forward)])
         ];
       case 58:
         final matches = a.archive.where((e) => e.name
@@ -283,7 +276,7 @@ extension _TutorPages on _Panel {
           scope,
           card([
             title('Langue · Français'),
-            text('Voix indisponible dans ce guide local.'),
+            text('La dictée facultative se règle dans Assistant vocal.'),
             choices('help', ['Indice', 'Exemple', 'Explication']),
             toggle('archive', 'Conserver les nouveaux fils en mémoire',
                 initial: true),

@@ -27,6 +27,38 @@ extension _Archive on _StudentState {
   String get archiveLabel =>
       '${s.exam}:${s.value('archiveYear', '2025')}:${s.exam == 'BAC' ? s.value('archiveSeries', 'A1') : ''}';
   List<Widget> archive() {
+    if (id <= 45) {
+      return [
+        Wrap(spacing: 8, children: [
+          ChoiceChip(
+              label: const Text('Documents sources'),
+              selected: !localPapers,
+              onSelected: (_) async {
+                if (_papers == null) await preloadStudentPapers();
+                localPapers = false;
+                refresh(save: false);
+              }),
+          ChoiceChip(
+              label: const Text('Exercices locaux'),
+              selected: localPapers,
+              onSelected: (_) {
+                localPapers = true;
+                if (id == 45) s.record(45);
+                refresh(save: false);
+              })
+        ]),
+        if (localPapers) ...[
+          const Text(
+              'Entraînement original · Sessions fictives, sans valeur officielle.'),
+          ...localArchive(),
+        ] else
+          ...paperBrowser()
+      ];
+    }
+    return localArchive();
+  }
+
+  List<Widget> localArchive() {
     final year = s.value('archiveYear', '2025');
     final series =
         s.exam == 'BEPC' ? 'BEPC' : 'BAC ${s.value('archiveSeries', 'A1')}';
@@ -156,7 +188,7 @@ extension _Archive on _StudentState {
             final answers = [
               for (final i in [1, 2]) s.value('answer$label$i').trim()
             ];
-            if (answers.any((a) => int.tryParse(a) == null))
+            if (answers.any((a) => !RegExp(r'^[0-9]{1,16}$').hasMatch(a)))
               return notice('Remplis les deux réponses en chiffres.');
             s.exams.add(_Exam(label, answers, [150, 150 * (n + 3)], elapsed));
             s.clocks.remove(archiveLabel);

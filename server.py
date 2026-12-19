@@ -1,3 +1,8 @@
+import sys
+import time
+from contextlib import closing
+from ipaddress import ip_address
+from threading import BoundedSemaphore, Lock
 from accounts import authenticate, AccountError
 import mimetypes
 from urllib.parse import urlsplit, unquote
@@ -7,13 +12,103 @@ import os
 import re
 import sqlite3
 import uuid
-from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer as _HTTPServer
 from pathlib import Path
 
 WEB = Path(__file__).parent / "web"
 CAT = json.loads((WEB / "catalog.json").read_text())
 DB = os.getenv("MISSION_DB", "mission.sqlite")
 ROLES = ("author", "reviewer")
+
+
+def validate_config():
+    mode = os.getenv("MISSION_MODE", "local")
+    if mode not in ("local", "controlled"):
+        raise ValueError("MISSION_MODE doit valoir local ou controlled.")
+    port = int(os.getenv("MISSION_PORT", "8765"))
+    if not 1 <= port <= 65535:
+        raise ValueError("MISSION_PORT invalide.")
+    a, b = (os.getenv("MISSION_" + r.upper(), "") for r in ROLES)
+    if not a or not b or a == b:
+        raise ValueError(
+            "Définir MISSION_AUTHOR et MISSION_REVIEWER avec deux clés distinctes."
+        )
+    if mode == "controlled":
+        if not all(re.fullmatch(r"[!-~]{32,128}", key) for key in (a, b)):
+            raise ValueError("Clés de 32 à 128 caractères ASCII visibles requises.")
+        origin = os.getenv("MISSION_ORIGIN", "")
+        if not re.fullmatch(
+            r"https://[a-zA-Z0-9][a-zA-Z0-9.-]*(?::[0-9]{1,5})?", origin
+        ):
+            raise ValueError(
+                "MISSION_ORIGIN doit contenir une origine HTTPS sans chemin."
+            )
+        parts = urlsplit(origin)
+        if parts.port == 0 or not all(
+            re.fullmatch(r"[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?", label)
+            for label in parts.hostname.split(".")
+        ):
+            raise ValueError("Hôte ou port HTTPS invalide.")
+        db = Path(os.getenv("MISSION_DB", ""))
+        if not db.is_absolute() or db.is_dir():
+            raise ValueError(
+                "MISSION_DB doit nommer un fichier SQLite avec chemin absolu."
+            )
+        if any(
+            db.resolve().is_relative_to(root.resolve())
+            for root in (WEB, WEB.parent / "mobile/build")
+        ):
+            raise ValueError("La base doit rester hors des ressources publiques.")
+    return port
+
+
+class ThreadingHTTPServer(_HTTPServer):
+    """Bound concurrent connections before spawning worker threads."""
+
+    def __init__(self, *args, **kwargs):
+        self.slots = BoundedSemaphore(32)
+        super().__init__(*args, **kwargs)
+
+    def process_request(self, request, client_address):
+        if not self.slots.acquire(blocking=False):
+            self.shutdown_request(request)
+            return
+        try:
+            super().process_request(request, client_address)
+        except Exception:
+            self.slots.release()
+            raise
+
+    def process_request_thread(self, request, client_address):
+        try:
+            super().process_request_thread(request, client_address)
+        finally:
+            self.slots.release()
+
+
+class RequestBudget:
+    """Fixed 60-second windows, bounded state, no raw client address in logs."""
+
+    def __init__(self):
+        self.lock = Lock()
+        self.buckets = {}
+        self.start = time.monotonic()
+
+    def consume(self, address, family, limit):
+        with self.lock:
+            now = time.monotonic()
+            if now - self.start >= 60:
+                self.buckets.clear()
+                self.start = now
+            key = (address, family)
+            if key not in self.buckets and len(self.buckets) >= 16384:
+                raise Problem(429, "Service saturé. Réessayez dans une minute.")
+            n = self.buckets.get(key, 0) + 1
+            self.buckets[key] = n
+            check(n <= limit, "Trop de requêtes. Réessayez dans une minute.", 429)
+
+
+budget = RequestBudget()
 
 
 def check(condition, message, status=422):
@@ -146,11 +241,15 @@ def validate(doc, strict=True):
 
 
 def connect():
-    db = sqlite3.connect(DB)
+    db = sqlite3.connect(DB, timeout=3)
     db.row_factory = sqlite3.Row
     db.execute("""CREATE TABLE IF NOT EXISTS versions (
       id TEXT, version INTEGER, revision INTEGER, state TEXT, content TEXT, note TEXT,
       PRIMARY KEY(id, version))""")
+    db.execute("""CREATE TABLE IF NOT EXISTS lesson_audit(
+      at INTEGER NOT NULL, role TEXT NOT NULL, action TEXT NOT NULL,
+      lesson TEXT NOT NULL, version INTEGER NOT NULL, revision INTEGER NOT NULL
+    )""")
     return db
 
 
@@ -177,7 +276,13 @@ def change(db, role, req):
     check(action in ["save", "submit", "publish", "return"], "Action inconnue.")
     review = action in ["publish", "return"]
     check(role == ("reviewer" if review else "author"), "Accès refusé.", 403)
-    check(isinstance(uid, str) and type(rev) is int, "Référence invalide.")
+    check(
+        isinstance(uid, str)
+        and (uid == "" or re.fullmatch(r"[A-Za-z0-9_-]{1,128}", uid))
+        and type(rev) is int
+        and 0 <= rev < 2**63 - 1,
+        "Référence invalide.",
+    )
     db.execute("BEGIN IMMEDIATE")
     old = db.execute(
         "SELECT * FROM versions WHERE id=? ORDER BY version DESC LIMIT 1", (uid,)
@@ -204,6 +309,10 @@ def change(db, role, req):
         "INSERT OR REPLACE INTO versions VALUES (?,?,?,?,?,?)",
         (uid, version, rev + 1, target, json.dumps(doc, ensure_ascii=False), note),
     )
+    db.execute(
+        "INSERT INTO lesson_audit VALUES (?,?,?,?,?,?)",
+        (int(time.time()), role, action, uid, version, rev + 1),
+    )
     return record(
         db.execute(
             "SELECT * FROM versions WHERE id=? AND version=?", (uid, version)
@@ -212,6 +321,155 @@ def change(db, role, req):
 
 
 class Handler(BaseHTTPRequestHandler):
+    timeout = 12
+    server_version = "Mission"
+    sys_version = ""
+    request_id = ""
+    operation = "request"
+
+    def log_message(self, *args):
+        # BaseHTTPRequestHandler includes raw request targets and untrusted data.
+        pass
+
+    def log_request(self, code="-", size="-"):
+        event = {
+            "time": int(time.time()),
+            "request_id": self.request_id,
+            "operation": self.operation,
+            "status": int(code) if str(code).isdigit() else 0,
+        }
+        print(json.dumps(event, separators=(",", ":")), file=sys.stderr, flush=True)
+
+    def client_ip(self):
+        if self.controlled:
+            raw=self.headers.get("X-Real-IP",self.client_address[0])
+            check("%" not in raw, "Adresse invalide.", 400)
+            return str(ip_address(raw))
+        return self.client_address[0]
+
+    def guard(self):
+        self.request_id = uuid.uuid4().hex
+        self.controlled = os.getenv("MISSION_MODE", "local") == "controlled"
+        for k in (
+            "Host",
+            "Authorization",
+            "Origin",
+            "Content-Type",
+            "Content-Length",
+            "X-Real-IP",
+            "X-Forwarded-Proto",
+        ):
+            check(len(self.headers.get_all(k, [])) <= 1, "En-tête en double.", 400)
+        check(
+            "Transfer-Encoding" not in self.headers, "Encodage non pris en charge.", 400
+        )
+        host = self.headers.get("Host", "").lower()
+        origin = self.headers.get("Origin")
+        if self.controlled:
+            expected = os.environ.get("MISSION_ORIGIN", "").lower()
+            check(
+                self.client_address[0] in ("127.0.0.1", "::1")
+                and self.headers.get("X-Forwarded-Proto") == "https"
+                and "https://" + host == expected,
+                "Accès au proxy requis.",
+                403,
+            )
+            self.client_ip()
+        else:
+            expected = "http://" + host
+        if self.path.startswith("/api/"):
+            self.operation = {
+                "accounts": "account",
+                "progress": "progress",
+                "lessons": "catalog",
+                "validate": "validate",
+            }.get(self.path[5:], "api")
+            check(
+                origin is None or origin.lower() == expected,
+                "Origine non autorisée.",
+                403,
+            )
+            check(
+                self.headers.get("Sec-Fetch-Site") != "cross-site",
+                "Origine non autorisée.",
+                403,
+            )
+            if not self.controlled:
+                check(
+                    re.fullmatch(
+                        r"(?:localhost|127[.]0[.]0[.]1|\[::1\])(?::[0-9]{1,5})?", host
+                    ),
+                    "Hôte local requis.",
+                    403,
+                )
+            budget.consume(self.client_ip(), "api", 300)
+            if self.command != "GET":
+                budget.consume(self.client_ip(), "writes", 120)
+
+    def body(self, maximum):
+        size = self.headers.get("Content-Length", "")
+        check(re.fullmatch(r"[0-9]{1,10}", size), "Taille manquante ou invalide.", 400)
+        length = int(size)
+        check(0 < length <= maximum, "Taille invalide.", 413)
+        # Browser imports use fetch with an untyped string on the read-only
+        # /api/validate endpoint. All mutations require JSON.
+        if self.path != "/api/validate":
+            check(
+                self.headers.get_content_type() == "application/json",
+                "JSON attendu.",
+                415,
+            )
+        wire = self.rfile.read(length)
+        check(len(wire) == length, "Corps incomplet.", 400)
+
+        def unique(items):
+            doc = dict(items)
+            if len(doc) != len(items):
+                raise ValueError("Doublon")
+            return doc
+
+        def invalid(_):
+            raise ValueError("Nombre invalide")
+
+        parsed = json.loads(
+            wire.decode("utf-8"), object_pairs_hook=unique, parse_constant=invalid
+        )
+        check(isinstance(parsed, dict), "Objet JSON attendu.", 400)
+        json.dumps(parsed, ensure_ascii=False, allow_nan=False).encode()
+        return parsed
+
+    def dispatch(self, method):
+        try:
+            self.guard()
+            method()
+        except (Problem, AccountError) as e:
+            self.respond(e.args[1], e.args[0])
+        except (ValueError, RecursionError, OverflowError):
+            self.respond("Requête invalide.", 400)
+        except (TimeoutError, ConnectionError):
+            self.close_connection = True
+        except (sqlite3.Error, OSError):
+            self.respond("Service temporairement indisponible.", 503)
+
+    def do_GET(self):
+        self.dispatch(self.read)
+
+    def do_POST(self):
+        self.dispatch(self.write)
+
+    def do_PUT(self):
+        self.dispatch(self.progress)
+
+    def progress(self):
+        check(self.path == "/api/progress", "Introuvable", 404)
+        from progress import sync
+
+        auth = self.headers.get("Authorization", "")
+        data = self.body(256 * 1024) if self.command == "PUT" else None
+        with closing(connect()) as db, db:
+            result = sync(db, auth, data)
+        self.respond(result)
+
     def respond(self, result, status=200, mime="application/json"):
         if not isinstance(result, bytes):
             result = json.dumps(result).encode()
@@ -227,6 +485,17 @@ class Handler(BaseHTTPRequestHandler):
         )
         self.send_header("Content-Length", str(len(result)))
         self.send_header("Cache-Control", "no-store")
+        self.send_header("X-Content-Type-Options", "nosniff")
+        self.send_header("X-Frame-Options", "DENY")
+        self.send_header("Referrer-Policy", "no-referrer")
+        self.send_header("X-Request-ID", self.request_id)
+        if status == 401:
+            self.send_header("WWW-Authenticate", 'Bearer realm="Mission"')
+        if status == 429:
+            self.send_header("Retry-After", "300")
+        if self.controlled:
+            self.send_header("Strict-Transport-Security", "max-age=31536000")
+
         if self.path.startswith("/app/"):
             self.send_header(
                 "Content-Security-Policy",
@@ -249,91 +518,93 @@ class Handler(BaseHTTPRequestHandler):
                     auth.encode(), ("Bearer " + key).encode()
                 ):
                     return role
+            budget.consume(self.client_ip(), "invalid_role", 12)
             raise Problem(401, "Clé incorrecte.")
 
-    def do_GET(self):
-        try:
-            if self.path == "/api/lessons":
-                role = self.role()
-                with connect() as db:
-                    return self.respond(dict(role=role, lessons=catalog(db, role)))
-            if self.path == "/samples.json":
-                return self.respond(
-                    (WEB.parent / "mobile/assets/lessons.json").read_bytes()
-                )
-            if self.path.startswith("/app/"):
-                base = (WEB.parent / "mobile/build/web").resolve()
-                relative = unquote(urlsplit(self.path).path[5:]) or "index.html"
-                path = (base / relative).resolve()
-                check(
-                    path.is_relative_to(base)
-                    and path.is_file()
-                    and not path.name.endswith(".map"),
-                    "Ressource absente",
-                    404,
-                )
-                return self.respond(
-                    path.read_bytes(),
-                    mime=mimetypes.guess_type(path.name)[0]
-                    or "application/octet-stream",
-                )
-            files = {
-                "/lab.js": ("lab.js", "text/javascript"),
-                "/lab.css": ("lab.css", "text/css"),
-                "/": ("index.html", "text/html"),
-                "/app.js": ("app.js", "text/javascript"),
-                "/style.css": ("style.css", "text/css"),
-                "/catalog.json": ("catalog.json", "application/json"),
-                "/example.json": ("example.json", "application/json"),
-                "/hill.svg": ("hill.svg", "image/svg+xml"),
-            }
-            check(self.path in files, "Introuvable", 404)
-            name, mime = files[self.path]
-            self.respond((WEB / name).read_bytes(), mime=mime)
-        except (Problem, AccountError) as e:
-            self.respond(e.args[1], e.args[0])
-
-    def do_POST(self):
-        try:
-            if self.path == "/api/accounts":
-                length = int(self.headers.get("Content-Length", 0))
-                check(0 < length <= 4096, "Taille invalide.", 413)
-                check(
-                    self.headers.get_content_type() == "application/json",
-                    "JSON attendu.",
-                    415,
-                )
-                body = json.loads(self.rfile.read(length))
-                with connect() as db:
-                    response = authenticate(
-                        db,
-                        body,
-                        self.headers.get("Authorization", ""),
-                        self.client_address[0],
-                    )
-                return self.respond(response)
-            check(self.path in ("/api/lessons", "/api/validate"), "Introuvable", 404)
+    def read(self):
+        if self.path == "/healthz":
+            self.operation = "health"
+            return self.respond({"status": "ok"})
+        if self.path == "/api/progress":
+            return self.progress()
+        if self.path == "/api/lessons":
             role = self.role()
-            check(role or self.path == "/api/validate", "Clé requise.", 401)
-            length = int(self.headers.get("Content-Length", 0))
-            check(0 < length <= 1_000_000, "Taille invalide.", 413)
-            req = json.loads(self.rfile.read(length))
-            if self.path == "/api/validate":
-                validate(req, False)
-                return self.respond(True)
-            with connect() as db:
-                result = change(db, role, req)
-            self.respond(result)
-        except (Problem, AccountError) as e:
-            self.respond(e.args[1], e.args[0])
-        except (ValueError, RecursionError):
-            self.respond("JSON invalide.", 400)
+            with closing(connect()) as db, db:
+                rows = catalog(db, role)
+            if self.controlled and role is None:
+                from approvals import visible
+                rows = visible(rows)
+            return self.respond(dict(role=role, lessons=rows))
+        if self.controlled and not self.path.startswith("/app/"):
+            raise Problem(404, "Introuvable")
+        if self.path == "/samples.json":
+            return self.respond(
+                (WEB.parent / "mobile/assets/lessons.json").read_bytes()
+            )
+        if self.path.startswith("/app/"):
+            folder = "pilot" if self.controlled else "web"
+            base = (WEB.parent / "mobile/build" / folder).resolve()
+            relative = unquote(urlsplit(self.path).path[5:]) or "index.html"
+            path = (base / relative).resolve()
+            check(
+                path.is_relative_to(base)
+                and path.is_file()
+                and not path.name.endswith(".map"),
+                "Ressource absente",
+                404,
+            )
+            return self.respond(
+                path.read_bytes(),
+                mime=mimetypes.guess_type(path.name)[0] or "application/octet-stream",
+            )
+        files = {
+            "/lab.js": ("lab.js", "text/javascript"),
+            "/lab.css": ("lab.css", "text/css"),
+            "/": ("index.html", "text/html"),
+            "/app.js": ("app.js", "text/javascript"),
+            "/style.css": ("style.css", "text/css"),
+            "/catalog.json": ("catalog.json", "application/json"),
+            "/example.json": ("example.json", "application/json"),
+            "/hill.svg": ("hill.svg", "image/svg+xml"),
+        }
+        check(self.path in files, "Introuvable", 404)
+        name, mime = files[self.path]
+        self.respond((WEB / name).read_bytes(), mime=mime)
+
+    def write(self):
+        auth = self.headers.get("Authorization", "")
+        if self.path == "/api/accounts":
+            body = self.body(4096)
+            if body.get("action") in (
+                "register",
+                "login",
+                "recover",
+                "session",
+                "logout",
+            ):
+                self.operation = body["action"]
+            with closing(connect()) as db, db:
+                response = authenticate(db, body, auth, self.client_ip())
+            return self.respond(response)
+        check(self.path in ("/api/lessons", "/api/validate"), "Introuvable", 404)
+        role = self.role()
+        check(role or self.path == "/api/validate", "Clé requise.", 401)
+        req = self.body(1_000_000)
+        if self.path == "/api/validate":
+            validate(req, False)
+            return self.respond(True)
+        if req.get("action") in ("save", "submit", "publish", "return"):
+            self.operation = req["action"]
+        with closing(connect()) as db, db:
+            result = change(db, role, req)
+        self.respond(result)
 
 
 if __name__ == "__main__":
-    a, b = [os.getenv("MISSION_" + r.upper()) for r in ROLES]
-    if not a or not b or a == b:
-        raise SystemExit(
-            "Définir MISSION_AUTHOR et MISSION_REVIEWER avec deux clés distinctes."
-        )
-    ThreadingHTTPServer(("127.0.0.1", 8765), Handler).serve_forever()
+    try:
+        port = validate_config()
+    except ValueError as exc:
+        raise SystemExit(str(exc))
+    os.umask(0o077)
+    with ThreadingHTTPServer(("127.0.0.1", port), Handler) as http:
+        http.serve_forever()

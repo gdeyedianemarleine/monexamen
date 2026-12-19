@@ -22,7 +22,7 @@ MODELS = {
     ),
     "Projectile et énergie mécanique": (
         "projectile",
-        "Compare la portée de deux tirs de même vitesse à 30° et à 60°.",
+        "Le simulateur utilise 1 kg et g = 9,81 m/s². Ses résultats numériques diffèrent du calcul précédent. Compare la portée de deux tirs de même vitesse à 30° et à 60°.",
     ),
     "Dérivée et tangente": (
         "derivative",
@@ -103,6 +103,7 @@ def prepare():
 
 if __name__ == "__main__":
     lessons, references = bundle()
+    TARGET.with_name("epreuves.json").write_bytes((ROOT / "content/dpfc/epreuves.json").read_bytes())
     TARGET.with_name("curriculum.json").write_text(
         json.dumps(references, ensure_ascii=False, indent=2) + "\n"
     )

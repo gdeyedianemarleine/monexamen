@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'lab.dart';
+import 'speech_field.dart';
 import 'account.dart' show account;
 import 'catalog.dart' as catalog;
 
@@ -363,7 +364,9 @@ class _Panel extends State<_Workspace> {
                                               fontWeight: FontWeight.w800,
                                               fontSize: 26)),
                                       const SizedBox(height: 8),
-                                      Text(_messages[group]),
+                                      Text(id == 57
+                                          ? 'Dictée facultative dans le navigateur • vérifie le texte avant de le transmettre au guide.'
+                                          : _messages[group]),
                                     ]))),
                         if (notice.isNotEmpty)
                           Padding(

@@ -20,13 +20,40 @@ class Account extends ChangeNotifier {
     notifyListeners();
   }
 
-  Future<String> _request(String action, String alias, String secret,
-      [String code = '']) async {
-    final uri = Uri.parse(endpoint).resolve('accounts');
+  Uri _resource(String name) {
+    final uri = Uri.parse(endpoint).resolve(name);
     if (uri.scheme != 'https' &&
         !['localhost', '127.0.0.1', '::1'].contains(uri.host)) {
       throw Exception('Une connexion HTTPS est requise.');
     }
+    return uri;
+  }
+
+  /// GET without a body, otherwise versioned PUT. No redirects or token export.
+  Future<http.Response> progress({Map<String, dynamic>? body}) async {
+    final token = _session;
+    if (token == null) throw StateError('Session fermée.');
+    final request =
+        http.Request(body == null ? 'GET' : 'PUT', _resource('progress'))
+          ..followRedirects = false
+          ..headers['Authorization'] = 'Bearer $token'
+          ..headers['Accept'] = 'application/json';
+    if (body != null) {
+      request.headers['Content-Type'] = 'application/json';
+      request.bodyBytes = utf8.encode(jsonEncode(body));
+      if (request.bodyBytes.length > 256 * 1024) throw const FormatException();
+    }
+    final response = await client
+        .send(request)
+        .then(http.Response.fromStream)
+        .timeout(const Duration(seconds: 15));
+    if (_session != token) throw StateError('Session fermée.');
+    return response;
+  }
+
+  Future<String> _request(String action, String alias, String secret,
+      [String code = '']) async {
+    final uri = _resource('accounts');
     final response = await client
         .post(uri,
             headers: {

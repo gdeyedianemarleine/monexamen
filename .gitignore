@@ -10,3 +10,5 @@ build/
 *.mobileprovision
 key.properties
 local.properties
+
+registre.csv
