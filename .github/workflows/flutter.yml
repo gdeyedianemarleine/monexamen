@@ -1,6 +1,11 @@
 name: Validation Flutter
 on:
   push:
+    paths:
+      - mobile/**
+      - '!mobile/ios/**'
+      - '!mobile/android/**'
+      - .github/workflows/flutter.yml
   pull_request:
   workflow_dispatch:
 permissions:
@@ -13,7 +18,7 @@ jobs:
       run:
         working-directory: mobile
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           persist-credentials: false
       - uses: subosito/flutter-action@v2
@@ -25,7 +30,7 @@ jobs:
       - run: flutter analyze --no-pub
       - run: flutter test --no-pub
       - run: flutter build web --release --base-href /app/ --no-web-resources-cdn --no-pub
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: mission-lecteur-web
           path: mobile/build/web/
