@@ -130,7 +130,11 @@ void main() {
             await t.tap(docs);
             await frame();
             expect(find.byType(ClassDocumentsPage), findsOneWidget);
-            expect(find.text('Dessin de construction'), findsOneWidget);
+            final reader =
+                t.widget<ClassDocumentsPage>(find.byType(ClassDocumentsPage));
+            expect(reader.exam, 'BAC');
+            expect(reader.series, 'GC2');
+            expect(find.text('Documents de classe'), findsOneWidget);
             await t.binding.handlePopRoute();
             await frame();
             expect(campus.tab, i == 12 ? 2 : 1);

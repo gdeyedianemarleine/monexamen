@@ -14,7 +14,10 @@ const series = [
   "F",
   "F1",
   "F2",
+  "F3",
   "F4",
+  "G1",
+  "G2",
   "GC2",
 ];
 const norm = (s) =>
@@ -62,13 +65,9 @@ function link(reference) {
   try {
     const u = new URL(reference);
     if (u.protocol === "https:" && !u.username && !u.password) {
-      const a = el("a", "bank-link", "Ouvrir sur " + u.hostname + " ↗");
-      Object.assign(a, {
-        href: u.href,
-        target: "_blank",
-        rel: "noopener noreferrer",
-      });
-      return a;
+      const page = /^#page=([0-9]+)$/.exec(u.hash);
+      return el("small", "", "Document du catalogue" +
+        (page ? " · p. " + page[1] : ""));
     }
   } catch {
     /* Une référence bibliographique peut être du texte libre. */
@@ -283,7 +282,7 @@ export function mountBank(root, { subjects, request, openDraft, toast }) {
         (!subject.value || subject.value === s.subject) &&
         (!track.value ||
           s.series === "Toutes" ||
-          s.series.split(", ").includes(track.value)) &&
+          s.series.split(/[,/ -]+/).includes(track.value)) &&
         (browsing
           ? !year.value || year.value === String(s.year)
           : !kind.value || kind.value === s.kind) &&

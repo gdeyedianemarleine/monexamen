@@ -1170,5 +1170,707 @@
     "series": [
       "F3"
     ]
+  },
+  "c10d7fbf12411a53893a0f9548478f7f30ebd780aacfa1d0d805c3f36d7563db": {
+    "number": 463,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Partiel de décembre 1 · Flottaison, forces et énergies",
+      "urls": []
+    }
+  },
+  "5f0aabc24b91e62f1b64d6e36b8ee2acd3a689608d2f06eff9097b3e818662b5": {
+    "number": 464,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Partiel de décembre 2 · Mesurer un volume par immersion",
+      "urls": []
+    }
+  },
+  "7a90ff26d56149d077e0ea5dc5477d0add6943b84e62293befc67de4d3ff6a30": {
+    "number": 465,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Partiel de décembre 3 · Travail du poids dans un escalier",
+      "urls": []
+    }
+  },
+  "8d3cf16beae8844aa08d7638d6026c9598845dd6a821deb5252805514fc3ddc9": {
+    "number": 466,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Complément 1 · Poids et électrolyse",
+      "urls": []
+    }
+  },
+  "010ce71e310b19c79033cc3a540fbd8c48ef1a8b2430c751cc16a206d6d6823b": {
+    "number": 467,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Complément 2 · Une descente sans frottement",
+      "urls": []
+    }
+  },
+  "feafd2f00d6a9ec9c63286ab7dab99af7fc1022d975cba6e55a345f08a757835": {
+    "number": 468,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Complément 3 · Deux gaz issus de l’eau",
+      "urls": []
+    }
+  },
+  "323951dcee33da37c7db954663c0f675dd9526789116ede811f4de03f74f8289": {
+    "number": 469,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Maîtriser les signes et les priorités · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "2bc55c30c76bc6f3df37e307f6c8dd0243eca595fe3c3b546225c3cbdc78904b": {
+    "number": 470,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Réunir des fractions avant de prendre une part · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "55f254349bb2368c94ac6ed279a3bc74d5790a7ed957ce1bcfff29a1bfcb43b2": {
+    "number": 471,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Développer un produit précédé d’un signe moins · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "0475a12bc63edaa2b5168e34116a28e0bd63909f24ca871a572492808ab87b7c": {
+    "number": 472,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Trouver une quantité inconnue par une équation · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "7d2f7912137437102cc9aa3124c6e19f6def0d1585eba792d9bf6dcdb56f019f": {
+    "number": 473,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Exploiter un tableau d’effectifs · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "9934f6b3da2c2f964996f1266a9bf1c5ee535cb3a0cb0ba8d1bab19b3931e4aa": {
+    "number": 474,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Reconnaître le carré d’une différence · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "48600a7d0ff5c329c97408438c7bd69d128445d1a178f30bd91b902149ccccb1": {
+    "number": 475,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Déterminer le signe avant de simplifier une racine · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "27f0ed42c824dcf03af3bc0ee01327be846ff8fccd4252ad00730832bdaa043d": {
+    "number": 476,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Éliminer une racine au dénominateur · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "ba8894a8f33ff767256b033481a5a245918693d00b38f54c6d65c1c67e0dc747": {
+    "number": 477,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Simplifier une fraction sans perdre les valeurs interdites · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "5e654d943c550cfffdaee634266703b8b43e793fdaa594e0354763ab5815a018": {
+    "number": 478,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Démontrer le parallélisme avec les rapports de Thalès · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "d403aa16db4fac70c4246a1297b90401e5a19ff06b1c99db566bed82fa0d43a7": {
+    "number": 479,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Vérifier qu’un triangle est rectangle · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "549bf832ffe41c777d45371cf42e47994c4e47eaa9daa5cfbb227c3d3faea597": {
+    "number": 480,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Calculer la hauteur issue de l’angle droit · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "7c886384e755e37321200205825460c82027f015cc0f90a20fca81bdf86f7c19": {
+    "number": 481,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Utiliser un diamètre pour reconnaître un angle droit · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "1d29e1b6c99d194785687e8f15e8b293ff3da2e39242e84c1324496ff73da184": {
+    "number": 482,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Choisir la tangente pour mesurer une hauteur · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "00257bd19b1205c920ac3332fdca5e1f51aae38840a43313025db66fbac91227": {
+    "number": 483,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Distinguer la masse du poids d’un objet · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "68c7191299954b195b0637ed28dcea6f10ef5c07a4fa3dd91ee047c20011c68d": {
+    "number": 484,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Mesurer le volume d’un solide irrégulier · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "85a6b5a510ca8a4a3c9d33ed930c657c4d61eae047e7d9d412b12b169d99e919": {
+    "number": 485,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Passer de la masse volumique à la densité · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "2c41e963eed85ec73501e8ef5ea1053662ecea910c6b5940d9243035cb6a62ca": {
+    "number": 486,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Représenter une force à l’échelle · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "45fdf3df852a96d5e2c84bb4e685bf4d0dd4891e10ef1e9575afa6100c99f121": {
+    "number": 487,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Établir le bilan des forces sur un objet suspendu · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "9a5dfb70b1c04eab37bc57fb36a414abddb3382fa891f8d59764f521684584c9": {
+    "number": 488,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Déduire la poussée d’Archimède du poids apparent · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "f8de07bfd7588d3e61094eb3cdf8557dd21e3e4b1d6d084ec316d4cb748f756e": {
+    "number": 489,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Prévoir le volume immergé d’un flotteur · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "3dae105e1f7dd4a49b2e56640be972d750044d8482f9d9133810750f262fcb54": {
+    "number": 490,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Identifier un travail moteur, résistant ou nul · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "5ed5389c0337904247d4b87cdf1fa9c3979bcc1515132731bed70a62e133c206": {
+    "number": 491,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Comparer les puissances de deux appareils de levage · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "37943277b2abd10a25731f070777d4862ee572c2971d16a1c88953f91770c0ae": {
+    "number": 492,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Relier énergie cinétique et vitesse · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "9491f94c3370281d51e59bbae4629f01a0b9a42a775ab5660ee9ea684f28be2b": {
+    "number": 493,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Suivre la transformation de l’énergie mécanique · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "546d56b6c105bd7fd8b3d0f7131c8f4efa609f9b992f8ef8939e0e9e6b804dbe": {
+    "number": 494,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Reconnaître une lentille et calculer sa vergence · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "adbdf0ca60382cc78c5264f52665693c633c27c9a411137d32c522ccc9cadd19": {
+    "number": 495,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Construire une image avec deux rayons remarquables · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "40364785019727719ee12d70486787b1da127378e4e842a0ff3396f5838f348a": {
+    "number": 496,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Raisonner sur le modèle optique de l’œil · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "cab2145bfc6306b2fcc257d997020ecd7edc96c0f36cc61466f3f86480027db9": {
+    "number": 497,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Lire le bilan de la décomposition de l’eau · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "20469ac8e4aad3f2f19975ac64661a7be2a420a5f290fa2b9b86aaa9ebd45dad": {
+    "number": 498,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Retrouver la formule brute d’un alcane · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "7b3cc662a157e537467dd7e66fc2456654d1930c3ef773b883ebaa30dfae9e06": {
+    "number": 499,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Équilibrer une équation d’oxydation · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "2be5ea3dcd8e75510d7be122ea647f075c646a0bb2c4977a74ae1e32caa5d1c0": {
+    "number": 500,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Suivre le transfert d’oxygène dans une réduction · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "d27302a5bc9f15d45e196c06287f248dab5e62f2f89d870c6db61a34b91999b6": {
+    "number": 501,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Classer des solutions par leur pH · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "0fbb23535166437b5f080d01f51ae3986e25b398dccccd44a5cdb8a62e6e905c": {
+    "number": 502,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Déduire une résistance de la caractéristique tension-intensité · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "103bcae56f1029653a524dbadd6f49bbdbc8af19b7677f1b330da939d2463859": {
+    "number": 503,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Comparer deux associations de conducteurs ohmiques · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "274cff3677635bd29960c717aba7271768064e25f1706eb2ef2a599eda0f2c54": {
+    "number": 504,
+    "ref": {
+      "status": "revision",
+      "scope": "3e",
+      "topic": "Évaluer la consommation d’un appareil électrique · Entraînement complémentaire avec correction, sans visa institutionnel.",
+      "urls": []
+    }
+  },
+  "69784fbfaa8537bd88d510e377745d1183afcafb0e62f5ed3a862acbf9eecf3b": {
+    "number": 505,
+    "ref": {
+      "status": "revision",
+      "scope": "Terminale A2",
+      "urls": [],
+      "topic": "Partiel de mathématiques · limites à l’infini. Activité originale inspirée de supports de classe, sans visa institutionnel."
+    },
+    "series": [
+      "A2"
+    ]
+  },
+  "80a1f21139003b22e8fe9ff6284dc10bc34d1e831b0713338d284ae67ca7f46c": {
+    "number": 506,
+    "ref": {
+      "status": "revision",
+      "scope": "Terminale A2",
+      "urls": [],
+      "topic": "Devoir surveillé · limites latérales. Activité originale inspirée de supports de classe, sans visa institutionnel."
+    },
+    "series": [
+      "A2"
+    ]
+  },
+  "10273aeafc2f78bb31d9f1a89cd753880d5fc7b92d69d65a100a49894bfe2d9d": {
+    "number": 507,
+    "ref": {
+      "status": "revision",
+      "scope": "Terminale A2",
+      "urls": [],
+      "topic": "Devoir surveillé · position relative de deux courbes. Activité originale inspirée de supports de classe, sans visa institutionnel."
+    },
+    "series": [
+      "A2"
+    ]
+  },
+  "4c9fdf0c99b58d1400a28054506914c96b87523f9e88d0e5c9a87bcf628dd662": {
+    "number": 508,
+    "ref": {
+      "status": "revision",
+      "scope": "Terminale A2",
+      "urls": [],
+      "topic": "Partiel de mathématiques · logarithme népérien. Activité originale inspirée de supports de classe, sans visa institutionnel."
+    },
+    "series": [
+      "A2"
+    ]
+  },
+  "47bb1356ff90d41cf1f77b53fcfb9e1c873f8c5524f3a9329848610002afb530": {
+    "number": 509,
+    "ref": {
+      "status": "revision",
+      "scope": "Terminale A2",
+      "urls": [],
+      "topic": "Partiel de mathématiques · réunion d’événements. Activité originale inspirée de supports de classe, sans visa institutionnel."
+    },
+    "series": [
+      "A2"
+    ]
+  },
+  "464b826e950a29a04a2e79993f32b4186b1da6b3773dd4fb1203f589729106b6": {
+    "number": 510,
+    "ref": {
+      "status": "revision",
+      "scope": "Terminale A2",
+      "urls": [],
+      "topic": "Partiel de mathématiques · tirage simultané. Activité originale inspirée de supports de classe, sans visa institutionnel."
+    },
+    "series": [
+      "A2"
+    ]
+  },
+  "f172bfebcad949f6604a3fe4c5c72c07945590d4d7c4abc23bb8b3abd0de575d": {
+    "number": 511,
+    "ref": {
+      "status": "revision",
+      "scope": "Terminale A2",
+      "urls": [],
+      "topic": "Partiel de mathématiques · optimisation sur un intervalle. Activité originale inspirée de supports de classe, sans visa institutionnel."
+    },
+    "series": [
+      "A2"
+    ]
+  },
+  "c9736b53c3d4810c76503f429ff66aff1a0375fbd26e4967719d189e47cc3abb": {
+    "number": 512,
+    "ref": {
+      "status": "revision",
+      "scope": "Terminale C",
+      "urls": [],
+      "topic": "Devoir de mathématiques · barycentre et lignes de niveau. Activité originale inspirée de supports de classe, sans visa institutionnel."
+    },
+    "series": [
+      "C"
+    ]
+  },
+  "db0b8bf6ae5b66f89aa90e38e4baa9831b3299aad900a1df58728181f254f529": {
+    "number": 513,
+    "ref": {
+      "status": "revision",
+      "scope": "Terminale C",
+      "urls": [],
+      "topic": "Devoir de mathématiques · continuité et bijection. Activité originale inspirée de supports de classe, sans visa institutionnel."
+    },
+    "series": [
+      "C"
+    ]
+  },
+  "2e7047d943bedfdae5e37d4d58e3c3c93e79f2d9274d06d4fb68f053c076da15": {
+    "number": 514,
+    "ref": {
+      "status": "revision",
+      "scope": "Terminale C",
+      "urls": [],
+      "topic": "Devoir de mathématiques · divisibilité dans les entiers. Activité originale inspirée de supports de classe, sans visa institutionnel."
+    },
+    "series": [
+      "C"
+    ]
+  },
+  "e3a143c6158fc11985bf9c4585e59ab0cac382414e0f96219d78212d19a04ab2": {
+    "number": 515,
+    "ref": {
+      "status": "revision",
+      "scope": "Terminale C",
+      "urls": [],
+      "topic": "Devoir de mathématiques · représentation de l’espace. Activité originale inspirée de supports de classe, sans visa institutionnel."
+    },
+    "series": [
+      "C"
+    ]
+  },
+  "d106c54d47e10089bd49ccfda0c4468cba580247818c466cf5038dde9570d5b8": {
+    "number": 516,
+    "ref": {
+      "status": "revision",
+      "scope": "Terminale C",
+      "urls": [],
+      "topic": "Devoir de mathématiques · forme exponentielle des complexes. Activité originale inspirée de supports de classe, sans visa institutionnel."
+    },
+    "series": [
+      "C"
+    ]
+  },
+  "25269c0dc556777a64b5fb5e9d2c584cdd4f30d5d8efd51bae298b4e977af2ce": {
+    "number": 517,
+    "ref": {
+      "status": "revision",
+      "scope": "Terminale C",
+      "urls": [],
+      "topic": "Devoir de physique-chimie · classification des alcools. Activité originale inspirée de supports de classe, sans visa institutionnel."
+    },
+    "series": [
+      "C"
+    ]
+  },
+  "c41d210bdc67865002d7f863fb89596f93a4e49c92c9f7bf3b365fa8a73ad399": {
+    "number": 518,
+    "ref": {
+      "status": "revision",
+      "scope": "Terminale C",
+      "urls": [],
+      "topic": "Devoir de physique-chimie · bilan énergétique d’une descente. Activité originale inspirée de supports de classe, sans visa institutionnel."
+    },
+    "series": [
+      "C"
+    ]
+  },
+  "f58c3ab5bedbfa4084f6e7f93b75c1cff801c77d8eb9a8d50645d3c95df51ab9": {
+    "number": 519,
+    "ref": {
+      "status": "revision",
+      "scope": "Terminale C",
+      "urls": [],
+      "topic": "Devoir de physique-chimie · gravitation en altitude. Activité originale inspirée de supports de classe, sans visa institutionnel."
+    },
+    "series": [
+      "C"
+    ]
+  },
+  "a7686b0d761801bbb4af95f53cbd13d8438ec3a2837610785206ae2c0dbe0335": {
+    "number": 520,
+    "ref": {
+      "status": "revision",
+      "scope": "Terminale A1",
+      "urls": [],
+      "topic": "Fiche de cours · primitives et calcul intégral. Activité originale inspirée de supports de classe, sans visa institutionnel."
+    },
+    "series": [
+      "A1"
+    ]
+  },
+  "e703f9c4193b78bb9d32f37dde11fac5166be6c278a9cde03323ca03aa7d20a4": {
+    "number": 521,
+    "ref": {
+      "status": "revision",
+      "scope": "Terminale A1",
+      "urls": [],
+      "topic": "Fiche de cours · interprétation graphique d’une intégrale. Activité originale inspirée de supports de classe, sans visa institutionnel."
+    },
+    "series": [
+      "A1"
+    ]
+  },
+  "0c7c9651eb04e91273518a1bfaafc1c044660936d0e23f422f243a994076a91f": {
+    "number": 522,
+    "ref": {
+      "status": "revision",
+      "scope": "Terminale C",
+      "urls": [],
+      "topic": "Travaux dirigés · acides carboxyliques et dérivés. Activité originale inspirée de supports de classe, sans visa institutionnel."
+    },
+    "series": [
+      "C"
+    ]
+  },
+  "7cc3d655c9bbf557e9b7ed356e8479441f8e7f374430052c4222e7d6764f43e2": {
+    "number": 523,
+    "ref": {
+      "status": "revision",
+      "scope": "Terminale D",
+      "urls": [],
+      "topic": "Partiel de mathématiques · schéma de Bernoulli. Activité originale inspirée de supports de classe, sans visa institutionnel."
+    },
+    "series": [
+      "D"
+    ]
+  },
+  "411c03f43cb5b6b5443e4ad5f217c48ec012ca0824adcbdacf660a5ec404ed51": {
+    "number": 524,
+    "ref": {
+      "status": "revision",
+      "scope": "Terminale D",
+      "urls": [],
+      "topic": "Partiel de mathématiques · probabilités totales et production. Activité originale inspirée de supports de classe, sans visa institutionnel."
+    },
+    "series": [
+      "D"
+    ]
+  },
+  "1f8da7b937f789a524312e1a6d3566bd0a088a9f88877094bb64482ce54fc6cd": {
+    "number": 525,
+    "ref": {
+      "status": "revision",
+      "scope": "Terminale D",
+      "urls": [],
+      "topic": "Partiel de mathématiques · inégalité des accroissements finis. Activité originale inspirée de supports de classe, sans visa institutionnel."
+    },
+    "series": [
+      "D"
+    ]
+  },
+  "beb9f30ce7247c4642618d4088525b44db70a4ebbf8d70c084bc5d76aa3ce56a": {
+    "number": 526,
+    "ref": {
+      "status": "revision",
+      "scope": "Terminale D",
+      "urls": [],
+      "topic": "Devoir commun de mathématiques · évolution d’une température. Activité originale inspirée de supports de classe, sans visa institutionnel."
+    },
+    "series": [
+      "D"
+    ]
+  },
+  "398ef6daf33ba613678654b85505c4f4a14094dd021489383af58d81711d2d8e": {
+    "number": 527,
+    "ref": {
+      "status": "revision",
+      "scope": "Terminale D",
+      "urls": [],
+      "topic": "Devoir surveillé · cinématique de deux coureurs. Activité originale inspirée de supports de classe, sans visa institutionnel."
+    },
+    "series": [
+      "D"
+    ]
+  },
+  "4b40af0b46d1b04f3559329dfdda82feed16167c7c0de79ef3ac1f06accea3ff": {
+    "number": 528,
+    "ref": {
+      "status": "revision",
+      "scope": "Terminale D",
+      "urls": [],
+      "topic": "Devoir de niveau · mouvement rectiligne. Activité originale inspirée de supports de classe, sans visa institutionnel."
+    },
+    "series": [
+      "D"
+    ]
+  },
+  "57d9375a4ecc0bea3c081a04257a569ebb8fb5952cdbc84da146db201eb12565": {
+    "number": 529,
+    "ref": {
+      "status": "revision",
+      "scope": "Terminale D",
+      "urls": [],
+      "topic": "Devoir de niveau · trajectoire d’une bille. Activité originale inspirée de supports de classe, sans visa institutionnel."
+    },
+    "series": [
+      "D"
+    ]
+  },
+  "8098cfc13a0f4e7a4c092d08b95baa04a53d63a2071c2db83fbb677734ed0e32": {
+    "number": 530,
+    "ref": {
+      "status": "revision",
+      "scope": "Terminale D",
+      "urls": [],
+      "topic": "Cours de chimie · couples acide-base. Activité originale inspirée de supports de classe, sans visa institutionnel."
+    },
+    "series": [
+      "D"
+    ]
+  },
+  "50143c8c5a6f43f35a83182c96a25476f1e8ebc518633af70803cae8ce928be1": {
+    "number": 531,
+    "ref": {
+      "status": "revision",
+      "scope": "Terminale D",
+      "urls": [],
+      "topic": "Cours de chimie organique · amines. Activité originale inspirée de supports de classe, sans visa institutionnel."
+    },
+    "series": [
+      "D"
+    ]
   }
 }

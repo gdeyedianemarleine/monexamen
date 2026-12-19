@@ -1,0 +1,16 @@
+{
+  "build": {
+    "app_name": "mission_reader",
+    "version": "0.10.0",
+    "build_number": "11",
+    "package_name": "mission_reader"
+  },
+  "sha256": "aa3f9cff91d03466f6ca2450dbdf5b5a4d4fb12e78f4b9a8f55d97115df0361a",
+  "localImages": true,
+  "viewport": "390 × 844",
+  "catalog": 531,
+  "permissions": true,
+  "routes": 150,
+  "interactions": 150,
+  "continuity": true
+}

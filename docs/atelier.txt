@@ -1,0 +1,30 @@
+MISSION BEPC & BAC   /   STUDIO PRIVÉ 0.10
+
+Décompressez le dossier dans un emplacement personnel. Gardez le dossier
+bibliotheque-privee en dehors des dépôts publics et des partages de classe.
+Le fichier atelier.sqlite contient les textes à relire et les leçons.
+
+Avec Python 3.12, ouvrez un terminal dans le dossier extrait et lancez
+    python3 atelier.py
+Sous Windows, lancez
+    py atelier.py
+
+Ouvrez http://127.0.0.1:8765/ dans votre navigateur local. Dans Connexion,
+utilisez la clé temporaire du super administrateur affichée dans le terminal.
+Les clés changent à chaque démarrage. Ne les diffusez pas.
+
+Dans Base pédagogique, cherchez « Partiel du 14 décembre » puis choisissez
+« Sélectionner le duo ». Sélectionnez le type d’activité et la quantité.
+Contrôlez l’aperçu, les unités, les formules et les réponses avant soumission.
+Les activités générées dans ce studio restent locales. Pour lire les trois
+exercices déjà mis en ligne, cherchez « Partiel de décembre » dans Explorer
+sur https://monexamen.vercel.app/app/ avec le niveau 3e BEPC.
+
+Les 743 extraits ne sont pas des transcriptions certifiées. Une partie provient
+de la reconnaissance optique. Vérifiez les signes, les fractions, les tableaux
+et les dessins sur les pages d’origine. Les 531 activités sont déjà intégrées.
+Aucun compte élève ni mot de passe de production ne figure dans cette copie.
+
+Pour quitter, déconnectez-vous puis utilisez Ctrl+C dans le terminal. Sauvegardez
+le dossier privé après fermeture. Voir docs/banque.md pour importer d’autres
+sources et docs/0.10.md pour le collecteur de documents.

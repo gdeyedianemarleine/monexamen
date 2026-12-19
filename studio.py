@@ -11,7 +11,7 @@ def main():
     if os.getenv("MISSION_MODE", "local") != "local":
         raise SystemExit("Le studio de démonstration exige le mode local.")
     os.umask(0o077)
-    folder = Path.home() / ".mission-studio"
+    folder = Path(os.environ.get("MISSION_LIBRARY", Path.home() / ".mission-studio")).resolve()
     folder.mkdir(exist_ok=True, mode=0o700)
     os.environ["MISSION_DB"] = str(folder / "atelier.sqlite")
     labels = {"SUPERADMIN": "Super administrateur", "AUTHOR": "Auteur", "REVIEWER": "Relecteur"}

@@ -1,0 +1,151 @@
+ID	Repère attendu	Ouverture	Action testée	Retour
+E001	"tab ""Accueil"" [selected]"	OK	Cours suivant	OK
+E002	"heading ""Apprends à ton rythme"""	OK	Suivant	OK
+E003	Quitter la session ?	OK	Annuler la déconnexion, vérifier le parcours	OK
+E004	Quitter la session ?	OK	Annuler la déconnexion, vérifier le parcours	OK
+E005	Quitter la session ?	OK	Annuler la déconnexion, vérifier le parcours	OK
+E006	Quitter la session ?	OK	Annuler la déconnexion, vérifier le parcours	OK
+E007	"heading ""Quel examen prépares-tu ?"""	OK	Changer la sélection sans valider	OK
+E008	"heading ""Quel examen prépares-tu ?"""	OK	Changer la sélection sans valider	OK
+E009	"heading ""Objectif initial"""	OK	Sélection · Mar	OK
+E010	"heading ""Diagnostic initial"""	OK	Démarrer	OK
+E011	"tab ""Accueil"" [selected]"	OK	Cours suivant	OK
+E012	"tab ""Profil"" [selected]"	OK	Documents de classe, retour, puis Modifier mon examen ou ma série	OK
+E013	"heading ""Préférences"""	OK	Sélection · Contraste renforcé	OK
+E014	"heading ""Notifications"""	OK	Sélection · Masquer les rappels de séance	OK
+E015	"heading ""Agenda"""	OK	Sélection · Marquer un rappel dans cet agenda	OK
+E016	"heading ""Progression"""	OK	Sélection · 30	OK
+E017	"heading ""Objectifs"""	OK	Sélection · Dim	OK
+E018	"heading ""Favoris"""	OK	Lecteur de cours interactif	OK
+E019	"heading ""Historique des activités"""	OK	Lecteur de cours interactif	OK
+E020	"heading ""Téléchargements"""	OK	Expresar un deseo	OK
+E021	"heading ""Catalogue des matières et ressources ivoiriennes"""	OK	Espagnol	OK
+E022	"heading ""Liste des chapitres"""	OK	Ajouter aux favoris	OK
+E023	"heading ""Lecteur de cours interactif"""	OK	Ajouter aux favoris	OK
+E024	"heading ""Lecteur vidéo pédagogique"""	OK	Lecteur de cours interactif	OK
+E025	"heading ""Lecteur audio"""	OK	Expresar un deseo	OK
+E026	"heading ""Visionneuse PDF"""	OK	Lire deux pages numérisées via images locales	OK
+E027	"heading ""Synthèses et résumés"""	OK	Expresar un deseo	OK
+E028	"heading ""Annotations et notes personnelles"""	OK	Expresar un deseo	OK
+E029	"heading ""Quiz de fin de cours"""	OK	Expresar un deseo	OK
+E030	"heading ""Résultats du quiz"""	OK	Quiz de fin de cours	OK
+E031	"heading ""Banque d'exercices"""	OK	Sélection · Découverte	OK
+E032	"heading ""Filtres avancés"""	OK	Sélection · Consolidation	OK
+E033	"heading ""Sélection de difficulté"""	OK	Sélection · Autonomie	OK
+E034	"heading ""QCM interactif"""	OK	Lancer une série	OK
+E035	"heading ""Réponses ouvertes"""	OK	Lancer une série	OK
+E036	"heading ""Indices pédagogiques"""	OK	Lancer une série	OK
+E037	"heading ""Correction détaillée"""	OK	Espero que tú	OK
+E038	"heading ""Carnet des erreurs"""	OK	Afficher les filtres de matière	OK
+E039	"heading ""Exercices favoris"""	OK	Afficher les filtres de matière	OK
+E040	"heading ""Historique des tentatives"""	OK	Carnet des erreurs	OK
+E041	"heading ""Annales"""	OK	Sélection · Sujets de session	OK
+E042	"heading ""Sessions passées"""	OK	Sélection · Avec corrigé complet	OK
+E043	"heading ""Séries des annales"""	OK	Sélection · A1	OK
+E044	"heading ""Disciplines des annales"""	OK	Sélection · BEPC	OK
+E045	"heading ""Sujet"""	OK	Annales	OK
+E046	"heading ""Corrigé d’annale"""	OK	Annales	OK
+E047	"heading ""Barème détaillé"""	OK	Afficher les filtres de matière	OK
+E048	"heading ""Téléchargement des sujets"""	OK	Afficher les filtres de matière	OK
+E049	"heading ""Entraînement sur annales"""	OK	Résultats et remédiation	OK
+E050	"heading ""Résultats et remédiation"""	OK	Entraînement sur annales	OK
+E051	E051 / MISSION	OK	Ouvrir le dialogue	OK
+E052	E052 / MISSION	OK	Sélection · Exemple	OK
+E053	E053 / MISSION	OK	Sélection · Allemand	OK
+E054	E054 / MISSION	OK	Préparer une transcription écrite	OK
+E055	E055 / MISSION	OK	Préparer une transcription écrite	OK
+E056	E056 / MISSION	OK	Préparer une transcription écrite	OK
+E057	E057 / MISSION	OK	Sélection · J’accepte le traitement	OK
+E058	E058 / MISSION	OK	Explorer · Professeur IA	OK
+E059	E059 / MISSION	OK	Dialogue guidé	OK
+E060	E060 / MISSION	OK	Sélection · Explication	OK
+E061	E061 / MISSION	OK	Sélection · Allemand	OK
+E062	E062 / MISSION	OK	Choisir une épreuve	OK
+E063	E063 / MISSION	OK	Choisir une épreuve	OK
+E064	E064 / MISSION	OK	Choisir une épreuve	OK
+E065	E065 / MISSION	OK	Choisir une épreuve	OK
+E066	E066 / MISSION	OK	Choisir une épreuve	OK
+E067	E067 / MISSION	OK	Choisir une épreuve	OK
+E068	E068 / MISSION	OK	Choisir une épreuve	OK
+E069	E069 / MISSION	OK	Choisir une épreuve	OK
+E070	E070 / MISSION	OK	Choisir une épreuve	OK
+E071	"heading ""Mes records"""	OK	Défis	OK
+E072	"heading ""Mes disciplines"""	OK	Défis	OK
+E073	"heading ""Mes activités"""	OK	Défis	OK
+E074	"heading ""Mes parcours"""	OK	Défis	OK
+E075	"heading ""Défis"""	OK	Statistiques des défis	OK
+E076	"heading ""Badges"""	OK	Trophées	OK
+E077	"heading ""Trophées"""	OK	Récompenses	OK
+E078	"heading ""Niveaux"""	OK	Défis	OK
+E079	"heading ""Statistiques des défis"""	OK	Défis	OK
+E080	"heading ""Récompenses"""	OK	Défis	OK
+E081	E081 / MISSION	OK	Retourner	OK
+E082	E082 / MISSION	OK	Sélection · 125 %	OK
+E083	E083 / MISSION	OK	Calculatrice	OK
+E084	E084 / MISSION	OK	Sélection · Radians	OK
+E085	E085 / MISSION	OK	Sélection · x²	OK
+E086	E086 / MISSION	OK	Ouvrir l’expérience	OK
+E087	E087 / MISSION	OK	Animer	OK
+E088	E088 / MISSION	OK	Sélection · Langues	OK
+E089	E089 / MISSION	OK	Sélection · Arts	OK
+E090	"tab ""Explorer"" [selected]"	OK	Documents de classe, retour, puis Sélection · Exercices	OK
+E091	E091 / MISSION	OK	Code promotionnel	OK
+E092	E092 / MISSION	OK	Transactions	OK
+E093	E093 / MISSION	OK	Transactions	OK
+E094	E094 / MISSION	OK	Mes droits	OK
+E095	E095 / MISSION	OK	Transactions	OK
+E096	E096 / MISSION	OK	Sélection · En attente	OK
+E097	E097 / MISSION	OK	Contrôler un coupon inexistant	OK
+E098	E098 / MISSION	OK	Explorer · Abonnements	OK
+E099	E099 / MISSION	OK	Aide commerciale	OK
+E100	E100 / MISSION	OK	Créer un ticket	OK
+E101	"checkbox ""Vue d’ensemble"" [checked]"	OK	Associer un compte	OK
+E102	"checkbox ""Associer"" [checked]"	OK	Inviter un parent · annuler avant modification	OK
+E103	"checkbox ""Résultats"" [checked]"	OK	Associer un compte	OK
+E104	"checkbox ""Rapport"" [checked]"	OK	Associer un enfant	OK
+E105	"checkbox ""Alertes"" [checked]"	OK	Sélection · Objectifs	OK
+E106	"checkbox ""Objectifs"" [checked]"	OK	Associer un compte	OK
+E107	"checkbox ""Offre famille"" [checked]"	OK	Mon pass individuel	OK
+E108	"checkbox ""Accès"" [checked]"	OK	Sélection · Confidentialité	OK
+E109	"checkbox ""Confidentialité"" [checked]"	OK	Retirer un accès	OK
+E110	"checkbox ""Mon compte"" [checked]"	OK	Sélection · Accès	OK
+E111	"checkbox ""Mon activité"" [checked]"	OK	Consulter le devoir et vérifier son contenu côté API	OK
+E112	"checkbox ""Mes cours"" [checked]"	OK	Filtrer les leçons de la classe	OK
+E113	"checkbox ""Studio de leçon"" [checked]"	OK	Ouvrir la classe, préparer puis annuler une publication	OK
+E114	"checkbox ""Exercice"" [checked]"	OK	Ouvrir la classe, préparer puis annuler une publication	OK
+E115	"checkbox ""Devoir"" [checked]"	OK	Ouvrir la classe, préparer puis annuler une publication	OK
+E116	"checkbox ""Ressources"" [checked]"	OK	Ouvrir la classe, préparer puis annuler une publication	OK
+E117	"checkbox ""Relecture"" [checked]"	OK	Accès REVIEWER, puis verrouillage	OK
+E118	"checkbox ""Correction"" [checked]"	OK	Consulter le devoir et vérifier son contenu côté API	OK
+E119	"checkbox ""Analyse"" [checked]"	OK	Consulter le devoir et vérifier son contenu côté API	OK
+E120	"checkbox ""Mon rôle"" [checked]"	OK	Gérer mes adhésions	OK
+E121	"checkbox ""Mes classes"" [checked]"	OK	Travaux de classe	OK
+E122	"checkbox ""Créer ou rejoindre"" [checked]"	OK	Sélection · Élèves	OK
+E123	"checkbox ""Élèves"" [checked]"	OK	Inviter un élève · annuler avant modification	OK
+E124	"checkbox ""Enseignants"" [checked]"	OK	Inviter un enseignant · annuler avant modification	OK
+E125	"checkbox ""Travaux"" [checked]"	OK	Consulter le devoir et vérifier son contenu côté API	OK
+E126	"checkbox ""Notes"" [checked]"	OK	Consulter le devoir et vérifier son contenu côté API	OK
+E127	"checkbox ""Résultats"" [checked]"	OK	Sélection · Enseignants	OK
+E128	"checkbox ""Listes CSV"" [checked]"	OK	Contrôler un CSV · annuler avant modification	OK
+E129	"checkbox ""Capacité"" [checked]"	OK	Gérer les élèves	OK
+E130	"checkbox ""Réglages"" [checked]"	OK	Modifier la fiche · annuler avant modification	OK
+E131	"heading ""Administration"""	OK	Accès ADMIN, puis verrouillage	OK
+E132	"heading ""Gestion des utilisateurs"""	OK	Accès ADMIN, puis verrouillage	OK
+E133	"heading ""Gestion des rôles"""	OK	Accès ADMIN, puis verrouillage	OK
+E134	"heading ""Matrice des permissions"""	OK	Accès ADMIN, puis verrouillage	OK
+E135	"heading ""Publication des contenus"""	OK	Accès REVIEWER, puis verrouillage	OK
+E136	"heading ""Administration"""	OK	Accès ADMIN, puis verrouillage	OK
+E137	"heading ""Rapprochement des paiements"""	OK	Accès ADMIN, puis verrouillage	OK
+E138	"heading ""Journal financier"""	OK	Accès ADMIN, puis verrouillage	OK
+E139	"heading ""Campagnes marketing"""	OK	Accès ADMIN, puis verrouillage	OK
+E140	"heading ""Tickets d'assistance"""	OK	Accès SUPPORT, puis verrouillage	OK
+E141	"heading ""Pilotage global"""	OK	Accès ADMIN, puis verrouillage	OK
+E142	"heading ""Gestion des pays et territoires"""	OK	Accès ADMIN, puis verrouillage	OK
+E143	"heading ""Gestion des référentiels"""	OK	Accès ADMIN, puis verrouillage	OK
+E144	"heading ""Gestion des séries"""	OK	Accès ADMIN, puis verrouillage	OK
+E145	"heading ""Gestion des coefficients"""	OK	Accès ADMIN, puis verrouillage	OK
+E146	"heading ""Configuration des fournisseurs IA"""	OK	Accès ADMIN, puis verrouillage	OK
+E147	"heading ""Administration"""	OK	Accès ADMIN, puis verrouillage	OK
+E148	"heading ""Protection des accès"""	OK	Accès ADMIN, puis verrouillage	OK
+E149	"heading ""Sauvegardes et restauration"""	OK	Accès ADMIN, puis verrouillage	OK
+E150	"heading ""Monitoring et supervision"""	OK	Accès ADMIN, puis verrouillage	OK

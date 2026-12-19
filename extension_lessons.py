@@ -8,8 +8,9 @@ from server import validate
 
 
 def collection():
-    from content import extension_dpfc, extension_series
-    return extension_dpfc.collection() + extension_series.collection()
+    from content import extension_dpfc, extension_series, partiel_pc, drive_bepc, drive_bac
+    return (extension_dpfc.collection() + extension_series.collection()
+            + partiel_pc.collection() + drive_bepc.collection() + drive_bac.collection())
 
 
 def manifest():

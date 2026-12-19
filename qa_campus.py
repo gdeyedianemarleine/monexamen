@@ -449,7 +449,13 @@ class Browser:
         if n in [12, 90]:
             press("Documents de classe")
             self.p.get_by_role("heading", name="Documents de classe").first.wait_for()
-            assert "Réessayer" not in self.body()
+            if self.images and (self.images / "classes.json").is_file():
+                self.p.get_by_role("textbox").first.wait_for(timeout=5000)
+                assert "Réessayer" not in self.body()
+                press("3e · BEPC", "checkbox")
+                assert re.search(
+                    r"\b[1-9]\d* documents?\b", self.body()
+                ), "Catalogue BEPC vide"
             self.p.go_back()
             self.wait(530)
             assert EXPECTED[n - 1] in self.body()
@@ -818,6 +824,11 @@ def check_accounts(origin, roles, count):
         api.dispose()
 
 
+# The server limits simultaneous password derivations. Serialize only initial
+# issuance, leaving actual browser requests and validations in parallel.
+_issuance = threading.Lock()
+
+
 def suite(origin, roles, ids, folder, images, continuity=False):
     with sync_playwright() as pw:
         browser = pw.chromium.launch(executable_path=shutil.which("chromium"))
@@ -829,6 +840,22 @@ def suite(origin, roles, ids, folder, images, continuity=False):
             url = r.request.url
             if url.startswith((origin + "/", "blob:", "data:")):
                 return r.continue_()
+            if (
+                images
+                and url
+                in {
+                    "https://monexamen.vercel.app/documents/classes.json",
+                    "https://monexamen.vercel.app/documents/index.json",
+                }
+                and "authorization" not in r.request.headers
+            ):
+                manifest = (images / url.rsplit("/", 1)[-1]).resolve()
+                if manifest.is_relative_to(images) and manifest.is_file():
+                    return r.fulfill(
+                        path=manifest,
+                        content_type="application/json",
+                        headers={"Access-Control-Allow-Origin": origin},
+                    )
             page = re.fullmatch(
                 "https://monexamen[.]vercel[.]app/documents/([0-9a-f]{64}/[1-9][0-9]*[.]jpg)",
                 url,
@@ -847,7 +874,8 @@ def suite(origin, roles, ids, folder, images, continuity=False):
 
         ctx = Browser(p, origin, "Compte" + str(ids[0]), roles)
         ctx.images = images
-        ctx.prepare()
+        with _issuance:
+            ctx.prepare()
         ctx.enter()
         if continuity:
             ctx.continuity()
@@ -862,7 +890,7 @@ def suite(origin, roles, ids, folder, images, continuity=False):
                 (folder / (str(n) + ".json")).write_text(json.dumps({"open": True}))
                 try:
                     if n in [12, 90]:
-                        p.screenshot(path=folder/f"E{n:03}.png")
+                        p.screenshot(path=folder / f"E{n:03}.png")
                     action = ctx.act(n, s)
                     if n in [12, 90]:
                         action = "Documents de classe, retour, puis " + action
@@ -872,7 +900,7 @@ def suite(origin, roles, ids, folder, images, continuity=False):
                         "ACTION",
                         n,
                         type(ex).__name__,
-                        str(ex).splitlines()[0][:132],
+                        str(ex).partition("\n")[0][:132],
                         flush=True,
                     )
                 ctx.back(n)
@@ -882,7 +910,11 @@ def suite(origin, roles, ids, folder, images, continuity=False):
                 print("RETURN", n, action, flush=True)
             except Exception as e:
                 print(
-                    "KO", n, type(e).__name__, str(e).splitlines()[0][:90], flush=True
+                    "KO",
+                    n,
+                    type(e).__name__,
+                    str(e).partition("\n")[0][:90],
+                    flush=True,
                 )
                 raise
         browser.close()
