@@ -1,5 +1,7 @@
 # MISSION BEPC & BAC — prototype Flutter, studio et serveur
 
+[Lecteur de démonstration hors ligne, sans compte ni paiement](offline/README.md)
+
 ## [Séries G1 et G2 · Annales, corrigés et contenus techniques](docs/annales-gestion.md)
 
 ## [Neuf cahiers de terminale et 40 nouvelles activités](docs/specialites.md)
