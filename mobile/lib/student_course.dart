@@ -2,8 +2,15 @@ part of 'student.dart';
 
 typedef _Doc = Map<String, dynamic>;
 List<_Doc> _courses = [];
+String? _courseTrack;
 Future<void> preloadStudentLessons() async {
-  if (_courses.isNotEmpty) return;
+  if (_courses.isNotEmpty && (!offline || study.label == _courseTrack)) return;
+  if (offline) {
+    _courses = await offlineDocuments();
+    _courseTrack = study.label;
+    _indexExercises();
+    return;
+  }
   _courses =
       (jsonDecode(await rootBundle.loadString('assets/lessons.json')) as List)
           .cast<_Doc>();
@@ -28,7 +35,7 @@ const _subjects = [
 
 extension _Course on _StudentState {
   Future<void> loadCourses() async {
-    if (_courses.isNotEmpty) return;
+    if (!offline && _courses.isNotEmpty) return;
     try {
       await preloadStudentLessons();
     } catch (_) {
@@ -121,7 +128,10 @@ extension _Course on _StudentState {
           link(151, 'Ouvrir les ressources internes'),
         ] else ...[
           field('query', 'Rechercher une matière', live: true),
-          for (final name in _subjects)
+          for (final name in offline
+              ? (_courses.map((d) => d['subject'] as String).toSet().toList()
+                ..sort())
+              : _subjects)
             if (matches('query', name) &&
                 (!['Espagnol', 'Allemand'].contains(name) ||
                     s.value('language2', name) == name))

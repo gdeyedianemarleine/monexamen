@@ -235,3 +235,295 @@ class _SupportPanelState extends State<_SupportPanel> {
     ]);
   }
 }
+
+extension _LocalHelp on _Panel {
+  List<Widget> localHelp() {
+    if (id == 91) {
+      return [
+        card([
+          title('Bibliothèque de cet appareil'),
+          text(
+              'Tu peux utiliser les cours et activités inclus sans créer de compte. Cette édition ne permet ni achat ni renouvellement. Elle ne vérifie pas les abonnements en ligne et n’accorde aucun droit payant.'),
+          link(151, 'Parcourir les cours'),
+          link(61, 'Préparer une épreuve'),
+          link(100, 'Consulter l’aide'),
+        ]),
+      ];
+    }
+    if (id == 92) {
+      const choicesOfTime = ['15', '30', '45', '60'];
+      final minutes = int.parse(getValue('localMinutes', '15'));
+      final step = minutes ~/ 5;
+      final plan =
+          'Révision de $minutes min\nLecture · ${2 * step} min\nExercices · ${2 * step} min\nRelecture des erreurs · $step min';
+      return [
+        card([
+          title('De combien de minutes disposes-tu ?'),
+          choices('localMinutes', choicesOfTime),
+          text(plan),
+          button('Copier mon planning', () => copy(plan)),
+          link(15, 'Ouvrir mon agenda'),
+          link(151, 'Commencer la lecture'),
+        ])
+      ];
+    }
+    if (const [93, 94, 95, 98].contains(id)) {
+      return [
+        card([_LocalPractice(key: ValueKey((study.label, id)), panel: this)])
+      ];
+    }
+    if (id == 96) {
+      final totals = <String, (int, int, int)>{};
+      for (final row in study.results) {
+        if (row['exam'] != study.exam || row['series'] != study.series)
+          continue;
+        final name = row['subject'] as String;
+        final previous = totals[name] ?? (0, 0, 0);
+        totals[name] = (
+          previous.$1 + (row['score'] as int),
+          previous.$2 + (row['total'] as int),
+          previous.$3 + 1
+        );
+      }
+      return [
+        card([
+          title(study.label.isEmpty ? 'Mon parcours' : study.label),
+          text(
+              'Points obtenus sur les activités enregistrées de ce parcours, toutes catégories confondues. Ce bilan personnel ne constitue pas une moyenne scolaire.'),
+          if (totals.isEmpty)
+            text(
+                'Aucun résultat enregistré. Termine une activité pour commencer ton bilan.'),
+          for (final entry in totals.entries) ...[
+            title(entry.key),
+            text(
+                '${entry.value.$1} / ${entry.value.$2} points · ${entry.value.$3} activité(s)'),
+            if (entry.value.$2 > 0) progress(entry.value.$1 / entry.value.$2)
+          ],
+          link(93, 'Faire un quiz'),
+          link(101, 'Préparer un bilan à partager'),
+        ])
+      ];
+    }
+    if (id == 97) {
+      const tasks = [
+        'J’ai choisi un sujet',
+        'J’ai préparé mon matériel',
+        'Je peux travailler au calme'
+      ];
+      final done = tasks.where((task) => flag(task)).length;
+      return [
+        card([
+          title('Avant de composer · $done / ${tasks.length}'),
+          progress(done / tasks.length),
+          for (final task in tasks) toggle(task, task),
+          link(41, 'Choisir une annale'),
+          link(61, 'Composer un examen blanc'),
+          button('Réinitialiser la liste', () {
+            for (final task in tasks) {
+              s.flags.remove(task);
+            }
+            update();
+          }),
+        ])
+      ];
+    }
+    if (id == 99) {
+      return [
+        card([
+          title('De quoi as-tu besoin ?'),
+          choices('toolGoal', const ['Calculer', 'Explorer', 'Mémoriser']),
+          ...switch (getValue('toolGoal', 'Calculer')) {
+            'Explorer' => [
+                link(86, 'Ouvrir le laboratoire'),
+                link(87, 'Manipuler une simulation')
+              ],
+            'Mémoriser' => [
+                link(81, 'Utiliser les cartes mémoire'),
+                link(88, 'Ouvrir mon cahier')
+              ],
+            _ => [
+                link(83, 'Chercher une formule'),
+                link(84, 'Faire un calcul'),
+                link(85, 'Tracer une courbe')
+              ],
+          }
+        ])
+      ];
+    }
+    return [
+      card([
+        title('Trouver une réponse'),
+        text(
+            'Aucun service de messagerie n’est relié à cette édition. Les conseils ci-dessous sont disponibles sans réseau.'),
+        for (final item in const [
+          (
+            'Un cours manque',
+            'Vérifie le niveau et la série sélectionnés. La bibliothèque comprend uniquement les contenus fournis avec cette édition.'
+          ),
+          (
+            'Je veux revoir une erreur',
+            'Après une épreuve, ouvre la correction pour comparer ta réponse et la solution. Tu peux copier une question et en parler à ton enseignant.'
+          ),
+          (
+            'Je change d’appareil',
+            'Aucun compte en ligne ne conserve ta progression. Avant de changer d’appareil ou d’effacer les données, copie ton bilan depuis l’espace famille.'
+          ),
+        ])
+          ExpansionTile(
+              key: PageStorageKey('help-${item.$1}'),
+              tilePadding: EdgeInsets.zero,
+              title: Text(item.$1),
+              children: [text(item.$2)]),
+        link(7, 'Vérifier mon parcours'),
+        link(101, 'Préparer mon bilan'),
+      ]),
+      card([
+        title('Préparer une demande d’aide'),
+        text(
+            'Décris le problème sans nom, mot de passe ni coordonnées. Le brouillon est temporaire. Tu peux le copier et choisir toi-même à qui le transmettre.'),
+        input('localHelp', 'Écran et difficulté rencontrée',
+            lines: 3, live: true),
+        button(
+            'Copier le brouillon',
+            getValue('localHelp').trim().isEmpty
+                ? null
+                : () => copy(getValue('localHelp').trim()),
+            primary: true),
+        button('Effacer le brouillon', () {
+          put('localHelp', '');
+          report('Brouillon effacé.');
+        }),
+      ]),
+    ];
+  }
+}
+
+class _LocalPractice extends StatefulWidget {
+  const _LocalPractice({super.key, required this.panel});
+  final _Panel panel;
+  @override
+  State<_LocalPractice> createState() => _LocalPracticeState();
+}
+
+class _LocalPracticeState extends State<_LocalPractice> {
+  late Future<List<_Doc>> data = offlineDocuments();
+  String? selected;
+  int position = 0;
+  bool revealed = false;
+  final points = [0, 0];
+
+  @override
+  Widget build(BuildContext context) {
+    final p = widget.panel;
+    return FutureBuilder<List<_Doc>>(
+        future: data,
+        builder: (_, snapshot) {
+          if (snapshot.hasError)
+            return p.button(
+                'Réessayer de lire les cours locaux',
+                () => setState(() {
+                      data = offlineDocuments();
+                    }));
+          if (!snapshot.hasData) return const LinearProgressIndicator();
+          final docs = snapshot.data!;
+          final names = {for (final row in docs) row['subject'] as String}
+              .toList()
+            ..sort();
+          if (names.isEmpty) return p.link(7, 'Choisir un autre parcours');
+          final subject = selected ?? names.first;
+          final rows = docs.where((r) => r['subject'] == subject).toList();
+          final questions = PracticeQuestion.read(rows);
+          final game = p.id == 94;
+          final duel = p.id == 98;
+          return Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                p.title(
+                    study.label.isEmpty ? 'Toutes les matières' : study.label),
+                const SizedBox(height: 10),
+                DropdownButtonFormField<String>(
+                    initialValue: subject,
+                    isExpanded: true,
+                    decoration: const InputDecoration(
+                        labelText: 'Matière', border: OutlineInputBorder()),
+                    items: [
+                      for (final n in names)
+                        DropdownMenuItem(
+                            value: n,
+                            child: Text(n, overflow: TextOverflow.ellipsis))
+                    ],
+                    onChanged: (v) => setState(() {
+                          selected = v;
+                          reset();
+                        })),
+                const SizedBox(height: 12),
+                if (questions.isEmpty)
+                  p.text('Aucune question disponible dans cette matière.')
+                else if (p.id == 93 || game) ...[
+                  p.text(
+                      '${rows.length} cours · ${questions.length} questions disponibles'),
+                  p.text(game
+                      ? 'Choisis un jeu et utilise les notions de cette matière pour progresser.'
+                      : 'Vérifie tes réponses et consulte les explications à ton rythme.'),
+                  const SizedBox(height: 12),
+                  p.button(
+                      game ? 'Choisir un jeu' : 'Lancer le quiz',
+                      () => Navigator.of(context).push(MaterialPageRoute<void>(
+                          builder: (_) => Practice(
+                              rows: rows,
+                              subject: subject,
+                              kind: game ? 'Jeux' : 'Exercices'))),
+                      primary: true),
+                ] else if (position >= questions.length) ...[
+                  p.title('Série terminée'),
+                  if (duel)
+                    p.text('Joueur 1 · ${points[0]}   Joueur 2 · ${points[1]}'),
+                  p.button('Recommencer', () => setState(reset)),
+                ] else ...[
+                  if (duel) ...[
+                    p.title(
+                        'Joueur 1 · ${points[0]}   Joueur 2 · ${points[1]}'),
+                    p.text(
+                        'À tour de rôle, répondez à voix haute sur le même appareil. Le partenaire vérifie la correction et attribue le point. Scores temporaires, sans classement.'),
+                    p.title('Au tour du joueur ${position % 2 + 1}'),
+                  ] else
+                    p.text('Essaie de répondre sans regarder la correction.'),
+                  const SizedBox(height: 12),
+                  p.text(
+                      '${position + 1} / ${questions.length} · ${questions[position].lesson}'),
+                  p.title(questions[position].prompt),
+                  for (final option in questions[position].options)
+                    p.text('• $option'),
+                  const SizedBox(height: 12),
+                  if (!revealed)
+                    p.button('Révéler la réponse',
+                        () => setState(() => revealed = true),
+                        primary: true)
+                  else ...[
+                    p.title(questions[position].answer),
+                    p.text(questions[position].feedback),
+                    if (duel)
+                      p.button('Réponse juste · +1', () => next(true),
+                          primary: true),
+                    p.button(duel ? 'Pas de point' : 'Question suivante',
+                        () => next(false)),
+                  ],
+                  if (position > 0 || revealed)
+                    p.button('Repartir de zéro', () => setState(reset)),
+                ]
+              ]);
+        });
+  }
+
+  void reset() {
+    position = 0;
+    revealed = false;
+    points[0] = points[1] = 0;
+  }
+
+  void next(bool award) => setState(() {
+        if (award) points[position % 2]++;
+        position++;
+        revealed = false;
+      });
+}

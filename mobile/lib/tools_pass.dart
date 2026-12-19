@@ -291,7 +291,8 @@ extension _PassPages on _Panel {
           plan: plan,
           verify: verify,
           coupon: plan != null && plan == p.couponPlan ? p.coupon : null,
-          couponAmount: plan != null && plan == p.couponPlan ? p.couponAmount : null);
+          couponAmount:
+              plan != null && plan == p.couponPlan ? p.couponAmount : null);
       if (!mounted || stamp != p.request || s.owner != account.id) return;
       p.live = result;
       if (result.checkoutRef != null) {

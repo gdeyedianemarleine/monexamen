@@ -3,6 +3,7 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'account.dart' show account;
 import 'study.dart' show study;
+import 'api_config.dart' show offline;
 
 part 'practice_view.dart';
 part 'practice_flight.dart';

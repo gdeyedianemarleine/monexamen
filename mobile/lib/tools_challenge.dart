@@ -17,7 +17,55 @@ class _Challenges {
 }
 
 extension _ChallengePages on _Panel {
+  List<Widget> localHistory() {
+    final rows = study.results
+        .where((r) =>
+            id == 74 ||
+            (r['exam'] == study.exam && r['series'] == study.series))
+        .toList();
+    final groups = <String, List<_Doc>>{};
+    for (final row in rows) {
+      final key = switch (id) {
+        71 => '${row["subject"]} · ${row["kind"]}',
+        72 => row['subject'] as String,
+        73 => row['kind'] as String,
+        _ => '${row["exam"]} ${row["series"]}'.trim(),
+      };
+      (groups[key] ??= []).add(row);
+    }
+    return [
+      card([
+        title(id == 74 ? 'Tous mes parcours' : study.label),
+        text(switch (id) {
+          71 =>
+            'Meilleur taux de réussite par matière et activité sur cet appareil.',
+          72 => 'Nombre d’essais et points cumulés par matière.',
+          73 => 'Historique local regroupé par type d’activité.',
+          _ =>
+            'Résultats enregistrés pour chaque examen et série sur cet appareil.'
+        }),
+        if (rows.isEmpty)
+          text('Aucun résultat enregistré. Termine un quiz pour commencer.'),
+        link(93, 'Choisir un quiz'),
+      ]),
+      for (final group in groups.entries)
+        card([
+          title(group.key),
+          if (id == 71)
+            big('${group.value.map((r) => (100 * r["score"] / r["total"]).round()).reduce(math.max)} %')
+          else if (id == 73)
+            for (final row in group.value)
+              text(
+                  '${row["subject"]} · ${row["score"]}/${row["total"]} · ${_date(DateTime.parse(row["date"]))}')
+          else
+            text(
+                '${group.value.length} activité(s) · ${group.value.fold<int>(0, (n, r) => n + (r["score"] as int))} / ${group.value.fold<int>(0, (n, r) => n + (r["total"] as int))} points'),
+        ])
+    ];
+  }
+
   List<Widget> rankings() {
+    if (offline) return localHistory();
     final history = s.exam.records;
     final labels = ['national', 'régional', 'scolaire', 'par série'];
     final subjects = history.map((r) => r['paper'] as String).toSet().toList();

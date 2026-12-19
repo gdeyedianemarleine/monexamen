@@ -2,7 +2,7 @@ import 'dart:async';
 import 'dart:convert';
 import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' as http;
-import 'api_config.dart' show endpoint;
+import 'api_config.dart' show endpoint, offline;
 
 final account = Account();
 
@@ -21,6 +21,9 @@ class Account extends ChangeNotifier {
   }
 
   Uri _resource(String name) {
+    if (offline)
+      throw StateError(
+          'Aucun service de compte dans cette édition hors ligne.');
     final uri = Uri.parse(endpoint).resolve(name);
     if (uri.scheme != 'https' &&
         !['localhost', '127.0.0.1', '::1'].contains(uri.host)) {
@@ -65,6 +68,7 @@ class Account extends ChangeNotifier {
 
   Future<http.Response> _authenticated(
       String resource, String method, Map<String, dynamic>? body) async {
+    if (offline) throw StateError('Service indisponible hors ligne.');
     final token = _session;
     if (token == null) throw StateError('Session fermée.');
     final request = http.Request(method, _resource(resource))

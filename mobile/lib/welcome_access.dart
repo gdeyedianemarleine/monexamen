@@ -291,7 +291,7 @@ class _StudyChoiceState extends State<StudyChoice> {
       exam == 'BEPC' || (exam == 'BAC' && bacSeries.contains(series));
 
   Future<void> save() async {
-    if (!valid || busy || account.id == null) return;
+    if (!valid || busy || (!offline && account.id == null)) return;
     setState(() {
       busy = true;
       error = null;
@@ -306,8 +306,9 @@ class _StudyChoiceState extends State<StudyChoice> {
       if (mounted)
         setState(() {
           busy = false;
-          error =
-              'Impossible d’enregistrer ton choix. Vérifie ta connexion puis réessaie.';
+          error = offline
+              ? 'Enregistrement local indisponible. Vérifie le stockage de cet appareil.'
+              : 'Impossible d’enregistrer ton choix. Vérifie ta connexion puis réessaie.';
         });
     }
   }
@@ -373,8 +374,9 @@ class _StudyChoiceState extends State<StudyChoice> {
   Widget build(BuildContext context) => _Sheet(art: 2, children: [
         _brand(),
         _heading('Quel examen prépares-tu ?'),
-        _copy(
-            'Ce choix personnalise tes révisions. Tu pourras le modifier depuis ton profil.'),
+        _copy(offline
+            ? 'Sans compte ni paiement. Ton parcours et tes bilans restent sur cet appareil. Tu peux changer de série depuis ton profil.'
+            : 'Ce choix personnalise tes révisions. Tu pourras le modifier depuis ton profil.'),
         examCard('BEPC', 'Classe de troisième', Icons.menu_book_rounded),
         examCard('BAC', 'Classe de terminale', Icons.school_outlined),
         if (exam == 'BAC') ...[

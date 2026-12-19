@@ -1,4 +1,12 @@
+import 'school_labels.dart' show schoolLabels;
+import 'family_labels.dart' show familyLabels;
+import 'audit_labels.dart' show auditLabels;
+import 'review_labels.dart' show reviewLabels;
+import 'offline_catalog.dart' show offlineRows;
+import 'series.dart' show bacSeries, matchesSeries;
 import 'design.dart';
+import 'api_config.dart' show offline;
+import 'study.dart' show study;
 import 'dart:convert';
 import 'package:http/http.dart' as http;
 import 'package:shared_preferences/shared_preferences.dart';
@@ -9,6 +17,10 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
 part 'community_store.dart';
+part 'community_offline.dart';
+part 'community_audit.dart';
+part 'community_family.dart';
+part 'community_school.dart';
 part 'community_server.dart';
 
 Widget communityScreen(int id, void Function(int) go) =>
@@ -108,6 +120,7 @@ class _Community extends StatefulWidget {
 }
 
 class _CommunityState extends State<_Community> {
+  void localChange(VoidCallback change) => setState(change);
   @override
   void initState() {
     super.initState();
@@ -238,7 +251,7 @@ class _CommunityState extends State<_Community> {
   Widget nav(int n, [String? label]) => Card(
         margin: EdgeInsets.zero,
         child: ListTile(
-          title: Text(label ?? _titles[n - 101]),
+          title: Text(label ?? (offline ? localName(n) : _titles[n - 101])),
           trailing: const Icon(Icons.arrow_forward_rounded),
           onTap: () => widget.go(n),
         ),
@@ -291,13 +304,15 @@ class _CommunityState extends State<_Community> {
     if (!_demo.loaded)
       return const Scaffold(
           body: Center(child: Text("Ouverture des données locales…")));
-    final body = switch (group) {
-      0 => family(),
-      1 => teachers(),
-      2 => schools(),
-      3 => operations(),
-      _ => supervision(),
-    };
+    final body = offline
+        ? this.localSpace()
+        : switch (group) {
+            0 => family(),
+            1 => teachers(),
+            2 => schools(),
+            3 => operations(),
+            _ => supervision(),
+          };
     return Scaffold(
       appBar: AppBar(
         leading: IconButton(
@@ -337,7 +352,8 @@ class _CommunityState extends State<_Community> {
                           child: Icon(_icons[group])),
                       const SizedBox(width: 12),
                       Expanded(
-                          child: Text(_titles[id - 101],
+                          child: Text(
+                              offline ? this.localTitle : _titles[id - 101],
                               style: Theme.of(context)
                                   .textTheme
                                   .headlineSmall
@@ -346,7 +362,9 @@ class _CommunityState extends State<_Community> {
             Padding(
                 padding: const EdgeInsets.symmetric(vertical: 16),
                 child: Text(
-                    'E$id · Données locales sur cet appareil. N’utilisez aucune donnée personnelle.',
+                    offline
+                        ? 'Hors ligne · sur cet appareil uniquement. Aucune publication ni synchronisation.'
+                        : 'E$id · Données locales sur cet appareil. N’utilisez aucune donnée personnelle.',
                     style: Theme.of(context).textTheme.bodySmall)),
             ValueListenableBuilder<String>(
                 valueListenable: _demo.failure,
@@ -627,40 +645,41 @@ class _CommunityState extends State<_Community> {
         ];
       case 112:
         return [
-          _ServerPanel(
-              onSuccess: result,
-              onImport: (row) {
-                final c =
-                    'Import ${row["id"]} · ${row["revision"]} · ${copies.length}';
-                final _Doc doc = row['content'];
-                final order = <String>[];
-                for (final b in doc['blocks']) {
-                  final label = '${order.length + 1}. ${headings[b["type"]]}';
-                  order.add(label);
-                  _demo.values['meta/$c/$label'] = jsonEncode(b);
-                  _demo.values['body/$c/$label'] = b['data']['text'];
-                }
-                _demo.records['blocks/$c'] = order;
-                for (final k in [
-                  'title',
-                  'source',
-                  'subject',
-                  'level',
-                  'skill'
-                ]) {
-                  _demo.values['$k/$c'] = doc[k];
-                }
-                _demo.values['remote/$c'] = jsonEncode({
-                  'id': row['id'],
-                  'revision': row['revision'],
-                  'state': row['state'],
-                  'endpoint': endpoint,
-                });
-                copies.add(c);
-                put('selectedCourse', c);
-                result('Copie locale créée.');
-                widget.go(113);
-              }),
+          if (!offline)
+            _ServerPanel(
+                onSuccess: result,
+                onImport: (row) {
+                  final c =
+                      'Import ${row["id"]} · ${row["revision"]} · ${copies.length}';
+                  final _Doc doc = row['content'];
+                  final order = <String>[];
+                  for (final b in doc['blocks']) {
+                    final label = '${order.length + 1}. ${headings[b["type"]]}';
+                    order.add(label);
+                    _demo.values['meta/$c/$label'] = jsonEncode(b);
+                    _demo.values['body/$c/$label'] = b['data']['text'];
+                  }
+                  _demo.records['blocks/$c'] = order;
+                  for (final k in [
+                    'title',
+                    'source',
+                    'subject',
+                    'level',
+                    'skill'
+                  ]) {
+                    _demo.values['$k/$c'] = doc[k];
+                  }
+                  _demo.values['remote/$c'] = jsonEncode({
+                    'id': row['id'],
+                    'revision': row['revision'],
+                    'state': row['state'],
+                    'endpoint': endpoint,
+                  });
+                  copies.add(c);
+                  put('selectedCourse', c);
+                  result('Copie locale créée.');
+                  widget.go(113);
+                }),
           action('Nouveau cours', () {
             final c = 'Cours ${DateTime.now().microsecondsSinceEpoch}';
             copies.add(c);
@@ -814,12 +833,13 @@ class _CommunityState extends State<_Community> {
             }),
           toggle('preview', 'Aperçu textuel'),
           if (flag('preview')) box('Vue élève', snapshot),
-          _ServerPanel(
-              course: course,
-              draft: document(course, blocks),
-              onSuccess: result),
+          if (!offline)
+            _ServerPanel(
+                course: course,
+                draft: document(course, blocks),
+                onSuccess: result),
           nav(112),
-          nav(117),
+          if (offline) nav(117, 'Relire et copier le brouillon') else nav(117),
           nav(152, 'Explorer les simulations'),
         ];
       case 114:
@@ -932,7 +952,7 @@ class _CommunityState extends State<_Community> {
                   'Sujet intégré.');
             }),
           nav(113),
-          nav(125),
+          if (offline) nav(125, 'Préparer la séance') else nav(125),
         ];
       case 116:
         return [
@@ -960,7 +980,7 @@ class _CommunityState extends State<_Community> {
         ];
       case 117:
         return [
-          _ServerPanel(review: true, onSuccess: result),
+          if (!offline) _ServerPanel(review: true, onSuccess: result),
           nav(112),
           nav(151, 'Bibliothèque publique')
         ];
@@ -1416,7 +1436,7 @@ class _CommunityState extends State<_Community> {
         return [
           const Text(
               'La publication approuvée est immédiate et visible dans la bibliothèque publique.'),
-          _ServerPanel(review: true, onSuccess: result),
+          if (!offline) _ServerPanel(review: true, onSuccess: result),
           nav(151, 'Bibliothèque publique'),
           nav(117)
         ];

@@ -211,7 +211,8 @@ extension _TutorPages on _Panel {
                           update();
                         }),
               if (connected)
-                link(100, 'Contacter l’assistance')
+                link(
+                    100, offline ? 'Aide hors ligne' : 'Contacter l’assistance')
               else
                 button('Signaler', () {
                   if (thread == null) return;
@@ -288,7 +289,21 @@ extension _TutorPages on _Panel {
         ];
       case 57:
         return [
-          card([title('Dicter une question'), SpeechField(confirm: forward)])
+          if (offline)
+            card([
+              title('Poser une question par écrit'),
+              text(
+                  'La reconnaissance vocale peut utiliser un service distant. Écris ta question pour lancer la recherche locale.'),
+              input('typedQuestion', 'Ta question', lines: 3, live: true),
+              button(
+                  'Chercher dans les cours',
+                  getValue('typedQuestion').trim().isEmpty
+                      ? null
+                      : () => forward(getValue('typedQuestion')),
+                  primary: true),
+            ])
+          else
+            card([title('Dicter une question'), SpeechField(confirm: forward)])
         ];
       case 58:
         final matches = a.archive.where((e) => e.name

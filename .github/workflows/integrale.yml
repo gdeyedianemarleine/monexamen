@@ -1,0 +1,79 @@
+name: MISSION Intégrale hors ligne
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/integrale.yml']
+permissions:
+  contents: read
+jobs:
+  android:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 65
+    permissions:
+      contents: write
+    env:
+      MISSION_ANDROID_MODE: offline
+    defaults:
+      run:
+        working-directory: mobile
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: '3.38.9'
+          cache: true
+      - name: Préparer les outils sous les licences déjà configurées
+        run: |
+          SDKMANAGER="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          if [ ! -x "$SDKMANAGER" ]; then
+            SDKMANAGER=$(find "$ANDROID_HOME/cmdline-tools" -type f -name sdkmanager | sort -V | tail -n1)
+          fi
+          test -x "$SDKMANAGER"
+          "$SDKMANAGER" 'platforms;android-36' 'build-tools;36.0.0' 'build-tools;35.0.0' 'ndk;27.3.13750724' 'cmake;3.22.1' </dev/null
+          test -x "$ANDROID_HOME/build-tools/36.0.0/apksigner"
+          test -e "$ANDROID_HOME/ndk/27.3.13750724/source.properties"
+      - run: flutter pub get --enforce-lockfile
+      - name: Vérifier le catalogue et compiler Flutter
+        run: |
+          python3 ../ops/offline_lessons.py
+          git diff --exit-code -- assets/offline.json
+          flutter analyze --no-pub
+          flutter build apk --release --no-pub --dart-define=MISSION_OFFLINE=true
+      - uses: actions/cache@v4
+        with:
+          path: scans
+          key: pages-${{ hashFiles('offline/pages.json') }}
+      - name: Contrôler les documents et les 150 parcours
+        run: |
+          python3 ../ops/offline_scans.py fetch ../scans
+          flutter test --no-pub --dart-define=MISSION_OFFLINE=true --dart-define=MISSION_TEST_SCANS="$GITHUB_WORKSPACE/scans" test/*offline*test.dart
+      - name: Assembler, signer pour les essais et contrôler chaque page
+        working-directory: .
+        run: bash ops/offline_apk.sh scans dist
+      - uses: actions/upload-artifact@v6
+        with:
+          name: mission-integrale
+          path: dist/MISSION-Integrale.apk*
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7
+      - name: Publier la préversion hors ligne
+        working-directory: dist
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          sha256sum -c MISSION-Integrale.apk.sha256
+          gh release create "integrale-$GITHUB_RUN_ID" --target "$GITHUB_SHA" --prerelease \
+            --title "MISSION Intégrale · Android hors ligne · $GITHUB_RUN_ID" \
+            --notes "Version de test signée Android Debug, sans permission Internet. 599 activités et 10 126 pages. Les résultats restent sur le téléphone. Les espaces distants sont adaptés au travail local, sans paiement ni compte. Contenus sans visa institutionnel. Essais physiques en attente. Des signatures de test différentes peuvent empêcher la mise à jour. Sauvegardez vos données avant toute désinstallation." \
+            MISSION-Integrale.apk MISSION-Integrale.apk.sha256

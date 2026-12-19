@@ -1,6 +1,8 @@
 import 'dart:convert';
+import 'dart:typed_data';
+import 'package:flutter/services.dart' show rootBundle;
 import 'package:http/http.dart' as http;
-import 'api_config.dart' show endpoint, live;
+import 'api_config.dart' show endpoint, live, offline;
 
 const _sources = {
   'dpfc-ci.net',
@@ -23,6 +25,14 @@ void _checkLink(dynamic item) {
 
 /// Public catalogue only. No account credentials are sent.
 Future<List<dynamic>> loadPaperFeed({http.Client? client}) async {
+  if (!offline) return _parse(await _fetch(client));
+  return [
+    for (final file in ['epreuves.json', 'annales_g.json'])
+      ..._parse(Uint8List.sublistView(await rootBundle.load('assets/$file'))),
+  ];
+}
+
+Future<List<int>> _fetch(http.Client? client) async {
   final uri =
       Uri.parse(endpoint).resolve(live ? '/references.json' : 'epreuves');
   if (uri.scheme != 'https' &&
@@ -42,33 +52,38 @@ Future<List<dynamic>> loadPaperFeed({http.Client? client}) async {
         throw const FormatException();
       bytes.addAll(chunk);
     }
-    final rows = jsonDecode(utf8.decode(bytes));
-    if (rows is! List || rows.isEmpty) throw const FormatException();
-    for (final row in rows) {
-      _checkLink(row);
-      bool missing(dynamic value) => value is! String || value.trim().isEmpty;
-      if (row['kind'] == 'annale' &&
-          (missing(row['session']) ||
-              missing(row['evidence']) ||
-              !RegExp(r'^(19|20)[0-9]{2}$').hasMatch(row['year'] as String)))
-        throw const FormatException();
-      final proposal = row['proposal'];
-      if (proposal != null &&
-          (row['kind'] != 'annale' ||
-              proposal is! Map ||
-              missing(proposal['id']) ||
-              missing(proposal['text']) ||
-              !(proposal['text'] as String).startsWith('## ')))
-        throw const FormatException();
-      for (final item in row['corrections'] ?? []) {
-        _checkLink(item);
-        if (row['kind'] == 'annale' && missing(item['evidence'])) {
-          throw const FormatException();
-        }
-      }
-    }
-    return rows;
+    return bytes;
   } finally {
     if (client == null) transport.close();
   }
+}
+
+List<dynamic> _parse(List<int> bytes) {
+  if (bytes.length > 4 * 1024 * 1024) throw const FormatException();
+  final rows = jsonDecode(utf8.decode(bytes));
+  if (rows is! List || rows.isEmpty) throw const FormatException();
+  for (final row in rows) {
+    _checkLink(row);
+    bool missing(dynamic value) => value is! String || value.trim().isEmpty;
+    if (row['kind'] == 'annale' &&
+        (missing(row['session']) ||
+            missing(row['evidence']) ||
+            !RegExp(r'^(19|20)[0-9]{2}$').hasMatch(row['year'] as String)))
+      throw const FormatException();
+    final proposal = row['proposal'];
+    if (proposal != null &&
+        (row['kind'] != 'annale' ||
+            proposal is! Map ||
+            missing(proposal['id']) ||
+            missing(proposal['text']) ||
+            !(proposal['text'] as String).startsWith('## ')))
+      throw const FormatException();
+    for (final item in row['corrections'] ?? []) {
+      _checkLink(item);
+      if (row['kind'] == 'annale' && missing(item['evidence'])) {
+        throw const FormatException();
+      }
+    }
+  }
+  return rows;
 }

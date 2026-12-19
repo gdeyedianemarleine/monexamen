@@ -2,28 +2,33 @@ import 'dart:async';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
+import 'api_config.dart' show offline;
+import 'learning_live_media_local.dart' show localMedia;
 import 'package:flutter/services.dart';
 
 import 'paper_link_stub.dart';
 
-Widget mediaPlayer(Uri source, bool video) => Column(children: [
-      if (video && canOpenPaper && isMissionFilm(source))
-        Builder(
-            builder: (context) => TextButton.icon(
-                  label: const Text('Ouvrir le film'),
-                  icon: const Icon(Icons.open_in_new),
-                  onPressed: () async {
-                    final opened = await openPaper(source);
-                    if (context.mounted && !opened) {
-                      ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
-                          content:
-                              Text('Film indisponible sur cet appareil.')));
-                    }
-                  },
-                ))
-      else
-        const Text('Lecture multimédia indisponible sur cet appareil.'),
-    ]);
+Widget mediaPlayer(Uri source, bool video) => offline
+    ? localMedia(source, video)
+    : Column(children: [
+        if (video && canOpenPaper && isMissionFilm(source))
+          Builder(
+              builder: (context) => TextButton.icon(
+                    label: const Text('Ouvrir le film'),
+                    icon: const Icon(Icons.open_in_new),
+                    onPressed: () async {
+                      final opened = await openPaper(source);
+                      if (context.mounted && !opened) {
+                        ScaffoldMessenger.of(context).showSnackBar(
+                            const SnackBar(
+                                content: Text(
+                                    'Film indisponible sur cet appareil.')));
+                      }
+                    },
+                  ))
+        else
+          const Text('Lecture multimédia indisponible sur cet appareil.'),
+      ]);
 
 /// E025 only supplies a published, unrestricted lesson's summary here.
 /// Do not pass account information, notes or user-authored messages.

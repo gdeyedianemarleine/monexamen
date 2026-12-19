@@ -1,5 +1,7 @@
 import 'dart:js_interop';
 import 'package:flutter/material.dart';
+import 'api_config.dart' show offline;
+import 'learning_live_media_local.dart' show localMedia;
 
 extension type _Media(JSObject _) implements JSObject {
   external set src(String value);
@@ -8,18 +10,21 @@ extension type _Media(JSObject _) implements JSObject {
   external void setAttribute(String name, String value);
 }
 
-Widget mediaPlayer(Uri source, bool video) => SizedBox(
-    height: video ? 250 : 70,
-    child: HtmlElementView.fromTagName(
-        key: ValueKey(source),
-        tagName: video ? 'video' : 'audio',
-        onElementCreated: (element) {
-          _Media(element as JSObject)
-            ..setAttribute('style', 'width:100%;height:100%;object-fit:contain')
-            ..controls = true
-            ..preload = 'none'
-            ..src = source.toString();
-        }));
+Widget mediaPlayer(Uri source, bool video) => offline
+    ? localMedia(source, video)
+    : SizedBox(
+        height: video ? 250 : 70,
+        child: HtmlElementView.fromTagName(
+            key: ValueKey(source),
+            tagName: video ? 'video' : 'audio',
+            onElementCreated: (element) {
+              _Media(element as JSObject)
+                ..setAttribute(
+                    'style', 'width:100%;height:100%;object-fit:contain')
+                ..controls = true
+                ..preload = 'none'
+                ..src = source.toString();
+            }));
 
 @JS('window.speechSynthesis')
 external _Synth? get _synth;

@@ -106,6 +106,60 @@ extension _Access on _StudentState {
   }
 
   List<Widget> access() {
+    if (offline && id <= 6 && id != 2) {
+      final configured = study.exam.isNotEmpty;
+      if (id == 1)
+        return [
+          const _StudyBanner('MISSION Intégrale',
+              'Tes cours et tes documents sont sur cet appareil.',
+              eyebrow: 'HORS LIGNE'),
+          _Continue('Découvrir le parcours', () => finishTour(2)),
+          link(11, 'Accéder au tableau de bord'),
+          link(41, 'Ouvrir les annales'),
+        ];
+      if (id == 4)
+        return [
+          panel(
+              'Un parcours sans compte',
+              configured
+                  ? 'Parcours actuel · ${study.label}'
+                  : 'Choisis ton examen avant de définir tes objectifs.'),
+          link(7, 'Sélectionner le niveau et la série'),
+          link(9, 'Définir mon objectif'),
+          link(10, 'Évaluer mes acquis'),
+        ];
+      if (id == 5)
+        return [
+          panel('Protéger ma vie privée',
+              'Les notes et résultats sont conservés sur ce téléphone. Toute personne qui y a accès peut les consulter. Utilise le verrouillage de ton appareil et ne saisis aucune information personnelle.'),
+          link(13, 'Gérer les données enregistrées'),
+          link(28, 'Vérifier mes notes'),
+        ];
+      if (id == 6)
+        return [
+          panel('Retrouver mes activités',
+              'Retrouve les éléments enregistrés dans ce parcours. Une désinstallation ou un effacement peut les supprimer définitivement.'),
+          link(18, 'Mes favoris'),
+          link(19, 'Parcours récent'),
+          link(38, 'Reprendre mes erreurs'),
+          link(40, 'Tentatives précédentes'),
+        ];
+      return [
+        _StudyBanner(
+          configured ? study.label : 'Mon parcours',
+          'Cette édition fonctionne sans connexion ni compte distant.',
+          eyebrow: 'SUR CET APPAREIL',
+        ),
+        _Continue(configured ? 'Reprendre les révisions' : 'Choisir mon examen',
+            () => finishTour(configured ? 11 : 7)),
+        if (configured) link(7, 'Modifier mon parcours'),
+        panel('Profil local',
+            'Aucun mot de passe ni code de récupération. Les données locales ne sont pas synchronisées. Une suppression des données de l’application peut les effacer. Sur un appareil partagé, les autres utilisateurs peuvent les consulter.',
+            icon: Icons.phone_android_rounded),
+        link(2, 'Découvrir les activités'),
+        link(100, 'Aide hors ligne'),
+      ];
+    }
     switch (id) {
       case 1:
         return [
@@ -161,15 +215,19 @@ extension _Access on _StudentState {
           LinearProgressIndicator(value: (step + 1) / 3),
           Text('Étape ${step + 1} sur 3 · Français'),
           action(
-              step == 2 ? 'Créer un compte' : 'Suivant',
+              step == 2
+                  ? (offline ? 'Choisir mon examen' : 'Créer un compte')
+                  : 'Suivant',
               () => step == 2
-                  ? finishTour(4)
+                  ? finishTour(offline ? 7 : 4)
                   : MediaQuery.disableAnimationsOf(context)
                       ? pages.jumpToPage(step + 1)
                       : pages.nextPage(
                           duration: const Duration(milliseconds: 220),
                           curve: Curves.easeOut)),
-          action('Passer à la connexion', () => finishTour(3), secondary: true),
+          action(offline ? 'Passer la découverte' : 'Passer à la connexion',
+              () => finishTour(offline ? 7 : 3),
+              secondary: true),
         ];
       case 3:
       case 4:

@@ -127,6 +127,13 @@ class _ClassDocumentsPageState extends State<ClassDocumentsPage> {
   @override
   Widget build(BuildContext context) => Scaffold(
       appBar: AppBar(title: const Text('Documents de classe'), actions: [
+        if (offline)
+          IconButton(
+              tooltip: 'Tous les documents numérisés',
+              icon: const Icon(Icons.library_books_outlined),
+              onPressed: () => Navigator.of(context).push(
+                  MaterialPageRoute<void>(
+                      builder: (_) => const ScanLibrary()))),
         IconButton(
             tooltip: 'Actualiser',
             onPressed: refresh,
@@ -149,10 +156,15 @@ class _ClassDocumentsPageState extends State<ClassDocumentsPage> {
                               child: Column(
                                   mainAxisSize: MainAxisSize.min,
                                   children: [
-                                const Icon(Icons.cloud_off_outlined, size: 40),
+                                const Icon(
+                                    offline
+                                        ? Icons.folder_off_outlined
+                                        : Icons.cloud_off_outlined,
+                                    size: 40),
                                 const SizedBox(height: 12),
-                                const Text(
-                                    'Bibliothèque indisponible pour le moment.'),
+                                const Text(offline
+                                    ? 'Bibliothèque hors ligne absente ou illisible.'
+                                    : 'Bibliothèque indisponible pour le moment.'),
                                 TextButton(
                                     onPressed: refresh,
                                     child: const Text('Réessayer'))
@@ -270,4 +282,65 @@ class _ClassDocumentsPageState extends State<ClassDocumentsPage> {
                                                   title: row.title)))));
                             });
                       })))));
+}
+
+/// A complete shelf, including the source volumes and progressions that are
+/// not assigned to any one class. No source URLs are shown.
+class ScanLibrary extends StatefulWidget {
+  const ScanLibrary({super.key});
+  @override
+  State<ScanLibrary> createState() => _ScanLibraryState();
+}
+
+class _ScanLibraryState extends State<ScanLibrary> {
+  final catalog = rootBundle
+      .loadString('assets/scans_catalog.json')
+      .then((text) => (jsonDecode(text) as List).cast<Map<String, dynamic>>());
+  String query = '';
+  @override
+  Widget build(BuildContext context) => Scaffold(
+      appBar: AppBar(title: const Text('Tous les documents')),
+      body: SafeArea(
+          child: FutureBuilder<List<Map<String, dynamic>>>(
+              future: catalog,
+              builder: (context, snapshot) {
+                if (snapshot.hasError)
+                  return const Center(child: Text('Index illisible.'));
+                if (!snapshot.hasData)
+                  return const Center(child: CircularProgressIndicator());
+                final words = _plain(query).split(' ');
+                final docs = snapshot.data!
+                    .where((d) => words.every(_plain(d['title']).contains))
+                    .toList();
+                final pages =
+                    docs.fold<int>(0, (s, d) => s + (d['pages'] as int));
+                return Column(children: [
+                  Padding(
+                      padding: const EdgeInsets.all(14),
+                      child: TextField(
+                          decoration: const InputDecoration(
+                              prefixIcon: Icon(Icons.search),
+                              labelText: 'Titre, matière ou année'),
+                          onChanged: (text) => setState(() => query = text))),
+                  Text('${docs.length} documents · $pages pages'),
+                  Expanded(
+                      child: ListView.builder(
+                          key: ValueKey(query),
+                          itemCount: docs.length,
+                          itemBuilder: (context, i) {
+                            final doc = docs[i];
+                            return ListTile(
+                                leading: const Icon(Icons.menu_book_outlined),
+                                title: Text(doc['title']),
+                                subtitle: Text('${doc["pages"]} pages'),
+                                trailing: const Icon(Icons.chevron_right),
+                                onTap: () => Navigator.of(context).push(
+                                    MaterialPageRoute<void>(
+                                        builder: (_) => DocumentReader(
+                                            document: DocumentRef._(
+                                                doc['id'], doc['pages'], 1),
+                                            title: doc['title']))));
+                          }))
+                ]);
+              })));
 }

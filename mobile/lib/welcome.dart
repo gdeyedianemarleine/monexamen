@@ -5,6 +5,7 @@ import 'package:flutter/services.dart';
 import 'package:http/http.dart' show ClientException;
 import 'package:shared_preferences/shared_preferences.dart';
 import 'account.dart';
+import 'api_config.dart' show offline;
 import 'series.dart' show bacSeries;
 import 'study.dart';
 
@@ -47,15 +48,26 @@ class _WelcomeFlowState extends State<WelcomeFlow> {
   @override
   void initState() {
     super.initState();
-    account.addListener(onSession);
+    if (offline) {
+      study.addListener(onLocalClear);
+    } else {
+      account.addListener(onSession);
+    }
     initialize();
   }
 
   @override
   void dispose() {
+    study.removeListener(onLocalClear);
     account.removeListener(onSession);
     recovery = '';
     super.dispose();
+  }
+
+  void onLocalClear() {
+    if (stage == _Stage.ready && study.exam.isEmpty) {
+      setState(() => stage = _Stage.choice);
+    }
   }
 
   void onSession() {
@@ -77,6 +89,13 @@ class _WelcomeFlowState extends State<WelcomeFlow> {
 
   SharedPreferences? preferences;
   Future<void> initialize() async {
+    if (offline) {
+      await study.load();
+      if (mounted)
+        setState(
+            () => stage = study.exam.isEmpty ? _Stage.choice : _Stage.ready);
+      return;
+    }
     bool seen = false;
     try {
       preferences = await SharedPreferences.getInstance();

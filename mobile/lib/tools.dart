@@ -10,6 +10,14 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'lab.dart';
 import 'lab3d.dart';
 import 'billing.dart';
+import 'api_config.dart' show offline;
+import 'help_labels.dart';
+import 'campus_index.dart' show offlineLabels;
+import 'family_labels.dart' show familyLabels;
+import 'school_labels.dart' show schoolLabels;
+import 'review_labels.dart' show reviewLabels;
+import 'audit_labels.dart' show auditLabels;
+import 'offline_catalog.dart' show offlineDocuments;
 import 'speech_field.dart';
 import 'account.dart' show account;
 import 'practice.dart';
@@ -250,7 +258,7 @@ class _Panel extends State<_Workspace> {
     if (!connected && (group == 0 || id == 90 || id == 61)) this.initSearch();
     if (group == 1 || (id >= 71 && id <= 74)) this.initExam();
     if (id == 88) this.restoreDesk();
-    if (group == 4 && id != 100) this.restorePass();
+    if (!offline && group == 4 && id != 100) this.restorePass();
   }
 
   @override
@@ -375,20 +383,33 @@ class _Panel extends State<_Workspace> {
     }
   }
 
-  String heading(int index) => connected
-      ? switch (index) {
-          51 => 'Recherche dans mes cours',
-          54 => 'Photo d’un énoncé',
-          55 => 'Relire ma transcription',
-          56 => 'Analyse de texte',
-          58 => 'Archives du guide',
-          59 => 'Passages cités',
-          60 => 'Préférences du guide',
-          63 => 'Inscription personnelle',
-          70 => 'Signaler une question',
-          _ => _titles[index - 51]
-        }
-      : _titles[index - 51];
+  String heading(int index) => offline && index >= 71 && index <= 74
+      ? const [
+          'Mes records',
+          'Mes disciplines',
+          'Mes activités',
+          'Mes parcours'
+        ][index - 71]
+      : offline && helpLabels.containsKey(index)
+          ? helpLabels[index]!
+          : offline && index == 57
+              ? 'Question écrite'
+              : offline && index == 70
+                  ? 'Note de relecture'
+                  : connected
+                      ? switch (index) {
+                          51 => 'Recherche dans mes cours',
+                          54 => 'Photo d’un énoncé',
+                          55 => 'Relire ma transcription',
+                          56 => 'Analyse de texte',
+                          58 => 'Archives du guide',
+                          59 => 'Passages cités',
+                          60 => 'Préférences du guide',
+                          63 => 'Inscription personnelle',
+                          70 => 'Signaler une question',
+                          _ => _titles[index - 51]
+                        }
+                      : _titles[index - 51];
 
   @override
   Widget build(BuildContext context) {
@@ -404,6 +425,7 @@ class _Panel extends State<_Workspace> {
       1 => this.examPages(),
       2 => this.challengePages(),
       3 => this.workshopPages(),
+      4 when offline => this.localHelp(),
       4 when id == 100 => <Widget>[_SupportPanel(panel: this)],
       _ => this.passPages(),
     };
@@ -413,8 +435,11 @@ class _Panel extends State<_Workspace> {
               onPressed: () => go(0),
               icon: const Icon(Icons.grid_view_rounded),
               tooltip: connected ? 'Accueil' : 'Index'),
-          title:
-              Text(connected && group == 0 ? 'Guide de cours' : _groups[group]),
+          title: Text(offline && group == 4
+              ? 'Accès et aide'
+              : connected && group == 0
+                  ? 'Guide de cours'
+                  : _groups[group]),
           actions: [
             IconButton(
                 tooltip: 'Rechercher',
@@ -463,13 +488,17 @@ class _Panel extends State<_Workspace> {
                                               fontWeight: FontWeight.w800,
                                               fontSize: 26)),
                                       const SizedBox(height: 8),
-                                      Text(id == 100
-                                          ? "Écris à l’assistance et retrouve ici les réponses de l’équipe."
-                                          : id == 57
-                                              ? 'Dictée facultative dans le navigateur • vérifie le texte avant de le transmettre au guide.'
-                                              : connected && group == 1
-                                                  ? 'Entraînement privé · copie en mémoire pendant cette session · heure d’Abidjan'
-                                                  : _messages[group]),
+                                      Text(offline && group == 4
+                                          ? 'Édition hors ligne · aucun achat ni envoi'
+                                          : offline && id == 57
+                                              ? 'Saisis ta question pour retrouver les passages de tes cours.'
+                                              : id == 100
+                                                  ? "Écris à l’assistance et retrouve ici les réponses de l’équipe."
+                                                  : id == 57
+                                                      ? 'Dictée facultative dans le navigateur • vérifie le texte avant de le transmettre au guide.'
+                                                      : connected && group == 1
+                                                          ? 'Entraînement privé · copie en mémoire pendant cette session · heure d’Abidjan'
+                                                          : _messages[group]),
                                     ]))),
                         if (notice.isNotEmpty)
                           Padding(
@@ -485,7 +514,12 @@ class _Panel extends State<_Workspace> {
                               child: w),
                         const SizedBox(height: 20),
                         ExpansionTile(
-                            title: Text('Explorer · ${_groups[group]}'),
+                            key: PageStorageKey('explore-$id'),
+                            title: Text(offline && group == 4
+                                ? 'Autres ressources hors ligne'
+                                : offline && group == 0
+                                    ? 'Autres outils du guide'
+                                    : 'Explorer · ${_groups[group]}'),
                             children: [
                               for (int n = 51 + group * 10;
                                   n <= 60 + group * 10;

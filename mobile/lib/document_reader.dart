@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:http/http.dart' as http;
 
+import 'api_config.dart' show offline;
 import 'paper_uri.dart';
 import 'series.dart' show bacSeries;
 
@@ -55,7 +56,7 @@ class DocumentRef {
   }
 }
 
-/// Download public pages without account headers or redirects. A failed request
+/// Load bundled scans or download public pages without account headers or redirects. A failed request
 /// never replaces an earlier page or reveals storage paths to the user.
 Future<Uint8List> fetchDocumentPage(DocumentRef ref, int number,
     {http.Client? client}) async {
@@ -72,6 +73,15 @@ Future<Uint8List> fetchDocumentPage(DocumentRef ref, int number,
 
 Future<Uint8List> _download(
     Uri url, String mime, int limit, http.Client? client) async {
+  if (offline) {
+    // These files are injected after the Flutter build, outside AssetManifest.
+    // Only paths built from a validated document ID and page or fixed index
+    // names reach this function. Never fall back to the network in this mode.
+    final path = url.path.substring('/documents/'.length);
+    final data = await rootBundle.load('assets/scans/$path');
+    if (data.lengthInBytes > limit) throw const FormatException();
+    return Uint8List.sublistView(data);
+  }
   final transport = client ?? http.Client();
   const timeout = Duration(seconds: 18);
 
@@ -113,17 +123,21 @@ class DocumentLookup {
   Future<DocumentRef?> resolve(String source, AssetBundle bundle) async {
     final uri = Uri.tryParse(source);
     if (uri == null || !isPaperUri(uri)) return null;
-    try {
-      final local = await bundle.loadStructuredData<DocumentIndex>(
-          'assets/documents.json', DocumentIndex.parse);
-      final found = local.resolve(source);
-      if (found != null) return found;
-    } catch (_) {
-      // An out-of-date local catalogue must not prevent a public update.
+    // The bundled scan index is authoritative for this edition. The online
+    // catalogue may reference scans intentionally omitted from the package.
+    if (!offline) {
+      try {
+        final local = await bundle.loadStructuredData<DocumentIndex>(
+            'assets/documents.json', DocumentIndex.parse);
+        final found = local.resolve(source);
+        if (found != null) return found;
+      } catch (_) {
+        // An out-of-date local catalogue must not prevent a public update.
+      }
     }
     final now = DateTime.now();
     if (_pending == null ||
-        now.difference(_updated!) > const Duration(minutes: 5)) {
+        (!offline && now.difference(_updated!) > const Duration(minutes: 5))) {
       _updated = now;
       _pending = fetch();
     }
@@ -176,31 +190,35 @@ class _DocumentButtonState extends State<DocumentButton> {
   }
 
   @override
-  Widget build(BuildContext context) => FutureBuilder<
-          ({DocumentRef? ref, bool failed})>(
-      future: reference,
-      builder: (context, snapshot) {
-        if (snapshot.connectionState != ConnectionState.done)
-          return const Text('Vérification du document…');
-        if (snapshot.data?.failed != false)
-          return TextButton.icon(
-              onPressed: () => setState(resolve),
-              icon: const Icon(Icons.refresh),
-              label: const Text('Document indisponible. Réessayer'));
-        final ref = snapshot.data?.ref;
-        if (ref == null)
-          return const Row(mainAxisSize: MainAxisSize.min, children: [
-            Icon(Icons.file_present_outlined, size: 20),
-            SizedBox(width: 8),
-            Flexible(child: Text('Document indisponible dans cette édition.')),
-          ]);
-        return FilledButton.icon(
-            icon: const Icon(Icons.menu_book_rounded),
-            label: const Text('Lire le document'),
-            onPressed: () => Navigator.of(context).push(MaterialPageRoute<void>(
-                builder: (_) =>
-                    DocumentReader(document: ref, title: widget.title))));
-      });
+  Widget build(BuildContext context) =>
+      FutureBuilder<({DocumentRef? ref, bool failed})>(
+          future: reference,
+          builder: (context, snapshot) {
+            if (snapshot.connectionState != ConnectionState.done)
+              return const Text('Vérification du document…');
+            if (snapshot.data?.failed != false)
+              return TextButton.icon(
+                  onPressed: () => setState(resolve),
+                  icon: const Icon(Icons.refresh),
+                  label: const Text('Document indisponible. Réessayer'));
+            final ref = snapshot.data?.ref;
+            if (ref == null)
+              return const Row(mainAxisSize: MainAxisSize.min, children: [
+                Icon(Icons.file_present_outlined, size: 20),
+                SizedBox(width: 8),
+                Flexible(
+                    child: Text(offline
+                        ? 'Référence seule · document non inclus dans cette édition hors ligne.'
+                        : 'Document indisponible dans cette édition.')),
+              ]);
+            return FilledButton.icon(
+                icon: const Icon(Icons.menu_book_rounded),
+                label: const Text('Lire le document'),
+                onPressed: () => Navigator.of(context).push(
+                    MaterialPageRoute<void>(
+                        builder: (_) => DocumentReader(
+                            document: ref, title: widget.title))));
+          });
 }
 
 class DocumentReader extends StatefulWidget {
@@ -324,10 +342,16 @@ class _DocumentReaderState extends State<DocumentReader> {
       child: SingleChildScrollView(
           padding: const EdgeInsets.all(18),
           child: Column(mainAxisSize: MainAxisSize.min, children: [
-            const Icon(Icons.cloud_off_outlined, size: 36),
+            const Icon(
+                offline
+                    ? Icons.broken_image_outlined
+                    : Icons.cloud_off_outlined,
+                size: 36),
             const SizedBox(height: 10),
             Text(
-                'Page $page indisponible. Vérifie ta connexion ou essaie une autre page.',
+                offline
+                    ? 'Page $page indisponible dans cette édition hors ligne. Essaie une autre page.'
+                    : 'Page $page indisponible. Vérifie ta connexion ou essaie une autre page.',
                 textAlign: TextAlign.center),
             const SizedBox(height: 14),
             FilledButton.icon(

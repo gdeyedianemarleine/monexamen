@@ -161,7 +161,9 @@ class _Ink extends CustomPainter {
 extension _WorkshopPages on _Panel {
   _Desk get desk => s.desk;
   bool _rememberDesk(SharedPreferences prefs) {
-    if (!identical(s, _session) || s.owner != account.id) return false;
+    final current =
+        identical(s, _session) || (offline && identical(s, _session.connected));
+    if (!current || s.owner != account.id) return false;
     if (s.owner != null) return true;
     try {
       final raw = prefs.getString('student.v2.guest');
@@ -208,8 +210,9 @@ extension _WorkshopPages on _Panel {
       final prefs = await SharedPreferences.getInstance();
       if (!_rememberDesk(prefs)) {
         if (mounted && announce) {
-          report(
-              'Note en mémoire uniquement. Active la mémorisation du mode invité dans ton profil pour la conserver.');
+          report(offline
+              ? 'Note temporaire. Dans Préférences, active la mémorisation des notes, puis enregistre la fiche.'
+              : 'Note en mémoire uniquement. Active la mémorisation du mode invité dans ton profil pour la conserver.');
         }
         return;
       }
@@ -418,6 +421,11 @@ extension _WorkshopPages on _Panel {
         return [
           card([
             title('Ma fiche personnelle'),
+            if (offline) ...[
+              text(
+                  'Ta fiche reste temporaire si tu n’as pas activé la mémorisation des notes sur cet appareil.'),
+              link(13, 'Préférences de stockage'),
+            ],
             choices('folder', ['Sciences', 'Langues', 'Autres'],
                 onChange: (_) => saveDesk()),
             input('note', 'Mes annotations',
@@ -477,7 +485,17 @@ extension _WorkshopPages on _Panel {
       default:
         final query = getValue('global').trim().toLowerCase();
         final area = getValue('area', 'Tout');
-        final books = (_books ?? <_Doc>[]).where((doc) =>
+        String localName(int n) {
+          if (!offline) return catalog.titles[n - 1];
+          return helpLabels[n] ??
+              familyLabels[n] ??
+              reviewLabels[n] ??
+              schoolLabels[n] ??
+              auditLabels[n] ??
+              offlineLabels[n] ??
+              catalog.titles[n - 1];
+        }
+        final books = (library ?? <_Doc>[]).where((doc) =>
             area != 'Ateliers' &&
             query.isNotEmpty &&
             _normal('${doc["title"]} ${doc["subject"]} ${doc["skill"]}')
@@ -487,7 +505,7 @@ extension _WorkshopPages on _Panel {
             if ((area == 'Tout' ||
                     (area == 'Ateliers' && i >= 80 && i < 90) ||
                     (area == 'Cours' && i >= 20 && i < 30)) &&
-                ('e${(i + 1).toString().padLeft(3, "0")} ${catalog.titles[i]}')
+                ('e${(i + 1).toString().padLeft(3, "0")} ${localName(i + 1)}')
                     .toLowerCase()
                     .contains(query))
               i + 1
@@ -510,7 +528,7 @@ extension _WorkshopPages on _Panel {
           for (final n in hits)
             if (n != 90)
               ListTile(
-                  title: Text(catalog.titles[n - 1]),
+                  title: Text(localName(n)),
                   subtitle: Text('E${n.toString().padLeft(3, "0")}'),
                   trailing: const Icon(Icons.arrow_forward),
                   onTap: () => go(n))

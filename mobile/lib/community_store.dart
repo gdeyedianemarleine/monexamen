@@ -2,7 +2,8 @@ part of 'community.dart';
 
 /// Local workspace only. Credentials live in _ServerPanelState, never here.
 class _LocalStore {
-  static const storageKey = 'mission.community.v1';
+  static const storageKey =
+      offline ? 'mission.community.offline.v1' : 'mission.community.v1';
   final values = <String, String>{};
   final records = <String, List<String>>{};
   final audit = <String>['Système · Création du journal local'];

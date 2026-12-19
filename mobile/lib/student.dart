@@ -1,6 +1,7 @@
 import 'study.dart';
 import 'series.dart' show bacSeries;
-import 'api_config.dart' show live, endpoint;
+import 'api_config.dart' show live, endpoint, offline;
+import 'offline_catalog.dart';
 import 'tools.dart' show clearWorkspace;
 import 'design.dart';
 import 'dart:async';
@@ -32,10 +33,10 @@ const _titles = [
   '',
   'Démarrage',
   'Découverte',
-  'Connexion',
-  'Inscription',
-  'Code de récupération',
-  'Récupération',
+  offline ? 'Profil local' : 'Connexion',
+  offline ? 'Configurer mes révisions' : 'Inscription',
+  offline ? 'Confidentialité locale' : 'Code de récupération',
+  offline ? 'Retrouver mes activités' : 'Récupération',
   'Choix de l’examen',
   'Série',
   'Objectif initial',
@@ -53,7 +54,7 @@ const _titles = [
   'Matières',
   'Chapitres',
   'Leçon',
-  'Vidéo',
+  offline ? 'Animations scientifiques' : 'Vidéo',
   'Audio',
   'Document PDF',
   'Synthèse',
@@ -166,7 +167,7 @@ class _StudentState extends State<_Student> with WidgetsBindingObserver {
       _issued = null;
     }
     if (!s.ready) await s.loading;
-    if (live && s.current && study.exam.isNotEmpty) {
+    if ((live || offline) && s.current && study.exam.isNotEmpty) {
       s.values['exam'] = study.exam;
       s.values['series'] = study.series;
       if (id >= 41 && id <= 44 && (_paperFilters[s] == null || id == 41)) {

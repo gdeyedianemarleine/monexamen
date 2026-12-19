@@ -1,4 +1,5 @@
 import 'dart:convert';
+import 'api_config.dart' show offline;
 import 'package:http/http.dart' as http;
 
 /// Talks only to the configured application server. Credentials are passed per
@@ -9,6 +10,9 @@ class LessonGateway {
 
   Future<Map<String, dynamic>> request(String key,
       [Map<String, dynamic>? body]) async {
+    if (offline)
+      throw const LessonFailure(
+          0, 'Les échanges en ligne sont désactivés dans cette édition.');
     if (key.isEmpty || !RegExp(r'^[!-~]+$').hasMatch(key)) {
       throw const LessonFailure(401, 'Clé absente ou invalide.');
     }

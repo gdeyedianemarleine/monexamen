@@ -195,6 +195,33 @@ extension _ExamPages on _Panel {
     update();
   }
 
+  List<Widget> localReview(_Exam e) {
+    if (e.items.isEmpty) return [link(61)];
+    final labels = [for (var i = 1; i <= e.items.length; i++) 'Q$i'];
+    final selected = math.max(0, labels.indexOf(getValue('contest', 'Q1')));
+    final question = e.items[selected];
+    final note = 'annotation$selected';
+    return [
+      card([
+        title('Préparer une question pour mon enseignant'),
+        text(
+            'Cette note reste dans la session. Copie-la pour la conserver. Aucun message ne sera envoyé.'),
+        choices('contest', labels),
+        text(question.$1),
+        text('Correction proposée · ${question.$2} · ${question.$3}'),
+        input(note, 'Point à vérifier', lines: 3, live: true),
+        button(
+            'Copier la note',
+            getValue(note).trim().isEmpty
+                ? null
+                : () => copy(
+                    '${e.paper} · ${labels[selected]}\n${question.$1}\n${getValue(note)}'),
+            primary: true),
+        link(69, 'Relire la correction'),
+      ])
+    ];
+  }
+
   List<Widget> reportQuestion(_Exam e) {
     final selected = getValue('contest', 'Q1');
     final index = int.parse(selected.substring(1)) - 1;
@@ -257,7 +284,7 @@ extension _ExamPages on _Panel {
         !e.done ||
         e.published ||
         e.publishing ||
-        s.owner == null ||
+        (!offline && s.owner == null) ||
         s.owner != account.id) return;
     e.publishing = true;
     update();
@@ -284,8 +311,9 @@ extension _ExamPages on _Panel {
     return [
       card([
         title('Mes notes enregistrées · ${study.label}'),
-        text(
-            'Résultats personnels parmi les 200 dernières activités du compte.'),
+        text(offline
+            ? 'Résultats enregistrés sur cet appareil.'
+            : 'Résultats personnels parmi les 200 dernières activités du compte.'),
         for (final r in grades.take(5))
           ListTile(
               contentPadding: EdgeInsets.zero,
@@ -402,6 +430,7 @@ extension _ExamPages on _Panel {
           }
           s.values.removeWhere((k, _) =>
               k.startsWith('answer') ||
+              k.startsWith('annotation') ||
               ['reason', 'proof', 'contest'].contains(k));
           writeExam();
           go(63);
@@ -424,7 +453,7 @@ extension _ExamPages on _Panel {
             card([
               title('Composer une nouvelle épreuve'),
               text(connected
-                  ? '${study.label} · 15 minutes · jusqu’à 15 questions tirées des cours. La copie reste en mémoire durant la session. Tu pourras enregistrer la note sur ton compte après la remise.'
+                  ? '${study.label} · 15 minutes · jusqu’à 15 questions tirées des cours. La copie reste en mémoire durant la session. Tu pourras enregistrer la note dans ton parcours après la remise.'
                   : 'Les notes précédentes sont conservées.'),
               if (!connected) choices('examLevel', ['BEPC', 'BAC']),
               choices('examSubject', subjects),
@@ -674,12 +703,13 @@ extension _ExamPages on _Panel {
             text('Reçu ${e.receipt} • hors classement'),
             text(
                 '${e.hits} / ${e.items.length} réponses justes · ${e.blanks} sans réponse'),
-            if (connected && s.owner != null)
+            if (connected && (offline || s.owner != null))
               if (e.published)
                 text('Note enregistrée dans ton parcours.')
               else ...[
-                text(
-                    'Enregistrer la matière et le score sur ton compte ? Les questions et les réponses restent sur cet appareil.'),
+                text(offline
+                    ? 'Conserver la matière et le score dans ton parcours sur cet appareil ?'
+                    : 'Enregistrer la matière et le score sur ton compte ? Les questions et les réponses restent sur cet appareil.'),
                 button(e.publishing ? 'Enregistrement…' : 'Enregistrer ma note',
                     e.publishing ? null : () => saveGrade(e),
                     primary: true),
@@ -705,13 +735,19 @@ extension _ExamPages on _Panel {
               text('Ta réponse • ${e.answers[j].isEmpty ? "—" : e.answers[j]}'),
               text(
                   'Réponse attendue • ${e.items[j].$2}. ${e.items[j].$3} · Barème de ${_format(20 / e.items.length)} points.'),
-              button(connected ? 'Signaler' : 'Contester', () {
+              button(
+                  offline
+                      ? 'Annoter'
+                      : connected
+                          ? 'Signaler'
+                          : 'Contester', () {
                 put('contest', 'Q${j + 1}');
                 go(70);
               })
             ])
         ];
       default:
+        if (offline) return localReview(e);
         if (connected) return reportQuestion(e);
         return [
           card([

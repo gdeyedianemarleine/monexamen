@@ -5,8 +5,11 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'account.dart';
 import 'api_config.dart';
+import 'offline_catalog.dart';
+import 'tools.dart' show courseWorkspace;
+import 'learning_live_media_local.dart' show OfflineAnimations;
 import 'campus_feed.dart';
-import 'document_reader.dart' show ClassDocumentsPage;
+import 'document_reader.dart' show ClassDocumentsPage, ScanLibrary;
 import 'community_live.dart';
 import 'design.dart';
 import 'directory.dart' show liveRoute, screenFor, Laboratory;
@@ -36,7 +39,8 @@ const _icons = [
 bool connectedRoute(int id) =>
     id >= 1 &&
     id <= 150 &&
-    (const {1, 2, 11, 89, 90}.contains(id) ||
+    (offline ||
+        const {1, 2, 11, 89, 90}.contains(id) ||
         liveRoute(id) ||
         learningRoutes.contains(id) ||
         activityRoutes.contains(id) ||
@@ -56,10 +60,11 @@ class _CampusState extends State<Campus> {
   int tab = 0;
   int refreshId = 0;
   String kind = 'Cours', subject = '';
-  String get savedKey => '$owner/campus/favorites';
-  String get recentKey => '$owner/campus/history';
+  String get savedKey => '${offline ? endpoint : owner}/campus/favorites';
+  String get recentKey => '${offline ? endpoint : owner}/campus/history';
   List<String> saved = [], recent = [];
-  bool get current => mounted && owner != null && account.id == owner;
+  bool get current =>
+      mounted && (offline || owner != null && account.id == owner);
   @override
   void initState() {
     super.initState();
@@ -78,6 +83,15 @@ class _CampusState extends State<Campus> {
       store = prefs;
       saved = prefs.getStringList(savedKey) ?? [];
       recent = prefs.getStringList(recentKey) ?? [];
+      if (offline) {
+        final documents = await offlineRows();
+        if (!current || refreshId != id) return;
+        setState(() {
+          rows = documents;
+          loading = false;
+        });
+        return;
+      }
       final uri = Uri.parse(endpoint);
       final res = await http.get(uri).timeout(const Duration(seconds: 20));
       if (!current || refreshId != id) return;
@@ -121,6 +135,20 @@ class _CampusState extends State<Campus> {
     if (!current) return;
     if (id == 153) {
       push(CampusIndex(go));
+      return;
+    }
+    if (offline && id >= 1 && id <= 150 && !const {7, 8, 11, 12}.contains(id)) {
+      final page = switch (id) {
+        24 => const OfflineAnimations(),
+        26 => const ScanLibrary(),
+        >= 51 && <= 90 => courseWorkspace(id, go, [
+            for (final row in rows)
+              if (matchesSeries(row, study.exam, study.series))
+                row['content'] as _Row
+          ]),
+        _ => screenFor(id, go),
+      };
+      push(page, name: '/$id');
       return;
     }
     if (id == 1) {
@@ -284,7 +312,9 @@ class _CampusState extends State<Campus> {
                 ? Center(
                     child: Column(mainAxisSize: MainAxisSize.min, children: [
                     const Icon(Icons.cloud_off_outlined, size: 48),
-                    const Text('Le catalogue ne répond pas.'),
+                    const Text(offline
+                        ? 'Lecture du catalogue local impossible.'
+                        : 'Le catalogue ne répond pas.'),
                     TextButton(
                         onPressed: () => go(20),
                         child: const Text('Mes cours téléchargés')),
@@ -369,6 +399,33 @@ class _CampusState extends State<Campus> {
                       child: ConstrainedBox(
                           constraints: const BoxConstraints(maxWidth: 920),
                           child: Column(children: [
+                            if (offline && tab == 0)
+                              Padding(
+                                  padding: const EdgeInsets.symmetric(
+                                      horizontal: 14),
+                                  child: Row(children: [
+                                    const Icon(Icons.offline_pin_outlined,
+                                        color: iris, size: 18),
+                                    const SizedBox(width: 6),
+                                    Expanded(
+                                        child: Text(
+                                            loading
+                                                ? 'Hors ligne'
+                                                : '${filtered.length} cours · ${study.label}',
+                                            style: Theme.of(context)
+                                                .textTheme
+                                                .labelMedium)),
+                                    Flexible(
+                                        flex: 2,
+                                        child: TextButton.icon(
+                                            onPressed:
+                                                loading ? null : () => go(153),
+                                            icon:
+                                                const Icon(Icons.apps_rounded),
+                                            label: const Text(
+                                                'Tous les espaces',
+                                                textAlign: TextAlign.center)))
+                                  ])),
                             if (premiumUnavailable && !loading && !failed)
                               ListTile(
                                   title: const Text('Pass non vérifié'),
@@ -454,31 +511,48 @@ class _Profile extends StatelessWidget {
             onTap: () => go(14)),
         ListTile(
             leading: const Icon(Icons.download_outlined),
-            title: const Text('Cours téléchargés'),
+            title: const Text(
+                offline ? 'Ressources locales' : 'Cours téléchargés'),
             onTap: () => go(20)),
         FilledButton.icon(
             onPressed: () => go(153),
             icon: const Icon(Icons.apps_rounded),
             label: const Text('Tous les espaces')),
-        CommunityShortcuts(go: go),
+        if (offline)
+          ListTile(
+              leading: const Icon(Icons.movie_outlined),
+              title: const Text('Animations scientifiques'),
+              onTap: () => go(24))
+        else
+          CommunityShortcuts(go: go),
         for (final item in [
           ('Mes objectifs', 17, Icons.flag_outlined),
-          ('Pass et abonnements', 91, Icons.local_activity_outlined),
-          ('Assistance', 100, Icons.forum_outlined),
-          ('Préférences et sauvegarde', 13, Icons.shield_outlined)
+          if (!offline)
+            ('Pass et abonnements', 91, Icons.local_activity_outlined),
+          (
+            offline ? 'Aide hors ligne' : 'Assistance',
+            100,
+            Icons.forum_outlined
+          ),
+          (
+            offline ? 'Données sur cet appareil' : 'Préférences et sauvegarde',
+            13,
+            Icons.shield_outlined
+          )
         ])
           ListTile(
               leading: Icon(item.$3),
               title: Text(item.$1),
               onTap: () => go(item.$2)),
-        TextButton.icon(
-            icon: const Icon(Icons.logout),
-            label: const Text('Se déconnecter'),
-            onPressed: () async {
-              try {
-                await account.logout();
-              } catch (_) {/* La session locale est déjà fermée. */}
-            }),
+        if (!offline)
+          TextButton.icon(
+              icon: const Icon(Icons.logout),
+              label: const Text('Se déconnecter'),
+              onPressed: () async {
+                try {
+                  await account.logout();
+                } catch (_) {/* La session locale est déjà fermée. */}
+              }),
       ]);
 }
 
@@ -539,10 +613,13 @@ class _Toolkit extends StatelessWidget {
                 iconColor: Colors.white,
                 leading: const Icon(Icons.view_in_ar_rounded),
                 title: const Text('Laboratoire 3D'),
-                subtitle: const Text('Décris ton expérience à l’assistant'),
+                subtitle: const Text(offline
+                    ? 'Explore les expériences interactives'
+                    : 'Décris ton expérience à l’assistant'),
                 onTap: () => open('Labo'))),
         for (final item in [
           ('Tous les espaces', 153, Icons.apps_rounded),
+          if (offline) ('Animations scientifiques', 24, Icons.movie_outlined),
           ('Guide de révision', 51, Icons.chat_bubble_outline),
           ('Examens blancs', 61, Icons.timer_outlined),
           ('Mes défis', 75, Icons.emoji_events_outlined),

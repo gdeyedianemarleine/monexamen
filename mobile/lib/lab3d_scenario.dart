@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'dart:math';
 import 'package:flutter/material.dart';
 import 'account.dart';
+import 'api_config.dart' show offline;
 import 'lab3d_model.dart';
 
 class LabScenario {
@@ -127,6 +128,7 @@ class _ScenarioPickerState extends State<ScenarioPicker> {
   String? error;
   bool waiting = false;
   Future<void> online() async {
+    if (offline) return;
     final owner = account.id;
     if (owner == null) {
       setState(() => error =
@@ -207,10 +209,11 @@ class _ScenarioPickerState extends State<ScenarioPicker> {
                         context, LabScenario.local(widget.scene, goal)),
                 icon: const Icon(Icons.shuffle),
                 label: const Text('Générer hors ligne')),
-            OutlinedButton.icon(
-                onPressed: waiting ? null : online,
-                icon: const Icon(Icons.auto_awesome),
-                label: const Text('Générer avec l’IA en ligne')),
+            if (!offline)
+              OutlinedButton.icon(
+                  onPressed: waiting ? null : online,
+                  icon: const Icon(Icons.auto_awesome),
+                  label: const Text('Générer avec l’IA en ligne')),
             if (waiting) const LinearProgressIndicator(),
             if (error != null)
               Semantics(
@@ -219,7 +222,8 @@ class _ScenarioPickerState extends State<ScenarioPicker> {
                       style: TextStyle(
                           color: Theme.of(context).colorScheme.error))),
             const SizedBox(height: 8),
-            const Text(
-                'Hors ligne, les paramètres sont tirés localement. En ligne, une IA propose le contexte et les réglages après ton accord.'),
+            const Text(offline
+                ? 'Les paramètres et les réponses sont calculés sur cet appareil.'
+                : 'Hors ligne, les paramètres sont tirés localement. En ligne, une IA propose le contexte et les réglages après ton accord.'),
           ])));
 }

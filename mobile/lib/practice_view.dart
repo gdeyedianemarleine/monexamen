@@ -560,7 +560,9 @@ extension _PracticeViews on _PracticeState {
           child: Text(
               switch (_save) {
                 _Save.pending => 'Enregistrement du bilan…',
-                _Save.done => 'Bilan enregistré.',
+                _Save.done => offline
+                    ? 'Bilan enregistré sur cet appareil.'
+                    : 'Bilan enregistré.',
                 _Save.failed =>
                   'Enregistrement non confirmé. Consulte le corrigé avant de quitter.',
               },

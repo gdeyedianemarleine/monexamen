@@ -14,12 +14,18 @@ fun setting(name: String): String =
     System.getenv(name)?.takeIf { it.isNotBlank() } ?: error("Variable requise : $name")
 
 val mode = System.getenv("MISSION_ANDROID_MODE") ?: "demo"
-require(mode in setOf("demo", "recette", "production")) { "Mode Android invalide" }
+require(mode in setOf("demo", "recette", "production", "offline")) { "Mode Android invalide" }
 val production = mode == "production"
+val standalone = mode == "offline"
 val connectedTest = mode == "recette"
 val defines = providers.gradleProperty("dart-defines").orNull.orEmpty()
     .split(",").filter { it.isNotBlank() }
     .map { String(Base64.getDecoder().decode(it), Charsets.UTF_8) }
+
+require(standalone == ("MISSION_OFFLINE=true" in defines)) { "Mode hors ligne incohérent." }
+if (standalone) {
+    require(defines.none { it.startsWith("MISSION_API=") || it == "MISSION_PASS_DEMO=true" || it == "MISSION_PILOT=true" })
+}
 
 if (production) {
     val api = setting("MISSION_API")
@@ -52,7 +58,7 @@ if (production) {
 
 androidComponents {
     beforeVariants { variant ->
-        if ((production || connectedTest) && variant.buildType != "release") variant.enable = false
+        if ((production || connectedTest || standalone) && variant.buildType != "release") variant.enable = false
     }
 }
 
@@ -69,7 +75,7 @@ android {
 
 
     defaultConfig {
-        applicationId = "ci.missionbepcbac.mission_reader"
+        applicationId = if (standalone) "ci.missionbepcbac.integrale" else "ci.missionbepcbac.mission_reader"
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode
@@ -102,7 +108,10 @@ android {
     buildTypes {
         release {
             signingConfig = signingConfigs.getByName(if (production) "distribution" else "debug")
-            if (production || connectedTest) {
+            if (standalone) {
+                sourceSets.getByName("release").manifest.srcFile("src/offline/AndroidManifest.xml")
+            }
+            if (production || connectedTest || standalone) {
                 sourceSets.getByName("release").res.srcDir("src/production/res")
             }
         }

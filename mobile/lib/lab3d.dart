@@ -128,7 +128,12 @@ class _LabState extends State<Lab3D> with SingleTickerProviderStateMixin {
     super.dispose();
   }
 
+  bool get reduced => MediaQuery.disableAnimationsOf(context);
   void play() {
+    if (reduced) {
+      clock.value = clock.value >= 1 ? 0 : (clock.value + .1).clamp(0, 1);
+      return;
+    }
     clock.repeat(
         period: Duration(
             microseconds: (p.period / p.timeScale / rate * 1e6).round()));
@@ -191,14 +196,14 @@ class _LabState extends State<Lab3D> with SingleTickerProviderStateMixin {
           response = 'Expérience sélectionnée • ${p.scene.title}';
         case LabIntent.play:
           play();
-          response = 'Animation en cours.';
+          response = reduced ? 'Avance d’un pas.' : 'Animation en cours.';
         case LabIntent.stop:
           clock.stop();
           response = 'Animation en pause.';
         case LabIntent.slow:
           changeRate(0.5);
           play();
-          response = 'Lecture à mi-vitesse.';
+          response = reduced ? 'Avance d’un pas.' : 'Lecture à mi-vitesse.';
         case LabIntent.reset:
           reset();
           response = 'Retour aux paramètres initiaux.';
@@ -366,16 +371,21 @@ class _LabState extends State<Lab3D> with SingleTickerProviderStateMixin {
                           icon: Icon(clock.isAnimating
                               ? Icons.pause
                               : Icons.play_arrow),
-                          label: Text(clock.isAnimating ? 'Pause' : 'Lancer')),
-                      TextButton(
-                          onPressed: () => setState(() => changeRate(rate == 1
-                              ? 0.5
-                              : rate == 0.5
-                                  ? 0.25
-                                  : 1)),
-                          child: Text(
-                              '×${fmt3(rate * p.timeScale, rate == 0.25 && p.timeScale == 1 ? 2 : rate == 0.5 && p.timeScale == 1 ? 1 : 0)}',
-                              style: const TextStyle(color: _mint))),
+                          label: Text(clock.isAnimating
+                              ? 'Pause'
+                              : reduced
+                                  ? 'Pas à pas'
+                                  : 'Lancer')),
+                      if (!reduced)
+                        TextButton(
+                            onPressed: () => setState(() => changeRate(rate == 1
+                                ? 0.5
+                                : rate == 0.5
+                                    ? 0.25
+                                    : 1)),
+                            child: Text(
+                                '×${fmt3(rate * p.timeScale, rate == 0.25 && p.timeScale == 1 ? 2 : rate == 0.5 && p.timeScale == 1 ? 1 : 0)}',
+                                style: const TextStyle(color: _mint))),
                     ])),
           ])));
   Widget measurements() => Wrap(

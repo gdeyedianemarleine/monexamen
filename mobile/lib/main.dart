@@ -9,6 +9,7 @@ import 'account.dart';
 import 'dart:convert';
 import 'package:flutter/services.dart';
 import 'api_config.dart';
+import 'offline_catalog.dart';
 export 'api_config.dart' show endpoint;
 import 'directory.dart';
 import 'lab.dart';
@@ -22,7 +23,7 @@ void main() => runApp(MaterialApp(
       title: 'MISSION BEPC & BAC',
       theme: missionTheme(),
       debugShowCheckedModeBanner: false,
-      home: live
+      home: live || offline
           ? const WelcomeFlow(child: Campus())
           : pilot
               ? const Library()
@@ -121,6 +122,10 @@ class _LibraryState extends State<Library> {
     });
     try {
       store = await SharedPreferences.getInstance();
+      if (offline) {
+        rows = await offlineRows();
+        return;
+      }
       if (!pilot && !live && samples.isEmpty) {
         final data = await rootBundle.loadString('assets/lessons.json');
         final ref =
@@ -169,11 +174,12 @@ class _LibraryState extends State<Library> {
         message = 'Copie locale indisponible.';
       }
     } catch (e) {
-      if (pilot || live) rows = [];
+      if (pilot || live || offline) rows = [];
       message = e is FormatException
           ? 'Format incompatible. Vérifie la version du lecteur.'
           : 'Synchronisation indisponible.';
-      final cached = pilot || live ? null : store?.getString(endpoint);
+      final cached =
+          pilot || live || offline ? null : store?.getString(endpoint);
       if (cached != null) {
         try {
           rows = decodeLibrary(cached);
@@ -232,7 +238,7 @@ class _LibraryState extends State<Library> {
                   selected: exam == level,
                   onSelected: (_) => setState(() => level = exam))
           ]),
-          if (!pilot && !live)
+          if (!pilot && !live && !offline)
             DropdownButton<String>(
                 value: status,
                 isExpanded: true,
@@ -243,7 +249,7 @@ class _LibraryState extends State<Library> {
                     DropdownMenuItem(value: e.key, child: Text(e.value))
                 ],
                 onChanged: (v) => setState(() => status = v ?? '')),
-          if (!pilot && !live)
+          if (!pilot && !live && !offline)
             OutlinedButton.icon(
                 onPressed: progression.isEmpty
                     ? null
@@ -557,7 +563,7 @@ class _LessonState extends State<Lesson> {
                                 activity(b),
                               ]))),
                 ),
-                if (live && doc['subject'] == 'Physique-Chimie')
+                if ((live || offline) && doc['subject'] == 'Physique-Chimie')
                   OutlinedButton.icon(
                       icon: const Icon(Icons.view_in_ar),
                       label: const Text('Expérimenter en 3D'),
@@ -576,7 +582,9 @@ class _LessonState extends State<Lesson> {
                             SourceLink(url),
                       ]),
                 const SizedBox(height: 24),
-                if (live && index == blocks.length - 1 && total > 0) ...[
+                if ((live || offline) &&
+                    index == blocks.length - 1 &&
+                    total > 0) ...[
                   OutlinedButton.icon(
                       icon: const Icon(Icons.sports_esports_outlined),
                       label: const Text('Revoir cette leçon en jouant'),

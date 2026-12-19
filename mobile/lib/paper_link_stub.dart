@@ -1,3 +1,4 @@
+import "api_config.dart" show offline;
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
@@ -6,8 +7,9 @@ export 'paper_uri.dart' show isPaperUri;
 const _channel = MethodChannel('ci.missionbepcbac/documents');
 
 bool get canOpenPaper =>
-    defaultTargetPlatform == TargetPlatform.android ||
-    defaultTargetPlatform == TargetPlatform.iOS;
+    !offline &&
+    (defaultTargetPlatform == TargetPlatform.android ||
+        defaultTargetPlatform == TargetPlatform.iOS);
 
 bool isMissionFilm(Uri link) => const {
       'https://monexamen.vercel.app/media/tir.mp4',

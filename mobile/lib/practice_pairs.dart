@@ -195,7 +195,9 @@ class _PairGameState extends State<_PairGame> {
                                   liveRegion: true,
                                   child: Text(
                                       switch (_save) {
-                                        _Save.done => 'Bilan enregistré.',
+                                        _Save.done => offline
+                                            ? 'Bilan enregistré sur cet appareil.'
+                                            : 'Bilan enregistré.',
                                         _Save.failed =>
                                           'Enregistrement non confirmé. Consulte le corrigé avant de quitter.',
                                         _Save.pending =>

@@ -189,15 +189,23 @@ extension _Dashboard on _StudentState {
           check('contrast', 'Contraste renforcé', after: persist),
           choices('language', ['Français'], label: 'Langue'),
           if (account.id == null)
-            check('rememberGuest',
-                'Mémoriser mes progrès et notes en mode invité sur cet appareil'),
+            check(
+                'rememberGuest',
+                offline
+                    ? 'Mémoriser aussi mes notes, mes essais et ma position dans les leçons'
+                    : 'Mémoriser mes progrès et notes en mode invité sur cet appareil'),
           panel(
               'Confidentialité',
-              s.saveProgress
-                  ? 'Progrès, notes et brouillons locaux sans chiffrement. Toute personne ayant accès au stockage de cet appareil pourrait les lire. Évite les données sensibles.'
-                  : 'Seuls les réglages visuels, la visite et les copies demandées restent sur cet appareil.'),
-          panel('Qui peut voir mes données ?',
-              'Utilise un pseudonyme. Les comptes, sauvegardes volontaires et tickets sont traités par Vercel et stockés sur Neon à Francfort. Une association famille ou classe peut partager les résultats sauvegardés. Vérifie le destinataire avant de donner un code et retire les accès inutiles. Évite toute information privée dans tes messages.'),
+              offline
+                  ? 'Cet appareil conserve ton parcours, les 200 derniers bilans de jeux et évaluations, les favoris et les 60 derniers cours consultés. Ces données locales ne sont pas chiffrées.'
+                  : s.saveProgress
+                      ? 'Progrès, notes et brouillons locaux sans chiffrement. Toute personne ayant accès au stockage de cet appareil pourrait les lire. Évite les données sensibles.'
+                      : 'Seuls les réglages visuels, la visite et les copies demandées restent sur cet appareil.'),
+          panel(
+              'Qui peut voir mes données ?',
+              offline
+                  ? 'Les autres utilisateurs de cet appareil peuvent consulter ces informations. N’y inscris aucune donnée sensible. Aucun compte en ligne n’est nécessaire.'
+                  : 'Utilise un pseudonyme. Les comptes, sauvegardes volontaires et tickets sont traités par Vercel et stockés sur Neon à Francfort. Une association famille ou classe peut partager les résultats sauvegardés. Vérifie le destinataire avant de donner un code et retire les accès inutiles. Évite toute information privée dans tes messages.'),
           if (account.id != null) progressControls(),
           if (account.id != null)
             action('Supprimer mon compte', busy ? null : eraseAccount,
@@ -207,8 +215,9 @@ extension _Dashboard on _StudentState {
                 context: context,
                 builder: (ctx) => AlertDialog(
                         title: const Text('Effacer ce profil local ?'),
-                        content: const Text(
-                            'Les résultats, notes, agenda et copies de cet espace seront supprimés. Le compte et sa sauvegarde distante restent sur le serveur.'),
+                        content: const Text(offline
+                            ? 'Le parcours, les bilans, les favoris, les notes, l’agenda et les copies de cet espace seront effacés. Les brouillons du studio local sont gérés séparément.'
+                            : 'Les résultats, notes, agenda et copies de cet espace seront supprimés. Le compte et sa sauvegarde distante restent sur le serveur.'),
                         actions: [
                           TextButton(
                               onPressed: () => Navigator.pop(ctx, false),
@@ -222,7 +231,8 @@ extension _Dashboard on _StudentState {
               await s.erase();
               if (mounted) {
                 _activeSession = null;
-                resetRoutes(11);
+                if (offline) study.clear();
+                resetRoutes(offline ? 0 : 11);
               }
             } catch (_) {
               if (mounted) notice('Erreur lors de l’effacement local.');
@@ -232,13 +242,14 @@ extension _Dashboard on _StudentState {
             await Clipboard.setData(ClipboardData(
                 text: jsonEncode({
               'profil': s.profile,
+              if (offline) 'bilans': study.results,
               'essais': [for (final a in s.attempts) a.summary],
               'quiz': [for (final result in s.results) result.json],
               'compositions': [for (final e in s.exams) e.grade]
             })));
             if (mounted) notice('Résultats copiés.');
           }),
-          link(12, 'Gérer ma session'),
+          link(12, offline ? 'Mon profil' : 'Gérer ma session'),
         ];
       case 14:
         final unread =

@@ -1,6 +1,63 @@
+import 'school_labels.dart' show schoolLabels;
+import 'family_labels.dart' show familyLabels;
+import 'audit_labels.dart' show auditLabels;
+import 'review_labels.dart' show reviewLabels;
+import 'help_labels.dart' show helpLabels;
+import 'design.dart';
 import 'package:flutter/material.dart';
 import 'catalog.dart';
-import 'design.dart';
+import 'api_config.dart' show offline;
+
+const offlineLabels = <int, String>{
+  1: 'Démarrage',
+  3: 'Profil local',
+  4: 'Configurer mes révisions',
+  5: 'Confidentialité locale',
+  6: 'Retrouver mes activités',
+  57: 'Question écrite',
+  70: 'Note de relecture',
+  71: 'Mes records',
+  72: 'Mes disciplines',
+  73: 'Mes activités',
+  74: 'Mes parcours',
+  100: 'Aide hors ligne',
+  111: 'Studio local',
+  24: 'Animations scientifiques',
+  26: 'Tous les documents numérisés',
+  51: 'Guide des cours',
+  52: 'Questions sur mes cours',
+  53: 'Guides par matière',
+  54: 'Photo d’un énoncé',
+  55: 'Relire ma transcription',
+  56: 'Analyse de texte',
+  58: 'Archives du guide',
+  59: 'Passages cités',
+  60: 'Préférences du guide',
+  86: 'Laboratoire de sciences',
+  87: 'Simulations interactives',
+};
+
+String _label(int i) {
+  if (!offline) return connectedLabels[i] ?? titles[i - 1];
+  return helpLabels[i] ??
+      familyLabels[i] ??
+      reviewLabels[i] ??
+      schoolLabels[i] ??
+      auditLabels[i] ??
+      offlineLabels[i] ??
+      titles[i - 1];
+}
+
+String _group(int i) => offline
+    ? switch (i) {
+        0 => 'Premiers pas',
+        5 => 'Guide de révision',
+        9 => 'Accès gratuit et assistance',
+        13 => 'Administration locale',
+        14 => 'Outils de gestion locale',
+        _ => groups[i],
+      }
+    : (i == 7 ? 'Défis et progression' : groups[i]);
 
 const connectedLabels = <int, String>{
   5: 'Code de récupération',
@@ -60,8 +117,8 @@ class _IndexState extends State<CampusIndex> {
       for (int i = 1; i <= 150; i++)
         if ((group == -1 || (i - 1) ~/ 10 == group) &&
             norm([
-              connectedLabels[i] ?? titles[i - 1],
-              groups[(i - 1) ~/ 10],
+              _label(i),
+              _group((i - 1) ~/ 10),
               'E' + i.toString().padLeft(3, '0')
             ].join(' '))
                 .contains(search))
@@ -97,10 +154,7 @@ class _IndexState extends State<CampusIndex> {
                                     child: Text('Toutes les rubriques')),
                                 for (int i = 0; i < groups.length; i++)
                                   DropdownMenuItem(
-                                      value: i,
-                                      child: Text(i == 7
-                                          ? 'Défis et progression'
-                                          : groups[i]))
+                                      value: i, child: Text(_group(i)))
                               ],
                               onChanged: (i) =>
                                   setState(() => group = i ?? -1))),
@@ -122,10 +176,7 @@ class _IndexState extends State<CampusIndex> {
                                                 padding:
                                                     const EdgeInsets.fromLTRB(
                                                         18, 18, 18, 8),
-                                                child: Text(
-                                                    g == 7
-                                                        ? 'Défis et progression'
-                                                        : groups[g],
+                                                child: Text(_group(g),
                                                     style: const TextStyle(
                                                         color: iris,
                                                         fontSize: 16,
@@ -141,16 +192,15 @@ class _IndexState extends State<CampusIndex> {
                                                       fontSize: 12,
                                                       color:
                                                           Color(0xff706b86))),
-                                              title: Text(connectedLabels[i] ??
-                                                  titles[i - 1]),
-                                              subtitle: i >= 131
+                                              title: Text(_label(i)),
+                                              subtitle: !offline && i >= 131
                                                   ? const Text('Accès réservé')
                                                   : i <= 6
                                                       ? const Text(
                                                           'Parcours d’entrée')
                                                       : null,
                                               trailing: Icon(
-                                                  i >= 131
+                                                  !offline && i >= 131
                                                       ? Icons.lock_outline
                                                       : Icons
                                                           .arrow_forward_ios_rounded,

@@ -1,6 +1,9 @@
 import 'dart:convert';
 import 'package:flutter/foundation.dart';
 import 'account.dart';
+import 'api_config.dart' show offline, endpoint;
+import 'series.dart' show bacSeries;
+import 'package:shared_preferences/shared_preferences.dart';
 
 final study = Study();
 
@@ -28,7 +31,63 @@ class Study extends ChangeNotifier {
         'total': total
       });
 
+  String get _key => '$endpoint/offline/study';
+  Future<void> _local(Map<String, dynamic> body) async {
+    final generation = ++_generation;
+    final action = body['action'];
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      if (generation != _generation) return;
+      String selected = exam, track = series;
+      var records = results;
+      if (action == 'get') {
+        final data = jsonDecode(prefs.getString(_key) ?? '{}') as Map;
+        selected = data['exam'] ?? '';
+        track = data['series'] ?? '';
+        records = (data['results'] as List? ?? [])
+            .cast<Map<String, dynamic>>()
+            .toList();
+      } else if (action == 'set') {
+        selected = body['exam'];
+        track = body['series'];
+      } else {
+        records = [
+          {
+            'exam': exam,
+            'series': series,
+            'kind': body['kind'],
+            'subject': body['subject'],
+            'score': body['score'],
+            'total': body['total'],
+            'date': DateTime.now().toIso8601String()
+          },
+          ...results.take(199)
+        ];
+      }
+      if (!(selected == 'BEPC' && track.isEmpty ||
+          selected == 'BAC' && bacSeries.contains(track))) {
+        throw const FormatException('Parcours invalide.');
+      }
+      if (action != 'get' &&
+          !await prefs.setString(
+              _key,
+              jsonEncode(
+                  {'exam': selected, 'series': track, 'results': records}))) {
+        throw StateError('Enregistrement impossible.');
+      }
+      if (generation != _generation) return;
+      exam = selected;
+      series = track;
+      results = List.unmodifiable(records);
+      notifyListeners();
+    } catch (_) {
+      if (action != 'get') rethrow;
+      if (generation == _generation) clear();
+    }
+  }
+
   Future<void> _send(Map<String, dynamic> body) async {
+    if (offline) return _local(body);
     final generation = ++_generation;
     final owner = account.id;
     final response = await account.studyRequest(body);

@@ -3,7 +3,8 @@ import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'account.dart' show account;
-import 'api_config.dart' show endpoint;
+import 'api_config.dart' show endpoint, offline;
+import 'community.dart' show communityScreen;
 import 'community_api.dart';
 import 'design.dart';
 
@@ -73,6 +74,22 @@ const _areas = {
   ),
 };
 
+const _localAreas = {
+  101: (
+    'Famille',
+    'Bilan à partager sur cet appareil',
+    Icons.family_restroom_rounded,
+    iris
+  ),
+  111: (
+    'Studio local',
+    'Cours et exercices à préparer',
+    Icons.edit_note_rounded,
+    Color(0xff7440bd)
+  ),
+  121: ('Classe', 'Préparer une séance', Icons.domain_rounded, jade),
+};
+
 class CommunityShortcuts extends StatelessWidget {
   final ValueChanged<int> go;
   const CommunityShortcuts({super.key, required this.go});
@@ -86,7 +103,7 @@ class CommunityShortcuts extends StatelessWidget {
           final wide = box.maxWidth >= 670 &&
               MediaQuery.textScalerOf(context).scale(16) < 20;
           return Wrap(spacing: 10, children: [
-            for (final item in _areas.entries)
+            for (final item in (offline ? _localAreas : _areas).entries)
               SizedBox(
                   width: wide ? (box.maxWidth - 10) / 2 : box.maxWidth,
                   child: Card(
@@ -128,12 +145,14 @@ Widget _badge(IconData icon, Color color) => DecoratedBox(
         child: Icon(icon, color: color, size: 22)));
 
 /// Le compte élève et le guichet administratif ont des cycles de vie distincts.
-Widget communityLive(int id, ValueChanged<int> go) => _staff.containsKey(id)
-    ? _Space(key: ValueKey(id), initial: id, go: go)
-    : ListenableBuilder(
-        listenable: account,
-        builder: (_, child) =>
-            _Space(key: ValueKey((account.id, id)), initial: id, go: go));
+Widget communityLive(int id, ValueChanged<int> go) => offline
+    ? communityScreen(id, go)
+    : _staff.containsKey(id)
+        ? _Space(key: ValueKey(id), initial: id, go: go)
+        : ListenableBuilder(
+            listenable: account,
+            builder: (_, child) =>
+                _Space(key: ValueKey((account.id, id)), initial: id, go: go));
 
 class _Space extends StatefulWidget {
   final int initial;

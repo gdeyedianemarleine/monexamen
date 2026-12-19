@@ -31,7 +31,11 @@ def verify(apk):
                 if package.read(member) != path.read_bytes():
                     raise ValueError(f"Ressource obsolète, {member}")
     print("Bibliothèques natives et ressources embarquées vérifiées.")
-    print(hashlib.sha256(apk.read_bytes()).hexdigest(), apk.name)
+    checksum = hashlib.sha256()
+    with apk.open("rb") as src:
+        for chunk in iter(lambda: src.read(1024 * 1024), b""):
+            checksum.update(chunk)
+    print(checksum.hexdigest(), apk.name)
 
 
 if __name__ == "__main__":

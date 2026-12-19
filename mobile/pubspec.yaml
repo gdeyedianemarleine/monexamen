@@ -16,8 +16,11 @@ flutter:
   uses-material-design: true
   assets:
     - assets/lessons.json
+    - assets/offline.json
     - assets/curriculum.json
     - assets/epreuves.json
+    - assets/annales_g.json
+    - assets/scans_catalog.json
     - assets/documents.json
     - assets/figures/
     - assets/fonts/Roboto_LICENSE.txt

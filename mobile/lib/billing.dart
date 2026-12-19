@@ -1,12 +1,14 @@
 import 'dart:convert';
 import 'package:flutter/foundation.dart';
 import 'account.dart';
+import 'api_config.dart' show offline;
 import 'paper_link_stub.dart'
     if (dart.library.js_interop) 'paper_link_web.dart';
 
-const passDemo = bool.fromEnvironment('MISSION_PASS_DEMO') &&
+const passDemo = !offline &&
+    bool.fromEnvironment('MISSION_PASS_DEMO') &&
     !bool.fromEnvironment('MISSION_LIVE');
-const passWeb = kIsWeb && !passDemo;
+const passWeb = !offline && kIsWeb && !passDemo;
 const passRates = {'7 jours': 500, '30 jours': 1500, '12 mois': 10000};
 
 bool validCouponAmount(Object? plan, Object? amount) =>
@@ -85,7 +87,8 @@ class PassSnapshot {
     }
   }
 
-  bool get active => _active && expires.isAfter(DateTime.now().toUtc());
+  bool get active =>
+      !offline && _active && expires.isAfter(DateTime.now().toUtc());
 
   void openCheckout() {
     if (!passWeb || _link == null) throw StateError('Paiement indisponible.');
@@ -94,7 +97,8 @@ class PassSnapshot {
 
   static Future<PassSnapshot> request(
       {String? plan, String? verify, String? coupon, int? couponAmount}) async {
-    if (account.id == null ||
+    if (offline ||
+        account.id == null ||
         (coupon == null
             ? couponAmount != null
             : !validCouponAmount(plan, couponAmount)) ||
