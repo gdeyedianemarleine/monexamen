@@ -56,13 +56,15 @@ jobs:
         run: |
           python3 ../ops/offline_scans.py fetch ../scans
           flutter test --no-pub --dart-define=MISSION_OFFLINE=true --dart-define=MISSION_TEST_SCANS="$GITHUB_WORKSPACE/scans" test/*offline*test.dart
-      - name: Assembler, signer pour les essais et contrôler chaque page
+      - name: Signer le paquet de test complet et vérifier chaque page
         working-directory: .
         run: bash ops/offline_apk.sh scans dist
       - uses: actions/upload-artifact@v6
         with:
           name: mission-integrale
-          path: dist/MISSION-Integrale.apk*
+          path: |
+            dist/MISSION-Integrale.apk
+            dist/MISSION-Integrale.apk.sha256
           if-no-files-found: error
           compression-level: 0
           retention-days: 7
