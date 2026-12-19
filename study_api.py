@@ -5,8 +5,8 @@ import unicodedata
 
 from accounts import AccountError, authenticate, initialize
 
-SERIES = ("A", "A1", "A2", "B", "C", "D", "E", "F", "F1", "F2", "F4", "GC2")
-KINDS = ("Exercices", "Devoirs", "Interrogations", "Jeux")
+SERIES = ("A", "A1", "A2", "B", "C", "D", "E", "F", "F1", "F2", "F3", "F4", "G1", "G2", "GC2")
+KINDS = ("Exercices", "Devoirs", "Interrogations", "Jeux", "Examens blancs")
 HISTORY_LIMIT = 200
 FIELDS = {
     "get": {"action"},

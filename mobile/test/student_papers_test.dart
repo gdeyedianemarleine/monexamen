@@ -134,7 +134,8 @@ void main() {
     expect(find.text('Corrigé complet'), findsNothing);
   });
 
-  testWidgets('Séries distinctes, absence explicite et lien paginé', (t) async {
+  testWidgets('Séries distinctes, absence explicite et repère de page',
+      (t) async {
     String? copied;
     t.binding.defaultBinaryMessenger
         .setMockMethodCallHandler(SystemChannels.platform, (message) async {
@@ -158,7 +159,10 @@ void main() {
       'F',
       'F1',
       'F2',
+      'F3',
       'F4',
+      'G1',
+      'G2',
       'GC2',
       'Non précisée'
     ]) {
@@ -169,8 +173,10 @@ void main() {
     await tap(t, 'F');
     expect(find.text('Document F1'), findsNothing);
     await tap(t, 'Document F');
-    await tap(t, 'Copier le lien PDF');
-    expect(copied, 'https://example.org/source.pdf#page=12');
+    expect(find.text('PDF · page 12'), findsOneWidget);
+    expect(find.textContaining('Document indisponible'), findsOneWidget);
+    expect(find.textContaining('https:'), findsNothing);
+    expect(copied, isNull);
     await tap(t, 'Exercices locaux');
     expect(find.text('Composer librement'), findsOneWidget);
     expect(find.text('Copier le lien PDF'), findsNothing);
@@ -195,10 +201,9 @@ void main() {
     await tap(t, 'Histoire 2024');
     expect(find.textContaining('Pagination indicative'), findsOneWidget);
     expect(find.textContaining('hors annales'), findsOneWidget);
-    expect(find.text('Copier le lien Word'), findsOneWidget);
-    expect(find.byType(SelectableText), findsOneWidget);
-    expect(t.widget<SelectableText>(find.byType(SelectableText)).data,
-        'https://example.org/b.docx');
+    expect(find.text('Copier le lien Word'), findsNothing);
+    expect(find.byType(SelectableText), findsNothing);
+    expect(find.textContaining('Document indisponible'), findsOneWidget);
   });
 
   testWidgets('Sessions avec corrigé complet, avertissement et barème séparés',
@@ -221,12 +226,12 @@ void main() {
     expect(
         find.text('Session identique sur les deux feuilles.'), findsOneWidget);
     expect(find.text('PDF · pages 13–18'), findsOneWidget);
-    expect(t.widget<SelectableText>(find.byType(SelectableText)).data,
-        'https://example.org/solution.pdf#page=13');
+    expect(find.byType(SelectableText), findsNothing);
+    expect(find.textContaining('Document indisponible'), findsOneWidget);
     await tap(t, '2 · Barème');
     expect(find.textContaining('Répartition sur 20.'), findsOneWidget);
-    expect(t.widget<SelectableText>(find.byType(SelectableText)).data,
-        'https://example.org/points.docx');
+    expect(find.byType(SelectableText), findsNothing);
+    expect(find.textContaining('Pagination indicative'), findsOneWidget);
     await tap(t, 'Revoir le sujet');
     expect(find.text('Document F1'), findsOneWidget);
     expect(find.text('Composer librement'), findsNothing);

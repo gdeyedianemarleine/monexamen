@@ -166,6 +166,40 @@ void main() {
       await close(t);
     }
   });
+  testWidgets(
+      'Duos • cartes non ambiguës, correction et score au premier essai',
+      (t) async {
+    try {
+      final a = item('card', 'Carré de 4', '16');
+      final b = item('card', 'Carré de 5', '25');
+      await open(t, 'Jeux',
+          [a, b, a, item('card', 'Ambigu', 'x'), item('card', 'Ambigu', 'y')],
+          width: 320);
+      await tap(t, 'Associer 2 paires');
+      expect(find.text('Ambigu'), findsNothing);
+      await tap(t, 'Carré de 4');
+      await tap(t, '25');
+      expect(find.textContaining('Essaie encore'), findsOneWidget);
+      expect(posted, isEmpty);
+      await tap(t, '16');
+      await tap(t, 'Carré de 5');
+      await tap(t, '25');
+      expect(find.text('1 / 2 du premier coup'), findsOneWidget);
+      expect(posted.single, {
+        'action': 'result',
+        'kind': 'Jeux',
+        'subject': 'Mathématiques',
+        'score': 1,
+        'total': 2
+      });
+      await tap(t, 'Mélanger et rejouer');
+      expect(find.text('0 / 2 paires retrouvées'), findsOneWidget);
+      expect(posted, hasLength(1));
+    } finally {
+      await close(t);
+    }
+  });
+
   testWidgets('Jeux • étoiles, indice et note scolaire indépendante',
       (t) async {
     try {

@@ -1,3 +1,4 @@
+import { inspectZip, unpack, classify } from "./archive.js";
 // Tous les contenus pédagogiques sont affichés comme du texte, y compris les extraits.
 const kinds = ["Cours", "Exercice", "Devoir", "Quiz", "Sujet", "Corrigé"];
 const levels = ["BEPC", "BAC"];
@@ -100,6 +101,7 @@ export function mountBank(root, { subjects, request, openDraft, toast }) {
     ["sources", "Ressources", "bank-sources"],
     ["papers", "Annales référencées", "bank-papers"],
     ["import", "+ Importer", "bank-import"],
+    ["zip", "Archives ZIP", "bank-zip"],
   ].map(([key, label, id]) => button(label, id, () => switchTo(key)));
   app.append(
     el("small", "bank-kicker", "SUPER ADMINISTRATEUR"),
@@ -202,6 +204,25 @@ export function mountBank(root, { subjects, request, openDraft, toast }) {
           : "Sélectionnez des ressources de la même discipline et du même examen.",
       ),
     );
+    if (
+      chosen.some(
+        (s) =>
+          s.pair &&
+          chosen.some(
+            (other) =>
+              other.id !== s.id &&
+              other.pair === s.pair &&
+              other.batch === s.batch,
+          ),
+      )
+    )
+      panel.append(
+        el(
+          "p",
+          "muted",
+          "Pour chaque duo, le générateur travaille sur le corrigé et cite les deux documents. Le duo compte pour un seul support.",
+        ),
+      );
     for (const s of chosen) {
       const remove = button(
         "×",
@@ -248,6 +269,8 @@ export function mountBank(root, { subjects, request, openDraft, toast }) {
         [
           s.title,
           s.reference,
+          s.path,
+          s.archive,
           s.level,
           s.subject,
           s.series,
@@ -304,6 +327,26 @@ export function mountBank(root, { subjects, request, openDraft, toast }) {
       );
       const details = el("div", "bank-info", info);
       const actions = el("div", "bank-actions");
+      if (s.archive) {
+        details.append(el("small", "", s.archive + " / " + s.path));
+        const paired =
+          s.pair &&
+          sources.find(
+            (other) =>
+              other.id !== s.id &&
+              other.pair === s.pair &&
+              other.batch === s.batch,
+          );
+        if (paired)
+          actions.append(
+            button("Sélectionner le duo", "", () => {
+              selected.clear();
+              selected.add(s.id);
+              selected.add(paired.id);
+              renderRows();
+            }),
+          );
+      }
       if (browsing) {
         details.append(name);
         actions.append(
@@ -409,6 +452,407 @@ export function mountBank(root, { subjects, request, openDraft, toast }) {
     if (!browsing) selection();
   }
 
+  const archivePanel = el("section", "bank-form");
+  const archiveFile = input("zip-file", "file");
+  archiveFile.accept = ".zip";
+  const zipList = el("div", "zip-list");
+  const zipPreview = el("div", "zip-preview");
+  const zipSummary = el("p", "muted");
+  const zipSearch = input(
+    "zip-search",
+    "search",
+    "Année, dossier ou discipline",
+  );
+  const zipRights = input("zip-rights", "checkbox");
+  const zipReviewed = input("zip-reviewed", "checkbox");
+  const zipReady = button(
+    "Préparer le lot",
+    "bank-zip-prepare",
+    prepareZip,
+    "primary",
+  );
+  const zipSave = button(
+    "Enregistrer le lot",
+    "bank-zip-save",
+    saveZip,
+    "primary",
+  );
+  const zipNext = button(
+    "Sélectionner les 10 premiers",
+    "bank-zip-next",
+    () => {
+      for (const entry of visibleZip()) {
+        if (picks.size === 10) break;
+        if (!entry.error && !entry.saved) picks.add(entry);
+      }
+      renderZip();
+    },
+  );
+  const zipClear = button("Vider la sélection", "bank-zip-clear", () => {
+    picks.clear();
+    renderZip();
+  });
+  const zipEdit = button("Modifier la sélection", "bank-zip-edit", () => {
+    if (confirm("Abandonner la relecture du lot en cours ?")) resetPreview();
+  });
+  const zipControls = el(
+    "div",
+    "",
+    field("Filtrer les documents", zipSearch),
+    row(zipNext, zipClear),
+    zipSummary,
+    zipList,
+    el(
+      "label",
+      "bank-check bank-rights",
+      zipRights,
+      "Je confirme mes droits sur les documents sélectionnés et l’absence de données personnelles, y compris dans les noms et chemins.",
+    ),
+    zipReady,
+  );
+  const zipCheck = el(
+    "div",
+    "",
+    el(
+      "label",
+      "bank-check bank-rights",
+      zipReviewed,
+      "J’ai vérifié les extraits, les attributions, les références et chaque lien sujet-corrigé.",
+    ),
+    row(zipSave, zipEdit),
+  );
+  const picks = new Set();
+  let files = [],
+    limitZip = 20,
+    localZip,
+    forms = [];
+  archivePanel.append(
+    el("h2", "", "Importer une archive ZIP"),
+    el(
+      "p",
+      "muted",
+      "PDF, Word, PNG, JPEG et WebP • 8 Mio par document. Le ZIP reste dans le navigateur. Seuls les fichiers choisis passent au studio local, un à la fois.",
+    ),
+    el(
+      "div",
+      "bank-upload",
+      field("ZIP classique • 2 Gio et 5 000 entrées au maximum", archiveFile),
+    ),
+    zipControls,
+    zipPreview,
+    zipCheck,
+  );
+  zipCheck.hidden = zipControls.hidden = true;
+  archiveFile.onchange = () =>
+    run(async () => {
+      zipControls.hidden = zipCheck.hidden = true;
+      zipPreview.replaceChildren();
+      files = [];
+      picks.clear();
+      forms = [];
+      localZip = archiveFile.files[0];
+      if (!localZip) return;
+      files = await inspectZip(localZip);
+      for (const f of files)
+        if (!f.error) Object.assign(f, classify(f.path, subjects));
+      zipSearch.value = "";
+      limitZip = 20;
+      resetPreview();
+    }, "Lecture locale du répertoire ZIP…");
+  function resetPreview() {
+    forms = [];
+    zipPreview.replaceChildren();
+    zipCheck.hidden = true;
+    zipControls.hidden = false;
+    archiveFile.disabled = false;
+    renderZip();
+  }
+  function visibleZip() {
+    const q = norm(zipSearch.value);
+    return files.filter((f) =>
+      norm([f.path, f.kind, f.subject, f.level, f.series].join(" ")).includes(
+        q,
+      ),
+    );
+  }
+  zipSearch.oninput = () => {
+    limitZip = 20;
+    renderZip();
+  };
+  function renderZip() {
+    const matches = visibleZip();
+    zipList.replaceChildren();
+    zipRights.checked = false;
+    zipReady.disabled = !picks.size;
+    zipSummary.textContent =
+      matches.length +
+      " / " +
+      files.length +
+      " fichiers · " +
+      files.filter((f) => f.error).length +
+      " écartés · " +
+      files.filter((f) => f.saved).length +
+      " enregistrés · " +
+      picks.size +
+      " / 10 sélectionnés";
+    for (const f of matches.slice(0, limitZip)) {
+      const ctl = input("zip-pick-" + zipList.childElementCount, "checkbox");
+      ctl.checked = picks.has(f);
+      ctl.disabled = !!(f.error || f.saved);
+      ctl.onchange = () => {
+        if (ctl.checked && picks.size >= 10) {
+          ctl.checked = false;
+          toast("Limitez le lot à 10 documents.");
+          return;
+        }
+        if (ctl.checked) picks.add(f);
+        else picks.delete(f);
+        renderZip();
+      };
+      zipList.append(
+        el(
+          "label",
+          "bank-check",
+          ctl,
+          el(
+            "span",
+            "",
+            el("strong", "", f.path),
+            el(
+              "small",
+              "",
+              f.error ||
+                (f.saved
+                  ? "Enregistré"
+                  : [
+                      f.kind,
+                      f.subject,
+                      f.level,
+                      f.series,
+                      Math.ceil(f.size / 1024) + " Kio",
+                    ]
+                      .filter(Boolean)
+                      .join(" · ")),
+            ),
+          ),
+        ),
+      );
+    }
+    if (matches.length > limitZip)
+      zipList.append(
+        button("Afficher plus", "", () => {
+          limitZip += 20;
+          renderZip();
+        }),
+      );
+  }
+  function previewItem(file, result) {
+    const i = forms.length;
+    const controls = {};
+    const add = (key, control, value) => {
+      controls[key] = control;
+      control.value = value;
+      control.required = key !== "pair";
+      control.oninput = () => {
+        zipReviewed.checked = false;
+      };
+      return control;
+    };
+    const type = add(
+      "kind",
+      select("zip-type-" + i, ["Sujet", "Corrigé"]),
+      file.kind,
+    );
+    const name = add("title", input("zip-title-" + i), file.title);
+    const exam = add(
+      "level",
+      select("zip-level-" + i, levels, "Choisir"),
+      file.level,
+    );
+    const discipline = add(
+      "subject",
+      select("zip-subject-" + i, subjects, "Choisir"),
+      file.subject,
+    );
+    const track = add(
+      "series",
+      select("zip-track-" + i, ["3e", ...series], "Choisir"),
+      file.series,
+    );
+    exam.onchange = () => {
+      track.value = exam.value === "BEPC" ? "3e" : "";
+    };
+    const reference = add("reference", input("zip-reference-" + i), file.path);
+    const pair = add("pair", input("zip-pair-" + i, "text", "Facultatif"), "");
+    const content = add("text", el("textarea"), result.text);
+    content.rows = 7;
+    content.maxLength = 200000;
+    name.maxLength = 180;
+    pair.maxLength = 80;
+    reference.maxLength = 500;
+    const item = { file, controls, sha256: result.sha256 };
+    forms.push(item);
+    const card = el(
+      "article",
+      "bank-panel zip-doc",
+      el("h3", "", file.path),
+      field("Titre", name),
+      el(
+        "div",
+        "bank-fields",
+        field("Type", type),
+        field("Discipline", discipline),
+        field("Examen", exam),
+        field("Série", track),
+      ),
+      field("Référence de la source", reference),
+      field("Lien sujet-corrigé", pair),
+      field("Extrait à vérifier", content),
+      button("Écarter cette fiche", "", () => {
+        forms = forms.filter((f) => f !== item);
+        if (pair.value.trim()) {
+          for (const other of forms)
+            if (other.controls.pair.value.trim() === pair.value.trim())
+              other.controls.pair.value = "";
+        }
+        card.remove();
+        zipReviewed.checked = false;
+        zipSave.disabled = !forms.length;
+        zipPreview.querySelector("strong").textContent =
+          forms.length + " sur " + picks.size + " documents à relire";
+      }),
+    );
+    zipPreview.append(card);
+  }
+  function prepareZip() {
+    if (!zipRights.checked) {
+      toast("Confirmez les droits et la confidentialité.");
+      return;
+    }
+    run(async () => {
+      forms = [];
+      zipPreview.replaceChildren(
+        el("h2", "", "Relire le lot"),
+        el(
+          "p",
+          "muted",
+          "Vérifiez les catégories proposées. Pour associer un sujet avec son corrigé, inscrivez le même identifiant de lien sur leurs deux fiches. Laissez vide pour un document indépendant.",
+        ),
+        el(
+          "p",
+          "bank-note",
+          "Pour générer des questions précises, ajoutez au corrigé des lignes question | réponse | explication. Les extraits sont conservés, les fichiers originaux ne le sont pas.",
+        ),
+      );
+      let i = 0;
+      for (const file of picks) {
+        if (!root.contains(app)) return;
+        status.textContent =
+          "Extraction locale " + ++i + " / " + picks.size + " · " + file.path;
+        try {
+          const blob = await unpack(localZip, file);
+          const result = await request({
+            action: "extract",
+            filename: "document." + file.path.split(".").pop(),
+            data: await encode(blob),
+          });
+          previewItem(file, result);
+        } catch (error) {
+          zipPreview.append(
+            el(
+              "p",
+              "bank-status",
+              file.path + " · Exclu du lot. " + error.message,
+            ),
+          );
+        }
+      }
+      for (const form of forms) {
+        const key = form.file.pairKey;
+        const matching = forms.filter(
+          (x) =>
+            x.file.pairKey === key &&
+            x.file.subject === form.file.subject &&
+            x.file.level === form.file.level &&
+            x.file.series === form.file.series,
+        );
+        if (
+          key &&
+          key.length <= 80 &&
+          form.file.level &&
+          form.file.subject &&
+          form.file.series &&
+          matching.length === 2 &&
+          matching[0].file.kind !== matching[1].file.kind
+        ) {
+          form.controls.pair.value = "Lien " + (forms.indexOf(matching[0]) + 1);
+        }
+      }
+      zipCheck.hidden = false;
+      zipControls.hidden = true;
+      zipSave.disabled = !forms.length;
+      zipReviewed.checked = false;
+      archiveFile.disabled = true;
+      zipPreview.prepend(
+        el(
+          "strong",
+          "",
+          forms.length + " sur " + picks.size + " documents à relire",
+        ),
+      );
+    });
+  }
+  function saveZip() {
+    if (!zipReviewed.checked) {
+      toast("Confirmez la relecture de ce lot.");
+      return;
+    }
+    const items = [];
+    for (const { file, sha256, controls } of forms) {
+      const item = { path: file.path, sha256 };
+      for (const [key, ctl] of Object.entries(controls)) {
+        if (!ctl.reportValidity()) return;
+        item[key] = ctl.value.trim();
+      }
+      items.push(item);
+    }
+    run(async () => {
+      const { ids } = await request({
+        action: "saveArchive",
+        archive: localZip.name,
+        items,
+        rights: zipRights.checked,
+        reviewed: zipReviewed.checked,
+      });
+      for (const form of forms) form.file.saved = true;
+      picks.clear();
+      resetPreview();
+      selected.clear();
+      for (const [i, item] of items.entries())
+        if (
+          item.level === items[0].level &&
+          item.subject === items[0].subject &&
+          item.series === items[0].series
+        )
+          selected.add(ids[i]);
+      count.value =
+        selected.size -
+        new Set(
+          items
+            .filter((item, i) => selected.has(ids[i]) && item.pair)
+            .map((item) => item.pair),
+        ).size;
+      for (const ctl of [search, level, subject, track, kind, year])
+        ctl.value = "";
+      loaded = false;
+      toast(
+        ids.length +
+          " ressources enregistrées. Premier parcours sélectionné. Revenez à Archives ZIP pour continuer.",
+      );
+      await show("sources");
+    }, "Enregistrement du lot relu…");
+  }
+
   const title = input("title");
   const exam = select("exam", levels);
   const discipline = select("discipline", subjects);
@@ -424,7 +868,7 @@ export function mountBank(root, { subjects, request, openDraft, toast }) {
     "Auteur, ouvrage, page ou lien HTTPS",
   );
   const file = input("file", "file");
-  file.accept = ".pdf,.docx,.doc";
+  file.accept = ".pdf,.docx,.doc,.jpg,.jpeg,.png,.webp";
   const text = el("textarea", "");
   Object.assign(text, {
     id: "bank-text",
@@ -445,16 +889,21 @@ export function mountBank(root, { subjects, request, openDraft, toast }) {
   text.maxLength = 200000;
   discipline.required = true;
   const form = el("form", "bank-form");
-  const fileLabel = field("Fichier PDF, DOCX ou DOC · 8 Mio maximum", file);
+  const fileLabel = field(
+    "Fichier PDF, Word, JPEG, PNG ou WebP · 8 Mio maximum",
+    file,
+  );
   const extract = button("Extraire le texte", "bank-extract", () => {
     const doc = file.files[0];
     if (
       !doc ||
       !doc.size ||
       doc.size > 8 * 1024 * 1024 ||
-      !/[.](pdf|docx?)$/i.test(doc.name)
+      !/[.](pdf|docx?|jpe?g|png|webp)$/i.test(doc.name)
     ) {
-      toast("Choisissez un PDF, DOCX ou DOC non vide de 8 Mio maximum.");
+      toast(
+        "Choisissez un PDF, Word, JPEG, PNG ou WebP non vide de 8 Mio maximum.",
+      );
       return;
     }
     if (!rights.reportValidity()) return;
@@ -609,6 +1058,10 @@ export function mountBank(root, { subjects, request, openDraft, toast }) {
     tabs.forEach((b) =>
       b.setAttribute("aria-pressed", String(b.id === "bank-" + view)),
     );
+    if (key === "zip") {
+      body.replaceChildren(archivePanel);
+      return;
+    }
     if (key === "import") {
       body.replaceChildren(form);
       return;

@@ -1,6 +1,5 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
-import 'paper_uri.dart';
 
 export 'paper_uri.dart' show isPaperUri;
 
@@ -17,8 +16,7 @@ bool isMissionFilm(Uri link) => const {
     }.contains(link.toString());
 
 Future<bool> openPaper(Uri link) async {
-  if (!canOpenPaper || (!isPaperUri(link) && !isMissionFilm(link)))
-    return false;
+  if (!canOpenPaper || !isMissionFilm(link)) return false;
   try {
     return await _channel.invokeMethod<bool>('open', link.toString()) ?? false;
   } on MissingPluginException {

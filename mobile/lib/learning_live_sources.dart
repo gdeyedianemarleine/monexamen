@@ -4,9 +4,7 @@ Uri? _source(_Doc doc) {
   final uri = Uri.tryParse(_text(doc['url']));
   if (uri == null || !isPaperUri(uri)) return null;
   final page = int.tryParse('${doc['page']}');
-  if (page != null &&
-      page > 0 &&
-      (uri.path.endsWith('.pdf') || doc['format'] == 'pdf')) {
+  if (page != null && page > 0) {
     return uri.replace(fragment: 'page=$page');
   }
   return uri;
@@ -60,22 +58,8 @@ extension _Sources on _LearningState {
           child:
               Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Text(caption, style: Theme.of(context).textTheme.titleMedium),
-            Text(url.host),
-            Wrap(spacing: 8, children: [
-              if (canOpenPaper)
-                action('Ouvrir la source', () async {
-                  if (!await openPaper(url))
-                    notify('Ouverture impossible. Copie le lien.');
-                }, icon: Icons.open_in_new, primary: true),
-              action('Copier le lien', () async {
-                try {
-                  await Clipboard.setData(ClipboardData(text: url.toString()));
-                  notify('Lien copié');
-                } catch (_) {
-                  notify('Presse-papiers indisponible.');
-                }
-              }, icon: Icons.copy),
-            ]),
+            const SizedBox(height: 8),
+            DocumentButton(source: url.toString(), title: caption),
           ])));
 
   List<Widget> media() {
@@ -97,7 +81,7 @@ extension _Sources on _LearningState {
             25 =>
               'Pistes publiées et synthèses de cours libres. La lecture vocale nécessite une voix française locale.',
             _ =>
-              'Documents PDF associés à tes cours. Le lecteur du navigateur permet de consulter ou de conserver les fichiers.',
+              'Lis les documents associés à tes cours sans quitter l’application.',
           }),
       search(),
       subjects(widget.rows.map(_subject)),
@@ -116,7 +100,6 @@ extension _Sources on _LearningState {
           Card(
               child: ExpansionTile(
                   title: Text(_title(entry.value)),
-                  subtitle: Text(entry.key.host),
                   children: [mediaPlayer(entry.key, id == 24)])),
       if (id == 25)
         ...paginate(
@@ -263,7 +246,7 @@ extension _Sources on _LearningState {
             47 =>
               'Barèmes et grilles signalés dans les références de correction.',
             48 =>
-              'Ouvre le document, puis utilise la commande de téléchargement du navigateur. Seul le site source fournit le fichier.',
+              'Chaque page se télécharge à la demande. Les dernières pages restent en mémoire pendant la lecture.',
             _ =>
               'Sujets avec corrigé complet. Compare ta copie au document source et conserve ta propre note.',
           }),

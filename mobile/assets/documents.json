@@ -1,0 +1,738 @@
+{
+  "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf": {
+    "id": "1ea86217cf0e23df65867b934050cc49dd8e5a9af8f1723345bd9ace06715670",
+    "pages": 17
+  },
+  "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_1er%20cycle%20PROGRESSIONS_DPFC_2026_2027.pdf": {
+    "id": "30e4165fcbaf6b3a2b79df00efa54e6700a9d040b83c9d15189e1462cd37b51f",
+    "pages": 8
+  },
+  "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf": {
+    "id": "5f18be5d636eddbec42a4b076f4542a705edeb8b74e848df4f1ca4fa6ccf2060",
+    "pages": 10
+  },
+  "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf": {
+    "id": "3e45ba1c0b9f508555366e85a43aabfe590634903393fc6753ecca44da07fb01",
+    "pages": 22
+  },
+  "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf": {
+    "id": "09ccd1197c150082081f93a23b9a334edf4a75eaef6b7aabf1ad09e466d10776",
+    "pages": 9
+  },
+  "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf": {
+    "id": "d3d8b22c46bd799fcabb71e231bf301d186c24e505923c2cc42de4b6f2eb2eff",
+    "pages": 13
+  },
+  "https://dpfc-ci.net/dpfc/2027/progressions/EPS_2nd%20Cycle_PROGRESSION%202nd%20CYCLE_DPFC_2026_2027.pdf": {
+    "id": "382fc36b999ec3cffbbf8dd464be058a1a94aaf535dbbb9140b32c930f2ebb45",
+    "pages": 8
+  },
+  "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf": {
+    "id": "603d343560afc30948f34291de92a0f3ade36684f2d987c7e71a2ef8d1333d4a",
+    "pages": 15
+  },
+  "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf": {
+    "id": "b71b0ac74067b10e27c1ac253eaacd37060e34c00fe3149c1f6772fa190cc391",
+    "pages": 10
+  },
+  "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_DOCUMENT%20D%27accompagnement_DPFC_2026_2027.pdf": {
+    "id": "b8e3780d60444f3220638c1c5260130ce98f1b213e3ba00ef529fca8afb15434",
+    "pages": 8
+  },
+  "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_1er%20Cycle_2627_PROGRESSIONS_A%20USAGE%20ADMINISTRATIF_DPFC_2026_2027.pdf": {
+    "id": "e4b36e9d6dcaff0046c433a394982fb32354fe6071414256dc7c0d7ff853fb86",
+    "pages": 5
+  },
+  "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_1er%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf": {
+    "id": "c9c897f0a19e59a281c24fe34a6066dc86d00d35e58c5a52d145fffed7b9e5b5",
+    "pages": 13
+  },
+  "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20ADMINISTRATIF_DPFC_2026_2027.pdf": {
+    "id": "0a1c3b426432b7caa1a48d26d678437a23c52f48919a0169a2c60284b3e251fb",
+    "pages": 6
+  },
+  "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_2nd%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf": {
+    "id": "c07a01c17a5c4f1d88b4c72e21289a125172c18a859d7cb733091c532e348dfc",
+    "pages": 16
+  },
+  "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf": {
+    "id": "e9ac42f185105c524555166399a77032836a8226263a0c5b41913c3770f9afbf",
+    "pages": 15
+  },
+  "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf": {
+    "id": "de2067d3bddbc3a3ed24c45b2fa69d110549cf8b426688209270d3353d030f2c",
+    "pages": 17
+  },
+  "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf": {
+    "id": "0519548c8f48bd86c255f06d9ffa67f820d9c351839480bdf44d5136244301db",
+    "pages": 9
+  },
+  "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf": {
+    "id": "191565a99590db1dc7c96780045feb2b5c413935f8ea04b9a88616986e2a0c9f",
+    "pages": 11
+  },
+  "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf": {
+    "id": "b29cfc54c7ad4b274a4c76eb596d16fb8c5a3c528a6a3bdfff3984599a1aad33",
+    "pages": 14
+  },
+  "https://dpfc-ci.net/formats_evaluations/maths/Format%20de%20l%27%C3%A9preuve%20du%20BEPC%20en%20maths.pdf": {
+    "id": "c6189ffb9ad4d406c8f51978a22bcb3a3ca9f880822c56dc9dd9330e1d715a91",
+    "pages": 2
+  },
+  "https://dpfc-ci.net/formats_evaluations/maths/Format%20du%20Bac%20s%C3%A9rie%20A1.pdf": {
+    "id": "101f63d5271b0bbd79e7a22ce5d04cf2216e79a890edc0d8ed8b420d239df29f",
+    "pages": 8
+  },
+  "https://dpfc-ci.net/formats_evaluations/maths/Format%20du%20Bac%20s%C3%A9rie%20A2.pdf": {
+    "id": "d6ad2b125a16853be4549c1191894b38edadda78f389c7398f2dc4b15d014099",
+    "pages": 7
+  },
+  "https://dpfc-ci.net/formats_evaluations/maths/Format%20du%20Bac%20s%C3%A9rie%20C.pdf": {
+    "id": "b3456087741489801826e7dd4e9f4147db56978098d201e9eac81d4cf80542f9",
+    "pages": 7
+  },
+  "https://dpfc-ci.net/formats_evaluations/maths/Format%20du%20Bac%20s%C3%A9rie%20D.pdf": {
+    "id": "0b50d4acb0f498713f46eba018fc1a18b60c4192525f7a035d6e4f1658080f74",
+    "pages": 8
+  },
+  "https://dpfc-ci.net/modules_dpfc/modules_2023/module_2023_secondaire/PHILOSOPHIE_Module%20de%20formation%20des%20enseignants%20du%20priv%C3%A9%202023.pdf": {
+    "id": "fad57d4af1fb61460643afc2bc9db2892a25c4ad7c4432de4252fcf19cd459e2",
+    "pages": 115
+  },
+  "https://dpfc-ci.net/modules_dpfc/modules_2024/secondaire/EDHC%20-%20Module%20de%20formation%202024.pdf": {
+    "id": "66627efef88c329534405a5bb4703a6abc8d020b5e84d755cb49e49200b23c70",
+    "pages": 90
+  },
+  "https://dpfc-ci.net/modules_dpfc/modules_2025/PHILOSOPHIE%20MODULES%20DE%20FORMATION%20DES%20ENSEIGNANTS%20-%20DEEP%202025.pdf": {
+    "id": "b79de07db9a75c4f61e4cc7f5e51f0f1ced95b404e02ead3dfde121a88306ca9",
+    "pages": 247
+  },
+  "https://dpfc-ci.net/modules_dpfc/modules_2025/Physique-Chimie_Modules%20de%20Formation%20-%20DEEP%202025.pdf": {
+    "id": "1af1d7c9c59e3ba51f64c3a7316972a85942ef7e5c1df97338c5b9f94317fcb1",
+    "pages": 169
+  },
+  "https://dpfc-ci.net/modules_dpfc/modules_2025/SVT%20%20Modules%20Formation%20-%20DEEP%202025.pdf": {
+    "id": "83a870843ad8a3b3e1deeac89067b7a36644d80ce2ae5b662b6ffd9bce6c2b6a",
+    "pages": 145
+  },
+  "https://dpfc-ci.net/wp-content/uploads/2018/secondaire/MODULE%20ALLEMAND%202018.pdf": {
+    "id": "6cd81c51c22bab3f0ab5259ac6563b73d6e76efd02cf1fef4789a48968d95ee0",
+    "pages": 138
+  },
+  "https://dpfc-ci.net/wp-content/uploads/2018/secondaire/MODULE%20ESPAGNOL%202018.pdf": {
+    "id": "56aafc2bde0a856cb4a5649cd247632a2cae3974dc0bbb3c3083f495270fcdb8",
+    "pages": 129
+  },
+  "https://dpfc-ci.net/wp-content/uploads/2022/07/Modules-de-formation-DEEP-2022_ESPAGNOL.pdf": {
+    "id": "4725f6f3e218fb545f530b11c908ea3f388e1474930e4caaa8ecdb950372af0f",
+    "pages": 163
+  },
+  "https://dpfc-ci.net/wp-content/uploads/2022/07/Modules-de-formation-DEEP-2022_PHILOSOPHIE.pdf": {
+    "id": "3a4f7d04c6158cfa2b7643dbc42f2dbc3e3eca40d7a3e4a01f14775ca1c76f9a",
+    "pages": 94
+  },
+  "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/2019-2020/secondaire/Modules%20Formation%202019_%20Hist%20G%C3%A9o.pdf": {
+    "id": "45dc63c730561f3c3587de840c69ce94769548fb5a07ccbabc387d402a10b20b",
+    "pages": 141
+  },
+  "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/2019-2020/secondaire/Modules%20Formation%20Priv%C3%A9%202019_%20Anglais.pdf": {
+    "id": "f8e5fe01860391adea414314c4acb652ecdf206be47a418647923c64bf64343b",
+    "pages": 139
+  },
+  "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/2019-2020/secondaire/Modules%20Formation%20Priv%C3%A9%202019_EPS.pdf": {
+    "id": "0a435dcfff9547ec786c4f5c1ceadc13b1d642fde95e2305b1a94226218e6381",
+    "pages": 46
+  },
+  "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/2019-2020/secondaire/Modules%20Formation%20Priv%C3%A9%202019_Espagnol.pdf": {
+    "id": "f195ff50dd02f65ccd59bedfa9359bdd53b4ef5d5e9e169b26b9b594f4b1a3f1",
+    "pages": 168
+  },
+  "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/Formats-Evaluations/Secondaire/Format%20Allemand.doc": {
+    "id": "83fd59a02399e1e313cb1dfc5befd20d8216c9c2c4d4219b281a7e74b391abdb",
+    "pages": 9
+  },
+  "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/Formats-Evaluations/Secondaire/Format%20Anglais.doc": {
+    "id": "5f4971e8f320541839da1e4e8ac0970d2d32f01a3cedab211756fcb58bbdd4bd",
+    "pages": 8
+  },
+  "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/Formats-Evaluations/Secondaire/Format%20Art%20Plastique.docx": {
+    "id": "6f1e9db04cd4daf55a6a3eb36dc0c6068d05dad7cdffcb779a140aa685bbff2b",
+    "pages": 5
+  },
+  "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/Formats-Evaluations/Secondaire/Format%20EDHC.docx": {
+    "id": "a5b582574778e5cda4406be348c3abbc5879c869d717dc5b1e0fc22a8bd6fc5b",
+    "pages": 8
+  },
+  "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/Formats-Evaluations/Secondaire/Format%20Education%20Musicale.docx": {
+    "id": "78ebcae40e78f84749e5ee50d871b5dc6a7b9e99ce45cb6eaa866a6425c63279",
+    "pages": 9
+  },
+  "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/Formats-Evaluations/Secondaire/Format%20Fran%C3%A7ais.docx": {
+    "id": "8fa6a67c2d6fba8da31da8f612a424aa5e60f4f717b483ddc6e797a1fb6b1102",
+    "pages": 11
+  },
+  "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/Formats-Evaluations/Secondaire/Format%20Physique-Chimie.docx": {
+    "id": "7674670d778869492b5b95740c5bfe4707a2f52fb6efbfce8705a617b7484f7b",
+    "pages": 8
+  },
+  "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/anciens-sujets-bac-serie-d/2019-3/27807-bac-2019-serie-a-b-c-d-e-h-francais-cote-divoire-by-tehua/file": {
+    "id": "66a349b1d647045b5fcec0e85730f2e6c0928283bf43d4752f03d6a734df660e",
+    "pages": 3
+  },
+  "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2022-5/17320-epreuve-et-corrige-bac-2022-francais-series-abcdeh-cote-divoire-avec-bareme-by-tehua/file": {
+    "id": "532fa06dae995818da65892bd847271410fa78be6c939b0fe5854077723d651d",
+    "pages": 28
+  },
+  "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2023-5/17497-sujet-bac-2024-francais-serie-a2-by-tehua/file": {
+    "id": "c80922e5738bd8bf18c3557f8c218f1e8373f3a9e3d833f8a1a5b75d2f5c58e9",
+    "pages": 3
+  },
+  "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2023-5/17498-sujet-bac-2024-histoire-geographie-serie-a2-by-tehua/file": {
+    "id": "3313e555b04cb24a3e66f6be761762cfe9a9260cc1d87f27fba75f316182110d",
+    "pages": 3
+  },
+  "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2023-5/17503-sujet-corrige-bac-2024-maths-serie-a1-by-tehua/file": {
+    "id": "f4b1a1604def77bb7ef3ff786dcf63865493401f70ce67a26775f88c0377f835",
+    "pages": 10
+  },
+  "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2023-5/17504-sujet-corrige-bac-2024-maths-serie-a2-by-tehua/file": {
+    "id": "0870cb767a9375eedb73d14649d16274bf272fec9a690762d47ae35f6ecfda1c",
+    "pages": 9
+  },
+  "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2023-5/17505-sujet-corrige-bac-2024-philo-seria-a1-a2-by-tehua/file": {
+    "id": "c470476ba5fa741c28896c7b4bdee7e2386f4a3df082dab76d071ee45e1f9da5",
+    "pages": 8
+  },
+  "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2023-5/17583-bareme-sujet-bac-2024-francais-toutes-series-by-tehua/file": {
+    "id": "ff94ed69896a8173bf6cc447252891400bd47635dc4995bc32fb7c59fbd80f4f",
+    "pages": 22
+  },
+  "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2023-a2/12739-sujet-fr-bac-2023-serie-a-by-tehua/file": {
+    "id": "4843d947898633eafa0f8e1426fed2f2e8f67f70cade0b02ce5d9cdd3b4ab6e7",
+    "pages": 4
+  },
+  "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2023-a2/12740-sujet-hg-bac-2023-serie-a-by-tehua/file": {
+    "id": "1aefccf56d60890ca77fc437fb328df6187e8031f3415a5d08ae8731114cc5b6",
+    "pages": 3
+  },
+  "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2023-a2/12741-sujet-maths-bac-2023-serie-a2-by-tehua/file": {
+    "id": "2aa2265231a5720de0afea17080b87fd3823446a27a5396e9008576ff82c4b18",
+    "pages": 2
+  },
+  "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2023-a2/12742-sujet-philo-bac-2023-serie-a-by-tehua/file": {
+    "id": "85659edbe2f9f8283aeb18da7fb1d97e29c686ea34e3e313f356faf32cd1cd3f",
+    "pages": 2
+  },
+  "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2023-a2/12760-bareme-hg-bac-2023-toutes-series-ci/file": {
+    "id": "aee4d48c07b36f3efb2939c7b7e226970f7e173c60552f1c1c0c64b82f49241f",
+    "pages": 11
+  },
+  "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2023-a2/12764-sujet-bac-2023-espagnol-lv1-serie-a1-a2-cote-divoire-1/file": {
+    "id": "a895430e6716a410a68ae94ebb1a5bd3d9e843a75430b6de54b77f0f3403502d",
+    "pages": 2
+  },
+  "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2023-a2/12765-sujet-danglais-lv1-2-bac-2023-serie-a-bareme-ci/file": {
+    "id": "a94415d7d7ff39e768f75b16739f62dc37810ca62f90cbb3e48007e560a9b869",
+    "pages": 19
+  },
+  "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2023-a2/12766-sujet-fr-bac-2023-bareme-ci/file": {
+    "id": "e645cb01b1c6290a55f3b4b4c8c7bcfcff3205ec749cab3fed3a1fcdded9f6ff",
+    "pages": 27
+  },
+  "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2023-a2/12767-sujet-maths-serie-a1-bac-2023/file": {
+    "id": "148a2ac772f379f195346d28b6a9eabaca24e10c14058eafb089447f6db7a8da",
+    "pages": 3
+  },
+  "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2025-3/21694-bac-2025-cote-divoire-sujet-bareme-lv1-allemand-serie-a1-2-by-tehua/file": {
+    "id": "0f0c054eb0c1a421c80a406d19200ead7f704caa2c50f46a5025c8f2a26fcb67",
+    "pages": 6
+  },
+  "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2025-3/21695-bac-2025-cote-divoire-sujet-bareme-lv1-anglais-serie-a1-2-by-tehua/file": {
+    "id": "14f76d31b1bc76e19ac2bb5db638c119e71058fe060e2e08c1cc3b6a5b02931d",
+    "pages": 10
+  },
+  "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2025-3/21696-bac-2025-cote-divoire-sujet-bareme-lv2-allemand-serie-serie-a2-by-tehua/file": {
+    "id": "1a1ac29765e3e0971f4c85876aa0589436eda56a3ef3e2fffb71dbd6d687566b",
+    "pages": 7
+  },
+  "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2025-3/21697-bac-2025-cote-divoire-sujet-bareme-lv2-anglais-serie-a2-by-tehua/file": {
+    "id": "9cd9f9f14e027502e823d9b63f571c33e9100ec611e255f963f3d2a1a279e024",
+    "pages": 8
+  },
+  "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2025-3/21698-bac-2025-cote-divoire-sujet-bareme-lv2-espagnol-serie-a2-by-tehua/file": {
+    "id": "ec51e97a6c15e681741ce9439b02f9fa98e79078114377e26ccfa5f186f347a8",
+    "pages": 9
+  },
+  "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2025-3/21699-bac-2025-cote-divoire-sujet-bareme-mathematiques-serie-a1-by-tehua/file": {
+    "id": "a45bfd39b03d1205909b637a0111270b91c27cfee87babca3824cc761349e81a",
+    "pages": 12
+  },
+  "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2025-3/21700-bac-2025-cote-divoire-sujet-bareme-mathematiques-serie-a2-h-by-tehua/file": {
+    "id": "2a1bf982a09587ee9db961cfa7050610e091a363a2b111fb914bd90a09663b21",
+    "pages": 8
+  },
+  "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2025-3/21701-bac-2025-cote-divoire-sujet-bareme-philosophie-serie-a1-2-by-tehua/file": {
+    "id": "7454aa4efdecc9e25f6dd54d7d892fca43b2ad971d61820868c7f4d6ceb95ccb",
+    "pages": 9
+  },
+  "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2025-3/21702-bac-2025-cote-divoire-sujet-baremelv1-espagnol-serie-a1-2-by-tehua/file": {
+    "id": "afbc89e6e6005d733f12fc1bf98b1d7884e053a222ee362d3f9728521a2a99cc",
+    "pages": 7
+  },
+  "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2026-4/28015-bac-2026-fr-comm-comp-serie-abcd-sujet-bareme-rci-by-tehua/file": {
+    "id": "66a299ff68a381c82c45a5f18233efa297d350ecb0a5e7accc27aeeafa440713",
+    "pages": 11
+  },
+  "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2026-4/28016-bac-2026-fr-resume-de-texte-arg-serie-abcd-sujet-bareme-rci-by-tehua/file": {
+    "id": "783fab78e74c6ffbf9cca3391d054f5471ab937704cb852914e1b22b4e711c42",
+    "pages": 10
+  },
+  "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2026-4/28018-bac-2026-fr-dissertation-litteraire-serie-abcd-sujet-bareme-ci-by-tehua/file": {
+    "id": "f1661839de2637aa70f1a174e15bc35040bc28ceb1bce67d47ce60756c023955",
+    "pages": 7
+  },
+  "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2026-4/28032-bac-2026-philosophie-serie-a-bareme-ci-by-tehua/file": {
+    "id": "1b2fbcc817dc60ac7a44502802ee8b955b9a7950310b33927a8f1aaef5ed1982",
+    "pages": 8
+  },
+  "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2026-4/28033-bac-2026-sujet-de-philosophie-serie-a1-2-by-tehua/file": {
+    "id": "b60343c869b970e42ab14b11e0d3c6359eb1c301d1462dda70f39c772301c9a9",
+    "pages": 2
+  },
+  "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2026-4/28083-bac-2026-lv1-espagno-sujet-corrige-rci-by-tehua/file": {
+    "id": "9c5de273b6a56b2e6f106892c48c1a374631f1e41003d102c1d9ed66a7c34977",
+    "pages": 7
+  },
+  "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2026-4/28084-bac-2026-lv2-espagno-sujet-corrige-rci-by-tehua/file": {
+    "id": "17c1323ccd732859a778b0f3a7e8f31186b624a8fab2a1fb6700f739aeefac8f",
+    "pages": 8
+  },
+  "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2026-4/28085-bac-2026-maths-serie-a1-sujet-corrige-rci-by-tehua/file": {
+    "id": "3e184d9b311ae9e6966ee671a062744f0a310c25473e33731425ec72cc236882",
+    "pages": 7
+  },
+  "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-a1/a1/2026-4/28086-bac-2026-maths-serie-a2-sujet-corrige-rci-by-tehua/file": {
+    "id": "a4c089cc2dfb755a173ec510a2da01ddb49985f808d5cb73b7c83ae71ad4886c",
+    "pages": 5
+  },
+  "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/series-techniques/2026-6/28045-bac-2026-maths-serie-b-sujet-bareme-rci-by-tehua/file": {
+    "id": "91fc801e806e29be932888cae0c56c5a4a1c90543174a219557b023968dd5fed",
+    "pages": 7
+  },
+  "https://www.fomesoutra.com/bac/banque-de-sujets-du-bac-cote-divoire-series-acd/series-techniques/2026-6/28047-bac-2026-maths-serie-f-sujet-rci-by-tehua/file": {
+    "id": "4029e41b41f4ff0225e402b064cdbdfd3d599cb1aa5f78df05d0890bc6fbc776",
+    "pages": 2
+  },
+  "https://www.fomesoutra.com/bac/espace-prepa-bac/11890-sujet-corrige-et-bareme-de-maths-bac-d-2021-pdf/file": {
+    "id": "9c4422db0ce6732ba14803dc086bc4a00608ab866d830e6fb47ac8a4faf649c9",
+    "pages": 11
+  },
+  "https://www.fomesoutra.com/bac/espace-prepa-bac/12206-epreuve-et-corrige-bac-2022-anglais-serie-a2-lv2-cote-divoire/file": {
+    "id": "8a8c46f2804784ecefed9e1b0241e2ba360188351fd792aba7a2efe621fdbb94",
+    "pages": 9
+  },
+  "https://www.fomesoutra.com/bac/espace-prepa-bac/12213-epreuve-et-corrige-bac-2022-lv1-anglais-series-a1-a2-cote-divoire/file": {
+    "id": "0b81f79d0b7e59d605aa5d9e3c700114b4ca0c8b88652fcd3a2515896a1f7963",
+    "pages": 11
+  },
+  "https://www.fomesoutra.com/bac/espace-prepa-bac/27792-prepa-bac-sujet-de-maths-serie-f-2019-2023-by-tehua/file": {
+    "id": "f87ece3f182a69f166ff5b1afb47fba597d42c3fcf746dd2a6ac2ab61d43a8b5",
+    "pages": 10
+  },
+  "https://www.fomesoutra.com/bac/sujet-de-terminale-b/maths-bac-b/20720-sujet-maths-serie-b-bac-session-2020-rci-by-tehua/file": {
+    "id": "1c2b52ad9196b8caf0b7f7c58a7eefec606ece6733bcfa4d90c0aa8b00671f88",
+    "pages": 2
+  },
+  "https://www.fomesoutra.com/bac/sujet-de-terminale-b/sujets-d-economie-niveau-terminale-b/1137-corrige-de-sciences-economiques-et-sociales-bac-b-2013/file": {
+    "id": "c1b345db263898c70df3fe5608e0ee438bdab36fe67cf53834bb23728f802ccf",
+    "pages": 7
+  },
+  "https://www.fomesoutra.com/bac/sujet-de-terminale-b/sujets-d-economie-niveau-terminale-b/1138-sujet-de-sciences-economiques-et-sociales-bac-b-2013/file": {
+    "id": "7390ad86bd4e441ecd6a96a5dbe3152434eac21ea693be84e544e1cea73d4703",
+    "pages": 4
+  },
+  "https://www.fomesoutra.com/bac/sujets-bac-blanc-toutes-series/16002-sujet-maths-bac-c-d-2019-et-2021-bareme-by-tehua/file": {
+    "id": "9be23bf18a0cbff44a52d426baa565ea4c99a78b6a7edf3f6deddb3288cae8c8",
+    "pages": 34
+  },
+  "https://www.fomesoutra.com/bac/sujets-d-examen-combines/8709-bilan-scientifique-bac-2022-maths-pc-et-svt-bonu-maths-2021-2019-by-m-tehua/file": {
+    "id": "3d57c1a793b8f4b01d78104ba68dfab4f6fc8b78d1e33115f2affa5158ffab33",
+    "pages": 113
+  },
+  "https://www.fomesoutra.com/bac/sujets-de-terminale-f/philo-tle-f/2936-sujets-de-philosophie-du-bac-f-2010/file": {
+    "id": "8c946142523e1217fc6dbecf093da9d1b729786587dc132ed4dcca2797b6905c",
+    "pages": 1
+  },
+  "https://www.fomesoutra.com/bac/sujets-de-terminale-f/philo-tle-f/4335-sujets-de-philosophie-du-bac-f-g-2015/file": {
+    "id": "574e09adf64e695c8108807de035314beb9f56bbaf8da3e2fc6d61f2228581d2",
+    "pages": 1
+  },
+  "https://www.fomesoutra.com/bac/sujets-de-terminale-f/philo-tle-f/5091-sujet-de-philosophie-du-bac-f-g-2016/file": {
+    "id": "b1f294ccffbc138f049a728a9674000fce29d2e57b4c73d7daee9c2403079af6",
+    "pages": 1
+  },
+  "https://www.fomesoutra.com/bac/sujets-de-terminale-f/physique-app-tle-f2/2913-sujet-de-physique-appliquee-du-bac-f2-2010/file": {
+    "id": "d42632f74acd592b8e6bef44bd16ee5d4bead4ebbbfca8b40ce664c11c86866d",
+    "pages": 8
+  },
+  "https://www.fomesoutra.com/bac/sujets-de-terminale-f/physique-app-tle-f2/5138-sujet-de-physique-appliquee-du-bac-f2-2016/file": {
+    "id": "3e2a82160747dfdaa6d11319cdd5c1a5f8ae05c83d2752d2eaaa71dc0d09cf58",
+    "pages": 8
+  },
+  "https://www.fomesoutra.com/bac/sujets-de-terminale-f/sujets-de-francais-niveau-terminale-f/4336-sujet-de-francais-bac-f-g-2015/file": {
+    "id": "7ca25d511ee1cccd4e66d971400b2d61f37035f345e30cc2cd5330270ee111b3",
+    "pages": 3
+  },
+  "https://www.fomesoutra.com/bac/sujets-de-terminale-f/sujets-de-francais-niveau-terminale-f/5092-sujet-de-francais-bac-f-g-2016/file": {
+    "id": "55963b47664245fe6feda520870f0e0767b28049337744aafd185019b4e23638",
+    "pages": 3
+  },
+  "https://www.fomesoutra.com/bac/sujets-de-terminale-f/sujets-de-mathematiques-niveau-terminale-f2/4341-sujet-de-maths-bac-f1-f2-f3-f4-2015/file": {
+    "id": "7680b0621c5e337b50766c27cf6005d6a612c14163d60dc9360f84e01aa5f6ea",
+    "pages": 2
+  },
+  "https://www.fomesoutra.com/bac/sujets-de-terminale-g/sujets-de-francaise-niveau-terminale-g1-et-g2/841-sujets-de-francais-bac-f-g-2010/file": {
+    "id": "5096a9ada71b3385d264c99d599bfd524bb6387a608cbc4a0df64586d1a70e04",
+    "pages": 3
+  },
+  "https://www.fomesoutra.com/bac/sujets-de-terminale-g/sujets-de-francaise-niveau-terminale-g1-et-g2/842-sujet-de-francais-bac-f-g-2011/file": {
+    "id": "3dc63173ac56bfe36fc48b6d3939488e55bb35ededc849eb43588078f098a3b4",
+    "pages": 3
+  },
+  "https://www.fomesoutra.com/bepc/banque-de-sujets-du-bepc-cote-divoire/12583-compilation-de-sujets-corriges-et-baremes-svt-bepc-2023-zone-1-2-3/file": {
+    "id": "9260e3ff5cb9be09dddce56402d5bc848792843b4a4b6b51815dd6426b542f1f",
+    "pages": 16
+  },
+  "https://www.fomesoutra.com/bepc/banque-de-sujets-du-bepc-cote-divoire/12584-compilation-de-sujets-corriges-et-baremes-physique-chimie-bepc-2023-zone-1-2-3/file": {
+    "id": "d4671c605854f764ea6f57d6095e264a27f411d803cd790ea3d7b7d9dceecf74",
+    "pages": 16
+  },
+  "https://www.fomesoutra.com/bepc/banque-de-sujets-du-bepc-cote-divoire/12585-compilation-de-sujets-corriges-et-baremes-maths-bepc-2023-zone-1-2-3/file": {
+    "id": "c2d170ddbde0a0cebca8dd2780b10fc17c80a523ff60cc4f8a9829ee743b4ca6",
+    "pages": 17
+  },
+  "https://www.fomesoutra.com/bepc/banque-de-sujets-du-bepc-cote-divoire/12586-compilation-de-sujets-corriges-et-baremes-anglais-bepc-2023-zone-1-2-3/file": {
+    "id": "ce68497af807e4790c5a81a17f8b5b590cff91d93a4889cb7747bbe3a6d8af31",
+    "pages": 15
+  },
+  "https://www.fomesoutra.com/bepc/banque-de-sujets-du-bepc-cote-divoire/21555-bepc-2025-sujet-et-corrige-bareme-pc-zone-123-cote-divoire-by-tehua/file": {
+    "id": "c4f349cecce821ad5a6ef6317f3265e6e7b4c95e0bc601f57b1c1ee0f5ff409d",
+    "pages": 22
+  },
+  "https://www.fomesoutra.com/bepc/banque-de-sujets-du-bepc-cote-divoire/21557-bepc-2025-sujet-et-corriges-baremes-maths-zone-123-cote-divoire-by-tehua/file": {
+    "id": "f608137c5500f64dee00f8256065975ecc1ad010e4a0ca8b467916d2499f151e",
+    "pages": 21
+  },
+  "https://www.fomesoutra.com/bepc/banque-de-sujets-du-bepc-cote-divoire/21558-bepc-2025-sujets-et-corriges-zone-1-2-3-svt-cote-divoire-by-tehua/file": {
+    "id": "3f0d2a5a734bceeffdc740d709b7cb97a56a7df2f1fdc3648c42121e8d3e142a",
+    "pages": 17
+  },
+  "https://www.fomesoutra.com/bepc/banque-de-sujets-du-bepc-cote-divoire/zone-1/2023/16646-sujet-et-corrige-bepc-2023-orthographe-zone-1-cote-divoire-by-tehua/file": {
+    "id": "5e3b17d779298d36cb78fc7aa962d30fc657c96d5c9f36e1717846939945afe9",
+    "pages": 7
+  },
+  "https://www.fomesoutra.com/bepc/banque-de-sujets-du-bepc-cote-divoire/zone-1/2023/16647-sujet-et-corrige-bepc-2023-physique-chimie-zone-1-cote-divoire-by-tehua/file": {
+    "id": "99a48f1a63313b99084ac5e14cf68421bc4bed9d1a20f8b23a5257a4c67bf145",
+    "pages": 6
+  },
+  "https://www.fomesoutra.com/bepc/banque-de-sujets-du-bepc-cote-divoire/zone-1/2025/21560-bepc-2025-espagnol-zone-1-sujet-corrige-cote-divoire-by-tehua/file": {
+    "id": "57cd8dbe40b2cb344dd7aee24c29efb8c324f9d99513283e38322877f87c5cea",
+    "pages": 7
+  },
+  "https://www.fomesoutra.com/bepc/banque-de-sujets-du-bepc-cote-divoire/zone-1/2025/21561-bepc-2025-orthographe-zone-1-cote-divoire-sujet-corrige-by-tehua/file": {
+    "id": "111736222b11849ecc58b5070eb0b1b6ab03631804e05c759e2fb6d010117b72",
+    "pages": 10
+  },
+  "https://www.fomesoutra.com/bepc/banque-de-sujets-du-bepc-cote-divoire/zone-1/2026-1/28077-bepc-2026-hg-zone-1-sujet-corrige-rci-by-tehua/file": {
+    "id": "d231430e5b9d6d7498630855f6bc952a333c9327cef58e41739a7a4745b34821",
+    "pages": 8
+  },
+  "https://www.fomesoutra.com/bepc/banque-de-sujets-du-bepc-cote-divoire/zone-2/2024-1/17058-bepc-2024-zone-2-physique-chimie-by-tehua/file": {
+    "id": "12ae68decb68f5ce2fde25abac2b9bc26a889f26cb8299c95d402e0b5534dffd",
+    "pages": 2
+  },
+  "https://www.fomesoutra.com/bepc/banque-de-sujets-du-bepc-cote-divoire/zone-2/2024-1/17407-bepc-2024-corrige-bareme-pc-zone-2-bepc-2024-by-tehua/file": {
+    "id": "72c842aef13707672964eae028754f14e1c57b96eaeb6d7b40149dd3c20f6023",
+    "pages": 6
+  },
+  "https://www.fomesoutra.com/bepc/banque-de-sujets-du-bepc-cote-divoire/zone-2/2025-1/21569-bepc-2025-espagnol-zone-2-sujet-corrige-cote-divoire-by-tehua/file": {
+    "id": "6d7f495caab26e41639b15d4279149aa2c305fff9595e3617b10c4043dec92a3",
+    "pages": 6
+  },
+  "https://www.fomesoutra.com/bepc/banque-de-sujets-du-bepc-cote-divoire/zone-2/2025-1/21570-bepc-2025-orthographe-zone-2-sujet-corrige-cote-divoire-by-tehua/file": {
+    "id": "1845c13efc3fa6aaf517c38bc7594dd2527a1550fbe7ba7c654efc05c67919d5",
+    "pages": 7
+  },
+  "https://www.fomesoutra.com/bepc/banque-de-sujets-du-bepc-cote-divoire/zone-2/2026-2/28078-bepc-2026-hg-zone-2-sujet-corrige-rci-by-tehua/file": {
+    "id": "f4360b44ffce8283205733ce841ff0e591b97477d88844b6539355591c396dd5",
+    "pages": 6
+  },
+  "https://www.fomesoutra.com/bepc/banque-de-sujets-du-bepc-cote-divoire/zone-3/2025-2/21577-bepc-2025-espagnol-zone-3-sujet-corrige-cote-divoire-by-tehua/file": {
+    "id": "87352ee5ba7745b5c82f6f46566b90e5c316eb339f634bb79a9afa87dc2737dc",
+    "pages": 7
+  },
+  "https://www.fomesoutra.com/bepc/banque-de-sujets-du-bepc-cote-divoire/zone-3/2025-2/21578-bepc-2025-orthographe-zone-3-sujet-corrige-cote-divoire-by-tehua/file": {
+    "id": "f0f8080a8523a1cc475b357a2b3bd94f01f7f334d1c371bab104110f6981102e",
+    "pages": 8
+  },
+  "https://www.fomesoutra.com/bepc/banque-de-sujets-du-bepc-cote-divoire/zone-3/2026-3/28079-bepc-2026-hg-zone-3-sujet-corrige-rci-by-tehua/file": {
+    "id": "47b18a23091f474655656cc1c454e8c57d13ea393b05142afd3335a543eae866",
+    "pages": 7
+  },
+  "https://www.fomesoutra.com/bepc/prepa-bepc-blanc/26786-bepc-seesion-2022-zone-1-sujet-edhc-avec-bareme-by-tehua/file": {
+    "id": "044894b43fb91e95e1dd9a1bddc3735528a98f69bee99ad1442ebb2ea21729e6",
+    "pages": 111
+  },
+  "https://www.fomesoutra.com/bepc/sujets-d-allemand-3eme/anciens-sujets-d-allemand-du-bepc/3770-sujet-corrige-d-allemand-bepc-2015-zone-2/file": {
+    "id": "d815eb0129ff425d2d04cc7c12d8b58b3d8a23dfee71ae661da5af57ece4fd1e",
+    "pages": 6
+  },
+  "https://www.fomesoutra.com/bepc/sujets-d-allemand-3eme/anciens-sujets-d-allemand-du-bepc/5058-sujet-corrige-et-bareme-allemand-bepc-2016-zone-3/file": {
+    "id": "16d5738cf36714a4d031f1b56a76761e4de2712382598f514621e1f13ecc423b",
+    "pages": 6
+  },
+  "https://www.fomesoutra.com/bepc/sujets-d-allemand-3eme/anciens-sujets-d-allemand-du-bepc/5059-sujet-corrige-et-bareme-allemand-bepc-2016-zone-2/file": {
+    "id": "af0c4462ff188bb591e5676bd9add6d96dd054ebd2c4fb36e9ae9958195818d1",
+    "pages": 6
+  },
+  "https://www.fomesoutra.com/bepc/sujets-d-allemand-3eme/anciens-sujets-d-allemand-du-bepc/5060-sujet-corrige-et-bareme-allemand-bepc-2016-zone-1/file": {
+    "id": "b7818d0e452f1f1f4e519216f00c3aa19f007085bddb47b960117d944a896d2c",
+    "pages": 8
+  },
+  "https://www.fomesoutra.com/bepc/sujets-d-anglais-3eme/anciens-sujets-d-anglais-du-bepc/3771-sujet-corrige-anglais-bepc-2015-zone-2/file": {
+    "id": "b95850747ca32f5185ab5f3ef7a10eebc2fe6e1fc8f1584262414763c2effa38",
+    "pages": 6
+  },
+  "https://www.fomesoutra.com/bepc/sujets-d-anglais-3eme/anciens-sujets-d-anglais-du-bepc/8464-bepc-2022-anglais-zone-1-2-et-3-combinees-avec-corrections-et-baremes/file": {
+    "id": "4323baa397b58bb13855e59ce00265cdcfdbe5d28218783215f68af7ff105960",
+    "pages": 18
+  },
+  "https://www.fomesoutra.com/bepc/sujets-d-histoire-et-geographie-3eme/anciens-sujets-d-histoire-et-geographie-du-bepc/3792-sujet-corrige-d-histoire-geo-bepc-2015-zone-2/file": {
+    "id": "19eb773068b4b6a14295a51ddad961f590c89e134d78f69b602805f603d028f4",
+    "pages": 5
+  },
+  "https://www.fomesoutra.com/bepc/sujets-de-edhc-3eme/sujets-officiels-edhc-du-bepc-toutes-les-zones/5071-sujet-corrige-et-bareme-edhc-bepc-2016-zone-2/file": {
+    "id": "af35e0025c415dcba0d3e995749353297d058794708e60afe689ffeabc531c87",
+    "pages": 7
+  },
+  "https://www.fomesoutra.com/bepc/sujets-de-edhc-3eme/sujets-officiels-edhc-du-bepc-toutes-les-zones/5072-sujet-corrige-et-bareme-edhc-bepc-2016-zone-1/file": {
+    "id": "9a7c9b380607fbbfadb2b1a2c12a86b6a37d0fc4a704bb0a95c5052c936852cf",
+    "pages": 5
+  },
+  "https://www.fomesoutra.com/bepc/sujets-de-edhc-3eme/sujets-officiels-edhc-du-bepc-toutes-les-zones/5853-sujet-corrige-et-bareme-edhc-bepc-2018-zone-2/file": {
+    "id": "9bec7c71130159d5c663a7f40409c97c163f1874525ef4f76f46ebb5157eaca4",
+    "pages": 5
+  },
+  "https://www.fomesoutra.com/bepc/sujets-de-maths-3eme/anciens-sujets-de-mathematique-du-bepc/3775-sujet-corrige-de-mathematique-bepc-2015-zone-2/file": {
+    "id": "b73da99e0435df986a6ab4beff0095a40c0c7b97d0e60ba3d7720265756e7d03",
+    "pages": 8
+  },
+  "https://www.fomesoutra.com/bepc/sujets-de-musique-3eme/anciens-sujets-de-musique-du-bepc/5073-sujet-corrige-et-bareme-de-musique-bepc-2016-zone-2/file": {
+    "id": "8dce355a92a2c7460b0fbae42ab390a72358b7b09082ea61b24583d2e445ccfa",
+    "pages": 3
+  },
+  "https://www.fomesoutra.com/bepc/sujets-de-musique-3eme/anciens-sujets-de-musique-du-bepc/5501-sujet-corrige-et-bareme-de-musique-bepc-2017-zone-3/file": {
+    "id": "7bb342c1ee172262bdc4e4fcf1abce1de9e97cc539d06da654caf8d3e07abdf6",
+    "pages": 4
+  },
+  "https://www.fomesoutra.com/bepc/sujets-de-musique-3eme/anciens-sujets-de-musique-du-bepc/5502-sujet-corrige-et-bareme-de-musique-bepc-2017-zone-2/file": {
+    "id": "a2ad172416a3a8859be0d952f5176999cd64a0e30a94c175b3a616283325fece",
+    "pages": 4
+  },
+  "https://www.fomesoutra.com/bepc/sujets-de-musique-3eme/anciens-sujets-de-musique-du-bepc/5503-sujet-corrige-et-bareme-de-musique-bepc-2017-zone-1/file": {
+    "id": "05be8f926c98176d7fa4cf1c9c1cb2870012f5a86d18cdb8f1f3b945c893ef43",
+    "pages": 3
+  },
+  "https://www.fomesoutra.com/cours/7289-le-resume-de-texte-rever-la-paix/file": {
+    "id": "ad0a476a4a157ee08ee4ef7141539379bd58323c6f39fe4615e88c949bdeed4d",
+    "pages": 8
+  },
+  "https://www.fomesoutra.com/docs-par-nos-ambassadeurs/8640-corriges-et-baremes-des-sujets-de-philo-bac-toutes-series-ci/file": {
+    "id": "ca72f40001c6fb130e5bdd6b3c6e6de9f28d6a81f7804204ccdafbd617dd08b3",
+    "pages": 17
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-c/2022-3/17308-epreuve-et-corrige-bac-2022-svt-serie-c-cote-divoire-by-tehua/file": {
+    "id": "7d741e53a565ab3c693529af46ccfb6adcb71118867c517d96a81f07ea612e42",
+    "pages": 10
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-c/2022-3/17309-epreuve-et-corrige-bac-2022-mathematiques-serie-c-cote-divoire-by-tehua/file": {
+    "id": "ebc8d02130678e8a977058775af37e8e5ee33d265f4213abcb6f8506f48c50f1",
+    "pages": 11
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-c/2022-3/17310-epreuve-bac-2022-physique-chimie-serie-c-e-cote-divoire-by-tehua/file": {
+    "id": "a18037ea7c7fe35063203311a96bdf1444a18ccff8b007aef17dedefd07d8b73",
+    "pages": 5
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-c/2023-3/12770-sujet-pc-bac-2023-serie-c-e-bareme-ci/file": {
+    "id": "7ef305eb8e29285f3d22249798b42d35847516595f76a66ab70c9b3d15fe8859",
+    "pages": 17
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-c/2023-3/20674-sujet-bareme-bac-2023-serie-c-by-tehua/file": {
+    "id": "c2e826798920d3f3b9cbe0db1c1b674caaefc2aacaad7a8cb4011efb9b5b2de8",
+    "pages": 11
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-c/2024-3/17508-sujet-bac-2024-pc-serie-c-by-tehua/file": {
+    "id": "a3a3c923001a726485a8d9c01967b71df48de7689f0b61788b83060d435b5432",
+    "pages": 4
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-c/2024-3/17509-sujet-et-corrige-bac-2024-svt-serie-c-by-tehua/file": {
+    "id": "b77d9bc5fdb352b05b68eab320c2bf1c593684c58236d0a73e842751f3d2c2ad",
+    "pages": 9
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-c/2024-3/17585-sujet-bareme-bac-2024-serie-c-maths-cote-divoire-by-tehua/file": {
+    "id": "91b0bfce93a557e7909bfb6dff9cff5e69528b58ee5297c22a50c0d057073fa0",
+    "pages": 14
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-c/2025-5/21704-bac-2025-cote-divoire-sujet-bareme-francais-commentaire-compose-serie-abcdh-by-tehua-1/file": {
+    "id": "3ce4b80ef499510eb21769fde3f8a9f31b7fe1246c93e46380a5a4a73f3bea1f",
+    "pages": 12
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-c/2025-5/21705-bac-2025-cote-divoire-sujet-bareme-francais-dissertation-litteraireserie-abcdh-by-tehua-1/file": {
+    "id": "8541f5ea994d26f486a35b5e86fc20b3d6cda4324b3bada0b94a799cef436baa",
+    "pages": 10
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-c/2025-5/21707-bac-2025-cote-divoire-sujet-bareme-histoire-geographie-serie-abcd-by-tehua-1/file": {
+    "id": "91130a5f2261941cd379d792e0fae89ba2cd79fabbfaf1fe0acac25ad5541c5d",
+    "pages": 13
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-c/2025-5/21708-bac-2025-cote-divoire-sujet-bareme-mathematiques-serie-c-by-tehua/file": {
+    "id": "364a602dfe0e5b953c0a00633ca4cc900b2ca2538327d7731221f5e0b42aecd1",
+    "pages": 13
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-c/2025-5/21709-bac-2025-cote-divoire-sujet-bareme-philosophie-serie-cde-by-tehua/file": {
+    "id": "64cd9ddb87a02a2fe723cecd403cf7a95a3e5f6cd95479a2141342943bd2d20e",
+    "pages": 9
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-c/2025-5/21710-bac-2025-cote-divoire-sujet-bareme-physique-chimie-serie-c-e-by-tehua/file": {
+    "id": "bb155e501f9c9ac4bdbac49f7730ba1542f2f937264a3180f924303e7b5115de",
+    "pages": 14
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-c/2025-5/21711-bac-2025-cote-divoire-sujet-bareme-svt-serie-c-by-tehua/file": {
+    "id": "89e374591848a3da4012c4d77cd3496010628628e11970f5074000410815ce6e",
+    "pages": 10
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-c/2026-5/28040-bac-2026-maths-serie-c-sujet-bareme-rci-by-tehua/file": {
+    "id": "4025cdefe7ee172cdcbf7d981b09edebfcfbbfbe63676026a03cd60c653c2e4f",
+    "pages": 13
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-c/2026-5/28041-bac-2026-pc-serie-c-e-sujet-bareme-rci-by-tehua/file": {
+    "id": "871e696a7580f9c8ef1b60b4084db5344369c15057e637b9d38b1ee513abca61",
+    "pages": 12
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-c/2026-5/28043-bac-2026-svt-serie-c-sujet-bareme-ci-by-tehua/file": {
+    "id": "5d99cd97aa3294314fe0fc9d2443c1fc811b33626998f3f378f0b5e56d7e94eb",
+    "pages": 8
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-d/2019-4/17153-bac-a-b-c-d-e-h-francais-2019-by-tehua/file": {
+    "id": "e82d5bbe5e5fcd64aba1aa5f1e441600f66d40c649af8c2362bf9d7d742eef7a",
+    "pages": 3
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-d/2019-4/17154-bac-a-b-c-d-histoire-geographie-2019-by-tehua/file": {
+    "id": "2a9c8f18df9bcb29ba3eadb4b22d819728987853f415d78cee93ac50ae199323",
+    "pages": 2
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-d/2019-4/17155-bac-d-maths-2019-by-tehua/file": {
+    "id": "339baa330d8e31f52f00c097aecdaa061687ee5e6253ea4c2a0a9a2f7a830bc5",
+    "pages": 3
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-d/2019-4/17158-bac-d-svt-2019-by-tehua/file": {
+    "id": "f9aa480532a76006f4f634108ecbb7f18a96374c62ceeadadd70d3cbf841d325",
+    "pages": 4
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-d/2019-4/27601-bac-2019-pc-serie-d-sujet-bareme-rci-by-tehua/file": {
+    "id": "39c256c371a1c9cf184d270a6b4cb20d9febe727575d5fea521d777bdac8c9d7",
+    "pages": 17
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-d/2022-4/17311-epreuve-et-corrige-bac-2022-svt-serie-d-cote-divoire-avec-bareme-by-tehua/file": {
+    "id": "5202921ceaff54559593766dba49e027da6e8fe6db239131c66601036d86566a",
+    "pages": 9
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-d/2022-4/17312-epreuve-et-corrige-bac-2022-physique-chimie-serie-d-cote-divoire-avec-bareme-by-tehua/file": {
+    "id": "122460dd5a24f3f3a7c329696bb9f4ec56a7915b9a71885d1b9dd65b7557fc67",
+    "pages": 12
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-d/2022-4/17313-epreuve-et-corrige-bac-2022-mathematiques-serie-d-cote-divoire-avec-bareme-by-tehua/file": {
+    "id": "f03611cc7f41fd25bdd50e5be1044905dd69cdbe20718af0897cada54040bfd0",
+    "pages": 14
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-d/2022-4/17314-epreuve-bac-2022-philosophie-series-c-d-e-cote-divoire-by-tehua/file": {
+    "id": "331de31efd7ef0dfae701ba5e18cf12ba9b6685cba7c7dadfec0bf9f1a380c13",
+    "pages": 2
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-d/2023-2/12731-bac-2023-fr-serie-d-by-tehua/file": {
+    "id": "9432cc06b9c057bf0336ea047d2f684a95e6036dfcdde3c95cc5d0c54c81060f",
+    "pages": 4
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-d/2023-2/12732-sujet-de-maths-bac-2023-serie-d-by-tehua/file": {
+    "id": "d07cdc6d85208d2207c3dcd9437ae1d46eac57fc3eb013fdc0e4f8ce3b564a0c",
+    "pages": 3
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-d/2023-2/12734-sujet-hg-bac-2023-serie-d-by-tehua/file": {
+    "id": "9d10736171156600c3c48680c8b482308276fd23b54d5ca6735367deca7f937c",
+    "pages": 3
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-d/2023-2/12735-sujet-philo-bac-2023-serie-d-by-tehua/file": {
+    "id": "535df7745aef207d8303884695e2c71de76dd9237f2fadb45fe806a448784b76",
+    "pages": 2
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-d/2023-2/12736-sujet-svt-bac-2023-serie-d-by-tehua/file": {
+    "id": "64a761ae8d73b636b82ade62e37eb8d048b91d5d2e198bff1b01a86a26f75b7b",
+    "pages": 4
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-d/2023-2/12757-bareme-svt-serie-d-bac-2023/file": {
+    "id": "dd1490c16f1e6069a8a1e7f20cbef052572b8f567f16000452b99387048494bc",
+    "pages": 6
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-d/2023-2/12758-corrige-bac-2023-mathematiques-serie-d-cote-divoire-1/file": {
+    "id": "1b6257ea58a97fa834632d3d5a28c49a4023230359086acfdc0b6a933a378db2",
+    "pages": 8
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-d/2023-2/12759-sujet-physique-chimie-serie-d-bac-2023-by-tehua-bareme/file": {
+    "id": "b3b0e71446c61ddb7bee92b07f53783fa1207894ce2ac36ac6b9d1ffa849bfe3",
+    "pages": 15
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-d/2024-4/17514-sujet-et-baremes-du-bac-2024-pc-serie-d-by-tehua/file": {
+    "id": "213d47c6e57ea4ad1cfefda5b039fd2ae29b4ada2674e5105c1fd39dc05345d5",
+    "pages": 15
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-d/2024-4/17515-sujet-et-corrige-bac-2024-svt-serie-d-by-tehua/file": {
+    "id": "0e87b120b8cc42fe9bac7715c10fe45ae43234125c621e784031138a7cb67071",
+    "pages": 9
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-d/2024-4/17517-sujet-bareme-bac-2024-hg-serie-abcdhf-by-tehua/file": {
+    "id": "83c6e4445468f7f7f17bf7e77b022b00e18b15816b1543f68416bbe6736c5f06",
+    "pages": 12
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-d/2024-4/17518-sujet-corrige-bac-2024-maths-serie-d-by-tehua/file": {
+    "id": "716637d9036d88f033ddfb26d881ba4a857357d4b862cbcea98b0ac36d6c862d",
+    "pages": 15
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-d/2025-4/21715-bac-2025-cote-divoire-sujet-bareme-francais-resume-de-texte-serie-serie-abcdh-by-tehua/file": {
+    "id": "fca80014f309ef88d71f44b7d094f322e73f3c85c28af8edeccc92cd12a5e13b",
+    "pages": 8
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-d/2025-4/21717-bac-2025-cote-divoire-sujet-bareme-mathematiques-serie-d-by-tehua/file": {
+    "id": "a0e72bdfbdd9fcee1b321014a9d87ea71f871dd2cdcf8656945fbd1a4c2331c7",
+    "pages": 11
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-d/2025-4/21719-bac-2025-cote-divoire-sujet-bareme-svt-serie-d-by-tehua/file": {
+    "id": "e5b02f77edd2fe76ffa6bbac9934867b2ffa9e4917e0da4d529a1e9409012931",
+    "pages": 8
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-d/2025-4/21720-bac-2025-cote-divoire-sujet-bareme-physique-chimie-serie-d-by-tehua/file": {
+    "id": "8651c0efe17d4cf6261732c02a036e88694a0c01f269037684704971d70d45fe",
+    "pages": 12
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-d/2026-7/28062-bac-2026-maths-serie-d-sujet-bareme-rci-by-tehua/file": {
+    "id": "e0763661d9edb603c234ee998847d9ea9f7f654edcde77fc9c06631c0efc762d",
+    "pages": 10
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-d/2026-7/28065-bac-2026-pc-serie-d-sujet-bareme-rci-by-tehua/file": {
+    "id": "446f893212bb4400402b4fe5a50b6e1119de545627b561d6056a62cc69e460e1",
+    "pages": 13
+  },
+  "https://www.fomesoutra.com/sujets/secondaire-1/terminale-1/banque-de-sujets-du-bac-cote-divoire-series-acd/serie-d/2026-7/28069-bac-2026-svt-serie-d-sujet-bareme-ci-by-tehua/file": {
+    "id": "3b08adc213cbc2008f28785916d97922c9a22dbed619d358d6720dc430d521fa",
+    "pages": 11
+  }
+}

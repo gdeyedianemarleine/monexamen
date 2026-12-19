@@ -1,6 +1,6 @@
 import 'dart:convert';
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
+import 'document_reader.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'account.dart' show account;
@@ -9,8 +9,7 @@ import 'catalog.dart' show titles;
 import 'curriculum.dart' show statuses;
 import 'main.dart' show Lesson, decodeLibrary;
 import 'paper_feed.dart';
-import 'paper_link_stub.dart'
-    if (dart.library.js_interop) 'paper_link_web.dart';
+import 'paper_uri.dart';
 import 'series.dart';
 import 'study.dart' show study;
 import 'learning_live_media.dart'

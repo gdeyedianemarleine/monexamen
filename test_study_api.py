@@ -74,7 +74,7 @@ class StudyCases:
         self.assertEqual(self.call(token=self.other), EMPTY)
         other_session = self.session("alpha", "login")
         self.assertEqual(self.call(BEPC, other_session)["results"], [result])
-        for kind in ("Devoirs", "Interrogations", "Jeux"):
+        for kind in ("Devoirs", "Interrogations", "Jeux", "Examens blancs"):
             new = self.call(dict(MARK, kind=kind, score=0), other_session)
             self.assertEqual(new["results"][0]["kind"], kind)
             self.assertEqual(new["results"][0]["series"], "")
@@ -98,7 +98,7 @@ class StudyCases:
             dict(BAC, exam=""),
             dict(BAC, series=""),
             dict(BAC, series=False),
-            dict(BAC, series="F3"),
+            dict(BAC, series="G3"),
             dict(BAC, series=["A"]),
             dict(BEPC, series="A"),
             dict(BEPC, exam="bac"),
@@ -116,7 +116,10 @@ class StudyCases:
             "F",
             "F1",
             "F2",
+            "F3",
             "F4",
+            "G1",
+            "G2",
             "GC2",
         ):
             self.assertEqual(self.call(dict(BAC, series=series))["series"], series)

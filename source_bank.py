@@ -73,7 +73,8 @@ def extract_file(request):
     require(SLOTS.acquire(blocking=False), "Extraction occupée. Réessayez plus tard.")
     try:
         name, binary = (download(request.get("reference")) if request["action"] == "extractPaper" else upload(request))
-        return {"text": clean(extract(name, binary), 200_000)}
+        return {"text": clean(extract(name, binary), 200_000),
+                "sha256": hashlib.sha256(binary).hexdigest()}
     finally:
         SLOTS.release()
 
@@ -115,7 +116,7 @@ def describe(key, lesson):
     series = "3e" if lesson["level"] == "BEPC" else "Non précisée"
     if key.startswith("model:") and lesson["level"] == "BAC":
         scope = curriculum().get(lesson["title"], {}).get("scope", "")
-        tracks = re.findall(r"\b(?:A1|A2|A|B|C|D|E|F1|F2|F4|F|GC2)\b", scope)
+        tracks = re.findall(r"\b(?:A1|A2|A|B|C|D|E|F1|F2|F3|F4|F|G1|G2|GC2)\b", scope)
         if tracks:
             series = ", ".join(dict.fromkeys(tracks))
     return dict(id=key, title=lesson["title"], reference=lesson["source"],
@@ -154,44 +155,143 @@ def source(db, lookup, key):
     return dict(row)
 
 
+def validated(req, subjects):
+    row = {k: clean(req.get(k), limit) for k, limit in (
+        ("title", 180), ("subject", 100), ("level", 4), ("series", 32),
+        ("kind", 16), ("reference", 500), ("text", 200_000))}
+    require(row["subject"] in subjects and row["kind"] in KINDS,
+            "Matière ou catégorie inconnue.")
+    require((row["level"] == "BEPC" and row["series"] == "3e") or
+            (row["level"] == "BAC" and row["series"] != "3e" and
+             re.fullmatch(r"[\w .’/+-]+", row["series"])), "Examen ou série invalide.")
+    return row
+
+
+def store_source(db, row):
+    row["id"] = "doc:" + uuid.uuid4().hex
+    row["created"] = int(time.time())
+    db.execute("""INSERT INTO teaching_sources VALUES
+        (:id,:title,:subject,:level,:series,:kind,:reference,:text,:created)""", row)
+    log(db, "save", [row["id"]], row["text"])
+
+
+def member_path(value):
+    """Metadata only. Never write files under an archive member's name."""
+    name = clean(value, 450)
+    require(not re.search(r'[\\:\x00-\x1f\x7f\u202a-\u202e\u2066-\u2069]', name)
+            and all(p.strip() not in ("", ".", "..") for p in name.split("/"))
+            and re.search(r"\.(pdf|docx?|png|jpe?g|webp)\Z", name, re.I),
+            "Chemin ou type de document interdit.")
+    return name
+
+
+def save_archive(db, req, subjects):
+    """Store reviewed excerpts as a transaction. Never persist binary content."""
+    require(req.get("rights") is True and req.get("reviewed") is True,
+            "Confirmez les droits, le classement et la relecture.")
+    rows = req.get("items")
+    require(type(rows) is list and 1 <= len(rows) <= 10, "Lot de 1 à 10 documents attendu.")
+    name = clean(req.get("archive"), 180)
+    require(name.lower().endswith(".zip") and not re.search(r'[\\/:\x00-\x1f]', name),
+            "Nom d’archive invalide.")
+    prepared, paths, hashes, pairs = [], set(), set(), {}
+    for item in rows:
+        require(type(item) is dict, "Fiche de document invalide.")
+        path = member_path(item.get("path"))
+        digest = clean(item.get("sha256"), 64)
+        require(re.fullmatch("[a-f0-9]{64}", digest), "Empreinte de document invalide.")
+        require(path.casefold() not in paths and digest not in hashes,
+                "Deux documents identiques dans ce lot.")
+        paths.add(path.casefold())
+        hashes.add(digest)
+        require(item.get("kind") in ("Sujet", "Corrigé"), "Précisez sujet ou corrigé.")
+        row = validated(item, subjects)
+        tag = item.get("pair", "")
+        require(isinstance(tag,str),"Lien invalide.")
+        if tag:
+            tag = clean(tag, 80)
+            pairs.setdefault(tag, []).append(row)
+        db_match = db.execute("""SELECT s.title FROM teaching_sources s
+            JOIN source_archive a ON a.source_id=s.id
+            WHERE a.sha256=? AND s.level=? AND s.series=? AND s.subject=? AND s.kind=?""",
+            (digest, row["level"], row["series"], row["subject"], row["kind"])).fetchone()
+        require(not db_match, f"Document déjà importé pour ce parcours ({path}).")
+        prepared.append((row, path, digest, tag))
+    require(sum(len(row["text"]) for row, *_ in prepared) <= 600_000,
+            "Réduisez le lot à 600 000 caractères.")
+    for group in pairs.values():
+        require(len(group) == 2 and {r["kind"] for r in group} == {"Sujet", "Corrigé"}
+                and len({(r["level"], r["subject"], r["series"]) for r in group}) == 1,
+                "Chaque lien doit réunir un sujet et son corrigé, de même parcours et matière.")
+    batch = uuid.uuid4().hex
+    ids = []
+    for row, path, digest, tag in prepared:
+        store_source(db, row)
+        db.execute("INSERT INTO source_archive VALUES (?,?,?,?,?,?)",
+                   (row["id"], batch, name, path, digest, tag))
+        ids.append(row["id"])
+    log(db, "saveArchive", ids)
+    return {"ids": ids}
+
+
+def linked_sources(db, sources):
+    """Use reviewed answers from the correction, never infer answers from a statement."""
+    if len(sources) < 2:
+        return sources
+    grouped = {}
+    for s in sources:
+        if not s["id"].startswith("doc:"):
+            continue
+        row = db.execute("SELECT batch, pair FROM source_archive WHERE source_id=?",
+                         (s["id"],)).fetchone()
+        if row and row["pair"]:
+            grouped.setdefault((row["batch"], row["pair"]), []).append(s)
+    omitted = set()
+    for pair in grouped.values():
+        if len(pair) != 2:
+            continue
+        answer = next(s for s in pair if s["kind"] == "Corrigé")
+        paper = next(s for s in pair if s["kind"] == "Sujet")
+        omitted.add(paper["id"])
+        answer["title"] = paper["title"][:65] + " + " + answer["title"][:65]
+        answer["reference"] = paper["reference"] + " / " + answer["reference"]
+    return [s for s in sources if s["id"] not in omitted]
+
+
 def handle(db, req, subjects, published):
     db.execute("""CREATE TABLE IF NOT EXISTS teaching_sources (
         id TEXT PRIMARY KEY, title TEXT, subject TEXT, level TEXT, series TEXT,
         kind TEXT, reference TEXT, text TEXT, created INTEGER)""")
     db.execute("""CREATE TABLE IF NOT EXISTS source_log (
         stamp INTEGER, action TEXT, source_ids TEXT, digest TEXT)""")
+    db.execute("""CREATE TABLE IF NOT EXISTS source_archive (
+        source_id TEXT PRIMARY KEY, batch TEXT, archive TEXT, path TEXT,
+        sha256 TEXT, pair TEXT)""")
     action = req.get("action")
+    if action == "saveArchive":
+        return save_archive(db, req, subjects)
     if action in ("extract", "extractPaper"):
         return extract_file(req)
     if action == "papers":
         return papers()
     if action == "save":
         require(req.get("rights") is True, "Confirmez les droits et la confidentialité.")
-        row = {k: clean(req.get(k), limit) for k, limit in (
-            ("title", 180), ("subject", 100), ("level", 4), ("series", 32),
-            ("kind", 16), ("reference", 500), ("text", 200_000))}
-        require(row["subject"] in subjects and row["kind"] in KINDS,
-                "Matière ou catégorie inconnue.")
-        require((row["level"] == "BEPC" and row["series"] == "3e") or
-                (row["level"] == "BAC" and row["series"] != "3e" and
-                 re.fullmatch(r"[\w .’/+-]+", row["series"])), "Examen ou série invalide.")
-        row["id"] = "doc:" + uuid.uuid4().hex
-        row["created"] = int(time.time())
-        db.execute("""INSERT INTO teaching_sources VALUES
-            (:id,:title,:subject,:level,:series,:kind,:reference,:text,:created)""", row)
-        log(db, action, [row["id"]], row["text"])
+        row = validated(req, subjects)
+        store_source(db, row)
         return {"id": row["id"]}
     if action == "delete":
         key = clean(req.get("id"), 180)
         require(key.startswith("doc:") and db.execute(
             "DELETE FROM teaching_sources WHERE id=?", (key,)).rowcount == 1,
             "Document introuvable ou protégé.")
+        db.execute("DELETE FROM source_archive WHERE source_id=?", (key,))
         log(db, action, [key])
         return {"id": key}
     lookup = dict(lessons(published))
     if action == "list":
-        items = [dict(r) for r in db.execute("""SELECT id,title,subject,level,series,kind,reference
-            FROM teaching_sources ORDER BY rowid DESC""")]
+        items = [dict(r) for r in db.execute("""SELECT s.id,s.title,s.subject,s.level,s.series,s.kind,s.reference,
+            a.archive,a.path,a.pair,a.batch,a.sha256 FROM teaching_sources s
+            LEFT JOIN source_archive a ON a.source_id=s.id ORDER BY s.rowid DESC""")]
         items.extend({k: v for k, v in item.items() if k != "text"} for item in proposals())
         items.extend(describe(k, v) for k, v in lookup.items())
         return {"sources": items}
@@ -210,7 +310,7 @@ def handle(db, req, subjects, published):
             "Choisissez la même matière et le même examen.")
     require(sum(len(s["text"]) for s in sources) <= 600_000,
             "Les extraits sélectionnés dépassent 600 000 caractères.")
-    content = generate(sources, mode, count)
+    content = generate(linked_sources(db, sources), mode, count)
     log(db, mode, keys, json.dumps(content, sort_keys=True))
     return {"content": content}
 

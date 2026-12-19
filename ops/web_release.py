@@ -18,7 +18,7 @@ shutil.copytree(build, out / "app", ignore=shutil.ignore_patterns(
     "lessons.json", "curriculum.json", "epreuves.json", "bac-*.png", "*.map"))
 for name in ("console.html", "console.js", "console.css", "support.js"):
     shutil.copyfile(root / "web" / name, out / name)
-assert not list((out / "app/assets/assets").rglob("*.json"))
+assert {p.name for p in (out / "app/assets/assets").rglob("*.json")} == {"documents.json"}
 
 # Public bibliographical records only. No internal solutions or manuscripts.
 papers = json.loads((root / 'mobile/assets/epreuves.json').read_text())

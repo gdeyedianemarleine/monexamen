@@ -106,6 +106,8 @@ extension _PracticeViews on _PracticeState {
                                   'Rouvre tes activités depuis ton compte.',
                                   style: _body)
                             ])
+                          else if (_bank.isEmpty && _game && _cards.length >= 2)
+                            _pairEntry()
                           else if (_bank.isEmpty)
                             _box([
                               Icon(_mode.icon, size: 56, color: _purple),
@@ -188,6 +190,7 @@ extension _PracticeViews on _PracticeState {
     };
     return [
       if (_game) ...[
+        if (_cards.length >= 2) ...[_pairEntry(), _space],
         const _Flight(fraction: 0, stars: 0, streak: 0),
         _space,
         Text(_mode.title, style: _h),
@@ -407,7 +410,7 @@ extension _PracticeViews on _PracticeState {
     ];
   }
 
-  Widget _option(int j, String option, _Question q) {
+  Widget _option(int j, String option, PracticeQuestion q) {
     final selected = _answers[_index] == option;
     final correct = _checked && q.correct(option),
         wrong = _checked && selected && !correct;
@@ -461,7 +464,8 @@ extension _PracticeViews on _PracticeState {
                         ]))))));
   }
 
-  Widget _explanation(int i, _Question q, {bool includeResponse = true}) {
+  Widget _explanation(int i, PracticeQuestion q,
+      {bool includeResponse = true}) {
     final own = _answers[i], ok = q.correct(own);
     final color = ok ? _green : _berry;
     return Semantics(

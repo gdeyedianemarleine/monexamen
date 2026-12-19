@@ -8,7 +8,7 @@ import sys
 from urllib.parse import urlsplit
 
 SOURCE = Path(__file__).resolve().parent / "content/dpfc/epreuves.json"
-SERIES = ("A", "A1", "A2", "B", "C", "D", "E", "F", "F1", "F2", "F4", "GC2")
+SERIES = ("A", "A1", "A2", "B", "C", "D", "E", "F", "F1", "F2", "F3", "F4", "G1", "G2", "GC2")
 SOURCES = {"dpfc-ci.net", "ecole-ci.org", "www.fomesoutra.com", "fomesoutra.com"}
 LIMIT = 4 * 1024 * 1024
 

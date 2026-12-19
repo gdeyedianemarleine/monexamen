@@ -10,15 +10,17 @@ Les écrans E051 à E080 reçoivent les versions publiées des cours déjà filt
 | E054–057 | Photo, recadrage, relecture et import de texte sur le Web. Reconnaissance de texte selon le navigateur, ou transcription manuelle. Dictée Web facultative. Les conditions propres à la dictée sont indiquées plus bas. |
 | E058–060 | Historique en mémoire, citations des blocs d’origine et choix de la démarche. Les extraits donnent accès aux exercices de la leçon. Le laboratoire 3D est proposé pour les modèles compatibles. |
 | E061–064 | Choix d’une matière, jusqu’à 15 questions issues des cours, créneau personnel en heure d’Abidjan et acceptation des consignes. Le créneau ne déclenche aucun rappel. |
-| E065–069 | Épreuve de 15 minutes sur l’horloge de l’appareil. La remise fige les réponses. Chaque réponse juste rapporte la même fraction de 20. Historique de la session sur E061. Aucune transmission des copies et aucune certification. |
+| E065–069 | Épreuve de 15 minutes sur l’horloge de l’appareil. La remise fige les réponses. Chaque réponse juste rapporte la même fraction de 20. E068 permet de reprendre les seules erreurs en mode exercices et d’enregistrer explicitement la note sur le compte. E061 affiche les dernières notes du parcours et les corrigés de la session. Aucune transmission des copies et aucune certification. |
 | E070 | L’élève voit le sujet et le message exacts avant de demander au support de vérifier une question. Seule l’action d’envoi crée un ticket via `POST /api/support`. Les réponses de l’élève ne sont pas jointes. Les suites se consultent dans E100. |
 | E071–074 | Records personnels ex æquo, moyennes par discipline, activité et parcours. Le dernier écran compare les seuls parcours du compte. Aucun classement national, régional ou scolaire disponible. |
-| E075 | Choisir une matière pour une partie de Mission Orion. Un score de 80 % ou plus valide un défi. Le bilan de jeu passe par `study.record` comme les autres exercices. |
+| E075 | Choisir une matière pour une partie de Mission Orion ou des Duos. Les Duos utilisent de deux à quatre cartes de cours dont les questions et réponses sont uniques dans la sélection. Seules les associations justes au premier essai rapportent un point. Un score de 80 % ou plus valide un défi. Le bilan de jeu passe par `study.record` comme les autres exercices. |
 | E076–080 | Badges, trophées, niveaux, statistiques par matière et titre personnel calculés sur les résultats Jeux du parcours courant. Chaque jeu rapporte son pourcentage entier de réussite en XP. Un niveau vaut 300 XP. Les étoiles dépensées pour des indices ne modifient pas ce calcul. |
+
+Sur E068, « Enregistrer ma note » envoie à `POST /api/study` le type `Examens blancs`, la matière, le nombre de réponses justes et le nombre total de questions. La copie et les erreurs détaillées ne sont pas incluses. Une sauvegarde échouée ou sans confirmation ne déclenche aucune nouvelle tentative automatique. En cas de perte de la réponse réseau, vérifier l’historique avant de réessayer pour éviter un doublon. Le créneau et la copie en cours ne sont pas restaurés après fermeture du campus.
 
 Le service de profil renvoie au maximum les 200 derniers résultats du compte, toutes activités confondues. Moyennes et distinctions sont recalculées sur cette fenêtre et peuvent évoluer lorsqu’un ancien résultat en sort. Ces scores sont déclarés par le lecteur et ne constituent pas des résultats officiels. Le bouton d’actualisation relit le profil. Aucune autre identité d’élève n’est affichée.
 
-Depuis `mobile`, lancer `flutter test test/activities_live_test.dart`. Les tests parcourent les trente écrans sur une largeur de 320 pixels, contrôlent l’origine des extraits, la correction, les récompenses et l’envoi explicite au support avec un transport HTTP simulé.
+Depuis `mobile`, lancer `flutter test test/activities_live_test.dart test/practice_test.dart`. Les tests parcourent les trente écrans sur une largeur de 320 pixels, contrôlent l’origine des extraits, la correction, les récompenses et l’envoi explicite au support avec un transport HTTP simulé.
 
 ## Catalogue pilote et parcours locaux hors campus
 

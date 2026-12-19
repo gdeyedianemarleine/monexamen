@@ -644,6 +644,7 @@ class Handler(BaseHTTPRequestHandler):
             )
         files = {
             "/support.js": ("support.js", "text/javascript"),
+            "/archive.js": ("archive.js", "text/javascript"),
             "/bank.js": ("bank.js", "text/javascript"),
             "/bank.css": ("bank.css", "text/css"),
             "/lab.js": ("lab.js", "text/javascript"),

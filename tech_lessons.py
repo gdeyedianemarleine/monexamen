@@ -6,7 +6,8 @@ from urllib.parse import urlsplit
 from approvals import digest
 from server import validate
 
-TRACKS = ('B', 'F', 'F1', 'F2', 'F4', 'GC2')
+INITIAL_TRACKS = ('B', 'F', 'F1', 'F2', 'F4', 'GC2')
+TRACKS = (*INITIAL_TRACKS, 'F3', 'G1', 'G2')
 
 
 def lesson(series, subject, title, skill, source, situation, course, example,

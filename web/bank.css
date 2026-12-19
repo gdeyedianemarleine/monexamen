@@ -321,3 +321,30 @@
 .bank-reading a {
   overflow-wrap: anywhere;
 }
+.zip-list {
+  max-height: 420px;
+  overflow: auto;
+  margin: 12px 0;
+}
+.zip-list .bank-check {
+  border-bottom: 1px solid var(--line);
+  padding: 12px;
+}
+.zip-list .bank-check:has(:checked) {
+  background: #f1eeff;
+}
+.zip-list small {
+  display: block;
+  margin-top: 4px;
+}
+.zip-doc.bank-panel {
+  position: static;
+  max-height: none;
+  margin: 16px 0;
+}
+.zip-doc h3 {
+  margin-top: 0;
+}
+.zip-preview {
+  margin-top: 20px;
+}

@@ -149,8 +149,17 @@ class _ExploreState extends State<_Explore> {
                       Padding(
                           padding: const EdgeInsets.only(top: 8),
                           child: Text(
-                              ['B', 'F', 'F1', 'F2', 'F4', 'GC2']
-                                      .contains(study.series)
+                              [
+                                'B',
+                                'F',
+                                'F1',
+                                'F2',
+                                'F3',
+                                'F4',
+                                'G1',
+                                'G2',
+                                'GC2'
+                              ].contains(study.series)
                                   ? 'Appuis communs et révisions complémentaires. La couverture de la série reste partielle.'
                                   : 'Les révisions incluent des appuis communs à plusieurs séries.',
                               style: Theme.of(context).textTheme.bodySmall)),
@@ -167,7 +176,7 @@ class _ExploreState extends State<_Explore> {
                                     'S’entraîner',
                                     'Composer un devoir',
                                     'Lancer une interrogation',
-                                    'Jouer • Cap sur Orion'
+                                    'Choisir un jeu'
                                   ][index])))),
                     Row(children: [
                       Expanded(
@@ -176,6 +185,20 @@ class _ExploreState extends State<_Explore> {
                                   (lesson ? ' cours' : ' thèmes'),
                               style: const TextStyle(
                                   fontWeight: FontWeight.w800))),
+                      Flexible(
+                          flex: 2,
+                          child: TextButton.icon(
+                            onPressed: () => widget.open('Documents de classe'),
+                            style: TextButton.styleFrom(
+                                padding:
+                                    const EdgeInsets.symmetric(horizontal: 5)),
+                            icon: const Icon(Icons.folder_copy_outlined,
+                                size: 19),
+                            label: const Text('Documents de classe',
+                                textAlign: TextAlign.center,
+                                style: TextStyle(
+                                    fontSize: 13, fontWeight: FontWeight.w700)),
+                          )),
                       PopupMenuButton<String>(
                           tooltip: 'Trier les activités',
                           initialValue: order,
@@ -189,13 +212,17 @@ class _ExploreState extends State<_Explore> {
                                 ])
                                   PopupMenuItem(value: mode, child: Text(mode))
                               ],
-                          child: Padding(
-                              padding: const EdgeInsets.symmetric(vertical: 14),
-                              child: Row(children: [
-                                const Icon(Icons.sort, size: 20),
-                                const SizedBox(width: 6),
-                                Text(order)
-                              ])))
+                          child: MediaQuery.sizeOf(context).width < 580
+                              ? const SizedBox.square(
+                                  dimension: 48, child: Icon(Icons.sort))
+                              : Padding(
+                                  padding:
+                                      const EdgeInsets.symmetric(vertical: 14),
+                                  child: Row(children: [
+                                    const Icon(Icons.sort, size: 20),
+                                    const SizedBox(width: 6),
+                                    Text(order)
+                                  ])))
                     ]),
                     if (list.isEmpty)
                       Center(

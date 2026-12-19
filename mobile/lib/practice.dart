@@ -6,6 +6,7 @@ import 'study.dart' show study;
 
 part 'practice_view.dart';
 part 'practice_flight.dart';
+part 'practice_pairs.dart';
 
 const _ink = Color(0xff181626);
 const _purple = Color(0xff6746f6);
@@ -22,7 +23,16 @@ class Practice extends StatefulWidget {
       {super.key,
       required this.rows,
       required this.kind,
-      required this.subject});
+      required this.subject})
+      : _questions = null;
+  const Practice.retry(
+      {super.key,
+      required List<PracticeQuestion> questions,
+      required this.subject})
+      : rows = const [],
+        kind = 'Exercices',
+        _questions = questions;
+  final List<PracticeQuestion>? _questions;
   final List<Map<String, dynamic>> rows;
   final String kind;
   final String subject;
@@ -55,8 +65,8 @@ enum _Mode {
 
 String _value(Object? v) => v is String ? v.trim() : '';
 
-class _Question {
-  const _Question(this.lesson, this.prompt, this.options, this.answer,
+class PracticeQuestion {
+  const PracticeQuestion(this.lesson, this.prompt, this.options, this.answer,
       this.feedback, this.hint, this.points);
   final String lesson, prompt, answer, feedback, hint;
   final List<String> options;
@@ -67,8 +77,8 @@ class _Question {
           ? value.trim().toLowerCase() == answer.toLowerCase()
           : value == answer);
 
-  static List<_Question> read(List<Map<String, dynamic>> rows) {
-    final result = <_Question>[];
+  static List<PracticeQuestion> read(List<Map<String, dynamic>> rows) {
+    final result = <PracticeQuestion>[];
     final seen = <(String, String, String)>{};
     for (final row in rows) {
       final doc = row['content'] ?? row;
@@ -117,7 +127,7 @@ class _Question {
         }
         if (!seen.add((lesson, prompt, answer))) continue;
         final score = settings is Map ? settings['points'] : null;
-        result.add(_Question(
+        result.add(PracticeQuestion(
             lesson,
             prompt,
             options,
@@ -139,7 +149,9 @@ class _PracticeState extends State<Practice> {
   final _owner = account.id;
   final _input = TextEditingController();
   final _scroll = ScrollController();
-  late final _bank = _Question.read(widget.rows);
+  late final _bank = widget._questions ?? PracticeQuestion.read(widget.rows);
+  late final _cards = _collectPairs(widget.rows, widget.subject);
+  final _track = study.label;
   late final _mode = switch (widget.kind) {
     'Devoirs' => _Mode.assignment,
     'Interrogations' => _Mode.timed,
@@ -150,7 +162,7 @@ class _PracticeState extends State<Practice> {
   final _answers = <int, String>{};
   final _hints = <int>{};
   final _locked = <int>{};
-  List<_Question> _round = [];
+  List<PracticeQuestion> _round = [];
   _Stage _stage = _Stage.setup;
   _Save _save = _Save.pending;
   String? _lesson;
@@ -163,7 +175,7 @@ class _PracticeState extends State<Practice> {
   bool get _timed => _mode == _Mode.timed;
   bool get _instant => _game || _mode == _Mode.practice;
   int get _duration => _round.length * _secondsEach;
-  _Question get _question => _round[_index];
+  PracticeQuestion get _question => _round[_index];
   bool get _answered => _answers.containsKey(_index);
   bool get _checked => _locked.contains(_index);
   int get _total => _round.fold(0, (n, q) => n + q.points);
@@ -171,9 +183,9 @@ class _PracticeState extends State<Practice> {
       0,
       (n, item) =>
           n + (item.$2.correct(_answers[item.$1]) ? item.$2.points : 0));
-  List<_Question> get _pool =>
+  List<PracticeQuestion> get _pool =>
       _bank.where((q) => _lesson == null || q.lesson == _lesson).toList();
-  List<_Question> get _errors => [
+  List<PracticeQuestion> get _errors => [
         for (final (i, q) in _round.indexed)
           if (!q.correct(_answers[i])) q
       ];
@@ -182,12 +194,15 @@ class _PracticeState extends State<Practice> {
   void initState() {
     super.initState();
     account.addListener(_checkOwner);
+    study.addListener(_checkOwner);
   }
 
   void _change(VoidCallback edit) => setState(edit);
 
   void _checkOwner() {
-    if (_owner != account.id && mounted) {
+    if (mounted &&
+        (_owner != account.id ||
+            (_track.isNotEmpty && study.label != _track))) {
       _timer?.cancel();
       _input.clear();
       setState(() => _sessionEnded = true);
@@ -197,6 +212,7 @@ class _PracticeState extends State<Practice> {
   @override
   void dispose() {
     account.removeListener(_checkOwner);
+    study.removeListener(_checkOwner);
     _timer?.cancel();
     _input.dispose();
     _scroll.dispose();
@@ -218,7 +234,7 @@ class _PracticeState extends State<Practice> {
     if (_scroll.hasClients) _scroll.jumpTo(0);
   }
 
-  void _start([List<_Question>? errors]) {
+  void _start([List<PracticeQuestion>? errors]) {
     final pool = errors ?? _pool;
     if (pool.isEmpty || _sessionEnded) return;
     if (errors == null && (_mode != _Mode.assignment || pool.length > _limit))

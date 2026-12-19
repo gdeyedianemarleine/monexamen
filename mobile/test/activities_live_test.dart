@@ -78,6 +78,25 @@ void main() {
         return http.Response(
             jsonEncode({'id': 'student1', 'alias': 'demo', 'token': 'abc'}),
             200);
+      if (request.url.path == '/api/study') {
+        final data =
+            jsonDecode(utf8.decode(request.bodyBytes)) as Map<String, dynamic>;
+        sent.add(data);
+        return http.Response.bytes(
+            utf8.encode(jsonEncode({
+              'exam': 'BEPC',
+              'series': '',
+              'results': [
+                {
+                  ...data,
+                  'exam': 'BEPC',
+                  'series': '',
+                  'date': '2026-07-16T00:00:00Z'
+                }
+              ]
+            })),
+            200);
+      }
       expect(request.url.path, '/api/support');
       expect(request.headers['Authorization'], 'Bearer abc');
       sent.add(jsonDecode(utf8.decode(request.bodyBytes)));
@@ -172,6 +191,47 @@ void main() {
       await press(t, 'Envoyer à l’assistance');
       expect(sent.single['message'], 'Choisis le futur.\nPréciser le contexte');
       expect(find.textContaining('ticket1'), findsOneWidget);
+    } finally {
+      await t.pumpWidget(const SizedBox.shrink());
+      await account.logout();
+    }
+  });
+  testWidgets('Examen • score privé sur demande et entraînement des erreurs',
+      (t) async {
+    await account.login('demo', 'synthetique');
+    try {
+      await open(t, 61);
+      await press(t, 'Choisir Anglais · 1 question');
+      await press(t, 'J’accepte les conditions de l’entraînement local.');
+      await press(t, 'Confirmer mon inscription');
+      await press(t, 'Consignes');
+      await press(t, 'J’ai lu le règlement.');
+      await press(t, 'Démarrer le chronomètre');
+      await press(t, '2');
+      expect(t.widget<TextField>(find.byType(TextField).first).controller!.text,
+          '2');
+      await press(t, 'Remise de copie');
+      await press(t, 'Je confirme la remise définitive.');
+      await press(t, 'Remettre ma copie');
+      expect(find.text('0 / 20'), findsOneWidget);
+      expect(sent, isEmpty);
+      await press(t, 'Enregistrer ma note');
+      expect(sent.single, {
+        'action': 'result',
+        'kind': 'Examens blancs',
+        'subject': 'Anglais',
+        'score': 0,
+        'total': 1
+      });
+      expect(find.text('Enregistrer ma note'), findsNothing);
+      await press(t, 'Retravailler mes erreurs');
+      await press(t, 'Commencer');
+      expect(find.text('Choisis le futur.'), findsOneWidget);
+      await t.pageBack();
+      await t.pumpAndSettle();
+      await press(t, 'Voir mes copies');
+      expect(find.text('Mes notes enregistrées · BEPC'), findsOneWidget);
+      expect(sent, hasLength(1));
     } finally {
       await t.pumpWidget(const SizedBox.shrink());
       await account.logout();

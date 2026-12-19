@@ -6,6 +6,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'account.dart';
 import 'api_config.dart';
 import 'campus_feed.dart';
+import 'document_reader.dart' show ClassDocumentsPage;
 import 'community_live.dart';
 import 'design.dart';
 import 'directory.dart' show liveRoute, screenFor, Laboratory;
@@ -224,6 +225,9 @@ class _CampusState extends State<Campus> {
       case 'Labo':
         push(const Lab3D());
         break;
+      case 'Documents de classe':
+        push(ClassDocumentsPage(exam: study.exam, series: study.series));
+        break;
       case 'Annales':
         go(41);
         break;
@@ -435,9 +439,11 @@ class _Profile extends StatelessWidget {
           ('Progression', Icons.insights),
           ('Agenda', Icons.event_outlined),
           ('Outils', Icons.grid_view_rounded),
-          ('Annales', Icons.inventory_2_outlined)
+          ('Annales', Icons.inventory_2_outlined),
+          ('Documents de classe', Icons.folder_copy_outlined)
         ])
           ListTile(
+              minTileHeight: 48,
               leading: Icon(item.$2),
               title: Text(item.$1),
               trailing: const Icon(Icons.chevron_right),

@@ -1,20 +1,6 @@
 part of 'student.dart';
 
-const _bacSeries = [
-  'A',
-  'A1',
-  'A2',
-  'B',
-  'C',
-  'D',
-  'E',
-  'F',
-  'F1',
-  'F2',
-  'F4',
-  'GC2',
-  'Non précisée'
-];
+const _bacSeries = [...bacSeries, 'Non précisée'];
 final _paperFilters = Expando<_PaperFilters>();
 
 class _PaperFilters {
@@ -67,7 +53,7 @@ class _SourceDocument {
     return _SourceDocument._(uri, format, page, end);
   }
   bool get isPdf => format == 'PDF';
-  Uri get link => isPdf ? source.replace(fragment: 'page=$page') : source;
+  Uri get link => source.replace(fragment: 'page=$page');
   String get pageHint {
     final span = page == end ? 'page $page' : 'pages $page–$end';
     return isPdf ? 'PDF · $span' : '$format · $span · pagination indicative';
@@ -275,25 +261,13 @@ extension _PaperBrowser on _StudentState {
     ]);
   }
 
-  List<Widget> sourceActions(_SourceDocument doc) => [
-        panel(doc.pageHint,
-            'Source · ${doc.link.host}\nTu peux copier ce lien dans ton navigateur. ${doc.isPdf ? 'Si le lecteur ignore le repère, ouvre la page ${doc.page} du PDF.' : 'Pagination indicative, susceptible de changer selon le logiciel de lecture.'}',
-            child: SelectableText(doc.link.toString())),
-        if (canOpenPaper && isPaperUri(doc.link))
-          action('Ouvrir le document source', () async {
-            final opened = await openPaper(doc.link);
-            if (!opened && mounted)
-              notice(
-                  'Ouverture impossible. Copie le lien dans ton navigateur.');
-          }),
-        action('Copier le lien ${doc.format}', () async {
-          try {
-            await Clipboard.setData(ClipboardData(text: doc.link.toString()));
-            if (mounted) notice('Lien copié · page ${doc.page}');
-          } catch (_) {
-            if (mounted) notice('Sélectionne le lien pour le copier.');
-          }
-        }),
+  List<Widget> sourceActions(_SourceDocument doc, String title) => [
+        panel(
+            doc.pageHint,
+            doc.isPdf
+                ? 'Lecture dans l’application, une page à la fois.'
+                : 'Pagination indicative après conversion du document.',
+            child: DocumentButton(source: doc.link.toString(), title: title)),
       ];
 
   List<Widget> solutionReader(_Paper p) {
@@ -344,7 +318,7 @@ extension _PaperBrowser on _StudentState {
                           fontFamilyFallback: ['DejaVu'])))
             ])),
       if (p.corrections.isNotEmpty)
-        const Text('Documents de correction disponibles à la source',
+        const Text('Documents de correction',
             style: TextStyle(fontWeight: FontWeight.w700)),
     ];
   }
@@ -385,7 +359,7 @@ extension _PaperBrowser on _StudentState {
             icon: correction.doc.icon),
         if (correction.evidence.isNotEmpty)
           panel('Origine et correspondance', correction.evidence),
-        ...sourceActions(correction.doc),
+        ...sourceActions(correction.doc, correction.label),
       ],
       link(45, 'Revoir le sujet'),
       link(41, 'Retour au catalogue'),
@@ -424,7 +398,7 @@ extension _PaperBrowser on _StudentState {
         if (p.isSession && (p.session.isNotEmpty || p.evidence.isNotEmpty))
           panel('Identification de la session',
               [p.session, p.evidence].where((e) => e.isNotEmpty).join('\n')),
-        ...sourceActions(p.doc),
+        ...sourceActions(p.doc, p.title),
         if (p.proposal.isNotEmpty)
           action('Lire la solution MISSION', () => go(46)),
         if (p.corrections.isNotEmpty || p.proposal.isEmpty)
@@ -456,7 +430,7 @@ extension _PaperBrowser on _StudentState {
             (!v.sessionsOnly || p.isSession) &&
             (!v.completeOnly || p.hasComplete) &&
             (!v.localSolutions || p.proposal.isNotEmpty) &&
-            '${p.title} ${p.subject} ${p.year} ${p.nature} ${p.label} ${p.doc.link.host}'
+            '${p.title} ${p.subject} ${p.year} ${p.nature} ${p.label}'
                 .toLowerCase()
                 .contains(query))
         .toList();

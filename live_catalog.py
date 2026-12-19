@@ -12,7 +12,7 @@ from accounts import authenticate, AccountError
 from approvals import digest
 
 
-SERIES = frozenset("A A1 A2 B C D E F F1 F2 F4 GC2".split())
+SERIES = frozenset("A A1 A2 B C D E F F1 F2 F3 F4 G1 G2 GC2".split())
 
 
 def valid_scope(entry):
@@ -61,6 +61,16 @@ def technical_manifest(expected):
     return json.loads(raw)
 
 
+@lru_cache(maxsize=1)
+def extension_manifest(expected):
+    if not expected:
+        return {}
+    raw = Path(__file__).with_name("content").joinpath("extension.json").read_bytes()
+    if hashlib.sha256(raw).hexdigest() != expected:
+        raise ValueError("Registre complémentaire incompatible.")
+    return json.loads(raw)
+
+
 FILMS = {
     "Dérivée et tangente": "tangente",
     "Projectile et énergie mécanique": "tir",
@@ -72,6 +82,7 @@ def released(rows, access):
     entries = visas()
     revisions = review_manifest(os.getenv("MISSION_REVIEW_SHA256"))
     technical = technical_manifest(os.getenv("MISSION_TECH_SHA256"))
+    extension = extension_manifest(os.getenv("MISSION_EXTENSION_SHA256"))
     selected = []
     for row in rows:
         key = digest(row["content"])
@@ -83,6 +94,12 @@ def released(rows, access):
                 if "series" in entries[key]:
                     result["series"] = entries[key]["series"]
                 selected.append(result)
+        elif access == "free" and key in extension:
+            meta = extension[key]
+            item = {**row, "ref": meta["ref"], "order": meta["number"]}
+            if "series" in meta:
+                item["series"] = meta["series"]
+            selected.append(item)
         elif access == "free" and key in technical:
             meta = technical[key]
             selected.append({**row, "ref": meta["ref"], "series": meta["series"], "order": meta["number"]})

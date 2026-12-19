@@ -30,10 +30,12 @@ def extract(filename: str, data: bytes) -> str:
     if len(data) > MAX_BYTES:
         raise ValueError("Le document dépasse la limite de 8 Mio.")
     suffix = Path(filename).suffix.lower()
-    magic = {".pdf": b"%PDF-", ".doc": bytes.fromhex("d0cf11e0a1b11ae1"), ".docx": b"PK\x03\x04"}
+    magic = {".pdf": b"%PDF-", ".doc": bytes.fromhex("d0cf11e0a1b11ae1"), ".docx": b"PK\x03\x04",
+             ".png": b"\x89PNG\r\n\x1a\n", ".jpg": b"\xff\xd8\xff", ".jpeg": b"\xff\xd8\xff",
+             ".webp": b"RIFF"}
     if suffix not in magic:
-        raise ValueError("Formats acceptés : PDF, DOC et DOCX.")
-    if not data.startswith(magic[suffix]):
+        raise ValueError("Formats acceptés : PDF, DOC, DOCX, JPEG, PNG et WebP.")
+    if not data.startswith(magic[suffix]) or (suffix == '.webp' and data[8:12] != b'WEBP'):
         raise ValueError("Le contenu ne correspond pas au format annoncé.")
     try:
         with tempfile.TemporaryDirectory(prefix="mission-import-") as folder:
@@ -189,6 +191,12 @@ def _worker(source):
         text = _docx(source)
     elif source == "source.doc":
         text = _tool("antiword", "-m", "UTF-8.txt", source)
+    elif source in ("source.png", "source.jpg", "source.jpeg", "source.webp"):
+        langs = _tool("tesseract", "--list-langs").splitlines()
+        lang = next((code for code in ("fra", "eng") if code in langs), None)
+        if not lang:
+            raise _DocumentError("Installez les données OCR de Tesseract en français.")
+        text = _tool("tesseract", source, "stdout", "-l", lang)
     elif source == "source.pdf":
         text = _pdf(source)
     else:

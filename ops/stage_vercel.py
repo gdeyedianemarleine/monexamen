@@ -11,7 +11,7 @@ for name in [
     "content/dpfc/propositions.json", "content/release.json",
     ".python-version", "requirements.txt", "api/mission.py", "web/catalog.json",
     "accounts.py", "approvals.py", "server.py", "support_api.py", "billing.py",
-    "lab_ai.py", "operations.py", "content/technical.json", "study_api.py", "community_api.py", "privacy.py", "progress.py", "pg_store.py", "live_catalog.py",
+    "lab_ai.py", "operations.py", "content/technical.json", "content/extension.json", "study_api.py", "community_api.py", "privacy.py", "progress.py", "pg_store.py", "live_catalog.py",
 ]:
     (dest / name).parent.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(base / name, dest / name)

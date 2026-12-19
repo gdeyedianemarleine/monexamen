@@ -1,7 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
-import 'paper_link_stub.dart'
-    if (dart.library.js_interop) 'paper_link_web.dart';
+import 'document_reader.dart';
 
 const statuses = {
   'revision': 'Révision ciblée',
@@ -18,53 +16,16 @@ class SourceLink extends StatelessWidget {
   Widget build(BuildContext context) {
     final uri = Uri.tryParse(url);
     final page = uri?.fragment.split('=').last;
-    void notify(String text) {
-      if (context.mounted) {
-        ScaffoldMessenger.of(context)
-            .showSnackBar(SnackBar(content: Text(text)));
-      }
-    }
-
+    final title =
+        uri?.host == 'dpfc-ci.net' ? 'Programme DPFC' : 'Référence pédagogique';
     return ListTile(
       contentPadding: EdgeInsets.zero,
-      title: Text(uri?.host != 'dpfc-ci.net'
-          ? (uri?.host ?? 'Source')
-          : page == null || page.isEmpty
-              ? 'DPFC'
-              : 'DPFC · Page $page'),
-      subtitle: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          SelectableText(url),
-          Wrap(children: [
-            if (canOpenPaper && uri != null && isPaperUri(uri))
-              TextButton.icon(
-                icon: const Icon(Icons.open_in_new),
-                onPressed: () async {
-                  if (!await openPaper(uri)) {
-                    notify(
-                        'Ouverture impossible. Copie le lien dans ton navigateur.');
-                  }
-                },
-                label: const Text('Ouvrir'),
-              ),
-            TextButton.icon(
-              icon: const Icon(Icons.copy),
-              onPressed: () async {
-                try {
-                  await Clipboard.setData(ClipboardData(text: url));
-                  notify('Lien copié');
-                } on PlatformException {
-                  notify('Sélectionne le lien pour le copier.');
-                }
-              },
-              label: Text(uri?.path.toLowerCase().endsWith('.pdf') == true
-                  ? 'Copier le lien du PDF'
-                  : 'Copier le lien'),
-            ),
-          ]),
-        ],
-      ),
+      title: Text(page != null && int.tryParse(page) != null
+          ? '$title · Page $page'
+          : title),
+      subtitle: Align(
+          alignment: Alignment.centerLeft,
+          child: DocumentButton(source: url, title: title)),
     );
   }
 }

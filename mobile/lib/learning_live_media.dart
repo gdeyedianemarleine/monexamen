@@ -7,7 +7,6 @@ import 'package:flutter/services.dart';
 import 'paper_link_stub.dart';
 
 Widget mediaPlayer(Uri source, bool video) => Column(children: [
-      SelectableText(source.toString()),
       if (video && canOpenPaper && isMissionFilm(source))
         Builder(
             builder: (context) => TextButton.icon(
@@ -17,11 +16,13 @@ Widget mediaPlayer(Uri source, bool video) => Column(children: [
                     final opened = await openPaper(source);
                     if (context.mounted && !opened) {
                       ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
-                          content: Text(
-                              'Ouverture impossible. Copie le lien dans ton navigateur.')));
+                          content:
+                              Text('Film indisponible sur cet appareil.')));
                     }
                   },
-                )),
+                ))
+      else
+        const Text('Lecture multimédia indisponible sur cet appareil.'),
     ]);
 
 /// E025 only supplies a published, unrestricted lesson's summary here.

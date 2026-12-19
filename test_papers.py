@@ -48,7 +48,7 @@ class Papers(unittest.TestCase):
         }
         self.assertEqual(
             set(table),
-            set("3e A A1 A2 B C D E F F1 F2 F4 GC2".split()) | {"Non précisée"},
+            set("3e A A1 A2 B C D E F F1 F2 F3 F4 G1 G2 GC2".split()) | {"Non précisée"},
         )
         self.assertEqual(table["F1"], ["1", "0", "0", "0"])
         self.assertEqual(table["F"], ["0"] * 4)

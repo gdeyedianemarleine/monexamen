@@ -9,6 +9,18 @@ typedef Row = Map<String, dynamic>;
 dynamic _read(String path) => jsonDecode(File(path).readAsStringSync());
 
 void main() {
+  test('G1, G2 et F3 filtrent les leçons et les sujets sans amalgame', () {
+    for (final key in ['G1', 'G2', 'F3']) {
+      expect(bacSeries, contains(key));
+      final row = {
+        'content': {'level': 'BAC'},
+        'series': [key]
+      };
+      final paper = {'exam': 'BAC', 'series': key};
+      expect(bacSeries.where((s) => matchesSeries(row, 'BAC', s)), [key]);
+      expect(bacSeries.where((s) => matchesPaper(paper, 'BAC', s)), [key]);
+    }
+  });
   final release = _read('../content/release.json') as Row;
   final lessons = _read('assets/lessons.json') as List;
   final refs = _read('assets/curriculum.json')['lessons'] as Row;

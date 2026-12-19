@@ -18,7 +18,7 @@ class Technical(unittest.TestCase):
         rows=[{"content":r["content"]} for r in items]
         with patch.dict(os.environ, MISSION_TECH_SHA256=hashlib.sha256(raw).hexdigest(),MISSION_VISAS="{}"):
             visible=released(rows,"free")
-            self.assertEqual(Counter(i["series"][0] for i in visible),{s:12 for s in tech_lessons.TRACKS})
+            self.assertEqual(Counter(i["series"][0] for i in visible),{s:12 for s in tech_lessons.INITIAL_TRACKS})
             self.assertEqual(released(rows,"pass"),[])
             rows[0]["content"]={**rows[0]["content"],"title":"Test de modification"}
             self.assertEqual(len(released(rows,"free")),71)
