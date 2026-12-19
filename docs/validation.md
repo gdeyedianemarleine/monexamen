@@ -1,6 +1,6 @@
 # Relecture éditoriale des révisions MISSION
 
-**291 activités retenues en l’état du lot corrigé, 12 titres d’origine écartés.** Les douze remplacements proposés comportent chacun une compétence, une situation et un nouveau QCM corrigé. Si ces versions sont utilisées, le bilan devient **264 correspondances directes et 39 appuis**, soit 303 révisions. Aucune de ces décisions ne constitue un visa de la DPFC, une attestation d’exhaustivité ou une preuve de publication.
+**291 activités retenues en l’état du lot corrigé, 12 titres d’origine écartés.** Les douze remplacements proposés comportent chacun une compétence, une situation et un nouveau QCM corrigé. Le manifeste de révision publié intègre les douze remplacements et compte **264 correspondances directes et 39 appuis**, soit 303 révisions. Aucune de ces décisions ne constitue un visa de la DPFC, une attestation d’exhaustivité ou une preuve de publication.
 
 ## Décision par activité
 

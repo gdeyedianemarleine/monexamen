@@ -7,7 +7,7 @@ Aucun encaissement ni appel au compte marchand n’a servi à valider cette int�
 ## Configuration sur Vercel
 
 1. Ouvrir le projet monexamen, Settings → Environment Variables. Filtrer sur Production. Vérifier les noms sans dévoiler les valeurs.
-2. Dans Genius Pay, sélectionner la même application marchande en mode Live. Enregistrer le webhook HTTPS décrit ci-dessous. Vérifier les événements dans son historique.
+2. Dans le [tableau de bord Genius Pay](https://dash.geniuspay.ci/), sélectionner la même application marchande en mode Live. Ouvrir Intégration → Clés API puis Intégration → Webhooks. Enregistrer le webhook HTTPS décrit ci-dessous. Vérifier les événements dans son historique.
 3. En cas de rotation, dans Vercel utiliser Edit ou Add Environment Variable, Production, Sensitive, puis Save. Utiliser GENIUSPAY_API_SECRET et GENIUSPAY_WEBHOOK_SECRET. L’ancien nom GENIUSPAY_SECRET_KEY est prioritaire s’il existe. Éviter tout doublon.
 4. Garder GENIUSPAY_ENABLED à 0 pendant la recette. Ouvrir Deployments → … → Redeploy après une modification. L’offre Hobby ne permet pas l’exploitation commerciale. Prévoir une offre adaptée avant la vente.
 
@@ -30,7 +30,7 @@ Le proxy doit autoriser les requêtes du prestataire sur le point de notificatio
 
 Une commande exige au moins une leçon publiée dont la dernière version publiée dispose d’un visa d’accès `pass`. Le registre JSON `MISSION_VISAS` associe l’empreinte de chaque document, calculée par `approvals.digest`, aux champs `visa` (référence de la décision pédagogique), `date` (date ISO au plus tard aujourd’hui) et `access` (`free` ou `pass`). Le service ne crée aucun visa. En l’absence de cours éligible, `status` indique `enabled: false` et `create` retourne HTTP 503 avant de contacter le prestataire. Une publication modifiée exige un nouveau visa pour son contenu exact.
 
-En exploitation, le catalogue public `GET /api/lessons` sans session expose uniquement les cours visés `free`. Le catalogue réservé `GET /api/premium` demande le jeton de session de l’élève. Il répond HTTP 401 si la session est absente ou invalide, HTTP 403 en l’absence de pass actif, y compris lorsque la commande est en attente ou le pass arrivé à échéance. Après confirmation, la réponse contient uniquement les leçons visées `pass`. Le retrait d’un visa retire immédiatement la leçon des réponses suivantes, même pour un compte disposant d’un pass valide. Cette vérification ne rappelle pas les documents déjà téléchargés. Retirer la dernière leçon réservée suspend toute nouvelle vente. Prévoir l’information et la prise en charge des abonnés concernés.
+En exploitation, le catalogue public `GET /api/lessons` sans session expose les cours visés `free` et les révisions MISSION du manifeste activé sans visa distinct. Le catalogue réservé `GET /api/premium` demande le jeton de session de l’élève. Il répond HTTP 401 si la session est absente ou invalide, HTTP 403 en l’absence de pass actif, y compris lorsque la commande est en attente ou le pass arrivé à échéance. Après confirmation, la réponse contient uniquement les leçons visées `pass`. Le visa prime sur le manifeste. Après retrait du visa et redéploiement, une activité du manifeste actif redevient gratuite. Pour retirer totalement une activité, la retirer également du manifeste et renouveler son empreinte. Cette vérification ne rappelle pas les documents déjà téléchargés. Retirer la dernière leçon réservée suspend toute nouvelle vente. Prévoir l’information et la prise en charge des abonnés concernés.
 
 ## Contrat applicatif
 

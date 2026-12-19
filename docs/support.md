@@ -1,10 +1,10 @@
 # Assistance aux élèves
 
-L’élève utilise sa session habituelle pour créer, consulter et supprimer ses demandes. Le relecteur consulte la file et répond une seule fois par ticket. L’élève voit la réponse en actualisant la liste. Le service ne transmet ni courriel ni notification externe.
+L’élève utilise sa session habituelle pour créer, consulter et supprimer ses demandes. L’équipe d’assistance consulte la file et répond une seule fois par ticket. L’élève voit la réponse en actualisant la liste. Le service ne transmet ni courriel ni notification externe.
 
 ## Contrat HTTP
 
-Envoyer un objet JSON à `POST /api/support` avec `Content-Type: application/json` et `Authorization: Bearer <jeton>`. Le corps est limité à 32 Kio. Le serveur vérifie la session élève pour les trois premières actions et la clé configurée via `MISSION_REVIEWER` pour les deux dernières. Un champ de rôle ou d’identité fourni par le client est rejeté.
+Envoyer un objet JSON à `POST /api/support` avec `Content-Type: application/json` et `Authorization: Bearer <jeton>`. Le corps est limité à 32 Kio. Le serveur vérifie la session élève pour les trois premières actions et la clé configurée via `MISSION_SUPPORT` en mode connecté contrôlé (rôle relecteur en recette locale) pour les deux dernières. Un champ de rôle ou d’identité fourni par le client est rejeté.
 
 | Action | Champs supplémentaires | Réponse HTTP 200 |
 | --- | --- | --- |
@@ -22,7 +22,7 @@ Les erreurs 400 et 422 signalent une action, des champs ou des valeurs incorrect
 
 ## Conservation et confidentialité
 
-Les tickets persistent dans la base du service. La file masque les identifiants de compte et les pseudonymes. Le texte libre reste lisible par les relecteurs. Ne jamais inclure de coordonnées privées, mots de passe, codes de récupération ou clés. La détection de jetons collés par inadvertance ne suffit pas à anonymiser du texte libre.
+Les tickets persistent dans la base du service. La file masque les identifiants de compte et les pseudonymes. Le texte libre reste lisible par les agents habilités. Ne jamais inclure de coordonnées privées, mots de passe, codes de récupération ou clés. La détection de jetons collés par inadvertance ne suffit pas à anonymiser du texte libre.
 
 La suppression enlève le ticket et sa réponse de la base active. La suppression de la ligne du compte efface également ses tickets. La déconnexion laisse l’historique intact. Aucun effacement automatique selon l’âge du ticket n’est configuré. Protéger la base et limiter séparément la rétention des sauvegardes, qui peuvent encore contenir des copies.
 
