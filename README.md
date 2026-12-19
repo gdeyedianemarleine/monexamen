@@ -1,12 +1,19 @@
 # MISSION BEPC & BAC — prototype Flutter, studio et serveur
 
-## Démarrer la version compilée
+## Choisir une version
+
+- [Android](mobile/ANDROID.md) compile un APK avec signature de test. Les leçons sont intégrées. Sur une machine de développement reliée en USB, lancer le serveur de publication puis utiliser `adb reverse tcp:8765 tcp:8765` pour utiliser les comptes et le studio depuis le téléphone.
+- [iOS](mobile/ios/README.md) cible le simulateur et l’archive non signée. Une archive sans signature ne permet pas une installation directe sur un iPhone.
+- [GitHub Actions](https://github.com/gdeyedianemarleine/monexamen/actions) indique les compilations et leurs résultats par commit. Télécharger les artefacts uniquement après réussite.
+- [Documentation élève](docs/student.md), [outils, examens et achats](docs/tools.md), [familles, enseignants et administration](docs/community.md) décrivent les fonctions et limites des 150 écrans.
+
+## Démarrer la version Web compilée
 
 Décompresser intégralement l’archive puis ouvrir un terminal dans le dossier de ce fichier. Avec Python 3.12, lancer `python3 demo.py` (sous Windows, `py demo.py`). Garder ce terminal ouvert et saisir dans le navigateur de la même machine l’adresse de l’application `http://127.0.0.1:8765/app/` ou du studio `http://127.0.0.1:8765/`. L’ouverture directe du fichier HTML ne charge pas les ressources de Flutter.
 
 Dans **Mes leçons**, sélectionner **Physique-Chimie**, puis **Loi d’Ohm et puissance**. La septième étape propose le circuit interactif. Le laboratoire regroupe les cinq modèles. La recherche de l’accueil ouvre les écrans E001 à E150 par numéro ou par titre. Les 15 parcours sont des prototypes locaux. Utiliser des informations fictives.
 
-Dans le studio, choisir **Cours modèles** pour ouvrir ou adapter une copie, ou **Laboratoire** pour explorer les expériences. La démo permet de créer une leçon et de l’exporter en JSON. Les comptes de publication sont désactivés. Pour tester les publications, arrêter la démo avec Ctrl+C et suivre la section suivante.
+Dans le studio, choisir **Cours modèles** pour ouvrir ou adapter une copie, ou **Laboratoire** pour explorer les expériences. La démo permet de créer une leçon et de l’exporter en JSON. Les comptes de publication sont désactivés. Les comptes élèves de cette démo sont temporaires et disparaissent à l’arrêt du serveur. Les préférences du navigateur peuvent persister. Pour tester les publications, arrêter la démo avec Ctrl+C et suivre la section suivante.
 
 ## Architecture
 
@@ -31,6 +38,12 @@ Ouvrir `http://127.0.0.1:8765/` sur la même machine. La base locale est `missio
 2. Se connecter avec la clé auteur. Enregistrer, puis soumettre. Les modifications locales doivent être enregistrées explicitement. Le serveur exige une situation, un objectif, une activité évaluée, le contenu, les métadonnées et les corrections. Les autres étapes du parcours modèle restent facultatives dans ce prototype.
 3. Se déconnecter et se connecter avec la clé relecteur. Ouvrir la leçon, comparer les documents JSON, tester les questions et publier ou renvoyer avec un motif.
 4. Se déconnecter et ouvrir la bibliothèque publique. Pour vérifier les mises à jour, modifier la leçon comme auteur et répéter la relecture. La version précédente reste publique jusqu’à la nouvelle publication.
+
+## Comptes élèves
+
+E004 crée un profil pseudonyme. L’élève conserve le code long affiché une seule fois pour la récupération E006. L’API POST /api/accounts protège le mot de passe avec scrypt et un sel individuel. Les sessions expirent après douze heures. Le service invalide les anciennes sessions et renouvelle le code lors d’une récupération. Aucun code n’est envoyé par SMS ou courriel. Le profil élève n’accorde aucun droit éditorial. La base du serveur de publication persiste sur disque.
+
+Les notes et résultats sont locaux, non chiffrés et sans synchronisation entre appareils. Ne pas utiliser de données personnelles réelles dans cet environnement de développement.
 
 ## Contrat et extension
 
@@ -85,14 +98,13 @@ Pour reproduire les 150 captures de la première vue à 375 × 812 pixels logiqu
 
 ## Couverture pédagogique
 
-- 52 leçons originales de démonstration, quatre par discipline. 26 BEPC et 26 BAC. EDHC est proposée ici au BEPC et philosophie au BAC. Ce choix ne détermine pas les matières obligatoires d’une série.
-- 104 questions originales corrigées et 26 questions adaptées des pages 28 à 31 du cahier fourni. Le fichier content/ateliers.json associe chaque question à une leçon par son titre. Le générateur prepare.py refuse les titres sans correspondance.
-- 52 cartes mémoire et cinq simulations avec commandes, correction locale et explication des hypothèses. Le réseau alimentaire est un modèle fictif. Les résultats du mini-quiz du laboratoire ne comptent pas dans la note de la leçon.
-- Les textes sources se trouvent dans content/01 à 13. Le script content/build.py assemble content/lessons.json. Le script prepare.py ajoute les ateliers et les laboratoires, puis écrit mobile/assets/lessons.json. Le studio sert ce document en lecture seule sur /samples.json. Toute copie reste à soumettre et à faire relire avant publication.
-- Les leçons produites dans le studio après installation passent par /api/lessons. Elles sont accessibles dans **Mes leçons** après actualisation. Les exercices intégrés aux écrans de démonstration E021 à E030 utilisent le catalogue embarqué. Le cache du lecteur utilise les préférences de l’appareil pour la dernière réponse compatible.
+Les [19 publications de la DPFC](content/dpfc/sources.csv) pour le secondaire ivoirien 2026–2027 ont servi à établir un [index de travail](content/dpfc/progression.csv). Depuis Mes leçons, choisir une discipline puis Progressions DPFC. Chaque groupe de notions donne accès à l’adresse du PDF et à la page utile. La sélection d’une série suit les intitulés publiés. Les mentions générales ne prouvent pas une obligation d’examen.
 
-## Périmètre de validation
+- [146 leçons et leur correspondance pédagogique](content/dpfc/catalogue.csv), dont 65 BEPC et 81 BAC. Les 94 nouvelles leçons précisent leur source. Sur les 52 cours initiaux, 20 travaillent un point repéré, 20 apportent un appui et 12 demandent encore un rapprochement avec le niveau visé.
+- 318 questions avec correction, dont 26 adaptées du cahier fourni. Les 146 cartes mémoire et les cinq mini-quiz des simulations sont comptés séparément.
+- Le fichier content/lessons.json correspond au premier fonds de 52 cours. Le script prepare.py ajoute les activités, les questions et les leçons issues de content/histoire.tsv et content/additions, puis écrit les ressources Flutter. Régénérer ensuite la matrice par `python3 catalogue.py`.
+- Le compteur de 157 groupes dans l’index est un regroupement éditorial. Ce chiffre ne correspond ni au nombre de séances officielles ni à un dénominateur pour calculer un taux de couverture. Faire relire les cours et les corrigés, série par série, avant diffusion. Aucun agrément institutionnel n’est revendiqué.
 
-Les comptes, la voix, l’OCR, le dialogue IA, les annales, les paiements et les données de gestion sont des simulations. Les lecteurs de médias utilisent des transcriptions et du texte paginé. Les écrans E101 à E150 utilisent une session locale. Le studio de publication relié au serveur est accessible à la racine du site. Les clés auteur et relecteur ne constituent pas une gestion des identités de production. Ne pas exposer ce serveur sur Internet.
+## Limites de déploiement
 
-Les programmes DPFC par classe, série, option et semaine sont à inventorier et à faire valider par des enseignants. Le cahier de relecture n’est pas une attestation de couverture du programme national. Les lanceurs Android et iOS ne sont pas fournis. Aucune signature de boutique ni publication distante ne fait partie de cette version.
+Le studio web et les écrans enseignant accèdent au serveur. Les nouveaux cours publiés s’affichent dans Mes leçons après actualisation. Les exercices et la recherche locale utilisent la bibliothèque embarquée. Les rôles éditoriaux utilisent deux clés de test partagées. Les espaces administratifs, les paiements et les classements collectifs n’opèrent pas sur un service de production. La recherche locale cite les leçons. Les médias et les fonctions vocales utilisent du texte. Les identités, droits parentaux, prestataires et autorisations de diffusion restent à mettre en place avant déploiement. Ne pas exposer ce serveur de développement sur Internet.
