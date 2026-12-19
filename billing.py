@@ -296,3 +296,34 @@ def notify(db, raw, headers):
                (delivery,))
     db.commit()
     return {"ok": True}
+
+
+def merchant_status():
+    """Read-only account check. Never expose account identifiers or gateway response bodies."""
+    config = _config()
+    state = {"connector": bool(config), "sales_switch": sales_enabled()}
+    if not config:
+        return state
+    conn = HTTPSConnection("api.geniuspay.ci", timeout=7)
+    try:
+        conn.request("GET", "/v2/account", headers={
+            "Authorization": "Bearer " + config["key"], "Accept": "application/json"})
+        response = conn.getresponse()
+        state["http"] = response.status
+        if response.status == 200:
+            data = json.loads(response.read(65536))
+            app, merchant = data["app"], data["merchant"]
+            state.update(live=app.get("environment") == "live",
+                         app_active=app.get("status") == "ACTIVE",
+                         merchant_active=merchant.get("status") == "ACTIVE",
+                         webhook=app.get("webhook_url") ==
+                         os.environ["MISSION_ORIGIN"] + "/api/billing/notify")
+    except (HTTPException, OSError, ValueError, KeyError, TypeError, AttributeError, RecursionError):
+        state["http"] = 502
+    finally:
+        conn.close()
+    return state
+
+
+def sales_enabled():
+    return os.getenv("MISSION_PASS_SALES") == "1"

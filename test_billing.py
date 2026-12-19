@@ -190,7 +190,7 @@ class BillingHTTPTests(unittest.TestCase):
         test_hardening.HardeningTests.setUp(self)
         self.request = test_hardening.HardeningTests.request.__get__(self)
         self.enterContext(patch.dict(os.environ, {
-            **CONFIG, "MISSION_LIVE": "1", "MISSION_VISAS": "{}", "DATABASE_URL": "",
+            **CONFIG, "MISSION_LIVE": "1", "MISSION_PASS_SALES": "1", "MISSION_VISAS": "{}", "DATABASE_URL": "",
             "GENIUSPAY_RETURN_URL": "https://school.test/app/",
         }))
         server.validate_config()
@@ -230,6 +230,29 @@ class BillingHTTPTests(unittest.TestCase):
         self.post("create", expect=503, plan="7 jours")
         self.assertFalse(self.post("status")["enabled"])
         provider.assert_not_called()
+
+    @patch("billing._request")
+    def test_connector_without_sales(self, gateway):
+        self.approve("free", "pass")
+        os.environ.pop("MISSION_PASS_SALES", None)
+        self.assertFalse(self.post("status")["enabled"])
+        self.post("create", expect=503, plan="7 jours")
+        gateway.assert_not_called()
+
+    @patch("billing.HTTPSConnection")
+    def test_merchant_status(self, connection):
+        import billing
+        response = connection.return_value.getresponse.return_value
+        response.status = 200
+        response.read.return_value = json.dumps(dict(merchant=dict(status="ACTIVE", uuid="hidden"),
+            app=dict(environment="live", status="ACTIVE", public_key="hidden",
+                     webhook_url=os.environ["MISSION_ORIGIN"] + "/api/billing/notify"))).encode()
+        self.assertEqual(billing.merchant_status(), dict(connector=True, sales_switch=True, http=200,
+            merchant_active=True, app_active=True, live=True, webhook=True))
+        connection.return_value.request.assert_called_once()
+        self.assertEqual(connection.return_value.request.call_args.args, ("GET", "/v2/account"))
+        response.status = 403
+        self.assertEqual(billing.merchant_status(), dict(connector=True, sales_switch=True, http=403))
 
     def test_webhook_and_direct_verification(self):
         from concurrent.futures import ThreadPoolExecutor

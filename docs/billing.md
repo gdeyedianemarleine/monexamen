@@ -2,14 +2,14 @@
 
 Le serveur utilise le [guichet hébergé GeniusPay V3](https://docs.geniuspay.ci/) et son [API REST v2](https://docs.geniuspay.ci/geniuspay-v3-guide-ia.md). Il crée un paiement avec `POST https://api.geniuspay.ci/v2/payments/initiate`, sans imposer d’opérateur, pour le pays CI et la devise XOF. Le réglage `fee_bearer=merchant` met les frais à la charge du marchand. La confirmation passe par une requête authentifiée indépendante `GET https://api.geniuspay.ci/v2/payments/{reference}`.
 
-Aucun encaissement ni appel au compte marchand n’a servi à valider cette intégration. Les tests utilisent un prestataire simulé. La compatibilité du compte, les opérateurs disponibles et la livraison des notifications restent à valider en environnement de recette isolé avec le prestataire. Ne jamais utiliser des paiements simulés pour attribuer des droits dans la base réelle.
+Aucun encaissement réel ne fait partie de la recette automatisée. Le contrôle du compte utilise uniquement GET /v2/account. Les tests utilisent un prestataire simulé. La compatibilité du compte, les opérateurs disponibles et la livraison des notifications restent à valider en environnement de recette isolé avec le prestataire. Ne jamais utiliser des paiements simulés pour attribuer des droits dans la base réelle.
 
 ## Configuration sur Vercel
 
 1. Ouvrir le projet monexamen, Settings → Environment Variables. Filtrer sur Production. Vérifier les noms sans dévoiler les valeurs.
 2. Dans le [tableau de bord Genius Pay](https://dash.geniuspay.ci/), sélectionner la même application marchande en mode Live. Ouvrir Intégration → Clés API puis Intégration → Webhooks. Enregistrer le webhook HTTPS décrit ci-dessous. Vérifier les événements dans son historique.
 3. En cas de rotation, dans Vercel utiliser Edit ou Add Environment Variable, Production, Sensitive, puis Save. Utiliser GENIUSPAY_API_SECRET et GENIUSPAY_WEBHOOK_SECRET. L’ancien nom GENIUSPAY_SECRET_KEY est prioritaire s’il existe. Éviter tout doublon.
-4. Garder GENIUSPAY_ENABLED à 0 pendant la recette. Ouvrir Deployments → … → Redeploy après une modification. L’offre Hobby ne permet pas l’exploitation commerciale. Prévoir une offre adaptée avant la vente.
+4. Garder MISSION_PASS_SALES à 0 pendant la recette. Pour contrôler le compte, activer GENIUSPAY_ENABLED sans ouvrir les ventes. Ouvrir Deployments → … → Redeploy après une modification. L’offre Hobby ne permet pas l’exploitation commerciale. Prévoir une offre adaptée avant la vente.
 
 ## Activation côté serveur
 
@@ -17,7 +17,8 @@ Le paiement est désactivé par défaut. Pour le service exploité en HTTPS, les
 
 | Variable | Valeur |
 | --- | --- |
-| GENIUSPAY_ENABLED | 1 uniquement pour activer le service après validation |
+| GENIUSPAY_ENABLED | 1 pour le connecteur, la vérification et les notifications |
+| MISSION_PASS_SALES | 1 pour les ventes après validation commerciale. Le défaut est 0. |
 | GENIUSPAY_API_SECRET | Clé secrète Live de l’application marchande, préfixe sk_live_ |
 | GENIUSPAY_WEBHOOK_SECRET | Secret du webhook Live, préfixe whsec_ |
 | GENIUSPAY_RETURN_URL | Valeur de MISSION_ORIGIN suivie de /app/ pour les retours de succès et d’annulation |
@@ -61,3 +62,21 @@ Pour suspendre les nouvelles opérations, désactiver GENIUSPAY_ENABLED puis red
 ## Vérification locale
 
 Exécuter `python3 -m unittest -v test_billing` depuis la racine du dépôt. Les tests couvrent la configuration absente, l’isolement des comptes, le refus de prix fournis par le client, les liens frauduleux, les indisponibilités réseau, le vecteur de signature publié par GeniusPay, le rejet des notifications altérées ou périmées, la déduplication, les montants et références incohérents, le cumul, le 29 février et les confirmations concurrentes. Les tests HTTP utilisent une base SQLite éphémère sur la boucle locale et remplacent les appels au prestataire. Ils vérifient aussi la suspension des ventes sans visa exact, la séparation des catalogues, le retrait d’un visa et les droits avant confirmation, après confirmation puis après expiration.
+
+
+## Contrôle en lecture seule
+
+Après déploiement, depuis une session Vercel autorisée sur monexamen, lancer
+`vercel env run -e production -- python ops/check_merchant.py`. L’action
+`merchantStatus` de `/api/operations` exige le rôle ADMIN. Elle consulte uniquement
+le point de terminaison officiel du compte et expose des indicateurs, sans clé,
+nom de marchand ni identifiant de transaction. Vérifier le statut HTTP 200,
+l’environnement live, les deux états actifs et la concordance de l’URL du webhook.
+Un refus HTTP ou un champ absent ne confirme pas l’activation. Un test réel de
+livraison du webhook par le prestataire reste distinct.
+
+Le connecteur peut être actif pendant que les ventes sont fermées. Le commutateur
+commercial et les cours visés sont tous les deux nécessaires. Vérifier aussi le
+traitement des remboursements après confirmation et les conditions d’utilisation
+de l’hébergement avant toute vente. Les opérations d’encaissement ne doivent pas
+être utilisées pour diagnostiquer le compte.

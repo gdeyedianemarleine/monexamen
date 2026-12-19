@@ -708,7 +708,7 @@ class Handler(BaseHTTPRequestHandler):
                 can_sell = False
                 if self.controlled and os.getenv("MISSION_LIVE") == "1":
                     from live_catalog import released
-                    can_sell = bool(released(catalog(db, None), "pass"))
+                    can_sell = billing.sales_enabled() and bool(released(catalog(db, None), "pass"))
                 if body.get("action") == "create" and not can_sell:
                     raise Problem(503, "Aucun cours réservé disponible.")
                 result = billing.handle(db, body, auth)

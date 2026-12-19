@@ -9,6 +9,9 @@ const passDemo = bool.fromEnvironment('MISSION_PASS_DEMO') &&
 const passWeb = kIsWeb && !passDemo;
 const passRates = {'7 jours': 500, '30 jours': 1500, '12 mois': 10000};
 
+bool validCouponAmount(Object? plan, Object? amount) =>
+    amount is int && amount >= 100 && amount < (passRates[plan] ?? 0);
+
 /// État de lecture uniquement. Aucun justificatif local ne confère de droit.
 class PassOrder {
   final String ref, plan, status;
@@ -24,7 +27,7 @@ class PassOrder {
         expires = _date(json['expires']) {
     if (ref.trim().isEmpty ||
         json['currency'] != 'XOF' ||
-        passRates[plan] != amount ||
+        (passRates[plan] != amount && !validCouponAmount(plan, amount)) ||
         !const ['PENDING', 'ACCEPTED', 'REFUSED'].contains(status)) {
       throw const FormatException();
     }
@@ -62,7 +65,8 @@ class PassSnapshot {
   final String? checkoutRef;
   final Uri? _link;
 
-  PassSnapshot.fromJson(Map<String, dynamic> json, {String? createdPlan})
+  PassSnapshot.fromJson(Map<String, dynamic> json,
+      {String? createdPlan, int? couponAmount})
       : enabled = json['enabled'],
         _active = json['active'],
         expires = _date(json['expires']),
@@ -75,6 +79,7 @@ class PassSnapshot {
             !orders.any((o) =>
                 o.ref == checkoutRef &&
                 o.plan == createdPlan &&
+                o.amount == (couponAmount ?? passRates[createdPlan]) &&
                 o.status == 'PENDING'))) {
       throw const FormatException();
     }
@@ -88,8 +93,11 @@ class PassSnapshot {
   }
 
   static Future<PassSnapshot> request(
-      {String? plan, String? verify, String? coupon}) async {
+      {String? plan, String? verify, String? coupon, int? couponAmount}) async {
     if (account.id == null ||
+        (coupon == null
+            ? couponAmount != null
+            : !validCouponAmount(plan, couponAmount)) ||
         (plan != null &&
             (!passWeb || !passRates.containsKey(plan) || verify != null))) {
       throw StateError('Opération indisponible.');
@@ -108,7 +116,7 @@ class PassSnapshot {
       throw BillingFailure(response.statusCode);
     }
     return PassSnapshot.fromJson(jsonDecode(utf8.decode(response.bodyBytes)),
-        createdPlan: plan);
+        createdPlan: plan, couponAmount: couponAmount);
   }
 }
 

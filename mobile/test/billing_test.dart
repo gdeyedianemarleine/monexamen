@@ -53,6 +53,39 @@ void main() {
     }
     if (!passWeb) expect(pass.openCheckout, throwsStateError);
   });
+  test('Une remise valide reste lisible dans les commandes et justificatifs',
+      () {
+    for (final entry in passRates.entries) {
+      final data = response(accepted: true);
+      final order = data['orders'][0]..['plan'] = entry.key;
+      for (final price in [100, entry.value - 1, entry.value]) {
+        order['amount'] = price;
+        expect(PassSnapshot.fromJson(data).orders.single.amount, price);
+      }
+      for (final invalid in [99, entry.value + 1]) {
+        order['amount'] = invalid;
+        expect(() => PassSnapshot.fromJson(data), throwsFormatException);
+      }
+    }
+    expect(validCouponAmount('7 jours', 500), isFalse);
+    expect(validCouponAmount('inconnu', 200), isFalse);
+    expect(validCouponAmount('7 jours', 200.5), isFalse);
+  });
+
+  test('Le tarif du guichet doit correspondre au tarif affiché', () {
+    final data = response()
+      ..addAll(
+          {'ref': 'TX-314', 'paymentUrl': 'https://pay.geniuspay.ci/test'});
+    data['orders'][0]['amount'] = 300;
+    PassSnapshot checkout(int? amount) => PassSnapshot.fromJson(data,
+        createdPlan: '7 jours', couponAmount: amount);
+    expect(checkout(300).orders.single.amount, 300);
+    expect(() => checkout(null), throwsFormatException);
+    expect(() => checkout(200), throwsFormatException);
+    data['orders'][0]['amount'] = 500;
+    expect(() => checkout(300), throwsFormatException);
+  });
+
   test('Un statut confirmé passé ou inactif ne donne pas de droit', () {
     final past = response(accepted: true)..['expires'] = 1;
     expect(PassSnapshot.fromJson(past).active, isFalse);
@@ -134,6 +167,40 @@ void main() {
       account.client = original;
     }
   }, skip: passDemo);
+  test('Un achat Web avec coupon envoie uniquement le code et le plan',
+      () async {
+    final original = account.client;
+    account.client = MockClient((req) async {
+      if (req.url.path == '/api/accounts') {
+        return http.Response(
+            jsonEncode(
+                {'id': 'promo', 'alias': 'promo', 'token': 'promo-token'}),
+            200);
+      }
+      expect(jsonDecode(req.body),
+          {'action': 'create', 'plan': '7 jours', 'coupon': 'PROMO'});
+      final data = response()
+        ..addAll(
+            {'ref': 'TX-314', 'paymentUrl': 'https://pay.geniuspay.ci/test'});
+      data['orders'][0]['amount'] = 300;
+      return http.Response(jsonEncode(data), 200);
+    });
+    try {
+      await account.login('promo', 'long-test-password');
+      final state = await PassSnapshot.request(
+          plan: '7 jours', coupon: 'PROMO', couponAmount: 300);
+      expect(state.checkoutRef, 'TX-314');
+      expect(state.orders.single.amount, 300);
+      await expectLater(
+          PassSnapshot.request(
+              plan: '7 jours', coupon: 'PROMO', couponAmount: 250),
+          throwsFormatException);
+    } finally {
+      await account.logout();
+      account.client = original;
+    }
+  }, skip: !passWeb);
+
   testWidgets('Le paiement Web passe par le serveur avant la redirection',
       (t) async {
     SharedPreferences.setMockInitialValues({});

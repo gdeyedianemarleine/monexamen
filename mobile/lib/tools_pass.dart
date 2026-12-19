@@ -290,7 +290,8 @@ extension _PassPages on _Panel {
       final result = await PassSnapshot.request(
           plan: plan,
           verify: verify,
-          coupon: plan == p.couponPlan ? p.coupon : null);
+          coupon: plan != null && plan == p.couponPlan ? p.coupon : null,
+          couponAmount: plan != null && plan == p.couponPlan ? p.couponAmount : null);
       if (!mounted || stamp != p.request || s.owner != account.id) return;
       p.live = result;
       if (result.checkoutRef != null) {
@@ -396,6 +397,10 @@ extension _PassPages on _Panel {
                   return;
                 }
                 final data = jsonDecode(utf8.decode(res.bodyBytes));
+                if (!validCouponAmount(data['plan'], data['amount'])) {
+                  report('Tarif du coupon invalide.');
+                  return;
+                }
                 p.couponPlan = data['plan'];
                 p.couponAmount = data['amount'];
                 p.coupon = code;

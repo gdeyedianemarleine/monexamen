@@ -36,6 +36,10 @@ def policy(data):
 def handle(db, body):
     from server import catalog
     from live_catalog import released
+    if body == {"action": "merchantStatus"}:
+        state = billing.merchant_status()
+        state["pass_courses"] = len(released(catalog(db, None), "pass"))
+        return state
     now = int(time.time())
     accounts.initialize(db)
     community_api._initialize(db)
