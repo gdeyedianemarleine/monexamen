@@ -659,7 +659,7 @@ export function mountBank(root, { subjects, request, openDraft, toast }) {
     };
     const type = add(
       "kind",
-      select("zip-type-" + i, ["Sujet", "Corrigé"]),
+      select("zip-type-" + i, kinds),
       file.kind,
     );
     const name = add("title", input("zip-title-" + i), file.title);
@@ -782,7 +782,8 @@ export function mountBank(root, { subjects, request, openDraft, toast }) {
           form.file.subject &&
           form.file.series &&
           matching.length === 2 &&
-          matching[0].file.kind !== matching[1].file.kind
+          matching.some((m) => m.file.kind === "Sujet") &&
+          matching.some((m) => m.file.kind === "Corrigé")
         ) {
           form.controls.pair.value = "Lien " + (forms.indexOf(matching[0]) + 1);
         }

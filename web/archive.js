@@ -187,10 +187,10 @@ export function classify(path, subjects) {
     .split("/")
     .pop()
     .replace(/\.[^.]+$/, "");
-  const name = words(path);
-  const level = /\bbepc\b/.test(name)
+  const name = words(path).replace(/\b(tle|terminale)(?=[abcdefg])/, "$1 ");
+  const level = /\b(bepc|3e|3eme|troisieme)\b/.test(name)
     ? "BEPC"
-    : /\bbac\b/.test(name)
+    : /\b(bac|tle|terminale)\b/.test(name)
       ? "BAC"
       : "";
   const series =
@@ -198,10 +198,11 @@ export function classify(path, subjects) {
       ? "3e"
       : name
           .match(
-            /\b(?:bac|serie)\s+(?:serie\s+)?(a[12]?|[bcde]|f[124]?|gc2)\b/,
+            /\b(?:bac|serie|tle|terminale)\s+(?:serie\s+)?(a[12]?|[bcde]|f[1234]?|g[12]|gc2)\b/,
           )?.[1]
           .toUpperCase() || "";
   const aliases = [
+    [/\b(tice|info)\b/, "Informatique"],
     [/\bmaths?\b/, "Mathématiques"],
     [/\b(?:pc|physique chimie)\b/, "Physique-Chimie"],
     [/\bsvt\b/, "Sciences de la Vie et de la Terre"],
@@ -222,6 +223,12 @@ export function classify(path, subjects) {
       /\b(corriges?|corrections?|baremes?|solutions?|corr)\b/.test(terms);
     const paper = /\b(sujets?|epreuves?)\b/.test(terms);
     if (!kind && correction !== paper) kind = correction ? "Corrigé" : "Sujet";
+    if (!kind && !paper && !correction) {
+      if (/\b(quiz|qcm)\b/.test(terms)) kind = "Quiz";
+      else if (/\b(devoirs?|interrogations?|partiels?)\b/.test(terms)) kind = "Devoir";
+      else if (/\b(exercices?|td)\b/.test(terms)) kind = "Exercice";
+      else if (/\b(cours|lecons?|manuels?)\b/.test(terms)) kind = "Cours";
+    }
   }
   const pairKey = words(title)
     .replace(

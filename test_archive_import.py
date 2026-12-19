@@ -59,6 +59,22 @@ class ImportTest(unittest.TestCase):
         self.call(action="delete",id=keys[0])
         self.assertEqual(self.db.execute("SELECT count(*) FROM source_archive").fetchone()[0],1)
 
+    def test_course_and_quiz_archive(self):
+        rows = [dict(sample(k), pair="") for k in ("Cours", "Exercice", "Devoir", "Quiz")]
+        with self.assertRaises(ValueError):
+            self.call(**dict(self.batch, items=[sample("Quiz"), sample("Corrigé")]))
+        response = self.call(**dict(self.batch, items=rows))
+        self.assertEqual(len(response["ids"]), 4)
+        self.assertEqual({s["kind"] for s in self.call(action="list")["sources"]
+                          if s["id"] in response["ids"]}, {r["kind"] for r in rows})
+
+    def test_studio_tracks(self):
+        from extension_lessons import collection
+        for item in collection():
+            if item.get("series"):
+                row = source_bank.describe("live:1:1", item["content"])
+                self.assertEqual(row["series"], ", ".join(item["series"]))
+
     def test_batch_is_atomic(self):
         for invalid in ({"path":"../corrige.pdf"},{"path":"C:/a.pdf"},{"path":"folder/b.js"},
                         {"text":" "},{"sha256":sample("Sujet")["sha256"]},{"pair":"2022"},
@@ -121,6 +137,17 @@ test "$4" = fra && test "$1" = source.png && echo Sujet
         page.on("pageerror",lambda error:errors.append(str(error)))
         page.on("request",lambda req:posts.append(req.post_data or "") if req.method=="POST" else None)
         page.goto(f"http://127.0.0.1:{http.server_port}/")
+        classified = page.evaluate("""async () => {
+          const {classify} = await import("./archive.js");
+          return ["Cours maths TleF3", "Quiz BAC G1", "Exercices Tle G2",
+            "Devoir TICE 3ème"].map(name => {
+              const d = classify(name + ".docx", ["Mathématiques", "Informatique"]);
+              return [d.kind, d.level, d.series, d.subject];
+            });
+        }""")
+        self.assertEqual(classified, [
+            ["Cours", "BAC", "F3", "Mathématiques"], ["Quiz", "BAC", "G1", ""],
+            ["Exercice", "BAC", "G2", ""], ["Devoir", "BEPC", "3e", "Informatique"]])
         page.click("#login")
         page.fill("#key",token)
         page.click('dialog [value="ok"]')

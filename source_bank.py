@@ -112,8 +112,22 @@ def curriculum():
     return json.loads((ROOT / "mobile/assets/curriculum.json").read_text(encoding="utf8"))["lessons"]
 
 
+@lru_cache(maxsize=1)
+def series_by_digest():
+    result = {}
+    for name in ("technical", "extension", "release"):
+        rows = json.loads((ROOT / "content" / (name + ".json")).read_text(encoding="utf8"))
+        for digest, row in rows.items():
+            if row.get("series"):
+                result[digest] = ", ".join(row["series"])
+    return result
+
+
 def describe(key, lesson):
     series = "3e" if lesson["level"] == "BEPC" else "Non précisée"
+    if key.startswith("live:") and lesson["level"] == "BAC":
+        from approvals import digest
+        series = series_by_digest().get(digest(lesson), series)
     if key.startswith("model:") and lesson["level"] == "BAC":
         scope = curriculum().get(lesson["title"], {}).get("scope", "")
         tracks = re.findall(r"\b(?:A1|A2|A|B|C|D|E|F1|F2|F3|F4|F|G1|G2|GC2)\b", scope)
@@ -204,7 +218,6 @@ def save_archive(db, req, subjects):
                 "Deux documents identiques dans ce lot.")
         paths.add(path.casefold())
         hashes.add(digest)
-        require(item.get("kind") in ("Sujet", "Corrigé"), "Précisez sujet ou corrigé.")
         row = validated(item, subjects)
         tag = item.get("pair", "")
         require(isinstance(tag,str),"Lien invalide.")
