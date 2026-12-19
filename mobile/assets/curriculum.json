@@ -1111,6 +1111,102 @@
       "urls": [
         "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14"
       ]
+    },
+    "Évaluer le gain espéré": {
+      "status": "atelier",
+      "scope": "Tle A1",
+      "topic": "Probabilité et variable aléatoire",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13"
+      ]
+    },
+    "Déterminer deux tarifs": {
+      "status": "atelier",
+      "scope": "Tle A1",
+      "topic": "Systèmes d’équations linéaires dans ℝ × ℝ",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13"
+      ]
+    },
+    "Lire une tendance dans un nuage": {
+      "status": "atelier",
+      "scope": "Tle A2",
+      "topic": "Statistique à deux variables",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14"
+      ]
+    },
+    "Prévoir une épargne régulière": {
+      "status": "atelier",
+      "scope": "Tle A2",
+      "topic": "Suites numériques",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=14"
+      ]
+    },
+    "Placer un barycentre sur une droite": {
+      "status": "atelier",
+      "scope": "Tle C",
+      "topic": "Barycentre et lignes de niveaux",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15"
+      ]
+    },
+    "Résoudre une équation différentielle": {
+      "status": "atelier",
+      "scope": "Tle C",
+      "topic": "Équations différentielles",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=16"
+      ]
+    },
+    "Comparer des attractions gravitationnelles": {
+      "status": "atelier",
+      "scope": "Tle C",
+      "topic": "Interaction gravitationnelle",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=10"
+      ]
+    },
+    "Relier pH et concentration": {
+      "status": "atelier",
+      "scope": "Tle C",
+      "topic": "Solutions aqueuses. Notion de pH",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=10"
+      ]
+    },
+    "Identifier une réaction émotionnelle": {
+      "status": "atelier",
+      "scope": "Tle A",
+      "topic": "Les réactions émotionnelles chez l’Homme",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=12"
+      ]
+    },
+    "Reconnaître les indices d’une lignée": {
+      "status": "atelier",
+      "scope": "Tle A",
+      "topic": "L’évolution de la lignée humaine",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=12"
+      ]
+    },
+    "Suivre un message nerveux": {
+      "status": "atelier",
+      "scope": "Tle C",
+      "topic": "La communication nerveuse",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13"
+      ]
+    },
+    "Comprendre un piège pétrolier": {
+      "status": "atelier",
+      "scope": "Tle C",
+      "topic": "La mise en place des gisements pétrolifères en Côte d’Ivoire",
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=13"
+      ]
     }
   },
   "progression": [

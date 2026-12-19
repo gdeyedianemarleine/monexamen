@@ -22528,5 +22528,1973 @@
         }
       }
     ]
+  },
+  {
+    "schema": 1,
+    "subject": "Mathématiques",
+    "level": "BAC",
+    "title": "Évaluer le gain espéré",
+    "skill": "Construire une loi de probabilité et calculer une espérance.",
+    "source": "Atelier original · Progression DPFC 2026–2027 · D16 p. 13 · Tle A1 · Probabilité et variable aléatoire",
+    "blocks": [
+      {
+        "id": "situation",
+        "type": "situation",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Pour un défi de lecture, on tire une carte au hasard parmi cinq cartes. Deux rapportent 6 points et trois font perdre 2 points."
+        }
+      },
+      {
+        "id": "objective",
+        "type": "objective",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Construire une loi de probabilité et calculer une espérance."
+        }
+      },
+      {
+        "id": "prior",
+        "type": "prior",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Convertir un effectif en probabilité et multiplier des nombres relatifs."
+        }
+      },
+      {
+        "id": "discovery",
+        "type": "discovery",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Les deux valeurs possibles sont-elles équiprobables ? Écris le score des cinq cartes sur une ligne."
+        }
+      },
+      {
+        "id": "text",
+        "type": "text",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Pour une variable aléatoire discrète prenant un nombre fini de valeurs, on multiplie chaque valeur par sa probabilité puis on additionne. L’espérance décrit le gain moyen théorique par tirage."
+        }
+      },
+      {
+        "id": "example",
+        "type": "example",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "La loi de X donne P(X = 6) = 2/5 et P(X = −2) = 3/5. Ainsi E(X) = 6 × 2/5 − 2 × 3/5 = 1,2 point."
+        }
+      },
+      {
+        "id": "card",
+        "type": "card",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "La valeur espérée doit-elle figurer sur une carte ?",
+          "answer": "Non, une moyenne pondérée peut être distincte de toutes les valeurs possibles."
+        }
+      },
+      {
+        "id": "guided",
+        "type": "guided",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Remplace les gains de 6 par 3. Le calcul donne 3 × 2/5 − 2 × 3/5 = 0. Le jeu est alors équilibré en espérance."
+        }
+      },
+      {
+        "id": "practice",
+        "type": "practice",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Trois cartes rapportent 4 points et une coûte 8 points. Calcule le gain moyen théorique puis explique le rôle de la carte négative."
+        }
+      },
+      {
+        "id": "summary",
+        "type": "summary",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "La somme des probabilités vaut 1. Les pertes gardent leur signe dans l’espérance."
+        }
+      },
+      {
+        "id": "choice",
+        "type": "choice",
+        "schema": 1,
+        "alt": "",
+        "settings": {
+          "points": 2
+        },
+        "data": {
+          "text": "Dans le défi initial, quelle est la probabilité de perdre des points ?",
+          "answer": 1,
+          "options": [
+            "2/5",
+            "3/5",
+            "1/2"
+          ],
+          "feedback": "Trois des cinq cartes équiprobables portent une perte."
+        }
+      },
+      {
+        "id": "gap",
+        "type": "gap",
+        "schema": 1,
+        "alt": "",
+        "settings": {
+          "points": 1
+        },
+        "data": {
+          "text": "Un jeu rapporte 8 points ou coûte 2 points avec la même probabilité. Combien vaut son espérance en points ?",
+          "answer": "3",
+          "feedback": "Les deux issues ont le même poids, donc E = (8 − 2)/2 = 3."
+        }
+      },
+      {
+        "id": "remedy",
+        "type": "remedy",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Distingue le nombre de cartes du nombre de scores différents avant de calculer les probabilités."
+        }
+      },
+      {
+        "id": "next",
+        "type": "next",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Détermine le gain à inscrire sur une seule carte gagnante pour équilibrer quatre cartes faisant perdre 3 points chacune."
+        }
+      }
+    ]
+  },
+  {
+    "schema": 1,
+    "subject": "Mathématiques",
+    "level": "BAC",
+    "title": "Déterminer deux tarifs",
+    "skill": "Résoudre un système de deux équations et interpréter sa solution.",
+    "source": "Atelier original · Progression DPFC 2026–2027 · D16 p. 13 · Tle A1 · Systèmes d’équations linéaires dans ℝ × ℝ",
+    "blocks": [
+      {
+        "id": "situation",
+        "type": "situation",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Pour une manifestation culturelle, deux billets adultes et un billet élève coûtent 2 500 F CFA. Un adulte et un élève paient 1 500 F CFA."
+        }
+      },
+      {
+        "id": "objective",
+        "type": "objective",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Résoudre un système de deux équations et interpréter sa solution."
+        }
+      },
+      {
+        "id": "prior",
+        "type": "prior",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Traduire un prix total par une somme et soustraire deux égalités."
+        }
+      },
+      {
+        "id": "discovery",
+        "type": "discovery",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Compare les achats. Quelle différence apparaît entre les deux paniers ?"
+        }
+      },
+      {
+        "id": "text",
+        "type": "text",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Un couple solution rend vraies les deux équations. La soustraction membre à membre permet d’éliminer une inconnue dont les coefficients sont égaux."
+        }
+      },
+      {
+        "id": "example",
+        "type": "example",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Avec x pour l’adulte et y pour l’élève, 2x + y = 2 500 et x + y = 1 500. La différence donne x = 1 000 puis y = 500."
+        }
+      },
+      {
+        "id": "card",
+        "type": "card",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Pourquoi contrôler les deux lignes ?",
+          "answer": "Un couple peut satisfaire une équation sans satisfaire l’autre."
+        }
+      },
+      {
+        "id": "guided",
+        "type": "guided",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Pour x + y = 9 et x − y = 3, additionne les lignes. Tu obtiens 2x = 12, puis x = 6 et y = 3."
+        }
+      },
+      {
+        "id": "practice",
+        "type": "practice",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Trouve le prix de deux cahiers différents si trois grands et un petit coûtent 1 700 F et si un grand et un petit coûtent 700 F."
+        }
+      },
+      {
+        "id": "summary",
+        "type": "summary",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Élimine une variable puis substitue la valeur trouvée dans une équation de départ."
+        }
+      },
+      {
+        "id": "choice",
+        "type": "choice",
+        "schema": 1,
+        "alt": "",
+        "settings": {
+          "points": 2
+        },
+        "data": {
+          "text": "Quelle égalité obtient-on en retirant x + y = 7 de 3x + y = 15 ?",
+          "answer": 1,
+          "options": [
+            "2x = 22",
+            "2x = 8",
+            "4x = 8"
+          ],
+          "feedback": "La soustraction concerne les deux membres. Les deux termes y s’annulent."
+        }
+      },
+      {
+        "id": "gap",
+        "type": "gap",
+        "schema": 1,
+        "alt": "",
+        "settings": {
+          "points": 1
+        },
+        "data": {
+          "text": "Si x + y = 14 et x − y = 6, quelle est la valeur de x ?",
+          "answer": "10",
+          "feedback": "Par addition, 2x = 20 donc x = 10."
+        }
+      },
+      {
+        "id": "remedy",
+        "type": "remedy",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Écris les coefficients identiques dans une même colonne pour repérer l’opération utile."
+        }
+      },
+      {
+        "id": "next",
+        "type": "next",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Représente les deux tarifs par les coordonnées du point commun aux deux droites du système."
+        }
+      }
+    ]
+  },
+  {
+    "schema": 1,
+    "subject": "Mathématiques",
+    "level": "BAC",
+    "title": "Lire une tendance dans un nuage",
+    "skill": "Calculer un point moyen et distinguer une tendance statistique d’un lien causal.",
+    "source": "Atelier original · Progression DPFC 2026–2027 · D16 p. 14 · Tle A2 · Statistique à deux variables",
+    "blocks": [
+      {
+        "id": "situation",
+        "type": "situation",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Une bibliothèque relève trois couples donnant le nombre d’ateliers et le nombre de prêts d’une semaine. Les couples observés sont (1, 12), (2, 18) et (3, 21)."
+        }
+      },
+      {
+        "id": "objective",
+        "type": "objective",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Calculer un point moyen et distinguer une tendance statistique d’un lien causal."
+        }
+      },
+      {
+        "id": "prior",
+        "type": "prior",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Placer un couple de réels dans un repère et calculer une moyenne."
+        }
+      },
+      {
+        "id": "discovery",
+        "type": "discovery",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Quel axe représenterait le nombre de prêts ? La hauteur des points augmente-t-elle quand on avance vers la droite ?"
+        }
+      },
+      {
+        "id": "text",
+        "type": "text",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Le point moyen G a pour abscisse la moyenne des abscisses et pour ordonnée la moyenne des ordonnées. Il résume le nuage sans démontrer que la première variable agit sur la seconde."
+        }
+      },
+      {
+        "id": "example",
+        "type": "example",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Les abscisses ont pour moyenne 6/3 = 2. Les ordonnées ont pour moyenne 51/3 = 17. Le point moyen est G(2, 17)."
+        }
+      },
+      {
+        "id": "card",
+        "type": "card",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Le point moyen est-il nécessairement un point observé ?",
+          "answer": "Non. Pour deux ateliers, on a observé 18 prêts et le point moyen a pour ordonnée 17."
+        }
+      },
+      {
+        "id": "guided",
+        "type": "guided",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Ajoute le point (4, 25). Les nouvelles sommes sont 10 et 76. Les moyennes deviennent 2,5 et 19."
+        }
+      },
+      {
+        "id": "practice",
+        "type": "practice",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Trace les quatre couples. Propose une autre raison pour laquelle les prêts et les ateliers pourraient augmenter ensemble."
+        }
+      },
+      {
+        "id": "summary",
+        "type": "summary",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Calcule les deux moyennes séparément en utilisant le même nombre de couples."
+        }
+      },
+      {
+        "id": "choice",
+        "type": "choice",
+        "schema": 1,
+        "alt": "",
+        "settings": {
+          "points": 2
+        },
+        "data": {
+          "text": "Quelle est l’abscisse moyenne des points (2, 7), (4, 1) et (9, 4) ?",
+          "answer": 0,
+          "options": [
+            "5",
+            "4",
+            "15"
+          ],
+          "feedback": "Les abscisses ont pour somme 15. On divise par le nombre de points, ici 3."
+        }
+      },
+      {
+        "id": "gap",
+        "type": "gap",
+        "schema": 1,
+        "alt": "",
+        "settings": {
+          "points": 1
+        },
+        "data": {
+          "text": "Pour les points (1, 10), (4, 14), (7, 21), quelle est l’ordonnée du point moyen ?",
+          "answer": "15",
+          "feedback": "Les ordonnées sont 10, 14 et 21. Leur moyenne vaut 45/3."
+        }
+      },
+      {
+        "id": "remedy",
+        "type": "remedy",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Place les données dans deux lignes et contrôle les unités de chacune avant d’additionner."
+        }
+      },
+      {
+        "id": "next",
+        "type": "next",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Explique pourquoi prévoir le nombre de prêts pour cinquante ateliers serait risqué avec ce petit échantillon."
+        }
+      }
+    ]
+  },
+  {
+    "schema": 1,
+    "subject": "Mathématiques",
+    "level": "BAC",
+    "title": "Prévoir une épargne régulière",
+    "skill": "Écrire le terme général d’une suite arithmétique en repérant le rang initial.",
+    "source": "Atelier original · Progression DPFC 2026–2027 · D16 p. 14 · Tle A2 · Suites numériques",
+    "blocks": [
+      {
+        "id": "situation",
+        "type": "situation",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Une association possède 15 000 F CFA à l’ouverture d’une caisse et ajoute 2 500 F à la fin de chaque mois, sans retrait ni intérêt."
+        }
+      },
+      {
+        "id": "objective",
+        "type": "objective",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Écrire le terme général d’une suite arithmétique en repérant le rang initial."
+        }
+      },
+      {
+        "id": "prior",
+        "type": "prior",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Calculer un écart et utiliser un indice entier."
+        }
+      },
+      {
+        "id": "discovery",
+        "type": "discovery",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Liste les montants aux mois 0, 1 et 2. Quelle opération permet de passer au mois suivant ?"
+        }
+      },
+      {
+        "id": "text",
+        "type": "text",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Une suite arithmétique de raison r vérifie uₙ₊₁ = uₙ + r. Si la première valeur est u₀, alors uₙ = u₀ + nr. Avec une première valeur u₁, il y a n − 1 écarts jusqu’à uₙ."
+        }
+      },
+      {
+        "id": "example",
+        "type": "example",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Après six versements, la caisse contient u₆ = 15 000 + 6 × 2 500 = 30 000 F."
+        }
+      },
+      {
+        "id": "card",
+        "type": "card",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Quelle quantité reste constante entre deux termes successifs ?",
+          "answer": "Leur différence uₙ₊₁ − uₙ."
+        }
+      },
+      {
+        "id": "guided",
+        "type": "guided",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Pour atteindre 40 000 F, il manque 25 000 F au départ. Divise par 2 500 et trouve dix versements."
+        }
+      },
+      {
+        "id": "practice",
+        "type": "practice",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Calcule le premier mois où le solde atteint ou dépasse 33 000 F. Vérifie le solde du mois précédent."
+        }
+      },
+      {
+        "id": "summary",
+        "type": "summary",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Compte les versements effectués depuis le montant de référence."
+        }
+      },
+      {
+        "id": "choice",
+        "type": "choice",
+        "schema": 1,
+        "alt": "",
+        "settings": {
+          "points": 2
+        },
+        "data": {
+          "text": "Une suite arithmétique vérifie u₁ = 7 et r = 3. Que vaut u₄ ?",
+          "answer": 0,
+          "options": [
+            "16",
+            "19",
+            "10"
+          ],
+          "feedback": "Il y a trois écarts entre les rangs 1 et 4. On calcule 7 + 3 × 3."
+        }
+      },
+      {
+        "id": "gap",
+        "type": "gap",
+        "schema": 1,
+        "alt": "",
+        "settings": {
+          "points": 1
+        },
+        "data": {
+          "text": "Si u₀ = 50 et r = −4, que vaut u₅ ?",
+          "answer": "30",
+          "feedback": "Cinq diminutions de 4 retirent 20 à la valeur initiale."
+        }
+      },
+      {
+        "id": "remedy",
+        "type": "remedy",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Écris les rangs au-dessus des termes pour éviter de compter le solde initial comme un versement."
+        }
+      },
+      {
+        "id": "next",
+        "type": "next",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Compare cette épargne à un solde qui augmenterait chaque mois d’un même pourcentage."
+        }
+      }
+    ]
+  },
+  {
+    "schema": 1,
+    "subject": "Mathématiques",
+    "level": "BAC",
+    "title": "Placer un barycentre sur une droite",
+    "skill": "Calculer les coordonnées du barycentre de deux points pondérés et interpréter sa position.",
+    "source": "Atelier original · Progression DPFC 2026–2027 · D16 p. 15 · Tle C · Barycentre et lignes de niveaux",
+    "blocks": [
+      {
+        "id": "situation",
+        "type": "situation",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Une barre de masse négligeable porte deux charges ponctuelles aux abscisses 0 et 12 cm. Leurs masses respectives sont 1 et 3 kg."
+        }
+      },
+      {
+        "id": "objective",
+        "type": "objective",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Calculer les coordonnées du barycentre de deux points pondérés et interpréter sa position."
+        }
+      },
+      {
+        "id": "prior",
+        "type": "prior",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Additionner des vecteurs et lire une abscisse orientée."
+        }
+      },
+      {
+        "id": "discovery",
+        "type": "discovery",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "L’équilibre est-il possible au milieu avec des masses inégales ? De quelle charge le point d’appui sera-t-il le plus proche ?"
+        }
+      },
+      {
+        "id": "text",
+        "type": "text",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Si α + β est non nul, le barycentre G de (A, α) et (B, β) vérifie α GA⃗ + β GB⃗ = 0⃗. Sur un axe, xG = (αxA + βxB)/(α + β)."
+        }
+      },
+      {
+        "id": "example",
+        "type": "example",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "On obtient xG = (1 × 0 + 3 × 12)/4 = 9 cm. Les produits des masses par les distances au support valent 1 × 9 et 3 × 3."
+        }
+      },
+      {
+        "id": "card",
+        "type": "card",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Quand le barycentre de deux points distincts est-il leur milieu ?",
+          "answer": "Quand les deux coefficients sont égaux et non nuls."
+        }
+      },
+      {
+        "id": "guided",
+        "type": "guided",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Pour A(2, 1) et B(8, 7) de coefficients 2 et 1, applique la formule aux deux coordonnées. Tu trouves G(4, 3)."
+        }
+      },
+      {
+        "id": "practice",
+        "type": "practice",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Place le barycentre de (A, 3) et (B, 1) sur un segment AB de 20 cm. Vérifie la relation entre les distances et les coefficients."
+        }
+      },
+      {
+        "id": "summary",
+        "type": "summary",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Pondère les coordonnées puis divise par la somme des coefficients quand elle est non nulle."
+        }
+      },
+      {
+        "id": "choice",
+        "type": "choice",
+        "schema": 1,
+        "alt": "",
+        "settings": {
+          "points": 2
+        },
+        "data": {
+          "text": "Quelle paire de coefficients empêche de définir un barycentre unique ?",
+          "answer": 0,
+          "options": [
+            "2 et −2",
+            "2 et 2",
+            "−2 et −3"
+          ],
+          "feedback": "La somme doit être non nulle. Ici 2 + (−2) = 0."
+        }
+      },
+      {
+        "id": "gap",
+        "type": "gap",
+        "schema": 1,
+        "alt": "",
+        "settings": {
+          "points": 1
+        },
+        "data": {
+          "text": "Les abscisses 3 et 9 ont pour coefficients respectifs 1 et 2. Quelle est l’abscisse du barycentre ?",
+          "answer": "7",
+          "feedback": "La somme pondérée vaut 3 + 18 = 21 et la somme des coefficients vaut 3."
+        }
+      },
+      {
+        "id": "remedy",
+        "type": "remedy",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Avec deux coefficients positifs, vérifie que le point est à l’intérieur du segment et proche du coefficient le plus fort."
+        }
+      },
+      {
+        "id": "next",
+        "type": "next",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Cherche le lieu des points M pour lesquels la norme de la somme des vecteurs MA et MB vaut 10 cm."
+        }
+      }
+    ]
+  },
+  {
+    "schema": 1,
+    "subject": "Mathématiques",
+    "level": "BAC",
+    "title": "Résoudre une équation différentielle",
+    "skill": "Déterminer la solution de y′ = ay avec une condition initiale.",
+    "source": "Atelier original · Progression DPFC 2026–2027 · D16 p. 16 · Tle C · Équations différentielles",
+    "blocks": [
+      {
+        "id": "situation",
+        "type": "situation",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Un modèle de refroidissement décrit l’écart de température avec l’air par y′ = −0,2y, le temps étant exprimé en minutes. L’écart initial vaut 30 °C."
+        }
+      },
+      {
+        "id": "objective",
+        "type": "objective",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Déterminer la solution de y′ = ay avec une condition initiale."
+        }
+      },
+      {
+        "id": "prior",
+        "type": "prior",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Dériver une exponentielle composée et utiliser e⁰ = 1."
+        }
+      },
+      {
+        "id": "discovery",
+        "type": "discovery",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Pour un écart positif, quel est le signe de la dérivée ? Comment varie l’écart ?"
+        }
+      },
+      {
+        "id": "text",
+        "type": "text",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Les solutions de y′ = ay sur ℝ sont les fonctions y(t) = Ke^(at). Pour le vérifier, on dérive le produit e^(−at)y(t) et l’on constate que sa dérivée est nulle."
+        }
+      },
+      {
+        "id": "example",
+        "type": "example",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "La condition y(0) = 30 fixe K = 30. Après 5 min, l’écart vaut 30e^(−1), soit environ 11,04 °C."
+        }
+      },
+      {
+        "id": "card",
+        "type": "card",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Quelle quantité détermine le signe de la variation quand y est positive ?",
+          "answer": "Le coefficient a dans y′ = ay."
+        }
+      },
+      {
+        "id": "guided",
+        "type": "guided",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Pour z′ = 3z et z(0) = 2, dérive 2e^(3t). On obtient 6e^(3t), égal à 3z(t)."
+        }
+      },
+      {
+        "id": "practice",
+        "type": "practice",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Détermine la solution de u′ = −2u pour u(0) = 5 puis vérifie sa limite lorsque t tend vers +∞."
+        }
+      },
+      {
+        "id": "summary",
+        "type": "summary",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Le coefficient de y entre dans l’exposant. La condition initiale fixe le facteur multiplicatif."
+        }
+      },
+      {
+        "id": "choice",
+        "type": "choice",
+        "schema": 1,
+        "alt": "",
+        "settings": {
+          "points": 2
+        },
+        "data": {
+          "text": "Quelle fonction vérifie y′ = 2y et y(0) = 3 ?",
+          "answer": 0,
+          "options": [
+            "3e^(2t)",
+            "2e^(3t)",
+            "3 + 2t"
+          ],
+          "feedback": "Sa dérivée vaut 6e^(2t) et sa valeur en zéro vaut 3."
+        }
+      },
+      {
+        "id": "gap",
+        "type": "gap",
+        "schema": 1,
+        "alt": "",
+        "settings": {
+          "points": 1
+        },
+        "data": {
+          "text": "Si y′ = −4y et y(0) = 3, quelle est la valeur de y′(0) ? Écris un entier signé.",
+          "answer": "-12",
+          "feedback": "À l’instant initial, y′(0) = −4 × 3 = −12."
+        }
+      },
+      {
+        "id": "remedy",
+        "type": "remedy",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Vérifie séparément l’équation différentielle et la condition initiale."
+        }
+      },
+      {
+        "id": "next",
+        "type": "next",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Étudie le cas y′ = ay + b en retranchant une solution constante lorsque a est non nul."
+        }
+      }
+    ]
+  },
+  {
+    "schema": 1,
+    "subject": "Physique-Chimie",
+    "level": "BAC",
+    "title": "Comparer des attractions gravitationnelles",
+    "skill": "Prévoir la variation de la force gravitationnelle quand la distance change.",
+    "source": "Atelier original · Progression DPFC 2026–2027 · D18 p. 10 · Tle C · Interaction gravitationnelle",
+    "blocks": [
+      {
+        "id": "situation",
+        "type": "situation",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Deux satellites identiques orbitent à des distances du centre terrestre égales à r et 2r. On compare la force exercée par la Terre."
+        }
+      },
+      {
+        "id": "objective",
+        "type": "objective",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Prévoir la variation de la force gravitationnelle quand la distance change."
+        }
+      },
+      {
+        "id": "prior",
+        "type": "prior",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Manipuler un carré et distinguer rayon, altitude et distance entre centres."
+        }
+      },
+      {
+        "id": "discovery",
+        "type": "discovery",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Pourquoi la distance à employer est-elle différente de l’altitude au-dessus du sol ?"
+        }
+      },
+      {
+        "id": "text",
+        "type": "text",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Dans le modèle de deux masses ponctuelles, F = Gm₁m₂/r². La gravitation est attractive. Les forces réciproques sont opposées et de même intensité. La formule vaut aussi à l’extérieur d’astres à répartition sphérique."
+        }
+      },
+      {
+        "id": "example",
+        "type": "example",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "À masse identique, F(2r)/F(r) = r²/(2r)² = 1/4. La force sur le satellite le plus éloigné est quatre fois plus faible."
+        }
+      },
+      {
+        "id": "card",
+        "type": "card",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Pour un satellite à l’altitude h au-dessus d’un astre de rayon R, quelle distance utiliser ?",
+          "answer": "La distance au centre vaut R + h."
+        }
+      },
+      {
+        "id": "guided",
+        "type": "guided",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Si la masse du satellite triple à distance inchangée, la force triple. L’accélération F/m reste identique."
+        }
+      },
+      {
+        "id": "practice",
+        "type": "practice",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "La distance est multipliée par trois tandis que la masse du satellite double. Détermine le facteur multiplicatif de la force."
+        }
+      },
+      {
+        "id": "summary",
+        "type": "summary",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "La force varie comme le produit des masses et comme l’inverse du carré de la distance."
+        }
+      },
+      {
+        "id": "choice",
+        "type": "choice",
+        "schema": 1,
+        "alt": "",
+        "settings": {
+          "points": 2
+        },
+        "data": {
+          "text": "Lorsque la distance est divisée par deux à masses constantes, comment évolue la force ?",
+          "answer": 2,
+          "options": [
+            "Elle est divisée par quatre",
+            "Elle est multipliée par deux",
+            "Elle est multipliée par quatre"
+          ],
+          "feedback": "Le carré de la distance est divisé par quatre et se trouve au dénominateur."
+        }
+      },
+      {
+        "id": "gap",
+        "type": "gap",
+        "schema": 1,
+        "alt": "",
+        "settings": {
+          "points": 1
+        },
+        "data": {
+          "text": "Une attraction vaut 72 N à la distance r. Combien de newtons à 3r, sans changement de masse ?",
+          "answer": "8",
+          "feedback": "Le nouveau facteur est 1/9. On obtient 72/9 = 8 N."
+        }
+      },
+      {
+        "id": "remedy",
+        "type": "remedy",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Écris le rapport des deux forces avant de remplacer les valeurs numériques. Les constantes communes se simplifient."
+        }
+      },
+      {
+        "id": "next",
+        "type": "next",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Établis une relation entre la vitesse d’un satellite en orbite circulaire et sa distance au centre."
+        }
+      }
+    ]
+  },
+  {
+    "schema": 1,
+    "subject": "Physique-Chimie",
+    "level": "BAC",
+    "title": "Relier pH et concentration",
+    "skill": "Interpréter l’échelle logarithmique du pH dans une solution aqueuse diluée.",
+    "source": "Atelier original · Progression DPFC 2026–2027 · D18 p. 10 · Tle C · Solutions aqueuses. Notion de pH",
+    "blocks": [
+      {
+        "id": "situation",
+        "type": "situation",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Deux échantillons fictifs présentent des pH de 3 et 5. Un élève affirme que l’écart de concentration en ions oxonium vaut seulement un facteur deux."
+        }
+      },
+      {
+        "id": "objective",
+        "type": "objective",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Interpréter l’échelle logarithmique du pH dans une solution aqueuse diluée."
+        }
+      },
+      {
+        "id": "prior",
+        "type": "prior",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Utiliser les puissances de dix et le logarithme décimal."
+        }
+      },
+      {
+        "id": "discovery",
+        "type": "discovery",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Calcule 10⁻³ divisé par 10⁻⁵. Quel lien observes-tu avec les deux unités de pH d’écart ?"
+        }
+      },
+      {
+        "id": "text",
+        "type": "text",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Dans le modèle des solutions diluées, pH ≈ −log₁₀(c/c°) où c est la concentration en ions H₃O⁺ et c° = 1 mol/L. On obtient c ≈ c° × 10^(−pH). À 25 °C, la neutralité correspond à un pH voisin de 7."
+        }
+      },
+      {
+        "id": "example",
+        "type": "example",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "À pH 3, c ≈ 10⁻³ mol/L. À pH 5, c ≈ 10⁻⁵ mol/L. La première concentration est cent fois la seconde."
+        }
+      },
+      {
+        "id": "card",
+        "type": "card",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Que devient la concentration en ions oxonium si le pH croît d’une unité dans ce modèle ?",
+          "answer": "Elle est divisée par dix."
+        }
+      },
+      {
+        "id": "guided",
+        "type": "guided",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Pour c = 10⁻⁴ mol/L, le logarithme du rapport c/c° vaut −4. Le signe opposé donne un pH de 4."
+        }
+      },
+      {
+        "id": "practice",
+        "type": "practice",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Classe par concentration croissante en ions oxonium trois échantillons de pH 2, 4 et 6."
+        }
+      },
+      {
+        "id": "summary",
+        "type": "summary",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Plus la concentration en ions oxonium est élevée, plus le pH est faible dans ce modèle."
+        }
+      },
+      {
+        "id": "choice",
+        "type": "choice",
+        "schema": 1,
+        "alt": "",
+        "settings": {
+          "points": 2
+        },
+        "data": {
+          "text": "Quelle solution contient le plus d’ions oxonium par litre ?",
+          "answer": 1,
+          "options": [
+            "Celle de pH 5",
+            "Celle de pH 2",
+            "Celle de pH 7"
+          ],
+          "feedback": "Dans ces solutions diluées, 10⁻² est plus grand que 10⁻⁵ et 10⁻⁷."
+        }
+      },
+      {
+        "id": "gap",
+        "type": "gap",
+        "schema": 1,
+        "alt": "",
+        "settings": {
+          "points": 1
+        },
+        "data": {
+          "text": "Pour c = 10⁻⁶ mol/L, quelle valeur entière de pH prévoit ce modèle ?",
+          "answer": "6",
+          "feedback": "L’opposé du logarithme décimal de 10⁻⁶ est 6."
+        }
+      },
+      {
+        "id": "remedy",
+        "type": "remedy",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Place côte à côte les exposants de 10 et les pH correspondants pour repérer l’inversion de signe."
+        }
+      },
+      {
+        "id": "next",
+        "type": "next",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Explique pourquoi la moyenne arithmétique de deux pH n’est généralement pas le pH du mélange."
+        }
+      }
+    ]
+  },
+  {
+    "schema": 1,
+    "subject": "Sciences de la Vie et de la Terre",
+    "level": "BAC",
+    "title": "Identifier une réaction émotionnelle",
+    "skill": "Distinguer situation déclenchante, émotion ressentie et manifestations corporelles.",
+    "source": "Atelier original · Progression DPFC 2026–2027 · D19 p. 12 · Tle A · Les réactions émotionnelles chez l’Homme",
+    "blocks": [
+      {
+        "id": "situation",
+        "type": "situation",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Avant un exposé, une élève dit se sentir inquiète. Elle remarque que son cœur bat plus vite et que ses mains deviennent moites."
+        }
+      },
+      {
+        "id": "objective",
+        "type": "objective",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Distinguer situation déclenchante, émotion ressentie et manifestations corporelles."
+        }
+      },
+      {
+        "id": "prior",
+        "type": "prior",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Distinguer une observation externe d’un ressenti rapporté."
+        }
+      },
+      {
+        "id": "discovery",
+        "type": "discovery",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Le rythme cardiaque suffit-il à identifier l’émotion ? Pense à une course ou à une bonne nouvelle."
+        }
+      },
+      {
+        "id": "text",
+        "type": "text",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Une émotion associe une expérience subjective, des modifications physiologiques et parfois des comportements visibles. Le cerveau évalue la situation et peut mobiliser le système nerveux autonome, qui agit notamment sur le cœur."
+        }
+      },
+      {
+        "id": "example",
+        "type": "example",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "L’exposé est le contexte. L’inquiétude est rapportée par l’élève. L’accélération cardiaque est une manifestation corporelle compatible avec plusieurs situations."
+        }
+      },
+      {
+        "id": "card",
+        "type": "card",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Peut-on déduire une émotion précise d’un seul signe physique ?",
+          "answer": "Non, il faut considérer le contexte et ce que la personne communique."
+        }
+      },
+      {
+        "id": "guided",
+        "type": "guided",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Classe les éléments suivants. Un bruit soudain est un stimulus, la surprise un ressenti et un sursaut une manifestation motrice."
+        }
+      },
+      {
+        "id": "practice",
+        "type": "practice",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Imagine deux situations différentes où le même signe corporel pourrait apparaître. Explique pourquoi les conclusions restent prudentes."
+        }
+      },
+      {
+        "id": "summary",
+        "type": "summary",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Une manifestation corporelle donne un indice mais le ressenti d’une personne nécessite son témoignage."
+        }
+      },
+      {
+        "id": "choice",
+        "type": "choice",
+        "schema": 1,
+        "alt": "",
+        "settings": {
+          "points": 2
+        },
+        "data": {
+          "text": "Quelle observation décrit directement une modification physiologique ?",
+          "answer": 1,
+          "options": [
+            "La salle est silencieuse",
+            "La fréquence cardiaque augmente",
+            "La personne dit avoir peur"
+          ],
+          "feedback": "La fréquence cardiaque est une grandeur mesurable du fonctionnement de l’organisme."
+        }
+      },
+      {
+        "id": "gap",
+        "type": "gap",
+        "schema": 1,
+        "alt": "",
+        "settings": {
+          "points": 1
+        },
+        "data": {
+          "text": "Quel organe assure la propulsion du sang et peut accélérer son rythme ? Donne un nom sans article, avec la ligature œ.",
+          "answer": "cœur",
+          "feedback": "Le rythme des contractions du cœur est notamment modulé par le système nerveux autonome."
+        }
+      },
+      {
+        "id": "remedy",
+        "type": "remedy",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Prépare trois colonnes intitulées événement, ressenti et manifestation pour ne pas mélanger les observations."
+        }
+      },
+      {
+        "id": "next",
+        "type": "next",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Repère dans un récit littéraire les indices corporels employés pour suggérer une émotion sans la nommer."
+        }
+      }
+    ]
+  },
+  {
+    "schema": 1,
+    "subject": "Sciences de la Vie et de la Terre",
+    "level": "BAC",
+    "title": "Reconnaître les indices d’une lignée",
+    "skill": "Interpréter des caractères anatomiques et une représentation ramifiée de l’évolution humaine.",
+    "source": "Atelier original · Progression DPFC 2026–2027 · D19 p. 12 · Tle A · L’évolution de la lignée humaine",
+    "blocks": [
+      {
+        "id": "situation",
+        "type": "situation",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Une affiche présente plusieurs fossiles comme les marches d’un escalier aboutissant à l’être humain actuel. Certaines espèces ont cependant coexisté."
+        }
+      },
+      {
+        "id": "objective",
+        "type": "objective",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Interpréter des caractères anatomiques et une représentation ramifiée de l’évolution humaine."
+        }
+      },
+      {
+        "id": "prior",
+        "type": "prior",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Lire une frise chronologique et reconnaître des caractères communs."
+        }
+      },
+      {
+        "id": "discovery",
+        "type": "discovery",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Si deux espèces existent au même moment, leur ordre sur une illustration prouve-t-il que l’une descend de l’autre ?"
+        }
+      },
+      {
+        "id": "text",
+        "type": "text",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "La parenté évolutive se représente par un arbre ramifié. Un nœud correspond à un ancêtre commun hypothétique. Plusieurs indices anatomiques, dont la structure du bassin et la position du trou occipital, éclairent l’étude de la bipédie."
+        }
+      },
+      {
+        "id": "example",
+        "type": "example",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Si A et B se rejoignent au nœud N avant que leur branche ne rejoigne C vers le passé, A et B partagent un ancêtre commun plus récent entre eux qu’avec C."
+        }
+      },
+      {
+        "id": "card",
+        "type": "card",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Une espèce actuelle de chimpanzé est-elle l’ancêtre direct des humains actuels ?",
+          "answer": "Non. Les deux lignées partagent des ancêtres communs."
+        }
+      },
+      {
+        "id": "guided",
+        "type": "guided",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Dessine une bifurcation séparant C du groupe A et B, puis une autre séparant A et B. Marque les deux ancêtres communs."
+        }
+      },
+      {
+        "id": "practice",
+        "type": "practice",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Explique pourquoi une date fossile ne suffit pas, à elle seule, à établir une relation de descendance directe."
+        }
+      },
+      {
+        "id": "summary",
+        "type": "summary",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Une lignée se replace dans un ensemble de branches. La parenté s’évalue avec des caractères comparés et des données chronologiques."
+        }
+      },
+      {
+        "id": "choice",
+        "type": "choice",
+        "schema": 1,
+        "alt": "",
+        "settings": {
+          "points": 2
+        },
+        "data": {
+          "text": "Dans un arbre de parenté, que représente un nœud interne ?",
+          "answer": 0,
+          "options": [
+            "Un ancêtre commun hypothétique",
+            "L’espèce la plus perfectionnée",
+            "La disparition de toutes les espèces"
+          ],
+          "feedback": "Un nœud marque l’origine commune de plusieurs branches dans le modèle proposé."
+        }
+      },
+      {
+        "id": "gap",
+        "type": "gap",
+        "schema": 1,
+        "alt": "",
+        "settings": {
+          "points": 1
+        },
+        "data": {
+          "text": "Comment nomme-t-on la locomotion habituelle sur deux membres inférieurs ? Écris un nom sans article.",
+          "answer": "bipédie",
+          "feedback": "La bipédie constitue un caractère important dont l’étude s’appuie sur plusieurs indices anatomiques."
+        }
+      },
+      {
+        "id": "remedy",
+        "type": "remedy",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Suis les branches jusqu’à leur jonction plutôt que de comparer uniquement la distance entre deux noms écrits."
+        }
+      },
+      {
+        "id": "next",
+        "type": "next",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Retourne deux branches autour du même nœud et vérifie que les liens de parenté sont conservés."
+        }
+      }
+    ]
+  },
+  {
+    "schema": 1,
+    "subject": "Sciences de la Vie et de la Terre",
+    "level": "BAC",
+    "title": "Suivre un message nerveux",
+    "skill": "Distinguer propagation le long de l’axone et transmission dans une synapse chimique.",
+    "source": "Atelier original · Progression DPFC 2026–2027 · D19 p. 13 · Tle C · La communication nerveuse",
+    "blocks": [
+      {
+        "id": "situation",
+        "type": "situation",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Un document montre un bref décalage entre un signal dans un neurone et une réponse dans la cellule suivante."
+        }
+      },
+      {
+        "id": "objective",
+        "type": "objective",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Distinguer propagation le long de l’axone et transmission dans une synapse chimique."
+        }
+      },
+      {
+        "id": "prior",
+        "type": "prior",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Identifier un neurone, un axone et une membrane cellulaire."
+        }
+      },
+      {
+        "id": "discovery",
+        "type": "discovery",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Pourquoi un signal électrique ne franchit-il pas simplement la fente d’une synapse chimique comme un fil continu ?"
+        }
+      },
+      {
+        "id": "text",
+        "type": "text",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Un potentiel d’action se propage le long de l’axone. À la terminaison, son arrivée peut provoquer la libération d’un neurotransmetteur. La fixation du messager sur des récepteurs postsynaptiques modifie l’activité de la cellule cible."
+        }
+      },
+      {
+        "id": "example",
+        "type": "example",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Sur le schéma, le signal atteint la terminaison A, un messager diffuse dans la fente et des récepteurs de B le reconnaissent. Le passage chimique contribue au délai mesuré."
+        }
+      },
+      {
+        "id": "card",
+        "type": "card",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "La réception d’un message chimique provoque-t-elle toujours un potentiel d’action ?",
+          "answer": "Non. La réponse peut être excitatrice ou inhibitrice et dépend de l’ensemble des signaux reçus."
+        }
+      },
+      {
+        "id": "guided",
+        "type": "guided",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Trace trois flèches indiquant successivement propagation électrique, diffusion du neurotransmetteur et réponse postsynaptique."
+        }
+      },
+      {
+        "id": "practice",
+        "type": "practice",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Justifie le sens de communication sur un dessin où les vésicules et les récepteurs sont disposés de part et d’autre de la fente."
+        }
+      },
+      {
+        "id": "summary",
+        "type": "summary",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Le signal se propage électriquement sur l’axone et une synapse chimique fait intervenir un messager moléculaire."
+        }
+      },
+      {
+        "id": "choice",
+        "type": "choice",
+        "schema": 1,
+        "alt": "",
+        "settings": {
+          "points": 2
+        },
+        "data": {
+          "text": "Quelle structure reconnaît le neurotransmetteur sur la cellule cible ?",
+          "answer": 1,
+          "options": [
+            "Un globule rouge",
+            "Un récepteur",
+            "Un tendon"
+          ],
+          "feedback": "Le récepteur possède un site capable de reconnaître le messager chimique."
+        }
+      },
+      {
+        "id": "gap",
+        "type": "gap",
+        "schema": 1,
+        "alt": "",
+        "settings": {
+          "points": 1
+        },
+        "data": {
+          "text": "Quel prolongement du neurone conduit le potentiel d’action vers les terminaisons ? Écris un mot sans article.",
+          "answer": "axone",
+          "feedback": "La propagation du potentiel d’action a lieu le long de la membrane de l’axone."
+        }
+      },
+      {
+        "id": "remedy",
+        "type": "remedy",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Distingue sur le dessin la cellule émettrice, l’espace entre les deux cellules et la cellule réceptrice."
+        }
+      },
+      {
+        "id": "next",
+        "type": "next",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Compare deux tracés montrant des réponses postsynaptiques de sens opposés et décris leur effet sur le seuil de déclenchement."
+        }
+      }
+    ]
+  },
+  {
+    "schema": 1,
+    "subject": "Sciences de la Vie et de la Terre",
+    "level": "BAC",
+    "title": "Comprendre un piège pétrolier",
+    "skill": "Identifier les conditions géologiques nécessaires à une accumulation d’hydrocarbures.",
+    "source": "Atelier original · Progression DPFC 2026–2027 · D19 p. 13 · Tle C · La mise en place des gisements pétrolifères en Côte d’Ivoire",
+    "blocks": [
+      {
+        "id": "situation",
+        "type": "situation",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Une coupe simplifiée du bassin sédimentaire côtier ivoirien montre une couche poreuse bombée recouverte d’une roche très peu perméable."
+        }
+      },
+      {
+        "id": "objective",
+        "type": "objective",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Identifier les conditions géologiques nécessaires à une accumulation d’hydrocarbures."
+        }
+      },
+      {
+        "id": "prior",
+        "type": "prior",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Distinguer porosité et perméabilité et reconnaître une roche sédimentaire."
+        }
+      },
+      {
+        "id": "discovery",
+        "type": "discovery",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Une couche poreuse suffit-elle à retenir durablement un fluide si rien n’empêche sa migration vers le haut ?"
+        }
+      },
+      {
+        "id": "text",
+        "type": "text",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Au cours de l’enfouissement, de la matière organique peut se transformer en hydrocarbures dans une roche mère sous des conditions adaptées de temps et de température. Les fluides peuvent migrer dans une roche réservoir. Une fermeture géométrique et une couverture étanche favorisent leur accumulation."
+        }
+      },
+      {
+        "id": "example",
+        "type": "example",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Dans un pli en voûte, une couche de grès poreux peut former un réservoir sous une couche argileuse peu perméable. La présence d’un piège n’établit pas à elle seule qu’il contient du pétrole."
+        }
+      },
+      {
+        "id": "card",
+        "type": "card",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Quelle roche freine la fuite des hydrocarbures hors du réservoir ?",
+          "answer": "La roche couverture, suffisamment étanche."
+        }
+      },
+      {
+        "id": "guided",
+        "type": "guided",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Dessine une couche poreuse en voûte et ajoute au-dessus une couche continue de faible perméabilité. Repère la zone potentielle d’accumulation."
+        }
+      },
+      {
+        "id": "practice",
+        "type": "practice",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Compare deux coupes identiques dont une seule possède une couverture continue. Justifie laquelle est la plus favorable au piégeage."
+        }
+      },
+      {
+        "id": "summary",
+        "type": "summary",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Il faut distinguer formation, migration et accumulation. Un réservoir contient des pores plutôt qu’un lac souterrain."
+        }
+      },
+      {
+        "id": "choice",
+        "type": "choice",
+        "schema": 1,
+        "alt": "",
+        "settings": {
+          "points": 2
+        },
+        "data": {
+          "text": "Quelle propriété décrit la proportion de vides dans une roche ?",
+          "answer": 1,
+          "options": [
+            "La dureté",
+            "La porosité",
+            "La température"
+          ],
+          "feedback": "Le rapport du volume des vides au volume total de la roche définit sa porosité."
+        }
+      },
+      {
+        "id": "gap",
+        "type": "gap",
+        "schema": 1,
+        "alt": "",
+        "settings": {
+          "points": 1
+        },
+        "data": {
+          "text": "Quel mot complète l’expression « roche … » pour désigner la roche qui produit les hydrocarbures ?",
+          "answer": "mère",
+          "feedback": "La roche mère renferme la matière organique à partir de laquelle les hydrocarbures peuvent se former."
+        }
+      },
+      {
+        "id": "remedy",
+        "type": "remedy",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Associe trois verbes aux roches étudiées. Produire correspond à la roche mère, stocker au réservoir et retenir à la couverture."
+        }
+      },
+      {
+        "id": "next",
+        "type": "next",
+        "schema": 1,
+        "alt": "",
+        "settings": {},
+        "data": {
+          "text": "Explique pourquoi une forte porosité peut coexister avec une faible perméabilité lorsque les pores communiquent mal."
+        }
+      }
+    ]
   }
 ]

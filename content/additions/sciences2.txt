@@ -1,0 +1,191 @@
+1|BAC|Évaluer le gain espéré|16|13|Tle A1|Probabilité et variable aléatoire
+Construire une loi de probabilité et calculer une espérance.
+Pour un défi de lecture, on tire une carte au hasard parmi cinq cartes. Deux rapportent 6 points et trois font perdre 2 points.
+Convertir un effectif en probabilité et multiplier des nombres relatifs.
+Les deux valeurs possibles sont-elles équiprobables ? Écris le score des cinq cartes sur une ligne.
+Pour une variable aléatoire discrète prenant un nombre fini de valeurs, on multiplie chaque valeur par sa probabilité puis on additionne. L’espérance décrit le gain moyen théorique par tirage.
+La loi de X donne P(X = 6) = 2/5 et P(X = −2) = 3/5. Ainsi E(X) = 6 × 2/5 − 2 × 3/5 = 1,2 point.
+La valeur espérée doit-elle figurer sur une carte ?|Non, une moyenne pondérée peut être distincte de toutes les valeurs possibles.
+Remplace les gains de 6 par 3. Le calcul donne 3 × 2/5 − 2 × 3/5 = 0. Le jeu est alors équilibré en espérance.
+Trois cartes rapportent 4 points et une coûte 8 points. Calcule le gain moyen théorique puis explique le rôle de la carte négative.
+La somme des probabilités vaut 1. Les pertes gardent leur signe dans l’espérance.
+Dans le défi initial, quelle est la probabilité de perdre des points ?|3/5|2/5|1/2|Trois des cinq cartes équiprobables portent une perte.
+Un jeu rapporte 8 points ou coûte 2 points avec la même probabilité. Combien vaut son espérance en points ?|3|Les deux issues ont le même poids, donc E = (8 − 2)/2 = 3.
+Distingue le nombre de cartes du nombre de scores différents avant de calculer les probabilités.
+Détermine le gain à inscrire sur une seule carte gagnante pour équilibrer quatre cartes faisant perdre 3 points chacune.
+
+1|BAC|Déterminer deux tarifs|16|13|Tle A1|Systèmes d’équations linéaires dans ℝ × ℝ
+Résoudre un système de deux équations et interpréter sa solution.
+Pour une manifestation culturelle, deux billets adultes et un billet élève coûtent 2 500 F CFA. Un adulte et un élève paient 1 500 F CFA.
+Traduire un prix total par une somme et soustraire deux égalités.
+Compare les achats. Quelle différence apparaît entre les deux paniers ?
+Un couple solution rend vraies les deux équations. La soustraction membre à membre permet d’éliminer une inconnue dont les coefficients sont égaux.
+Avec x pour l’adulte et y pour l’élève, 2x + y = 2 500 et x + y = 1 500. La différence donne x = 1 000 puis y = 500.
+Pourquoi contrôler les deux lignes ?|Un couple peut satisfaire une équation sans satisfaire l’autre.
+Pour x + y = 9 et x − y = 3, additionne les lignes. Tu obtiens 2x = 12, puis x = 6 et y = 3.
+Trouve le prix de deux cahiers différents si trois grands et un petit coûtent 1 700 F et si un grand et un petit coûtent 700 F.
+Élimine une variable puis substitue la valeur trouvée dans une équation de départ.
+Quelle égalité obtient-on en retirant x + y = 7 de 3x + y = 15 ?|2x = 8|2x = 22|4x = 8|La soustraction concerne les deux membres. Les deux termes y s’annulent.
+Si x + y = 14 et x − y = 6, quelle est la valeur de x ?|10|Par addition, 2x = 20 donc x = 10.
+Écris les coefficients identiques dans une même colonne pour repérer l’opération utile.
+Représente les deux tarifs par les coordonnées du point commun aux deux droites du système.
+
+1|BAC|Lire une tendance dans un nuage|16|14|Tle A2|Statistique à deux variables
+Calculer un point moyen et distinguer une tendance statistique d’un lien causal.
+Une bibliothèque relève trois couples donnant le nombre d’ateliers et le nombre de prêts d’une semaine. Les couples observés sont (1, 12), (2, 18) et (3, 21).
+Placer un couple de réels dans un repère et calculer une moyenne.
+Quel axe représenterait le nombre de prêts ? La hauteur des points augmente-t-elle quand on avance vers la droite ?
+Le point moyen G a pour abscisse la moyenne des abscisses et pour ordonnée la moyenne des ordonnées. Il résume le nuage sans démontrer que la première variable agit sur la seconde.
+Les abscisses ont pour moyenne 6/3 = 2. Les ordonnées ont pour moyenne 51/3 = 17. Le point moyen est G(2, 17).
+Le point moyen est-il nécessairement un point observé ?|Non. Pour deux ateliers, on a observé 18 prêts et le point moyen a pour ordonnée 17.
+Ajoute le point (4, 25). Les nouvelles sommes sont 10 et 76. Les moyennes deviennent 2,5 et 19.
+Trace les quatre couples. Propose une autre raison pour laquelle les prêts et les ateliers pourraient augmenter ensemble.
+Calcule les deux moyennes séparément en utilisant le même nombre de couples.
+Quelle est l’abscisse moyenne des points (2, 7), (4, 1) et (9, 4) ?|5|4|15|Les abscisses ont pour somme 15. On divise par le nombre de points, ici 3.
+Pour les points (1, 10), (4, 14), (7, 21), quelle est l’ordonnée du point moyen ?|15|Les ordonnées sont 10, 14 et 21. Leur moyenne vaut 45/3.
+Place les données dans deux lignes et contrôle les unités de chacune avant d’additionner.
+Explique pourquoi prévoir le nombre de prêts pour cinquante ateliers serait risqué avec ce petit échantillon.
+
+1|BAC|Prévoir une épargne régulière|16|14|Tle A2|Suites numériques
+Écrire le terme général d’une suite arithmétique en repérant le rang initial.
+Une association possède 15 000 F CFA à l’ouverture d’une caisse et ajoute 2 500 F à la fin de chaque mois, sans retrait ni intérêt.
+Calculer un écart et utiliser un indice entier.
+Liste les montants aux mois 0, 1 et 2. Quelle opération permet de passer au mois suivant ?
+Une suite arithmétique de raison r vérifie uₙ₊₁ = uₙ + r. Si la première valeur est u₀, alors uₙ = u₀ + nr. Avec une première valeur u₁, il y a n − 1 écarts jusqu’à uₙ.
+Après six versements, la caisse contient u₆ = 15 000 + 6 × 2 500 = 30 000 F.
+Quelle quantité reste constante entre deux termes successifs ?|Leur différence uₙ₊₁ − uₙ.
+Pour atteindre 40 000 F, il manque 25 000 F au départ. Divise par 2 500 et trouve dix versements.
+Calcule le premier mois où le solde atteint ou dépasse 33 000 F. Vérifie le solde du mois précédent.
+Compte les versements effectués depuis le montant de référence.
+Une suite arithmétique vérifie u₁ = 7 et r = 3. Que vaut u₄ ?|16|19|10|Il y a trois écarts entre les rangs 1 et 4. On calcule 7 + 3 × 3.
+Si u₀ = 50 et r = −4, que vaut u₅ ?|30|Cinq diminutions de 4 retirent 20 à la valeur initiale.
+Écris les rangs au-dessus des termes pour éviter de compter le solde initial comme un versement.
+Compare cette épargne à un solde qui augmenterait chaque mois d’un même pourcentage.
+
+1|BAC|Placer un barycentre sur une droite|16|15|Tle C|Barycentre et lignes de niveaux
+Calculer les coordonnées du barycentre de deux points pondérés et interpréter sa position.
+Une barre de masse négligeable porte deux charges ponctuelles aux abscisses 0 et 12 cm. Leurs masses respectives sont 1 et 3 kg.
+Additionner des vecteurs et lire une abscisse orientée.
+L’équilibre est-il possible au milieu avec des masses inégales ? De quelle charge le point d’appui sera-t-il le plus proche ?
+Si α + β est non nul, le barycentre G de (A, α) et (B, β) vérifie α GA⃗ + β GB⃗ = 0⃗. Sur un axe, xG = (αxA + βxB)/(α + β).
+On obtient xG = (1 × 0 + 3 × 12)/4 = 9 cm. Les produits des masses par les distances au support valent 1 × 9 et 3 × 3.
+Quand le barycentre de deux points distincts est-il leur milieu ?|Quand les deux coefficients sont égaux et non nuls.
+Pour A(2, 1) et B(8, 7) de coefficients 2 et 1, applique la formule aux deux coordonnées. Tu trouves G(4, 3).
+Place le barycentre de (A, 3) et (B, 1) sur un segment AB de 20 cm. Vérifie la relation entre les distances et les coefficients.
+Pondère les coordonnées puis divise par la somme des coefficients quand elle est non nulle.
+Quelle paire de coefficients empêche de définir un barycentre unique ?|2 et −2|2 et 2|−2 et −3|La somme doit être non nulle. Ici 2 + (−2) = 0.
+Les abscisses 3 et 9 ont pour coefficients respectifs 1 et 2. Quelle est l’abscisse du barycentre ?|7|La somme pondérée vaut 3 + 18 = 21 et la somme des coefficients vaut 3.
+Avec deux coefficients positifs, vérifie que le point est à l’intérieur du segment et proche du coefficient le plus fort.
+Cherche le lieu des points M pour lesquels la norme de la somme des vecteurs MA et MB vaut 10 cm.
+
+1|BAC|Résoudre une équation différentielle|16|16|Tle C|Équations différentielles
+Déterminer la solution de y′ = ay avec une condition initiale.
+Un modèle de refroidissement décrit l’écart de température avec l’air par y′ = −0,2y, le temps étant exprimé en minutes. L’écart initial vaut 30 °C.
+Dériver une exponentielle composée et utiliser e⁰ = 1.
+Pour un écart positif, quel est le signe de la dérivée ? Comment varie l’écart ?
+Les solutions de y′ = ay sur ℝ sont les fonctions y(t) = Ke^(at). Pour le vérifier, on dérive le produit e^(−at)y(t) et l’on constate que sa dérivée est nulle.
+La condition y(0) = 30 fixe K = 30. Après 5 min, l’écart vaut 30e^(−1), soit environ 11,04 °C.
+Quelle quantité détermine le signe de la variation quand y est positive ?|Le coefficient a dans y′ = ay.
+Pour z′ = 3z et z(0) = 2, dérive 2e^(3t). On obtient 6e^(3t), égal à 3z(t).
+Détermine la solution de u′ = −2u pour u(0) = 5 puis vérifie sa limite lorsque t tend vers +∞.
+Le coefficient de y entre dans l’exposant. La condition initiale fixe le facteur multiplicatif.
+Quelle fonction vérifie y′ = 2y et y(0) = 3 ?|3e^(2t)|2e^(3t)|3 + 2t|Sa dérivée vaut 6e^(2t) et sa valeur en zéro vaut 3.
+Si y′ = −4y et y(0) = 3, quelle est la valeur de y′(0) ? Écris un entier signé.|-12|À l’instant initial, y′(0) = −4 × 3 = −12.
+Vérifie séparément l’équation différentielle et la condition initiale.
+Étudie le cas y′ = ay + b en retranchant une solution constante lorsque a est non nul.
+
+2|BAC|Comparer des attractions gravitationnelles|18|10|Tle C|Interaction gravitationnelle
+Prévoir la variation de la force gravitationnelle quand la distance change.
+Deux satellites identiques orbitent à des distances du centre terrestre égales à r et 2r. On compare la force exercée par la Terre.
+Manipuler un carré et distinguer rayon, altitude et distance entre centres.
+Pourquoi la distance à employer est-elle différente de l’altitude au-dessus du sol ?
+Dans le modèle de deux masses ponctuelles, F = Gm₁m₂/r². La gravitation est attractive. Les forces réciproques sont opposées et de même intensité. La formule vaut aussi à l’extérieur d’astres à répartition sphérique.
+À masse identique, F(2r)/F(r) = r²/(2r)² = 1/4. La force sur le satellite le plus éloigné est quatre fois plus faible.
+Pour un satellite à l’altitude h au-dessus d’un astre de rayon R, quelle distance utiliser ?|La distance au centre vaut R + h.
+Si la masse du satellite triple à distance inchangée, la force triple. L’accélération F/m reste identique.
+La distance est multipliée par trois tandis que la masse du satellite double. Détermine le facteur multiplicatif de la force.
+La force varie comme le produit des masses et comme l’inverse du carré de la distance.
+Lorsque la distance est divisée par deux à masses constantes, comment évolue la force ?|Elle est multipliée par quatre|Elle est divisée par quatre|Elle est multipliée par deux|Le carré de la distance est divisé par quatre et se trouve au dénominateur.
+Une attraction vaut 72 N à la distance r. Combien de newtons à 3r, sans changement de masse ?|8|Le nouveau facteur est 1/9. On obtient 72/9 = 8 N.
+Écris le rapport des deux forces avant de remplacer les valeurs numériques. Les constantes communes se simplifient.
+Établis une relation entre la vitesse d’un satellite en orbite circulaire et sa distance au centre.
+
+2|BAC|Relier pH et concentration|18|10|Tle C|Solutions aqueuses. Notion de pH
+Interpréter l’échelle logarithmique du pH dans une solution aqueuse diluée.
+Deux échantillons fictifs présentent des pH de 3 et 5. Un élève affirme que l’écart de concentration en ions oxonium vaut seulement un facteur deux.
+Utiliser les puissances de dix et le logarithme décimal.
+Calcule 10⁻³ divisé par 10⁻⁵. Quel lien observes-tu avec les deux unités de pH d’écart ?
+Dans le modèle des solutions diluées, pH ≈ −log₁₀(c/c°) où c est la concentration en ions H₃O⁺ et c° = 1 mol/L. On obtient c ≈ c° × 10^(−pH). À 25 °C, la neutralité correspond à un pH voisin de 7.
+À pH 3, c ≈ 10⁻³ mol/L. À pH 5, c ≈ 10⁻⁵ mol/L. La première concentration est cent fois la seconde.
+Que devient la concentration en ions oxonium si le pH croît d’une unité dans ce modèle ?|Elle est divisée par dix.
+Pour c = 10⁻⁴ mol/L, le logarithme du rapport c/c° vaut −4. Le signe opposé donne un pH de 4.
+Classe par concentration croissante en ions oxonium trois échantillons de pH 2, 4 et 6.
+Plus la concentration en ions oxonium est élevée, plus le pH est faible dans ce modèle.
+Quelle solution contient le plus d’ions oxonium par litre ?|Celle de pH 2|Celle de pH 5|Celle de pH 7|Dans ces solutions diluées, 10⁻² est plus grand que 10⁻⁵ et 10⁻⁷.
+Pour c = 10⁻⁶ mol/L, quelle valeur entière de pH prévoit ce modèle ?|6|L’opposé du logarithme décimal de 10⁻⁶ est 6.
+Place côte à côte les exposants de 10 et les pH correspondants pour repérer l’inversion de signe.
+Explique pourquoi la moyenne arithmétique de deux pH n’est généralement pas le pH du mélange.
+
+3|BAC|Identifier une réaction émotionnelle|19|12|Tle A|Les réactions émotionnelles chez l’Homme
+Distinguer situation déclenchante, émotion ressentie et manifestations corporelles.
+Avant un exposé, une élève dit se sentir inquiète. Elle remarque que son cœur bat plus vite et que ses mains deviennent moites.
+Distinguer une observation externe d’un ressenti rapporté.
+Le rythme cardiaque suffit-il à identifier l’émotion ? Pense à une course ou à une bonne nouvelle.
+Une émotion associe une expérience subjective, des modifications physiologiques et parfois des comportements visibles. Le cerveau évalue la situation et peut mobiliser le système nerveux autonome, qui agit notamment sur le cœur.
+L’exposé est le contexte. L’inquiétude est rapportée par l’élève. L’accélération cardiaque est une manifestation corporelle compatible avec plusieurs situations.
+Peut-on déduire une émotion précise d’un seul signe physique ?|Non, il faut considérer le contexte et ce que la personne communique.
+Classe les éléments suivants. Un bruit soudain est un stimulus, la surprise un ressenti et un sursaut une manifestation motrice.
+Imagine deux situations différentes où le même signe corporel pourrait apparaître. Explique pourquoi les conclusions restent prudentes.
+Une manifestation corporelle donne un indice mais le ressenti d’une personne nécessite son témoignage.
+Quelle observation décrit directement une modification physiologique ?|La fréquence cardiaque augmente|La salle est silencieuse|La personne dit avoir peur|La fréquence cardiaque est une grandeur mesurable du fonctionnement de l’organisme.
+Quel organe assure la propulsion du sang et peut accélérer son rythme ? Donne un nom sans article, avec la ligature œ.|cœur|Le rythme des contractions du cœur est notamment modulé par le système nerveux autonome.
+Prépare trois colonnes intitulées événement, ressenti et manifestation pour ne pas mélanger les observations.
+Repère dans un récit littéraire les indices corporels employés pour suggérer une émotion sans la nommer.
+
+3|BAC|Reconnaître les indices d’une lignée|19|12|Tle A|L’évolution de la lignée humaine
+Interpréter des caractères anatomiques et une représentation ramifiée de l’évolution humaine.
+Une affiche présente plusieurs fossiles comme les marches d’un escalier aboutissant à l’être humain actuel. Certaines espèces ont cependant coexisté.
+Lire une frise chronologique et reconnaître des caractères communs.
+Si deux espèces existent au même moment, leur ordre sur une illustration prouve-t-il que l’une descend de l’autre ?
+La parenté évolutive se représente par un arbre ramifié. Un nœud correspond à un ancêtre commun hypothétique. Plusieurs indices anatomiques, dont la structure du bassin et la position du trou occipital, éclairent l’étude de la bipédie.
+Si A et B se rejoignent au nœud N avant que leur branche ne rejoigne C vers le passé, A et B partagent un ancêtre commun plus récent entre eux qu’avec C.
+Une espèce actuelle de chimpanzé est-elle l’ancêtre direct des humains actuels ?|Non. Les deux lignées partagent des ancêtres communs.
+Dessine une bifurcation séparant C du groupe A et B, puis une autre séparant A et B. Marque les deux ancêtres communs.
+Explique pourquoi une date fossile ne suffit pas, à elle seule, à établir une relation de descendance directe.
+Une lignée se replace dans un ensemble de branches. La parenté s’évalue avec des caractères comparés et des données chronologiques.
+Dans un arbre de parenté, que représente un nœud interne ?|Un ancêtre commun hypothétique|L’espèce la plus perfectionnée|La disparition de toutes les espèces|Un nœud marque l’origine commune de plusieurs branches dans le modèle proposé.
+Comment nomme-t-on la locomotion habituelle sur deux membres inférieurs ? Écris un nom sans article.|bipédie|La bipédie constitue un caractère important dont l’étude s’appuie sur plusieurs indices anatomiques.
+Suis les branches jusqu’à leur jonction plutôt que de comparer uniquement la distance entre deux noms écrits.
+Retourne deux branches autour du même nœud et vérifie que les liens de parenté sont conservés.
+
+3|BAC|Suivre un message nerveux|19|13|Tle C|La communication nerveuse
+Distinguer propagation le long de l’axone et transmission dans une synapse chimique.
+Un document montre un bref décalage entre un signal dans un neurone et une réponse dans la cellule suivante.
+Identifier un neurone, un axone et une membrane cellulaire.
+Pourquoi un signal électrique ne franchit-il pas simplement la fente d’une synapse chimique comme un fil continu ?
+Un potentiel d’action se propage le long de l’axone. À la terminaison, son arrivée peut provoquer la libération d’un neurotransmetteur. La fixation du messager sur des récepteurs postsynaptiques modifie l’activité de la cellule cible.
+Sur le schéma, le signal atteint la terminaison A, un messager diffuse dans la fente et des récepteurs de B le reconnaissent. Le passage chimique contribue au délai mesuré.
+La réception d’un message chimique provoque-t-elle toujours un potentiel d’action ?|Non. La réponse peut être excitatrice ou inhibitrice et dépend de l’ensemble des signaux reçus.
+Trace trois flèches indiquant successivement propagation électrique, diffusion du neurotransmetteur et réponse postsynaptique.
+Justifie le sens de communication sur un dessin où les vésicules et les récepteurs sont disposés de part et d’autre de la fente.
+Le signal se propage électriquement sur l’axone et une synapse chimique fait intervenir un messager moléculaire.
+Quelle structure reconnaît le neurotransmetteur sur la cellule cible ?|Un récepteur|Un globule rouge|Un tendon|Le récepteur possède un site capable de reconnaître le messager chimique.
+Quel prolongement du neurone conduit le potentiel d’action vers les terminaisons ? Écris un mot sans article.|axone|La propagation du potentiel d’action a lieu le long de la membrane de l’axone.
+Distingue sur le dessin la cellule émettrice, l’espace entre les deux cellules et la cellule réceptrice.
+Compare deux tracés montrant des réponses postsynaptiques de sens opposés et décris leur effet sur le seuil de déclenchement.
+
+3|BAC|Comprendre un piège pétrolier|19|13|Tle C|La mise en place des gisements pétrolifères en Côte d’Ivoire
+Identifier les conditions géologiques nécessaires à une accumulation d’hydrocarbures.
+Une coupe simplifiée du bassin sédimentaire côtier ivoirien montre une couche poreuse bombée recouverte d’une roche très peu perméable.
+Distinguer porosité et perméabilité et reconnaître une roche sédimentaire.
+Une couche poreuse suffit-elle à retenir durablement un fluide si rien n’empêche sa migration vers le haut ?
+Au cours de l’enfouissement, de la matière organique peut se transformer en hydrocarbures dans une roche mère sous des conditions adaptées de temps et de température. Les fluides peuvent migrer dans une roche réservoir. Une fermeture géométrique et une couverture étanche favorisent leur accumulation.
+Dans un pli en voûte, une couche de grès poreux peut former un réservoir sous une couche argileuse peu perméable. La présence d’un piège n’établit pas à elle seule qu’il contient du pétrole.
+Quelle roche freine la fuite des hydrocarbures hors du réservoir ?|La roche couverture, suffisamment étanche.
+Dessine une couche poreuse en voûte et ajoute au-dessus une couche continue de faible perméabilité. Repère la zone potentielle d’accumulation.
+Compare deux coupes identiques dont une seule possède une couverture continue. Justifie laquelle est la plus favorable au piégeage.
+Il faut distinguer formation, migration et accumulation. Un réservoir contient des pores plutôt qu’un lac souterrain.
+Quelle propriété décrit la proportion de vides dans une roche ?|La porosité|La dureté|La température|Le rapport du volume des vides au volume total de la roche définit sa porosité.
+Quel mot complète l’expression « roche … » pour désigner la roche qui produit les hydrocarbures ?|mère|La roche mère renferme la matière organique à partir de laquelle les hydrocarbures peuvent se former.
+Associe trois verbes aux roches étudiées. Produire correspond à la roche mère, stocker au réservoir et retenir à la couverture.
+Explique pourquoi une forte porosité peut coexister avec une faible perméabilité lorsque les pores communiquent mal.
