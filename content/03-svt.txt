@@ -10,7 +10,7 @@ Indique le trajet nez, trachée, bronches, bronchioles et alvéoles. Entoure la 
 Dessine deux flèches opposées entre alvéole et capillaire et légende chaque gaz.
 Ventiler renouvelle l’air. Diffuser permet aux gaz de franchir la barrière alvéolaire.
 Quelle structure offre la plus grande surface d’échange pulmonaire ?|L’ensemble des alvéoles|La trachée|Les fosses nasales|Les nombreuses alvéoles multiplient les surfaces au contact de capillaires.
-Pour 200 mL de sang dans cet exemple, le gain en dioxygène est de … mL. Écris un entier.|10|Le volume double, donc le gain passe de 5 à 10 mL.
+Pour 100 mL de sang, le volume de dioxygène passe de 15 à 20 mL. À concentrations identiques, quel est le gain en mL pour 200 mL de sang ? Écris un entier.|10|Le volume double, donc le gain passe de 5 à 10 mL.
 Compare les teneurs avant et après le poumon pour retrouver le sens de chaque flèche.
 Relie le trajet du dioxygène du poumon jusqu’aux muscles à la circulation sanguine.
 

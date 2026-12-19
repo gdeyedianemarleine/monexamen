@@ -297,6 +297,13 @@ class BillingHTTPTests(unittest.TestCase):
             self.request("/api/premium", expect=403, **self.auth)
 
 class MerchantConfigTest(unittest.TestCase):
+    def test_conflicting_secrets_disable_connector(self):
+        with patch.dict(os.environ, CONFIG, clear=True):
+            os.environ["GENIUSPAY_API_SECRET"] = "sk_live_other_fixture"
+            self.assertIsNone(billing._config())
+            os.environ["GENIUSPAY_SECRET_KEY"] = " "
+            self.assertEqual(billing.merchant_key(), "sk_live_other_fixture")
+
     def test_vercel_merchant_alias(self):
         env = dict(CONFIG)
         env["GENIUSPAY_API_SECRET"] = env.pop("GENIUSPAY_SECRET_KEY")

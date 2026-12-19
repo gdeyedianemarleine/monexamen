@@ -41,7 +41,7 @@ Pourquoi la vitesse horizontale est-elle constante ?|La seule force du modèle e
 Cherche le retour au sol en résolvant t(10 − 5t) = 0. Écarte l’instant initial. À t = 2 s, x = 12 m.
 Double uniquement la vitesse horizontale. Prévois le sommet et la portée, puis contrôle avec les équations.
 La durée du vol dépend du mouvement vertical. L’énergie cinétique horizontale subsiste au sommet.
-Quelle est la norme de la vitesse au sommet du premier lancer ?|6 m/s|0 m/s|10 m/s|La composante verticale s’annule. La composante horizontale garde sa valeur de 6 m/s.
+Sans frottement, une balle part à 6 m/s horizontalement et 10 m/s vers le haut. Quelle est la norme de sa vitesse au sommet ?|6 m/s|0 m/s|10 m/s|La composante verticale s’annule. La composante horizontale garde sa valeur de 6 m/s.
 Avec une vitesse verticale initiale de 20 m/s et g = 10 m/s², combien de secondes pour atteindre le sommet ?|2|Au sommet 20 − 10t = 0, donc t = 2 s. Le retour au sol prend 4 s depuis le départ.
 Si tu confonds sommet et arrivée, écris la condition vᵧ = 0 pour le premier et y = 0 pour la seconde.
 Explique comment des frottements modifieraient la vitesse horizontale et l’énergie mécanique de la balle.

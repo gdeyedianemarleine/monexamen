@@ -43,7 +43,7 @@ def collection():
             "Un journal scolaire annonce que le troisième quintile reçoit 16 % du revenu. Une lectrice en conclut que les 60 % de ménages les moins aisés reçoivent ensemble 16 %. Vérifions cette lecture.",
             "Classer les ménages par revenu croissant et les répartir en cinq groupes de même effectif. Chaque quintile représente 20 % des ménages, mais sa part de revenu peut être différente. Pour construire la courbe de Lorenz, placer en abscisse le pourcentage cumulé des ménages et en ordonnée leur part cumulée de revenu. La courbe joint les points (0, 0) et (100, 100). Sur la droite d’égalité parfaite, 60 % des ménages recevraient 60 % du revenu. Une seule ordonnée ne suffit pas pour comparer globalement deux distributions si les courbes se croisent.",
             "Les cinq parts sont 6 %, 10 %, 16 %, 25 % et 43 %. Leur somme vaut 100 %. Les cumuls successifs valent 6, 16, 32, 57 et 100 %. Le point (60, 32) indique que les trois premiers groupes réunis reçoivent 32 % du revenu total. L’écart à l’égalité à cette abscisse est de 60 − 32 = 28 points de pourcentage.",
-            "Que signifie le point (80, 57) de cette courbe ?",
+            "Sur une courbe de Lorenz des revenus, les ménages sont classés du moins aisé au plus aisé. Que signifie le point (80 %, 57 %) ?",
             [
                 "Les 20 % de ménages les plus aisés reçoivent 43 % du revenu.",
                 "Le quatrième quintile reçoit seul 57 % du revenu.",
@@ -128,7 +128,7 @@ def collection():
             "Une candidate à un stage de secrétariat doit expliquer comment elle traite une tâche urgente tout en préservant la confidentialité des dossiers.",
             "Repérer dans l’offre la compétence recherchée. Pour répondre à une question d’expérience, situer le problème, préciser la tâche confiée, décrire les actions personnellement réalisées et donner un résultat vérifiable. Omettre les noms et les données confidentielles. Après l’entretien, adresser un bref remerciement, rappeler un point précis de l’échange et transmettre les pièces demandées par le canal convenu.",
             "Réponse possible lors d’un entretien fictif « À l’approche d’une réunion, 40 convocations restaient à vérifier. Je devais contrôler les références avant midi. J’ai rapproché la liste et le registre, signalé trois doublons puis fait valider les 37 envois distincts à 11 h 30. » La candidate décrit son contrôle et la validation obtenue, sans montrer le registre. Un message de suivi peut confirmer sa disponibilité à la date discutée.",
-            "Quelle pièce illustrerait cette compétence sans divulguer le registre réel ?",
+            "Quelle pièce illustrerait la capacité à contrôler un fichier de destinataires sans divulguer les données personnelles du registre réel ?",
             [
                 "Une grille de contrôle recréée avec des données fictives et présentée comme exemple",
                 "La liste complète des destinataires et leurs coordonnées",
@@ -193,7 +193,7 @@ def collection():
             "Le 1er novembre, un commerce emprunte pour six mois. Le capital et tous les intérêts seront payés ensemble à l’échéance. L’exercice se termine le 31 décembre.",
             "Pour cet emprunt à intérêt simple, le capital reste constant. Avec un taux annuel exprimé en nombre décimal, l’intérêt de n mois entiers vaut capital × taux × n/12. À la clôture, débiter la charge d’intérêts des mois écoulés et créditer une dette d’intérêts courus. Au règlement, solder cette dette et le capital puis constater uniquement les intérêts de la période restante, en supposant que l’écriture de clôture n’a pas été contrepassée.",
             "Capital 600 000 F CFA, taux annuel fictif 12 %, durée six mois. L’intérêt total vaut 600 000 × 0,12 × 6/12 = 36 000. Novembre et décembre représentent 12 000 de charges et autant d’intérêts à payer. Les quatre mois suivants représentent 24 000. À l’échéance, les débits de 600 000 de capital, 12 000 d’intérêts déjà dus et 24 000 de charge nouvelle équilibrent le crédit Banque de 636 000.",
-            "Pourquoi ne pas enregistrer la totalité du versement final comme charge du second exercice ?",
+            "Un emprunt court sur deux exercices et les intérêts du premier ont été comptabilisés à la clôture. Pourquoi ne pas enregistrer tout le remboursement final comme charge du second exercice ?",
             [
                 "Il comprend le capital remboursé et des intérêts déjà rattachés au premier exercice.",
                 "Le remboursement du capital constitue une vente.",

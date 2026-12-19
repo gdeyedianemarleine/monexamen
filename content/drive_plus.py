@@ -37,7 +37,7 @@ def collection():
             "Quelle fonction permet d’acheminer les données vers un autre réseau ?",
             ["Le routage", "Le stockage du document", "La mise en page du document"],
             "Le routeur choisit la suite du trajet entre réseaux. Un serveur de fichiers conserve les documents et répond aux demandes d’accès.",
-            "Dans l’échange décrit, quel rôle joue B ? Répondre par client ou serveur.",
+            "A demande un document à B qui le lui transmet. Quel rôle joue B ? Répondre par client ou serveur.",
             "serveur",
             "B reçoit une demande et fournit le document. Le poste A qui demande le fichier est ici le client.",
             "Distinguer le service rendu aux utilisateurs du transport des données entre équipements.",

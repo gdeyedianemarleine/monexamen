@@ -1101,7 +1101,7 @@
           "points": 2
         },
         "data": {
-          "text": "Quelle est la norme de la vitesse au sommet du premier lancer ?",
+          "text": "Sans frottement, une balle part à 6 m/s horizontalement et 10 m/s vers le haut. Quelle est la norme de sa vitesse au sommet ?",
           "answer": 0,
           "options": [
             "6 m/s",
@@ -1448,7 +1448,7 @@
           "points": 1
         },
         "data": {
-          "text": "Pour 200 mL de sang dans cet exemple, le gain en dioxygène est de … mL. Écris un entier.",
+          "text": "Pour 100 mL de sang, le volume de dioxygène passe de 15 à 20 mL. À concentrations identiques, quel est le gain en mL pour 200 mL de sang ? Écris un entier.",
           "answer": "10",
           "feedback": "Le volume double, donc le gain passe de 5 à 10 mL."
         }

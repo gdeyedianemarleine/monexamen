@@ -68,7 +68,7 @@ def collection():
             "Il manque donc 92 J. Le volant seul ne suffit pas dans les conditions imposées.",
             "Un volant peut céder 2 000 J avec un rendement de transmission de 75 %. Quelle demande utile peut-il satisfaire d’après ce seul bilan ?",
             ["1 450 J", "1 550 J", "2 000 J"],
-            "L’énergie utile maximale vaut 2 000 × 0,75 = 1 500 J. Seule la première demande respecte la limite.",
+            "L’énergie utile maximale vaut 2 000 × 0,75 = 1 500 J. Seule la demande de 1 450 J respecte la limite de 1 500 J.",
             "Un volant de moment d’inertie 2 kg·m² ralentit de 50 à 40 rad/s. Combien de joules cède-t-il avant les pertes ? Écris un entier.",
             900, "½ × 2 × (50² − 40²) = 2 500 − 1 600 = 900 J. Soustraire les vitesses avant de les élever au carré donnerait un autre résultat.",
             "Distingue la réserve totale, la part libérable dans la plage de vitesse et la part utile après transmission.",

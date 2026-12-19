@@ -24,7 +24,7 @@ def lesson(series, subject, title, skill, source, situation, course, example,
         return dict(id=kind, type=kind, schema=1, alt="", data=dict(text=text, **data),
                     settings={"points": 1} if kind in ("choice", "gap") else {})
 
-    label = f"BAC {series} · " + ("Appui transversal" if series == "GC2" else "Entraînement MISSION")
+    label = f"BAC {series} · " + ("Appui transversal" if series in ("F", "GC2") else "Entraînement MISSION")
     doc = dict(schema=1, subject=subject, level="BAC", title=title, skill=skill,
                source=f"{label} · {u.hostname} · Voir la référence du cours",
                blocks=[block("situation", situation), block("objective", skill),

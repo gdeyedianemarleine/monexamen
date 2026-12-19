@@ -35,7 +35,11 @@ def _https(url, checkout=False):
 
 
 def merchant_key():
-    return os.getenv("GENIUSPAY_SECRET_KEY", os.getenv("GENIUSPAY_API_SECRET", "")).strip()
+    # Never silently shadow a rotated key with a stale deployment alias.
+    keys = {os.getenv(name, "").strip() for name in
+            ("GENIUSPAY_SECRET_KEY", "GENIUSPAY_API_SECRET")}
+    keys.discard("")
+    return keys.pop() if len(keys) == 1 else ""
 
 
 def _config():

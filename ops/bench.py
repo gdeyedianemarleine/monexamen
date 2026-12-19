@@ -78,10 +78,16 @@ def sandbox(source):
 
 def seed(count):
     doc = json.loads((server.WEB / "example.json").read_text())
+    if count == 599:
+        import release_lessons, tech_lessons, extension_lessons
+        docs = [d for d, _ in release_lessons.collection().values()]
+        docs.extend(r["content"] for r in tech_lessons.collection() + extension_lessons.collection())
+        if len(docs) != count:
+            raise RuntimeError("Nombre de leçons inattendu.")
     registry = {}
     with closing(server.connect()) as db:
         for i in range(count):
-            lesson = dict(doc, title=f"Atelier {i + 1} · Proportionnalité")
+            lesson = docs[i] if count == 599 else dict(doc, title=f"Atelier {i + 1} · Proportionnalité")
             req = dict(action="submit", content=lesson, id="", revision=0, note="")
             with db:
                 row = server.change(db, "author", req)
@@ -214,7 +220,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--users", type=int, choices=range(1, 13), default=8)
     parser.add_argument("--rounds", type=int, choices=range(1, 6), default=4)
-    parser.add_argument("--lessons", type=int, choices=(12, 32, 64, 303), default=32)
+    parser.add_argument("--lessons", type=int, choices=(12, 32, 64, 303, 599), default=32)
     args = parser.parse_args()
     if args.users * (3 + 2 * args.rounds) > 120:
         parser.error("Réduire le nombre de parcours pour respecter les quotas.")

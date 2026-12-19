@@ -11,7 +11,8 @@ def collection():
     from content import extension_dpfc, extension_series, partiel_pc, drive_bepc, drive_bac, drive_plus
     from content import spec_bati, spec_elec, spec_gestion, spec_humanites, spec_sciences, spec_langues
     from content import g_tertiaire, g_transversal, g_industrie
-    return (extension_dpfc.collection() + extension_series.collection()
+    from content.dpfc.complements import attach
+    return attach(extension_dpfc.collection() + extension_series.collection()
             + partiel_pc.collection() + drive_bepc.collection() + drive_bac.collection() + drive_plus.collection()
             + spec_bati.collection() + spec_elec.collection() + spec_gestion.collection()
             + spec_humanites.collection() + spec_sciences.collection() + spec_langues.collection()

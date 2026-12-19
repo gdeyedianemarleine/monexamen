@@ -3,7 +3,7 @@
     "title": "Sol et croissance des plantes",
     "skill": "Relier la croissance des plantes aux propriétés du sol.",
     "situation": "Dans un jardin scolaire, deux groupes de plants de même variété reçoivent la même lumière et le même arrosage. Les plants du sol A poussent davantage. Ce sol conserve plus d’eau disponible pour les racines.",
-    "question": "Quelle hypothèse sur les relations entre sol et plante est compatible avec les observations ?",
+    "question": "À variété, lumière et arrosage identiques, les plants poussent davantage dans le sol A, qui conserve plus d’eau disponible que le sol B. Quelle hypothèse convient ?",
     "options": [
       "La lumière est plus forte dans le groupe A.",
       "La disponibilité en eau du sol A peut favoriser la croissance.",
@@ -18,7 +18,7 @@
     "title": "Respiration cellulaire et consommation de dioxygène",
     "skill": "Interpréter un graphique de consommation de dioxygène en lien avec la production d’énergie.",
     "situation": "Un graphique fictif indique que, dans une enceinte fermée contenant des cellules en respiration aérobie, la quantité de dioxygène passe de 18 à 12 unités en trois minutes. Le témoin sans cellules reste à 18.",
-    "question": "Quelle consommation moyenne de dioxygène par minute est associée à la respiration de ces cellules ?",
+    "question": "Dans une enceinte fermée contenant des cellules, le dioxygène passe de 18 à 12 unités en 3 minutes. Le témoin sans cellules reste stable. Quelle est la consommation moyenne par minute ?",
     "options": [
       "2 unités",
       "6 unités",

@@ -1,0 +1,362 @@
+{
+  "463": {
+    "title": "Partiel de décembre 1 · Flottaison, forces et énergies",
+    "unit": "D18-P04-01",
+    "status": "appui"
+  },
+  "464": {
+    "title": "Partiel de décembre 2 · Mesurer un volume par immersion",
+    "unit": "D18-P04-01",
+    "status": "appui"
+  },
+  "465": {
+    "title": "Partiel de décembre 3 · Travail du poids dans un escalier",
+    "unit": "D18-P04-01",
+    "status": "direct"
+  },
+  "466": {
+    "title": "Complément 1 · Poids et électrolyse",
+    "unit": "D18-P04-02",
+    "status": "appui"
+  },
+  "467": {
+    "title": "Complément 2 · Une descente sans frottement",
+    "unit": "D18-P04-01",
+    "status": "direct"
+  },
+  "468": {
+    "title": "Complément 3 · Deux gaz issus de l’eau",
+    "unit": "D18-P04-02",
+    "status": "direct"
+  },
+  "469": {
+    "title": "Maîtriser les signes et les priorités",
+    "unit": "D16-P05-05",
+    "status": "appui"
+  },
+  "470": {
+    "title": "Réunir des fractions avant de prendre une part",
+    "unit": "D16-P05-05",
+    "status": "appui"
+  },
+  "471": {
+    "title": "Développer un produit précédé d’un signe moins",
+    "unit": "D16-P05-01",
+    "status": "direct"
+  },
+  "472": {
+    "title": "Trouver une quantité inconnue par une équation",
+    "unit": "D16-P05-07",
+    "status": "direct"
+  },
+  "473": {
+    "title": "Exploiter un tableau d’effectifs",
+    "unit": "D16-P05-09",
+    "status": "direct"
+  },
+  "474": {
+    "title": "Reconnaître le carré d’une différence",
+    "unit": "D16-P05-01",
+    "status": "direct"
+  },
+  "475": {
+    "title": "Déterminer le signe avant de simplifier une racine",
+    "unit": "D16-P05-03",
+    "status": "direct"
+  },
+  "476": {
+    "title": "Éliminer une racine au dénominateur",
+    "unit": "D16-P05-03",
+    "status": "direct"
+  },
+  "477": {
+    "title": "Simplifier une fraction sans perdre les valeurs interdites",
+    "unit": "D16-P05-01",
+    "status": "direct"
+  },
+  "478": {
+    "title": "Démontrer le parallélisme avec les rapports de Thalès",
+    "unit": "D16-P05-02",
+    "status": "direct"
+  },
+  "479": {
+    "title": "Vérifier qu’un triangle est rectangle",
+    "unit": "D16-P05-04",
+    "status": "direct"
+  },
+  "480": {
+    "title": "Calculer la hauteur issue de l’angle droit",
+    "unit": "D16-P05-04",
+    "status": "direct"
+  },
+  "481": {
+    "title": "Utiliser un diamètre pour reconnaître un angle droit",
+    "unit": "D16-P05-06",
+    "status": "direct"
+  },
+  "482": {
+    "title": "Choisir la tangente pour mesurer une hauteur",
+    "unit": "D16-P05-04",
+    "status": "direct"
+  },
+  "483": {
+    "title": "Distinguer la masse du poids d’un objet",
+    "unit": "D18-P04-01",
+    "status": "direct"
+  },
+  "484": {
+    "title": "Mesurer le volume d’un solide irrégulier",
+    "unit": "D18-P04-01",
+    "status": "appui"
+  },
+  "485": {
+    "title": "Passer de la masse volumique à la densité",
+    "unit": "D18-P04-01",
+    "status": "appui"
+  },
+  "486": {
+    "title": "Représenter une force à l’échelle",
+    "unit": "D18-P04-01",
+    "status": "direct"
+  },
+  "487": {
+    "title": "Établir le bilan des forces sur un objet suspendu",
+    "unit": "D18-P04-01",
+    "status": "direct"
+  },
+  "488": {
+    "title": "Déduire la poussée d’Archimède du poids apparent",
+    "unit": "D18-P04-01",
+    "status": "appui"
+  },
+  "489": {
+    "title": "Prévoir le volume immergé d’un flotteur",
+    "unit": "D18-P04-01",
+    "status": "appui"
+  },
+  "490": {
+    "title": "Identifier un travail moteur, résistant ou nul",
+    "unit": "D18-P04-01",
+    "status": "direct"
+  },
+  "491": {
+    "title": "Comparer les puissances de deux appareils de levage",
+    "unit": "D18-P04-01",
+    "status": "direct"
+  },
+  "492": {
+    "title": "Relier énergie cinétique et vitesse",
+    "unit": "D18-P04-01",
+    "status": "direct"
+  },
+  "493": {
+    "title": "Suivre la transformation de l’énergie mécanique",
+    "unit": "D18-P04-01",
+    "status": "direct"
+  },
+  "494": {
+    "title": "Reconnaître une lentille et calculer sa vergence",
+    "unit": "D18-P04-03",
+    "status": "direct"
+  },
+  "495": {
+    "title": "Construire une image avec deux rayons remarquables",
+    "unit": "D18-P04-03",
+    "status": "direct"
+  },
+  "496": {
+    "title": "Raisonner sur le modèle optique de l’œil",
+    "unit": "D18-P04-03",
+    "status": "direct"
+  },
+  "497": {
+    "title": "Lire le bilan de la décomposition de l’eau",
+    "unit": "D18-P04-02",
+    "status": "direct"
+  },
+  "498": {
+    "title": "Retrouver la formule brute d’un alcane",
+    "unit": "D18-P04-02",
+    "status": "direct"
+  },
+  "499": {
+    "title": "Équilibrer une équation d’oxydation",
+    "unit": "D18-P04-04",
+    "status": "direct"
+  },
+  "500": {
+    "title": "Suivre le transfert d’oxygène dans une réduction",
+    "unit": "D18-P04-04",
+    "status": "direct"
+  },
+  "501": {
+    "title": "Classer des solutions par leur pH",
+    "unit": "D18-P04-04",
+    "status": "direct"
+  },
+  "502": {
+    "title": "Déduire une résistance de la caractéristique tension-intensité",
+    "unit": "D18-P04-05",
+    "status": "direct"
+  },
+  "503": {
+    "title": "Comparer deux associations de conducteurs ohmiques",
+    "unit": "D18-P04-05",
+    "status": "direct"
+  },
+  "504": {
+    "title": "Évaluer la consommation d’un appareil électrique",
+    "unit": "D18-P04-05",
+    "status": "direct"
+  },
+  "505": {
+    "title": "Choisir les termes dominants d’une fraction",
+    "unit": "D16-P14-01",
+    "status": "direct"
+  },
+  "506": {
+    "title": "Lire le signe de part et d’autre d’une asymptote",
+    "unit": "D16-P14-01",
+    "status": "direct"
+  },
+  "507": {
+    "title": "Prouver une asymptote oblique par différence",
+    "unit": "D16-P14-01",
+    "status": "direct"
+  },
+  "508": {
+    "title": "Résoudre une différence de logarithmes",
+    "unit": "D16-P14-03",
+    "status": "direct"
+  },
+  "509": {
+    "title": "Éviter de compter deux fois les mêmes participants",
+    "unit": "D16-P14-02",
+    "status": "appui"
+  },
+  "510": {
+    "title": "Choisir un comité sans tenir compte de l’ordre",
+    "unit": "D16-P14-02",
+    "status": "appui"
+  },
+  "511": {
+    "title": "Justifier un maximum de bénéfice sur un domaine imposé",
+    "unit": "D16-P14-01",
+    "status": "direct"
+  },
+  "512": {
+    "title": "Transformer un produit scalaire en distance au milieu",
+    "unit": "D16-P15-01",
+    "status": "direct"
+  },
+  "513": {
+    "title": "Construire la réciproque sur un intervalle choisi",
+    "unit": "D16-P15-02",
+    "status": "direct"
+  },
+  "514": {
+    "title": "Réduire une grande puissance par périodicité",
+    "unit": "D16-P15-03",
+    "status": "direct"
+  },
+  "515": {
+    "title": "Calculer le rayon d’une section plane de sphère",
+    "unit": "D16-P15-05",
+    "status": "direct"
+  },
+  "516": {
+    "title": "Multiplier des complexes en suivant les arguments",
+    "unit": "D16-P15-08",
+    "status": "direct"
+  },
+  "517": {
+    "title": "Déterminer la classe d’un alcool ramifié",
+    "unit": "D18-P10-06",
+    "status": "direct"
+  },
+  "518": {
+    "title": "Déduire le travail des frottements d’une variation de vitesse",
+    "unit": "D18-P10-01",
+    "status": "appui"
+  },
+  "519": {
+    "title": "Prévoir l’intensité du champ à partir du rayon orbital",
+    "unit": "D18-P10-01",
+    "status": "direct"
+  },
+  "520": {
+    "title": "Reconnaître une primitive de la forme u′ multiplié par une puissance",
+    "unit": "D16-P13-03",
+    "status": "direct"
+  },
+  "521": {
+    "title": "Partager une aire quand la courbe change de côté",
+    "unit": "D16-P13-03",
+    "status": "direct"
+  },
+  "522": {
+    "title": "Interpréter le rendement d’une estérification",
+    "unit": "D18-P10-06",
+    "status": "direct"
+  },
+  "523": {
+    "title": "Distinguer exactement deux succès et au moins deux succès",
+    "unit": "D16-P17-02",
+    "status": "direct"
+  },
+  "524": {
+    "title": "Estimer la part vendable d’une production",
+    "unit": "D16-P17-02",
+    "status": "direct"
+  },
+  "525": {
+    "title": "Encadrer une variation sans connaître la formule exacte",
+    "unit": "D16-P17-03",
+    "status": "direct"
+  },
+  "526": {
+    "title": "Distinguer une valeur limite et un seuil atteint",
+    "unit": "D16-P17-01",
+    "status": "direct"
+  },
+  "527": {
+    "title": "Interpréter deux instants de rencontre",
+    "unit": "D18-P11-01",
+    "status": "direct"
+  },
+  "528": {
+    "title": "Repérer un changement de sens sur un axe",
+    "unit": "D18-P11-01",
+    "status": "direct"
+  },
+  "529": {
+    "title": "Calculer la portée d’un départ horizontal",
+    "unit": "D18-P11-01",
+    "status": "direct"
+  },
+  "530": {
+    "title": "Reconnaître deux espèces conjuguées",
+    "unit": "D18-P11-06",
+    "status": "direct"
+  },
+  "531": {
+    "title": "Classer une amine par les substituants de l’azote",
+    "unit": "D18-P11-05",
+    "status": "direct"
+  },
+  "539": {
+    "title": "Distinguer réformes coloniales et indépendance ivoirienne",
+    "unit": "D15-P08-01",
+    "status": "direct"
+  },
+  "540": {
+    "title": "Suivre le cacao dans les trois secteurs économiques",
+    "unit": "D15-P09-01",
+    "status": "direct"
+  },
+  "541": {
+    "title": "Décrire une translation par les coordonnées d’un vecteur",
+    "unit": "D16-P05-10",
+    "status": "direct"
+  }
+}

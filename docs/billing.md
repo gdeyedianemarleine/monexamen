@@ -8,7 +8,7 @@ Aucun encaissement réel ne fait partie de la recette automatisée. Le contrôle
 
 1. Ouvrir le projet monexamen, Settings → Environment Variables. Filtrer sur Production. Vérifier les noms sans dévoiler les valeurs.
 2. Dans le [tableau de bord Genius Pay](https://dash.geniuspay.ci/), sélectionner la même application marchande en mode Live. Ouvrir Intégration → Clés API puis Intégration → Webhooks. Enregistrer le webhook HTTPS décrit ci-dessous. Vérifier les événements dans son historique.
-3. En cas de rotation, dans Vercel utiliser Edit ou Add Environment Variable, Production, Sensitive, puis Save. Utiliser GENIUSPAY_API_SECRET et GENIUSPAY_WEBHOOK_SECRET. L’ancien nom GENIUSPAY_SECRET_KEY est prioritaire s’il existe. Éviter tout doublon.
+3. En cas de rotation, dans Vercel utiliser Edit ou Add Environment Variable, Production, Sensitive, puis Save. Utiliser GENIUSPAY_API_SECRET et GENIUSPAY_WEBHOOK_SECRET. L’ancien nom GENIUSPAY_SECRET_KEY reste accepté. Deux clés différentes désactivent le connecteur.
 4. Garder MISSION_PASS_SALES à 0 pendant la recette. Pour contrôler le compte, activer GENIUSPAY_ENABLED sans ouvrir les ventes. Ouvrir Deployments → … → Redeploy après une modification. L’offre Hobby ne permet pas l’exploitation commerciale. Prévoir une offre adaptée avant la vente.
 
 ## Activation côté serveur
