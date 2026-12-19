@@ -16,13 +16,15 @@ Les clés changent à chaque démarrage. Ne les diffusez pas.
 Dans Base pédagogique, cherchez « Partiel du 14 décembre » puis choisissez
 « Sélectionner le duo ». Sélectionnez le type d’activité et la quantité.
 Contrôlez l’aperçu, les unités, les formules et les réponses avant soumission.
+Les neuf cahiers PDF se trouvent dans bibliotheque-privee/Cahiers. Pour lancer
+un quiz sur une fiche, recherchez son titre dans la base pédagogique.
 Les activités générées dans ce studio restent locales. Pour lire les trois
 exercices déjà mis en ligne, cherchez « Partiel de décembre » dans Explorer
 sur https://monexamen.vercel.app/app/ avec le niveau 3e BEPC.
 
 Les 862 extraits ne sont pas des transcriptions certifiées. Une partie provient
 de la reconnaissance optique. Vérifiez les signes, les fractions, les tableaux
-et les dessins sur les pages d’origine. Les 541 activités sont déjà intégrées.
+et les dessins sur les pages d’origine. Les 581 activités sont déjà intégrées.
 Aucun compte élève ni mot de passe de production ne figure dans cette copie.
 
 Pour quitter, déconnectez-vous puis utilisez Ctrl+C dans le terminal. Sauvegardez

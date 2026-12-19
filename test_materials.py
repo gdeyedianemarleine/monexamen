@@ -37,9 +37,9 @@ class Materials(TestCase):
             catalog.write_text(json.dumps([item]))
             (folder/(item['id']+'.txt')).write_text('Le poids se mesure en newtons.')
             for count in (1,0):
-                self.assertEqual(populate(db,catalog,folder,{}),(541,count,count))
+                self.assertEqual(populate(db,catalog,folder,{}),(581,count,count))
             self.assertEqual(db.execute('select count(*) from teaching_sources').fetchone()[0],1)
-            self.assertEqual(db.execute('select count(*) from versions').fetchone()[0],541)
+            self.assertEqual(db.execute('select count(*) from versions').fetchone()[0],581)
         db.close()
 
     def test_review_batches(self):

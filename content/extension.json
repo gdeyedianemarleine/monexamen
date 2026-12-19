@@ -1962,5 +1962,551 @@
       "topic": "Décrire une translation par les coordonnées d’un vecteur · Entraînement complémentaire avec correction, sans visa institutionnel.",
       "urls": []
     }
+  },
+  "79f4a8496e593882bfa8e1c879652190db1db4af3244794bf859cc48ed0c1df6": {
+    "number": 542,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC F1 · Entraînement MISSION",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://engineeringstatics.org/Chapter_09-slipping-vs--tipping.html"
+      ]
+    },
+    "series": [
+      "F1"
+    ]
+  },
+  "a7c4d5d67cd9258826f26a5b4e72a6f43fb1a1d384bfc80740591a914e828b4a": {
+    "number": 543,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC F1 · Entraînement MISSION",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://engineeringstatics.org/Chapter_10-mass-moment-of-inertia.html"
+      ]
+    },
+    "series": [
+      "F1"
+    ]
+  },
+  "250db6c888568e9fafa9a7388f65ef505b57150c92b9ed6ed7a38844d48c4374": {
+    "number": 544,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC F1 · Entraînement MISSION",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://engineeringstatics.org/Chapter_09-flexible-belt-friction.html"
+      ]
+    },
+    "series": [
+      "F1"
+    ]
+  },
+  "e90ae45d0cf42fd0dd82dae4fd3e83e43d2560f1716b734d174f2ebee9160a1c": {
+    "number": 545,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC F4 · Entraînement MISSION",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://engineeringstatics.org/Chapter_07-fluid-statics.html"
+      ]
+    },
+    "series": [
+      "F4"
+    ]
+  },
+  "fd2d73469d66343a5bbc3a94237387355b975d780cdc059df1a52182ad70d1cb": {
+    "number": 546,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC F4 · Entraînement MISSION",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://engineeringstatics.org/method-of-joints.html"
+      ]
+    },
+    "series": [
+      "F4"
+    ]
+  },
+  "06823e6ab77a87f5cfd604b883548c082d7192d261fbfc3497d38a9a1c3c085d": {
+    "number": 547,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC F4 · Entraînement MISSION",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://engineeringstatics.org/MOI-common-shapes.html"
+      ]
+    },
+    "series": [
+      "F4"
+    ]
+  },
+  "4092ada97afa2ba7a22d615cded64d3a46fa363709b32b4ec2606af79f831561": {
+    "number": 548,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC GC2 · Appui transversal",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://opentextbc.ca/mathfortrades1/chapter/compare-and-round-decimals/"
+      ]
+    },
+    "series": [
+      "GC2"
+    ]
+  },
+  "e5972becf4435c53535628efa84fde892d7bceb3d346c163d77c1524c954a07c": {
+    "number": 549,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC GC2 · Appui transversal",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://opentextbc.ca/mathfortrades2/chapter/volume-of-a-cylinder/"
+      ]
+    },
+    "series": [
+      "GC2"
+    ]
+  },
+  "42afc80d40e37f2e4f4b5f2f4f08ca6fe7c2f8b95ceefaa212ce85b277b31e09": {
+    "number": 550,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC GC2 · Appui transversal",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://opentextbc.ca/mathfortrades2/chapter/volume-of-a-sphere/"
+      ]
+    },
+    "series": [
+      "GC2"
+    ]
+  },
+  "56a320731af6e0534d26d49c1ab826eb3e9981b32d99a6ed9078a19ca9e2a75b": {
+    "number": 551,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC F2 · Entraînement MISSION",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://openstax.org/books/college-physics-2e/pages/19-6-capacitors-in-series-and-parallel"
+      ]
+    },
+    "series": [
+      "F2"
+    ]
+  },
+  "b9ec7310a707da12ae2899427c1c9dda7183053bda88cdb3e91f66bafa005f93": {
+    "number": 552,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC F2 · Entraînement MISSION",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://openstax.org/books/college-physics-2e/pages/19-7-energy-stored-in-capacitors"
+      ]
+    },
+    "series": [
+      "F2"
+    ]
+  },
+  "b4a25c3be32318d54d73dadf90d30cdb218beb714c926bfc8411685201f871d4": {
+    "number": 553,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC F2 · Entraînement MISSION",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://openstax.org/books/college-physics-2e/pages/21-4-dc-voltmeters-and-ammeters"
+      ]
+    },
+    "series": [
+      "F2"
+    ]
+  },
+  "766598015f48226d0e8ad122b6e23b6c14281c99f9a0b736391afccb47d7893c": {
+    "number": 554,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC F3 · Entraînement MISSION",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://openstax.org/books/college-physics-2e/pages/22-7-magnetic-force-on-a-current-carrying-conductor"
+      ]
+    },
+    "series": [
+      "F3"
+    ]
+  },
+  "420faaf518e89033f61b13ff9486e3955c064f2812b893b2c978278be9a28e50": {
+    "number": 555,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC F3 · Entraînement MISSION",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://openstax.org/books/college-physics-2e/pages/22-9-magnetic-fields-produced-by-currents-amperes-law"
+      ]
+    },
+    "series": [
+      "F3"
+    ]
+  },
+  "201a61373a912f2acf9a5bf7a814b82d3d0dea0aa7ec425f2b8f53c0379aed2d": {
+    "number": 556,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC F3 · Entraînement MISSION",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://openstax.org/books/college-physics-2e/pages/23-10-rl-circuits"
+      ]
+    },
+    "series": [
+      "F3"
+    ]
+  },
+  "bfad179b3317a63c8cd8cbd59927731fe30259f20e049296c6c5ae135fe71510": {
+    "number": 557,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC F · Appui transversal",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://openstax.org/books/college-physics-2e/pages/5-1-friction"
+      ]
+    },
+    "series": [
+      "F"
+    ]
+  },
+  "850f7a99d909a0fb358561cfeb7a9d7175e96272a350b328ab2836b305798292": {
+    "number": 558,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC F · Appui transversal",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://openstax.org/books/college-physics-2e/pages/14-5-conduction"
+      ]
+    },
+    "series": [
+      "F"
+    ]
+  },
+  "324ac8a7664b7d18e454bc5f4c914c4a3c536469a2931117f827c6ce1619a66c": {
+    "number": 559,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC F · Appui transversal",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://openstax.org/books/college-physics-2e/pages/9-5-simple-machines"
+      ]
+    },
+    "series": [
+      "F"
+    ]
+  },
+  "eac654e72eca7e11874f7192ce8da79eeb0e050a46748606c188cd6a8e0c42a9": {
+    "number": 560,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC B · Entraînement MISSION",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://openstax.org/books/principles-economics-3e/pages/33-1-absolute-and-comparative-advantage"
+      ]
+    },
+    "series": [
+      "B"
+    ]
+  },
+  "f32a4f78268b9e30f452da59fcb4e0ac570e79cffb209a489c8621326c7b2a6b": {
+    "number": 561,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC B · Entraînement MISSION",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://openstax.org/books/principles-economics-3e/pages/15-4-income-inequality-measurement-and-causes"
+      ]
+    },
+    "series": [
+      "B"
+    ]
+  },
+  "9b8c6af1a8a48751b0a4ba32978ba8207372881d0f674ebe85d898168e3ff91c": {
+    "number": 562,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC B · Entraînement MISSION",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://openstax.org/books/principles-economics-3e/pages/13-3-public-goods"
+      ]
+    },
+    "series": [
+      "B"
+    ]
+  },
+  "78780a6adce47eb1318e833183ed92a0b8daa93c413cad3a3558a64944992747": {
+    "number": 563,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC G1 · Entraînement MISSION",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://ecampusontario.pressbooks.pub/communicationatwork/chapter/3-4-using-source-text-quoting-paraphrasing-and-summarizing/"
+      ]
+    },
+    "series": [
+      "G1"
+    ]
+  },
+  "fc4b0a3a1cc89813a015a391790bcf2dfd44cfb37a1493276113a2e820048822": {
+    "number": 564,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC G1 · Entraînement MISSION",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://ecampusontario.pressbooks.pub/communicationatwork/chapter/7-4-proposals/"
+      ]
+    },
+    "series": [
+      "G1"
+    ]
+  },
+  "10a97bea4aa358c72e67cfbd41d3bd137c29ef2166f867713065bab297b76d9b": {
+    "number": 565,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC G1 · Entraînement MISSION",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://ecampusontario.pressbooks.pub/communicationatwork/chapter/10-3-job-interviews-and-follow-up-messages/"
+      ]
+    },
+    "series": [
+      "G1"
+    ]
+  },
+  "c2acd8d604f2fc562097eecb8b82cdeae638e7c009e7e97d5e5adb2defed9380": {
+    "number": 566,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC G2 · Entraînement MISSION",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://openstax.org/books/principles-financial-accounting/pages/10-5-examine-the-efficiency-of-inventory-management-using-financial-ratios"
+      ]
+    },
+    "series": [
+      "G2"
+    ]
+  },
+  "ed9470460b77879cb7a413f7ecde9d7dbedda6bea556b45688f55d0e472df6aa": {
+    "number": 567,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC G2 · Entraînement MISSION",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://openstax.org/books/principles-financial-accounting/pages/11-2-analyze-and-classify-capitalized-costs-versus-expenses"
+      ]
+    },
+    "series": [
+      "G2"
+    ]
+  },
+  "80af29e8b93b1d040318bdefd244d4de3018563694a302d7ed6ac015a1d314c1": {
+    "number": 568,
+    "ref": {
+      "status": "revision",
+      "scope": "BAC G2 · Entraînement MISSION",
+      "topic": "Ressource complémentaire. La série est un choix éditorial de MISSION, sans validation institutionnelle.",
+      "urls": [
+        "https://openstax.org/books/principles-financial-accounting/pages/12-4-prepare-journal-entries-to-record-short-term-notes-payable"
+      ]
+    },
+    "series": [
+      "G2"
+    ]
+  },
+  "e8e48fe007495fc1a494aa7cb1006277f678c82d5b68c9a90eb543d56d61ce4f": {
+    "number": 569,
+    "ref": {
+      "status": "direct",
+      "scope": "3e",
+      "topic": "ONU · D15 p. 8. Révision MISSION ciblée, sans visa institutionnel.",
+      "page": 8,
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/HG_PROGRESSIONS_DPFC_2026_2027.pdf#page=8"
+      ]
+    }
+  },
+  "c3a4b08213f89c1f63b8fc9992f86219855502ea1f132845f5d797f28ad1f139": {
+    "number": 570,
+    "ref": {
+      "status": "direct",
+      "scope": "3e",
+      "topic": "Projet d’entreprise · D05 p. 9. Révision MISSION ciblée, sans visa institutionnel.",
+      "page": 9,
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/EDHC_PROGRESSIONS%20ANNUELLES_DPFC_2026-2027.pdf#page=9"
+      ]
+    }
+  },
+  "d2be021a1af482baf1b62fbc67bfb0f28af6f9266a93470e6930922ed8656b55": {
+    "number": 571,
+    "ref": {
+      "status": "appui",
+      "scope": "3e",
+      "topic": "Triple saut · D08 p. 10. Observation sur support écrit. La pratique encadrée reste nécessaire.",
+      "page": 10,
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/EPS_1er%20Cycle_PROGRESSION%201er%20CYCLE_DPFC_2026_2027.pdf#page=10"
+      ]
+    }
+  },
+  "85290bd6776d2e521eceafed03f4afc73b053bb671ed1a150529dd8caf7461ca": {
+    "number": 572,
+    "ref": {
+      "status": "direct",
+      "scope": "3e",
+      "topic": "Début du XXe siècle et abstraction · D04 p. 13. Révision MISSION ciblée, sans visa institutionnel.",
+      "page": 13,
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/Arts%20Plastiques_PE%20Nouveaux_6%C3%A8-Tle_DPFC_2026_2027.pdf#page=13"
+      ]
+    }
+  },
+  "b14790712b0ad3653621b7e4b3e71589f2ef195123512fe8685e6b374ba8a2c4": {
+    "number": 573,
+    "ref": {
+      "status": "direct",
+      "scope": "3e",
+      "topic": "Ré mineur harmonique · D06 p. 6. Révision MISSION ciblée, sans visa institutionnel.",
+      "page": 6,
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/Education%20Musicale_%20progression_DPFC_2026_2027.pdf#page=6"
+      ]
+    }
+  },
+  "6584e4c683c17a110f3551ff1fb5818b0cd010da135a5a4048726301895cb839": {
+    "number": 574,
+    "ref": {
+      "status": "direct",
+      "scope": "Tle C",
+      "topic": "Coniques · D16 p. 15. Révision MISSION ciblée, sans visa institutionnel.",
+      "page": 15,
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/MATHEMATIQUES%20-%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=15"
+      ]
+    },
+    "series": [
+      "C"
+    ]
+  },
+  "bc7f3e0e468b15568e8972d971c201855cc8b882adccdc11504651ac02d5fc1c": {
+    "number": 575,
+    "ref": {
+      "status": "direct",
+      "scope": "3e",
+      "topic": "Puissance et énergie électriques · D18 p. 4. Révision MISSION ciblée, sans visa institutionnel.",
+      "page": 4,
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/PHYSIQUE-CHIMIE_PROGRESSIONS%202026-2027_DPFC_2026_2027.pdf#page=4"
+      ]
+    }
+  },
+  "e82682f424af1d1aa28c7fa3cd8e484b0d72a91eb7f0838656d1b0a9bb5c80e8": {
+    "number": 576,
+    "ref": {
+      "status": "direct",
+      "scope": "3e",
+      "topic": "Caractéristiques d’un sol · D19 p. 5. Révision MISSION ciblée, sans visa institutionnel.",
+      "page": 5,
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/SVT%20Progressions%20annuelles_DPFC_2026_2027.pdf#page=5"
+      ]
+    }
+  },
+  "e2f31458b19938943c9564f2bb09d9df15694bfbc0a523d9b9fc6e00e61ffc88": {
+    "number": 577,
+    "ref": {
+      "status": "direct",
+      "scope": "3e",
+      "topic": "Homophones et paronymes · D12 p. 12. Révision MISSION ciblée, sans visa institutionnel.",
+      "page": 12,
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/FRANCAIS_1er%20Cycle_2627_PROGRESSIONS_A%20USAGE%20PEDAGOGIQUE_DPFC_2026_2027.pdf#page=12"
+      ]
+    }
+  },
+  "df5831dc2f41c2e3780adddb225b06e00fd0267e63bce64070358f101d327b88": {
+    "number": 578,
+    "ref": {
+      "status": "direct",
+      "scope": "Tle A",
+      "topic": "Différences culturelles · D03 p. 8. Révision MISSION ciblée, sans visa institutionnel.",
+      "page": 8,
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/ANGLAIS_2nd%20Cycle_PROGRESSIONS%202nd%20cycle_DPFC_2026_2027.pdf#page=8"
+      ]
+    },
+    "series": [
+      "A",
+      "A1",
+      "A2"
+    ]
+  },
+  "917b10d42c2ebe69cfe8532527e926ea2967c90d51147f2d4b7b9143ceccc093": {
+    "number": 579,
+    "ref": {
+      "status": "direct",
+      "scope": "3e",
+      "topic": "Matière préférée et composés · D01 p. 7. Révision MISSION ciblée, sans visa institutionnel.",
+      "page": 7,
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/ALLEMAND_PROGRESSIONS%20NATIONALES_DPFC_2026-2027.pdf#page=7"
+      ]
+    }
+  },
+  "e6476941c72a1cbdeeab6572ff84c8388fc7f61669a5a8266d687a244133ee9f": {
+    "number": 580,
+    "ref": {
+      "status": "direct",
+      "scope": "3e",
+      "topic": "Échange d’informations · D10 p. 4. Révision MISSION ciblée, sans visa institutionnel.",
+      "page": 4,
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/ESPAGNOL-PROGRESSIONS_DPFC_2026_2027.pdf#page=4"
+      ]
+    }
+  },
+  "b660be3bcdf19506f14a2b8a9d833ca13318b825be98882530349bfd6b133716": {
+    "number": 581,
+    "ref": {
+      "status": "direct",
+      "scope": "Tle A1-A2",
+      "topic": "Dieu et religion · D17 p. 5. Révision MISSION ciblée, sans visa institutionnel.",
+      "page": 5,
+      "urls": [
+        "https://dpfc-ci.net/dpfc/2027/progressions/PHILOSOPHIE_PROGRESSIONS%20ANNUELLES_DPFC_2026_2027.pdf#page=5"
+      ]
+    },
+    "series": [
+      "A1",
+      "A2"
+    ]
   }
 }
