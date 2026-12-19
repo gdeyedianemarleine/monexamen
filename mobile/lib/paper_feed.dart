@@ -1,0 +1,61 @@
+import 'dart:convert';
+import 'package:http/http.dart' as http;
+import 'api_config.dart' show endpoint;
+
+const _sources = {
+  'dpfc-ci.net',
+  'ecole-ci.org',
+  'www.fomesoutra.com',
+  'fomesoutra.com'
+};
+
+void _checkLink(dynamic item) {
+  if (item is! Map || item['url'] is! String) throw const FormatException();
+  final uri = Uri.parse(item['url']);
+  if (uri.scheme != 'https' ||
+      uri.userInfo.isNotEmpty ||
+      uri.hasPort ||
+      !_sources.contains(uri.host) ||
+      uri.path.length <= 1) {
+    throw const FormatException();
+  }
+}
+
+/// Public catalogue only. No account credentials are sent.
+Future<List<dynamic>> loadPaperFeed({http.Client? client}) async {
+  final uri = Uri.parse(endpoint).resolve('epreuves');
+  if (uri.scheme != 'https' &&
+      !(uri.scheme == 'http' &&
+          const ['localhost', '127.0.0.1', '::1'].contains(uri.host))) {
+    throw const FormatException();
+  }
+  final transport = client ?? http.Client();
+  try {
+    final request = http.Request('GET', uri)..followRedirects = false;
+    final res =
+        await transport.send(request).timeout(const Duration(seconds: 10));
+    if (res.statusCode != 200) throw const FormatException();
+    final bytes = <int>[];
+    await for (final chunk in res.stream.timeout(const Duration(seconds: 10))) {
+      if (bytes.length + chunk.length > 4 * 1024 * 1024)
+        throw const FormatException();
+      bytes.addAll(chunk);
+    }
+    final rows = jsonDecode(utf8.decode(bytes));
+    if (rows is! List || rows.isEmpty) throw const FormatException();
+    for (final row in rows) {
+      _checkLink(row);
+      if (row['kind'] == 'annale' &&
+          (row['session'] is! String ||
+              row['evidence'] is! String ||
+              !RegExp(r'^(19|20)[0-9]{2}$').hasMatch(row['year'] as String)))
+        throw const FormatException();
+      for (final item in row['corrections'] ?? []) {
+        _checkLink(item);
+      }
+    }
+    return rows;
+  } finally {
+    if (client == null) transport.close();
+  }
+}

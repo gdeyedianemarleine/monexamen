@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'dart:convert';
 import 'account.dart' show account;
+import 'paper_feed.dart';
 import 'lab.dart' show ScienceLab;
 import 'package:http/http.dart' show ClientException;
 import 'package:flutter/material.dart';
@@ -17,8 +18,9 @@ part 'student_archive.dart';
 part 'student_papers.dart';
 
 /// Routes élève. Les apprentissages sont stockés sur cet appareil.
-Widget studentScreen(int id, void Function(int) go) =>
-    _Student(key: ValueKey(id), id: id, go: go);
+Widget studentScreen(int id, void Function(int) go,
+        {Future<List<dynamic>> Function() paperFeed = loadPaperFeed}) =>
+    _Student(key: ValueKey(id), id: id, go: go, paperFeed: paperFeed);
 
 const _titles = [
   '',
@@ -95,7 +97,12 @@ String _date(DateTime value) => '${value.day}/${value.month}/${value.year}';
 class _Student extends StatefulWidget {
   final int id;
   final void Function(int) go;
-  const _Student({required super.key, required this.id, required this.go});
+  final Future<List<dynamic>> Function() paperFeed;
+  const _Student(
+      {required super.key,
+      required this.id,
+      required this.go,
+      required this.paperFeed});
   @override
   State<_Student> createState() => _StudentState();
 }
@@ -139,7 +146,7 @@ class _StudentState extends State<_Student> with WidgetsBindingObserver {
     if (!s.ready) await s.loading;
     if (group == 2 || group == 3 || id == 18 || id == 19 || id == 11)
       await loadCourses();
-    if (id >= 41 && id <= 45) {
+    if (id >= 41 && id <= 46) {
       localPapers = examsView.training;
       examsView.training = false;
       if (!localPapers && _papers == null) await preloadStudentPapers();
@@ -232,8 +239,8 @@ class _StudentState extends State<_Student> with WidgetsBindingObserver {
       resetRoutes(target);
       return;
     }
-    if (target >= 41 && target <= 45)
-      examsView.training = localPapers || id >= 46 || target == 45 && id < 41;
+    if (target >= 41 && target <= 46)
+      examsView.training = localPapers || id >= 47 || target == 45 && id < 41;
     persist();
     widget.go(target);
   }

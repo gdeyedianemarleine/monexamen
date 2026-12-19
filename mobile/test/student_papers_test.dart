@@ -1,4 +1,5 @@
 import 'dart:convert';
+import 'package:mission_reader/paper_feed.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -27,7 +28,39 @@ class _Fixture extends CachingAssetBundle {
           'series': series,
           'subject': 'Électricité',
           'title': 'Document $series',
-          'kind': 'Extrait pédagogique',
+          'kind': ['F1', 'F2', 'GC2'].contains(series) ? 'annale' : 'exemple',
+          if (series == 'F1')
+            'warning': 'Contrôle la formule avant utilisation.',
+          if (series == 'F4') 'warning': 'Attention au graphique.',
+          if (series == 'F1' ||
+              series == 'F2' ||
+              series == 'GC2' ||
+              series == 'A2')
+            'corrections': [
+              if (series == 'F1' || series == 'A2')
+                {
+                  'kind': 'corrigé',
+                  'url': 'https://example.org/solution.pdf',
+                  'page': 13,
+                  'end': 18,
+                  'note': 'Solutions détaillées.'
+                },
+              if (series == 'F2')
+                {
+                  'kind': 'corrigé partiel',
+                  'url': 'https://example.org/partiel.pdf',
+                  'page': 5,
+                  'end': 7,
+                  'note': 'Partie 1.'
+                },
+              {
+                'kind': 'barème',
+                'url': 'https://example.org/points.docx',
+                'page': 10,
+                'end': 10,
+                'note': 'Répartition sur 20.'
+              },
+            ],
           'year': '2023',
           'page': 12,
           'url': series == 'X'
@@ -58,15 +91,17 @@ void main() {
     SharedPreferences.setMockInitialValues({});
     await restartStudentSession();
   });
-  Future<void> open(WidgetTester t) async {
+  Future<void> open(WidgetTester t,
+      {Future<List<dynamic>> Function() feed = loadPaperFeed}) async {
     int current = 41;
     t.view.physicalSize = const Size(420, 1800);
     t.view.devicePixelRatio = 1;
     addTearDown(t.view.reset);
     await t.pumpWidget(MaterialApp(
         home: StatefulBuilder(
-            builder: (ctx, update) =>
-                studentScreen(current, (id) => update(() => current = id)))));
+            builder: (ctx, update) => studentScreen(
+                current, (id) => update(() => current = id),
+                paperFeed: feed))));
     await t.pumpAndSettle();
   }
 
@@ -142,5 +177,82 @@ void main() {
     expect(find.byType(SelectableText), findsOneWidget);
     expect(t.widget<SelectableText>(find.byType(SelectableText)).data,
         'https://example.org/b.docx');
+  });
+
+  testWidgets('Sessions avec corrigé complet, avertissement et barème séparés',
+      (t) async {
+    await open(t);
+    await tap(t, 'BAC');
+    await tap(t, 'Sujets de session');
+    expect(find.text('Document F1'), findsOneWidget);
+    expect(find.text('Document F2'), findsOneWidget);
+    expect(find.text('Document GC2'), findsOneWidget);
+    expect(find.text('Document A2'), findsNothing);
+    await tap(t, 'Avec corrigé complet');
+    expect(find.text('Document F2'), findsNothing);
+    expect(find.text('Document GC2'), findsNothing);
+    await tap(t, 'F1');
+    await tap(t, 'Document F1');
+    expect(find.text('Contrôle la formule avant utilisation.'), findsOneWidget);
+    await tap(t, 'Consulter les références de correction');
+    expect(find.text('Solutions détaillées.'), findsOneWidget);
+    expect(find.text('PDF · pages 13–18'), findsOneWidget);
+    expect(t.widget<SelectableText>(find.byType(SelectableText)).data,
+        'https://example.org/solution.pdf#page=13');
+    await tap(t, '2 · Barème');
+    expect(find.textContaining('Répartition sur 20.'), findsOneWidget);
+    expect(t.widget<SelectableText>(find.byType(SelectableText)).data,
+        'https://example.org/points.docx');
+    await tap(t, 'Revoir le sujet');
+    expect(find.text('Document F1'), findsOneWidget);
+    expect(find.text('Composer librement'), findsNothing);
+    await tap(t, 'Exercices locaux');
+    await tap(t, 'Corrigé d’annale');
+    expect(find.text('Corrigé proposé · v1'), findsOneWidget);
+  });
+  testWidgets('Avertissement sans corrigé et corrigé partiel', (t) async {
+    await open(t);
+    await tap(t, 'BAC');
+    await tap(t, 'F4');
+    await tap(t, 'Document F4');
+    expect(find.text('Attention au graphique.'), findsOneWidget);
+    await tap(t, 'Consulter les références de correction');
+    expect(find.text('Aucun corrigé ni barème référencé'), findsOneWidget);
+    expect(find.byType(SelectableText), findsNothing);
+    await tap(t, 'Retour au catalogue');
+    await tap(t, 'F2');
+    await tap(t, 'Document F2');
+    await tap(t, 'Consulter les références de correction');
+    expect(find.textContaining('Partie 1.'), findsOneWidget);
+    expect(find.text('Corrigé partiel'), findsOneWidget);
+  });
+  testWidgets('Actualisation sur demande et conservation après erreur',
+      (t) async {
+    int count = 0;
+    await open(t, feed: () async {
+      count++;
+      if (count == 1) throw const FormatException();
+      return [
+        {
+          'exam': 'BEPC',
+          'series': '3e',
+          'subject': 'SVT',
+          'title': 'Nouveau document',
+          'url': 'https://example.org/x.pdf',
+          'page': 3,
+          'kind': 'exemple',
+          'year': 'Non précisée'
+        }
+      ];
+    });
+    expect(count, 0);
+    await tap(t, 'Actualiser les références');
+    expect(count, 1);
+    expect(find.text('Document 3e'), findsOneWidget);
+    await tap(t, 'Actualiser les références');
+    expect(count, 2);
+    expect(find.text('Nouveau document'), findsOneWidget);
+    expect(find.text('Document 3e'), findsNothing);
+    await preloadStudentPapers(bundle: _Fixture());
   });
 }

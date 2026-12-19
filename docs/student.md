@@ -60,12 +60,12 @@ L’API utilise GET et PUT sur `/api/progress`. Chaque envoi indique la version 
 | E038 | Ouvrir la correction d’un essai incorrect | Aucune classification automatique des difficultés |
 | E039 | Gérer les exercices favoris | Aucune collection collaborative |
 | E040 | Relire les essais, le temps et le recours aux indices | Le temps inclut les pauses |
-| E041 | Chercher et paginer les documents sources par examen, série, année, matière ou titre | Couverture limitée aux documents indexés. Le sélecteur Exercices locaux donne accès aux variantes fictives |
+| E041 | Chercher, filtrer et actualiser les références par examen, série, année, matière, session et disponibilité du corrigé complet | Couverture limitée aux documents indexés. Le sélecteur Exercices locaux donne accès aux variantes fictives |
 | E042 | Filtrer les références par année | Une année non documentée reste non précisée |
 | E043 | Choisir une série exacte du BAC ou le BEPC | A, A1 et A2 restent indépendantes, de même que F et ses spécialités. Les séries sans document sont signalées |
 | E044 | Filtrer les matières selon la session et la série choisies | Les disciplines affichées dépendent des références répertoriées |
-| E045 | Vérifier le type de document, le domaine source et la page, copier le lien externe | Ouvrir le lien dans un navigateur connecté. Seuls les exercices locaux permettent une composition et une correction dans l’application |
-| E046 | Consulter les étapes du corrigé proposé | Corrigé pédagogique sans homologation |
+| E045 | Vérifier le type de document, les avertissements, la source, la page et les références de correction, copier le lien | Ouvrir le lien dans un navigateur connecté. Seuls les exercices locaux permettent une composition et une correction dans l’application |
+| E046 | Choisir un corrigé complet, un corrigé partiel ou un barème documenté et lire la note associée | Aucune solution inventée si la référence manque. Les exercices locaux disposent de leur propre résolution |
 | E047 | Voir les points de chaque sous-question | Barème local fixe |
 | E048 | Conserver un paquet texte avec sujet et corrigé | Remplace la copie précédente |
 | E049 | Reprendre le brouillon et rendre les deux réponses | Temps indicatif, sans surveillance |
@@ -73,10 +73,14 @@ L’API utilise GET et PUT sur `/api/progress`. Chaque envoi indique la version 
 
 ## Consulter les références d’épreuves
 
-Dans E041, choisir **Documents sources**, puis BEPC ou BAC. Les séries A, A1, A2, B, C, D, E, F, F1, F2, F4 et GC2 ont des filtres séparés, avec une catégorie pour les documents dont la série reste inconnue. Chaque fiche reprend le type indiqué dans le catalogue embarqué `assets/epreuves.json`. Un exemple de sujet ou un format d’épreuve n’atteste pas qu’une épreuve a été donnée lors d’une session nationale. Les sélections sans document sont signalées. Les résultats sont affichés par huit.
+Dans E041, choisir **Documents sources**, puis BEPC ou BAC. Les séries A, A1, A2, B, C, D, E, F, F1, F2, F4 et GC2 ont des filtres séparés, avec une catégorie pour les documents dont la série reste inconnue. Chaque fiche reprend le type indiqué dans le catalogue initial `assets/epreuves.json`. **Actualiser les références** envoie une requête publique sans authentification à `GET /api/epreuves`. Une liste valide remplace l’index en mémoire pour la session. En cas d’échec, le dernier index utilisable reste affiché. Au redémarrage, le catalogue embarqué est de nouveau disponible. Un exemple de sujet ou un format d’épreuve n’atteste pas qu’une épreuve a été donnée lors d’une session nationale. Les sélections sans document sont signalées. Les résultats sont affichés par huit.
 
-Ouvrir la fiche dans E045 et copier le lien. Pour les fichiers Word, la pagination reste indicative et peut varier selon le logiciel. Pour les PDF, le repère `#page=N` demande au lecteur PDF d’afficher la page N. Si le lecteur ignore le repère, utiliser le numéro indiqué dans la fiche. L’index est embarqué, mais le contenu des documents reste chez les éditeurs. **Exercices locaux** ouvre un parcours d’entraînement distinct.
+Les deux filtres sont indépendants et se cumulent avec la série, la matière et l’année. **Sujets de session** retient uniquement les documents classés `annale`. **Avec corrigé complet** exige au moins une référence de type `corrigé`. Un barème ou un corrigé partiel ne suffit pas. Activer les deux pour rechercher exclusivement les annales accompagnées d’un corrigé complet.
+
+Ouvrir la fiche dans E045. Lire l’éventuel avertissement avant de consulter le document, même si aucun corrigé n’est disponible. Les indications sur la session permettent de vérifier l’identification d’une annale lorsqu’elles sont fournies. Choisir **Consulter les références de correction** pour accéder à E046. Si plusieurs références sont proposées, sélectionner celle souhaitée. La nature, le domaine, les pages, la note et le lien correspondent à la référence sélectionnée. En l’absence de source pour le corrigé ou le barème, une mention explicite remplace la solution.
+
+Copier le lien du sujet ou de la correction pour l’ouvrir dans un navigateur. Pour les fichiers Word, la pagination reste indicative et peut varier selon le logiciel. Pour les PDF, le repère `#page=N` demande au lecteur PDF d’afficher la page N. Si le lecteur ignore le repère, utiliser le numéro indiqué dans la fiche. L’index est embarqué, mais le contenu des documents reste chez les éditeurs. **Exercices locaux** ouvre un parcours d’entraînement distinct.
 
 ## Vérification
 
-Depuis le dossier mobile, exécuter `flutter test test/student_test.dart test/student_sync_test.dart test/student_papers_test.dart`. Les tests couvrent notamment le passage du laboratoire à la carte puis au quiz, le score, la relance de l’espace invité et le changement de compte. Les tests d’interface utilisent un transport HTTP de test pour l’authentification et les sauvegardes, y compris les conflits de version, les confirmations et les suppressions. La validation du serveur de comptes doit être exécutée séparément.
+Depuis le dossier mobile, exécuter `flutter test test/student_test.dart test/student_sync_test.dart test/student_papers_test.dart`. Les tests couvrent notamment le passage du laboratoire à la carte puis au quiz, le score, la relance de l’espace invité et le changement de compte. Le parcours des épreuves est vérifié sur des données de test avec une alimentation distante simulée. Les tests d’interface utilisent un transport HTTP de test pour l’authentification et les sauvegardes, y compris les conflits de version, les confirmations et les suppressions. La validation du serveur de comptes doit être exécutée séparément.

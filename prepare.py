@@ -3,6 +3,7 @@
 from pathlib import Path
 import json
 from server import validate
+import paper_catalog
 from content.extension import assemble
 
 ROOT = Path(__file__).resolve().parent
@@ -103,7 +104,7 @@ def prepare():
 
 if __name__ == "__main__":
     lessons, references = bundle()
-    TARGET.with_name("epreuves.json").write_bytes((ROOT / "content/dpfc/epreuves.json").read_bytes())
+    TARGET.with_name("epreuves.json").write_bytes(paper_catalog.read())
     TARGET.with_name("curriculum.json").write_text(
         json.dumps(references, ensure_ascii=False, indent=2) + "\n"
     )

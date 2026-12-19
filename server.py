@@ -537,6 +537,12 @@ class Handler(BaseHTTPRequestHandler):
             return self.respond(dict(role=role, lessons=rows))
         if self.controlled and not self.path.startswith("/app/"):
             raise Problem(404, "Introuvable")
+        if self.path == "/api/epreuves":
+            import paper_catalog
+            try:
+                return self.respond(paper_catalog.read())
+            except ValueError:
+                raise Problem(503, "Catalogue temporairement indisponible.") from None
         if self.path == "/samples.json":
             return self.respond(
                 (WEB.parent / "mobile/assets/lessons.json").read_bytes()

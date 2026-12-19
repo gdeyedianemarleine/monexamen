@@ -7,7 +7,16 @@
     "url": "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/Formats-Evaluations/Secondaire/Format%20Allemand.doc",
     "page": 6,
     "kind": "exemple",
-    "year": "Non précisée"
+    "year": "Non précisée",
+    "corrections": [
+      {
+        "page": 8,
+        "end": 9,
+        "kind": "corrigé partiel",
+        "note": "Proposition VII-2 sur Oliver, avec traductions et critères du courriel. Les consignes grammaticales restent sans solution détaillée.",
+        "url": "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/Formats-Evaluations/Secondaire/Format%20Allemand.doc"
+      }
+    ]
   },
   {
     "exam": "BEPC",
@@ -17,7 +26,16 @@
     "url": "https://dpfc-ci.net/wp-content/uploads/2018/secondaire/MODULE%20ALLEMAND%202018.pdf",
     "page": 123,
     "kind": "exemple",
-    "year": "Non précisée"
+    "year": "Non précisée",
+    "corrections": [
+      {
+        "page": 123,
+        "end": 124,
+        "kind": "barème",
+        "note": "Points indiqués dans le sujet du voyage en Allemagne. Langue 10, compréhension 6, production 4. Aucune réponse fournie.",
+        "url": "https://dpfc-ci.net/wp-content/uploads/2018/secondaire/MODULE%20ALLEMAND%202018.pdf"
+      }
+    ]
   },
   {
     "exam": "BEPC",
@@ -27,7 +45,16 @@
     "url": "https://dpfc-ci.net/wp-content/uploads/2018/secondaire/MODULE%20ALLEMAND%202018.pdf",
     "page": 125,
     "kind": "exemple",
-    "year": "Non précisée"
+    "year": "Non précisée",
+    "corrections": [
+      {
+        "page": 125,
+        "end": 126,
+        "kind": "barème",
+        "note": "Le sujet sur l’école de football de Fribourg répartit 6 points en compréhension, 10 en langue et 4 en production. Pas de corrigé.",
+        "url": "https://dpfc-ci.net/wp-content/uploads/2018/secondaire/MODULE%20ALLEMAND%202018.pdf"
+      }
+    ]
   },
   {
     "exam": "BEPC",
@@ -37,7 +64,16 @@
     "url": "https://dpfc-ci.net/wp-content/uploads/2018/secondaire/MODULE%20ALLEMAND%202018.pdf",
     "page": 127,
     "kind": "exemple",
-    "year": "Non précisée"
+    "year": "Non précisée",
+    "corrections": [
+      {
+        "page": 127,
+        "end": 129,
+        "kind": "barème",
+        "note": "Points intégrés aux trois parties du sujet ville ou campagne. La page 129 donne des pistes lexicales, sans réponse rédigée.",
+        "url": "https://dpfc-ci.net/wp-content/uploads/2018/secondaire/MODULE%20ALLEMAND%202018.pdf"
+      }
+    ]
   },
   {
     "exam": "BEPC",
@@ -47,7 +83,17 @@
     "url": "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/Formats-Evaluations/Secondaire/Format%20Anglais.doc",
     "page": 4,
     "kind": "exemple",
-    "year": "Non précisée"
+    "year": "Non précisée",
+    "corrections": [
+      {
+        "page": 7,
+        "end": 8,
+        "kind": "corrigé",
+        "note": "Corrigé et barème du texte sur le tabac, de l’entretien et du texte à trous. À l’item 12, le corrigé imprime « seal » au lieu de « steal » dans la liste.",
+        "url": "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/Formats-Evaluations/Secondaire/Format%20Anglais.doc"
+      }
+    ],
+    "warning": "Corrigé et barème du texte sur le tabac, de l’entretien et du texte à trous. À l’item 12, le corrigé imprime « seal » au lieu de « steal » dans la liste."
   },
   {
     "exam": "BEPC",
@@ -57,7 +103,16 @@
     "url": "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/2019-2020/secondaire/Modules%20Formation%20Priv%C3%A9%202019_%20Anglais.pdf",
     "page": 132,
     "kind": "exemple",
-    "year": "Non précisée"
+    "year": "Non précisée",
+    "corrections": [
+      {
+        "page": 134,
+        "end": 134,
+        "kind": "corrigé",
+        "note": "Le corrigé BEPC « Deforestation » donne les réponses de compréhension et de langue, puis les critères de rédaction de l’article.",
+        "url": "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/2019-2020/secondaire/Modules%20Formation%20Priv%C3%A9%202019_%20Anglais.pdf"
+      }
+    ]
   },
   {
     "exam": "BEPC",
@@ -67,7 +122,16 @@
     "url": "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/Formats-Evaluations/Secondaire/Format%20Art%20Plastique.docx",
     "page": 3,
     "kind": "exemple",
-    "year": "Non précisée"
+    "year": "Non précisée",
+    "corrections": [
+      {
+        "page": 4,
+        "end": 5,
+        "kind": "corrigé",
+        "note": "Réponses sur la patatogravure et les couleurs p. 4 (8 points), critères du tableau décoratif p. 5 (12 points).",
+        "url": "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/Formats-Evaluations/Secondaire/Format%20Art%20Plastique.docx"
+      }
+    ]
   },
   {
     "exam": "BEPC",
@@ -77,7 +141,16 @@
     "url": "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/Formats-Evaluations/Secondaire/Format%20EDHC.docx",
     "page": 4,
     "kind": "exemple",
-    "year": "Non précisée"
+    "year": "Non précisée",
+    "corrections": [
+      {
+        "page": 6,
+        "end": 7,
+        "kind": "corrigé",
+        "note": "Corrigé et points des exercices sur l’impôt et le dépistage p. 6, puis sur les biens publics p. 7.",
+        "url": "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/Formats-Evaluations/Secondaire/Format%20EDHC.docx"
+      }
+    ]
   },
   {
     "exam": "BEPC",
@@ -87,7 +160,16 @@
     "url": "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/2019-2020/secondaire/Modules%20Formation%20Priv%C3%A9%202019_EPS.pdf",
     "page": 33,
     "kind": "format",
-    "year": "2019"
+    "year": "2019",
+    "corrections": [
+      {
+        "page": 33,
+        "end": 34,
+        "kind": "barème",
+        "note": "Fiche garçons BEPC 2019. Performances sur 8 p. 33, technique sur 4 et gymnastique sur 8 p. 34. Consignes p. 36.",
+        "url": "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/2019-2020/secondaire/Modules%20Formation%20Priv%C3%A9%202019_EPS.pdf"
+      }
+    ]
   },
   {
     "exam": "BEPC",
@@ -97,7 +179,17 @@
     "url": "https://dpfc-ci.net/wp-content/uploads/2018/secondaire/MODULE%20ESPAGNOL%202018.pdf",
     "page": 121,
     "kind": "exemple",
-    "year": "Non précisée"
+    "year": "Non précisée",
+    "corrections": [
+      {
+        "page": 122,
+        "end": 122,
+        "kind": "corrigé",
+        "note": "Titre du corrigé en fin de page 121, réponses et modèle de lettre page 122. La première affirmation passe de « mañana » à « tarde » dans le corrigé.",
+        "url": "https://dpfc-ci.net/wp-content/uploads/2018/secondaire/MODULE%20ESPAGNOL%202018.pdf"
+      }
+    ],
+    "warning": "Titre du corrigé en fin de page 121, réponses et modèle de lettre page 122. La première affirmation passe de « mañana » à « tarde » dans le corrigé."
   },
   {
     "exam": "BEPC",
@@ -107,7 +199,16 @@
     "url": "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/Formats-Evaluations/Secondaire/Format%20Fran%C3%A7ais.docx",
     "page": 3,
     "kind": "exemple",
-    "year": "Non précisée"
+    "year": "Non précisée",
+    "corrections": [
+      {
+        "page": 3,
+        "end": 4,
+        "kind": "barème",
+        "note": "Questions sur Tiékoura avec points par item. Compréhension 4, vocabulaire 4 et maniement de la langue 12. Pas de correction des questions.",
+        "url": "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/Formats-Evaluations/Secondaire/Format%20Fran%C3%A7ais.docx"
+      }
+    ]
   },
   {
     "exam": "BEPC",
@@ -117,7 +218,16 @@
     "url": "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/Formats-Evaluations/Secondaire/Format%20Fran%C3%A7ais.docx",
     "page": 6,
     "kind": "exemple",
-    "year": "Non précisée"
+    "year": "Non précisée",
+    "corrections": [
+      {
+        "page": 7,
+        "end": 7,
+        "kind": "barème",
+        "note": "Proposition de barème sous la consigne du résumé. Six points pour les consignes, quatorze pour le résumé. Aucun résumé modèle.",
+        "url": "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/Formats-Evaluations/Secondaire/Format%20Fran%C3%A7ais.docx"
+      }
+    ]
   },
   {
     "exam": "BEPC",
@@ -127,7 +237,16 @@
     "url": "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/Formats-Evaluations/Secondaire/Format%20Fran%C3%A7ais.docx",
     "page": 9,
     "kind": "exemple",
-    "year": "Non précisée"
+    "year": "Non précisée",
+    "corrections": [
+      {
+        "page": 9,
+        "end": 11,
+        "kind": "corrigé partiel",
+        "note": "Barème indicatif du sujet sur la réussite. La page 10 donne deux réponses et un plan argumenté. La répartition des points finit page 11.",
+        "url": "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/Formats-Evaluations/Secondaire/Format%20Fran%C3%A7ais.docx"
+      }
+    ]
   },
   {
     "exam": "BEPC",
@@ -137,7 +256,8 @@
     "url": "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/2019-2020/secondaire/Modules%20Formation%202019_%20Hist%20G%C3%A9o.pdf",
     "page": 81,
     "kind": "exemple",
-    "year": "Non précisée"
+    "year": "Non précisée",
+    "warning": "La page 79 donne une pondération générale. Aucun corrigé propre à cet exemple n’a été repéré."
   },
   {
     "exam": "BEPC",
@@ -147,7 +267,16 @@
     "url": "https://dpfc-ci.net/formats_evaluations/maths/Format%20de%20l%27%C3%A9preuve%20du%20BEPC%20en%20maths.pdf",
     "page": 1,
     "kind": "format",
-    "year": "2019"
+    "year": "2019",
+    "corrections": [
+      {
+        "page": 2,
+        "end": 2,
+        "kind": "barème",
+        "note": "Format BEPC de mathématiques. Répartition proposée des 20 points entre les exercices 1 et 2 (5 points), 3 à 5 (11 points) et 6 (4 points). Aucun corrigé de sujet.",
+        "url": "https://dpfc-ci.net/formats_evaluations/maths/Format%20de%20l%27%C3%A9preuve%20du%20BEPC%20en%20maths.pdf"
+      }
+    ]
   },
   {
     "exam": "BEPC",
@@ -157,17 +286,37 @@
     "url": "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/Formats-Evaluations/Secondaire/Format%20Physique-Chimie.docx",
     "page": 5,
     "kind": "exemple",
-    "year": "2014"
+    "year": "2014",
+    "corrections": [
+      {
+        "page": 7,
+        "end": 8,
+        "kind": "corrigé",
+        "note": "BEPC physique-chimie, exercices 1 à 3 (8, 7 et 5 points), pages imprimées 6 et 7. Attention à la pente de la caractéristique, exercice 2, question 4. Pour U₂ − U₁, le dénominateur doit être I₂ − I₁. La résistance de 125 Ω est correcte.",
+        "url": "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/Formats-Evaluations/Secondaire/Format%20Physique-Chimie.docx"
+      }
+    ],
+    "warning": "BEPC physique-chimie, exercices 1 à 3 (8, 7 et 5 points), pages imprimées 6 et 7. Attention à la pente de la caractéristique, exercice 2, question 4. Pour U₂ − U₁, le dénominateur doit être I₂ − I₁. La résistance de 125 Ω est correcte."
   },
   {
     "exam": "BEPC",
     "series": "3e",
     "subject": "Sciences de la Vie et de la Terre",
-    "title": "Le VIH et la digestion",
-    "url": "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/Formats-Evaluations/Secondaire/Format%20SVT.docx",
-    "page": 4,
-    "kind": "exemple",
-    "year": "Non précisée"
+    "year": "Non précisée",
+    "title": "Structure et notation des exercices de SVT · Module 2025",
+    "kind": "format",
+    "url": "https://dpfc-ci.net/modules_dpfc/modules_2025/SVT%20%20Modules%20Formation%20-%20DEEP%202025.pdf",
+    "page": 94,
+    "corrections": [
+      {
+        "kind": "barème",
+        "page": 94,
+        "end": 95,
+        "note": "Les deux premiers exercices valent six points chacun. La situation d’évaluation vaut huit points. Aucun corrigé rédigé.",
+        "url": "https://dpfc-ci.net/modules_dpfc/modules_2025/SVT%20%20Modules%20Formation%20-%20DEEP%202025.pdf"
+      }
+    ],
+    "warning": "Un ancien exemple a été retiré pour erreur sanitaire. Le VIH ne se transmet pas par l’usage de toilettes partagées."
   },
   {
     "exam": "BEPC",
@@ -177,7 +326,17 @@
     "url": "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/Formats-Evaluations/Secondaire/Format%20Education%20Musicale.docx",
     "page": 4,
     "kind": "exemple",
-    "year": "Non précisée"
+    "year": "Non précisée",
+    "corrections": [
+      {
+        "page": 7,
+        "end": 9,
+        "kind": "corrigé",
+        "note": "Solfège, audition et chant. Le barème p. 6 et la correction p. 8 divergent sur les points des questions 3 et 4 d’audition.",
+        "url": "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/Formats-Evaluations/Secondaire/Format%20Education%20Musicale.docx"
+      }
+    ],
+    "warning": "Solfège, audition et chant. Le barème p. 6 et la correction p. 8 divergent sur les points des questions 3 et 4 d’audition."
   },
   {
     "exam": "BAC",
@@ -187,7 +346,17 @@
     "url": "https://dpfc-ci.net/formats_evaluations/maths/Format%20du%20Bac%20s%C3%A9rie%20A1.pdf",
     "page": 2,
     "kind": "exemple",
-    "year": "Non précisée"
+    "year": "Non précisée",
+    "corrections": [
+      {
+        "page": 4,
+        "end": 8,
+        "kind": "corrigé",
+        "note": "BAC A1, exercices 1 à 5, dont ajustement par moindres carrés, logarithme et tombola. Grille de l’exercice 5 p. 8. Exercice 3 p. 4, lire 7 × 5 au lieu de 7 × 6 pour obtenir la somme de 387.",
+        "url": "https://dpfc-ci.net/formats_evaluations/maths/Format%20du%20Bac%20s%C3%A9rie%20A1.pdf"
+      }
+    ],
+    "warning": "BAC A1, exercices 1 à 5, dont ajustement par moindres carrés, logarithme et tombola. Grille de l’exercice 5 p. 8. Exercice 3 p. 4, lire 7 × 5 au lieu de 7 × 6 pour obtenir la somme de 387."
   },
   {
     "exam": "BAC",
@@ -197,7 +366,16 @@
     "url": "https://dpfc-ci.net/formats_evaluations/maths/Format%20du%20Bac%20s%C3%A9rie%20A2.pdf",
     "page": 2,
     "kind": "exemple",
-    "year": "Non précisée"
+    "year": "Non précisée",
+    "corrections": [
+      {
+        "page": 4,
+        "end": 7,
+        "kind": "corrigé",
+        "note": "BAC A2, exercices 1 à 5, dont ajustement par la méthode de Mayer, logarithme et tombola. Grille de l’exercice 5 p. 7.",
+        "url": "https://dpfc-ci.net/formats_evaluations/maths/Format%20du%20Bac%20s%C3%A9rie%20A2.pdf"
+      }
+    ]
   },
   {
     "exam": "BAC",
@@ -207,7 +385,16 @@
     "url": "https://dpfc-ci.net/formats_evaluations/maths/Format%20du%20Bac%20s%C3%A9rie%20C.pdf",
     "page": 2,
     "kind": "exemple",
-    "year": "Non précisée"
+    "year": "Non précisée",
+    "corrections": [
+      {
+        "page": 5,
+        "end": 7,
+        "kind": "corrigé",
+        "note": "BAC C, exercices 1 à 6. Les réponses au vrai-faux et au QCM précèdent les solutions sur le plan, le sondage, la suite et la situation complexe. Grille de l’exercice 6 p. 7.",
+        "url": "https://dpfc-ci.net/formats_evaluations/maths/Format%20du%20Bac%20s%C3%A9rie%20C.pdf"
+      }
+    ]
   },
   {
     "exam": "BAC",
@@ -217,7 +404,17 @@
     "url": "https://dpfc-ci.net/formats_evaluations/maths/Format%20du%20Bac%20s%C3%A9rie%20D.pdf",
     "page": 2,
     "kind": "exemple",
-    "year": "Non précisée"
+    "year": "Non précisée",
+    "corrections": [
+      {
+        "page": 4,
+        "end": 8,
+        "kind": "corrigé partiel",
+        "note": "BAC D, exercices 1 à 6, dont probabilités, similitude et optimisation. Grille de l’exercice 6 p. 8. Exercice 1, affirmation 2 p. 4, lire Faux. Pour f négative, l’aire vaut −∫ₐᵇ f(t) dt. Exercice 5 p. 6, justifications abrégées et courbe renvoyée à une annexe absente.",
+        "url": "https://dpfc-ci.net/formats_evaluations/maths/Format%20du%20Bac%20s%C3%A9rie%20D.pdf"
+      }
+    ],
+    "warning": "BAC D, exercices 1 à 6, dont probabilités, similitude et optimisation. Grille de l’exercice 6 p. 8. Exercice 1, affirmation 2 p. 4, lire Faux. Pour f négative, l’aire vaut −∫ₐᵇ f(t) dt. Exercice 5 p. 6, justifications abrégées et courbe renvoyée à une annexe absente."
   },
   {
     "exam": "BAC",
@@ -227,7 +424,17 @@
     "url": "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/2019-2020/secondaire/Modules%20Formation%20Priv%C3%A9%202019_Espagnol.pdf",
     "page": 126,
     "kind": "exemple",
-    "year": "2018"
+    "year": "2018",
+    "corrections": [
+      {
+        "page": 127,
+        "end": 129,
+        "kind": "corrigé",
+        "note": "Corrigé « Por una colilla » du bac blanc. Vérifier les deux derniers blancs et les points de production 4 et langue 3, discordants avec le sujet.",
+        "url": "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/2019-2020/secondaire/Modules%20Formation%20Priv%C3%A9%202019_Espagnol.pdf"
+      }
+    ],
+    "warning": "Corrigé « Por una colilla » du bac blanc. Vérifier les deux derniers blancs et les points de production 4 et langue 3, discordants avec le sujet."
   },
   {
     "exam": "BAC",
@@ -237,7 +444,17 @@
     "url": "https://dpfc-ci.net/wp-content/uploads/2018/secondaire/MODULE%20ESPAGNOL%202018.pdf",
     "page": 125,
     "kind": "exemple",
-    "year": "Non précisée"
+    "year": "Non précisée",
+    "corrections": [
+      {
+        "page": 126,
+        "end": 127,
+        "kind": "corrigé",
+        "note": "Modèle de corrigé sur l’achat ou la location d’un logement. La compréhension A est annoncée sur 3 points dans le sujet et 2 dans le corrigé.",
+        "url": "https://dpfc-ci.net/wp-content/uploads/2018/secondaire/MODULE%20ESPAGNOL%202018.pdf"
+      }
+    ],
+    "warning": "Modèle de corrigé sur l’achat ou la location d’un logement. La compréhension A est annoncée sur 3 points dans le sujet et 2 dans le corrigé."
   },
   {
     "exam": "BAC",
@@ -247,7 +464,16 @@
     "url": "https://dpfc-ci.net/wp-content/uploads/2018/secondaire/MODULE%20ALLEMAND%202018.pdf",
     "page": 131,
     "kind": "exemple",
-    "year": "Non précisée"
+    "year": "Non précisée",
+    "corrections": [
+      {
+        "page": 132,
+        "end": 133,
+        "kind": "barème",
+        "note": "Après le texte « Der fremde Mann », points par partie sur les questions. Compréhension 8, langue 8 et production 4. Pas de réponses.",
+        "url": "https://dpfc-ci.net/wp-content/uploads/2018/secondaire/MODULE%20ALLEMAND%202018.pdf"
+      }
+    ]
   },
   {
     "exam": "BAC",
@@ -257,7 +483,16 @@
     "url": "https://dpfc-ci.net/wp-content/uploads/2018/secondaire/MODULE%20ALLEMAND%202018.pdf",
     "page": 134,
     "kind": "exemple",
-    "year": "Non précisée"
+    "year": "Non précisée",
+    "corrections": [
+      {
+        "page": 134,
+        "end": 136,
+        "kind": "barème",
+        "note": "Barème intégré au sujet sur le climat. Compréhension 8, langue 8 et production 4. La traduction et la production figurent page 136, sans corrigé.",
+        "url": "https://dpfc-ci.net/wp-content/uploads/2018/secondaire/MODULE%20ALLEMAND%202018.pdf"
+      }
+    ]
   },
   {
     "exam": "BAC",
@@ -267,7 +502,17 @@
     "url": "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/2019-2020/secondaire/Modules%20Formation%20Priv%C3%A9%202019_%20Anglais.pdf",
     "page": 135,
     "kind": "exemple",
-    "year": "Non précisée"
+    "year": "Non précisée",
+    "corrections": [
+      {
+        "page": 138,
+        "end": 138,
+        "kind": "corrigé",
+        "note": "Réponses et critères de la lettre sur les migrations en Libye. Le corrigé renumérote la compréhension de 11 à 20 et la tâche B de 7 à 12.",
+        "url": "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/2019-2020/secondaire/Modules%20Formation%20Priv%C3%A9%202019_%20Anglais.pdf"
+      }
+    ],
+    "warning": "Réponses et critères de la lettre sur les migrations en Libye. Le corrigé renumérote la compréhension de 11 à 20 et la tâche B de 7 à 12."
   },
   {
     "exam": "BAC",
@@ -277,6 +522,262 @@
     "url": "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/2019-2020/secondaire/Modules%20Formation%202019_%20Hist%20G%C3%A9o.pdf",
     "page": 85,
     "kind": "exemple",
-    "year": "Non précisée"
+    "year": "Non précisée",
+    "corrections": [
+      {
+        "page": 85,
+        "end": 88,
+        "kind": "barème",
+        "note": "Exercices sur 3 points chacun p. 85, critères de géographie p. 86 et points de l’étude documentaire p. 88. Aucun corrigé rédigé.",
+        "url": "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/2019-2020/secondaire/Modules%20Formation%202019_%20Hist%20G%C3%A9o.pdf"
+      }
+    ]
+  },
+  {
+    "exam": "BEPC",
+    "series": "3e",
+    "subject": "Physique-Chimie",
+    "title": "BEPC blanc de mars 2021 · Travail mécanique et combustion",
+    "url": "https://dpfc-ci.net/modules_dpfc/modules_2025/Physique-Chimie_Modules%20de%20Formation%20-%20DEEP%202025.pdf",
+    "page": 101,
+    "kind": "exemple",
+    "year": "2021",
+    "corrections": [
+      {
+        "url": "https://dpfc-ci.net/modules_dpfc/modules_2025/Physique-Chimie_Modules%20de%20Formation%20-%20DEEP%202025.pdf",
+        "page": 103,
+        "end": 104,
+        "kind": "corrigé",
+        "note": "Corrigé avec barème des trois exercices du BEPC blanc."
+      }
+    ]
+  },
+  {
+    "exam": "BAC",
+    "series": "C",
+    "subject": "Physique-Chimie",
+    "title": "Sujet type commun aux séries C et E · Mention « session 2021 »",
+    "url": "https://dpfc-ci.net/modules_dpfc/modules_2025/Physique-Chimie_Modules%20de%20Formation%20-%20DEEP%202025.pdf",
+    "page": 105,
+    "kind": "exemple",
+    "year": "2021",
+    "corrections": [
+      {
+        "url": "https://dpfc-ci.net/modules_dpfc/modules_2025/Physique-Chimie_Modules%20de%20Formation%20-%20DEEP%202025.pdf",
+        "page": 108,
+        "end": 112,
+        "kind": "corrigé",
+        "note": "Le corrigé des quatre exercices commence sous la fin de l’énoncé, page 108."
+      }
+    ]
+  },
+  {
+    "exam": "BAC",
+    "series": "E",
+    "subject": "Physique-Chimie",
+    "title": "Sujet type commun aux séries C et E · Mention « session 2021 »",
+    "url": "https://dpfc-ci.net/modules_dpfc/modules_2025/Physique-Chimie_Modules%20de%20Formation%20-%20DEEP%202025.pdf",
+    "page": 105,
+    "kind": "exemple",
+    "year": "2021",
+    "corrections": [
+      {
+        "url": "https://dpfc-ci.net/modules_dpfc/modules_2025/Physique-Chimie_Modules%20de%20Formation%20-%20DEEP%202025.pdf",
+        "page": 108,
+        "end": 112,
+        "kind": "corrigé",
+        "note": "Le corrigé des quatre exercices commence sous la fin de l’énoncé, page 108."
+      }
+    ]
+  },
+  {
+    "exam": "BAC",
+    "series": "D",
+    "subject": "Physique-Chimie",
+    "title": "Sujet type série D · Mention « session 2021 »",
+    "url": "https://dpfc-ci.net/modules_dpfc/modules_2025/Physique-Chimie_Modules%20de%20Formation%20-%20DEEP%202025.pdf",
+    "page": 113,
+    "kind": "exemple",
+    "year": "2021",
+    "corrections": [
+      {
+        "url": "https://dpfc-ci.net/modules_dpfc/modules_2025/Physique-Chimie_Modules%20de%20Formation%20-%20DEEP%202025.pdf",
+        "page": 116,
+        "end": 120,
+        "kind": "corrigé",
+        "note": "Le corrigé commence sous la fin de l’énoncé, page 116. Les résultats du dernier exercice figurent page 120."
+      }
+    ]
+  },
+  {
+    "exam": "BAC",
+    "series": "A1",
+    "subject": "Philosophie",
+    "title": "Séries A1 et A2 · Le désir et le bonheur · Exemple 2024",
+    "url": "https://dpfc-ci.net/modules_dpfc/modules_2025/PHILOSOPHIE%20MODULES%20DE%20FORMATION%20DES%20ENSEIGNANTS%20-%20DEEP%202025.pdf",
+    "page": 177,
+    "kind": "exemple",
+    "year": "2024",
+    "corrections": [
+      {
+        "url": "https://dpfc-ci.net/modules_dpfc/modules_2025/PHILOSOPHIE%20MODULES%20DE%20FORMATION%20DES%20ENSEIGNANTS%20-%20DEEP%202025.pdf",
+        "page": 179,
+        "end": 179,
+        "kind": "barème",
+        "note": "Grille générale de notation de la dissertation et du commentaire. Aucune réponse rédigée pour ces sujets."
+      }
+    ]
+  },
+  {
+    "exam": "BAC",
+    "series": "A2",
+    "subject": "Philosophie",
+    "title": "Séries A1 et A2 · Le désir et le bonheur · Exemple 2024",
+    "url": "https://dpfc-ci.net/modules_dpfc/modules_2025/PHILOSOPHIE%20MODULES%20DE%20FORMATION%20DES%20ENSEIGNANTS%20-%20DEEP%202025.pdf",
+    "page": 177,
+    "kind": "exemple",
+    "year": "2024",
+    "corrections": [
+      {
+        "url": "https://dpfc-ci.net/modules_dpfc/modules_2025/PHILOSOPHIE%20MODULES%20DE%20FORMATION%20DES%20ENSEIGNANTS%20-%20DEEP%202025.pdf",
+        "page": 179,
+        "end": 179,
+        "kind": "barème",
+        "note": "Grille générale de notation de la dissertation et du commentaire. Aucune réponse rédigée pour ces sujets."
+      }
+    ]
+  },
+  {
+    "exam": "BAC",
+    "series": "B",
+    "subject": "Philosophie",
+    "title": "Séries B et H · La conscience · Exemple 2022",
+    "url": "https://dpfc-ci.net/modules_dpfc/modules_2023/module_2023_secondaire/PHILOSOPHIE_Module%20de%20formation%20des%20enseignants%20du%20priv%C3%A9%202023.pdf",
+    "page": 96,
+    "kind": "exemple",
+    "year": "2022",
+    "corrections": [
+      {
+        "url": "https://dpfc-ci.net/modules_dpfc/modules_2023/module_2023_secondaire/PHILOSOPHIE_Module%20de%20formation%20des%20enseignants%20du%20priv%C3%A9%202023.pdf",
+        "page": 98,
+        "end": 98,
+        "kind": "barème",
+        "note": "Grille générale de notation de la dissertation et du commentaire. Aucune réponse rédigée pour ces sujets."
+      }
+    ]
+  },
+  {
+    "exam": "BAC",
+    "series": "A1",
+    "subject": "Philosophie",
+    "title": "Séries A1 et A2 · Le progrès technique",
+    "url": "https://dpfc-ci.net/wp-content/uploads/2022/07/Modules-de-formation-DEEP-2022_PHILOSOPHIE.pdf",
+    "page": 87,
+    "kind": "exemple",
+    "year": "Non précisée",
+    "corrections": [
+      {
+        "url": "https://dpfc-ci.net/wp-content/uploads/2022/07/Modules-de-formation-DEEP-2022_PHILOSOPHIE.pdf",
+        "page": 89,
+        "end": 89,
+        "kind": "barème",
+        "note": "Grille générale de notation de la dissertation et du commentaire. Aucune réponse rédigée pour ces sujets."
+      }
+    ]
+  },
+  {
+    "exam": "BAC",
+    "series": "A2",
+    "subject": "Philosophie",
+    "title": "Séries A1 et A2 · Le progrès technique",
+    "url": "https://dpfc-ci.net/wp-content/uploads/2022/07/Modules-de-formation-DEEP-2022_PHILOSOPHIE.pdf",
+    "page": 87,
+    "kind": "exemple",
+    "year": "Non précisée",
+    "corrections": [
+      {
+        "url": "https://dpfc-ci.net/wp-content/uploads/2022/07/Modules-de-formation-DEEP-2022_PHILOSOPHIE.pdf",
+        "page": 89,
+        "end": 89,
+        "kind": "barème",
+        "note": "Grille générale de notation de la dissertation et du commentaire. Aucune réponse rédigée pour ces sujets."
+      }
+    ]
+  },
+  {
+    "exam": "BAC",
+    "series": "B",
+    "subject": "Espagnol",
+    "title": "Série B · LV1 · Lucha campesina",
+    "url": "https://dpfc-ci.net/wp-content/uploads/2022/07/Modules-de-formation-DEEP-2022_ESPAGNOL.pdf",
+    "page": 120,
+    "kind": "exemple",
+    "year": "Non précisée",
+    "corrections": [
+      {
+        "url": "https://dpfc-ci.net/wp-content/uploads/2022/07/Modules-de-formation-DEEP-2022_ESPAGNOL.pdf",
+        "page": 122,
+        "end": 123,
+        "kind": "corrigé",
+        "note": "Corrigé et barème de compréhension, de langue et de production. La consigne d’atelier précise la série page 119."
+      }
+    ]
+  },
+  {
+    "exam": "BEPC",
+    "series": "3e",
+    "subject": "EDHC",
+    "title": "Justice, environnement et processus électoral",
+    "url": "https://dpfc-ci.net/modules_dpfc/modules_2024/secondaire/EDHC%20-%20Module%20de%20formation%202024.pdf",
+    "page": 40,
+    "kind": "exemple",
+    "year": "Non précisée",
+    "corrections": [
+      {
+        "url": "https://dpfc-ci.net/modules_dpfc/modules_2024/secondaire/EDHC%20-%20Module%20de%20formation%202024.pdf",
+        "page": 41,
+        "end": 43,
+        "kind": "corrigé",
+        "note": "Exemple de corrigé et barème des trois exercices. La dernière réponse porte sur le cas proposé dans le sujet."
+      }
+    ]
+  },
+  {
+    "exam": "BAC",
+    "series": "C",
+    "subject": "Sciences de la Vie et de la Terre",
+    "year": "Non précisée",
+    "title": "Structure et notation des exercices de SVT · Module 2025",
+    "kind": "format",
+    "url": "https://dpfc-ci.net/modules_dpfc/modules_2025/SVT%20%20Modules%20Formation%20-%20DEEP%202025.pdf",
+    "page": 95,
+    "corrections": [
+      {
+        "kind": "barème",
+        "page": 95,
+        "end": 95,
+        "note": "Deux exercices de quatre points et deux situations de six points. Durée de trois heures en série C et de quatre heures en série D.",
+        "url": "https://dpfc-ci.net/modules_dpfc/modules_2025/SVT%20%20Modules%20Formation%20-%20DEEP%202025.pdf"
+      }
+    ]
+  },
+  {
+    "exam": "BAC",
+    "series": "D",
+    "subject": "Sciences de la Vie et de la Terre",
+    "year": "Non précisée",
+    "title": "Structure et notation des exercices de SVT · Module 2025",
+    "kind": "format",
+    "url": "https://dpfc-ci.net/modules_dpfc/modules_2025/SVT%20%20Modules%20Formation%20-%20DEEP%202025.pdf",
+    "page": 95,
+    "corrections": [
+      {
+        "kind": "barème",
+        "page": 95,
+        "end": 95,
+        "note": "Deux exercices de quatre points et deux situations de six points. Durée de trois heures en série C et de quatre heures en série D.",
+        "url": "https://dpfc-ci.net/modules_dpfc/modules_2025/SVT%20%20Modules%20Formation%20-%20DEEP%202025.pdf"
+      }
+    ]
   }
 ]

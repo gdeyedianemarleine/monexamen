@@ -23,6 +23,8 @@ class _PaperFilters {
   String? series, year, subject;
   int start = 0;
   bool training = false;
+  bool sessionsOnly = false;
+  bool completeOnly = false;
   _Paper? paper;
   void changeExam(String next) {
     exam = next;
@@ -34,40 +36,23 @@ class _PaperFilters {
   }
 }
 
-class _Paper {
-  final String exam, series, subject, title, kind, year;
+class _SourceDocument {
   final Uri source;
   final String format;
-  bool get isPdf => format == 'PDF';
-  Uri get link => isPdf ? source.replace(fragment: 'page=$page') : source;
-  String get pageHint =>
-      isPdf ? 'PDF p. $page' : '$format · p. $page indicative';
-  IconData get icon =>
-      isPdf ? Icons.picture_as_pdf_outlined : Icons.description_outlined;
-  String get nature => kind.toLowerCase().startsWith('exemple') ||
-          kind.toLowerCase().startsWith('format')
-      ? '$kind · support pédagogique hors annales'
-      : kind;
+  final int page, end;
+  const _SourceDocument._(this.source, this.format, this.page, this.end);
 
-  final int page;
-  _Paper._(this.exam, this.series, this.subject, this.title, this.kind,
-      this.year, this.source, this.page, this.format);
-  String get label => exam == 'BEPC' ? 'BEPC · 3e' : 'BAC · $series';
-  factory _Paper.read(_Doc row) {
-    String read(String key) {
-      final v = (row[key] as String).trim();
-      if (v.isEmpty) throw const FormatException();
-      return v;
-    }
-
-    final exam = read('exam'), series = read('series');
-    final uri = Uri.parse(read('url'));
+  factory _SourceDocument.read(_Doc row, {bool range = false}) {
+    final uri = Uri.parse((row['url'] as String).trim());
     final page = row['page'] as int;
-    if (!['BEPC', 'BAC'].contains(exam) ||
-        uri.userInfo.isNotEmpty ||
+    final end = range ? row['end'] as int : page;
+    if (uri.userInfo.isNotEmpty ||
         uri.host.isEmpty ||
         !['http', 'https'].contains(uri.scheme) ||
-        page < 1) throw const FormatException();
+        page < 1 ||
+        end < page) {
+      throw const FormatException();
+    }
     final path = uri.path.toLowerCase();
     final type = (row['format'] ?? '').toString().toLowerCase();
     final format = path.endsWith('.pdf') || type == 'pdf'
@@ -77,11 +62,111 @@ class _Paper {
                 ['doc', 'docx', 'word'].contains(type)
             ? 'Word'
             : 'Document';
-    return _Paper._(exam, series, read('subject'), read('title'), read('kind'),
-        read('year'), uri, page, format);
+    return _SourceDocument._(uri, format, page, end);
+  }
+  bool get isPdf => format == 'PDF';
+  Uri get link => isPdf ? source.replace(fragment: 'page=$page') : source;
+  String get pageHint {
+    final span = page == end ? 'page $page' : 'pages $page–$end';
+    return isPdf ? 'PDF · $span' : '$format · $span · pagination indicative';
+  }
+
+  IconData get icon =>
+      isPdf ? Icons.picture_as_pdf_outlined : Icons.description_outlined;
+}
+
+class _Correction {
+  final _SourceDocument doc;
+  final String kind, note;
+  const _Correction._(this.doc, this.kind, this.note);
+  factory _Correction.read(_Doc row) {
+    final kind = (row['kind'] as String).trim();
+    if (!['corrigé', 'barème', 'corrigé partiel'].contains(kind))
+      throw const FormatException();
+    return _Correction._(_SourceDocument.read(row, range: true), kind,
+        (row['note'] as String).trim());
+  }
+  String get label => switch (kind) {
+        'corrigé' => 'Corrigé complet',
+        'barème' => 'Barème',
+        _ => 'Corrigé partiel'
+      };
+}
+
+class _Paper {
+  final String exam,
+      series,
+      subject,
+      title,
+      kind,
+      year,
+      warning,
+      session,
+      evidence;
+  final _SourceDocument doc;
+  final List<_Correction> corrections;
+  String get nature => kind.toLowerCase().startsWith('exemple') ||
+          kind.toLowerCase().startsWith('format')
+      ? '$kind · support pédagogique hors annales'
+      : kind;
+  bool get isSession => kind == 'annale';
+  bool get hasComplete => corrections.any((item) => item.kind == 'corrigé');
+  String get availability => corrections.isEmpty
+      ? 'Aucun corrigé ni barème référencé'
+      : corrections.map((c) => c.label).toSet().join(' · ');
+  _Paper._(
+      this.exam,
+      this.series,
+      this.subject,
+      this.title,
+      this.kind,
+      this.year,
+      this.doc,
+      this.corrections,
+      this.warning,
+      this.session,
+      this.evidence);
+  String get label => exam == 'BEPC' ? 'BEPC · 3e' : 'BAC · $series';
+  factory _Paper.read(_Doc row, {bool strict = false}) {
+    String read(String key) {
+      final v = (row[key] as String).trim();
+      if (v.isEmpty) throw const FormatException();
+      return v;
+    }
+
+    final exam = read('exam');
+    if (!['BEPC', 'BAC'].contains(exam)) throw const FormatException();
+    final corrections = <_Correction>[];
+    final linked = row['corrections'];
+    if (strict && linked != null && linked is! List)
+      throw const FormatException();
+    if (linked is List) {
+      for (final entry in linked) {
+        try {
+          corrections.add(_Correction.read(entry));
+        } catch (_) {
+          // A broken correction must not conceal an otherwise valid paper.
+          if (strict) rethrow;
+          _skippedCorrections++;
+        }
+      }
+    }
+    return _Paper._(
+        exam,
+        read('series'),
+        read('subject'),
+        read('title'),
+        read('kind'),
+        read('year'),
+        _SourceDocument.read(row),
+        corrections,
+        (row['warning'] as String?)?.trim() ?? '',
+        (row['session'] as String?)?.trim() ?? '',
+        (row['evidence'] as String?)?.trim() ?? '');
   }
 }
 
+int _skippedCorrections = 0;
 List<_Paper>? _papers;
 int _skippedPapers = 0;
 Future<void> preloadStudentPapers({AssetBundle? bundle}) async {
@@ -91,6 +176,7 @@ Future<void> preloadStudentPapers({AssetBundle? bundle}) async {
             await (bundle ?? rootBundle).loadString('assets/epreuves.json'))
         as List;
     final valid = <_Paper>[];
+    _skippedCorrections = 0;
     for (final row in rows) {
       try {
         valid.add(_Paper.read(row));
@@ -106,6 +192,49 @@ Future<void> preloadStudentPapers({AssetBundle? bundle}) async {
 }
 
 extension _PaperBrowser on _StudentState {
+  Widget paperWarning(_Paper paper) => Card(
+      color: Theme.of(context).colorScheme.errorContainer,
+      child: Padding(
+          padding: const EdgeInsets.all(16),
+          child:
+              Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            const Row(children: [
+              Icon(Icons.warning_amber_rounded),
+              SizedBox(width: 8),
+              Expanded(
+                  child: Text('Attention · Erreur signalée',
+                      style: TextStyle(fontWeight: FontWeight.bold)))
+            ]),
+            const SizedBox(height: 8),
+            Text(paper.warning)
+          ])));
+
+  Future<void> updatePaperFeed() async {
+    if (busy || !s.current) return;
+    busy = true;
+    refresh(save: false);
+    try {
+      final rows = await widget.paperFeed();
+      if (rows.isEmpty) throw const FormatException();
+      final ready = [for (final row in rows) _Paper.read(row, strict: true)];
+      if (!mounted || !s.current) return;
+      _papers = ready;
+      _skippedPapers = 0;
+      _skippedCorrections = 0;
+      examsView.start = 0;
+      examsView.paper = null;
+      notice('Catalogue actualisé · ${ready.length} références.');
+    } catch (_) {
+      if (mounted)
+        notice(_papers == null
+            ? 'Catalogue indisponible. Réessaie plus tard.'
+            : 'Actualisation impossible. Le catalogue précédent reste disponible.');
+    } finally {
+      busy = false;
+      refresh(save: false);
+    }
+  }
+
   Widget choosePaper(String name, List<String> options, String? selected,
       void Function(String?) update) {
     return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -125,6 +254,60 @@ extension _PaperBrowser on _StudentState {
     ]);
   }
 
+  List<Widget> sourceActions(_SourceDocument doc) => [
+        panel(doc.pageHint,
+            'Source · ${doc.link.host}\nColle le lien dans ton navigateur. ${doc.isPdf ? 'Si le lecteur ignore le repère, ouvre la page ${doc.page} du PDF.' : 'Pagination indicative, susceptible de changer selon le logiciel de lecture.'}',
+            child: SelectableText(doc.link.toString())),
+        action('Copier le lien ${doc.format}', () async {
+          try {
+            await Clipboard.setData(ClipboardData(text: doc.link.toString()));
+            if (mounted) notice('Lien copié · page ${doc.page}');
+          } catch (_) {
+            if (mounted) notice('Sélectionne le lien pour le copier.');
+          }
+        }),
+      ];
+
+  List<Widget> correctionBrowser(_Paper p) {
+    final selected =
+        step.clamp(0, p.corrections.isEmpty ? 0 : p.corrections.length - 1);
+    final correction = p.corrections.isEmpty ? null : p.corrections[selected];
+    return [
+      panel(p.title, '${p.label} · ${p.subject} · ${p.year}\n${p.nature}',
+          icon: Icons.fact_check_outlined),
+      if (p.warning.isNotEmpty) paperWarning(p),
+      if (correction == null)
+        panel('Aucun corrigé ni barème référencé',
+            'Aucune solution n’est associée à ce document dans le catalogue.')
+      else ...[
+        if (p.corrections.length > 1)
+          Wrap(spacing: 8, runSpacing: 4, children: [
+            for (final entry in p.corrections.asMap().entries)
+              ChoiceChip(
+                  label: Text('${entry.key + 1} · ${entry.value.label}'),
+                  selected: entry.key == selected,
+                  onSelected: (_) {
+                    step = entry.key;
+                    refresh(save: false);
+                  })
+          ]),
+        panel(
+            correction.label,
+            [
+              if (correction.kind == 'barème')
+                'Ce document indique la répartition des points. Il ne vaut pas corrigé complet.',
+              if (correction.kind == 'corrigé partiel')
+                'Cette référence couvre une partie du sujet.',
+              if (correction.note.isNotEmpty) correction.note,
+            ].join('\n'),
+            icon: correction.doc.icon),
+        ...sourceActions(correction.doc),
+      ],
+      link(45, 'Revoir le sujet'),
+      link(41, 'Retour au catalogue'),
+    ];
+  }
+
   List<Widget> paperBrowser() {
     final all = _papers;
     final v = examsView;
@@ -132,12 +315,13 @@ extension _PaperBrowser on _StudentState {
       return [
         panel('Index indisponible',
             'Les références n’ont pas pu être chargées. Les exercices locaux restent accessibles.'),
+        action('Actualiser les références', busy ? null : updatePaperFeed),
         action('Réessayer', () async {
           await preloadStudentPapers();
           refresh(save: false);
         })
       ];
-    if (id == 45) {
+    if (id == 45 || id == 46) {
       final p = v.paper;
       if (p == null)
         return [
@@ -145,20 +329,19 @@ extension _PaperBrowser on _StudentState {
               'Choisis un document dans le catalogue pour consulter sa source.'),
           link(41)
         ];
+      if (id == 46) return correctionBrowser(p);
       return [
         panel(p.title, '${p.label} · ${p.subject} · ${p.year}\n${p.nature}',
-            icon: p.icon),
-        panel(p.pageHint,
-            'Source · ${p.link.host}\nColle le lien dans ton navigateur. ${p.isPdf ? 'Si le lecteur ignore le repère, ouvre la page ${p.page} du PDF.' : 'Pagination indicative, susceptible de changer selon le logiciel de lecture.'}',
-            child: SelectableText(p.link.toString())),
-        action('Copier le lien ${p.format}', () async {
-          try {
-            await Clipboard.setData(ClipboardData(text: p.link.toString()));
-            if (mounted) notice('Lien copié · page ${p.page}');
-          } catch (_) {
-            if (mounted) notice('Sélectionne le lien pour le copier.');
-          }
-        }),
+            icon: p.doc.icon),
+        if (p.warning.isNotEmpty) paperWarning(p),
+        if (p.isSession && (p.session.isNotEmpty || p.evidence.isNotEmpty))
+          panel('Identification de la session',
+              [p.session, p.evidence].where((e) => e.isNotEmpty).join('\n')),
+        ...sourceActions(p.doc),
+        panel('Corrigés et barèmes', p.availability,
+            child: action(
+                'Consulter les références de correction', () => go(46),
+                secondary: true)),
         link(41, 'Retour au catalogue'),
       ];
     }
@@ -180,7 +363,9 @@ extension _PaperBrowser on _StudentState {
     final results = dated
         .where((p) =>
             (v.subject == null || p.subject == v.subject) &&
-            '${p.title} ${p.subject} ${p.year} ${p.nature} ${p.label} ${p.link.host}'
+            (!v.sessionsOnly || p.isSession) &&
+            (!v.completeOnly || p.hasComplete) &&
+            '${p.title} ${p.subject} ${p.year} ${p.nature} ${p.label} ${p.doc.link.host}'
                 .toLowerCase()
                 .contains(query))
         .toList();
@@ -205,10 +390,32 @@ extension _PaperBrowser on _StudentState {
       if (v.exam == 'BAC' && missing.isNotEmpty)
         Text(
             'Aucune référence pour les séries suivantes · ${missing.join(', ')}.'),
+      Wrap(spacing: 8, children: [
+        FilterChip(
+            label: const Text('Sujets de session'),
+            selected: v.sessionsOnly,
+            onSelected: (value) {
+              v.sessionsOnly = value;
+              v.start = 0;
+              v.paper = null;
+              refresh(save: false);
+            }),
+        FilterChip(
+            label: const Text('Avec corrigé complet'),
+            selected: v.completeOnly,
+            onSelected: (value) {
+              v.completeOnly = value;
+              v.start = 0;
+              v.paper = null;
+              refresh(save: false);
+            }),
+      ]),
+      if (_skippedCorrections > 0)
+        Text(
+            '$_skippedCorrections références de correction invalides écartées.'),
       if (_skippedPapers > 0)
         Text('$_skippedPapers fiches invalides écartées.'),
-      if (results.isNotEmpty &&
-          !results.any((p) => p.kind.toLowerCase().startsWith('annale')))
+      if (results.isNotEmpty && !results.any((p) => p.isSession))
         const Text(
             'Aucune annale référencée pour cette sélection. Les exemples et formats ne constituent pas des sujets de sessions passées.'),
       if (id == 42)
@@ -240,19 +447,26 @@ extension _PaperBrowser on _StudentState {
             v.start = 0;
             refresh(save: false);
           }),
+      action('Actualiser les références', busy ? null : updatePaperFeed,
+          secondary: true),
       if (results.isEmpty)
-        panel('Aucun sujet référencé',
-            'Aucun document ne correspond à cette sélection. Les exercices locaux sont distincts du catalogue.')
+        panel(
+            'Aucun sujet référencé',
+            v.completeOnly
+                ? 'Aucun corrigé complet ne correspond à cette sélection. Les barèmes et corrigés partiels sont exclus de ce filtre.'
+                : v.sessionsOnly
+                    ? 'Aucune annale ne correspond à cette sélection. Les exemples et les formats sont exclus.'
+                    : 'Aucun document ne correspond à cette sélection. Les exercices locaux sont distincts du catalogue.')
       else ...[
         Text(
             '${results.length} ${results.length == 1 ? 'référence' : 'références'} · page ${offset ~/ 8 + 1} sur ${(results.length + 7) ~/ 8}'),
         for (final p in results.skip(offset).take(8))
           tile(p.title,
-              '${p.label} · ${p.subject} · ${p.year}\n${p.nature} · ${p.pageHint}',
+              '${p.label} · ${p.subject} · ${p.year}\n${p.nature} · ${p.doc.pageHint}\n${p.availability}',
               () {
             v.paper = p;
             go(45);
-          }, icon: p.icon),
+          }, icon: p.doc.icon),
         Wrap(spacing: 8, children: [
           if (offset > 0)
             action('Précédent', () {

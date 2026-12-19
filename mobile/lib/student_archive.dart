@@ -27,7 +27,7 @@ extension _Archive on _StudentState {
   String get archiveLabel =>
       '${s.exam}:${s.value('archiveYear', '2025')}:${s.exam == 'BAC' ? s.value('archiveSeries', 'A1') : ''}';
   List<Widget> archive() {
-    if (id <= 45) {
+    if (id <= 46) {
       return [
         Wrap(spacing: 8, children: [
           ChoiceChip(
