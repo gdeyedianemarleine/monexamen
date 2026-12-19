@@ -1,0 +1,47 @@
+name: Publier une préversion Android
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: Numéro de l’exécution APK Android sur main
+        required: true
+        type: string
+      sha256:
+        description: Empreinte SHA-256 de l’APK vérifié
+        required: true
+        type: string
+permissions:
+  actions: read
+  contents: write
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      RUN_ID: ${{ inputs.run_id }}
+      SHA256: ${{ inputs.sha256 }}
+    steps:
+      - name: Vérifier la provenance et l’intégrité de l’APK connecté
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$RUN_ID" =~ ^[0-9]+$ && "$SHA256" =~ ^[a-f0-9]{64}$ ]]
+          info=$(gh api "repos/$GH_REPO/actions/runs/$RUN_ID")
+          jq -e '.path == ".github/workflows/android.yml" and .head_branch == "main" and .conclusion == "success" and (.event == "push" or .event == "workflow_dispatch") and .head_repository.id == .repository.id' <<< "$info"
+          echo "COMMIT=$(jq -r .head_sha <<< "$info")" >> "$GITHUB_ENV"
+          gh run download "$RUN_ID" -n mission-android-recette -D build
+          printf '%s  build/app-release.apk\n' "$SHA256" | sha256sum -c -
+      - name: Publier le fichier installable et son empreinte
+        shell: bash
+        run: |
+          set -euo pipefail
+          apk="MISSION-Android-$RUN_ID.apk"
+          mv build/app-release.apk "$apk"
+          sha256sum "$apk" > "$apk.sha256"
+          gh release create "android-$RUN_ID" --target "$COMMIT" --prerelease \
+            --title "MISSION BEPC & BAC · Android connecté · $RUN_ID" \
+            --notes "APK de test connecté à Vercel, signé avec une clé Android Debug. Utilisez des comptes fictifs. Les mises à jour entre signatures différentes sont incompatibles. Sauvegardez vos données avant toute désinstallation. [Compilation GitHub Actions](https://github.com/$GH_REPO/actions/runs/$RUN_ID)." \
+            "$apk" "$apk.sha256"
