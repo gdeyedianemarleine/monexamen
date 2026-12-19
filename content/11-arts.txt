@@ -1,0 +1,63 @@
+11|BEPC|Valeurs et contraste
+Organiser cinq valeurs pour rendre un motif lisible.
+Un club prépare une affiche qui sera photocopiée en noir et blanc. Les lettres disparaissent sur le fond.
+Distinguer clair et sombre.
+Sur papier, compare du gris clair et du gris foncé sur un fond blanc.
+La valeur décrit le degré de clarté. Le contraste de valeurs dépend de l’écart entre une forme et son environnement. Une différence de teinte seule peut disparaître en gris.
+Un titre très sombre sur fond presque blanc conserve un contraste fort lors d’une photocopie.
+Comment comparer deux valeurs colorées ?|Observe leur conversion en niveaux de gris.
+Trace cinq cases. Laisse la première blanche, noircis la dernière et intercale trois gris de plus en plus foncés.
+Dessine la même feuille en gris moyen sur deux fonds opposés. Compare sa perception à distance.
+Pour une lecture rapide, teste la différence de clarté entre texte et fond.
+Quel couple produit le plus fort contraste de valeurs ?|Noir et blanc|Deux gris proches|Deux blancs identiques|Le noir et le blanc occupent les extrêmes de l’échelle choisie.
+Quel terme désigne le degré de clarté d’un ton ?|valeur|La valeur situe un ton entre le clair et le sombre.
+Si tu ne vois plus le motif de loin, rapproche son fond et sa forme des extrêmes opposés de ta gamme.
+Construis une affiche monochrome avec un titre dominant et deux informations secondaires.
+
+11|BEPC|Cadrage et point de vue
+Comparer l’effet de deux cadrages sur un même motif.
+Une élève dessine une calebasse posée sur une table dans une cour. Elle doit montrer soit la cour, soit les motifs gravés.
+Repérer les limites du format.
+Forme un cadre avec deux bandes de papier et déplace-le sur un croquis.
+Le cadrage sélectionne les éléments visibles. Un plan large laisse lire l’environnement tandis qu’un cadrage serré privilégie un détail. Le point de vue désigne la position d’observation.
+Pour présenter la cour, inclus la table et l’arrière-plan. Pour décrire la gravure, fais occuper au motif une grande partie du cadre.
+Qu’est-ce qu’une vue en plongée ?|Un regard dirigé du haut vers le bas.
+Dessine deux rectangles identiques. Place une calebasse miniature dans le premier puis agrandis-la jusqu’aux bords dans le second.
+Ajoute un troisième dessin vu de dessus et décris ce qui devient visible dans le récipient.
+Choisis ce que tu montres et d’où tu le regardes selon ton intention.
+Quel cadrage facilite la lecture d’une petite gravure ?|Un cadrage serré sur la gravure|Une vue lointaine de la cour|Un cadre excluant l’objet|Le détail doit occuper assez de surface pour être identifiable.
+Quel terme complète « vue en … » pour un regard dirigé vers le bas ?|plongée|La plongée situe le regard au-dessus du sujet.
+Si tu confonds cadrage et point de vue, garde les pieds immobiles et change seulement les limites du cadre.
+Raconte une action en trois cadrages successifs sans ajouter de texte.
+
+11|BAC|Perspective à un point de fuite
+Construire un couloir en perspective frontale.
+Pour un projet de décor, représente une galerie scolaire vue dans l’axe, sans incliner le regard.
+Tracer des parallèles et reconnaître la ligne d’horizon.
+Observe les bords au sol d’un couloir. Semblent-ils rester également espacés au loin ?
+Dans cette perspective frontale, les parallèles orientées dans la profondeur vers laquelle on regarde convergent sur l’image vers un point de fuite situé sur la ligne d’horizon. Les verticales du décor restent verticales.
+Trace l’horizon, marque le point central puis relie les quatre coins du format à ce point. Un rectangle frontal inscrit entre les fuyantes forme le mur du fond.
+Où placer l’horizon ?|À hauteur du regard de l’observateur dans la scène.
+Ajoute les montants verticaux d’une porte. Aligne son bord supérieur parallèle au couloir vers le même point de fuite.
+Dessine une seconde porte plus lointaine. Prolonge les lignes de profondeur pour vérifier leur convergence.
+Chaque famille de droites parallèles partage une direction. Dans ce cadre frontal, la profondeur possède un point de fuite unique.
+Quelles lignes convergent vers le point central dans cette construction ?|Les bords du couloir allant vers le fond|Tous les montants verticaux|Les horizontales du mur frontal|Seules les arêtes dans la direction de profondeur choisie fuient vers ce point.
+Complète « point de … » pour la convergence apparente des fuyantes.|fuite|Le point de fuite représente la direction commune des parallèles en profondeur.
+Si le mur penche, contrôle d’abord les verticales, puis vérifie les fuyantes à la règle.
+Change la hauteur de l’horizon et compare la part de plafond et de sol visible.
+
+11|BAC|Hiérarchie visuelle et composition
+Justifier une composition graphique à partir de l’ordre de lecture.
+Une exposition de travaux d’élèves nécessite une affiche avec nom, date et lieu. Toutes les informations ont la même taille.
+Reconnaître formes, texte et espace vide.
+Montre ton croquis brièvement à un camarade. Quel élément retient-il en premier ?
+La hiérarchie visuelle organise l’attention par la taille, le contraste, la position et l’espace libre. Le regroupement rapproche les éléments liés et les marges facilitent la lecture.
+Un nom très lisible placé en haut, puis une date contrastée et un lieu aligné forment un parcours possible. Le blanc sépare les groupes.
+Le point focal doit-il toujours être au centre ?|Non. Un fort contraste peut attirer le regard ailleurs.
+Dessine trois rectangles pour le titre, l’image et les informations. Réduis le dernier tout en conservant une taille lisible.
+Réalise deux miniatures, l’une centrée et l’autre asymétrique. Note le premier élément vu par deux observateurs.
+Relie chaque choix graphique à une intention, puis teste son effet.
+Quel choix crée le plus directement une priorité de lecture du titre ?|Augmenter sa taille et l’isoler|Uniformiser tous les éléments|Superposer les informations sans espace|La différence de taille et le dégagement distinguent le titre des éléments secondaires.
+Complète « point … » pour désigner la zone principale d’attention.|focal|Le point focal est la zone vers laquelle la composition oriente prioritairement le regard.
+Si plusieurs zones rivalisent, retire un effet décoratif secondaire puis compare les versions à petite échelle.
+Conserve les essais dans ton portfolio et rédige une justification du choix final.

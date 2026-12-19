@@ -1,0 +1,37 @@
+{
+  "subjects": [
+    "Mathématiques",
+    "Physique-Chimie",
+    "Sciences de la Vie et de la Terre",
+    "Français",
+    "Anglais",
+    "Espagnol",
+    "Allemand",
+    "Histoire-Géographie",
+    "EDHC",
+    "Philosophie",
+    "Arts plastiques",
+    "Éducation musicale",
+    "EPS"
+  ],
+  "types": {
+    "situation": "Situation d’apprentissage",
+    "objective": "Objectif",
+    "prior": "Prérequis",
+    "discovery": "Découverte",
+    "text": "Explication",
+    "definition": "Définition",
+    "example": "Exemple résolu",
+    "guided": "Exercice guidé",
+    "card": "Carte mémoire",
+    "lab": "Laboratoire interactif",
+    "scale": "Proportionnalité",
+    "practice": "Application",
+    "summary": "Synthèse",
+    "choice": "QCM",
+    "boolean": "Vrai ou faux",
+    "gap": "Texte à trous",
+    "remedy": "Remédiation",
+    "next": "Pour aller plus loin"
+  }
+}

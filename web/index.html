@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Mission BEPC & BAC · Studio pédagogique</title
+  ><link href="/style.css" rel="stylesheet" />
+  <link href="/lab.css" rel="stylesheet" />
+  <header>
+    <b class="brand"
+      ><svg width="36" height="36" viewBox="0 0 36 36">
+        <rect width="36" height="36" rx="11" fill="#493bd1" />
+        <path
+          fill="white"
+          d="M6 10Q13 9 17 14V28Q13 23 6 24M30 10Q23 9 19 14V28Q23 23 30 24"
+        />
+        <circle cx="18" cy="8" r="3" fill="#ffc251" />
+      </svg>
+      MISSION BEPC & BAC</b
+    >
+    <nav>
+      <button id="studio">Studio</button
+      ><button id="library">Bibliothèque</button>
+      <button id="samples">Cours modèles</button
+      ><button id="lab">Laboratoire</button>
+    </nav>
+    <button id="login">Connexion</button>
+  </header>
+  <main id="root"></main>
+  <dialog>
+    <form method="dialog">
+      <h2>Accès pédagogique</h2>
+      <label
+        >Clé auteur ou relecteur<input
+          type="password"
+          id="key"
+          autocomplete="off"
+      /></label>
+      <footer>
+        <button value="cancel">Annuler</button
+        ><button class="primary" value="ok">Se connecter</button>
+      </footer>
+    </form>
+  </dialog>
+  <div role="status" id="toast"></div>
+  <input type="file" hidden id="file" accept=".json" />
+  <script type="module" src="/app.js"></script>
+</html>

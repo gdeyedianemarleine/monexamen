@@ -1,0 +1,63 @@
+1|BEPC|Équations et balance
+Isoler l’inconnue dans une équation du premier degré et vérifier la solution.
+À Man, trois cahiers identiques et une règle à 150 F coûtent 900 F. Quel est le prix d’un cahier en F CFA ?
+Calculer avec les quatre opérations et lire 3x comme trois fois x.
+Dessine une balance avec trois sachets et 150 à gauche, 900 à droite. Que retirer de chaque plateau ?
+Ajouter ou retrancher le même nombre aux deux membres conserve les solutions. On peut ensuite diviser les deux membres par le même nombre non nul.
+3x + 150 = 900 donne 3x = 750, puis x = 250. Vérification dans le prix initial, 3 × 250 + 150 = 900.
+Que faire du terme −7 dans 4x − 7 = 13 ?|Ajouter 7 aux deux membres pour obtenir 4x = 20.
+Résous 4x − 7 = 13. Divise 20 par 4 puis contrôle que 4 × 5 − 7 redonne 13.
+Une livraison coûte 500 F en plus de deux repas identiques. Le total est 2 100 F. Écris l’équation et contrôle si 800 F convient.
+Supprime le terme constant, divise par le coefficient de x et vérifie dans l’égalité de départ.
+Quelle égalité équivaut à 5x + 4 = 24 ?|5x = 20|5x = 28|x = 20|On soustrait 4 de chaque côté. Le coefficient 5 reste présent jusqu’à la division.
+Dans 6x − 3 = 39, x vaut … Écris un entier.|7|6x = 42, donc x = 7. Le contrôle donne 6 × 7 − 3 = 39.
+Si tu inverses un signe, écris l’opération sous les deux plateaux au lieu de déplacer le terme mentalement.
+Modélise le cas où deux vendeurs proposent 250x + 100 et 200x + 300 F. Cherche la quantité donnant le même prix.
+
+1|BEPC|Pythagore et diagonales
+Calculer une longueur manquante dans un triangle rectangle.
+Une cour rectangulaire mesure 12 m sur 5 m. Une ligne de craie doit relier deux coins opposés.
+Reconnaître un angle droit et calculer un carré et une racine carrée.
+Trace le rectangle et la diagonale. Où se trouve l’angle droit dans chacun des deux triangles ?
+Si ABC est rectangle en A, le côté BC, opposé à A, est l’hypoténuse. Alors BC² = AB² + AC². Toutes les longueurs doivent avoir la même unité.
+La diagonale d vérifie d² = 12² + 5² = 169. Comme d est positive, d = 13 m.
+Quel côté doit être le plus long ?|L’hypoténuse, en face de l’angle droit.
+Pour une hypoténuse de 10 cm et un côté de 6 cm, soustrais 36 à 100 puis prends la racine. Tu obtiens 8 cm.
+Dessine un cadre de côtés 9 et 12 cm. Vérifie si une baguette de 15 cm rejoint exactement les coins opposés.
+Identifie l’hypoténuse avant de choisir entre addition et soustraction des carrés.
+Dans un triangle rectangle en C, quelle égalité est juste ?|AB² = AC² + BC²|AC² = AB² + BC²|AB = AC + BC|AB est opposé à l’angle droit C. Ce sont les carrés qui s’additionnent.
+Avec deux côtés perpendiculaires de 8 et 15 m, l’hypoténuse mesure … m. Écris un entier.|17|64 + 225 = 289 et 17² = 289.
+Si le résultat est plus court qu’un côté de l’angle droit, revois la position de l’hypoténuse et la racine finale.
+Utilise la réciproque de Pythagore pour tester un triangle de côtés 7, 24 et 25 cm.
+
+1|BAC|Dérivée et tangente
+Déterminer la pente et l’équation de la tangente à une courbe.
+Le profil d’une maquette est modélisé par f(x) = x² + 1. On veut poser une règle tangente au point d’abscisse 2.
+Développer un carré et identifier le coefficient directeur d’une droite.
+Compare les pentes entre les abscisses 2 et 3, puis 2 et 2,1. Vers quel nombre semblent-elles tendre ?
+Pour f dérivable en a, f′(a) est la limite du quotient [f(a+h) − f(a)] / h quand h tend vers 0, h non nul. La tangente a pour équation y = f(a) + f′(a)(x − a).
+Ici [f(2+h) − f(2)] / h = 4 + h. La limite est 4. Comme f(2) = 5, la tangente est y = 5 + 4(x − 2) = 4x − 3.
+Quelle différence entre f(a) et f′(a) ?|La première valeur donne la hauteur du point et la seconde la pente locale.
+Pour g(x) = 3x² − x, utilise (x²)′ = 2x. Vérifie g′(x) = 6x − 1 puis g′(1) = 5.
+Trouve la tangente à g en 1 et vérifie qu’elle passe par (1, 2). Compare son ordonnée à celle de la courbe en 1,1.
+La pente et un point déterminent la tangente. Son approximation est locale.
+Pour f(x) = x², quelle tangente en 3 ?|y = 6x − 9|y = 9x − 6|y = 6x + 9|La pente est 6 et le point est (3, 9). Développe 9 + 6(x − 3).
+Si f(x) = 2x² + 5x, combien vaut f′(2) ? Écris un entier.|13|La dérivée est 4x + 5, donc 8 + 5 = 13.
+Si la droite ne passe pas par le point attendu, remplace x par a avant de développer et vérifie que le terme en x − a disparaît.
+Étudie le signe de 4x + 5 pour en déduire les intervalles de variation de 2x² + 5x.
+
+1|BAC|Suites géométriques et croissance
+Passer d’une évolution à taux constant à une formule explicite.
+Un club de lecture imagine augmenter de 20 % chaque année un fonds initial de 500 livres. On étudie le modèle avant tout arrondi.
+Convertir un pourcentage et calculer une puissance.
+Calcule 20 % de 500 puis 20 % de 600. Pourquoi les deux accroissements diffèrent-ils ?
+Avec un taux t en écriture décimale, le coefficient est q = 1 + t. Si u₀ est la valeur initiale et uₙ₊₁ = q × uₙ, alors uₙ = u₀ × qⁿ.
+Le coefficient vaut 1,2. Après deux ans, 500 × 1,2² = 720 livres. Une addition fixe de 100 donnerait seulement 700.
+Quel coefficient décrit une baisse de 15 % ?|1 − 0,15 = 0,85.
+Un stock de 400 unités diminue de 10 % par an. Multiplie deux fois par 0,9 et vérifie que tu obtiens 324.
+Compare une hausse de 10 % suivie d’une baisse de 10 % à une stabilité sur une base de 1 000. Explique l’écart.
+Une même variation relative répétée multiplie la valeur précédente par une constante.
+Une suite commence à u₁ = 7 et double à chaque rang. Quelle formule convient ?|7 × 2ⁿ⁻¹|7 × 2ⁿ|7 + 2(n − 1)|De 1 à n il y a n − 1 passages. Vérifie en remplaçant n par 1.
+Un effectif initial de 80 augmente deux fois de 25 %. Effectif final en chiffres ?|125|80 × 1,25 = 100, puis 100 × 1,25 = 125.
+Trace les cases u₀, u₁, u₂ et inscris le multiplicateur sur chaque flèche pour compter les exposants.
+À la calculatrice, cherche le premier rang auquel 500 × 1,2ⁿ dépasse 1 000.

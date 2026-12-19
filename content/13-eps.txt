@@ -1,0 +1,63 @@
+13|BEPC|Observer un relais
+Identifier les conditions d’une transmission organisée du témoin.
+Sur un schéma de relais, le deuxième coureur démarre sans repère et reçoit le témoin après la zone prévue.
+Reconnaître la zone matérialisée et le sens de course.
+Entoure le témoin et marque l’endroit où il passe d’une main à l’autre.
+En relais avec témoin, les membres de l’équipe se transmettent l’objet dans une zone définie par le règlement de l’épreuve. L’observation porte notamment sur sa position pendant la transmission.
+Sur un dessin, si l’échange commence et finit au milieu de la zone, le critère de position est respecté. Si la prise se termine après la limite, il ne l’est pas.
+Quel objet sert de repère central pour juger l’échange ?|Le témoin passant d’un relayeur au suivant.
+Trace deux limites et un sens de course. Dessine le témoin avant, pendant et après l’échange.
+Sur papier, compare une transmission complète dans la zone et une autre après la limite. Indique la différence déterminante.
+Coordination et respect de la zone comptent ensemble. Toute pratique doit suivre les consignes de l’enseignant.
+Quel échange respecte le critère de zone ?|Celui entièrement dans la zone|Celui commencé après la zone|Celui achevé avant la zone|La position du témoin pendant l’échange doit respecter les limites fixées.
+Comment appelle-t-on l’objet transmis dans ce relais ?|témoin|Le témoin matérialise la continuité de la course entre les relayeurs.
+Si tu regardes seulement les pieds du coureur, représente séparément la trajectoire du témoin.
+Conçois une fiche d’observation des échanges pour une séance encadrée par l’enseignant.
+
+13|BEPC|Se démarquer dans un jeu collectif
+Choisir un déplacement qui ouvre une ligne de passe.
+Sur un tableau tactique, A porte le ballon. Un défenseur se trouve directement entre A et son partenaire B.
+Lire un plan de terrain et reconnaître partenaires et adversaires.
+Trace le segment AB. Un adversaire peut-il intercepter cette passe ?
+Se démarquer consiste à se rendre disponible dans un espace libre en tenant compte du règlement. Un déplacement latéral peut ouvrir une ligne de passe et donner une solution au porteur.
+B se déplace vers un espace libre sur le côté. La nouvelle ligne reliant A à B contourne la position du défenseur sur le dessin.
+Une ligne libre garantit-elle la réussite de la passe ?|Non. Les joueurs bougent et le moment de la passe compte.
+Dessine un triangle avec A, B et un partenaire C. Marque les deux options possibles pour A et barre la ligne bloquée.
+Déplace le défenseur sur le schéma puis propose une autre solution sans sortir des limites.
+Observe l’espace, propose un appui et réévalue la position des adversaires.
+Quel choix favorise une passe sur ce schéma ?|Se déplacer dans un espace libre visible|Rester caché derrière le défenseur|Sortir du terrain|Le déplacement ouvre une ligne directe vers le partenaire tout en respectant les limites.
+Complète « se … » pour devenir disponible à distance du défenseur.|démarquer|Se démarquer permet d’offrir une solution de passe.
+Si ton trait passe encore sur l’adversaire, déplace le point de réception sur le dessin avant de retracer le segment.
+Compare deux solutions tactiques en précisant les règles du jeu choisi avec ton enseignant.
+
+13|BAC|Vitesse moyenne et allure
+Calculer une vitesse sur plusieurs portions de durées différentes.
+Une course fictive comprend 100 m en 20 s puis 100 m en 30 s. L’équipe analyse ces données sur papier.
+Additionner des distances et des durées dans les mêmes unités.
+Les deux portions durent-elles le même temps ? Peut-on simplement faire la moyenne des deux vitesses ?
+La vitesse moyenne sur un parcours est la distance totale divisée par la durée totale. Pour convertir des m/s en km/h, multiplie par 3,6.
+200 m en 50 s donnent 4 m/s, soit 14,4 km/h. La moyenne simple des deux vitesses de portion ne tient pas compte des durées inégales.
+Comment exprimer la durée pour une distance donnée à vitesse constante ?|Divise la distance par la vitesse dans des unités compatibles.
+À 4 m/s, calcule le temps théorique de 400 m. Vérifie 100 s, soit 1 min 40 s.
+Compare sur papier deux parcours de 300 m terminés en 60 s et 75 s. Ces données ne constituent pas un objectif d’entraînement.
+Pour le bilan global, additionne les distances et les temps avant la division.
+Quelle distance correspond à 5 m/s pendant 30 s ?|150 m|6 m|35 m|Distance = vitesse × durée. Les secondes se simplifient dans le produit.
+Quelle vitesse en m/s pour 240 m parcourus en 60 s ? Donne un entier.|4|La distance divisée par la durée donne 240/60 = 4 m/s.
+Si tu obtiens des secondes par mètre, vérifie l’ordre du quotient et les unités.
+Trace un graphique distance-temps pour les deux portions initiales et compare les pentes.
+
+13|BAC|Analyser une stratégie de jeu
+Interpréter des proportions de réussite avant une décision tactique.
+Sur deux séquences fictives, l’équipe réussit 12 passes courtes sur 15 et 6 passes longues sur 10.
+Calculer un pourcentage et distinguer tentative et réussite.
+Quelle autre information faudrait-il pour évaluer la progression vers le but ?
+Le taux de réussite rapporte les actions réussies au nombre de tentatives du même type. L’interprétation dépend aussi de la zone, de l’opposition et du bénéfice de l’action.
+Les passes courtes réussissent à 80 % et les longues à 60 %. L’écart est de 20 points de pourcentage. Les données ne disent pas combien d’occasions sont créées.
+Des passes plus sûres sont-elles toujours les plus efficaces offensivement ?|Non. Une passe peut être réussie sans faire progresser l’équipe.
+Calcule le taux global à partir de 18 réussites sur 25 tentatives. Vérifie 72 %.
+Sur papier, ajoute aux deux catégories une colonne « occasion créée » et explique ce que tu comparerais avant de conseiller une stratégie.
+Définis l’indicateur et examine ses limites avant de proposer une décision.
+Quel renseignement complète le mieux le taux pour évaluer l’attaque ?|Les occasions de tir après chaque type de passe|La couleur des maillots|Le numéro du ballon|Le nombre d’occasions aide à apprécier le bénéfice offensif au-delà de la passe réussie.
+Sur 20 passes, 15 sont réussies. Quel est le pourcentage de réussite ? Donne le nombre sans symbole.|75|15/20 = 0,75. Multiplier par 100 donne 75 %.
+Si tu mélanges les catégories, reconstruis un tableau avec une ligne par type et deux colonnes pour tentatives et réussites.
+Prépare une grille anonyme pour observer une prochaine séquence avec l’accord et les consignes de l’enseignant.

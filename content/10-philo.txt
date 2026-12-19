@@ -1,0 +1,63 @@
+10|BAC|Du thème à la thèse
+Distinguer une notion, une question et une position défendable.
+Trois fiches portent « la liberté », « Peut-on être libre ensemble ? » et « La liberté exige le respect d’autrui ».
+Identifier une phrase affirmative et une interrogation.
+Laquelle de ces fiches peut recevoir directement une objection ?
+Le thème délimite un domaine. La question ouvre un problème. Une thèse propose une réponse défendable avec des raisons qui appellent discussion.
+« La liberté exige le respect d’autrui » est une thèse. On peut l’appuyer en montrant que la domination de chacun par le plus fort ruinerait la liberté commune.
+Une affirmation est-elle déjà une démonstration ?|Non. Il faut encore en justifier les prémisses et le raisonnement.
+Transforme le thème « le travail » en question sur l’autonomie puis propose une réponse contestable et motivée.
+Donne deux réponses opposées à la question des fiches et argumente chacune en une phrase.
+Repère le sujet, la difficulté puis la position soutenue.
+Quel énoncé constitue une thèse ?|Le doute peut renforcer le savoir.|Le savoir|Faut-il douter ?|Une affirmation discutable avance une position. Les autres propositions sont un thème et une question.
+Comment nomme-t-on la position centrale défendue dans un texte philosophique ?|thèse|La thèse condense la réponse que les arguments viennent soutenir.
+Si tu cites seulement un mot, demande-toi ce que l’auteur en affirme exactement.
+Analyse une page étudiée en classe et associe à la thèse deux arguments précis.
+
+10|BAC|Contre-exemples et portée
+Évaluer la force logique d’une objection à un énoncé universel.
+« Toutes les règles empêchent la liberté », affirme un participant à un débat. Examine les règles de prise de parole.
+Reconnaître les quantificateurs tous et certains.
+Une règle qui protège le droit de parler pourrait-elle gêner et permettre des libertés différentes ?
+Pour réfuter « tous les A sont B », il suffit d’établir un A qui ne soit pas B au sens retenu. Cela ne prouve pas que tous les A sont dépourvus de B.
+« Tous les nombres premiers sont impairs » est réfuté par 2, premier et pair. Le nombre 3 montre que d’autres premiers restent impairs.
+Que suffit-il d’établir contre « aucun A n’est B » ?|Un seul exemple qui soit à la fois A et B.
+Définis la liberté comme possibilité effective de s’exprimer. Examine le cas d’une élève qui ne peut parler que grâce à un tour garanti.
+Propose une règle qui réduit une liberté et une autre qui la rend possible. Vérifie que tu conserves le même sens du mot liberté.
+Un contre-exemple invalide une affirmation universelle si toutes ses conditions sont respectées.
+Quelle conclusion tirer d’un seul contre-exemple valide ?|La proposition universelle est fausse.|L’universelle contraire est vraie.|Toute discussion devient impossible.|La négation d’une universelle affirmative exprime l’existence d’au moins une exception.
+Quel nombre premier pair réfute « tous les nombres premiers sont impairs » ?|2|Deux possède seulement deux diviseurs positifs, 1 et 2, et il est pair.
+Si tu passes de « pas tous » à « aucun », place sur une feuille un exemple et une exception.
+Reformule la thèse sur les règles en précisant à quelles conditions elles protègent une liberté.
+
+10|BAC|Construire une problématique
+Formuler une tension conceptuelle à partir d’un sujet de dissertation.
+« Douter empêche-t-il de savoir ? » Une classe propose de commencer par un simple dictionnaire du doute.
+Distinguer une question d’une réponse.
+Pourquoi le doute semble-t-il à la fois fragiliser une certitude et améliorer un examen critique ?
+Problématiser consiste à expliquer pourquoi plusieurs réponses semblent défendables et où réside leur difficulté. Une distinction de sens peut ouvrir une voie de réponse.
+Si savoir suppose des raisons solides, le doute aide à les examiner. Pourtant un doute indéfini peut suspendre toute conclusion. Comment distinguer examen méthodique et refus permanent d’admettre ?
+Quel couple de notions organise cette difficulté ?|Doute méthodique et doute systématique sans terme.
+Prends une rumeur scolaire. Décris un doute qui conduit à une vérification, puis un refus qui persiste malgré les preuves disponibles.
+Pour « L’habitude libère-t-elle ? », trouve une raison de répondre oui et une raison de répondre non. Relie-les par une question précise.
+Montre la tension avant d’annoncer les étapes du raisonnement.
+Quelle phrase problématise réellement le sujet du doute ?|Comment examiner sans rendre toute conclusion impossible ?|Le doute existe depuis longtemps.|Nous étudierons le doute.|La première phrase met en rapport l’exigence d’examen et la possibilité d’aboutir.
+Quel adjectif qualifie ici le doute organisé au service de la vérification ?|méthodique|Ce doute suit une démarche réglée afin d’éprouver la solidité d’une croyance.
+Si ton introduction répète le sujet, ajoute « d’une part » et « pourtant » pour faire apparaître les deux raisons.
+Rédige une transition montrant la limite du doute comme simple suspension de jugement.
+
+10|BAC|Justice et égalité
+Construire un argument distinguant traitement identique et équité.
+Deux élèves reçoivent le même texte. L’un a besoin de gros caractères pour le lire. Une distribution identique est-elle juste ?
+Identifier égalité de droits et différences de situation.
+Quel objectif commun cherche-t-on à garantir dans cet exemple ?
+L’égalité peut porter sur les moyens distribués ou sur l’accès effectif à une possibilité. Une mesure d’équité adapte des moyens à une différence pertinente pour atteindre un but justifiable.
+Un texte agrandi conserve l’exigence de compréhension tout en réduisant un obstacle de lecture. La différence de format peut donc servir une égale possibilité d’accès.
+Toute différence de traitement est-elle justifiée par l’équité ?|Non. Il faut montrer son rapport avec l’objectif légitime et examiner sa proportion.
+Énonce l’objection du favoritisme. Réponds en explicitant le critère qui s’appliquerait à toute personne ayant le même besoin.
+Examine une situation de prêt de livres rares. Compare une durée identique pour tous à un aménagement selon les besoins.
+Précise en quoi l’on vise l’égalité et justifie les différences de moyens par des raisons partageables.
+Quel argument soutient l’agrandissement proposé ?|Il rend le même texte accessible.|Il dispense de comprendre le texte.|Il récompense la popularité.|La mesure vise l’accès au contenu tout en maintenant le travail demandé.
+Quel nom désigne ici l’ajustement raisonné des moyens aux situations ?|équité|L’équité tient compte des différences pertinentes au regard du but visé.
+Si tu confonds égalité et uniformité, distingue l’objectif commun des moyens choisis pour l’atteindre.
+Construis un plan confrontant règle commune, limites de l’uniformité et conditions d’une adaptation juste.

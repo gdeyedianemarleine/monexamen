@@ -1,0 +1,460 @@
+import 'dart:async';
+import 'dart:convert';
+import 'lab.dart' show ScienceLab;
+import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+part 'student_access.dart';
+part 'student_dashboard.dart';
+part 'student_course.dart';
+part 'student_exercises.dart';
+part 'student_archive.dart';
+
+/// Routes élève. Les données de démonstration ne quittent pas l’appareil.
+Widget studentScreen(int id, void Function(int) go) =>
+    _Student(key: ValueKey(id), id: id, go: go);
+
+const _titles = [
+  '',
+  'Démarrage',
+  'Découverte',
+  'Connexion',
+  'Inscription',
+  'Code temporaire',
+  'Récupération',
+  'Choix de l’examen',
+  'Série',
+  'Objectif initial',
+  'Diagnostic',
+  'Accueil élève',
+  'Profil',
+  'Préférences',
+  'Notifications',
+  'Agenda',
+  'Progression',
+  'Objectifs',
+  'Favoris',
+  'Historique',
+  'Téléchargements',
+  'Matières',
+  'Chapitres',
+  'Leçon',
+  'Vidéo',
+  'Audio',
+  'Document PDF',
+  'Synthèse',
+  'Annotations',
+  'Quiz de leçon',
+  'Bilan du quiz',
+  'Banque d’exercices',
+  'Filtres avancés',
+  'Difficulté',
+  'Questions à choix',
+  'Réponse rédigée',
+  'Indices',
+  'Solution pas à pas',
+  'Carnet d’erreurs',
+  'Exercices enregistrés',
+  'Historique des essais',
+  'Annales',
+  'Sessions passées',
+  'Séries des annales',
+  'Disciplines des annales',
+  'Sujet',
+  'Corrigé d’annale',
+  'Barème détaillé',
+  'Paquet hors ligne',
+  'Composition libre',
+  'Bilan d’annale'
+];
+
+const _groups = [
+  'Premiers pas',
+  'Mon espace',
+  'Apprendre',
+  'S’exercer',
+  'Annales'
+];
+const _icons = [
+  Icons.flag_outlined,
+  Icons.space_dashboard_outlined,
+  Icons.menu_book_outlined,
+  Icons.edit_outlined,
+  Icons.history_edu_outlined
+];
+const _series = ['A1', 'A2', 'C', 'D'];
+const _days = ['Lun', 'Mar', 'Mer', 'Jeu', 'Ven', 'Sam', 'Dim'];
+String _date(DateTime value) => '${value.day}/${value.month}/${value.year}';
+
+class _Session {
+  final values = <String, String>{};
+  final flags = <String>{};
+  final days = <String>{'Lun', 'Mer', 'Sam'};
+  final favorites = <int>{};
+  final history = <int, DateTime>{};
+  final notes = <String>[];
+  final agenda = <DateTime, String>{};
+  final reminders = <DateTime>{};
+  final quiz = <int>[];
+  final diagnostic = <int>[];
+  final picks = <int>{};
+  final attempts = <_Attempt>[];
+  final exams = <_Exam>[];
+  String? registered;
+  DateTime? deadline;
+  int hints = 0, focus = 0, exercise = 0;
+  DateTime? started;
+  DateTime? composing;
+  String get exam => values['exam'] ?? 'BEPC';
+  String get profile =>
+      exam == 'BEPC' ? exam : 'BAC ${values['series'] ?? 'A1'}';
+  String get subject => values['subject'] ?? 'Mathématiques';
+  String value(String key, [String fallback = '']) => values[key] ?? fallback;
+}
+
+final _session = _Session();
+
+class _Student extends StatefulWidget {
+  final int id;
+  final void Function(int) go;
+  const _Student({required super.key, required this.id, required this.go});
+  @override
+  State<_Student> createState() => _StudentState();
+}
+
+class _StudentState extends State<_Student> with WidgetsBindingObserver {
+  final s = _session;
+  final draft = <String, String>{};
+  final secret = TextEditingController();
+  final pages = PageController();
+  final scroll = ScrollController();
+  Timer? clock;
+  int step = 0;
+  int? selected;
+  bool revealed = false;
+  bool playing = false;
+  double position = 0;
+  int get id => widget.id;
+  int get group => (id - 1) ~/ 10;
+  Color get accent => Theme.of(context).colorScheme.primary;
+
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addObserver(this);
+    if ([23, 24, 25, 26, 29, 34, 35, 45, 49].contains(id)) {
+      s.history.remove(id);
+      s.history[id] = DateTime.now();
+    }
+    if (id == 24 || id == 25) {
+      position = double.tryParse(s.value('media$id')) ?? 0;
+    }
+    if (id == 49) s.composing ??= DateTime.now();
+    if (id == 5 || id == 49) {
+      clock = Timer.periodic(const Duration(seconds: 1), (_) => refresh());
+    }
+    if (id == 34) s.started ??= DateTime.now();
+    _loadPreferences();
+    if (group == 2) loadCourses();
+  }
+
+  Future<void> _loadPreferences() async {
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      if (!mounted) return;
+      if (!s.flags.contains('initialized')) {
+        s.flags.add('initialized');
+        for (final k in ['dark', 'contrast', 'visited']) {
+          if (prefs.getBool('student.$k') == true) s.flags.add(k);
+        }
+        s.values['language'] ??=
+            prefs.getString('student.language') ?? 'Français';
+      }
+      if (id == 20 || id == 48) {
+        final local = prefs.getString('student.archive');
+        if (local != null) s.values['offline'] = local;
+      }
+      refresh();
+    } catch (_) {
+      // A restricted browser may not provide persistent storage.
+      s.flags.add('volatile');
+      refresh();
+    }
+  }
+
+  Future<void> persist() async {
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      for (final k in ['dark', 'contrast', 'visited']) {
+        await prefs.setBool('student.$k', s.flags.contains(k));
+      }
+      await prefs.setString(
+          'student.language', s.value('language', 'Français'));
+    } catch (_) {
+      if (mounted) notice('Préférences temporaires sur cet appareil.');
+    }
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state != AppLifecycleState.resumed && playing) {
+      clock?.cancel();
+      playing = false;
+      refresh();
+    }
+  }
+
+  @override
+  void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
+    clock?.cancel();
+    secret.dispose();
+    pages.dispose();
+    scroll.dispose();
+    super.dispose();
+  }
+
+  void refresh() {
+    if (mounted) setState(() {});
+  }
+
+  void go(int target) => widget.go(target);
+  void notice(String message) {
+    ScaffoldMessenger.of(context)
+      ..hideCurrentSnackBar()
+      ..showSnackBar(SnackBar(content: Text(message)));
+  }
+
+  void toggle(String key) {
+    if (!s.flags.add(key)) s.flags.remove(key);
+    refresh();
+  }
+
+  Widget panel(String title, String text, {IconData? icon, Widget? child}) =>
+      Card(
+          margin: EdgeInsets.zero,
+          child: Padding(
+              padding: const EdgeInsets.all(18),
+              child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    if (icon != null)
+                      Align(
+                          alignment: Alignment.centerLeft,
+                          child: Icon(icon, color: accent, size: 32)),
+                    if (icon != null) const SizedBox(height: 10),
+                    Text(title,
+                        style: Theme.of(context)
+                            .textTheme
+                            .titleMedium
+                            ?.copyWith(fontWeight: FontWeight.w700)),
+                    if (text.isNotEmpty)
+                      Padding(
+                          padding: const EdgeInsets.only(top: 8),
+                          child:
+                              Text(text, style: const TextStyle(height: 1.45))),
+                    if (child != null)
+                      Padding(
+                          padding: const EdgeInsets.only(top: 12), child: child)
+                  ])));
+  Widget action(String label, VoidCallback? fn, {bool secondary = false}) {
+    final content = Padding(
+        padding: const EdgeInsets.symmetric(vertical: 12),
+        child: Text(label, textAlign: TextAlign.center));
+    return secondary
+        ? OutlinedButton(onPressed: fn, child: content)
+        : FilledButton(onPressed: fn, child: content);
+  }
+
+  Widget link(int target, [String? label]) =>
+      action(label ?? _titles[target], () => go(target), secondary: true);
+  Widget field(String key, String label,
+      {int lines = 1,
+      bool local = false,
+      bool live = false,
+      String initial = '',
+      bool number = false}) {
+    final values = local ? draft : s.values;
+    return TextFormField(
+      key: ValueKey(key),
+      initialValue: values[key] ?? initial,
+      maxLines: lines,
+      maxLength: lines > 1 ? 2000 : 100,
+      keyboardType: number ? TextInputType.number : TextInputType.text,
+      decoration: InputDecoration(
+          labelText: label,
+          border: const OutlineInputBorder(),
+          counterText: ''),
+      onChanged: (v) {
+        values[key] = v;
+        if (live) refresh();
+      },
+    );
+  }
+
+  Widget choices(String key, List<String> values,
+      {String? label, void Function(String)? choose}) {
+    final selected = s.value(key, values.first);
+    return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+      if (label != null)
+        Text(label, style: Theme.of(context).textTheme.labelLarge),
+      Wrap(spacing: 8, runSpacing: 3, children: [
+        for (final v in values)
+          ChoiceChip(
+              label: Text(v),
+              selected: selected == v,
+              onSelected: (_) {
+                s.values[key] = v;
+                choose?.call(v);
+                refresh();
+              })
+      ])
+    ]);
+  }
+
+  Widget check(String key, String title, {VoidCallback? after}) =>
+      CheckboxListTile(
+          contentPadding: EdgeInsets.zero,
+          value: s.flags.contains(key),
+          title: Text(title),
+          onChanged: (_) {
+            toggle(key);
+            after?.call();
+          });
+  Widget favorite(int target) => action(
+          s.favorites.contains(target)
+              ? 'Retirer des favoris'
+              : 'Ajouter aux favoris', () {
+        if (!s.favorites.add(target)) s.favorites.remove(target);
+        refresh();
+      }, secondary: true);
+  Widget tile(String title, String detail, VoidCallback? tap,
+          {IconData icon = Icons.chevron_right}) =>
+      Card(
+          margin: EdgeInsets.zero,
+          child: ListTile(
+              title: Text(title),
+              subtitle: detail.isEmpty ? null : Text(detail),
+              trailing: Icon(icon),
+              onTap: tap,
+              enabled: tap != null));
+  Widget fold(String title, String text, {Widget? child, bool open = false}) =>
+      Card(
+          margin: EdgeInsets.zero,
+          child: ExpansionTile(
+              initiallyExpanded: open,
+              title: Text(title),
+              expandedAlignment: Alignment.centerLeft,
+              childrenPadding: const EdgeInsets.all(16),
+              children: [Text(text), if (child != null) child]));
+  bool matches(String key, String text) =>
+      text.toLowerCase().contains(s.value(key).trim().toLowerCase());
+
+  @override
+  Widget build(BuildContext context) {
+    final dark = s.flags.contains('dark');
+    final theme = ThemeData(
+      useMaterial3: true,
+      colorScheme: ColorScheme.fromSeed(
+          seedColor: const Color(0xff4338ca),
+          brightness: dark ? Brightness.dark : Brightness.light,
+          contrastLevel: s.flags.contains('contrast') ? 1 : 0),
+      scaffoldBackgroundColor:
+          dark ? const Color(0xff101327) : const Color(0xfff6f7fc),
+    );
+    return Theme(
+        data: theme,
+        child: Scaffold(
+          appBar: AppBar(
+              leading: IconButton(
+                  tooltip: 'Toutes les interfaces',
+                  icon: const Icon(Icons.grid_view_rounded),
+                  onPressed: () => go(0)),
+              title: Text(_titles[id],
+                  style: const TextStyle(
+                      fontWeight: FontWeight.w700, fontSize: 18)),
+              actions: [
+                if (id != 12)
+                  IconButton(
+                      tooltip: 'Profil',
+                      onPressed: () => go(12),
+                      icon: const Icon(Icons.account_circle_outlined))
+              ]),
+          body: SafeArea(
+              child: Center(
+                  child: ConstrainedBox(
+                      constraints: const BoxConstraints(maxWidth: 720),
+                      child: ListView(
+                          controller: scroll,
+                          padding: const EdgeInsets.fromLTRB(18, 12, 18, 40),
+                          children: [
+                            Container(
+                                padding: const EdgeInsets.symmetric(
+                                    horizontal: 18, vertical: 16),
+                                decoration: BoxDecoration(
+                                    borderRadius: BorderRadius.circular(20),
+                                    gradient: const LinearGradient(colors: [
+                                      Color(0xff322694),
+                                      Color(0xff5847d9)
+                                    ])),
+                                child: Row(children: [
+                                  Icon(_icons[group],
+                                      color: Colors.white, size: 32),
+                                  const SizedBox(width: 14),
+                                  Expanded(
+                                      child: Column(
+                                          crossAxisAlignment:
+                                              CrossAxisAlignment.start,
+                                          children: [
+                                        Text(_groups[group],
+                                            style: const TextStyle(
+                                                color: Colors.white,
+                                                fontWeight: FontWeight.bold,
+                                                fontSize: 17)),
+                                        Text(
+                                            '${s.profile}  •  ${s.value('year', '2026–2027')}',
+                                            style: const TextStyle(
+                                                color: Color(0xffeeeaff))),
+                                      ])),
+                                  Text('E${id.toString().padLeft(3, '0')}',
+                                      style:
+                                          const TextStyle(color: Colors.white)),
+                                ])),
+                            for (final w in switch (group) {
+                              0 => access(),
+                              1 => dashboard(),
+                              2 => course(),
+                              3 => exercises(),
+                              _ => archive(),
+                            })
+                              Padding(
+                                  padding: const EdgeInsets.only(top: 14),
+                                  child: w),
+                            const SizedBox(height: 24),
+                            const Text(
+                                'Espace d’entraînement local · Données de démonstration',
+                                textAlign: TextAlign.center,
+                                style: TextStyle(fontSize: 12)),
+                          ])))),
+          bottomNavigationBar: NavigationBar(
+              selectedIndex: group,
+              height: 68,
+              labelBehavior:
+                  NavigationDestinationLabelBehavior.onlyShowSelected,
+              onDestinationSelected: (i) => go(i * 10 + 1),
+              destinations: [
+                for (int i = 0; i < 5; i++)
+                  NavigationDestination(
+                      icon: Icon(_icons[i]),
+                      label: [
+                        'Début',
+                        'Accueil',
+                        'Cours',
+                        'Exercices',
+                        'Annales'
+                      ][i])
+              ]),
+        ));
+  }
+}

@@ -1,0 +1,63 @@
+8|BEPC|Lire une échelle cartographique
+Calculer une distance réelle à partir d’une carte.
+Sur le plan fictif d’une localité, l’école et le marché sont séparés de 4 cm à l’échelle 1/50 000.
+Convertir des centimètres en mètres et kilomètres.
+Que représente le nombre 50 000 si la distance sur le plan est exprimée en centimètres ?
+À l’échelle 1/n, multiplie la distance mesurée par n pour obtenir la distance réelle dans la même unité. Une ligne droite ne donne pas forcément la longueur du trajet routier.
+4 × 50 000 = 200 000 cm, soit 2 000 m ou 2 km à vol d’oiseau.
+Combien de centimètres dans un kilomètre ?|100 000 cm, car 1 km vaut 1 000 m et 1 m vaut 100 cm.
+À la même échelle, calcule la longueur réelle de 6 cm. Vérifie 300 000 cm, soit 3 km.
+Dessine une barre graduée de 0 à 2 km à l’échelle 1/50 000. Indique le repère 1 km.
+Multiplie d’abord dans l’unité du plan puis convertis une seule fois.
+À 1/200 000, que représente 1 cm ?|2 km|200 m|20 km|200 000 cm correspondent à 2 000 m, donc 2 km.
+Sur une carte au 1/100 000, 7 cm représentent … km. Donne un entier.|7|7 × 100 000 cm = 700 000 cm, soit 7 km.
+En cas d’écart d’un facteur 100, reviens à la conversion entre mètre et centimètre.
+Explique pourquoi l’agrandissement d’une carte modifie son échelle numérique.
+
+8|BEPC|Une chronologie de l’indépendance
+Ordonner trois repères de l’histoire ivoirienne et distinguer leurs significations.
+Le club d’histoire prépare une frise sur les changements politiques en Côte d’Ivoire après 1945.
+Lire une date et comparer des années.
+Range 1960, 1946 et 1958. Les intervalles ont-ils la même durée ?
+En 1946, la loi Houphouët-Boigny abolit le travail forcé dans les territoires français d’outre-mer. En décembre 1958, la Côte d’Ivoire devient une république autonome au sein de la Communauté française. Le 7 août 1960 marque son indépendance.
+Sur une frise graduée par année, de 1946 à 1958 on compte 12 intervalles et de 1958 à 1960 deux intervalles. L’autonomie précède l’indépendance.
+À quelle date célèbre-t-on l’indépendance ivoirienne ?|Le 7 août, en référence au 7 août 1960.
+Avec 1 cm par année, marque 1946 à gauche, 1958 à 12 cm et 1960 à 14 cm.
+Ajoute une légende séparant réforme sociale, changement de statut et indépendance.
+Une frise montre l’ordre et l’espacement des repères. La succession seule ne démontre pas les causes.
+Quel repère correspond à 1958 ?|La république autonome|L’indépendance|L’abolition du travail forcé|L’autonomie de 1958 précède l’indépendance de 1960. La réforme du travail forcé date de 1946.
+En quelle année a lieu l’indépendance de la Côte d’Ivoire ?|1960|L’indépendance est proclamée le 7 août 1960.
+Si tu confonds autonomie et indépendance, ajoute « au sein de la Communauté » sous 1958.
+Recherche avec ton professeur le texte de la loi du 11 avril 1946 et précise sa portée à partir de son article premier.
+
+8|BAC|Confronter deux sources
+Évaluer deux témoignages sans effacer leurs divergences.
+Deux textes fictifs sur un marché de quartier. Un maire écrit à l’ouverture « Tous les stands sont prêts ». Six mois après, une commerçante se souvient « Ma rangée manquait de tables le premier jour ».
+Identifier auteur, date et destinataire.
+Que désigne « prêt » pour chaque auteur ? De quelle partie du marché parle-t-il ?
+La critique externe examine provenance, date et authenticité. La critique interne étudie vocabulaire, intentions et cohérence. Une source proche des faits peut aussi défendre un intérêt.
+Le maire s’exprime dans un contexte de célébration. La commerçante décrit une expérience localisée de mémoire. Un inventaire daté des équipements permettrait de comparer leurs affirmations.
+La source la plus récente est-elle toujours la plus fiable ?|Non. Il faut évaluer sa production, son accès aux faits et les recoupements.
+Trace deux colonnes et place « tous » face à « ma rangée ». Note la différence d’échelle.
+Rédige une conclusion prudente distinguant ce qui est attesté par les deux textes et ce qui demande vérification.
+Cite chaque source dans son contexte, confronte et indique les limites.
+Quelle pièce testerait directement la présence de tables le jour annoncé ?|Un relevé daté par rangée|Une affiche sur les prix futurs|Un extrait sans date sur un autre marché|Un relevé localisé et daté permet de comparer l’équipement du jour aux paroles, sous réserve de sa fiabilité.
+Quel mot de la déclaration du maire généralise à tous les stands ?|tous|Le déterminant « tous » porte une affirmation générale qu’une exception établie pourrait contredire.
+Si tu qualifies un témoin de menteur, reformule en hypothèse vérifiable sur son point de vue.
+Compare une archive de presse et un discours portant sur le même événement historique étudié en classe.
+
+8|BAC|Densité et contrastes territoriaux
+Calculer et interpréter une densité de population régionale.
+Deux zones fictives A et B comptent respectivement 90 000 habitants sur 300 km² et 120 000 habitants sur 600 km².
+Diviser un effectif par une grandeur et lire une légende.
+La zone la plus peuplée est-elle nécessairement la plus dense ?
+La densité moyenne vaut population divisée par superficie en km². Elle masque les différences locales. Une carte de densité compare des valeurs relatives grâce à une légende ordonnée.
+A compte 300 habitants/km² et B en compte 200. B possède davantage d’habitants mais sa superficie est deux fois plus grande.
+Comment calculer la densité d’ensemble ?|Divise la somme des populations par la somme des superficies.
+Additionne les effectifs et les superficies. Vérifie 210 000/900, soit environ 233 habitants/km².
+Crée une légende à deux classes séparées à 250 habitants/km². Attribue le ton le plus foncé à la densité la plus élevée.
+Distingue effectif et densité. Pour une moyenne globale, tiens compte des superficies.
+Pourquoi la moyenne simple 250 ne convient-elle pas ici ?|Les superficies diffèrent.|Les populations sont entières.|Les deux zones sont fictives.|Une moyenne simple donnerait le même poids à deux territoires d’étendues différentes.
+Une région de 500 km² compte 75 000 habitants. Quelle densité en habitants/km² ?|150|75 000/500 = 150 habitants/km².
+Si le résultat est en km² par habitant, inverse ton quotient.
+Propose des données complémentaires pour distinguer concentration urbaine et peuplement dispersé.

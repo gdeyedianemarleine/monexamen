@@ -1,0 +1,63 @@
+2|BEPC|Loi d’Ohm et puissance
+Calculer le courant et la puissance dissipée dans une résistance.
+Un simulateur applique 12 V à une résistance de 40 Ω. Quelle puissance le composant dissipe-t-il ?
+Distinguer courant en ampères, tension en volts et résistance en ohms.
+Dessine un circuit virtuel. Place l’ampèremètre en série et le voltmètre aux bornes de la résistance.
+Pour un conducteur ohmique à température constante, U = RI. En régime continu, la puissance reçue vaut P = UI, en watts. Ici P = U²/R.
+I = 12/40 = 0,30 A. Puis P = 12 × 0,30 = 3,6 W. Vérification par 144/40.
+À tension fixe, si R double, comment varie I ?|Le courant est divisé par deux car I = U/R.
+Diminue virtuellement la tension à 6 V. I devient 0,15 A et P = 0,9 W. Compare les facteurs de variation.
+Pour 10 V et 50 Ω, compare le résultat de UI à celui de U²/R. Reste dans le simulateur.
+À résistance constante, le courant varie comme la tension et la puissance comme son carré.
+Si on triple U à R constante, que devient P ?|Elle est multipliée par 9|Elle triple|Elle est divisée par 3|Le courant triple aussi. Le produit tension × courant est multiplié par 3 × 3.
+Sous 8 V et 16 Ω, la puissance vaut … W. Écris un entier.|4|I = 8/16 = 0,5 A puis P = 8 × 0,5 = 4 W.
+Si tu obtiens des watts en divisant U par R, annote chaque opération. Le quotient donne d’abord des ampères.
+Pour 4 W constants, calcule l’énergie reçue en 30 s avec E = P × durée.
+
+2|BEPC|Lentilles et foyer
+Identifier le foyer image d’une lentille convergente et calculer sa vergence.
+Une maquette d’appareil photo donne une image nette d’un objet très éloigné sur un écran à 20 cm de la lentille.
+Reconnaître des rayons parallèles et convertir des centimètres en mètres.
+Dessine un axe horizontal et une lentille mince verticale. Où se rejoignent les rayons parallèles à cet axe ?
+Dans le modèle de la lentille mince convergente dans l’air, les rayons proches de l’axe et parallèles à celui-ci convergent au foyer image F′. La vergence vaut C = 1/f′ avec f′ en mètres.
+L’objet étant très éloigné, on estime f′ à 0,20 m. On obtient C ≈ +5 dioptries.
+Où passe un rayon traversant le centre optique ?|Il continue sans déviation dans le modèle de la lentille mince.
+Trace deux rayons parallèles à l’axe avec f′ = 10 cm. Place F′ à droite pour une lumière allant vers la droite et vérifie C = +10 dioptries.
+Sur papier, compare deux lentilles de distances focales 25 cm et 50 cm. Laquelle fait converger plus tôt des rayons incidents parallèles à l’axe ?
+Plus la distance focale positive est courte, plus la vergence est grande.
+Quelle distance focale correspond à +2 dioptries ?|50 cm|2 cm|200 cm|f′ = 1/2 m, soit 50 cm. Le nombre de dioptries exprime l’inverse d’une longueur.
+Pour f′ = 25 cm, donne la vergence positive en dioptries, en chiffres sans signe.|4|25 cm = 0,25 m et 1/0,25 = 4.
+Si le résultat est cent fois trop petit, convertis en mètres avant de prendre l’inverse.
+Construis sur papier l’image d’un objet placé à deux fois la distance focale avec les deux rayons remarquables.
+
+2|BAC|Projectile et énergie mécanique
+Prévoir la trajectoire et contrôler le bilan énergétique d’un projectile.
+Une animation montre une balle de 0,2 kg lancée depuis le sol avec des composantes de vitesse de 6 m/s à l’horizontale et 10 m/s vers le haut.
+Projeter un vecteur et utiliser l’énergie cinétique Ec = mv²/2.
+Au sommet de la trajectoire, la balle s’arrête-t-elle complètement ? Sépare les deux composantes.
+Dans le référentiel terrestre supposé galiléen, sans frottements et avec g = 10 m/s² uniforme, x = v₀ₓt et y = v₀ᵧt − gt²/2 depuis l’origine. L’énergie mécanique mv²/2 + mgy se conserve pendant le vol.
+Au sommet, vᵧ = 10 − 10t = 0 à t = 1 s. Alors x = 6 m et y = 5 m. L’énergie initiale vaut 0,1 × (36 + 100) = 13,6 J. Au sommet, elle vaut 3,6 + 10 = 13,6 J.
+Pourquoi la vitesse horizontale est-elle constante ?|La seule force du modèle est le poids, de composante horizontale nulle.
+Cherche le retour au sol en résolvant t(10 − 5t) = 0. Écarte l’instant initial. À t = 2 s, x = 12 m.
+Double uniquement la vitesse horizontale. Prévois le sommet et la portée, puis contrôle avec les équations.
+La durée du vol dépend du mouvement vertical. L’énergie cinétique horizontale subsiste au sommet.
+Quelle est la norme de la vitesse au sommet du premier lancer ?|6 m/s|0 m/s|10 m/s|La composante verticale s’annule. La composante horizontale garde sa valeur de 6 m/s.
+Avec une vitesse verticale initiale de 20 m/s et g = 10 m/s², combien de secondes pour atteindre le sommet ?|2|Au sommet 20 − 10t = 0, donc t = 2 s. Le retour au sol prend 4 s depuis le départ.
+Si tu confonds sommet et arrivée, écris la condition vᵧ = 0 pour le premier et y = 0 pour la seconde.
+Explique comment des frottements modifieraient la vitesse horizontale et l’énergie mécanique de la balle.
+
+2|BAC|Concentration et dosage acido-basique
+Déterminer une concentration par stœchiométrie à l’équivalence.
+Sur un graphique simulé, 20 mL de solution acide sont dosés par une base de concentration 0,10 mol/L. Le volume équivalent est 12 mL.
+Convertir des millilitres en litres et utiliser n = CV.
+Repère les coefficients dans H₃O⁺ + HO⁻ → 2 H₂O. Combien d’ions hydroxyde par ion oxonium ?
+Pour cette réaction rapide, totale et unique, l’équivalence correspond aux proportions stœchiométriques. Le rapport étant 1 pour 1, CₐVₐ = CᵦVₑ. Vₐ est le volume prélevé avant ajout de base.
+nᵦ = 0,10 × 0,012 = 0,0012 mol. La prise contenait autant de matière d’acide fort monoprotique. Cₐ = 0,0012/0,020 = 0,060 mol/L.
+À l’équivalence, les volumes sont-ils toujours égaux ?|Non. Les quantités introduites suivent les coefficients de réaction et dépendent des concentrations.
+Avec 10 mL du même acide, calcule la quantité d’acide et retrouve 6 mL de base à l’équivalence.
+Sur papier, construis un tableau d’avancement pour les 20 mL initiaux après ajout de seulement 5 mL de base. Identifie le réactif limitant.
+Lis les coefficients, calcule les moles à l’équivalence et rapporte-les au volume initial analysé.
+Quelle quantité contient 100 mL d’une solution à 0,20 mol/L ?|0,020 mol|20 mol|2 mol|Le litre est l’unité du dénominateur de la concentration. Il faut multiplier par 0,100 L.
+Combien de millimoles de base apporte 30 mL à 0,10 mol/L ? Écris un entier.|3|0,10 × 0,030 = 0,003 mol, soit 3 mmol.
+Si tu divises par le volume final du mélange, identifie la solution dont on cherche la concentration avant dosage.
+Reprends le raisonnement pour une équation qui consomme deux moles de base par mole d’acide.

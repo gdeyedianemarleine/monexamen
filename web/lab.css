@@ -1,0 +1,104 @@
+.mission-lab {
+  white-space: normal;
+  margin: 1rem 0;
+  font-size: 1rem;
+}
+.mission-lab h4 {
+  margin: 0.5em 0;
+  color: #3831a9;
+}
+.mission-lab canvas {
+  display: block;
+  border-radius: 14px;
+  width: 100%;
+  background: #111e40;
+}
+.mission-lab .lab-values {
+  white-space: pre-line;
+  background: #edf3ff;
+  font-variant-numeric: tabular-nums;
+  color: #152b57;
+  padding: 0.65em 0.85em;
+  margin: 0.5em 0;
+  font-size: 0.92em;
+  font-weight: 600;
+  border-radius: 10px;
+}
+.mission-lab label {
+  color: #374269;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin: 5px 0;
+}
+.mission-lab strong {
+  color: #4338ca;
+  font-variant-numeric: tabular-nums;
+}
+.mission-lab input[type="range"] {
+  accent-color: #4338ca;
+  cursor: pointer;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  height: 36px;
+}
+.mission-lab .lab-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.mission-lab .lab-note {
+  font-size: 0.85em;
+  color: #4f5978;
+  margin: 1em 0;
+}
+.mission-lab details {
+  border-block: 1px solid #d9def0;
+  padding: 0.6rem 0;
+}
+.mission-lab summary {
+  font-weight: 600;
+  color: #4338ca;
+}
+.mission-lab details p {
+  margin: 0.6rem 0;
+}
+.mission-lab button {
+  min-height: 44px;
+}
+.mission-lab :focus-visible {
+  outline: 3px solid #4338ca;
+  outline-offset: 3px;
+}
+
+/* The standalone lab keeps the apparatus visible alongside its controls.
+   Embedded lessons and narrow screens retain the single-column layout. */
+#simulation {
+  container-type: inline-size;
+}
+@container (min-width: 780px) {
+  #simulation .mission-lab {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    gap: 4px 28px;
+    align-items: start;
+  }
+  #simulation .mission-lab > h4,
+  #simulation .mission-lab > p:first-of-type {
+    grid-column: 1 / -1;
+  }
+  #simulation .mission-lab canvas {
+    grid-column: 1;
+    grid-row: 3 / span 6;
+  }
+  #simulation .mission-lab .lab-values,
+  #simulation .mission-lab > label,
+  #simulation .mission-lab > .lab-actions {
+    grid-column: 2;
+  }
+  #simulation .mission-lab .lab-note,
+  #simulation .mission-lab details {
+    grid-column: 1 / -1;
+  }
+}

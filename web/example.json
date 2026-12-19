@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "title": "La proportionnalité",
+  "subject": "Mathématiques",
+  "level": "BEPC",
+  "skill": "Calculer une valeur proportionnelle",
+  "source": "Exemple original à relire",
+  "blocks": [
+    {
+      "id": "situation",
+      "type": "situation",
+      "schema": 1,
+      "alt": "",
+      "settings": {},
+      "data": {
+        "text": "Au marché de Bouaké, trois mangues coûtent 600 F CFA. Combien coûteront cinq mangues au même prix unitaire ?"
+      }
+    },
+    {
+      "id": "objective",
+      "type": "objective",
+      "schema": 1,
+      "alt": "",
+      "settings": {},
+      "data": {
+        "text": "Trouver le prix d’une unité et l’utiliser pour calculer le coût de plusieurs articles."
+      }
+    },
+    {
+      "id": "prior",
+      "type": "prior",
+      "schema": 1,
+      "alt": "",
+      "settings": {},
+      "data": {
+        "text": "Savoir multiplier et diviser des nombres entiers."
+      }
+    },
+    {
+      "id": "discovery",
+      "type": "discovery",
+      "schema": 1,
+      "alt": "",
+      "settings": {},
+      "data": {
+        "text": "Si on double la quantité de mangues, que devient le prix total ?"
+      }
+    },
+    {
+      "id": "definition",
+      "type": "definition",
+      "schema": 1,
+      "alt": "",
+      "settings": {},
+      "data": {
+        "text": "Deux grandeurs sont proportionnelles si on passe de l’une à l’autre en multipliant toujours par le même nombre."
+      }
+    },
+    {
+      "id": "example",
+      "type": "example",
+      "schema": 1,
+      "alt": "",
+      "settings": {},
+      "data": {
+        "text": "600 ÷ 3 = 200. Une mangue coûte 200 F CFA. Pour cinq mangues, on paie 5 × 200 = 1 000 F CFA."
+      }
+    },
+    {
+      "id": "card",
+      "type": "card",
+      "schema": 1,
+      "alt": "",
+      "settings": {},
+      "data": {
+        "text": "Comment trouver le prix unitaire ?",
+        "answer": "Divise le prix total par la quantité."
+      }
+    },
+    {
+      "id": "guided",
+      "type": "guided",
+      "schema": 1,
+      "alt": "",
+      "settings": {},
+      "data": {
+        "text": "Pour quatre mangues, écris 4 × 200. Additionne quatre fois 200 pour vérifier."
+      }
+    },
+    {
+      "id": "scale",
+      "type": "scale",
+      "schema": 1,
+      "alt": "",
+      "settings": {
+        "factor": 200
+      },
+      "data": {
+        "text": "Fais varier le nombre de mangues pour obtenir le prix en F CFA."
+      }
+    },
+    {
+      "id": "practice",
+      "type": "practice",
+      "schema": 1,
+      "alt": "",
+      "settings": {},
+      "data": {
+        "text": "Prépare un budget pour acheter 8 mangues. Vérifie ton résultat avec le curseur précédent."
+      }
+    },
+    {
+      "id": "summary",
+      "type": "summary",
+      "schema": 1,
+      "alt": "",
+      "settings": {},
+      "data": {
+        "text": "Prix total = quantité × prix unitaire, tant que le prix unitaire reste constant."
+      }
+    },
+    {
+      "id": "choice",
+      "type": "choice",
+      "schema": 1,
+      "alt": "",
+      "settings": {
+        "points": 2
+      },
+      "data": {
+        "text": "Quel est le prix de six mangues ?",
+        "options": [
+          "800 F CFA",
+          "1 200 F CFA",
+          "1 600 F CFA"
+        ],
+        "answer": 1,
+        "feedback": "6 × 200 = 1 200. Six mangues coûtent deux fois le prix de trois mangues."
+      }
+    },
+    {
+      "id": "gap",
+      "type": "gap",
+      "schema": 1,
+      "alt": "",
+      "settings": {
+        "points": 1
+      },
+      "data": {
+        "text": "Avec 2 000 F CFA, je peux acheter … mangues. Écris le nombre en chiffres.",
+        "answer": "10",
+        "feedback": "2 000 ÷ 200 = 10."
+      }
+    },
+    {
+      "id": "remedy",
+      "type": "remedy",
+      "schema": 1,
+      "alt": "",
+      "settings": {},
+      "data": {
+        "text": "En cas de difficulté, reprends la carte mémoire et retrouve le prix d’une seule mangue."
+      }
+    },
+    {
+      "id": "next",
+      "type": "next",
+      "schema": 1,
+      "alt": "",
+      "settings": {},
+      "data": {
+        "text": "Compare maintenant deux offres de lots en calculant le prix unitaire de chacune."
+      }
+    }
+  ]
+}

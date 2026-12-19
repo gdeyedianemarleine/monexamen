@@ -1,0 +1,63 @@
+3|BEPC|Les échanges respiratoires
+Interpréter des données sur les échanges entre l’air et le sang.
+Un manuel fictif indique que 100 mL de sang contiennent 15 mL de dioxygène avant le passage pulmonaire et 20 mL après.
+Identifier poumons, air et sang.
+Trace une flèche du compartiment qui fournit le dioxygène vers celui qui en reçoit.
+Les alvéoles sont entourées de capillaires. La fine paroi d’échange et la grande surface favorisent la diffusion des gaz selon leurs différences de pression partielle. Le dioxygène passe normalement vers le sang, le dioxyde de carbone vers l’air alvéolaire.
+Sur 100 mL de sang, le gain vaut 20 − 15 = 5 mL de dioxygène. La ventilation renouvelle l’air alvéolaire.
+Où le sang rencontre-t-il la surface d’échange ?|Dans les capillaires qui entourent les alvéoles.
+Indique le trajet nez, trachée, bronches, bronchioles et alvéoles. Entoure la zone principale de diffusion.
+Dessine deux flèches opposées entre alvéole et capillaire et légende chaque gaz.
+Ventiler renouvelle l’air. Diffuser permet aux gaz de franchir la barrière alvéolaire.
+Quelle structure offre la plus grande surface d’échange pulmonaire ?|L’ensemble des alvéoles|La trachée|Les fosses nasales|Les nombreuses alvéoles multiplient les surfaces au contact de capillaires.
+Pour 200 mL de sang dans cet exemple, le gain en dioxygène est de … mL. Écris un entier.|10|Le volume double, donc le gain passe de 5 à 10 mL.
+Compare les teneurs avant et après le poumon pour retrouver le sens de chaque flèche.
+Relie le trajet du dioxygène du poumon jusqu’aux muscles à la circulation sanguine.
+
+3|BEPC|Réseaux alimentaires
+Prévoir les effets possibles d’un changement d’effectif dans un écosystème.
+Dans une parcelle fictive, des chenilles consomment des feuilles de manioc et des oiseaux mangent ces chenilles.
+Reconnaître végétaux et animaux.
+Qui fournit de la matière à qui ? Trace les flèches en suivant la nourriture.
+Le végétal vert est ici producteur primaire. Les consommateurs prélèvent la matière d’autres êtres vivants. Plusieurs chaînes reliées forment un réseau. Les décomposeurs contribuent au recyclage de la matière.
+Manioc → chenille → oiseau. Si les oiseaux diminuent, les chenilles pourraient augmenter. Il faut vérifier les autres facteurs avant de conclure.
+Que signifie A → B dans cette convention ?|A fournit de la matière à B, qui le consomme.
+Ajoute un lézard qui mange les chenilles. Trace une seconde flèche issue des chenilles.
+Si les lézards deviennent plus nombreux, propose deux observations permettant de tester l’effet sur les feuilles.
+Un réseau décrit des relations alimentaires. Une prédiction doit rester conditionnelle.
+Quel organisme est consommateur primaire ici ?|La chenille|Le manioc|L’oiseau|La chenille se nourrit directement du producteur végétal.
+Avec l’oiseau et le lézard, combien de consommateurs directs de chenilles sont cités ?|2|Deux flèches partent des chenilles, une vers chaque prédateur.
+Lis la flèche en disant « est mangé par » pour éviter d’inverser son sens.
+Imagine comment une sécheresse pourrait agir sur tous les niveaux du réseau.
+
+3|BAC|Méiose et ségrégation
+Prédire les fréquences attendues des génotypes pour un locus autosomique.
+Deux plants hétérozygotes Aa sont croisés dans un modèle de génétique mendélienne.
+Distinguer gène, allèle et chromosome homologue.
+Quels allèles un gamète haploïde peut-il porter à ce locus ?
+La méiose sépare les chromosomes homologues puis les chromatides sœurs. Sous ségrégation normale, A et a sont équiprobables dans les gamètes d’un hétérozygote. On suppose ici la fécondation aléatoire et les viabilités égales.
+Pour Aa × Aa, les quatre couples équiprobables donnent AA, Aa, aA et aa. Les deux écritures centrales désignent le même génotype.
+Quelle fraction des descendants attend-on hétérozygote ?|Deux cas sur quatre, soit la moitié.
+Trace le tableau avec A et a en ligne et colonne. Regroupe les cases portant un seul A.
+Refais le tableau pour Aa × aa. Compare la proportion attendue de descendants aa avec le premier croisement.
+On multiplie les probabilités des gamètes indépendants puis on additionne les issues distinctes du même génotype.
+Pour Aa × Aa, quelle est la probabilité de aa ?|1/4|1/2|3/4|Chaque parent apporte a avec probabilité 1/2. Le produit vaut 1/4.
+Sur 80 descendants de Aa × Aa, quel nombre moyen de aa attend-on ? Écris un entier.|20|80 × 1/4 = 20. L’effectif réel peut fluctuer.
+Sépare génotypes et phénotypes. La dominance éventuelle de A ne change pas les probabilités des gamètes.
+Compare les fréquences théoriques à un tirage simulé de deux pièces équilibrées sur 20 puis 200 essais.
+
+3|BAC|Lire une courbe de photosynthèse
+Repérer un facteur limitant à partir de mesures comparées.
+Une plante aquatique fictive libère 2, 5, 8 puis 8 unités de dioxygène net par heure sous des éclairements de 100, 200, 300 et 400 unités.
+Lire des axes gradués et comparer des valeurs.
+Trace les quatre points. Dans quel intervalle la pente moyenne devient-elle nulle ?
+La photosynthèse utilise l’énergie lumineuse pour produire de la matière organique à partir notamment du CO₂ et de l’eau. Le dégagement net de dioxygène dépend aussi de la respiration. Un plateau suggère une limitation à explorer.
+Entre 100 et 200, le débit net augmente de 3 unités par heure. Entre 300 et 400 il reste à 8. Ces données seules n’identifient pas le facteur limitant.
+Le plateau prouve-t-il un manque de CO₂ ?|Non. Il faut comparer des essais où seule la disponibilité du CO₂ varie.
+À 400, imagine un second résultat de 11 avec davantage de CO₂ à température identique. Calcule le gain de 3.
+Dessine deux courbes hypothétiques à concentrations différentes en CO₂. Note les paramètres à maintenir constants.
+Décris la mesure, formule une hypothèse puis propose une comparaison contrôlée.
+Que mesure directement la courbe ?|Le débit net de dioxygène|La masse de glucose produite|La température de l’eau|Seul le débit net figure sur l’axe vertical. Les autres grandeurs demandent des données supplémentaires.
+Quel est le gain du débit net entre 100 et 300 unités d’éclairement ? En chiffres.|6|La différence vaut 8 − 2 = 6 unités de débit.
+Si tu confonds valeur et variation, lis deux ordonnées puis soustrais la première à la seconde.
+Explique comment des mesures répétées aideraient à interpréter une faible différence entre deux points.

@@ -1,0 +1,63 @@
+12|BEPC|Durées et mesure à 4/4
+Compléter une mesure en respectant les valeurs de durée.
+Pour une composition originale de classe, le premier son dure deux pulsations. Il en reste deux dans la mesure.
+Compter régulièrement jusqu’à quatre.
+Dessine quatre cases. Un son long peut-il occuper plusieurs cases ?
+À 4/4, la mesure vaut quatre noires. Une blanche vaut deux noires et une croche une demi-noire. Un silence occupe aussi une durée.
+Une blanche, une noire et deux croches remplissent 2 + 1 + 1/2 + 1/2 = 4 pulsations de noire.
+Combien de croches vaut une blanche ?|Quatre, car une noire vaut deux croches.
+Note les attaques de la blanche au temps 1, de la noire au temps 3 et des deux croches sur les deux moitiés du temps 4.
+Crée une autre mesure de quatre noires de durée totale avec au moins un soupir, silence d’une noire.
+Additionne notes et silences en choisissant une unité commune.
+Après une blanche et une noire, que manque-t-il pour compléter 4/4 ?|Deux croches|Une blanche|Trois noires|Trois temps sont occupés. Les deux croches valent le dernier temps.
+Combien de croches remplissent une mesure entière de 4/4 sans silence ?|8|Quatre noires multipliées par deux croches donnent huit croches.
+Si tu comptes seulement les attaques, dessine la durée de chaque son sur une grille de huit demi-temps.
+Compose deux mesures contrastées en gardant la même pulsation.
+
+12|BEPC|Repères en clé de sol
+Lire des notes sur les lignes d’une portée en clé de sol.
+Une petite mélodie du club utilise les trois premières lignes de la portée.
+Compter cinq lignes de bas en haut.
+Trace une portée et numérote ses lignes. Où s’enroule la clé de sol usuelle ?
+En clé de sol deuxième ligne, les lignes se lisent mi, sol, si, ré, fa du bas vers le haut. Les interlignes donnent fa, la, do, mi.
+La première ligne donne mi. L’interligne juste au-dessus donne fa puis la deuxième ligne donne sol.
+Quelle note trouve-t-on sur la troisième ligne ?|Si, après mi et sol sur les deux premières lignes.
+Place une note sur la deuxième ligne puis monte d’un interligne adjacent. Tu passes de sol à la.
+Dessine et lis les notes des lignes 1, 2, 3, 2 puis 1. Décris le contour de la mélodie.
+Pars du sol de référence et avance ligne puis interligne pour suivre les degrés voisins.
+Quelle note occupe le deuxième interligne ?|La|Sol|Si|Le deuxième interligne se situe entre la deuxième ligne sol et la troisième ligne si.
+Nomme la note de la quatrième ligne en clé de sol.|ré|En comptant mi, sol, si, ré, la quatrième ligne donne ré.
+Si tu confonds ligne et interligne, marque le centre de chaque note soit sur le trait soit entre deux traits.
+Compose une phrase de cinq notes conjointes à partir de mi.
+
+12|BAC|Pulsation composée à 6/8
+Regrouper six croches en deux pulsations ternaires.
+Un ensemble doit distinguer une mesure à 6/8 d’une mesure à 3/4 avec six croches.
+Connaître la valeur de la noire et de la croche.
+Lis « UN deux trois QUATRE cinq six », puis « UN deux TROIS quatre CINQ six ».
+En 6/8 courant, deux temps composés regroupent chacun trois croches. En 3/4 courant, trois temps simples regroupent chacun deux croches. Les accents métriques différencient les groupements.
+Une noire pointée vaut une noire plus la moitié de sa durée, soit trois croches. Deux noires pointées remplissent une mesure de 6/8.
+Que désigne le 8 du chiffrage ?|L’unité de notation est la croche.
+Trace six cases et sépare-les après la troisième. Marque les débuts de groupe aux cases 1 et 4.
+Réorganise les mêmes cases par deux et indique ce qui change dans l’accentuation.
+Une durée écrite identique peut s’organiser en pulsations différentes.
+Quelle figure correspond à un temps usuel de 6/8 ?|Une noire pointée|Une croche seule|Une blanche|Chaque temps usuel regroupe trois croches, soit une noire pointée.
+Combien de croches pour trois mesures complètes de 6/8 ?|18|Chaque mesure vaut six croches. Trois fois six donnent dix-huit.
+Si tu trouves trois temps en 6/8, distingue le nombre de croches de leur regroupement usuel.
+Écris un motif original de deux mesures avec une pulsation silencieuse de trois croches.
+
+12|BAC|Tempo et durée d’une phrase
+Estimer la durée d’une phrase à tempo constant.
+Le club dispose de 20 secondes pour une introduction de huit mesures à 4/4.
+Convertir des minutes en secondes et multiplier le nombre de mesures par leur durée musicale.
+Combien de pulsations de noire occupent les huit mesures ?
+Si le tempo indique T noires par minute, une noire dure 60/T secondes. La durée totale est le nombre de noires multiplié par cette durée en l’absence de pause ajoutée ou de changement de tempo.
+Huit mesures à 4/4 valent 32 noires. À 96 noires par minute, elles durent 32 × 60/96 = 20 s.
+À 120 noires par minute, combien dure une noire ?|Une demi-seconde.
+Garde les 32 noires et passe à 120 par minute. Vérifie que la durée descend à 16 secondes.
+Compare quatre mesures à 3/4 et trois mesures à 4/4 avec le même tempo de noire. Justifie leurs durées.
+Le tempo fixe la durée de l’unité indiquée. Une accélération raccourcit la phrase à notation constante.
+Que devient la durée si le tempo double sans autre changement ?|Elle est divisée par deux|Elle double|Elle reste constante|Deux fois plus de pulsations par minute donnent une durée deux fois plus courte pour chaque pulsation.
+Combien de secondes pour 24 noires à 120 noires par minute ?|12|24 × 60/120 = 12 secondes.
+Si ton résultat augmente avec le tempo, vérifie que 60 est divisé par le nombre de pulsations par minute.
+Calcule le tempo nécessaire pour faire tenir 16 noires en 10 secondes.

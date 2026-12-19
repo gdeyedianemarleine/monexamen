@@ -1,0 +1,369 @@
+part of 'student.dart';
+
+typedef _Doc = Map<String, dynamic>;
+List<_Doc> _courses = [];
+Future<void> preloadStudentLessons() async {
+  if (_courses.isNotEmpty) return;
+  _courses =
+      (jsonDecode(await rootBundle.loadString('assets/lessons.json')) as List)
+          .cast<_Doc>();
+}
+
+const _subjects = [
+  'Mathématiques',
+  'Physique-Chimie',
+  'Sciences de la Vie et de la Terre',
+  'Français',
+  'Anglais',
+  'Espagnol',
+  'Allemand',
+  'Histoire-Géographie',
+  'EDHC',
+  'Philosophie',
+  'Arts plastiques',
+  'Éducation musicale',
+  'EPS'
+];
+
+extension _Course on _StudentState {
+  Future<void> loadCourses() async {
+    if (_courses.isNotEmpty) return;
+    try {
+      await preloadStudentLessons();
+    } catch (_) {
+      s.flags.add('noCourses');
+    }
+    refresh();
+  }
+
+  void seek(double time) {
+    position = time.clamp(0, 60).toDouble();
+    s.values['media$id'] = position.toString();
+    if (position >= 60) {
+      playing = false;
+      clock?.cancel();
+    }
+    refresh();
+  }
+
+  void play() {
+    clock?.cancel();
+    if (playing) {
+      playing = false;
+      refresh();
+      return;
+    }
+    if (position >= 60) seek(0);
+    playing = true;
+    clock = Timer.periodic(const Duration(milliseconds: 500), (_) {
+      if (ModalRoute.of(context)?.isCurrent == false) {
+        playing = false;
+        clock?.cancel();
+        refresh();
+        return;
+      }
+      seek(position + double.parse(s.value('speed', '1')) / 2);
+    });
+    refresh();
+  }
+
+  Widget interaction(_Doc block, String lesson) {
+    final key = '$lesson:${block['id']}';
+    switch (block['type']) {
+      case 'lab':
+        return ScienceLab(
+            key: ValueKey(key), model: block['settings']['model']);
+      case 'card':
+        final visible = draft[key] == 'show';
+        return Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              if (visible) panel('Réponse', block['data']['answer']),
+              action(visible ? 'Masquer la réponse' : 'Retourner la carte', () {
+                draft[key] = visible ? 'hide' : 'show';
+                refresh();
+              }, secondary: true),
+            ]);
+      case 'scale':
+        final value = int.parse(draft[key] ?? '3');
+        final int factor = block['settings']['factor'];
+        return panel('Proportionnalité', '$value × $factor = ${value * factor}',
+            child: Slider(
+                value: value.toDouble(),
+                min: 1,
+                max: 10,
+                divisions: 9,
+                label: '$value',
+                onChanged: (v) {
+                  draft[key] = '${v.round()}';
+                  refresh();
+                }));
+      default:
+        return const SizedBox.shrink();
+    }
+  }
+
+  List<Widget> course() {
+    final lessons = _courses
+        .where((e) => e['subject'] == s.subject && e['level'] == s.exam)
+        .toList();
+    if (id == 21)
+      return [
+        choices('tab', ['Mes cours', 'Ressources ivoiriennes']),
+        if (s.value('tab') == 'Ressources ivoiriennes') ...[
+          panel('DPFC',
+              'Progressions du secondaire · Vérifier la classe, la série et la semaine sur le portail officiel.'),
+          panel('Mon école à la maison',
+              'Portail de cours du ministère. Disponibilité et conditions d’accès à vérifier.'),
+          link(151, 'Ouvrir les ressources internes'),
+        ] else ...[
+          field('query', 'Rechercher une matière', live: true),
+          for (final name in _subjects)
+            if (matches('query', name) &&
+                (!['Espagnol', 'Allemand'].contains(name) ||
+                    s.value('language2', name) == name))
+              tile(name,
+                  '${_courses.where((e) => e['subject'] == name && e['level'] == s.exam).length} leçons locales',
+                  () {
+                s.values['subject'] = name;
+                go(22);
+              }, icon: Icons.auto_stories_outlined),
+          link(151, 'Toute la bibliothèque'),
+        ],
+      ];
+    if (_courses.isEmpty && !s.flags.contains('noCourses'))
+      return [const LinearProgressIndicator()];
+    if (lessons.isEmpty)
+      return [
+        panel(s.subject,
+            'Aucune leçon locale pour ce niveau. Vérifie la bibliothèque ou change de matière.'),
+        link(21),
+        link(151, 'Consulter la bibliothèque'),
+      ];
+    final doc = lessons.firstWhere((e) => e['title'] == s.value('lesson'),
+        orElse: () => lessons.first);
+    final String title = doc['title'];
+    final blocks = (doc['blocks'] as List).cast<_Doc>();
+    final body =
+        blocks.where((b) => !b['settings'].containsKey('points')).toList();
+    final q = blocks.where((b) => b['settings'].containsKey('points')).toList();
+    final pageKey = 'page:$title';
+    final page = int.parse(s.value(pageKey, '0')).clamp(0, body.length - 1);
+    final content = body[page]['data']['text'] as String;
+    if (s.value('quizTitle') != title) {
+      s.values['quizTitle'] = title;
+      s.quiz.clear();
+    }
+    switch (id) {
+      case 22:
+        return [
+          Text(s.subject, style: Theme.of(context).textTheme.headlineSmall),
+          for (final lesson in lessons)
+            fold(lesson['title'],
+                '${lesson['skill']}\n${lesson['blocks'].length} blocs · ${lesson['level']}',
+                open: title == lesson['title'],
+                child: action('Étudier', () {
+                  s.values['lesson'] = lesson['title'];
+                  go(23);
+                })),
+          link(21),
+        ];
+      case 23:
+        return [
+          panel(title, doc['skill'], icon: Icons.school_outlined),
+          LinearProgressIndicator(value: (page + 1) / body.length),
+          panel('Bloc ${page + 1} / ${body.length}', content),
+          if (['card', 'lab', 'scale'].contains(body[page]['type']))
+            interaction(body[page], title),
+          if (body[page]['alt'] != '')
+            fold('Alternative textuelle', body[page]['alt']),
+          ExpansionTile(title: const Text('Sommaire'), children: [
+            for (final entry in body.asMap().entries)
+              ListTile(
+                  title: Text(
+                      '${entry.key + 1}. ${entry.value['data']['text']}',
+                      maxLines: 2,
+                      overflow: TextOverflow.ellipsis),
+                  trailing: entry.value['type'] == 'lab'
+                      ? const Icon(Icons.science_outlined)
+                      : null,
+                  selected: entry.key == page,
+                  onTap: () {
+                    s.values[pageKey] = '${entry.key}';
+                    scroll.jumpTo(0);
+                    refresh();
+                  })
+          ]),
+          Wrap(spacing: 8, runSpacing: 8, children: [
+            if (page > 0)
+              action('Retour', () {
+                s.values[pageKey] = '${page - 1}';
+                scroll.jumpTo(0);
+                refresh();
+              }, secondary: true),
+            if (page + 1 < body.length)
+              action('Suite', () {
+                s.values[pageKey] = '${page + 1}';
+                scroll.jumpTo(0);
+                refresh();
+              })
+            else
+              link(29),
+          ]),
+          favorite(23),
+          link(151, 'Lecteur interactif complet'),
+          Wrap(spacing: 8, runSpacing: 8, children: [
+            for (final n in [24, 25, 26, 27, 28, 29]) link(n),
+            link(52, 'Poser une question'),
+            link(152, 'Laboratoire')
+          ]),
+        ];
+      case 24:
+      case 25:
+        final paragraph =
+            (position / 60 * body.length).floor().clamp(0, body.length - 1);
+        return [
+          panel(id == 24 ? 'Storyboard de la leçon' : 'Transcription minutée',
+              'Simulation sans flux vidéo ni piste sonore. Les commandes pilotent les paragraphes du cours local.',
+              icon: id == 24 ? Icons.movie_outlined : Icons.headphones),
+          panel(
+              '${position.floor()} s / 60 s', body[paragraph]['data']['text']),
+          Slider(min: 0, max: 60, value: position, onChanged: seek),
+          choices('speed', ['1', '1.5', '2'], label: 'Vitesse de défilement'),
+          action(playing ? 'Pause' : 'Lire les paragraphes', play),
+          action('Reculer de 10 secondes', () => seek(position - 10),
+              secondary: true),
+          fold(
+              'Transcription', body.map((b) => b['data']['text']).join('\n\n')),
+          link(23),
+        ];
+      case 26:
+        final zoom = double.parse(s.value('zoom', '1'));
+        return [
+          panel('Aperçu paginé · texte local',
+              'Document de travail sans fichier PDF. Page ${page + 1} sur ${body.length}.'),
+          field('find', 'Recherche dans le texte', live: true),
+          if (s.value('find').trim().isNotEmpty)
+            for (final entry in body.asMap().entries)
+              if (matches('find', entry.value['data']['text']))
+                action('Page ${entry.key + 1}', () {
+                  s.values[pageKey] = '${entry.key}';
+                  refresh();
+                }, secondary: true),
+          field('goto', 'Page à ouvrir', number: true, local: true),
+          action('Afficher la page', () {
+            final dest = int.tryParse(draft['goto'] ?? '') ?? 0;
+            if (dest < 1 || dest > body.length)
+              return notice('Saisis une page de 1 à ${body.length}.');
+            s.values[pageKey] = '${dest - 1}';
+            refresh();
+          }),
+          Slider(
+              value: zoom,
+              min: 1,
+              max: 2,
+              onChanged: (x) {
+                s.values['zoom'] = '$x';
+                refresh();
+              }),
+          Text(content, style: TextStyle(fontSize: 16 * zoom)),
+          check('bookmark:$title:$page', 'Marquer cette page'),
+          link(28),
+        ];
+      case 27:
+        return [
+          panel(title, 'Synthèse du cours local · v1'),
+          for (final block in body.where((b) => [
+                'definition',
+                'summary',
+                'remedy',
+                'example'
+              ].contains(b['type'])))
+            fold(
+                const {
+                  'definition': 'Définition',
+                  'summary': 'À retenir',
+                  'remedy': 'À retravailler',
+                  'example': 'Exemple'
+                }[block['type']]!,
+                block['data']['text']),
+          link(81, 'Créer une carte'),
+          link(29),
+        ];
+      case 28:
+        return [
+          panel(title, 'Bloc ${page + 1} · version 1'),
+          field('noteTitle', 'Titre', local: true),
+          field('note', 'Texte ou formule', local: true, lines: 4),
+          action('Conserver dans cette session', () {
+            if ((draft['note'] ?? '').trim().isEmpty)
+              return notice('Écris une note.');
+            s.notes.add(
+                '$title · ${page + 1} · ${draft['noteTitle'] ?? ''}\n${draft['note']}');
+            refresh();
+          }),
+          for (final note in s.notes.reversed) Text(note),
+          link(88, 'Options de synchronisation'),
+          link(23),
+        ];
+      case 29:
+        if (s.quiz.length >= q.length) return [link(30)];
+        final i = s.quiz.length;
+        final d = q[i]['data'];
+        final List? options = d['options'];
+        return [
+          LinearProgressIndicator(value: i / q.length),
+          panel('Question ${i + 1} sur ${q.length}', d['text']),
+          if (options != null)
+            for (final choice in options.asMap().entries)
+              ChoiceChip(
+                  label: Text(choice.value),
+                  selected: selected == choice.key,
+                  onSelected: (_) {
+                    selected = choice.key;
+                    refresh();
+                  })
+          else
+            field('response$i', 'Ta réponse', local: true),
+          fold('Indice', doc['skill']),
+          action('Valider', () {
+            if (s.quiz.length != i) return;
+            final response = options != null
+                ? selected
+                : draft['response$i']?.trim().toLowerCase();
+            if (response == null || response == '')
+              return notice('Propose une réponse.');
+            final ok = options != null
+                ? response == d['answer']
+                : response == d['answer'].trim().toLowerCase();
+            s.quiz.add(ok ? q[i]['settings']['points'] as int : 0);
+            selected = null;
+            if (s.quiz.length == q.length) {
+              go(30);
+            } else {
+              refresh();
+            }
+          }),
+        ];
+      default:
+        final total =
+            q.fold<int>(0, (sum, b) => sum + (b['settings']['points'] as int));
+        return [
+          panel(
+              title,
+              s.quiz.length == q.length
+                  ? '${s.quiz.fold<int>(0, (a, b) => a + b)} / $total points'
+                  : 'Quiz en attente'),
+          for (final entry in s.quiz.asMap().entries)
+            fold('${entry.key + 1}. ${entry.value} point(s)',
+                q[entry.key]['data']['feedback'],
+                open: entry.value == 0),
+          action('Refaire le quiz', () {
+            s.quiz.clear();
+            go(29);
+          }),
+          link(31),
+        ];
+    }
+  }
+}
