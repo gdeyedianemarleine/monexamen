@@ -124,544 +124,1603 @@
   "fcac64d97adac87fbb57bd46f02ff8a29b34d4dcc7a34dcf40f6e149ad127f78",
   "ff2c24536eb95608d047fbea4083cb63db3b93a09aa6186ac5019df72542daf1"
  ],
+ "core": [
+  "bbc4ad4256a609cf9c608334c7dd1828",
+  "b04329180d848d1706d0aedcffbe73e6",
+  "316a7a564513a1cfe1334a4ed2c05d9d",
+  "9c9c54afad8921a57228497216305bd8",
+  "d4f095b3dfe582e7e407309ab7b4683c",
+  "83d8afcd665fb32e9533896bf1dd8048",
+  "4c82e8df6b41ce7534b25454641d3981",
+  "03b2878ccb9405461284fb5a201c14c0",
+  "1012f76f4b314c6c623de643215f8bb2",
+  "083f938be5a66bbf7bfbbc168d852449",
+  "61bea342917dce6fd9080475530674d9",
+  "4ac90f01f13d3906134b3b5680dcc644",
+  "ad73cd39975718f6f37ce346a9fe2db4",
+  "4ae82f62dfd5a0e003e4f7b26f0465fc",
+  "cfa27d1141991efa74dc5eddd5e34c59",
+  "ec3b2af0deff0c027b010ce23abb5f99",
+  "620f155806e1631c0e9b5a59bd4d83cc",
+  "bd1903543b8e07ba665ea5e7146f88b3",
+  "b971ddb09c2aebe176b7a7c4d9b5ce5a",
+  "207261c17dde4856964464334d1ddd0e",
+  "cbbb746009241f7acd88fb3740efd74b",
+  "f4fadd3bc1e9a0a4161efd8cb1b23979",
+  "13d67d1850cf4d95adadbabac183f47b",
+  "1d8c40d037364f891565ddee557b6ddd",
+  "c54ee1a151e8e629c6a98630e1edbbc2",
+  "dd7d99fa67c44456c55d81093c28a0dc",
+  "10a27bcfaff3816d8633abf03fda1238",
+  "851501a8f166ddff4d6c578453dc2bfa",
+  "e891c1ab1fcbca352eb56e250b0ba3ad",
+  "1b463f396e2b21ade7d0e3f185266897",
+  "70cfdadf9a83e028cfc823616e8c05f3",
+  "b54c40da0a1842de9ac21b7fcf1453fe",
+  "f1d76da846fa28c96231c6568f42c76f",
+  "94cd76d4442cb19034ea785858307dcd",
+  "1f5a04fb1405c3ac3c1ab9b4314b54cc",
+  "8085f53cb703098be5c181d50c517cd6",
+  "f8bd83ea21a724c3a8b379f7bf16203a",
+  "2e92b25f1d3c67ac8a5e807d2cc2811a",
+  "6177554a45a89edf8a0090459c1f7ff1",
+  "670e457b2ed6ff0997282f9f46b22a83",
+  "6e5ec374f94799c1764754bacc746e1b",
+  "01e51ca40a0851d4309527ed7180b3f2",
+  "0d4d4ce4578ec07b568aaa5b437da7cb",
+  "a78a3c8617b40a7a1738169ca38df033",
+  "c07dcc39520db030101abe0b6826ed05",
+  "242a4e73b77705abd0847f081672cec4",
+  "5f92b2a081250a84cc70da75ba458cfa",
+  "33f58c9077faece822d67ac6f36b08f8",
+  "b401faf1a6894335abe2ed9b32483ef7",
+  "a588c49307202507967d94dbe2817e4c",
+  "8972628f373177dd34e5f37ede6b8105",
+  "ec05c7a150135eaeb24d2eea504dd4dd",
+  "054cb072ae8b2f5d6c8c7169f52fe2da",
+  "1e4cda63591b94c8ac6b7399ffd2c173",
+  "98784e3d9acb175a522babf7b71a2396",
+  "b9e9dba8a442a0b142953cccb1e0a51a",
+  "0a0edf03c5ba27be299f0f0b457c7d1b",
+  "61de4de6fbe33f2d0804cb9333c98483",
+  "cbf0973cbc63b711562d93d9e74a9c59",
+  "131ddd044b83159b9a47bc9615a3f0e2",
+  "357adc6271aef288aba10e763bf5fe04"
+ ],
  "items": {
   "00f4a882b16f5facaf19ed8ef3979d04de4c21efeb0c8f75f80c5d341094760c": {
-   "signature": "d27360610368241e6ececc6a5137560f1e2d57cd84e90683d46500768a0bb45a",
-   "status": "initial"
+   "digest": "76a80434c098d88a3a84722d932a5d2cd9a65efeaad1789722878607a7e8c478",
+   "lessons": [
+    "bd1903543b8e07ba665ea5e7146f88b3",
+    "3d5a7cb9669f5757344548ffc3cf4f28",
+    "597b2f87fed67c77344d40abeca3f92d",
+    "15a81dc30dd3538b14e43c522c70db22",
+    "ec3b2af0deff0c027b010ce23abb5f99"
+   ],
+   "origin": "2140e6e52d37376317f12fe8",
+   "signature": "2fc18adf6fa6be2d76925811584bd6f0a67d42c651abdd441b66e5030749b510",
+   "status": "published"
   },
   "032f5db575678fd543351093abaf1ddf4849f65f77aef84215bc7232362c715b": {
-   "signature": "b78fbe6b9aee6eb5b48106cfd955ecf6bdf7b25100855b2cd8bc7a99be7cbc00",
-   "status": "initial"
+   "digest": "446a6ecf681f2c970fff8c48d6cd87a6b26ac1c5f0fabdf6fe1f89ace0a944c8",
+   "lessons": [
+    "b04329180d848d1706d0aedcffbe73e6",
+    "3194a6cd8a0ec3e3ded79a913b4e056d",
+    "8867086991b9e058b175c9cdd41b82f8",
+    "316a7a564513a1cfe1334a4ed2c05d9d"
+   ],
+   "origin": "b2fa375cb9e304d8ba4b05b9",
+   "signature": "16c39ae9b6670d06704322683230b97a29b6a27a376d0825703ade451a7e1c24",
+   "status": "published"
   },
   "03a70e03cb6a61fce77a49ce6f47d9b365281270a9cb4cc67d6120fbc988aac0": {
-   "signature": "5ce8a327a43ec6ad815b99cd6f1332a46eff2849ea1c0cc8032b0f846911410d",
-   "status": "initial"
+   "digest": "4e726a5b1ad5a61b170428411280a70fc10e2de92bd4f21df34971d6ce0ad1e5",
+   "lessons": [
+    "1012f76f4b314c6c623de643215f8bb2",
+    "e499a2bebc219632fa54ed0397d141b4"
+   ],
+   "origin": "90b8a8e748f2698d68d3f2c8",
+   "signature": "842b00dbfcdb87387346ec337396b8ec7b379d8aa0614838ada7ff8623d41dae",
+   "status": "published"
   },
   "03a9c1c3d6a78361841a9eb5d02d2df167632869232af25b4dc3feda9adce11f": {
-   "signature": "d5b5367d067683418cf4dcad4e43fc660862c16285fc316e055b99b59feb5ca2",
-   "status": "initial"
+   "signature": "11dfd7bc3c33d999606d8f68d11060992f79692f45280ff4d8761abd92e26bea",
+   "status": "reserved"
   },
   "048dbf0ec374127060b8049bdd296906573a406addeba56b18a721179d73d136": {
-   "signature": "bab6d4ff6d3cdf4f778423f6147c65dc027dc56f08f6bb4ecc45c66056d7a920",
-   "status": "initial"
+   "digest": "8d466502d02a70cbb44789e501a774dbe52e762f8ad1c79c1cdb2924e8a67238",
+   "lessons": [
+    "a5732add892d244da5c2c8399e4520a4",
+    "369b7bf53be33328cab31bc5743afd44",
+    "a09b5b48ba75bf0a4b5e73a1ce06b7d6"
+   ],
+   "origin": "3b7c4f8a96a6cd20c7c7eae0",
+   "signature": "07b5c785091abcceb990afa47192215c502b84a29f5d61296525dc7789e21824",
+   "status": "published"
   },
   "06fb89b6a3eb6f6cc6f4af42e66955c7cacc6ed62a03c76ad11b6af0eb571f43": {
-   "signature": "e884bf73a84760f9e41b7b0a954c57e5d760a40828ef8d1b14d8367bacf74c59",
-   "status": "initial"
+   "digest": "d720cf8684af7a6c2b3ccd4b17e2183f8f61764e7e3c1ee5b2bd184e29e3fea3",
+   "lessons": [
+    "217fd52fc6dcc2735a7e8b49b661eaee",
+    "d257fc3d672de3d3c3bc150744a6394f",
+    "b1d1e551c61336e2bcdf2e949748840e",
+    "d5a6a3935aaac946e3e3f8330e653a6c",
+    "d5b33778432a4da2731a88a5b3720d4b"
+   ],
+   "origin": "000029de0e2a4b16406d20ee",
+   "signature": "b6a70b9f4d439e5a16d837dc0f16eb7cbf39f061445c94807ffc6f207f84eb5b",
+   "status": "published"
   },
   "080d772d106949f31097a0c1fa53c489977440f22d779c2fe2e4c04528a5a774": {
-   "signature": "0e906830d4713be6319978cf07f7ab343d72d1268574f8f83ed6969e20605e29",
-   "status": "initial"
+   "digest": "d5983a1cb916cc690d136d1567bae86376b7be704f923f2a740086853bd1d90e",
+   "lessons": [
+    "d6a37a9a65244b0935a5dfcae9758574",
+    "3310aa131f170071d90c2d381abc3288",
+    "dcd08704e8898b4caf7f9f5efa8f6b13",
+    "0d31312cef3ed73f074608355e4c5a9a",
+    "2137dc9cf77144c9638f8025b1382f72"
+   ],
+   "origin": "a5eb9924e11d05402374ad21",
+   "signature": "1e0f61d78c618f197167e1a2e311b466995e95f76a0e2a6f097ea67274cec9d8",
+   "status": "published"
   },
   "08718ad486ec741aa6c70f3154f64c24b059576a4822c0fed3d8a2102ae66920": {
-   "signature": "ee05daae14e6dc86bd37e9d2f2cc9990d53ef9b89288d835f808b50f73694920",
-   "status": "initial"
+   "digest": "8018a4cab4b199e52b498accf85443d16a0d25ca74775ebc29034f3cf44a8fdd",
+   "lessons": [
+    "61bea342917dce6fd9080475530674d9",
+    "8c55bd6126147b920b6a378dd86824ae",
+    "0e4c1e16cefdecb9bffc976d75525f35"
+   ],
+   "origin": "e9d40751670375a80dbde1fe",
+   "signature": "5da3fae50058ed5bd22c114e5fda3cbb18579d8e5f81743b38908c26b729056e",
+   "status": "published"
   },
   "0bcdc034f2c28dfb36f8fc0f0d2017f098bb81e08ef7199fa22c2bbcb0628d96": {
-   "signature": "25d2a008abaedba4fa0162826f6365c4bd7f0f64d1aeb5efbaeca1e8229263b8",
-   "status": "initial"
+   "digest": "c30b41bfec55903f38aa3135937698f4da1dc60fda39fb8926100e8803a36322",
+   "lessons": [
+    "2e92b25f1d3c67ac8a5e807d2cc2811a",
+    "6177554a45a89edf8a0090459c1f7ff1"
+   ],
+   "origin": "b67eb38802c7d1a3234cea37",
+   "signature": "384c6a3b0b9ba51c4052fe2057f99cc6f56f06776a2ae99ecfec64dda3b1d31c",
+   "status": "published"
   },
   "0c37db1bf7b46ff13e8be4b97e42450d8d0248ab336a7be9c26c5b9a8d00d0ad": {
-   "signature": "c19845f8af83cd736d3ffba204242603605392726add1a3a2f20b821bb3d4bbc",
-   "status": "initial"
+   "digest": "6c29c041fed97b47acff717cdc12d9a4c71c602e9d25761c189992a229d8ab5c",
+   "lessons": [
+    "0438a9e4b19295462c95d6dbcb0b707d",
+    "8256d978ccb1c83cd7f1c00411dec42e",
+    "d660c06fa5cb00c7364974104f7ed14f",
+    "00feaf73af70d0a3d380bf483feec36d",
+    "59ae1f04fdfbd3b9d5a068dad2d5f1fd"
+   ],
+   "origin": "2011272b1958689e825611ef",
+   "signature": "1828f6f2bb0ebf643f96de38db82d2982db1ec0b9aa29bbf76177a661641bcc1",
+   "status": "published"
   },
   "0eb4e35b932b9e9d8f81361fc434eda947aa919c004a213cd295ea5b7a8c759d": {
-   "signature": "2452e989e0226544910dbd4846c365d17d11ffd7558217d357b7924727db4154",
-   "status": "initial"
+   "digest": "d9ed13cc5a2154bc0a16bc053281efb35dbc03c0405dd6f645598e86bca695b9",
+   "lessons": [
+    "217fd52fc6dcc2735a7e8b49b661eaee",
+    "0f2f0e1af11c150d8757a9a558667edf",
+    "5543053a00d5d4fc8cd14c23f795dcac",
+    "d5b33778432a4da2731a88a5b3720d4b"
+   ],
+   "origin": "4b3a4fec0b78262271628625",
+   "signature": "bf9631e4daae260415f590ba77952e516a4e5918858d8fcdaf594221a11e4dd5",
+   "status": "published"
   },
   "0ef934dd0b61a615e0d589996199271f0db13352df23923f15da6d13e60acbc8": {
-   "signature": "5c55c08f90f72809b69f3134fbd7b3c24f1ba4d3049e6e84a6d0853e3d9d2b21",
-   "status": "initial"
+   "digest": "c05663a989abb4b4accc21498a0ee5e664ac480a0f8da99e2ad2638fd3396c76",
+   "lessons": [
+    "b04329180d848d1706d0aedcffbe73e6",
+    "0e7e4c849de2dbf6cc67110c7dd7a296",
+    "222458672fe461e7bc6c2e21f50f49b4",
+    "626a104334810c1ef7ca773cad367819",
+    "d4f095b3dfe582e7e407309ab7b4683c"
+   ],
+   "origin": "83d47f97e280e17fc6c831ea",
+   "signature": "b20d177802349578c4188dce8afbe0d84ff6f6cc924dac9b5d65d29b1d01758e",
+   "status": "published"
   },
   "1412a56cc6bfa43517068d1ce219b9a0154bf38522676a75d56596ce8947670f": {
-   "signature": "39a49d4acd9948cf160f278efed13560cf107f1aa6663ed23ee58aa7628b5c87",
-   "status": "initial"
+   "digest": "44974bf63f0234844d03d6b88ef5478e84fb0ed32fcfd71c25e086ed0e01dcb9",
+   "lessons": [
+    "620f155806e1631c0e9b5a59bd4d83cc",
+    "b4bad2d8a78402bc454a2e81616f3ea9",
+    "26bbbfa91914ac06e27cf5e657de7f73",
+    "fb37c3bc9f476ef882a37724da48f1ac"
+   ],
+   "origin": "d10a4b36863d204e1a2c1411",
+   "signature": "2ed8f53d6c5330a4723dfee6caf88b513f1d4eef4b67040775e1ab5be1ba2607",
+   "status": "published"
   },
   "14b60cc2cdb20f2ee9c5cc93fd239907f69b5d7839cd8059d9ec22d285a8e52f": {
-   "signature": "1941fb5648c86afb7caf527bc2247e1a532ad26939867fe92d88f4b5f3273253",
-   "status": "initial"
+   "signature": "bdcceccf9decd5fe1559baf49fd59b51d82b030bebcdcec59ed0e71e544f281d",
+   "status": "reserved"
   },
   "186e514836a64161527d051d369a7811320521ed858343abcfd26d980add5596": {
-   "signature": "377736a4b5737facb9a4770e223d4e9d3bd1372f2e8b590bd7338d25502e7425",
-   "status": "initial"
+   "digest": "a0201438bdbc52d1d83ad56206947da30b5984933f5d25bd37ca0b3f6aa12d5b",
+   "lessons": [
+    "207261c17dde4856964464334d1ddd0e",
+    "ad0d13e75af6a4bc37b1640fe3e706f5",
+    "984e908cd694eb6764b8e5728f9419ce"
+   ],
+   "origin": "5500f01b5e2d31d09ea8ca7e",
+   "signature": "a323975c6337a165151f4cbf673fdb3422bcbe8e6ce11bb807a7e6346f25b348",
+   "status": "published"
   },
   "1aea72465f1c770a8935bc669506c8b8772b03377892d68a75d0ce7627289ee3": {
-   "signature": "8d80ed167f0806aedac3c72b5ef621fbb293cda8eb1045eb87ff5a2be7d4ef41",
-   "status": "initial"
+   "digest": "231960636d6b7e18e0d82e231ff32558f131dd9ea9f263282458029a76a0701c",
+   "lessons": [
+    "ec3b2af0deff0c027b010ce23abb5f99",
+    "cfcc448698cdaccc2311f7b045951989",
+    "ca2ff165e04f59d3079418fdd53d76d7",
+    "146ef19ecf1875978344a1a123d74baf",
+    "cfa27d1141991efa74dc5eddd5e34c59"
+   ],
+   "origin": "c22fc937fd4145eeff62643d",
+   "signature": "6eb7bc0389a18da52803f939b0b34231357eaf9eb3b2df53a39dbe7a1787a253",
+   "status": "published"
   },
   "1cf4524d82b5456e2737a3579faefdb4c206140e5d65bce6f36b50c34813cbfa": {
    "signature": "",
    "status": "unavailable"
   },
   "218a92596a921d225cc756c94e156a2f038c9a079c8118e2674b731003b78952": {
-   "signature": "55b831b68d0abf0dab785be8e5fbe2af6591bf4da41207bd36eb73b003d2314d",
-   "status": "initial"
+   "digest": "fca11dc17851872e956a5b0be324468a05f08b0fbd8a8175a91bac3ba94a63ce",
+   "lessons": [
+    "1d8c40d037364f891565ddee557b6ddd",
+    "eae661eee5de295b51522d2211b82586"
+   ],
+   "origin": "ff9e847e661ed2d2b0f3186f",
+   "signature": "a5859e0b18352573265f3ee0d6187aafeba41385eec57518642eabf8fb8e8cfc",
+   "status": "published"
   },
   "22fe0a5aa137b7f979c0232d9326fb17b100a4f931d989e593685d54fd398d78": {
-   "signature": "13d23082a34afca5fd4ee7d3aa8059e67195c00e690a9a88811a4559417804c5",
-   "status": "initial"
+   "digest": "065f8ee8bd56e1ead9593de6035922d860c04674dc85056f81d1caf7ac7c0a98",
+   "lessons": [
+    "083f938be5a66bbf7bfbbc168d852449",
+    "09fce72f98c9df368e8b23a3f11b9f96",
+    "b458d491328ed0c6d450e54e14da8c01"
+   ],
+   "origin": "1c1289613eff31191e404740",
+   "signature": "9ab0968a55b27cb4fadc16aafd96720fa5f2807c1e98f6725032e8fbfb6cb758",
+   "status": "published"
   },
   "261f439bff6a0ad58572acc440f981fb444285aae07bdba53bb28428793b9619": {
-   "signature": "fde793e53db51d3f46711c073cc49378ae62ea3969037643a07f462c9b2ce6ce",
-   "status": "initial"
+   "digest": "3a004891e085988caf57add3adc1fd566d21a91a95ff7adb9fd0386bfae75889",
+   "lessons": [
+    "a5732add892d244da5c2c8399e4520a4",
+    "b7303bd6e97052ec93d4d252b56a7c1d",
+    "1721a853c093f72d55fd7676ddcfd26c",
+    "14c5d6140ca05477cd0fa5768893d3b6",
+    "ebe204275ec9d65bbb24845217d72571"
+   ],
+   "origin": "16240b26f76c015fe4658f34",
+   "signature": "983bee07642180c6e60f6160244794e146b08915141cc50bc504de6875c75c22",
+   "status": "published"
   },
   "289393cf44ec776ba007c921ab01fb3a83e057b8140d58939c79f87fde37b8e6": {
-   "signature": "d2416ca76513c6cdee4f9fdda127ebd266cdc39145eb3955feea43f19cd1d702",
-   "status": "initial"
+   "digest": "60402410464a47946bc6d8859dcf1d85511c51a2d0bcc01282eb530c8256719a",
+   "lessons": [
+    "dee87a5e9fa8739e1db5157617e70637",
+    "b7ba1ae1fb209e013b55505de7251434",
+    "84513044d3830d63288cedb166a2bc57",
+    "513c51dcefb80d07dd321f05bfada4e1",
+    "7d90b6d1d1034ae02848d3fe9383756b"
+   ],
+   "origin": "4e1b9b6f0ee3b85ddc530728",
+   "signature": "58c22c7cfc47ada0311e259d7fade25d51d7c57e19c11f7d3fb24fd0cb5650af",
+   "status": "published"
   },
   "28cd7675b8f8a1e1b49053717a7396430459b17e75d467ff6ff251a980180bff": {
-   "signature": "f2b9c3b268bbb177ac8916c2e98130a10a9e8f176e5a9d79d485d337a7712834",
-   "status": "initial"
+   "digest": "fa675f2e6f631ec62e5071d1c7610248180837453594003cfeb6b1e547db05ec",
+   "lessons": [
+    "b04329180d848d1706d0aedcffbe73e6",
+    "3bffb88ac5686cf56f1f3076a6bf998e",
+    "7aeea9b4b6e77e46677eb3d067e7a839",
+    "316a7a564513a1cfe1334a4ed2c05d9d"
+   ],
+   "origin": "3927bb698a19f8d00702806f",
+   "signature": "2857ae57caea2fcd9373b1ed2cf87262c09e656d90df57e5c337faf5684ab059",
+   "status": "published"
   },
   "2908d7557b1118ebe0707e20cd05e80bb17648a235b528ecd9264e92410e74ca": {
-   "signature": "86a2f4fe4cd085b3b8ffc9f3b31b97231d1b87c671419149c70bdc7be3e4af3f",
-   "status": "initial"
+   "signature": "e4f9b03540e893a7d8b4d47917b35e6528638f9882196fd090de486c3a10f96c",
+   "status": "reserved"
   },
   "2baa4cd6512ed52039a23bdb881dd4abe2d4f97296c61df14f5d23b560c14bd3": {
-   "signature": "370e413b79b9e623ffa4d81298221cb959019d8c990a3fe4d8e3f21e68942507",
-   "status": "initial"
+   "digest": "7547bb3ba075d196a9756fe71cb4578c409c7367c194050e6142afeb94ebbfb3",
+   "lessons": [
+    "a5732add892d244da5c2c8399e4520a4",
+    "529546df096902fdc5e562af4c97177f",
+    "f6cd384285910f784766047adf448fec",
+    "a09b5b48ba75bf0a4b5e73a1ce06b7d6"
+   ],
+   "origin": "bb97d9d77ec27cdfa89e4e6d",
+   "signature": "e17f26049ab32c14ee6036fbce22defbf978818f3f246d65f22e9cf2b173fd60",
+   "status": "published"
   },
   "2cab6ae92c64b002c346807186e8520404af1618360c4bbb936da7aaa413de0d": {
-   "lesson": "ef480944fb75bcd9bac9428293a2d6d3",
-   "signature": "e1c906b28099732b92df9338a2da629856a16e1f0d822f8922a26e0f52f6dc48",
+   "digest": "2dea3895e1e18e0b6c28df563169bfb61b38de22cc59572dd45a8e4ee8a4456b",
+   "lessons": [
+    "ef480944fb75bcd9bac9428293a2d6d3",
+    "4c82e8df6b41ce7534b25454641d3981",
+    "5de0648f278bfcb4e1e4a29e166ae638",
+    "862ca6279e41f9921a6afe2392042c3e",
+    "83d8afcd665fb32e9533896bf1dd8048"
+   ],
+   "origin": "eedcb3004b5156f211caea69",
+   "signature": "dd07010c4ebafa931e23bae3aaeec1d8059262acc7acfcb8988b995efd6fc79c",
    "status": "published"
   },
   "30ab5a7f8b8fe1cc53e3c26322d9a244fe8b77aa7a3e93ce698a367c9bb90bb0": {
-   "signature": "91c792b70a80ea7626d644bb1e586ec4e80f326de99b7d30937c7f3b856738ea",
-   "status": "initial"
+   "digest": "23a7825ef01fee6fa03b61a26e2f27e0663583395abf4576d61d1cf1614cd19c",
+   "lessons": [
+    "a5732add892d244da5c2c8399e4520a4",
+    "68df4667c676bde146532efd861a6364"
+   ],
+   "origin": "2c61a105620a20a52a1aa7d6",
+   "signature": "c51cefbfcdddda8d90141dba46b707d979384d8cfb6a5b0b1a3fd592b12090c8",
+   "status": "published"
   },
   "3126c88ee80c6bdd4bc14d7fc8b829e404a15fd55c331e8d71b0216cdecad51c": {
-   "signature": "e0c86e87a63d3dc060e780edd551918b865317b37dfb6b4781b4b78904175331",
-   "status": "initial"
+   "signature": "62b075f92579b3bbbf9742ff1ad1f981fc87c4daac41f4839cb8f4cc21bb4854",
+   "status": "reserved"
   },
   "3150bd50825d03859a9efa303936277acdeb2a746a2517b38e6786103bbd6447": {
-   "signature": "79ebcf923a367b3eb81546baf678ad44ed90fec18165fe930b92745485a58585",
-   "status": "initial"
+   "digest": "a8eb82c16804fb7c9de755c444c0c6d8845b96525ed0037917c535431402b95d",
+   "lessons": [
+    "b04329180d848d1706d0aedcffbe73e6",
+    "cf78b8883bf86304be0fd76204d6fea0",
+    "964c5a28a8b039527f53f0130f836e53",
+    "bbc4ad4256a609cf9c608334c7dd1828",
+    "316a7a564513a1cfe1334a4ed2c05d9d"
+   ],
+   "origin": "878cda6ad40b91a32d980bd1",
+   "signature": "e2a29540a5ddbbf60db298a9ebfbf19c3717a97c21523efa39cfe78cadc66677",
+   "status": "published"
   },
   "3223484f8982da3ba64de5772aaf25abce419e54a895779f1b49f1a458074279": {
-   "signature": "81db6390023bc76085a6b225707c60d62a7238ca863a0b19c85e265adb24b7c1",
-   "status": "initial"
+   "digest": "960d0b1c0a457ce12432c9ca5d4aac1d20e04173258a5aac693717864543229e",
+   "lessons": [
+    "68c5309d3b2d03be48f6bcfe8074db50",
+    "6fe389594afb23b7c37cf7cedc73e123"
+   ],
+   "origin": "1498d6eb9cfebb9ec37bb457",
+   "signature": "4a0a9402d0119e4c9d2e7c40b146d101bfc878ab236c4db384e75dd58f1729ff",
+   "status": "published"
   },
   "3282c62b7ed028582b58cf1421e9c32d7fbba2673a4bbc3590e9251cf0641d36": {
-   "signature": "8fc0db86b1aaf330f5f420dc693c6e2c931fb01ec8aad8737887784870382063",
-   "status": "initial"
+   "digest": "6b53e35fdd2c4c0332d4082fd20841db2a7e85949c8de67a32a6b95ee1f2e808",
+   "lessons": [
+    "b971ddb09c2aebe176b7a7c4d9b5ce5a",
+    "89a30e6438b428be04a2f78c17e63176",
+    "a6a8a6d3368eddc6d2b2dc231bf43276"
+   ],
+   "origin": "0cbce41106fe091389889b91",
+   "signature": "6fe025ddef3961d2f504df27fcab4dea7ed4a0cb47b1a56195ac83bfc8d580ed",
+   "status": "published"
   },
   "32959be3c1f76f622512afa2a5785ee8bd4cf09aae6f4026ca45710bd24a2f94": {
-   "signature": "8205badbabf4e418c4f5061db870df9e96c7d3ef144f82920727091b607ef551",
-   "status": "initial"
+   "digest": "0d035c3c34e168588cb64ff778bdc87b80480ff255f1b692626e92a244df1c32",
+   "lessons": [
+    "dd7d99fa67c44456c55d81093c28a0dc",
+    "85dcd4d12c60f733c23cf7ec1d2a203a",
+    "86c426e8f7056ff0cdee703c683ded05",
+    "c54ee1a151e8e629c6a98630e1edbbc2",
+    "1d8c40d037364f891565ddee557b6ddd"
+   ],
+   "origin": "a09b5792a9514cdcab1cb6bb",
+   "signature": "c187ce9590730c7c4853e605895ce70d2155d1c92e7b943d6a3f4d11ecd4b49d",
+   "status": "published"
   },
   "39d9574a281906e0b033c5e3a4b73c7d79c1ef06db4d2f97dd7629d6804ea882": {
-   "signature": "645684a97257ce3302e80e073d5479caf05fab5ac810ba5c2fd993bd36c1d5a2",
-   "status": "initial"
+   "digest": "bb0df9e1cd705250dd4dcc4d26fb4f803f094554ea401dc0332e9feb44a97c7b",
+   "lessons": [
+    "bfaf9bb282437398acb6f74e1ff76fa0",
+    "d4f095b3dfe582e7e407309ab7b4683c",
+    "b4ad476d230922bdbd80e250e8d14847",
+    "815e17da3a68ac857ec1daad157944ba",
+    "604b7cdb7147ed6d8d38a3e0979229ce"
+   ],
+   "origin": "be2040a706725bf037b976f6",
+   "signature": "2d46a0706ed2520a4245bd792c4e797f32585d24ed09e56750b01eea899682b1",
+   "status": "published"
   },
   "3a81089302b6b436ee53afc1efb42e5f16f822098b9027222d7d4dfaf690210c": {
-   "signature": "0114b152cbdd76016cb24d63028dc86b9f92497d3d03ab3ba35b9e71c75f1fed",
-   "status": "initial"
+   "digest": "ab8ff72e3e25869b2d1f509fc6c518f3cd9720a888fcfa39ae03e883d354ffab",
+   "lessons": [
+    "bd1903543b8e07ba665ea5e7146f88b3",
+    "6e117ea58a4f7054a042fe3e4eeaf069",
+    "5a8b8fe6122d2dcfd4ac6615e414f11a",
+    "42e82ed2e442969c7b35a2c8afd91615",
+    "ec3b2af0deff0c027b010ce23abb5f99"
+   ],
+   "origin": "9c4113f2008f77239702c2b3",
+   "signature": "9cc494ee85c2eee27d1e24dc5e2292a9f620b14a6a0cf3d3c4ae343071f9843f",
+   "status": "published"
   },
   "3a9eaa67526a827e304651f3284444b4f56237bb221a20ac951edbf859be17d8": {
-   "signature": "58bf4672b3ffa310684e4f212bcbd14c4f1618c8b9b279e7fe2e8810c53a7199",
-   "status": "initial"
+   "digest": "7d74470b6522ae7d466fa6baded1a1b43bd1c90a9491acc15c3db8fc50d187c3",
+   "lessons": [
+    "a09b5b48ba75bf0a4b5e73a1ce06b7d6",
+    "355677bb304fa5ae31b593051473e00b",
+    "3f483e3b7ea3f18a1e3f0778235bd5a1",
+    "073d6e1c5a528a1d424e4b70a7d9f481",
+    "a5732add892d244da5c2c8399e4520a4"
+   ],
+   "origin": "c8b92bf93d8e3f8af2ffa034",
+   "signature": "ed8841d5103d83b52728bb9f2b58f6bc314226621d51d939b69768bace53891e",
+   "status": "published"
   },
   "3b1cce19d48c016357ead3e8327eec5b9cf49246a11c21650eca594f4fbea595": {
-   "signature": "e0f36445282a50b9e92e2815fbf3dffae3a1ee4d33b361cfcdabdc0908772d25",
-   "status": "initial"
+   "digest": "eb29a72abaaaf5e8ed85985f1567f16de6f2c1c20c9ec05b401e8489478a0654",
+   "lessons": [
+    "f4fadd3bc1e9a0a4161efd8cb1b23979",
+    "974fec1b77ea291e179d2d4fd836f486",
+    "1c90a4a3594687ddeb63f5ff018e19bb",
+    "cbbb746009241f7acd88fb3740efd74b"
+   ],
+   "origin": "115abae8d81c7dfb7dc35f24",
+   "signature": "28cee9e190ba2060303bd82792e573acf1d7f42847577660969378319edfe3b3",
+   "status": "published"
   },
   "3ccf1e78c73c0a93274bd32b920cd7edbc9269fa22238c77a65df901c529b26a": {
-   "signature": "495c9cb7db8f78e912746bdba77aeb2f058ff2a5e6b64158425b3513d46cab6a",
-   "status": "initial"
+   "digest": "7c68ea418ab945de8516f89063709fe683ce29ae87db5fac120ed915d8c7f3f7",
+   "lessons": [
+    "61bea342917dce6fd9080475530674d9",
+    "7f52bc71303166e524ed00828743d209",
+    "0fc97136a9c8fbdfcc023ab94890d570",
+    "08d03441ed980154493f6811a8fc4c7f",
+    "13d67d1850cf4d95adadbabac183f47b"
+   ],
+   "origin": "644ad7502ce0450b740dc657",
+   "signature": "4c36f427f2dccd3c671f95f86e298ff81c4e07d3b2d0876d0dd4fcdb4ac76245",
+   "status": "published"
   },
   "3dfe905cfe48c66e9dfa6cee9d7793db04e53da5fd682f32142173290d5a24f2": {
-   "signature": "408892b7590169131bd5a6271afef947477cf742d92016297cd0e72d61cf88ea",
-   "status": "initial"
+   "digest": "f4088f552300d598406f674ad75a585f8e06a2d75b44f13aad530569cfafb4cd",
+   "lessons": [
+    "217fd52fc6dcc2735a7e8b49b661eaee",
+    "3317502d7eaad71805724e6477a3f8f5",
+    "53495dea461c72bac416048c39d1bca1",
+    "60eeab00709d8803c61908803e0bfb88",
+    "d5b33778432a4da2731a88a5b3720d4b"
+   ],
+   "origin": "1675c657e12b46282e4f453f",
+   "signature": "e3fc4ab370e091f999f672e7e334a50ece207b82b3bd9f3a2185c37026fc75b5",
+   "status": "published"
   },
   "4135e687edd1c0cd5b567694cf4441a3dd17db05369bbd87f6435e5181c18b07": {
-   "signature": "cac094fce2358dd7069ad9e8c27ecd7d2ff7336acf3851be31a77c4a0a4f72b5",
-   "status": "initial"
+   "digest": "4066a39be449c629f6434ab490ff3e9e9bcb7cd828559d4fdd541a2d7f7ecb6b",
+   "lessons": [
+    "1d8c40d037364f891565ddee557b6ddd",
+    "9f7f575edf8ee89798dac4cd334a7901",
+    "93fa5b0d386ccd1a57aaf682e9985f73",
+    "dd7d99fa67c44456c55d81093c28a0dc",
+    "c54ee1a151e8e629c6a98630e1edbbc2"
+   ],
+   "origin": "514f8d0d1d2ced3b232a4420",
+   "signature": "23bb5050dc07b17bb8797e50867057885f4d8e1aa6a4eb022f00ed0f300534a7",
+   "status": "published"
   },
   "422a52821b180ac014b6f84cd484d47249bfd989dfecbd10a443d996c2ad96e2": {
-   "signature": "5fe76bd75a1df8f22b013f30a659e300c496c8772a9633bd922abafdba14819a",
-   "status": "initial"
+   "digest": "aa56767677dd19ad7d6bd9715134c95e77fb40148370af03abdf3a256ceef028",
+   "lessons": [
+    "ad73cd39975718f6f37ce346a9fe2db4",
+    "771462631cfc4b5036733dc113d4b6e4",
+    "d47f4e2278b6ce0aa4dec9c60aa8ec72",
+    "9c00fc80fbac20af8cb8582ad40494d6",
+    "cfa27d1141991efa74dc5eddd5e34c59"
+   ],
+   "origin": "df4064178ff931f536d4139c",
+   "signature": "c615f2bf7f22b8e89e322b47a80ef52f2db7b3e634925076ee1655806364c845",
+   "status": "published"
   },
   "451b5e0156f3fafa9cbb714e82125a50dbf489883c0c1aea4ff93b99e7db67bd": {
-   "signature": "412fd80c4799e6c23c386a2e028cb5fd8f4d88bbeef3ab098d695ddb6d883ee8",
-   "status": "initial"
+   "digest": "b4ec566121e0814b0869134b59fef9834a82862b16616c5e109c27efc25a7bf9",
+   "lessons": [
+    "c54ee1a151e8e629c6a98630e1edbbc2",
+    "1141c526968c98c675f15bdf7036aca7"
+   ],
+   "origin": "58cf45dddc1080d133bb23ec",
+   "signature": "a7ada9671a39752b37117da223b3f11709a7c874214ab3cc85b0b991613f2765",
+   "status": "published"
   },
   "493562a21bec1a7d27e6f298cdff2b4266402c0c5e16a5741feb5d8a561ee735": {
-   "signature": "530e5fef08e83c0c91a0600330ca8ca12e964521491af9e7b9403071526b3256",
-   "status": "initial"
+   "digest": "510698ad9eababf5928daf35c6e9630fd5831dda5f05fd870eedb2d4e13b5b69",
+   "lessons": [
+    "b04329180d848d1706d0aedcffbe73e6",
+    "a4d384ceb71913149b19788689ef6628",
+    "dd2246f6d16a81405a0fb86c0e2c2d10",
+    "22121db2e832cad2d762133ae0a1ed1c",
+    "316a7a564513a1cfe1334a4ed2c05d9d"
+   ],
+   "origin": "8570e39c8168c9eb7ad9646e",
+   "signature": "84849a7edbcc7223d4ecad8adb18c7bab3b903fc6684cc10949637b6358392a4",
+   "status": "published"
   },
   "49aff7223223fd6e29a244b80506e9adacb697d103c67ad6ebb19cd0bd5406a0": {
-   "signature": "1e72f38d7316bbdf2b81128394683784677d82e8c38908b968449d5b63a27894",
-   "status": "initial"
+   "digest": "623b93d64e423eb3ab25afdd2282b948d3370dabb5b908c97d49afc1b9ee5aa3",
+   "lessons": [
+    "a09b5b48ba75bf0a4b5e73a1ce06b7d6",
+    "8e5b2dee7714fb2adebe5b5c0d7ab32e",
+    "1220d9cee57e5fef3f9cf7cef1d15de1",
+    "34ecc1e7c5cd42e99822558474d9c233",
+    "bf167f8027f79b87de7661d16fd2e8d6"
+   ],
+   "origin": "f7c4e920845f0c820eacfa01",
+   "signature": "e906a4b7db670d0fb4246398c84dc3cc8c7c718ec6124b834d261fb526946069",
+   "status": "published"
   },
   "4a4ddf4246728e423a83e0f5c23b331bf22abd1e732911528928008f5ea81568": {
-   "signature": "f85abb8e0447ef146b6bdbd75c42ec707754a02bac01ac8d1f42c7e52a9d790e",
-   "status": "initial"
+   "digest": "74fb829f4a235e0ad2166b7bde02e89fbd63500ad0a76cc9376362240e6fd35d",
+   "lessons": [
+    "bbc4ad4256a609cf9c608334c7dd1828",
+    "b0d98286a8da5b559fcbdba82e674de8",
+    "2f211c009ec2b4524fe3dbeb68d425b1",
+    "ea18bbea28a042f3a6adf34fcd51d575",
+    "b04329180d848d1706d0aedcffbe73e6"
+   ],
+   "origin": "79d57236e1397d2d0491630d",
+   "signature": "84cbdca2582398e21ac4139bc25256478638f31da70f3f436dd052127d8f7d1a",
+   "status": "published"
   },
   "4cf6193c6de5bcd39037ac8c30a603bc46d778efb97509b6d774d32c738a545b": {
-   "signature": "dd1c4e215e6d967829e5f88ccb8ec9a0144d7821a84e1f4df05033062ebd1cd5",
-   "status": "initial"
+   "digest": "3ab2314ad9864226437a373e76206ba9fce78926ca31da6ffef83fcbd0a49a9b",
+   "lessons": [
+    "cfa27d1141991efa74dc5eddd5e34c59",
+    "8b7a7c6415a023ba1e0b205417908558",
+    "865f3906345b2561b2e0e6c96251a371",
+    "82220bffc159f0a0de18ecfc825b9fe0",
+    "13d67d1850cf4d95adadbabac183f47b"
+   ],
+   "origin": "225a2501994b4ae3039405fc",
+   "signature": "b5bebf6774e6e957425346ca75fcff4c10895d19205d60bf52a7467d9e6d13ee",
+   "status": "published"
   },
   "4cfc67d95a9dc2ded04367f4e69174c0b195e501f5028adcbb770e28aa96edc7": {
-   "signature": "a75b33c2500d700cfda19428f55eba8be8e04c1a3688881920cdcf33c85df8a0",
-   "status": "initial"
+   "digest": "459fd7d6525beb77ffde345eb35ada74783eecc8942b03c15bcba60a0ce75cea",
+   "lessons": [
+    "9c9c54afad8921a57228497216305bd8",
+    "cf198efce802ca3d9403d9fc32a1b1ac",
+    "7b3e2a04f0b2d77aa8059c688f14b939",
+    "ef93a816b8e2efc708a1c5ceaf8e5dd0",
+    "b04329180d848d1706d0aedcffbe73e6"
+   ],
+   "origin": "3a2d1f4e8fb75186ce902eed",
+   "signature": "9c1e929778222951350720bcecc9d2e97de3ddca9c9cc71d4847b727d4c63a64",
+   "status": "published"
   },
   "4d5e725c0ffe0359e29a4fff52faad5138678ceae02992d6850aa53c5afcd161": {
-   "signature": "bacae55dac7f4e2d82505d044d26084820bbd9208282a807755fe2565eceaea6",
-   "status": "initial"
+   "digest": "257a67ff3a83ddd2e45396f3865d100a3ba7632f383dd2f2ad41449e36c4e9bf",
+   "lessons": [
+    "bfaf9bb282437398acb6f74e1ff76fa0",
+    "b04329180d848d1706d0aedcffbe73e6",
+    "36a1ea9476d81d589b28b2a1468be709",
+    "3d46c8fbdfae6c5b9aaf9767d318f6ba",
+    "1fd0be3ed42da46a1418511a5a9fae85"
+   ],
+   "origin": "e93096da73e0be7fdd84ed42",
+   "signature": "7dea4e6e6754c8744ba91fc02a5c2130c7e95180cf759aba912ecbf0a6744552",
+   "status": "published"
   },
   "4e8c073d6676ab75beccc49dd989f65e3f2d74d4e5afb4577b860b683a91e7a3": {
-   "signature": "8b298a94c489c3b1671f2bf6ff43c5d2c859f2faa36f1f90affc746c3f94f7e8",
-   "status": "initial"
+   "digest": "140f81d6037cb5ce89d6646159f4a7ce3a9dda4430bd0c5192a31b6e6b2ff7f9",
+   "lessons": [
+    "61bea342917dce6fd9080475530674d9",
+    "82b260d7bada1049ea2ff6b75503f651",
+    "4ac90f01f13d3906134b3b5680dcc644"
+   ],
+   "origin": "77287f304748cada0f5f66cb",
+   "signature": "ef443fdaecdc76e45d4fbd0fedfd3e6cc79c7cbf7c96179e0e81cf7c59270889",
+   "status": "published"
   },
   "4f1d352e2c4f8fbdb0a432e6b1c4cd99921dc1158dbf84d6ff3a5442f0d80607": {
-   "signature": "362447d87322bb38584d123de5d53ca436708b653e0a527353915c7fd7f2fece",
-   "status": "initial"
+   "digest": "3be1f11ae5f6681bd8521f1362574d03f40e4a56fe8d9470fe101b57e73a9a96",
+   "lessons": [
+    "cfa27d1141991efa74dc5eddd5e34c59",
+    "4c4ad924f2696c452cf9ad66a0ed569b",
+    "0d8fb30d138698c4d4e4f28ab975aae7",
+    "b250b61d5ed535be0262c6b4aba8f845",
+    "ec3b2af0deff0c027b010ce23abb5f99"
+   ],
+   "origin": "e7adbd6ec765f717f0f83d8c",
+   "signature": "26b1701239b8651968fdaa1e869e5a26ba1a8ec13261182f08b9897553ff436c",
+   "status": "published"
   },
   "51a958b83206f862d3aeda5a7ecf2c2175e3606985b65cc5dd6ba2e29ec5a3e2": {
-   "lesson": "bfaf9bb282437398acb6f74e1ff76fa0",
-   "signature": "c6d201a0238ff87a8c680e5d1ba57bd18c3f029358a145fee3c4f41949bb0cbd",
+   "digest": "56e64d7c558aba49f39fb81acf429af57476729759b86eeecbcb51a9bf565a6b",
+   "lessons": [
+    "bfaf9bb282437398acb6f74e1ff76fa0",
+    "b04329180d848d1706d0aedcffbe73e6",
+    "37c8bcfdf2577e90ede64e9c1a12af1a",
+    "d83094f74ee946f88ea6b79f6917cf4d",
+    "9c9c54afad8921a57228497216305bd8"
+   ],
+   "origin": "a5ab7205adda17c078cc7bed",
+   "signature": "2f741d593ea5f1a5379fe0cd58ccf301ccd689195c2eed76dca5dadd7a74224f",
    "status": "published"
   },
   "522465e78ed424a6bd894f1e21ce299728864ce66b9968e52329ac1716a462b3": {
-   "signature": "1f37f2c911742d8317b92816440e7b175a112cf0736279e6cc63cdc4f8ffea25",
-   "status": "initial"
+   "digest": "7d535243e58488e43458791631cfe6193dca449e0f40bfcc5be8ed78122b79b8",
+   "lessons": [
+    "d5b33778432a4da2731a88a5b3720d4b",
+    "5f9137e8de467fd8f4972652b4ebf3c5",
+    "4f52e90417484ec6e3de91da4180139e",
+    "4ce5ab52b1a6a4546daa38705a04f7ba",
+    "7e0201ea04720a063b77d203717fcbc2"
+   ],
+   "origin": "2a5d9e28fdac1f6bc1ed4de1",
+   "signature": "024d3939b6eeb8076df9defa89822422bc57cfe8a1c372fbc3665b4509896ca7",
+   "status": "published"
   },
   "53a9d682091ea10e7cd041d5cefd5898130590f7d46b00960fbc4cff5ee72deb": {
-   "signature": "912280ee186eb4c1edd8df739b9e530c4cbb6f0d3ce02d662300792d616d27aa",
-   "status": "initial"
+   "digest": "63becacae842f00714da9cb13d20276142bf3cbe6b1f4aad01afa18e55dcf361",
+   "lessons": [
+    "68b4b30ad33358a4c76f5d5ae5fb4e8a",
+    "4ee178b7a02475620b09c02d70f04654",
+    "bebdb21c92d39e01b973bbde9972847c",
+    "60ec2af06479239df873ff91e3105005",
+    "3e3047469cbfcee510caa8692d549364"
+   ],
+   "origin": "e3ff30cfb60a665575df0a54",
+   "signature": "b1124952b46da0c72beddaa5f6aa19ebd19d3d264662e7e245448c2672b4436a",
+   "status": "published"
   },
   "57843f576e3c6aae4ba39311afe2a2d76b9baca21fccde2c5573f241f1557e51": {
-   "signature": "58ef71611cd38d1ece155b6f5c7f7f4d833dedde21e74aee8ff6599a2e520888",
-   "status": "initial"
+   "digest": "b394f24a34fd54bb76bbaacb369c54894e07ea360cfc54380d535c1d19c1a782",
+   "lessons": [
+    "d4f095b3dfe582e7e407309ab7b4683c",
+    "3e775a65fa5e26b6ec37e33d94833b00",
+    "8bbe49e17a20571d94e97f6b0192a0a2",
+    "0746dc2c2054d6f8987572d63f4a782c",
+    "4c82e8df6b41ce7534b25454641d3981"
+   ],
+   "origin": "09989158a5ecde11f7057c26",
+   "signature": "613e58044c6eee2d658605bfd4dbf73fc640fc1aa32c5e9dc458516e597ad9fc",
+   "status": "published"
   },
   "58822564e31daa7acfed276f6bf5de9f12dabc096b065893df08adbf110b2143": {
-   "signature": "4813aac8f5a0f2bf3f6cf467bb6095b1de4c8aee59e56cbcc2cf0d25a8543a21",
-   "status": "initial"
+   "digest": "077da900c41452356ddb4545041454a70524b863b734cfe9b48e2c7e0e044d1e",
+   "lessons": [
+    "9c9c54afad8921a57228497216305bd8",
+    "929ff9e4264dbc62dc96e43389c54f38",
+    "b35049de408322193406b59ffc62ccc0",
+    "aa613907e664c7b54013dc9f151e03c9",
+    "bbc4ad4256a609cf9c608334c7dd1828"
+   ],
+   "origin": "6a981a8dd5816f1b9714ea54",
+   "signature": "f93011329aad62c7747f81eed382d792094903523845ea92d03eec4488d3199f",
+   "status": "published"
   },
   "58bdb964b8254a9a0e088a75f8dfea2f7d2ed6eed0a8af1765ff8051c1386a19": {
-   "lesson": "cdaa569de129aa8db762c61c9fdd251d",
-   "signature": "e05cdc7b83ceba1cfa0da9ef59e622aadd78b7566b83b569c0efb44c1a7ae43a",
+   "digest": "542a416191dbcd4a14d89cc6ebf066d735d404922a01596dbe0c8250020feee3",
+   "lessons": [
+    "cdaa569de129aa8db762c61c9fdd251d",
+    "ec3b2af0deff0c027b010ce23abb5f99",
+    "e5905503baff5a93c8342fc9f9e264ac",
+    "df15352aca7af6ea78aaab9052a70602",
+    "88918353c6f7cb3d19f15df7483c080d"
+   ],
+   "origin": "521155e1a1a34782fd7e5f3b",
+   "signature": "52fd1f17817819dc4089c012ef286b125860444da69b501d21c90b61027baef8",
    "status": "published"
   },
   "5cebc0ffd2fe54ee1e69fd7e14c26d55bd938dfdafd5b78945cafbf765ebe208": {
-   "signature": "93e110ccbb12d741311b6132f0d0ff38f9a21e10cfe420f1136209b8539d16af",
-   "status": "initial"
+   "digest": "e8e9faf93355861bc2e609469fa573a4fa9a9dabfb2aec5dc48e969c75b40d5a",
+   "lessons": [
+    "cfa27d1141991efa74dc5eddd5e34c59",
+    "82220bffc159f0a0de18ecfc825b9fe0",
+    "349d3a4c10c8e75650110817d8767990",
+    "245b2f8079681db387fda4cc84579cb4",
+    "61bea342917dce6fd9080475530674d9"
+   ],
+   "origin": "09965e2e3f9f5fe5899232c1",
+   "signature": "9041c357bd9b328e991981c8f9de915a4296887e41e3a49314208c997100d026",
+   "status": "published"
   },
   "5dc69b3ecb6db03a836cf669313b12ccadd031d2f344fc480d8969370d229c9a": {
-   "signature": "5059762290dba808166ddbbb890caa5a03454f8632399e8519878d27025ca4f9",
-   "status": "initial"
+   "digest": "203a8d1243e2895312b98a8f9c7e7d68fc054e6f0cf75d447ee2a39e34f56b66",
+   "lessons": [
+    "ca29cc3cc0fa5fcd639be14f3499f3f2",
+    "b3658d91a081e3be761c833f6d2b7771",
+    "0349ff967a694fd52d49ad454038b5b2",
+    "e82dd1942e813091799f127a71ca6d92",
+    "af3d166e6206bed2f430b90a43519c4a"
+   ],
+   "origin": "857684d30918050e40f334e7",
+   "signature": "f265e92d354b4e756b20b93e67f942fb6b8ce01b936a43f2d26266f51586b070",
+   "status": "published"
   },
   "5dde9a61d9dee19c0cb39775a7d6e1dd3df2d8df35d88247181391a6dd130f66": {
-   "signature": "ca67459a58027ed3c3c68d2d52a7c821915ff5bfea5d4a2d52eb3492d0d1ae78",
-   "status": "initial"
+   "digest": "20046125898aa59cb8e69d5d485b0f7dfdbf3416ea6221afac74074e21add870",
+   "lessons": [
+    "b04329180d848d1706d0aedcffbe73e6",
+    "163ddab06947f857463a096d8936c6e4",
+    "c08c94aaff5b05d738caea6da30c0ecc",
+    "7b2a166b68b0921006ce04e5dec21d98",
+    "9c9c54afad8921a57228497216305bd8"
+   ],
+   "origin": "678c5868cb815c314667188a",
+   "signature": "970d20e9d681d4b3386dbba44c95243e0849e051e21f627a4942b3947d7293e0",
+   "status": "published"
   },
   "5f39c2ebdf9fe6d8d1de084ee8f7c35f57718ace0e1e3c8fef5a74d8675afc18": {
-   "signature": "a6f550ff2f83cf735adead0ed3390def3ad8eca7d3599c53faf3e529498629e2",
-   "status": "initial"
+   "digest": "e87366b61206225b6e400616da1ec8d72c1363e2a72c2f771187f55d91889660",
+   "lessons": [
+    "207261c17dde4856964464334d1ddd0e",
+    "caf85c61d7a8596a7d28c835acaea2d2"
+   ],
+   "origin": "c81a3ee0cf4fa386cfadce81",
+   "signature": "36ef72e65a2f52b88835a3c0a58acfb6a038f47aa7dfa61bfbe450bd62a09116",
+   "status": "published"
   },
   "5f86080a0af0c3f6af11761340af0ac5a7796e2ccd52f7ff78746f58f7059ed6": {
-   "signature": "92579b8373dddd25b49fc166ac761a586ec8fb4277f7fc4711c6dc6abfb790de",
-   "status": "initial"
+   "digest": "1c2e9ce08ae1bd5dcb4020c88e3c3c84891246d76914ad8465c41b923092089e",
+   "lessons": [
+    "cbbb746009241f7acd88fb3740efd74b",
+    "4848ff79c8d6e604d4a413190683c52e",
+    "031bc64230450f948ce6bd7f06c53d5e",
+    "0e002fce9f94e00444fdb9319e18ce51",
+    "f4fadd3bc1e9a0a4161efd8cb1b23979"
+   ],
+   "origin": "71431cc0dd96abcb89a2edab",
+   "signature": "c596d5210cfd77ce96c82df610f94c3ca5e41c3cd0228ecc8262ba995852e4e9",
+   "status": "published"
   },
   "5fe0122cf690e660b9e63da53e5dd547f43d07a68dec31a4552353fa34ebfb6d": {
-   "signature": "c2c457841ea3276ab238db37214aad82d1b445cc1acd306765ad5cb8fe35b97c",
-   "status": "initial"
+   "digest": "e13a94a0dd801f7d210858e19e1b7171be2a06187e38e006883298b7960fac8f",
+   "lessons": [
+    "d4f095b3dfe582e7e407309ab7b4683c",
+    "b0d98286a8da5b559fcbdba82e674de8",
+    "2f211c009ec2b4524fe3dbeb68d425b1",
+    "ea18bbea28a042f3a6adf34fcd51d575",
+    "b04329180d848d1706d0aedcffbe73e6"
+   ],
+   "origin": "02f3eefc4e7ec2ef7896b811",
+   "signature": "17de717216430fcf63b7bbf57ebb835af9b1acf67bfd27e111ea98eae618bece",
+   "status": "published"
   },
   "639f495b97ffbd6b3d097da5c67367c71cbfde72b8b28b5abcdc5f56f289a0f2": {
-   "signature": "03578a9a64d4ba1931df3fdaa9555cd9f0a3d9257ae7274f387999f0232bf1cc",
-   "status": "initial"
+   "digest": "a2fd59ee0f9e36799f64d20c53ff5452f342004af211f9a8c8eeca5476c55c10",
+   "lessons": [
+    "01e51ca40a0851d4309527ed7180b3f2",
+    "0d4d4ce4578ec07b568aaa5b437da7cb",
+    "a78a3c8617b40a7a1738169ca38df033",
+    "c07dcc39520db030101abe0b6826ed05"
+   ],
+   "origin": "1db27c8bd7227c2d4c543382",
+   "signature": "dc5cf6b0a1daf9fbe9eaa58b0cf191eb733071cedacc249465f9dd706035eb26",
+   "status": "published"
   },
   "64921695fdeee089df39132a8967c81e0829c839928b0c4e24b54e55db1d051f": {
-   "signature": "1d37753573ca91300b3369761a15f2fc39a7ef09c6bf0fa6207b9bac6932d1be",
-   "status": "initial"
+   "digest": "4fb3423cf867b4b98cb092b9011992ceffe86a562e03da72ce112afd38ce49b7",
+   "lessons": [
+    "316a7a564513a1cfe1334a4ed2c05d9d",
+    "c7e21c73680c610aa57c0c7a5c9433f0",
+    "6c7bb7ee471349af2712673f2d5d7239",
+    "b5c2a2353b6fcb4f836fca1fa89a4f7f",
+    "b04329180d848d1706d0aedcffbe73e6"
+   ],
+   "origin": "2556739048e84e8968b92a85",
+   "signature": "813d73f00fb592afb4d9985f62dd1655789b32b1656eba6eab54ee3d41eaaa45",
+   "status": "published"
   },
   "678b83d3728c7e25bc0f54337c31f6146de8b1911374d8c6eba795ea88212d1f": {
-   "signature": "338100a2e7ebddb38bf9139a37bc5876a684dba1362cd202308658c584c8a9b5",
-   "status": "initial"
+   "signature": "b4267cf01038b440cf57a8bd106445b8f9b739411602a7a56974161adb222309",
+   "status": "reserved"
   },
   "706420f02f35df5ed504693e3ccef90abe85532416358b9d4c58bdca3a0e94e0": {
-   "signature": "5fefa169a230576641406a6873a25a0872c04abaa7dc5b96b1b5db0c8071e1a0",
-   "status": "initial"
+   "digest": "bd220ab961d40b171c9ce074964614540ce9226b7e250e9642ab0ea645478a18",
+   "lessons": [
+    "670e457b2ed6ff0997282f9f46b22a83",
+    "6e5ec374f94799c1764754bacc746e1b"
+   ],
+   "origin": "c3a333205508e707af72c44b",
+   "signature": "2301c1b7e3ab196388229e9c55e56de7f143cf9c9815ec6bbf4e9b0867915266",
+   "status": "published"
   },
   "7126c7df2292346a435bb9392771dd4c2d6c3b02a97fca492dd5f561c742c889": {
-   "signature": "badb6811ab5de451734ab21c3908643a3d2dc4071478745046a710107aed8ac5",
-   "status": "initial"
+   "digest": "aee1434784c6835eebef0c193bcbcdbc2ebd9809bef3caeac092515545ba246a",
+   "lessons": [
+    "bfaf9bb282437398acb6f74e1ff76fa0",
+    "316a7a564513a1cfe1334a4ed2c05d9d",
+    "45b9e3360a78fc386d73080c00a607e7",
+    "836e6b788102338e2954ee8f3ede6b30",
+    "b04329180d848d1706d0aedcffbe73e6"
+   ],
+   "origin": "e7699e8e35b989bcecf42464",
+   "signature": "cf8e3cdad26b83faef0a9b53753ed4897ea6f88f94a6c7815401ecb52babc0e1",
+   "status": "published"
   },
   "7287c006c89ab805e786d934cb1a46eae423f691a50ea5212b8d42269cf805fe": {
-   "signature": "ccfe2a77ab6ddaf0d6ef5b262be6f2d582d2f758a1b7b5e4a519f728ca759b15",
-   "status": "initial"
+   "digest": "8097aeccfc669cec4df592986af6bc5f9f70572f99a4f4eb77251f8f7f96d7b3",
+   "lessons": [
+    "68c5309d3b2d03be48f6bcfe8074db50",
+    "aa8c9e2060f6e60f6d169e2e8bd9318d"
+   ],
+   "origin": "20f84a636b19e973c4c5f1db",
+   "signature": "68c4e01c92953da11666a76aabb428a3c8a957f00122fb8bebc28e2f02a74077",
+   "status": "published"
   },
   "7288e901b9541300f964c012b82905a7f0d119fbb4c5dfbf47e47f40c692d9e5": {
-   "signature": "9e82f85db718916986eec1dd95ecc755001d5ee34379fe99f1dca613500186f2",
-   "status": "initial"
+   "digest": "5077133437a4bbc3c20a8cc1022031de8ad71e7bfe940718156a25f530158f1c",
+   "lessons": [
+    "b971ddb09c2aebe176b7a7c4d9b5ce5a",
+    "45f086cfe813e385823aa7157e4c788b",
+    "49efaf73554d6b1feebcff2f154ed212",
+    "61bea342917dce6fd9080475530674d9"
+   ],
+   "origin": "2097cd48840c1216cf03d826",
+   "signature": "83dea18cdaa142ec026d931bbe485d91849521058481d066045af781426b77c1",
+   "status": "published"
   },
   "7332c96e50721f7af807edc35c35da55724492af826ac6040f4dd0bea7e2e9cb": {
-   "lesson": "ef480944fb75bcd9bac9428293a2d6d3",
-   "signature": "281bdd83e632f7dd329c1c13ee951a4440631ced478d2e8e63175a406f54ccc7",
+   "digest": "2dea3895e1e18e0b6c28df563169bfb61b38de22cc59572dd45a8e4ee8a4456b",
+   "lessons": [
+    "ef480944fb75bcd9bac9428293a2d6d3",
+    "4c82e8df6b41ce7534b25454641d3981",
+    "5de0648f278bfcb4e1e4a29e166ae638",
+    "862ca6279e41f9921a6afe2392042c3e",
+    "83d8afcd665fb32e9533896bf1dd8048"
+   ],
+   "origin": "eedcb3004b5156f211caea69",
+   "signature": "6f77c221bdf38b696c0ac160be45fed8089e7f3d4d6e9bbebc8d8ce841880aa9",
    "status": "published"
   },
   "746439d87090456b23feff7e69508dfa44e777a9499992b98bda1234435499c7": {
-   "signature": "a3bc579df5c722747cd0a6ff47bbd6b926e17669841380d23533c62c0d2dd949",
-   "status": "initial"
+   "digest": "8ee627b73fb5ed88db371f8a3b06a1291ea8a9a5cdbbe309b46e0cb460cd65aa",
+   "lessons": [
+    "b04329180d848d1706d0aedcffbe73e6",
+    "a54feedfbc6c981c4c6810bfeaea52a3",
+    "4787c681a3aac2f79f21d8048ab19052",
+    "316a7a564513a1cfe1334a4ed2c05d9d",
+    "bbc4ad4256a609cf9c608334c7dd1828"
+   ],
+   "origin": "8b522c1f23840033739097ae",
+   "signature": "d6cccde8c2c9221d4c50ea4610b41b56284ac2bfdbb8228b3f75c59aafb4f557",
+   "status": "published"
   },
   "75b992a17567042cac0748b924d21464b5cf249994514a86588e02fd9647006c": {
-   "signature": "c3eb0692948511fc9ef76396fad227112ebba8bda2fdb2820054f1c0a89bb187",
-   "status": "initial"
+   "digest": "4894aed4fc0d6f964a5c1c50a8807ab9993261e5c478f0d9ecc3dafd4900d3e9",
+   "lessons": [
+    "217fd52fc6dcc2735a7e8b49b661eaee",
+    "144b5822f1cbbdb8828747b0ba761742",
+    "4d37dd64d5c52157dd5b1349ce3d846d",
+    "aea64e566bbe8aaa112b276606dface1",
+    "d5b33778432a4da2731a88a5b3720d4b"
+   ],
+   "origin": "dae501520ff7e5c891357d8a",
+   "signature": "d61eaf55f1e17aef2f6ab45f0ed0ce49d0668822aeea43c651f6df560e41f633",
+   "status": "published"
   },
   "76bb004ce655b22beffb386ed6b08476843772dd3e0a55a7225668aa16f3c922": {
-   "lesson": "ef480944fb75bcd9bac9428293a2d6d3",
-   "signature": "acfed9e147e0fc7b76cce0de10f6efd5525ac39c87ec41a8802293c90bf08c9a",
+   "digest": "2dea3895e1e18e0b6c28df563169bfb61b38de22cc59572dd45a8e4ee8a4456b",
+   "lessons": [
+    "ef480944fb75bcd9bac9428293a2d6d3",
+    "4c82e8df6b41ce7534b25454641d3981",
+    "5de0648f278bfcb4e1e4a29e166ae638",
+    "862ca6279e41f9921a6afe2392042c3e",
+    "83d8afcd665fb32e9533896bf1dd8048"
+   ],
+   "origin": "eedcb3004b5156f211caea69",
+   "signature": "573a32e307a82530d6edfab53d6ca81338b44b04d10779dc948d164ba65f4005",
    "status": "published"
   },
   "789e389030e17a8dca09843f38e7e4bb282c9fb865d034d199c5956104cba78b": {
-   "signature": "11ef11c9ed36ce65250682f1749f9d69d04f019b3eea5ba5ebff41f4f9455cba",
-   "status": "initial"
+   "digest": "81c9fc1e0a1a756d46c89e9c338cd66565887f66f801872694c990cb40a87101",
+   "lessons": [
+    "a5732add892d244da5c2c8399e4520a4",
+    "3f483e3b7ea3f18a1e3f0778235bd5a1",
+    "3d690f6e0f6a990a662542f142e1d34c",
+    "a09b5b48ba75bf0a4b5e73a1ce06b7d6"
+   ],
+   "origin": "7e77ef4aa93ed9525a6c7357",
+   "signature": "0dc13d91b93adb217a0ed3275ce40aa41e34123a3263a2f7d9a5ae9652c78067",
+   "status": "published"
   },
   "86264a6c30afbabe95e3107adac676315543ce5c98eba2d65b668f60a13a7e82": {
-   "signature": "bc2184b64dfd6285d8851006adbbd483524d370866237a28d8717a2b0b66ca79",
-   "status": "initial"
+   "signature": "4191b95ea12139f3fba2d755607850cc26b80061fe92b3e7d9cf27d30040544a",
+   "status": "reserved"
   },
   "8766f0f2d53bb4fb4bd83e369cab4b53121a8e7b774595d418188f643e012c35": {
-   "signature": "8ada2cbcbeaa87954ebb717fc3363704ae9aaf46b4a58b25f8613c51689ae2b4",
-   "status": "initial"
+   "signature": "e7b7f551c006b8dfb94ddf75c19c581abbd441864cac70896fd7a5653c48613f",
+   "status": "reserved"
   },
   "879f201e8091e45eec246a3a58050a8cc88bfce04aad2f0d83566745a86c9de6": {
-   "signature": "faeea08dfcffc5351e43577bf469e7e2b32eb16926ee2be2f5404578d66ab74b",
-   "status": "initial"
+   "digest": "008af0c475b6e500bfca72e3972fc469653a992e682eb5095bde9bd0bab35564",
+   "lessons": [
+    "f27f3bb323fae35a60c2f3821736ca15",
+    "37dac012345c0126b31458e06a5a5328",
+    "a878e5ef4c09e44d2f15f554f6df9adf",
+    "f20b99edd36831509f8f599bef1b6662",
+    "68b4b30ad33358a4c76f5d5ae5fb4e8a"
+   ],
+   "origin": "df80f011ea9c91a9bcb4d433",
+   "signature": "1c1af7397463878b35c6d41178bf8ec450968e0747d8c17a6acb2462c8ffe5a2",
+   "status": "published"
   },
   "8a2cb867975c8848aea9fdae759732fbd26db3dd8f3e90ca4a9f4d515f4f6b4e": {
-   "signature": "5c0a535dedf1786918a01cd678bd5b1b044d0d74ad0501fee0cdc9606610fe8b",
-   "status": "initial"
+   "digest": "a1905e7ca73c6376d51697792cd193999d12957cef5bed36a75480c4ca1ecb4b",
+   "lessons": [
+    "af4e66141cdaa83a146fbe935e2e4a20",
+    "7b1c47be1608b6bf5d6a63e37af87498",
+    "c1c5b92bd83acfd6d79b1ece354dde33",
+    "f8547570ce73fb6ace9d09411629e4f8",
+    "19d9038aef97a0a06b8570150a7144c3"
+   ],
+   "origin": "ac794068c6e8b7406ea69d83",
+   "signature": "01526ebd94aea0ad4880bcd2bedeb965db1ff36953f5b9868d5e7cb2d3b8d18f",
+   "status": "published"
   },
   "8aa32f9269b44491e950a00bfa690725490173799376cf01bd80b64cd925c4d0": {
-   "signature": "ff43b2b6c4f7c0eed40883e20ed9a97c5e87c2aadecfae66a63f5738e6482eb9",
-   "status": "initial"
+   "digest": "fb36bd2ee5e1916730399a535518a1468edccf5947fb48a837b3f354a1e45d72",
+   "lessons": [
+    "a5732add892d244da5c2c8399e4520a4",
+    "2704dc8fabdb55613d0eb4f8816969cf",
+    "46a67f7afca294b9a420a0d59382defe",
+    "8cf2a710a1c8cac60cce7ce7aff2f165",
+    "a09b5b48ba75bf0a4b5e73a1ce06b7d6"
+   ],
+   "origin": "3a5c1c0f877b7bb2cb20ae06",
+   "signature": "d20773a9906adc6d296b9a1d7e99c48d85a8a1a141643c9d62c087b4b026c2f4",
+   "status": "published"
   },
   "8d3cfc981aed2780e30c0f33dcecc50ba6b86f055a0b9481f1a42d94e60f86d5": {
-   "signature": "0ec8a5e6229355031ae5c0c594799d1669af312a4a76b4512b5d02c844c939f3",
-   "status": "initial"
+   "digest": "b4d7734f3d182160ef2f5df2683322d79f01a7fe3ecf919a4ab291c5593fd1cf",
+   "lessons": [
+    "3e3047469cbfcee510caa8692d549364",
+    "b72f5a0c09eeab5231c3e9522930c275",
+    "9aa2fa03d8e9625c6afc44d843a13a58",
+    "e82b0c393b9eb595b237afe491534fd9",
+    "f27f3bb323fae35a60c2f3821736ca15"
+   ],
+   "origin": "b9e78740790e12bf8a5f6c91",
+   "signature": "d81ba703804f37c93cd5a0741c295f122e7ebf8bcdbdfdf4f87d503f00bbd268",
+   "status": "published"
   },
   "8da7970913a88518be53b3c011033cafe4c852cfd5c290c09816b3fd0054f703": {
-   "signature": "19665457ff773248708c36d1208403bca89170edffa6bec6f7de7ec2a633d42b",
-   "status": "initial"
+   "digest": "53f09c939a5af5de92cfcdaf8db5473f4aca56a918126e8993069698bc21a762",
+   "lessons": [
+    "b0bba7a5e2206d5d8bd9b28590e1afb3",
+    "33e075876b6c299e082bee6ab1619cc1",
+    "a2576dc94b45b6a6ff789895c8217ef2",
+    "68c5309d3b2d03be48f6bcfe8074db50",
+    "7e0201ea04720a063b77d203717fcbc2"
+   ],
+   "origin": "46cdf2d75a3def17951a24e3",
+   "signature": "28962ffcf6a50fa7dd66a4a3b5bed5012d37984365840705b6b4c48ed4cb0ace",
+   "status": "published"
   },
   "8eb2afb246f73e076f159ff10a3e3f2ec3286381a96b632a31b159deda261357": {
-   "signature": "36d0bc86be5c4f461ee7ba3dffe05417eaba2a7fb6ea8fd7e6481e5131dcf920",
-   "status": "initial"
+   "signature": "40a98888b557c0cf90e7f4d8d37693f1c600d6196a4a0307fba67c8da1fcfb98",
+   "status": "reserved"
   },
   "908e9cbacbf4528dae693fd55585abbbb15c4ca3314cd41bbe92922d5aea4311": {
-   "signature": "72f1eb4ffc4790e9952908114659d038490ce8cdaa8c7431e271bbcb9c5f3cee",
-   "status": "initial"
+   "digest": "487c5e2fb0bc5b0b00585cff7b1fcb7abee24165d1e6cd533bc1e4d7db71c93e",
+   "lessons": [
+    "61bea342917dce6fd9080475530674d9",
+    "07e843804e74a12f23094413dbdb9d7c",
+    "4ae82f62dfd5a0e003e4f7b26f0465fc",
+    "4ac90f01f13d3906134b3b5680dcc644"
+   ],
+   "origin": "08566e57a68af814a4ebdce3",
+   "signature": "15b27d2ac25976430c0e7db4ee65a37c45e0e36c935cdacef1a4e66e5615819f",
+   "status": "published"
   },
   "973861989248c0f578b2bd23a65f7bc14c38cc02b78c18b756e16e9c640b2dca": {
-   "signature": "cc7d30e97957ff2f5beb3efe5cde4e201cc4d3c5d4719717a67abf51cedc2a6f",
-   "status": "initial"
+   "digest": "475ff7feab7cfc5a2e309ed990c23a7b34b97922e715b7b3aa0cd8c798026573",
+   "lessons": [
+    "a09b5b48ba75bf0a4b5e73a1ce06b7d6",
+    "1090500018a463c000543f2fcd98f9a7",
+    "073d6e1c5a528a1d424e4b70a7d9f481",
+    "dd033f9059d83781a60b40b41ff8a452",
+    "bf167f8027f79b87de7661d16fd2e8d6"
+   ],
+   "origin": "4897a92585914cdfca7b3982",
+   "signature": "1dc047cbf7cc7223efe76c5c65b6c1b3605533d3804c241acfa9d8c80a077057",
+   "status": "published"
   },
   "98b1b69c7a3ed11ab770cc71690104d36266e1eefe4041f97a88e1684c6685c9": {
-   "signature": "bacfd8e887183f445c0e44d4912eb198a4b8bfec2379f3890944541582caa3fa",
-   "status": "initial"
+   "digest": "f3331975def1909e7b4e80d0a3250db57dc805dd0231940b531d90b4429bb2d5",
+   "lessons": [
+    "8085f53cb703098be5c181d50c517cd6",
+    "f1e8976ef36e806a145bc3e7b44f4eee",
+    "358acab1483e825e94e2bca9a7845180",
+    "d09851d4a626d09c504cefaa59e6ea3e",
+    "78a457cdc4c48fb477e6107fa4ffcc61"
+   ],
+   "origin": "e629d241048c30b45e9232a7",
+   "signature": "e2a50345c12913f4babb3e7317d5a6e070a5e7f59672c43676be7e4d1dc31bcb",
+   "status": "published"
   },
   "9944e235928c1059ef15a8b1372069c43900235628ccc4d5a95d6e13131279c0": {
-   "signature": "f86c7e6972a6ee4b845ed1a46f769b015b8fea6b4cfea5e9811e74d4d89604db",
-   "status": "initial"
+   "digest": "569a0756ea64aef157c778559982899fa9b012346533f8063a5ce09087a442e6",
+   "lessons": [
+    "4ac90f01f13d3906134b3b5680dcc644",
+    "7db5c35c46fbcb826f25bfadb497228d",
+    "082b525352f4468e5cf06c359d69d0de",
+    "61bea342917dce6fd9080475530674d9"
+   ],
+   "origin": "c74ffcd4b62f872cf78e3d0a",
+   "signature": "2db51459ec342efa6d514b08cfa92ee83ffaf692664d77bb10a05b4969a72770",
+   "status": "published"
   },
   "99a3fa2bfeaffee254810196f4f1bfa9c76a3f9b55190114342943da29d0a323": {
-   "lesson": "ef480944fb75bcd9bac9428293a2d6d3",
-   "signature": "1f27aafb3bf33d7f9a15e32f900ca55bb2abba0283b521ae517ff8b51ca837c4",
+   "digest": "2dea3895e1e18e0b6c28df563169bfb61b38de22cc59572dd45a8e4ee8a4456b",
+   "lessons": [
+    "ef480944fb75bcd9bac9428293a2d6d3",
+    "4c82e8df6b41ce7534b25454641d3981",
+    "5de0648f278bfcb4e1e4a29e166ae638",
+    "862ca6279e41f9921a6afe2392042c3e",
+    "83d8afcd665fb32e9533896bf1dd8048"
+   ],
+   "origin": "eedcb3004b5156f211caea69",
+   "signature": "c73acea1a4cb32b024297e00386ad0993f1da31e080d5751a77b0f3b405d79c2",
    "status": "published"
   },
   "9b05d47900054557afd80054427da4fbd30c5d9afce8943f0e2887ce14bc5116": {
-   "signature": "cd72b5ee324ea48ad0551412d5fbb9f3df12d0cea35eb213ac464b5490dd777d",
-   "status": "initial"
+   "digest": "1846f0a8833c4ec7b3dfd0eb2c79cffa8b6b13dfc9fe732f7160118343f83c35",
+   "lessons": [
+    "b04329180d848d1706d0aedcffbe73e6",
+    "cf198efce802ca3d9403d9fc32a1b1ac",
+    "7b3e2a04f0b2d77aa8059c688f14b939",
+    "ef93a816b8e2efc708a1c5ceaf8e5dd0",
+    "9c9c54afad8921a57228497216305bd8"
+   ],
+   "origin": "e322699e3a9bc67bfd2b1a18",
+   "signature": "75c7df3ea6e7e4064f52ea8a18f2e0b518d26b4baa61388cb6e9e450b827c7f1",
+   "status": "published"
   },
   "9bb01cc54c255b52fdb06a54baf84ddea4ee5fa7051638b338086126b98306b2": {
-   "signature": "8a877ffeb14791f819b4313b3b7ca74b2c8970b6c1b1fcb37cacbb5f434af92e",
-   "status": "initial"
+   "digest": "9c1c823cfdf9d74e7e269e3923dc31dcbfb488e3782d9e9989da195121b2343a",
+   "lessons": [
+    "bfaf9bb282437398acb6f74e1ff76fa0",
+    "b04329180d848d1706d0aedcffbe73e6",
+    "ca2cf6227fe9e7cd124d4ecc81f94575",
+    "5ddc5f22c49a86efc40f99762f655f52",
+    "47ac99b996d425ba79a441749946e4d8"
+   ],
+   "origin": "c3510dedf6ed038712b2a752",
+   "signature": "1e4efbea331660b5f3201e7f14567c9aef620f2f382c93f1e3ba93f0f9798d5d",
+   "status": "published"
   },
   "9bf96d73b6c4df8c4cfc0b29ec8b7aab163760883300d88424e9aca80689313c": {
-   "signature": "e705dcd938ca1d11d1c3272d932cac0adbe9d1f9c3bc3a87bee82ec6ca5735cd",
-   "status": "initial"
+   "digest": "3e389ded9d7fff8e673c104b7c9e38f4fe9f65d3bde70a752bfcb20a73cce689",
+   "lessons": [
+    "61bea342917dce6fd9080475530674d9",
+    "8496d62a6482876deb5b1db0a29622c9",
+    "b08691e6ccbe47ae188f1c040c92e0c1",
+    "8042f417219420e6a55ce0493079dd2a",
+    "4ac90f01f13d3906134b3b5680dcc644"
+   ],
+   "origin": "fa87f3c9b66001d040782830",
+   "signature": "1f48adea69c5b660c43c42f591d744930212aa7bc6c67cd528fc748efb7efbde",
+   "status": "published"
   },
   "a04e31dda8c675adbcddd75df1f24ff5c874d7fceb832c06eb909f324c9af022": {
-   "signature": "deceba2ac8c3f7ef0541980cf4a2f037d67fa23545a401db42ed08d3be008919",
-   "status": "initial"
+   "digest": "a198986d26d5023ea0aad17c87c58a36aebe6fb5938887a5a628d20f01ffa0fa",
+   "lessons": [
+    "bfaf9bb282437398acb6f74e1ff76fa0",
+    "d4f095b3dfe582e7e407309ab7b4683c",
+    "a733580d353232f01f835667e7e8b322",
+    "fc3f4aad6604bc08c1e3f126120eca0f",
+    "8f5bbf0e77d6511475a580ea31203697"
+   ],
+   "origin": "9c89ef910ad612320a8ff408",
+   "signature": "c7f5d489cb96847bd417e32fbecec6463fcbc28799b96641195f507b25f32d2b",
+   "status": "published"
   },
   "a11cb519f8e1c9cc6986781eecdbde2999703cb7419248c52be83fdc1a8817c7": {
-   "signature": "a7b38171b0f3f1ecaad2a4d76f522a96644044c902c3fc7a6cd88be6d93e247f",
-   "status": "initial"
+   "signature": "ac0bca80195dcc4e9c51c0c4ce02b6058f1b3f6fd948b80c022a5164983933b4",
+   "status": "reserved"
   },
   "a3752888b1905495a9909e806597e5d3092fed3f612da12cc63514adca2866bc": {
-   "signature": "198ba6fc4ad0aa517973b37b76130f542a8f1d5fa7d8d052e791652a8f0de358",
-   "status": "initial"
+   "digest": "fcac64d97adac87fbb57bd46f02ff8a29b34d4dcc7a34dcf40f6e149ad127f78",
+   "lessons": [
+    "217fd52fc6dcc2735a7e8b49b661eaee",
+    "03970f72745b366552a67143b02168c1",
+    "14e3d860317b9828657fe81ff752dd31",
+    "2d17dcb873ff92de287bd94a0d4f7777",
+    "d5b33778432a4da2731a88a5b3720d4b"
+   ],
+   "origin": "652bc1838690cdcf09106737",
+   "signature": "4e06235022e893825753affc8281244bf8e8a92251d266731438cf2869df4cfc",
+   "status": "published"
   },
   "a6bcb7f47a287d2edd7cb80bb32a51a0af8c1cf1c1ed802ff9a0a5cdc7104529": {
-   "signature": "3f4faa925fe342e06ed1b5ec083b3b4f276e4eb2fd9f84cd54300b629f584964",
-   "status": "initial"
+   "digest": "9555e816a29be50168cbdf77cd19d5933a920bc52e8abd3c2a4562e5d8bbffa6",
+   "lessons": [
+    "401393090cdcba44a8a8339df475d802",
+    "cee2b49ee4bf84ed86135ea2cba304bc",
+    "e9f23c2e31a6a81d68dde7653e094a2b",
+    "69074e3809533eccc29877daaddc7e51",
+    "59ae1f04fdfbd3b9d5a068dad2d5f1fd"
+   ],
+   "origin": "22f6e8ddb8aba12d9db7b13d",
+   "signature": "1410e6b9316ab8fe104e3d5b424e7e5ddd468716898f3f0e46b087a4340ad416",
+   "status": "published"
   },
   "aa838399bd98d8e901a70e2e9b3796e6031668c555747dcf5f32621069fcf2ff": {
-   "signature": "0afa0d3b0d174cea5799b57b4f4fd48fe6456529a8572d8d069210eec4a00706",
-   "status": "initial"
+   "digest": "1b792616dc7cfc8b37d005511661d629e704ebd4d7e8c82b8aa9aba012516fa5",
+   "lessons": [
+    "0751eeb111a844509ff560e3d29c70ed",
+    "e260f0eafc44096705a69deefc36cc82",
+    "32b7f52b804580f48c70683fdea981e2",
+    "36775d1b5723a57fd0fb7f380099db00",
+    "d6a37a9a65244b0935a5dfcae9758574"
+   ],
+   "origin": "5b89d0a87cf0eb76e9af5e51",
+   "signature": "5d7382f52281d0d25623a6bb0ebc183a8dce6026d0887b1e708a2ce9873e00a2",
+   "status": "published"
   },
   "aaa5ae63e52d9c9b3b125ac6797976a7ec83187ded298ced0eca369ead5f2257": {
-   "signature": "9fb25e776865f8f47f07834cae0f21d0e2e0722525f10f92eb2c9061d950c83e",
-   "status": "initial"
+   "digest": "5e1050423ab46adc06e3cbf013fa29a26a0ec4b48e159e51152d0d3756649fa1",
+   "lessons": [
+    "0751eeb111a844509ff560e3d29c70ed",
+    "4e32ff2311aae35b8d873a5b8cdc2875",
+    "3377da10e7534a15fae2f5a003198df6",
+    "637e80f559b4f91ea3d5af5783850568",
+    "d6a37a9a65244b0935a5dfcae9758574"
+   ],
+   "origin": "fc38ac714d8da4a59b451aef",
+   "signature": "7e3f995b774f0fdfd0a2ea4b2228085f84b4fb4eef893eadad5d3e3fcecaea43",
+   "status": "published"
   },
   "ab110a32030a18e5fb69e065b9c1685125189d74e12ffbf08dc49dddfb7c389d": {
-   "signature": "7d52d89e8304b5ea2ef195dc3e8688f40dbe38d84f5fc4c6b059f1d887116760",
-   "status": "initial"
+   "digest": "cc9d5b624771b61c490193c3a2439a4dd7c17c268d07c2df142a7ac43c7f5cc1",
+   "lessons": [
+    "bbc4ad4256a609cf9c608334c7dd1828",
+    "d86d386065ee9b61fe0a882e023ae6c5",
+    "8196f11f4cf5452b8118c76f36e01a89",
+    "b4a42bb0be03539aaf031c1c85b59f94",
+    "b04329180d848d1706d0aedcffbe73e6"
+   ],
+   "origin": "0ebf141fa88599444131fe34",
+   "signature": "6a9097e667dc981bf99912d23b4d477d80cf26ad730b818deb6d05e24f3da14f",
+   "status": "published"
   },
   "ab1a6c3faa80d7c248ca150c0a24780fe9adf5911ee2c080bb65f2df4a85ac60": {
-   "signature": "d02f44b9bd6a60ee6e31f9d21f871e11bdf6c1bd09670bd457e831f4c6fdac6d",
-   "status": "initial"
+   "signature": "9317506d531c92aa70291e8ad7ac10378a0c79ef76e30af4222576b8337981d9",
+   "status": "reserved"
   },
   "ab218a7f3a60b22cfab57ea2ecf6e7eb63fbb45dfd0ebe39a8958a94a4e69a4c": {
-   "signature": "efdb82c989914a0c0ad4e581e3800375b5616f416e5dfb6393275a1d5a09c7f9",
-   "status": "initial"
+   "digest": "f5011c955c322e7e10b5c045415b00196af8a787c6dfd3c6e2643edbefea3d3a",
+   "lessons": [
+    "b04329180d848d1706d0aedcffbe73e6",
+    "6ed5268fc660a1acd5e531d64542d7a2",
+    "87fe255e07e0d73eda2330e15d569bc6",
+    "8e74c26e58cf78d9d76303e962c44ae4",
+    "316a7a564513a1cfe1334a4ed2c05d9d"
+   ],
+   "origin": "b0fbef9d1c7b1e6eec4c9fcf",
+   "signature": "64aef91415392e721e05480b8aa2f0dc6dce01247de5cf416e39c4c32622d4aa",
+   "status": "published"
   },
   "ab6bc66bd143da6c9c3d4c24b2bfdbff8910007504976eb1fee9346da31de84f": {
-   "signature": "b8f1cde29bf0185b543185f7a41498bb1585ad965af0474ab280bb00a93229a1",
-   "status": "initial"
+   "digest": "56cc966d5f5d1e7144f0532994beb387dc188e7669320a2d3a65f5e1d093932b",
+   "lessons": [
+    "a5732add892d244da5c2c8399e4520a4",
+    "a5261a41b16428af7641e187e5419374",
+    "4dfc029e77cc6d58bc8a4a5cb30d5a97",
+    "fedbf236c9982e8fb6cb07dc23d63d59",
+    "ebe204275ec9d65bbb24845217d72571"
+   ],
+   "origin": "6c68e50111eb2939a5171aa2",
+   "signature": "71c07bfd86da5f7b7fa974450ba06e3ea0aae8a98d7cd8c93bb211a25ad1a236",
+   "status": "published"
   },
   "ade6829aca1972f03b0e044b62666f099758be51ef3cf31d60dcffbc8b92a15b": {
-   "signature": "1fd50eb45224f4db6e6182426c75155d726c1ae77b62ed3edf9fcb98ea7bacb8",
-   "status": "initial"
+   "digest": "30930d70acfb500a4a562e95a94a97a161fe3222c30efb5d01ab96c83d1a5aff",
+   "lessons": [
+    "61bea342917dce6fd9080475530674d9",
+    "310349a0d86d110b0f67f17224484aff",
+    "bec462d62d3ae58e6bb2da2bcd078182",
+    "0f2f87e0f18c25b94159118f74c8f7f3",
+    "13d67d1850cf4d95adadbabac183f47b"
+   ],
+   "origin": "81d8b851fb90db0d39c634d1",
+   "signature": "cd2d2a2c0c13f4200420380ea35060ce3b72fd45df5cf23d188442b997f31d11",
+   "status": "published"
   },
   "b405d6cec9e630134ac2616e6bb67b8eea118e0b01501275c458ea66fac83522": {
-   "signature": "3826c6ab5263e4186b2192ac9c363654c5d72ddc7f37be3cdb1dfb6c1ab11cf3",
-   "status": "initial"
+   "signature": "a59d7a74bc1a423b3138890868326408423a5e625f3229e3f494bb23851290cf",
+   "status": "reserved"
   },
   "b44ed3646c0889ff05e5603e381da1b6cc0512b2d92e4250362cee868a449a30": {
-   "signature": "2cc9a7819cfdf40e29549be73c2bd7f4f584577a38d8bed566767b1ef0f3b7e9",
-   "status": "initial"
+   "digest": "d8191b29c19c19a46edfe2340a7974c4a329fde9bce8d72ad15763d17eea8501",
+   "lessons": [
+    "1d8c40d037364f891565ddee557b6ddd",
+    "2216d0c83eedf801ba8c347516599a49",
+    "6d30742052096ea183136f4d2dbe0a92",
+    "baeb471efc76486869b99f8a92c05a58",
+    "dd7d99fa67c44456c55d81093c28a0dc"
+   ],
+   "origin": "381f70f34cd10bcf99e4073a",
+   "signature": "b45bea05e6edcf1695014762fa5aee4c3c462b082dd2091d44fe9a1045ffc592",
+   "status": "published"
   },
   "b7ae9856a116f6a5804b081842a2566e5df23e2c85a85981ebea6b7cfe5f0deb": {
-   "signature": "f469a4b875f61808478e205c1f3fbab0bf916b889492a32dab962839597a1eb5",
-   "status": "initial"
+   "digest": "481972067aff4b3c20f3748e753ef1d2607cc2126f259066328f48b5f5b09fb3",
+   "lessons": [
+    "3d690f6e0f6a990a662542f142e1d34c",
+    "54d7d2112d6a93247f96210b67bc3403",
+    "617043e207116960c38b3e70c15f92b1",
+    "a5732add892d244da5c2c8399e4520a4",
+    "a09b5b48ba75bf0a4b5e73a1ce06b7d6"
+   ],
+   "origin": "07e8120543b98d96d1099308",
+   "signature": "095b1bf9c5be3a0011394feb0b405b244445f8e4b48ff8f49087206f5026d883",
+   "status": "published"
   },
   "b867a4697af252765e67ef30a434c98723fc1e3e3148e901b94a35f5d76eb654": {
-   "signature": "9966e02b33ec1eb83db61c7a7c46ff1d93d7b350ca599661a9e390e0fceeafc9",
-   "status": "initial"
+   "digest": "70d48058305092d94c83f17e0f68800d148b9bf44163dabe141e2af410cfe558",
+   "lessons": [
+    "bbc4ad4256a609cf9c608334c7dd1828",
+    "b607a00d6833f087bba3608c79de2000",
+    "a7ad18d803e1e932f62eec18cc5ba6e6",
+    "f703a66f8b3ca008d68b275fe01d223e",
+    "b04329180d848d1706d0aedcffbe73e6"
+   ],
+   "origin": "5dbedcc2de6645322fc4347c",
+   "signature": "f6e90dddae3579d918c392036a4d0344d5af24c3ef6f1a1c526010f9b0148cc7",
+   "status": "published"
   },
   "b9af78c9842e60d2d939a9f7ac51a45fefd83a71a8670b30c86660c6c4d051a6": {
-   "signature": "b6aa587fd64521ecd444bced44faa09f298841f15d13130a51acde125ac8518e",
-   "status": "initial"
+   "digest": "0d243667be2a06d621a2e8a83f801f4be137ebf92d4a08f05db2f3f9046f59bf",
+   "lessons": [
+    "03b2878ccb9405461284fb5a201c14c0",
+    "9c9c54afad8921a57228497216305bd8",
+    "83d8afcd665fb32e9533896bf1dd8048"
+   ],
+   "origin": "b4c1e22e14c7868eaaec7ad0",
+   "signature": "d66cce7ffb2bb35d35fbab949e03c9769012a2f6316cc9adadf3156f4c50c7ab",
+   "status": "published"
   },
   "c39251767824267aeef10a155d26a42d8d3ed0b38740b02e16d892551b3e439a": {
-   "signature": "67f458ecd7b7f1e44da45b2dc1dde547702f48a6adb6463625f7fe4059db6d40",
-   "status": "initial"
+   "digest": "d17c550b3e38ef998be94684762c56c3dce6924e1a4ec45101511dafec1e4895",
+   "lessons": [
+    "ad73cd39975718f6f37ce346a9fe2db4",
+    "8fb08f8ac2562ba5687ba02364b3224f",
+    "09e88afc97b56a18100193d99689cedb",
+    "61bea342917dce6fd9080475530674d9"
+   ],
+   "origin": "c723976189cec4612d91fc87",
+   "signature": "d0dac204edb123db77326039bf52588c3e5980e6f5d96635137b104c13a105a6",
+   "status": "published"
   },
   "c53bbeb074957529cf8a72062541d5b612d841751725518c5845b83fb014d5c1": {
-   "signature": "319396eaaa21b279d17ba11364982e96c6d5c9f2fa0d52ec4a0a71f8c3bf469b",
-   "status": "initial"
+   "digest": "6eccaec4957f198a4940caf5b0e1de5629e6efd44546ae056e3945564895a584",
+   "lessons": [
+    "dee87a5e9fa8739e1db5157617e70637",
+    "962a278ac179663830d9d3e288a58451",
+    "7c6f44b9454a605e6213a3d903bbf814",
+    "af4e66141cdaa83a146fbe935e2e4a20",
+    "19d9038aef97a0a06b8570150a7144c3"
+   ],
+   "origin": "b6e10d2e1967bb72921635ce",
+   "signature": "e26449fb796df4b12806363cc7145a57e816e180ad8f30d95fbd34ea5e0ee702",
+   "status": "published"
   },
   "c62564c8be780461422bb181bf8cb7e0a83c5faa7ea283bb6ffa8b3f361d4119": {
-   "signature": "5b8baeb4b07619c6f6b40f7d27e003815198f438e9c9afb079d13a942e96e35a",
-   "status": "initial"
+   "digest": "c3528fb4b4887c588afc927f17b9ec4192caceaea4fd1f6daad798ae6371690a",
+   "lessons": [
+    "217fd52fc6dcc2735a7e8b49b661eaee",
+    "85181f5d18d5b2d4805f2e4f3118396e",
+    "cf787604c4f5e1eabc1d7966ef1f094f",
+    "2c1c57ff6293c1456f30ec7d223ec5c8",
+    "d5b33778432a4da2731a88a5b3720d4b"
+   ],
+   "origin": "2a6c21ecdfa64f6d8351b12c",
+   "signature": "0f047e09f15f93f8734217d97aeecd97ac0961c96efb9046990317ec48011776",
+   "status": "published"
   },
   "c64f9ed23b75cb46137dbed691b6259e3088be354782b14f9a4cd521e0b66f5c": {
-   "signature": "d9a76c39bec960b1b1d7dcd45efed5d10bd449b7d53cc56e5a5f94898995818b",
-   "status": "initial"
+   "digest": "635e1aba64698dc22ec74e829ed5ef98c7e2422b64c5b94bb96cd0c56468e595",
+   "lessons": [
+    "03b2878ccb9405461284fb5a201c14c0",
+    "1ebfd68d70b89aad26a98f76b9869c16",
+    "9c9c54afad8921a57228497216305bd8",
+    "b04329180d848d1706d0aedcffbe73e6"
+   ],
+   "origin": "c7424a5179644755e6d54a97",
+   "signature": "ee994240f208505c794e8dd2348e63cf50e09b6c2fc822866fc4578222885110",
+   "status": "published"
   },
   "c88f02bf4216ee4856fd9d7690c6958633ffcadbd833217408a4dd3e1627aa50": {
-   "signature": "431b39a5a4bd0812323c0b9adfaedc985585fd84696adea729b3409187bae7ac",
-   "status": "initial"
+   "digest": "0a7292c96cc8e0bbbc051374ca55a44eef48f11138377e59d079dedd0e0aaf27",
+   "lessons": [
+    "4cea157ff6f22c9f969e6f219acf984e",
+    "083f938be5a66bbf7bfbbc168d852449",
+    "bc25d62b46bcd5937a10b22f27014817",
+    "099464dab6d84db6dc447f384dea6fd8",
+    "d4f095b3dfe582e7e407309ab7b4683c"
+   ],
+   "origin": "d7a03dd58365e9af6158a167",
+   "signature": "d5ddffc9c10c0e5744d75eaff1eceeab72aa4dc9b8edeb4492d99daf633c77de",
+   "status": "published"
   },
   "ccd6622984c63a36e9d33a748cafaf99a9c9450e06758dc19eea76e4ed64061c": {
-   "signature": "7a1620ca82b5d8e81db27b3f8022fe71b4d6eb4d9d72389fb56ba688f52c5b0e",
-   "status": "initial"
+   "digest": "c7ba1e4b3c28cae52950d863f66c8a1d9f4bfab4ee656d3518abd62d7abae4bd",
+   "lessons": [
+    "b04329180d848d1706d0aedcffbe73e6",
+    "3e46b1672362f31a3c7a125aff963a16",
+    "21f60415c623417b81582d30c72cbcc2",
+    "3b82d02f8318da947ae73244e296bdca",
+    "9c9c54afad8921a57228497216305bd8"
+   ],
+   "origin": "18baab5b2beabcc6f5c288eb",
+   "signature": "170f728e3a6c769531ce948b6b0a35fdca2045576e2beb644154076f401c2de2",
+   "status": "published"
   },
   "ce0190cbcbc44ed9e59acb184fc7abc5f4693ee6d4441048155d5d5daa3b4540": {
-   "signature": "93c317ce2749d0d06fb7522641b87203b772e14a1926f26d5d49c52f6494fb2f",
-   "status": "initial"
+   "digest": "9ef0eb39e3aa708c1b85bc2a7467e399202b169659423179b41e91c05bfa186f",
+   "lessons": [
+    "4ae82f62dfd5a0e003e4f7b26f0465fc",
+    "8008dbc42d3d3ca5c6da55d316b5a194",
+    "324f0c6426a0b51960291cebac2d5e89",
+    "4960bb8c5f46d4ecab726a5422b3d959",
+    "ec3b2af0deff0c027b010ce23abb5f99"
+   ],
+   "origin": "dd1e2fa26fb0ceba16c25f87",
+   "signature": "7801e66aa1eafa06f05d49baa1ce6a01e34b25c841a06b447a678a93c2c78c34",
+   "status": "published"
   },
   "d585356def98ac0e40774b8c7d4855fdce7f85f00d1abbdde44d9e6498aad884": {
-   "signature": "939f8bfabca78aba3fb3d635069bb2d7e6b2c0069c312d9512a7d80943c64d3c",
-   "status": "initial"
+   "digest": "3e389ded9d7fff8e673c104b7c9e38f4fe9f65d3bde70a752bfcb20a73cce689",
+   "lessons": [
+    "61bea342917dce6fd9080475530674d9",
+    "8496d62a6482876deb5b1db0a29622c9",
+    "b08691e6ccbe47ae188f1c040c92e0c1",
+    "8042f417219420e6a55ce0493079dd2a",
+    "4ac90f01f13d3906134b3b5680dcc644"
+   ],
+   "origin": "fa87f3c9b66001d040782830",
+   "signature": "c5f5203cd5a6eb8ce1e37fb0f19c88230d73f3c283f9db4173566e48b9db09e0",
+   "status": "published"
   },
   "d5a0f87e19a183fe96ceb4edb3884e303cae59e4ddd72ae412db7251d60c369c": {
-   "signature": "66c9214110f9f406ed5f758d6633ff9bd0531a5a865f3348f7179b8d1a117e88",
-   "status": "initial"
+   "digest": "327b538e46ffb98b109ed4e7792a86248dad0a331871e7f16113ec123576ee9a",
+   "lessons": [
+    "316a7a564513a1cfe1334a4ed2c05d9d",
+    "d86d386065ee9b61fe0a882e023ae6c5",
+    "8196f11f4cf5452b8118c76f36e01a89",
+    "b04329180d848d1706d0aedcffbe73e6"
+   ],
+   "origin": "b734f19074fcd845e6eb8872",
+   "signature": "a7cac49ce54ee35efcdcc35d1a736570deccb0a57e4a8344591b4e89ba7efd4d",
+   "status": "published"
   },
   "d671f2e7eff399da191f36f357ee647edcd1563923553cadd74ab40f8dc7f0b3": {
-   "signature": "59a6e135fbef1317e63997dc3ba0b2cf5eeb4ac3b2dac55515f0a0a954c2d3bd",
-   "status": "initial"
+   "digest": "c9a66e478f16a9cfa7eff937ef4ebad5f31d2e60a18d0b3bc7bf3c396ecf6c39",
+   "lessons": [
+    "217fd52fc6dcc2735a7e8b49b661eaee",
+    "1491cd6891210c0c4b1e40700c1fc41b",
+    "73e3269510f71f0da36ca43de18c4cd2",
+    "7e0201ea04720a063b77d203717fcbc2",
+    "d5b33778432a4da2731a88a5b3720d4b"
+   ],
+   "origin": "fa014adb06f0d3a9f57716ba",
+   "signature": "00b98a097390eb6ecdf9941fda9d3a44f06a02939e40dd9ff0d00dba7b3f45b1",
+   "status": "published"
   },
   "d869cf3256129a8882636fe8b68a8c18a57096ad665be04f99a87ff6994c5915": {
-   "signature": "3d4f881d4c583c5654dc8466f5750f234ede7bd55c8b85e4ae2e3fb9451684e5",
-   "status": "initial"
+   "digest": "11e9ed285a1dd7de13da9893575e219f4a9e90020e2350724059d2bd133c6163",
+   "lessons": [
+    "a5732add892d244da5c2c8399e4520a4",
+    "32691ef2fc7163a4c11f95f44f5c7540",
+    "dd0954673c6a1f595c253115e753d92d",
+    "0416dba5fb93679d79fc35c4e8248444",
+    "ebe204275ec9d65bbb24845217d72571"
+   ],
+   "origin": "88908c916536f2ea458591f2",
+   "signature": "8343bccc5cb5e8cd65a9d36c9260c65953af64b7493826207ae4a366c2c2cb68",
+   "status": "published"
   },
   "d882b1161a135d024aa925b2fb054497e3efa4c3fcdaa9f810ae9598723287c0": {
-   "signature": "c270c6277ff989ec619ec887bf56a279141328c0285bf91ee6ca0cefbae60bf9",
-   "status": "initial"
+   "digest": "510698ad9eababf5928daf35c6e9630fd5831dda5f05fd870eedb2d4e13b5b69",
+   "lessons": [
+    "b04329180d848d1706d0aedcffbe73e6",
+    "a4d384ceb71913149b19788689ef6628",
+    "dd2246f6d16a81405a0fb86c0e2c2d10",
+    "22121db2e832cad2d762133ae0a1ed1c",
+    "316a7a564513a1cfe1334a4ed2c05d9d"
+   ],
+   "origin": "8570e39c8168c9eb7ad9646e",
+   "signature": "d62e44dea50f401905ccf1c8e925d1374bcddfaedd389cede8f467f111d3946c",
+   "status": "published"
   },
   "d8c4ab371bdafa8b7ff19ad85f0e10f864c6057a9e3cc500df3566c2f703544e": {
-   "signature": "3862087f718490d8dc14ab990a89c733233a9bedeec2d0352083530dd920f19d",
+   "signature": "c16158fca407c3213dc9664fc82681a2bcfafdb87c6c3459781564401afeda84",
    "status": "unsupported"
   },
   "dbabf59a1a2ccc33efbedbc8e11f258f7dbba6bf8854d46a3fd35919935f1c4d": {
-   "signature": "51dc2d82c00c2d11cc452328a95427d47b39d600d477616181453d982bf88333",
-   "status": "initial"
+   "digest": "83870e7e23e74fa484187ef3e1cf02b90d97a819a288b382d08fe0e93e978380",
+   "lessons": [
+    "61bea342917dce6fd9080475530674d9",
+    "e5905503baff5a93c8342fc9f9e264ac",
+    "df15352aca7af6ea78aaab9052a70602",
+    "6930a8a725d4774e28c358b06e59ff6c",
+    "4ac90f01f13d3906134b3b5680dcc644"
+   ],
+   "origin": "877642d13b042518af15a726",
+   "signature": "f1c51fc7af3fd2181a49264965206d3f0590a36fc1e1b681d59cfceda26f331a",
+   "status": "published"
   },
   "ddb9303f7e327ea322378ca002436d152cc1aaa2fb38968cd95ef6fd284ab546": {
-   "signature": "5436a73fecb0d0d1521b4007665b545bcd1db3b07dffaf64da87546b1621b412",
-   "status": "initial"
+   "signature": "a97c267ebe35867131b18d6526eec9061ff53dea768bf155abc6a77fbb703042",
+   "status": "reserved"
   },
   "de7a88571e0e0a5c06c5bac4a7940e7d319c576aacf8a2517eba267603595714": {
-   "signature": "d886bc51a5705880bda1e4b7f1320c73660c901a4c387a8102e49a9577fd282a",
-   "status": "initial"
+   "digest": "ff2c24536eb95608d047fbea4083cb63db3b93a09aa6186ac5019df72542daf1",
+   "lessons": [
+    "af4e66141cdaa83a146fbe935e2e4a20",
+    "c537ca79a7726d7b41371f1dac734e13",
+    "4dfe71e9a00dfcff42442e7aaf6ce062",
+    "943b79e851436fa65c7777762a3f2500",
+    "19d9038aef97a0a06b8570150a7144c3"
+   ],
+   "origin": "08402a0e1b42f3c0d47e0a99",
+   "signature": "abde2ca86406adc908b5a184ef6727694c25598985d1cedc31baf8f9b28cb333",
+   "status": "published"
   },
   "e36fb075f5c59a57b044685b778dd786346ad40e0e1ef72058a1e5eb65f3ac99": {
-   "signature": "cbb1fd8792094121320ea144974521cd48f69a0c38bf14adb6471b474deca273",
-   "status": "initial"
+   "digest": "47cd03df080c6320a342f953aa4a2c09bc3a341ef2d1cb68b26d15325ded6b96",
+   "lessons": [
+    "0addab1726d20d8f9cc61680cce00cbb",
+    "5be048a3d39377a5a01e75ef2ac2f65f"
+   ],
+   "origin": "b4d91396c948c4acda3d7899",
+   "signature": "cc8d0b38f8fa16e773e8dc5fef835640d6e500c18f2cd93204b5f024832b2c77",
+   "status": "published"
   },
   "e5a5e0dd76c547b20f2f279c421196ddf397340c97a9d4985fb3fa53d711f88f": {
-   "signature": "7a5f806d0e81cee2b292eaf5a585e5a879033640acb6b5281297a46255dd2485",
-   "status": "initial"
+   "digest": "d0eee7871b72b9af3e73a70c83425c38641b19ed38683e1da3181a2173fc7236",
+   "lessons": [
+    "b02d4604680defa8e9c33f5e55cbcdbf",
+    "b0d4e24a42db6908515cfd6d8fc94b1d",
+    "14cfd500eef9d6f70441aa6fd92dbc8c",
+    "b3baa791fa146b33e88c3758f0a93b8c",
+    "96be1811bb80e287718ce2c59773b4c1"
+   ],
+   "origin": "bd7f54f3a8914333f7a1c0b5",
+   "signature": "b23a58c7f68ad261566622e580f76ed73b9a2862f33cba49de075420d258e8ce",
+   "status": "published"
   },
   "e5e3ca8727303224571c904bb254ed3a294db51bdbf85a09153f3fabb4a1007d": {
-   "signature": "76262005d893d6483576def7f4f51a7d8cae85a1e07bec71f04820f957417c41",
-   "status": "initial"
+   "digest": "1e134f8c37e5aa56fe41e5e6bc8482035c133b642886daf3f91025ed52ee7859",
+   "lessons": [
+    "bfaf9bb282437398acb6f74e1ff76fa0",
+    "b04329180d848d1706d0aedcffbe73e6",
+    "9fd230165e36d61234ec8214a611979e",
+    "6ed5268fc660a1acd5e531d64542d7a2",
+    "87fe255e07e0d73eda2330e15d569bc6"
+   ],
+   "origin": "1959b73f247ba292a202b92b",
+   "signature": "a1bfb7ef3bd1a28b3d66b008adfbe18640919cb002a21749f5fea5425f0d1b06",
+   "status": "published"
   },
   "e8bfd97de07fa1b86aec78a1d340562bb6dae2760978f277db797dbee9304d34": {
-   "signature": "af2d0b9bddc4481bc5c16e120ddb0c27087148a8bda56e74803a33220c82d0b9",
-   "status": "initial"
+   "digest": "5177ba16fae35a0ad75570d577a58cfc4fc292bf029d15a345b86f6a1a39f847",
+   "lessons": [
+    "4ac90f01f13d3906134b3b5680dcc644",
+    "08d03441ed980154493f6811a8fc4c7f",
+    "45f7782f72084babd47e466fe7b7ad80",
+    "61bea342917dce6fd9080475530674d9"
+   ],
+   "origin": "916bfe8e29cc33e9412f61de",
+   "signature": "992e2cd5369781c54d682b3a270bb2af768c4a24e74916463bc39ba49a261b04",
+   "status": "published"
   },
   "eb020ba0926d110bb24f7c5ccadbff96a0b39e91781def3ca217d2aa3b712f3e": {
-   "signature": "84e013bfa61fd87eee199df26fbbe1442efe839c00173a4cf28f20d529ea5ae7",
-   "status": "initial"
+   "digest": "00e18f7381732d9c9d94bcb7ac43316b0ef6bc7195cb315f9cf688a80ad75102",
+   "lessons": [
+    "a09b5b48ba75bf0a4b5e73a1ce06b7d6",
+    "ad9e5106337521cbf410c90211f2c2eb",
+    "04410b50137ca1aa99695d056a8ef594",
+    "dbc16e32bd1fd6d63563b6f88680f89a",
+    "bf167f8027f79b87de7661d16fd2e8d6"
+   ],
+   "origin": "312f69d84e10c472c8d035b1",
+   "signature": "7c96bf5c2eaae9239667c5192f1fb8ca2c5e8baa85e4ce534907fc11acf9fca9",
+   "status": "published"
   },
   "ec6bcf5a1618803c240e66d1a9959b1b93f6de35a427974ec160cb04091b1b57": {
-   "signature": "8d2f7e32b53a66009ed8a1497c4ee7e48b97495dcfbbcdacecdcaa52e565292d",
-   "status": "initial"
+   "digest": "86587b75d5baf0a4785524d16c8a9a845a2481da4fa89f22482ef2093850c6a1",
+   "lessons": [
+    "cfa27d1141991efa74dc5eddd5e34c59",
+    "cff234a92ae8a44f0220cc45d6ef74fe",
+    "ec3b2af0deff0c027b010ce23abb5f99"
+   ],
+   "origin": "4e867bbcdadbe8535125002f",
+   "signature": "e8ae8e1d88e38c5e9b7801ac00cd69781c4eaa35210b0d9da00268866559f690",
+   "status": "published"
   },
   "edb5f3d75a11ff673032ef073c097e4c5bf323863d1f78869f48348e4af98b3f": {
-   "signature": "36e1b4dceae27235239fca2f954d35eebb53ff937a2ca975c10ee8eaa70632dd",
-   "status": "initial"
+   "digest": "3850e68198684fc170c94fe311306ad6ef72281b050189d1d14f410d4f2ea954",
+   "lessons": [
+    "083f938be5a66bbf7bfbbc168d852449",
+    "eb90067bd8f43584cbdd812002b1bf4a",
+    "d9e8bc02e5c7d7dd3885b134cecf41bb",
+    "d4f095b3dfe582e7e407309ab7b4683c",
+    "b04329180d848d1706d0aedcffbe73e6"
+   ],
+   "origin": "efaa47b77c978dce23a51cb1",
+   "signature": "147813c5f1ff37c080c38f8e170d3d4ddd71ff80b6505b89d7063e0e5b1331ca",
+   "status": "published"
   },
   "ee98fa26d10584270ac79d78c95bea5fb9e1c3fe2e0a0bf435a63ce5e8255c43": {
-   "signature": "63e085f3de611e9267d2bb46ec7416fbf9a0dcca00829eab4144460b5df381ad",
-   "status": "initial"
+   "digest": "1139c8a71ad64042d9d96d90df434e071df07caeee3a287f1f06752b315cae58",
+   "lessons": [
+    "0addab1726d20d8f9cc61680cce00cbb",
+    "03beed74d34729459c1ff950f7ed0392",
+    "7e5f78fdba76bb5360a8d6f574402e3a",
+    "5a79b08f5272256843fcd104682a5875",
+    "ca29cc3cc0fa5fcd639be14f3499f3f2"
+   ],
+   "origin": "31ea3e206cbff82006c997b4",
+   "signature": "ca756b9643b2e3d5f8587788dbebe83e8ef4b4e0a90eca797722574acac82b90",
+   "status": "published"
   },
   "f1be6d7edd5bc9ef0244a96050b8c2683404a0f1f75270855c63fb98571645bc": {
-   "signature": "f6c6edf8085624f5932c527ca3c7e5e11c7c40979645d501ca5a6c10786ef4e9",
-   "status": "initial"
+   "signature": "a6643f0387046c2cf22aa8227a3749458e99cdf1841237f796f415b3c8faafd6",
+   "status": "reserved"
   },
   "f7c35f76031103f88fbe86f779e8bb3953ac644b68f3c6785f67515140008b7a": {
-   "signature": "6d2f333d9a77ad7bb4b1970842f35405468a286ea67b305891d6c531de2b0192",
-   "status": "initial"
+   "digest": "070bf322aeeaf174fe2d3f74a14c4227d3c3daa902dfdaaeb4a072896d63d5dc",
+   "lessons": [
+    "b04329180d848d1706d0aedcffbe73e6",
+    "814ead02f4219faac32cd6bf354cfcb1",
+    "4f8f2e99f630756ccca404a8c3536bc5",
+    "13d09874fc48f119e9cd4f56b09deb86",
+    "316a7a564513a1cfe1334a4ed2c05d9d"
+   ],
+   "origin": "d478032ce8e4376a8b091d1f",
+   "signature": "f9271e998234d9f761aade259a8f6d2eead4ab04ec3335f1dc8d6ac5af6b8a6e",
+   "status": "published"
   },
   "fd08f8a6da8e43f9a579b2fd5d9e7e3021b5bcd7f05731337b02ac59019cf974": {
-   "signature": "6a6b5a3d896871cdd4f92de77ba4d58fbb5d2b7826dc5e8c6dab086598940cfa",
-   "status": "initial"
+   "digest": "207fd0df416292398b7915792ce4237735196391554c780793952f6f2353c0d5",
+   "lessons": [
+    "217fd52fc6dcc2735a7e8b49b661eaee",
+    "e0164c5f7a6351e5d9ddfba3d6cc0e5a",
+    "a545b1906c26b1ea1da05dae50877d42",
+    "a8afff695029a5ed56723bfbffd04c84",
+    "d5b33778432a4da2731a88a5b3720d4b"
+   ],
+   "origin": "059abef9d69e9dde1fbd1771",
+   "signature": "baa2e3b7ac69bcd102a2b179fe69e321b9988154e716123911e90c919c3f4eb9",
+   "status": "published"
   },
   "fe2d9d4d88b24828484900840dbb21a5b94552f2904680c737da9ec039755c39": {
-   "signature": "4add59ad89392f609cb3cd5fb4c95fce92e979588eaedd7da2648a26b1445b57",
-   "status": "initial"
+   "digest": "5b58163e4ce77b719dca6ca1ddf0b3cba863248439be5387ba2b0debac1398ce",
+   "lessons": [
+    "d4f095b3dfe582e7e407309ab7b4683c",
+    "b3673657a2dc37bdbb2351ec13449290",
+    "77ddce388ff2e413b4daef86316a77af",
+    "9c9c54afad8921a57228497216305bd8",
+    "b04329180d848d1706d0aedcffbe73e6"
+   ],
+   "origin": "4c92a1c48f1b8586d098c820",
+   "signature": "ff1a0bf2fd491aa7805e96e4bfabc301f8db126ad0e2041482c9fa027c467298",
+   "status": "published"
   },
   "ff182c5f5e584e6a023ff112372001fb77f9600f5a35b18ee09c058d24ea5b43": {
-   "signature": "eae3913234838a5be47fd08356cd6d7442bf4f07c02f76981e8c590b6b5d5957",
-   "status": "initial"
+   "digest": "dd56729dccdb49d60ec5abbee849ada438e272c9abb174b349ba38031a22ab98",
+   "lessons": [
+    "bd1903543b8e07ba665ea5e7146f88b3",
+    "441988636eecc6bf8629e61db666910f",
+    "d2e799343ed6570a2f0dae85e1b7d4c9",
+    "9c6746cc9080eb869eb8f274114529c5",
+    "ec3b2af0deff0c027b010ce23abb5f99"
+   ],
+   "origin": "d01f401e979e6d40ab14085e",
+   "signature": "761575026e9620e6c8d025537f66a67048ea89fb3c7a6aebf7a96fa40ec1f4be",
+   "status": "published"
   }
- }
+ },
+ "removed": []
 }

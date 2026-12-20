@@ -11,7 +11,9 @@ import tempfile
 
 from .drive_delta import collect
 from .drive_class import classify
-from .drive_lesson import generate
+from .drive_multi import generate_many
+from .feed_sources import source
+from .bank_papers_feed import guides
 from .drive_text import extract
 from .drive_sources import SERIES, private, registry
 
@@ -19,7 +21,7 @@ ROOT = Path(__file__).resolve().parents[1]
 FEED = ROOT / 'mobile/assets/workshops.json'
 STATE = ROOT / 'offline/drive_sync.json'
 # Increment to reconsider quarantined sources after changes to extraction or rules.
-REVISION = 1
+REVISION = 2
 
 
 def fingerprint(*strings):
@@ -29,7 +31,7 @@ def fingerprint(*strings):
 def validate(pack):
     """Mirror the on-device format before any remote write."""
     rows = pack['lessons']
-    if pack.get('role') is not None or not 0 < len(rows) <= 1500:
+    if pack.get('role') is not None or not 0 < len(rows) <= 5000:
         raise ValueError('Nombre de leçons incompatible')
     seen = set()
 
@@ -67,19 +69,40 @@ def validate(pack):
                     label(value)
 
 
-def transform(inbox, records, state, pack):
+def origin(item):
+    return sha256((item['kind']+item['id']).encode()).hexdigest()[:24]
+
+
+def lesson_ids(item):
+    return item.get('lessons', [item['lesson']] if 'lesson' in item else [])
+
+
+def identity(row):
+    # A different order of options does not create a new pedagogical activity.
+    c=row['content']
+    quiz=c['blocks'][2]['data']
+    gap=c['blocks'][3]['data']
+    return fingerprint(c['level'], sorted(row['series']), c['subject'],
+                       quiz['text'],quiz['options'][quiz['answer']],gap['text'],gap['answer'])
+
+
+def transform(inbox, records, state, pack, texts=None):
+    """Reconcile membership. A Drive ID can now own several shared workshops."""
     if not records:
         raise ValueError('Inventaire vide')
     previous = state['items']
     existing = {r['id']:r for r in pack['lessons']}
-    managed = {v['lesson'] for v in previous.values() if 'lesson' in v}
-    if managed - existing.keys():
-        raise ValueError('Index désynchronisé')
-    core = [r for r in pack['lessons'] if r['id'] not in managed]
-    baseline = set(state['baseline'])
+    core_ids = state.get('core')
+    if core_ids is None:
+        managed = {k for v in previous.values() for k in lesson_ids(v)}
+        core_ids = [k for k in existing if k not in managed]
+    core = [existing[k] for k in core_ids]
     curated = {r['sha256']:r for r in registry()}
+    excluded = set(state['baseline']) - curated.keys()
     results, added, report = {}, {}, {}
-    for key, row in sorted(records.items()):
+    identities = {identity(r):r['id'] for r in existing.values()}
+    active = set()
+    for key,row in sorted(records.items()):
         uid = fingerprint(key)
         old = previous.get(uid, {})
         status = row['status']
@@ -89,82 +112,145 @@ def transform(inbox, records, state, pack):
                 raise ValueError('Version inconnue')
             info = old
         elif status == 'unavailable':
-            # Retry on the next run without silently deleting a published lesson.
             info = dict(old, status='unavailable', signature='')
         elif status == 'review':
             digest = row['sha256']
             if not re.fullmatch('[a-f0-9]{64}',digest):
                 raise ValueError('Empreinte invalide')
-            if digest in baseline:
-                info['status']='initial'
+            if digest in excluded:
+                info['status']='reserved'
             else:
-                stage='extraction'
+                stage = 'extraction'
                 try:
-                    path = inbox/'files'/(digest+Path(row['name']).suffix.lower())
-                    if sha256(path.read_bytes()).hexdigest() != digest:
-                        raise ValueError('Empreinte différente')
-                    text = extract(path)
-                    stage='classification'
                     if digest in curated:
-                        item = curated[digest]
+                        info['origin'] = origin(curated[digest])
+                    if texts is not None and digest in texts:
+                        text = texts[digest]
+                    else:
+                        path = inbox/'files'/(digest+Path(row['name']).suffix.lower())
+                        if sha256(path.read_bytes()).hexdigest()!=digest:
+                            raise ValueError('Empreinte différente')
+                        text = extract(path)
+                    stage = 'classification'
+                    item = curated.get(digest)
+                    if item:
                         level, series, subject = item['level'],item['series'],item['subject']
                     else:
-                        level, series, subject = classify(row['name'], text)
-                    stage='relecture'
-                    lesson = generate(text, level, series, subject, digest)
-                    validate({'lessons':[lesson]})
-                    if (lesson['content']['level'],lesson['series'],lesson['content']['subject']) != (level,sorted(series),subject):
-                        raise ValueError('Classe incorrecte')
-                    lesson_id=lesson['id']
-                    if lesson_id in existing and lesson_id not in managed:
-                        raise ValueError('Conflit avec le catalogue initial')
-                    added[lesson_id]=lesson
-                    info.update(status='published',lesson=lesson_id)
-                except (ValueError, OSError):
+                        level, series, subject = classify(row['name'],text)
+                    stage = 'relecture'
+                    batch = {}
+                    for lesson in generate_many(text,level,series,subject,digest):
+                        if (lesson['content']['level'], sorted(lesson['series']), lesson['content']['subject']) != (level, sorted(series), subject):
+                            raise ValueError('Classe incorrecte')
+                        signature = identity(lesson)
+                        # Avoid a collision when a shared template targets different classes.
+                        lid = identities.setdefault(signature,signature[:32])
+                        batch[lid] = existing.get(lid) or added.get(lid) or dict(lesson,id=lid)
+                    validate({'lessons':list(batch.values())})
+                    source(list(batch.values()),digest,'',item)
+                    info.update(status='published',lessons=list(batch),digest=digest)
+                    added.update(batch)
+                except (ValueError,OSError):
                     info['status']=stage
                     if stage=='extraction':
-                        info['signature']=''
+                        info=dict(old,status=stage,signature='')
         elif status=='unsupported':
             info['status']=status
         else:
             raise ValueError('État inconnu')
-        if 'lesson' in info and info['lesson'] not in added:
-            added[info['lesson']]=existing[info['lesson']]
+        if 'origin' in info:
+            active.add(info['origin'])
+        for lid in lesson_ids(info):
+            if lid not in added:
+                added[lid]=existing[lid]
         results[uid]=info
         report[row['name']]=info['status']
     (private(inbox)/'report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
-    new_pack = dict(pack,lessons=core+[added[k] for k in sorted(added)])
-    validate(new_pack)
-    return dict(state,items=results),new_pack
+    updated = dict(pack, lessons=core+[added[k] for k in sorted(added.keys()-set(core_ids))])
+    validate(updated)
+    removed = sorted({origin(r) for r in curated.values()}-active)
+    return dict(state,items=results,core=core_ids,removed=removed),updated
 
 
-def sync(folder, inbox, state_path=STATE, feed_path=FEED):
-    state = json.loads(state_path.read_bytes())
-    pack = json.loads(feed_path.read_bytes())
+def encoded(data):
+    return (json.dumps(data,ensure_ascii=False,separators=(',',':'))+'\n').encode()
+
+
+def save_bank(state,pack,directory):
+    """Content-addressed bank and tiny manifest. No raw files or Drive locations."""
+    by_id = {r['id']:r for r in pack['lessons']}
+    curated = {r['sha256']:r for r in registry()}
+    sheets = {}
+    for info in state['items'].values():
+        if not info.get('digest'):
+            continue
+        digest=info['digest']
+        rows=[by_id[k] for k in lesson_ids(info)]
+        sheet=source(rows,digest,'',curated.get(digest))
+        if 'origin' in info:
+            sheet['origin']=info['origin']
+        else:
+            # Copies of the same text may be assigned to different tracks.
+            sheet['id']=fingerprint(digest,sheet['level'],sheet['series'],sheet['subject'])[:24]
+        sheets[sheet['id']]=sheet
+    for guide in guides():
+        sheets[guide['id']]=guide
+    base=json.loads((FEED.parent/'offline.json').read_bytes())['lessons']
+    data=encoded(dict(version=1,workshops=pack,lessons=base,
+                      removed=state['removed'],sources=[sheets[k] for k in sorted(sheets)]))
+    if len(data)>24*1024*1024 or len(encoded(pack))>12*1024*1024:
+        raise ValueError('Capacité de la banque atteinte')
+    h=sha256(data).hexdigest()
+    (directory/(h+'.json')).write_bytes(data)
+    (directory/'bank-feed.json').write_bytes(encoded(dict(version=1,sha256=h,size=len(data))))
+    print('Banque',len(sheets),'fiches',len(base),'cours',len(data),'octets')
+
+
+def previous_pack(state_path,feed_path):
+    manifest=state_path.with_name('bank-feed.json')
+    if not manifest.exists():
+        return json.loads(feed_path.read_bytes())
+    h=json.loads(manifest.read_bytes())['sha256']
+    if not re.fullmatch('[a-f0-9]{64}',h):
+        raise ValueError('Manifeste incorrect')
+    data=manifest.with_name(h+'.json').read_bytes()
+    if sha256(data).hexdigest()!=h:
+        raise ValueError('Banque incomplète')
+    return json.loads(data)['workshops']
+
+
+def publish(updated,feed,state_path,feed_path):
+    save_bank(updated,feed,state_path.parent)
+    legacy=encoded(feed)
+    # Keep the existing 0.12 feed working even when the full bank grows beyond it.
+    if len(legacy)<=2_000_000 and len(feed['lessons'])<=1500:
+        feed_path.write_bytes(legacy)
+    else:
+        print('Flux 0.12 conservé à sa version précédente, limite atteinte.')
+    state_path.write_text(json.dumps(updated,sort_keys=True,indent=1)+'\n')
+
+
+def sync(folder,inbox,state_path=STATE,feed_path=FEED):
+    state=json.loads(state_path.read_bytes())
+    pack=previous_pack(state_path,feed_path)
 
     def skip(key,name,version):
         return bool(version and state['items'].get(fingerprint(key),{}).get('signature') ==
                     fingerprint(name,version,str(REVISION)))
 
-    snapshot = collect(folder, private(inbox), skip=skip)
-    counts = Counter(r['status'] for r in snapshot.values())
-    if counts['unavailable'] > max(2, len(snapshot)//4):
+    snapshot=collect(folder,private(inbox),skip=skip)
+    counts=Counter(r['status'] for r in snapshot.values())
+    if counts['unavailable']>max(2,len(snapshot)//4):
         raise ValueError('Collecte incomplète')
-    updated, feed = transform(inbox,snapshot,state,pack)
-    payload = (json.dumps(feed,ensure_ascii=False,separators=(',',':'))+'\n').encode()
-    if len(payload)>2_000_000:
-        raise ValueError('Limite de 2 Mo du client atteinte')
-    if feed != pack:
-        feed_path.write_bytes(payload)
-    if updated != state:
-        state_path.write_text(json.dumps(updated,sort_keys=True,indent=1)+'\n')
-    print('Inventaire', len(snapshot), 'Ateliers', len(feed['lessons']),
+    updated,feed=transform(inbox,snapshot,state,pack)
+    publish(updated,feed,state_path,feed_path)
+    print('Inventaire',len(snapshot),'Ateliers',len(feed['lessons']),
           dict(Counter(i['status'] for i in updated['items'].values())))
 
 
-if __name__ == '__main__':
+if __name__=='__main__':
     cli=argparse.ArgumentParser(description=__doc__)
-    cli.add_argument('--inbox', type=Path)
+    cli.add_argument('--inbox',type=Path)
     args=cli.parse_args()
     os.umask(0o077)
     folder=os.environ.get('MISSION_DRIVE_FOLDER')
@@ -174,5 +260,4 @@ if __name__ == '__main__':
         with tempfile.TemporaryDirectory() as tmp:
             sync(folder,args.inbox or Path(tmp))
     except Exception as exc:
-        # Never include Drive paths, OCR fragments, or download URLs in public logs.
         sys.exit(f'Synchronisation interrompue ({type(exc).__name__}). Dernière diffusion conservée.')

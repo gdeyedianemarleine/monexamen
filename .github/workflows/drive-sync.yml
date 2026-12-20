@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/drive-sync.yml', 'ops/drive_*.py']
+    paths: ['.github/workflows/drive-sync.yml', 'ops/drive_*.py', 'ops/feed_sources.py', 'ops/bank_papers_feed.py', 'mobile/assets/epreuves.json', 'mobile/assets/offline.json']
 concurrency:
   group: drive-ateliers
   cancel-in-progress: false
@@ -28,13 +28,16 @@ jobs:
           sudo apt-get install -y -qq poppler-utils antiword tesseract-ocr-fra tesseract-ocr-eng
       - name: Tester la chaîne pédagogique
         run: python3 -m unittest discover -p 'test_drive_*.py'
+      - run: python3 -m unittest test_feed_sources
       - name: Collecter et transformer sans journaliser les documents
         env:
           MISSION_DRIVE_FOLDER: ${{ secrets.MISSION_DRIVE_FOLDER }}
         run: python3 -m ops.drive_sync
       - id: batch
         run: |
-          if ! git diff --quiet -- offline/drive_sync.json mobile/assets/workshops.json; then
+          if ! git diff --quiet -- offline/bank-feed.json offline/drive_sync.json mobile/assets/workshops.json; then
+            digest=$(python3 -c 'import json; print(json.load(open("offline/bank-feed.json"))["sha256"])')
+            echo "digest=$digest" >> "$GITHUB_OUTPUT"
             echo 'changed=true' >> "$GITHUB_OUTPUT"
           fi
       - uses: actions/upload-artifact@v6
@@ -42,6 +45,8 @@ jobs:
         with:
           name: ateliers
           path: |
+            offline/bank-feed.json
+            offline/${{ steps.batch.outputs.digest }}.json
             offline/drive_sync.json
             mobile/assets/workshops.json
           retention-days: 1
@@ -61,7 +66,10 @@ jobs:
           path: ${{ runner.temp }}/batch
       - name: Publier les deux fichiers ensemble sans écraser une révision concurrente
         run: |
-          for target in offline/drive_sync.json mobile/assets/workshops.json; do
+          digest=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["sha256"])' "$RUNNER_TEMP/batch/offline/bank-feed.json")
+          [[ "$digest" =~ ^[a-f0-9]{64}$ ]]
+          echo "$digest  $RUNNER_TEMP/batch/offline/$digest.json" | sha256sum -c -
+          for target in offline/bank-feed.json "offline/$digest.json" offline/drive_sync.json mobile/assets/workshops.json; do
             cp "$RUNNER_TEMP/batch/$target" "$target"
             git add -- "$target"
           done
