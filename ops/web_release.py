@@ -15,7 +15,7 @@ if out.exists():
 out.mkdir()
 (out / ".mission-build").touch()
 shutil.copytree(build, out / "app", ignore=shutil.ignore_patterns(
-    "lessons.json", "offline.json", "scans_catalog.json", "annales_g.json", "curriculum.json", "epreuves.json", "bac-*.png", "*.map"))
+    "bank", "lessons.json", "offline.json", "scans_catalog.json", "annales_g.json", "curriculum.json", "epreuves.json", "bac-*.png", "*.map"))
 for name in ("console.html", "console.js", "console.css", "support.js"):
     shutil.copyfile(root / "web" / name, out / name)
 assert {p.name for p in (out / "app/assets/assets").rglob("*.json")} == {"documents.json", "workshops.json"}

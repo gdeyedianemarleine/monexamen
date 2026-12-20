@@ -5,7 +5,7 @@ import subprocess
 import time
 from xml.etree import ElementTree
 
-APP = 'ci.missionbepcbac.ateliers'
+APP = 'ci.missionbepcbac.banque'
 OUT = Path('evidence')
 OUT.mkdir(exist_ok=True)
 

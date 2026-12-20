@@ -1,3 +1,4 @@
+import 'bank_sync.dart';
 import 'package:flutter/services.dart';
 import 'main.dart' show decodeLibrary;
 import 'workshops.dart' show workshopRows, inClass;
@@ -19,16 +20,18 @@ Future<List<_Row>> offlineRows() =>
     _cached == null ? (_bundle ??= _read()) : Future.value(_cached!);
 
 Future<List<_Row>> _read() async {
+  final generation = catalogueGeneration;
   try {
-    final rows =
+    final rows = bankPack?.lessons ??
         decodeLibrary(await rootBundle.loadString('assets/offline.json'));
     if (rows.isEmpty || rows.any((r) => r['reserved'] == true)) {
       throw const FormatException('Catalogue local invalide.');
     }
-    return _cached =
-        List<_Row>.unmodifiable([...rows, ...await workshopRows()]);
+    final workshops = await workshopRows();
+    if (generation != catalogueGeneration) return offlineRows();
+    return _cached = List<_Row>.unmodifiable([...rows, ...workshops]);
   } catch (_) {
-    _bundle = null;
+    if (generation == catalogueGeneration) _bundle = null;
     rethrow;
   }
 }

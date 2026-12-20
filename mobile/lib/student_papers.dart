@@ -8,6 +8,7 @@ class _PaperFilters {
   String exam;
   String? series, year, subject;
   int start = 0;
+  String search = '';
   bool training = false;
   bool sessionsOnly = false;
   bool completeOnly = false;
@@ -15,6 +16,7 @@ class _PaperFilters {
   _Paper? paper;
   void changeExam(String next) {
     exam = next;
+    search = '';
     completeOnly = sessionsOnly = localSolutions = false;
     series = null;
     year = null;
@@ -76,6 +78,10 @@ class _Paper {
   final _SourceDocument doc;
   final List<_Correction> corrections;
   final String proposal, limitation, figure;
+  late final sortSubject = _paperText(subject);
+  late final sortTitle = _paperText(title);
+  late final searchable =
+      _paperText('$title $subject $year $nature $label $session');
   String get caption => [
         if (proposal.isNotEmpty)
           limitation.isEmpty
@@ -141,13 +147,44 @@ class _Paper {
         read('year'),
         _SourceDocument.read(row),
         corrections,
-        (row['warning'] as String?)?.trim() ?? '',
+        (row['warning'] as String?)
+                ?.replaceAll(
+                    'Voir aussi le corrigé pédagogique MISSION dans Documents de classe.',
+                    '')
+                .trim() ??
+            '',
         (row['session'] as String?)?.trim() ?? '',
         (row['evidence'] as String?)?.trim() ?? '',
         (row['proposal']?['text'] as String?)?.trim() ?? '',
         (row['proposal']?['limit'] as String?)?.trim() ?? '',
         (row['proposal']?['figure'] as String?)?.trim() ?? '');
   }
+}
+
+// Sort by the numeric session, with undated examples after the actual exams.
+int _yearOrder(String a, String b) {
+  final order = (int.tryParse(b) ?? -1).compareTo(int.tryParse(a) ?? -1);
+  return order == 0 ? a.compareTo(b) : order;
+}
+
+String _paperText(String value) => value
+    .toLowerCase()
+    .replaceAll(RegExp('[éèêë]'), 'e')
+    .replaceAll(RegExp('[àâä]'), 'a')
+    .replaceAll(RegExp('[îï]'), 'i')
+    .replaceAll(RegExp('[ôö]'), 'o')
+    .replaceAll(RegExp('[ùûü]'), 'u')
+    .replaceAll('ç', 'c')
+    .replaceAll(RegExp(r'[^a-z0-9]+'), ' ')
+    .trim();
+
+int _paperOrder(_Paper a, _Paper b) {
+  final year = _yearOrder(a.year, b.year);
+  if (year != 0) return year;
+  final subject = a.sortSubject.compareTo(b.sortSubject);
+  if (subject != 0) return subject;
+  final title = a.sortTitle.compareTo(b.sortTitle);
+  return title != 0 ? title : a.series.compareTo(b.series);
 }
 
 int _skippedCorrections = 0;
@@ -409,6 +446,7 @@ extension _PaperBrowser on _StudentState {
         if (p.isSession && (p.session.isNotEmpty || p.evidence.isNotEmpty))
           panel('Identification de la session',
               [p.session, p.evidence].where((e) => e.isNotEmpty).join('\n')),
+        BankEntryButton(title: p.title, subject: p.subject, year: p.year),
         trainSubject(p),
         if (p.proposal.isNotEmpty)
           action('Lire la solution MISSION', () => go(46)),
@@ -429,23 +467,28 @@ extension _PaperBrowser on _StudentState {
       if (v.year != null) v.year!,
       ...bySeries.map((p) => p.year)
     }.toList()
-      ..sort((a, b) => b.compareTo(a));
-    final subjects = dated.map((p) => p.subject).toSet().toList()..sort();
+      ..sort(_yearOrder);
+    final subjects = dated.map((p) => p.subject).toSet().toList()
+      ..sort((a, b) => _paperText(a).compareTo(_paperText(b)));
     final missing = _bacSeries
         .where((n) => n != 'Non précisée')
         .where((n) => !all.any((p) => p.exam == 'BAC' && p.series == n));
-    final query = (draft['publicSearch'] ?? '').trim().toLowerCase();
+    final terms = _paperText(v.search).split(' ');
     final results = dated
         .where((p) =>
             (v.subject == null || p.subject == v.subject) &&
             (!v.sessionsOnly || p.isSession) &&
             (!v.completeOnly || p.hasComplete) &&
             (!v.localSolutions || p.proposal.isNotEmpty) &&
-            '${p.title} ${p.subject} ${p.year} ${p.nature} ${p.label}'
-                .toLowerCase()
-                .contains(query))
-        .toList();
+            terms.every(p.searchable.contains))
+        .toList()
+      ..sort(_paperOrder);
     final offset = v.start >= results.length ? 0 : v.start;
+    final groups = <String, Map<String, List<_Paper>>>{};
+    for (final p in results.skip(offset).take(8)) {
+      final year = groups.putIfAbsent(p.year, () => {});
+      year.putIfAbsent(p.subject, () => []).add(p);
+    }
     void series(String? x) {
       v.series = x;
       v.subject = null;
@@ -535,13 +578,15 @@ extension _PaperBrowser on _StudentState {
         if (id != 41) link(41, 'Catalogue'),
       ]),
       TextFormField(
-          initialValue: query,
+          key: ValueKey(v.exam),
+          initialValue: v.search,
           decoration: const InputDecoration(
               labelText: 'Rechercher un sujet, une matière ou une année',
               border: OutlineInputBorder(),
               prefixIcon: Icon(Icons.search)),
           onChanged: (text) {
-            draft['publicSearch'] = text;
+            v.search = text;
+            v.paper = null;
             v.start = 0;
             refresh(save: false);
           }),
@@ -560,13 +605,35 @@ extension _PaperBrowser on _StudentState {
       else ...[
         Text(
             '${results.length} ${results.length == 1 ? 'référence' : 'références'} · page ${offset ~/ 8 + 1} sur ${(results.length + 7) ~/ 8}'),
-        for (final p in results.skip(offset).take(8))
-          tile(p.title,
-              '${p.label} · ${p.subject} · ${p.year}\n${p.nature}\n${p.caption}',
-              () {
-            v.paper = p;
-            go(45);
-          }, icon: p.doc.icon),
+        for (final year in groups.entries) ...[
+          Semantics(
+              header: true,
+              child: Row(children: [
+                Icon(Icons.calendar_month_rounded, color: accent),
+                const SizedBox(width: 8),
+                Expanded(
+                    child: Text(
+                        int.tryParse(year.key) != null
+                            ? 'Session ${year.key}'
+                            : 'Année non précisée',
+                        style: Theme.of(context)
+                            .textTheme
+                            .titleLarge
+                            ?.copyWith(fontWeight: FontWeight.bold))),
+              ])),
+          for (final subject in year.value.entries) ...[
+            Semantics(
+                header: true,
+                child: Text(subject.key,
+                    style: Theme.of(context).textTheme.titleMedium?.copyWith(
+                        color: accent, fontWeight: FontWeight.w700))),
+            for (final p in subject.value)
+              tile(p.title, '${p.label} · ${p.nature}\n${p.caption}', () {
+                v.paper = p;
+                go(45);
+              }, icon: Icons.chevron_right_rounded),
+          ],
+        ],
         Wrap(spacing: 8, children: [
           if (offset > 0)
             action('Précédent', () {

@@ -1,3 +1,5 @@
+import 'dart:async' show unawaited;
+import 'bank_sync.dart' show startBankSync;
 import 'lab3d.dart';
 import 'practice.dart';
 import 'welcome.dart';
@@ -19,16 +21,20 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 typedef Json = Map<String, dynamic>;
 const pilot = bool.fromEnvironment('MISSION_PILOT');
-void main() => runApp(MaterialApp(
-      title: 'MISSION BEPC & BAC',
-      theme: missionTheme(),
-      debugShowCheckedModeBanner: false,
-      home: live || offline
-          ? const WelcomeFlow(child: Campus())
-          : pilot
-              ? const Library()
-              : Directory(library: (_) => const Library()),
-    ));
+void main() {
+  WidgetsFlutterBinding.ensureInitialized();
+  if (offline) unawaited(startBankSync());
+  runApp(MaterialApp(
+    title: 'MISSION BEPC & BAC',
+    theme: missionTheme(),
+    debugShowCheckedModeBanner: false,
+    home: live || offline
+        ? const WelcomeFlow(child: Campus())
+        : pilot
+            ? const Library()
+            : Directory(library: (_) => const Library()),
+  ));
+}
 
 const headings = {
   'situation': 'Situation d’apprentissage',

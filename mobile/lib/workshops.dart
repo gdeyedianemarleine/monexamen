@@ -1,3 +1,5 @@
+import 'bank_sync.dart';
+import 'bank.dart' show BankPage;
 import 'dart:typed_data' show BytesBuilder;
 import 'dart:async';
 import 'dart:convert';
@@ -20,11 +22,13 @@ const _limit = 2000000;
 final _address = Uri.https('raw.githubusercontent.com',
     '/gdeyedianemarleine/monexamen/main/mobile/assets/workshops.json');
 
-List<_Row> parseWorkshops(String raw) {
-  if (raw.length > _limit) throw const FormatException();
+List<_Row> parseWorkshops(String raw, {bool fullPack = false}) {
+  if (raw.length > (fullPack ? 12 * 1024 * 1024 : _limit))
+    throw const FormatException();
   final rows = decodeLibrary(raw);
   final ids = <String>{};
-  if (rows.isEmpty || rows.length > 1500) throw const FormatException();
+  if (rows.isEmpty || rows.length > (fullPack ? 5000 : 1500))
+    throw const FormatException();
   bool label(dynamic s) =>
       s is String &&
       s.trim().isNotEmpty &&
@@ -80,6 +84,7 @@ List<_Row> parseWorkshops(String raw) {
 
 List<_Row>? _current;
 Future<List<_Row>> workshopRows() async {
+  if (bankPack != null) return bankPack!.workshops;
   if (_current != null) return _current!;
   final prefs = await SharedPreferences.getInstance();
   final raw = prefs.getString(_cache);
@@ -131,7 +136,26 @@ class Workshops extends StatefulWidget {
 }
 
 class _WorkshopsState extends State<Workshops> {
-  late final Future<List<_Row>> base =
+  @override
+  void initState() {
+    super.initState();
+    bankRevision.addListener(reload);
+  }
+
+  @override
+  void dispose() {
+    bankRevision.removeListener(reload);
+    super.dispose();
+  }
+
+  void reload() {
+    setState(() {
+      data = workshopRows();
+      if (widget.courses == null) base = offlineRows();
+    });
+  }
+
+  late Future<List<_Row>> base =
       widget.courses == null ? offlineRows() : Future.value(widget.courses);
   Future<List<_Row>> data = workshopRows();
   String query = '';
@@ -148,6 +172,11 @@ class _WorkshopsState extends State<Workshops> {
     final client = http.Client();
     setState(() => syncing = true);
     try {
+      if (await refreshBank()) {
+        if (mounted) missionToast(context, 'Recherche de mises à jour…');
+        return;
+      }
+      if (bankPack != null) throw const FormatException();
       final fresh = await updateWorkshops(client);
       if (!mounted) return;
       setState(() => data = Future.value(fresh));
@@ -177,6 +206,11 @@ class _WorkshopsState extends State<Workshops> {
   @override
   Widget build(BuildContext context) => Scaffold(
       appBar: AppBar(title: const Text('Ateliers'), actions: [
+        IconButton(
+            tooltip: 'Banque pédagogique',
+            icon: const Icon(Icons.local_library_outlined),
+            onPressed: () => Navigator.push(
+                context, MaterialPageRoute(builder: (_) => const BankPage()))),
         if (canRefresh)
           IconButton(
               tooltip: 'Actualiser les ateliers',

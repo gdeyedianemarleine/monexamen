@@ -1,3 +1,4 @@
+import 'bank.dart' show BankEntryButton;
 import 'study.dart';
 import 'series.dart' show bacSeries;
 import 'api_config.dart' show live, endpoint, offline;

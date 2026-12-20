@@ -16,3 +16,4 @@ registre.csv
 .vercel/
 /public/
 .env.*
+/mobile/assets/bank/*.json

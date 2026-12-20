@@ -31,7 +31,7 @@ case "${MISSION_OFFLINE_SIGNING:-test}" in
 esac
 base=mobile/build/app/outputs/flutter-apk/app-release.apk
 "$tools/aapt2" dump permissions "$base" > "$dest/permissions.txt"
-grep -q 'ci.missionbepcbac.ateliers' "$dest/permissions.txt"
+grep -q 'ci.missionbepcbac.banque' "$dest/permissions.txt"
 grep -q 'android.permission.INTERNET' "$dest/permissions.txt"
 python3 mobile/android/verify_apk.py "$base"
 cp "$base" "$dest/assemblage.apk"

@@ -78,7 +78,7 @@ android {
     if (standalone) packaging.jniLibs.useLegacyPackaging = true
 
     defaultConfig {
-        applicationId = if (standalone) "ci.missionbepcbac.ateliers" else "ci.missionbepcbac.mission_reader"
+        applicationId = if (standalone) "ci.missionbepcbac.banque" else "ci.missionbepcbac.mission_reader"
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode

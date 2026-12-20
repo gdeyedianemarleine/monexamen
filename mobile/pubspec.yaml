@@ -1,7 +1,7 @@
 name: mission_reader
 description: Ateliers et cours interactifs MISSION BEPC & BAC
 publish_to: none
-version: 0.10.0+11
+version: 0.13.0+14
 environment:
   sdk: '>=3.4.0 <4.0.0'
 dependencies:
@@ -21,6 +21,7 @@ flutter:
     - assets/epreuves.json
     - assets/annales_g.json
     - assets/workshops.json
+    - assets/bank/
     - assets/documents.json
     - assets/figures/
     - assets/fonts/Roboto_LICENSE.txt

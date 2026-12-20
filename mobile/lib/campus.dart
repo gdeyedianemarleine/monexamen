@@ -1,3 +1,5 @@
+import 'bank_sync.dart' show bankRevision;
+import 'bank.dart' show BankPage;
 import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;
@@ -67,13 +69,24 @@ class _CampusState extends State<Campus> {
   @override
   void initState() {
     super.initState();
+    if (offline) bankRevision.addListener(_sync);
     load();
+  }
+
+  void _sync() {
+    if (mounted) load();
+  }
+
+  @override
+  void dispose() {
+    bankRevision.removeListener(_sync);
+    super.dispose();
   }
 
   Future<void> load() async {
     final id = ++refreshId;
     setState(() {
-      loading = true;
+      loading = rows.isEmpty;
       failed = false;
     });
     try {
@@ -258,6 +271,9 @@ class _CampusState extends State<Campus> {
       case 'Labo':
         push(const Lab3D());
         break;
+      case 'Banque pédagogique':
+        push(const BankPage());
+        break;
       case 'Ateliers':
         go(26);
         break;
@@ -425,8 +441,13 @@ class _CampusState extends State<Campus> {
                                   padding: const EdgeInsets.symmetric(
                                       horizontal: 14),
                                   child: Row(children: [
-                                    const Icon(Icons.offline_pin_outlined,
-                                        color: iris, size: 18),
+                                    IconButton(
+                                        tooltip: 'Banque pédagogique',
+                                        icon: const Icon(
+                                            Icons.local_library_outlined,
+                                            color: iris),
+                                        onPressed: () =>
+                                            push(const BankPage())),
                                     const SizedBox(width: 6),
                                     Expanded(
                                         child: Text(
@@ -517,6 +538,7 @@ class _Profile extends StatelessWidget {
           ('Agenda', Icons.event_outlined),
           ('Outils', Icons.grid_view_rounded),
           ('Annales', Icons.inventory_2_outlined),
+          ('Banque pédagogique', Icons.local_library_outlined),
           ('Ateliers', Icons.bolt_rounded)
         ])
           ListTile(

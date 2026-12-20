@@ -14,8 +14,21 @@ import java.net.URI
 import java.net.URISyntaxException
 
 class MainActivity : FlutterActivity() {
+    private var bankChannel: MethodChannel? = null
+
+    override fun cleanUpFlutterEngine(flutterEngine: FlutterEngine) {
+        bankChannel?.let { BankSync.detach(it) }
+        bankChannel = null
+        super.cleanUpFlutterEngine(flutterEngine)
+    }
+
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
+        if (packageName == BankSync.PACKAGE) {
+            val channel = MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "mission/bank")
+            bankChannel = channel
+            BankSync.attach(applicationContext, channel)
+        }
         MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "ci.missionbepcbac/summary")
             .setMethodCallHandler { call, result ->
                 when (call.method) {
