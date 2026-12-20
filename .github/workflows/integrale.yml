@@ -71,5 +71,5 @@ jobs:
           sha256sum -c MISSION-Integrale.apk.sha256
           gh release create "integrale-$GITHUB_RUN_ID" --target "$GITHUB_SHA" --prerelease \
             --title "MISSION Ateliers · Android · $GITHUB_RUN_ID" \
-            --notes "Préversion de test signée Android Debug. Cours, défis et quiz sans PDF, utilisables hors ligne. La synchronisation des ateliers nécessite Internet. Installation distincte de MISSION Révisions, sans migration automatique. Ni visa institutionnel ni validation sur téléphone physique." \
+            --notes "Préversion de test signée Android Debug. 599 activités de base et 61 ateliers. Cours, défis et quiz sans PDF, utilisables hors ligne. La synchronisation des ateliers nécessite Internet. Installation distincte de MISSION Révisions, sans migration automatique. Ni visa institutionnel ni validation sur téléphone physique." \
             MISSION-Integrale.apk MISSION-Integrale.apk.sha256

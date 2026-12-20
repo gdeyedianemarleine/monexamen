@@ -6,6 +6,10 @@ import json
 from pathlib import Path
 import re
 import unicodedata
+if __package__:
+    from .workshop_cases import cases
+else:
+    from workshop_cases import cases
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT/'mobile/assets/workshops.json'
@@ -78,6 +82,18 @@ def compile_rows(sources):
             hits.append(rule[3])
             groups[i].append(item)
         report[item['id']]=hits
+    seen={}
+    for item in sources:
+        for fields in cases(item):
+            title=fields[0]
+            if title in seen and rules[seen[title]][3:] != fields:
+                title += ' · ' + digest(fields[1])[:6]
+                fields[0] = title
+            report[item['id']].append(title)
+            if title not in seen:
+                seen[title]=len(rules)
+                rules.append([item['level'],item['subject'],'',*fields])
+            groups[seen[title]].append(item)
     for rule,items in measurements(sources):
         groups[len(rules)]=items
         rules.append(rule)

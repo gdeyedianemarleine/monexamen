@@ -1788,6 +1788,89 @@
    }
   },
   {
+   "id": "13d67d1850cf4d95adadbabac183f47b",
+   "series": [
+    "C",
+    "D",
+    "E"
+   ],
+   "version": 222106875,
+   "content": {
+    "title": "Vitesse constante, accélération non nulle",
+    "subject": "Physique-Chimie",
+    "skill": "Vers où pointe le vecteur accélération ?",
+    "level": "BAC",
+    "schema": 1,
+    "blocks": [
+     {
+      "type": "text",
+      "id": "text",
+      "schema": 1,
+      "settings": {},
+      "data": {
+       "text": "Un mobile parcourt un cercle à vitesse de norme constante. La direction de sa vitesse change en permanence, donc son accélération n’est pas nulle."
+      },
+      "alt": ""
+     },
+     {
+      "type": "card",
+      "id": "card",
+      "schema": 1,
+      "settings": {},
+      "data": {
+       "text": "Comment appliquer cette notion ?",
+       "answer": "Sur un cercle de rayon 5 m, un mobile de vitesse 10 m/s subit une accélération de norme v²/R = 20 m/s²."
+      },
+      "alt": ""
+     },
+     {
+      "type": "choice",
+      "id": "choice",
+      "schema": 1,
+      "settings": {
+       "points": 1
+      },
+      "data": {
+       "text": "Vers où pointe le vecteur accélération ?",
+       "options": [
+        "Dans le sens de la vitesse",
+        "Vers l’extérieur du cercle",
+        "Vers le centre du cercle"
+       ],
+       "answer": 2,
+       "feedback": "La composante tangentielle est nulle. La composante normale est dirigée vers le centre."
+      },
+      "alt": ""
+     },
+     {
+      "type": "gap",
+      "id": "gap",
+      "schema": 1,
+      "settings": {
+       "points": 1
+      },
+      "data": {
+       "text": "Pour v = 6 m/s et R = 3 m, donne la norme de l’accélération en m/s².",
+       "answer": "12",
+       "feedback": "6² ÷ 3 = 12 m/s²."
+      },
+      "alt": ""
+     },
+     {
+      "type": "summary",
+      "id": "summary",
+      "schema": 1,
+      "settings": {},
+      "data": {
+       "text": "Un mobile parcourt un cercle à vitesse de norme constante. La direction de sa vitesse change en permanence, donc son accélération n’est pas nulle."
+      },
+      "alt": ""
+     }
+    ],
+    "source": "Atelier MISSION"
+   }
+  },
+  {
    "id": "1d8c40d037364f891565ddee557b6ddd",
    "series": [],
    "version": 151274311,
@@ -3572,6 +3655,329 @@
       "settings": {},
       "data": {
        "text": "Un couvert végétal amortit l’impact des gouttes de pluie. Les racines contribuent à retenir les particules du sol."
+      },
+      "alt": ""
+     }
+    ],
+    "source": "Atelier MISSION"
+   }
+  },
+  {
+   "id": "242a4e73b77705abd0847f081672cec4",
+   "series": [],
+   "version": 54245244,
+   "content": {
+    "title": "Énergie d’un objet en chute",
+    "subject": "Physique-Chimie",
+    "skill": "Quelle est son énergie cinétique à cet instant ?",
+    "level": "BEPC",
+    "schema": 1,
+    "blocks": [
+     {
+      "type": "text",
+      "id": "text",
+      "schema": 1,
+      "settings": {},
+      "data": {
+       "text": "Un corps de 2 kg passe à 4 m du sol à 6 m/s. Prends g = 10 N/kg. Son énergie mécanique additionne son énergie de mouvement et son énergie de position."
+      },
+      "alt": ""
+     },
+     {
+      "type": "card",
+      "id": "card",
+      "schema": 1,
+      "settings": {},
+      "data": {
+       "text": "Comment appliquer cette notion ?",
+       "answer": "Prends le sol comme référence. L’énergie potentielle vaut mgh = 2 × 10 × 4 = 80 J."
+      },
+      "alt": ""
+     },
+     {
+      "type": "choice",
+      "id": "choice",
+      "schema": 1,
+      "settings": {
+       "points": 1
+      },
+      "data": {
+       "text": "Quelle est son énergie cinétique à cet instant ?",
+       "options": [
+        "36 J",
+        "72 J",
+        "108 J"
+       ],
+       "answer": 0,
+       "feedback": "Ec = mv²/2 = 2 × 6² ÷ 2 = 36 J."
+      },
+      "alt": ""
+     },
+     {
+      "type": "gap",
+      "id": "gap",
+      "schema": 1,
+      "settings": {
+       "points": 1
+      },
+      "data": {
+       "text": "Combien vaut son énergie mécanique en joules ?",
+       "answer": "116",
+       "feedback": "Em = Ec + Ep = 36 + 80 = 116 J."
+      },
+      "alt": ""
+     },
+     {
+      "type": "summary",
+      "id": "summary",
+      "schema": 1,
+      "settings": {},
+      "data": {
+       "text": "Un corps de 2 kg passe à 4 m du sol à 6 m/s. Prends g = 10 N/kg. Son énergie mécanique additionne son énergie de mouvement et son énergie de position."
+      },
+      "alt": ""
+     }
+    ],
+    "source": "Atelier MISSION"
+   }
+  },
+  {
+   "id": "5f92b2a081250a84cc70da75ba458cfa",
+   "series": [],
+   "version": 231670774,
+   "content": {
+    "title": "Le poids dans un escalier",
+    "subject": "Physique-Chimie",
+    "skill": "Quel travail fournit le poids ?",
+    "level": "BEPC",
+    "schema": 1,
+    "blocks": [
+     {
+      "type": "text",
+      "id": "text",
+      "schema": 1,
+      "settings": {},
+      "data": {
+       "text": "Une personne de 65 kg monte de 7 m en 30 s. Prends g = 10 N/kg. Le poids est dirigé vers le bas, à l’opposé de la montée."
+      },
+      "alt": ""
+     },
+     {
+      "type": "card",
+      "id": "card",
+      "schema": 1,
+      "settings": {},
+      "data": {
+       "text": "Comment appliquer cette notion ?",
+       "answer": "Le poids vaut mg = 650 N. La montée représente une variation de hauteur positive."
+      },
+      "alt": ""
+     },
+     {
+      "type": "choice",
+      "id": "choice",
+      "schema": 1,
+      "settings": {
+       "points": 1
+      },
+      "data": {
+       "text": "Quel travail fournit le poids ?",
+       "options": [
+        "0 J",
+        "−4550 J",
+        "+4550 J"
+       ],
+       "answer": 1,
+       "feedback": "Le travail est résistant. W = −mgh = −4550 J."
+      },
+      "alt": ""
+     },
+     {
+      "type": "gap",
+      "id": "gap",
+      "schema": 1,
+      "settings": {
+       "points": 1
+      },
+      "data": {
+       "text": "Calcule la puissance moyenne du poids en W, arrondie à l’entier le plus proche.",
+       "answer": "-152",
+       "feedback": "La puissance moyenne vaut −4550 ÷ 30, soit environ -152 W."
+      },
+      "alt": ""
+     },
+     {
+      "type": "summary",
+      "id": "summary",
+      "schema": 1,
+      "settings": {},
+      "data": {
+       "text": "Une personne de 65 kg monte de 7 m en 30 s. Prends g = 10 N/kg. Le poids est dirigé vers le bas, à l’opposé de la montée."
+      },
+      "alt": ""
+     }
+    ],
+    "source": "Atelier MISSION"
+   }
+  },
+  {
+   "id": "33f58c9077faece822d67ac6f36b08f8",
+   "series": [
+    "D"
+   ],
+   "version": 124336156,
+   "content": {
+    "title": "Construire un arbre pondéré",
+    "subject": "Mathématiques",
+    "skill": "Quel pourcentage de la population entière présente cette caractéristique ?",
+    "level": "BAC",
+    "schema": 1,
+    "blocks": [
+     {
+      "type": "text",
+      "id": "text",
+      "schema": 1,
+      "settings": {},
+      "data": {
+       "text": "Dans une enquête fictive, le groupe A représente 80 % des personnes. Une caractéristique est observée chez 15 % du groupe A et 40 % du reste."
+      },
+      "alt": ""
+     },
+     {
+      "type": "card",
+      "id": "card",
+      "schema": 1,
+      "settings": {},
+      "data": {
+       "text": "Comment appliquer cette notion ?",
+       "answer": "Sur 10 000 personnes, 8000 appartiennent à A. Parmi elles, 1200 présentent la caractéristique."
+      },
+      "alt": ""
+     },
+     {
+      "type": "choice",
+      "id": "choice",
+      "schema": 1,
+      "settings": {
+       "points": 1
+      },
+      "data": {
+       "text": "Quel pourcentage de la population entière présente cette caractéristique ?",
+       "options": [
+        "15 %",
+        "40 %",
+        "20 %"
+       ],
+       "answer": 2,
+       "feedback": "Les deux branches donnent 1200 et 800 personnes sur 10 000, soit 20 %."
+      },
+      "alt": ""
+     },
+     {
+      "type": "gap",
+      "id": "gap",
+      "schema": 1,
+      "settings": {
+       "points": 1
+      },
+      "data": {
+       "text": "Sur 10 000 personnes, combien présentent cette caractéristique sans appartenir au groupe A ?",
+       "answer": "800",
+       "feedback": "Le complément de A contient 2000 personnes. On en prend 40 %."
+      },
+      "alt": ""
+     },
+     {
+      "type": "summary",
+      "id": "summary",
+      "schema": 1,
+      "settings": {},
+      "data": {
+       "text": "Dans une enquête fictive, le groupe A représente 80 % des personnes. Une caractéristique est observée chez 15 % du groupe A et 40 % du reste."
+      },
+      "alt": ""
+     }
+    ],
+    "source": "Atelier MISSION"
+   }
+  },
+  {
+   "id": "b401faf1a6894335abe2ed9b32483ef7",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "D"
+   ],
+   "version": 229210085,
+   "content": {
+    "title": "Trois boules, deux modes de tirage",
+    "subject": "Mathématiques",
+    "skill": "Combien de tirages ordonnés différents peut-on obtenir ?",
+    "level": "BAC",
+    "schema": 1,
+    "blocks": [
+     {
+      "type": "text",
+      "id": "text",
+      "schema": 1,
+      "settings": {},
+      "data": {
+       "text": "Une urne contient 4 boules noires, 3 blanches et 5 rouges. On distingue les 12 boules et on en choisit trois sans remise."
+      },
+      "alt": ""
+     },
+     {
+      "type": "card",
+      "id": "card",
+      "schema": 1,
+      "settings": {},
+      "data": {
+       "text": "Comment appliquer cette notion ?",
+       "answer": "En tirant une première boule, il reste 11 choix pour la deuxième puis 10 pour la troisième."
+      },
+      "alt": ""
+     },
+     {
+      "type": "choice",
+      "id": "choice",
+      "schema": 1,
+      "settings": {
+       "points": 1
+      },
+      "data": {
+       "text": "Combien de tirages ordonnés différents peut-on obtenir ?",
+       "options": [
+        "220",
+        "1320",
+        "1728"
+       ],
+       "answer": 1,
+       "feedback": "Il faut multiplier les choix successifs, soit 12 × 11 × 10."
+      },
+      "alt": ""
+     },
+     {
+      "type": "gap",
+      "id": "gap",
+      "schema": 1,
+      "settings": {
+       "points": 1
+      },
+      "data": {
+       "text": "Combien de groupes de trois boules peut-on former si on ignore l’ordre ?",
+       "answer": "220",
+       "feedback": "Chaque groupe apparaît dans 3 × 2 × 1 ordres. On divise 1320 par 6."
+      },
+      "alt": ""
+     },
+     {
+      "type": "summary",
+      "id": "summary",
+      "schema": 1,
+      "settings": {},
+      "data": {
+       "text": "Une urne contient 4 boules noires, 3 blanches et 5 rouges. On distingue les 12 boules et on en choisit trois sans remise."
       },
       "alt": ""
      }
