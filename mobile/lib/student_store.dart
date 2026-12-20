@@ -316,3 +316,14 @@ Future<bool> recordLiveResult(
   await profile.save();
   return !profile.failed;
 }
+
+Future<bool> enableOfflineProgress() async {
+  if (!offline || account.id != null) return false;
+  final session = _sessionForUser();
+  await session.loading;
+  if (!session.current || session.unreadable || session.failed) return false;
+  session.flags.add('rememberGuest');
+  await session.save();
+  if (session.failed) session.flags.remove('rememberGuest');
+  return session.current && !session.failed;
+}

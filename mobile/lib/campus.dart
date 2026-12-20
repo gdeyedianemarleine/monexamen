@@ -14,7 +14,7 @@ import 'community_live.dart';
 import 'design.dart';
 import 'directory.dart' show liveRoute, screenFor, Laboratory;
 import 'lab3d.dart';
-import 'main.dart' show Lesson, decodeLibrary;
+import 'main.dart' show Lesson, decodeLibrary, remembersLessons;
 import 'practice.dart';
 import 'series.dart';
 import 'study.dart';
@@ -282,13 +282,27 @@ class _CampusState extends State<Campus> {
     if (current && ok) setState(() => saved = next);
   }
 
-  void lesson(_Row row) {
+  Future<void> lesson(_Row row) async {
     if (!current || store == null) return;
     final key = row['id'].toString();
     setState(() =>
         recent = [key, ...recent.where((s) => s != key)].take(60).toList());
     store!.setStringList(recentKey, recent);
-    push(Lesson(row: row, store: store!));
+    await Navigator.of(context).push(MaterialPageRoute<void>(
+        builder: (_) => Lesson(row: row, store: store!)));
+    if (current) setState(() {});
+  }
+
+  String? resumeLesson(List<_Row> eligible) {
+    if (!offline || store == null || !remembersLessons(store!)) return null;
+    for (final id in recent) {
+      for (final row in eligible) {
+        if (row['id'] != id) continue;
+        final key = '$endpoint/$id/${row['version']}';
+        if (store!.containsKey(key)) return id;
+      }
+    }
+    return null;
   }
 
   void start(List<_Row> items, String name) {
@@ -324,6 +338,7 @@ class _CampusState extends State<Campus> {
                 : tab == 0
                     ? CampusFeed(
                         rows: filtered,
+                        resumeId: resumeLesson(filtered),
                         onOpen: open,
                         onLesson: lesson,
                         onSubject: (s) => browse('Cours', s),
@@ -419,11 +434,10 @@ class _CampusState extends State<Campus> {
                                         flex: 2,
                                         child: TextButton.icon(
                                             onPressed:
-                                                loading ? null : () => go(153),
-                                            icon:
-                                                const Icon(Icons.apps_rounded),
-                                            label: const Text(
-                                                'Tous les espaces',
+                                                loading ? null : () => go(26),
+                                            icon: const Icon(
+                                                Icons.library_books_outlined),
+                                            label: const Text('Documents',
                                                 textAlign: TextAlign.center)))
                                   ])),
                             if (premiumUnavailable && !loading && !failed)

@@ -77,6 +77,13 @@ def process(folder, mode, apk=None):
         raise ValueError('Chemin non autorisé')
     if mode == 'fetch':
         return fetch(folder, files)
+    packed = json.loads((folder/'inventory.json').read_bytes())
+    if list(packed) != [name.replace('.jpg', '.webp') for name in files]:
+        raise ValueError('Inventaire compact incomplet')
+    for key in ('index.json', 'classes.json'):
+        if packed[key] != files[key]:
+            raise ValueError('Index modifié')
+    files = packed
     with ZipFile(apk, 'a' if mode == 'add' else 'r') as package:
         names = set(package.namelist())
         if mode == 'add' and any(name.startswith(PREFIX) for name in names):
@@ -85,12 +92,12 @@ def process(folder, mode, apk=None):
             raise ValueError('Inventaire APK incomplet')
         for name, sha in files.items():
             data = (folder / name).read_bytes() if mode == 'add' else package.read(PREFIX+name)
-            if digest(data) != sha or (name.endswith('.jpg') and not data.startswith(b'\xff\xd8\xff')):
+            if digest(data) != sha or (name.endswith('.webp') and (data[:4] != b'RIFF' or data[8:12] != b'WEBP')):
                 raise ValueError(name)
             if mode == 'add':
                 package.writestr(PREFIX+name, data)
         index, classes = [json.loads(package.read(PREFIX+n)) for n in ('index.json','classes.json')]
-        if paths(index, classes) != list(files):
+        if [n.replace('.jpg', '.webp') for n in paths(index, classes)] != list(files):
             raise ValueError('Incohérence des index')
     print(len(files)-2, 'pages vérifiées')
 

@@ -51,7 +51,7 @@ void _mountScans(WidgetTester t) {
     }
     final relative = key.substring(prefix.length);
     if (!RegExp(
-            r'^(?:(?:index|classes)\.json|[a-zA-Z0-9_-]+/[1-9][0-9]*\.jpg)$')
+            r'^(?:(?:index|classes)\.json|[a-zA-Z0-9_-]+/[1-9][0-9]*\.(?:jpg|webp))$')
         .hasMatch(relative)) {
       throw FormatException('Chemin inattendu : $key');
     }
@@ -148,7 +148,7 @@ void main() {
         await t.enterText(search, step);
         await frame();
         expect(find.byType(ListTile), findsOneWidget, reason: step);
-        final tile = find.widgetWithText(ListTile, step);
+        final tile = find.byKey(ValueKey(step));
         final title = (t.widget<ListTile>(tile).title! as Text).data!.trim();
         expect(title, isNotEmpty, reason: step);
         expect(indexTitles[title], isNull,

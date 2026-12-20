@@ -24,6 +24,7 @@ val defines = providers.gradleProperty("dart-defines").orNull.orEmpty()
 
 require(standalone == ("MISSION_OFFLINE=true" in defines)) { "Mode hors ligne incohérent." }
 if (standalone) {
+    require("MISSION_COMPACT=true" in defines)
     require(defines.none { it.startsWith("MISSION_API=") || it == "MISSION_PASS_DEMO=true" || it == "MISSION_PILOT=true" })
 }
 
@@ -74,8 +75,10 @@ android {
     }
 
 
+    if (standalone) packaging.jniLibs.useLegacyPackaging = true
+
     defaultConfig {
-        applicationId = if (standalone) "ci.missionbepcbac.integrale" else "ci.missionbepcbac.mission_reader"
+        applicationId = if (standalone) "ci.missionbepcbac.compacte" else "ci.missionbepcbac.mission_reader"
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode

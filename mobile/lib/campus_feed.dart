@@ -22,12 +22,14 @@ typedef _Row = Map<String, dynamic>;
 class CampusFeed extends StatefulWidget {
   const CampusFeed(
       {super.key,
+      this.resumeId,
       required this.rows,
       required this.onOpen,
       required this.onLesson,
       required this.onSubject,
       required this.exam,
       required this.series});
+  final String? resumeId;
   final List<_Row> rows;
   final ValueChanged<String> onOpen, onSubject;
   final ValueChanged<_Row> onLesson;
@@ -70,8 +72,9 @@ class _CampusFeedState extends State<CampusFeed> {
   @override
   void didUpdateWidget(CampusFeed oldWidget) {
     super.didUpdateWidget(oldWidget);
-    if (oldWidget.exam != widget.exam || oldWidget.series != widget.series)
-      index = 0;
+    if (oldWidget.resumeId != widget.resumeId ||
+        oldWidget.exam != widget.exam ||
+        oldWidget.series != widget.series) index = 0;
   }
 
   @override
@@ -91,6 +94,10 @@ class _CampusFeedState extends State<CampusFeed> {
       for (final rows in groups.values) {
         if (level < rows.length) ordered.add(rows[level]);
       }
+    }
+    if (widget.resumeId != null) {
+      final pos = ordered.indexWhere((r) => r['id'] == widget.resumeId);
+      if (pos > 0) ordered.insert(0, ordered.removeAt(pos));
     }
     final featured = ordered.take(5).toList();
     final active = featured.isEmpty ? null : featured[index % featured.length];
@@ -118,6 +125,8 @@ class _CampusFeedState extends State<CampusFeed> {
                           box.maxWidth >= 740 && scale < 1.45 ? 2 : 1;
                       final hero = _Feature(
                           row: active,
+                          resume: widget.resumeId != null &&
+                              active?['id'] == widget.resumeId,
                           profile: profile,
                           count: featured.length,
                           index: featured.isEmpty ? 0 : index % featured.length,
@@ -385,12 +394,14 @@ class _Feature extends StatelessWidget {
   final ValueChanged<int> move;
   final int count, index;
   final String profile;
+  final bool resume;
   const _Feature(
       {required this.row,
       required this.open,
       required this.count,
       required this.index,
       required this.move,
+      required this.resume,
       required this.profile});
   @override
   Widget build(BuildContext context) {
@@ -517,9 +528,12 @@ class _Feature extends StatelessWidget {
                                                                   width: 3),
                                                               Flexible(
                                                                   child: Text(
-                                                                      row == null
+                                                                      row ==
+                                                                              null
                                                                           ? 'Explorer'
-                                                                          : 'Commencer',
+                                                                          : resume
+                                                                              ? 'Reprendre'
+                                                                              : 'Commencer',
                                                                       style: TextStyle(
                                                                           color: art
                                                                               .$2,

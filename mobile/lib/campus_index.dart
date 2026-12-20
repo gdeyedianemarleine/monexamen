@@ -183,15 +183,23 @@ class _IndexState extends State<CampusIndex> {
                                                         fontWeight:
                                                             FontWeight.w800))),
                                           ListTile(
-                                              leading: Text(
-                                                  'E' +
-                                                      i
-                                                          .toString()
-                                                          .padLeft(3, '0'),
-                                                  style: const TextStyle(
-                                                      fontSize: 12,
-                                                      color:
-                                                          Color(0xff706b86))),
+                                              key: ValueKey(
+                                                  'E${i.toString().padLeft(3, '0')}'),
+                                              leading: Icon(
+                                                  i < 21
+                                                      ? Icons.person_outline
+                                                      : i < 41
+                                                          ? Icons
+                                                              .menu_book_outlined
+                                                          : i < 81
+                                                              ? Icons
+                                                                  .assignment_outlined
+                                                              : i < 101
+                                                                  ? Icons
+                                                                      .extension_outlined
+                                                                  : Icons
+                                                                      .workspaces_outline,
+                                                  color: iris),
                                               title: Text(_label(i)),
                                               subtitle: !offline && i >= 131
                                                   ? const Text('Accès réservé')

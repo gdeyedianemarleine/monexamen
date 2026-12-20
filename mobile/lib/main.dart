@@ -2,7 +2,7 @@ import 'lab3d.dart';
 import 'practice.dart';
 import 'welcome.dart';
 import 'campus.dart';
-import 'student.dart' show recordLiveResult;
+import 'student.dart' show recordLiveResult, enableOfflineProgress;
 import 'design.dart';
 import 'curriculum.dart';
 import 'account.dart';
@@ -305,6 +305,16 @@ class _LibraryState extends State<Library> {
       );
 }
 
+bool remembersLessons(SharedPreferences store) {
+  try {
+    final raw = store.getString('student.v2.guest');
+    return raw != null &&
+        (jsonDecode(raw)['flags'] as List).contains('rememberGuest');
+  } catch (_) {
+    return false;
+  }
+}
+
 class Lesson extends StatefulWidget {
   final Json row;
   final SharedPreferences store;
@@ -318,15 +328,47 @@ class _LessonState extends State<Lesson> {
   List<Json> get blocks => (doc['blocks'] as List).cast<Json>();
   final String? _profile = account.id;
   bool saved = false, saving = false;
-  bool get remember {
-    if (_profile != null) return _profile == account.id;
-    try {
-      final raw = widget.store.getString('student.v2.guest');
-      return raw != null &&
-          (jsonDecode(raw)['flags'] as List).contains('rememberGuest');
-    } catch (_) {
-      return false;
+  bool get remember => _profile != null
+      ? _profile == account.id
+      : remembersLessons(widget.store);
+
+  Future<void> enableSaving() async {
+    final yes = await showDialog<bool>(
+        context: context,
+        builder: (ctx) => AlertDialog(
+                scrollable: true,
+                title: const Text('Reprendre plus tard ?'),
+                content: const Text(
+                    'Mémoriser mes étapes, mes essais et mes notes sur ce téléphone. Ces données locales ne sont pas chiffrées. Tu peux désactiver la mémorisation dans les préférences du profil.'),
+                actions: [
+                  TextButton(
+                      onPressed: () => Navigator.pop(ctx, false),
+                      child: const Text('Annuler')),
+                  FilledButton(
+                      onPressed: () => Navigator.pop(ctx, true),
+                      child: const Text('Activer'))
+                ]));
+    if (yes != true || !mounted) return;
+    final ok = await enableOfflineProgress();
+    if (!mounted) return;
+    if (ok) {
+      setState(() {});
+      checkpoint();
     }
+    if (!ok) missionToast(context, 'Sauvegarde indisponible');
+  }
+
+  void checkpoint() {
+    if (!remember) return;
+    widget.store.setString(key, blocks[index]['id']);
+    if (offline)
+      widget.store.setString(
+          '$key/attempt', jsonEncode({'checks': results, 'saved': saved}));
+  }
+
+  void answer(String id, bool correct) {
+    setState(() => results[id] = correct);
+    if (offline) checkpoint();
   }
 
   String get key =>
@@ -343,7 +385,25 @@ class _LessonState extends State<Lesson> {
     if (live) account.addListener(_onSessionChanged);
     final resume = remember ? widget.store.getString(key) : null;
     final found = blocks.indexWhere((b) => b['id'] == resume);
-    if (found >= 0) index = found;
+    if (found >= 0) {
+      index = found;
+      if (offline) {
+        try {
+          final data =
+              jsonDecode(widget.store.getString('$key/attempt') ?? '{}');
+          final checks = data is Map ? data['checks'] : null;
+          if (checks is Map) {
+            for (final block in blocks) {
+              final answer = checks[block['id']];
+              if (answer is bool) results[block['id']] = answer;
+            }
+            saved = data['saved'] == true;
+          }
+        } on FormatException {
+          /* Keep the valid step when a draft is damaged. */
+        }
+      }
+    }
   }
 
   void _onSessionChanged() {
@@ -368,7 +428,7 @@ class _LessonState extends State<Lesson> {
       flipped = false;
       response.clear();
     });
-    if (remember) widget.store.setString(key, blocks[index]['id']);
+    checkpoint();
   }
 
   Future<void> editNote() async {
@@ -402,8 +462,7 @@ class _LessonState extends State<Lesson> {
                   onPressed: () => Navigator.pop(context, note.trim()),
                   child: const Text('Enregistrer'))
             ])));
-    if (!mounted || next == null || account.id != _profile || _profile == null)
-      return;
+    if (!mounted || next == null || account.id != _profile || !remember) return;
     final ok = next.isEmpty
         ? await widget.store.remove(noteKey)
         : await widget.store.setString(noteKey, next);
@@ -455,10 +514,10 @@ class _LessonState extends State<Lesson> {
               controller: response,
               decoration: const InputDecoration(labelText: 'Ta réponse')),
           FilledButton(
-              onPressed: () => setState(() {
-                    results[id] = response.text.trim().toLowerCase() ==
-                        (d['answer'] as String).trim().toLowerCase();
-                  }),
+              onPressed: () => answer(
+                  id,
+                  response.text.trim().toLowerCase() ==
+                      (d['answer'] as String).trim().toLowerCase()),
               child: const Text('Vérifier')),
         ]);
       case 'choice':
@@ -468,9 +527,7 @@ class _LessonState extends State<Lesson> {
             children: [
               for (final entry in (d['options'] as List).asMap().entries)
                 OutlinedButton(
-                    onPressed: () => setState(() {
-                          results[id] = entry.key == d['answer'];
-                        }),
+                    onPressed: () => answer(id, entry.key == d['answer']),
                     child: Row(children: [
                       CircleAvatar(
                           radius: 15,
@@ -501,7 +558,12 @@ class _LessonState extends State<Lesson> {
     }
     return Scaffold(
       appBar: AppBar(title: Text(doc['title']), actions: [
-        if (live)
+        if (offline && !remember)
+          IconButton(
+              tooltip: 'Activer la reprise',
+              onPressed: enableSaving,
+              icon: const Icon(Icons.bookmark_add_outlined)),
+        if (live || offline && remember)
           IconButton(
               tooltip: 'Notes du cours',
               onPressed: editNote,
@@ -510,136 +572,179 @@ class _LessonState extends State<Lesson> {
       body: Center(
           child: ConstrainedBox(
               constraints: const BoxConstraints(maxWidth: 780),
-              child: ListView(padding: const EdgeInsets.all(20), children: [
-                Text(
-                    'Étape ${index + 1} / ${blocks.length} · $score / $total pts'),
-                const SizedBox(height: 10),
-                TweenAnimationBuilder<double>(
-                    tween: Tween(begin: 0, end: (index + 1) / blocks.length),
-                    duration: MediaQuery.disableAnimationsOf(context)
-                        ? Duration.zero
-                        : const Duration(milliseconds: 420),
-                    curve: Curves.easeOutCubic,
-                    builder: (_, value, child) =>
-                        LinearProgressIndicator(value: value)),
-                const SizedBox(height: 24),
-                AnimatedSwitcher(
-                  duration: MediaQuery.disableAnimationsOf(context)
-                      ? Duration.zero
-                      : const Duration(milliseconds: 160),
-                  child: Card(
-                      key: ValueKey(index),
-                      child: Padding(
-                          padding: const EdgeInsets.all(18),
-                          child: Column(
-                              crossAxisAlignment: CrossAxisAlignment.stretch,
-                              children: [
-                                Icon(
-                                    switch (b['type']) {
-                                      'summary' => Icons.emoji_events_rounded,
-                                      'gap' ||
-                                      'choice' ||
-                                      'boolean' =>
-                                        Icons.quiz_rounded,
-                                      'card' => Icons.style_rounded,
-                                      _ => Icons.auto_stories_rounded
-                                    },
-                                    color: iris,
-                                    size: 34),
-                                const SizedBox(height: 12),
-                                Text(headings[b['type']]!,
-                                    style: Theme.of(context)
-                                        .textTheme
-                                        .headlineSmall),
-                                const SizedBox(height: 16),
-                                Text(b['data']['text'],
-                                    style:
-                                        Theme.of(context).textTheme.bodyLarge),
-                                if (b['alt'] != '')
-                                  ExpansionTile(
-                                      title: const Text('Alternative'),
-                                      children: [Text(b['alt'])]),
-                                const SizedBox(height: 16),
-                                activity(b),
-                              ]))),
-                ),
-                if ((live || offline) && doc['subject'] == 'Physique-Chimie')
-                  OutlinedButton.icon(
-                      icon: const Icon(Icons.view_in_ar),
-                      label: const Text('Expérimenter en 3D'),
-                      onPressed: () => Navigator.push(context,
-                          MaterialPageRoute(builder: (_) => const Lab3D()))),
-                if (widget.row['ref'] case final Json ref)
-                  ExpansionTile(
-                      title:
-                          Text(statuses[ref['status']] ?? 'Référence du cours'),
-                      subtitle: Text(ref['scope']?.toString() ?? ''),
-                      children: [
-                        Text(ref['topic']?.toString() ?? ''),
-                        if (ref['urls'] is List)
-                          for (final url
-                              in (ref['urls'] as List).whereType<String>())
-                            SourceLink(url),
-                      ]),
-                const SizedBox(height: 24),
-                if ((live || offline) &&
-                    index == blocks.length - 1 &&
-                    total > 0) ...[
-                  OutlinedButton.icon(
-                      icon: const Icon(Icons.sports_esports_outlined),
-                      label: const Text('Revoir cette leçon en jouant'),
-                      onPressed: () => Navigator.push(
-                          context,
-                          MaterialPageRoute(
-                              builder: (_) => Practice(
-                                  rows: [widget.row],
-                                  kind: 'Jeux',
-                                  subject: doc['subject'])))),
-                  if (remember)
-                    FilledButton.tonalIcon(
-                        icon: Icon(saved
-                            ? Icons.check_circle_outline
-                            : Icons.bookmark_add_outlined),
-                        label: Text(saved
-                            ? 'Résultat enregistré'
-                            : 'Enregistrer mon résultat'),
-                        onPressed: saved ||
-                                saving ||
-                                blocks.any((item) =>
-                                    (item['settings']['points'] ?? 0) > 0 &&
-                                    !results.containsKey(item['id']))
-                            ? null
-                            : () async {
-                                setState(() => saving = true);
-                                final ok = await recordLiveResult(
-                                    _profile, doc, score, total);
-                                if (!mounted) return;
-                                setState(() {
-                                  saved = ok;
-                                  saving = false;
-                                });
-                                missionToast(
-                                    context,
-                                    ok
-                                        ? 'Retrouve ce score dans Mes résultats.'
-                                        : 'Enregistrement indisponible.');
-                              })
-                  else
-                    const Text(
-                        'Active la mémorisation dans les préférences pour conserver ce score.'),
-                  const SizedBox(height: 12),
-                ],
-                Wrap(alignment: WrapAlignment.spaceBetween, children: [
-                  TextButton(
-                      onPressed: index == 0 ? null : () => go(index - 1),
-                      child: const Text('Retour')),
-                  FilledButton(
-                      onPressed: saving ? null : () => go(index + 1),
-                      child: Text(index + 1 == blocks.length
-                          ? 'Recommencer'
-                          : 'Suivant')),
-                ]),
-              ]))),
+              child: ListView(
+                  key: ValueKey(index),
+                  padding: const EdgeInsets.all(20),
+                  children: [
+                    Text(
+                        'Étape ${index + 1} / ${blocks.length} · $score / $total pts'),
+                    const SizedBox(height: 10),
+                    TweenAnimationBuilder<double>(
+                        tween:
+                            Tween(begin: 0, end: (index + 1) / blocks.length),
+                        duration: MediaQuery.disableAnimationsOf(context)
+                            ? Duration.zero
+                            : const Duration(milliseconds: 420),
+                        curve: Curves.easeOutCubic,
+                        builder: (_, value, child) =>
+                            LinearProgressIndicator(value: value)),
+                    const SizedBox(height: 24),
+                    AnimatedSwitcher(
+                      duration: MediaQuery.disableAnimationsOf(context)
+                          ? Duration.zero
+                          : const Duration(milliseconds: 160),
+                      child: Card(
+                          key: ValueKey(index),
+                          child: Padding(
+                              padding: const EdgeInsets.all(18),
+                              child: Column(
+                                  crossAxisAlignment:
+                                      CrossAxisAlignment.stretch,
+                                  children: [
+                                    Icon(
+                                        switch (b['type']) {
+                                          'summary' =>
+                                            Icons.emoji_events_rounded,
+                                          'gap' ||
+                                          'choice' ||
+                                          'boolean' =>
+                                            Icons.quiz_rounded,
+                                          'card' => Icons.style_rounded,
+                                          _ => Icons.auto_stories_rounded
+                                        },
+                                        color: iris,
+                                        size: 34),
+                                    const SizedBox(height: 12),
+                                    Text(headings[b['type']]!,
+                                        style: Theme.of(context)
+                                            .textTheme
+                                            .headlineSmall),
+                                    const SizedBox(height: 16),
+                                    Text(b['data']['text'],
+                                        style: Theme.of(context)
+                                            .textTheme
+                                            .bodyLarge),
+                                    if (b['alt'] != '')
+                                      ExpansionTile(
+                                          title: const Text('Alternative'),
+                                          children: [Text(b['alt'])]),
+                                    const SizedBox(height: 16),
+                                    activity(b),
+                                  ]))),
+                    ),
+                    if ((live || offline) &&
+                        doc['subject'] == 'Physique-Chimie')
+                      OutlinedButton.icon(
+                          icon: const Icon(Icons.view_in_ar),
+                          label: const Text('Expérimenter en 3D'),
+                          onPressed: () => Navigator.push(
+                              context,
+                              MaterialPageRoute(
+                                  builder: (_) => const Lab3D()))),
+                    if (widget.row['ref'] case final Json ref)
+                      ExpansionTile(
+                          title: Text(
+                              statuses[ref['status']] ?? 'Référence du cours'),
+                          subtitle: Text(ref['scope']?.toString() ?? ''),
+                          children: [
+                            Text(ref['topic']?.toString() ?? ''),
+                            if (ref['urls'] is List)
+                              for (final url
+                                  in (ref['urls'] as List).whereType<String>())
+                                SourceLink(url),
+                          ]),
+                    const SizedBox(height: 24),
+                    if ((live || offline) &&
+                        index == blocks.length - 1 &&
+                        total > 0) ...[
+                      OutlinedButton.icon(
+                          icon: const Icon(Icons.sports_esports_outlined),
+                          label: const Text('Revoir cette leçon en jouant'),
+                          onPressed: () => Navigator.push(
+                              context,
+                              MaterialPageRoute(
+                                  builder: (_) => Practice(
+                                      rows: [widget.row],
+                                      kind: 'Jeux',
+                                      subject: doc['subject'])))),
+                      if (remember)
+                        FilledButton.tonalIcon(
+                            icon: Icon(saved
+                                ? Icons.check_circle_outline
+                                : Icons.bookmark_add_outlined),
+                            label: Text(saved
+                                ? 'Résultat enregistré'
+                                : 'Enregistrer mon résultat'),
+                            onPressed: saved ||
+                                    saving ||
+                                    blocks.any((item) =>
+                                        (item['settings']['points'] ?? 0) > 0 &&
+                                        !results.containsKey(item['id']))
+                                ? null
+                                : () async {
+                                    setState(() => saving = true);
+                                    final ok = await recordLiveResult(
+                                        _profile, doc, score, total);
+                                    if (!mounted) return;
+                                    setState(() {
+                                      saved = ok;
+                                      saving = false;
+                                    });
+                                    if (offline && ok) checkpoint();
+                                    missionToast(
+                                        context,
+                                        ok
+                                            ? 'Retrouve ce score dans Mes résultats.'
+                                            : 'Enregistrement indisponible.');
+                                  })
+                      else if (offline)
+                        TextButton.icon(
+                            onPressed: enableSaving,
+                            icon: const Icon(Icons.bookmark_add_outlined),
+                            label: const Text(
+                                'Activer la reprise et les résultats'))
+                      else
+                        const Text(
+                            'Active la mémorisation dans les préférences pour conserver ce score.'),
+                      const SizedBox(height: 12),
+                    ],
+                    if (offline && index == blocks.length - 1) ...[
+                      for (final item in blocks)
+                        if ((item['settings']['points'] ?? 0) > 0 &&
+                            results[item['id']] != true)
+                          ListTile(
+                              leading: Icon(results.containsKey(item['id'])
+                                  ? Icons.refresh
+                                  : Icons.help_outline),
+                              title: Text(results.containsKey(item['id'])
+                                  ? 'Réessayer cette question'
+                                  : 'Question à compléter'),
+                              subtitle: Text(item['data']['text'],
+                                  maxLines: 2, overflow: TextOverflow.ellipsis),
+                              onTap: saving
+                                  ? null
+                                  : () {
+                                      results.remove(item['id']);
+                                      saved = false;
+                                      go(blocks.indexOf(item));
+                                    }),
+                      FilledButton.icon(
+                          onPressed:
+                              saving ? null : () => Navigator.maybePop(context),
+                          icon: const Icon(Icons.done),
+                          label: const Text('Terminer la séance')),
+                    ],
+                    Wrap(alignment: WrapAlignment.spaceBetween, children: [
+                      TextButton(
+                          onPressed: index == 0 ? null : () => go(index - 1),
+                          child: const Text('Retour')),
+                      FilledButton(
+                          onPressed: saving ? null : () => go(index + 1),
+                          child: Text(index + 1 == blocks.length
+                              ? 'Recommencer'
+                              : 'Suivant')),
+                    ]),
+                  ]))),
     );
   }
 }

@@ -2,5 +2,5 @@
     xmlns:tools="http://schemas.android.com/tools">
     <uses-permission android:name="android.permission.INTERNET" tools:node="remove" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" tools:node="remove" />
-    <application android:label="MISSION Intégrale" tools:replace="android:label" />
+    <application android:label="MISSION Révisions" tools:replace="android:label" />
 </manifest>

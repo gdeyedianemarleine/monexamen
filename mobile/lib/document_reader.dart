@@ -56,12 +56,22 @@ class DocumentRef {
   }
 }
 
+const _compact = offline && bool.fromEnvironment('MISSION_COMPACT');
+
 /// Load bundled scans or download public pages without account headers or redirects. A failed request
 /// never replaces an earlier page or reveals storage paths to the user.
 Future<Uint8List> fetchDocumentPage(DocumentRef ref, int number,
     {http.Client? client}) async {
   final bytes = await _download(
       ref.pageUri(number), 'image/jpeg', 10 * 1024 * 1024, client);
+  if (_compact) {
+    if (bytes.length < 12 ||
+        String.fromCharCodes(bytes, 0, 4) != 'RIFF' ||
+        String.fromCharCodes(bytes, 8, 12) != 'WEBP') {
+      throw const FormatException('Page compacte indisponible');
+    }
+    return bytes;
+  }
   if (bytes.length < 4 ||
       bytes[0] != 0xff ||
       bytes[1] != 0xd8 ||
@@ -78,7 +88,9 @@ Future<Uint8List> _download(
     // Only paths built from a validated document ID and page or fixed index
     // names reach this function. Never fall back to the network in this mode.
     final path = url.path.substring('/documents/'.length);
-    final data = await rootBundle.load('assets/scans/$path');
+    final asset =
+        _compact ? path.replaceFirst(RegExp(r'\.jpg$'), '.webp') : path;
+    final data = await rootBundle.load('assets/scans/$asset');
     if (data.lengthInBytes > limit) throw const FormatException();
     return Uint8List.sublistView(data);
   }
