@@ -1,0 +1,120 @@
+"""Exclusive to an ephemeral Android 15 emulator with the empty QA bank."""
+import json
+from pathlib import Path
+import re
+import subprocess
+import time
+from xml.etree import ElementTree
+
+APP = 'ci.missionbepcbac.banque'
+OUT = Path('evidence')
+OUT.mkdir(exist_ok=True)
+
+
+def shell(*args):
+    return subprocess.check_output(['adb', 'shell', *args], timeout=20).decode()
+
+
+def screen(label):
+    (OUT / f'{label}.png').write_bytes(subprocess.check_output(['adb', 'exec-out', 'screencap', '-p']))
+
+
+def find(label, tap=False):
+    for _ in range(6):
+        time.sleep(1)
+        shell('uiautomator', 'dump', '/sdcard/mission.xml')
+        xml = shell('cat', '/sdcard/mission.xml')
+        (OUT / 'last.xml').write_text(xml)
+        for item in ElementTree.fromstring(xml).iter('node'):
+            name = item.get('content-desc', '') + ' ' + item.get('text', '')
+            if label.lower() not in name.lower():
+                continue
+            print(label, item.get('bounds'), flush=True)
+            if tap:
+                x, y, r, b = map(int, re.findall(r'\d+', item.get('bounds')))
+                shell('input', 'tap', str((x+r)//2), str((y+b)//2))
+            return
+    raise RuntimeError(f'Élément introuvable : {label}')
+
+
+def launch():
+    shell('am', 'force-stop', APP)
+    print(shell('am', 'start', '-W', '-n', APP+'/ci.missionbepcbac.mission_reader.MainActivity'))
+
+
+CACHE = f'/data/user/0/{APP}/files/mission-bank.json'
+assert shell('getprop','ro.kernel.qemu').strip() == '1'
+manifest=json.loads(Path('offline/bank-feed.json').read_text())
+expected=manifest['sha256']
+bank=json.loads(Path('offline',expected+'.json').read_bytes())
+count=sum(row['level']=='BEPC' for row in bank['sources'])
+report=[]
+
+
+def check(ok, description):
+    print(description,ok,flush=True)
+    report.append(dict(test=description,ok=bool(ok)))
+    (OUT/'checks.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
+    if not ok:
+        raise RuntimeError(description)
+
+
+def radio(online):
+    mode='disable' if online else 'enable'
+    shell('cmd','connectivity','airplane-mode',mode)
+    for network in ('wifi','data'):
+        shell('svc',network,'enable' if online else 'disable')
+    time.sleep(3)
+    check(shell('cmd','connectivity','airplane-mode').strip()==mode+'d','Mode avion '+mode)
+
+
+def cache_hash():
+    return shell('if test -f '+CACHE+'; then sha256sum '+CACHE+'; else echo absent; fi').split()[0]
+
+
+def library():
+    find('cours · BEPC')
+    screen('accueil')
+    find('Profil',True)
+    find('Banque pédagogique',True)
+
+
+try:
+    radio(False)
+    launch()
+    find('Classe de troisième',True)
+    find('Enregistrer mon choix',True)
+    library()
+    find('Aucun résultat pour ces filtres')
+    screen('01-banque-vide')
+    check(cache_hash()=='absent','Aucune banque en cache au départ')
+    jobs = shell('dumpsys','jobscheduler')
+    check(APP+'/ci.missionbepcbac.mission_reader.BankSyncJob' in jobs and '22701' in jobs,'Tâche périodique enregistrée')
+    shell('input','keyevent','HOME')
+    time.sleep(4)
+    shell('am','kill',APP)
+    time.sleep(2)
+    check(not shell('pidof '+APP+' || true').strip(),'Processus arrêté avant retour du réseau')
+    radio(True)
+    for i in range(60):
+        if cache_hash()==expected:
+            break
+        if i==20:
+            print('Déclenchement anticipé de la tâche périodique',flush=True)
+            shell('cmd','jobscheduler','run','-f',APP,'22701')
+        time.sleep(2)
+    check(cache_hash()==expected,'Empreinte du téléchargement en arrière-plan identique à GitHub')
+    check(APP not in shell('dumpsys activity activities | grep mResumedActivity || true'),'Application restée en arrière-plan')
+    radio(False)
+    launch()
+    library()
+    find(f'{count} résultats')
+    screen('02-banque-hors-ligne')
+    find('Frise de la création',True)
+    find('Sommaire')
+    screen('03-fiche')
+    check(cache_hash()==expected,'Cache intact après redémarrage hors connexion')
+finally:
+    screen('fin')
+    (OUT/'application.log').write_text(shell('logcat','-d','-s','flutter','AndroidRuntime','JobScheduler'))
+    (OUT/'jobs.txt').write_text('\n'.join(line for line in shell('dumpsys','jobscheduler').splitlines() if APP in line))

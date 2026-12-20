@@ -1,0 +1,59 @@
+name: Banque Android en arrière-plan
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/bank-device.yml', 'ops/bank_device.py']
+permissions:
+  contents: read
+jobs:
+  android:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          ref: 77674fcf1bdfc2daaf08a9e21457dab094ccfd91
+          path: package
+      - name: Vérifier le téléchargement par Android et la reprise hors connexion
+        run: |
+          echo '5933b935da3be85d87cd8a1ef28249d0ca7048bbe77e53bd0ddf3b77624e73b1  package/MISSION-Sync-0.13.apk' | sha256sum -c -
+          export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/emulator:$ANDROID_HOME/platform-tools:$PATH"
+          sudo chgrp "$(id -gn)" /dev/kvm
+          sudo chmod g+rw /dev/kvm
+          image='system-images;android-35;google_apis;x86_64'
+          sdkmanager 'emulator' 'platform-tools' "$image" </dev/null
+          export ANDROID_AVD_HOME="$HOME/.android/avd"
+          mkdir -p "$ANDROID_AVD_HOME"
+          avdmanager create avd --force -n revision -k "$image" --device pixel_6 --path "$ANDROID_AVD_HOME/revision.avd" <<<no
+          if [ ! -e "$ANDROID_AVD_HOME/revision.ini" ]; then
+            printf 'avd.ini.encoding=UTF-8\npath=%s/revision.avd\ntarget=android-35\n' "$ANDROID_AVD_HOME" > "$ANDROID_AVD_HOME/revision.ini"
+          fi
+          emulator -list-avds | grep revision
+          emulator -avd revision -no-snapshot -no-window -no-audio -no-boot-anim -gpu swiftshader -feature -Vulkan -memory 3072 >emulator.log 2>&1 &
+          pid=$!
+          trap 'tail -25 emulator.log; adb emu kill || true' EXIT
+          for i in {1..80}; do
+            kill -0 "$pid"
+            if adb shell getprop sys.boot_completed 2>/dev/null | grep -q 1; then break; fi
+            sleep 3
+          done
+          adb shell getprop sys.boot_completed | grep 1
+          adb shell wm size 720x1600
+          adb shell wm density 280
+          adb shell input keyevent 82
+          adb root
+          adb wait-for-device
+          adb shell id | grep 'uid=0'
+          adb install package/MISSION-Sync-0.13.apk
+          python3 ops/bank_device.py
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: banque-android-15
+          path: evidence/
+          retention-days: 7
