@@ -4,7 +4,9 @@ from hashlib import sha256
 
 from ops.drive_lesson import generate
 from ops.drive_multi import generate_many
-from ops.drive_sync import validate
+from ops.drive_sync import identity, validate
+from ops.dpfc_workshops import audit
+from ops.fix_bepc import _CASES, fix
 
 
 class DriveMultiTests(unittest.TestCase):
@@ -28,11 +30,43 @@ class DriveMultiTests(unittest.TestCase):
 
     def test_short_numeric_sources(self):
         for text in ['La masse et le poids sont deux grandeurs différentes.',
-                     'La loupe et les lunettes sont constituées de lentilles.',
-                     'Une bobine d’inductance L=100mH est parcourue par un courant.']:
+                     'La loupe et les lunettes sont constituées de lentilles.']:
             with self.subTest(text):
                 args,rows=self.make(text)
                 self.assertEqual(rows[0],generate(*args))
+
+    def test_advanced_templates_require_bac(self):
+        text = 'Une bobine d’inductance L=100mH est parcourue par un courant.'
+        args, rows = self.make(text, 'BAC', ['D'])
+        self.assertEqual(rows[0], generate(*args))
+        for source, subject in [(text, 'Physique-Chimie'),
+                                ('On cherche la limite de la fonction rationnelle.', 'Mathématiques')]:
+            with self.subTest(source), self.assertRaises(ValueError):
+                self.make(source, subject=subject)
+
+    def test_bepc_migration_and_rebuild(self):
+        examples = {
+            '1ebfd68d70b89aad26a98f76b9869c16': ('La combustion du fer donne un oxyde magnétique.', '6'),
+            '1fd0be3ed42da46a1418511a5a9fae85': ('La force magnétique et le poids du solide sont représentés.', '200'),
+            'baeb471efc76486869b99f8a92c05a58': ('Le calcul littéral donne la limite de la zone réservée aux jeux.', '126'),
+        }
+        self.assertEqual(len(_CASES), 3)
+        for digest, (key, subject, title, *_) in _CASES.items():
+            with self.subTest(key):
+                sample, answer = examples[key]
+                row = dict(id=key, version=7, series=[],
+                           content=dict(schema=1, subject=subject, title=title, level='BEPC'))
+                new = fix(row)
+                self.assertEqual(new['id'], key)
+                self.assertEqual(new['version'], 8)
+                self.assertEqual(row['content']['title'], title)
+                self.assertIs(fix(new), new)
+                self.assertEqual(fix(dict(row, id='a' * 32))['content']['title'], title)
+                self.assertEqual(new['content']['blocks'][3]['data']['answer'], answer)
+                validate({'lessons': [new]})
+                self.assertEqual(audit([new])[key]['status'], 'direct')
+                rebuilt = generate_many(sample, 'BEPC', [], subject, digest)
+                self.assertEqual([identity(r) for r in rebuilt].count(identity(new)), 1)
 
     def test_profile_specific_and_stable(self):
         text='Un conducteur ohmique de résistance 15 Ω est traversé par un courant électrique.'

@@ -6,6 +6,7 @@ The companion approvals CSV is blank. This command never writes authorizations.
 from collections import Counter
 from hashlib import sha256
 import argparse
+import csv
 import json
 from pathlib import Path
 import subprocess
@@ -61,7 +62,7 @@ def check_questions(doc):
 
 
 def audit_bank(pack,profiles):
-    from . import dpfc_base, dpfc_workshops
+    from . import dpfc_base, dpfc_workshops, transfer
     ws=pack['workshops']['lessons']
     refs={**dpfc_base.audit(pack['lessons']), **dpfc_workshops.audit(ws)}
     rows=pack['lessons']+ws
@@ -84,6 +85,11 @@ def audit_bank(pack,profiles):
             raise ValueError('Aucun profil élève')
         tracks=set(ref.get('tracks',[]))
         missing=[s for s in actual if s!='3e' and s not in tracks]
+        application = transfer.evidence(r) if i >= len(pack['lessons']) else None
+        if application and urls:
+            ref = dict(ref, topic=ref['topic'] + ' Carte d’application corrigée — ' + application + '.')
+            if status == 'partiel' and not missing:
+                status = 'direct'
         if status=='direct' and (not urls or missing):
             status='partiel' if urls else 'non_repere'
         counts=check_questions(doc)
@@ -162,6 +168,32 @@ def workbook(key,records,path):
           [29,44,22,22,25,60],['Discipline','Titre','Portée','Page PDF','Document','Adresse complète'],
           [[r['subject'],r['title'],TITLES[r['status']],urlsplit(u).fragment.replace('page=',''),u,'URL  '+u]
            for r in records for u in r['urls']])
+    original = read(ROOT/'content/dpfc/relecture505.json')
+    with (ROOT/'content/dpfc/technical_review.csv').open(encoding='utf-8') as stream:
+        checks = {row['Identifiant']:row['Vérification pédagogique proposée']
+                  for row in csv.DictReader(stream, delimiter=';')}
+    index = {r['id']:r for r in records}
+    follow = []
+    for key_id, old_status in original.items():
+        item = index.get(key_id)
+        if not item:
+            follow.append(['', key_id, old_status, 'Absent', '', 'Vérifier le retrait ou le remplacement.', '', key_id])
+            continue
+        next_step = checks.get(key_id)
+        if not next_step:
+            if item['status'] == 'direct':
+                next_step = 'Contrôler le corrigé puis demander la décision pédagogique.'
+            elif item['missing']:
+                next_step = 'Obtenir le référentiel pour ' + ', '.join(item['missing']) + ' et vérifier la compétence.'
+            else:
+                next_step = 'Vérifier la compétence du niveau et la portée de l’exercice avec un enseignant.'
+        follow.append([item['subject'], item['title'], old_status, TITLES[item['status']],
+                       ', '.join(item['actual']), next_step, item['topic'], key_id])
+    table('Suivi des 505', 'Les 505 activités initialement en attente',
+          'Les colonnes C et D comparent le premier relevé et le lot actuel par identifiant stable. Une nouvelle correspondance reste soumise à relecture.',
+          [26,40,16,16,22,55,65,32],
+          ['Discipline','Activité actuelle','Avant','Maintenant','Profil','Contrôle proposé','Justification','Identifiant'],
+          sorted(follow))
     table('Décisions requises','Décisions réservées à l’autorité compétente',
           'Renseigner le registre CSV séparé après réception des décisions. Toute modification du contenu exige un nouveau contrôle.',
           [32,88],['Contrôle','Interprétation'],[

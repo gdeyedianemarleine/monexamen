@@ -4,7 +4,6 @@ Run python -m ops.dpfc_base --online to recheck the actual PDF bytes and paginat
 The deterministic audit uses the repository's editorial mappings, not fuzzy matches.
 """
 from collections import defaultdict
-from concurrent.futures import ThreadPoolExecutor
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -12,6 +11,7 @@ import re
 from urllib.request import urlopen
 
 from approvals import digest
+from .dpfc_technical import lookup
 
 CONTENT = Path(__file__).resolve().parents[1] / 'content'
 
@@ -20,7 +20,7 @@ def _read(name):
     return json.loads((CONTENT / (name + '.json')).read_bytes())
 
 
-def verify_pdfs(folder=None):
+def verify_pdfs(folder=None, *, guides=False):
     """Use a local numbered PDF archive or verify the published files afresh."""
     import fitz
 
@@ -31,7 +31,8 @@ def verify_pdfs(folder=None):
             with urlopen(item['url'], timeout=30) as response:
                 data = response.read(32 * 1024 * 1024)
         else:
-            data = (Path(folder) / (item['id'][1:] + '.pdf')).read_bytes()
+            name = 'guides' + item['id'][1:] if guides else item['id'][1:] + '.pdf'
+            data = (Path(folder) / name).read_bytes()
         if sha256(data).hexdigest() != item['sha256']:
             raise ValueError('PDF modifié, vérifier ' + item['id'])
         with fitz.open(stream=data, filetype='pdf') as pdf:
@@ -39,8 +40,9 @@ def verify_pdfs(folder=None):
                 raise ValueError('Pagination modifiée, vérifier ' + item['id'])
             return item['id'], len(pdf)
 
-    with ThreadPoolExecutor(4) as pool:
-        return dict(pool.map(check, _read('dpfc/sources')))
+    documents = _read('dpfc/base_guides')['guides'] if guides else _read('dpfc/sources')
+    # PyMuPDF does not support simultaneous calls in worker threads.
+    return dict(map(check, documents))
 
 
 def _missing(reason):
@@ -75,6 +77,8 @@ def audit(rows):
                 or (unit['scope'] == '3e') != (unit['level'] == 'BEPC')):
             raise ValueError('Progression incohérente ' + unit['id'])
         pages[unit['url'], unit['subject'], unit['level']].append(unit)
+    guidebook = _read('dpfc/base_guides')
+    guides = {g['id']: g for g in guidebook['guides']}
     alignment = {a['title']: a for a in _read('dpfc/alignment')}
     complements = _read('dpfc/complements')
     findings = {}
@@ -91,7 +95,7 @@ def audit(rows):
             continue
         ref = entry['ref']
         if ref['status'] == 'revision':
-            findings[key] = _technical(row)
+            findings[key] = lookup(row) or _technical(row)
             continue
         urls = list(ref['urls'])
         # D01 pages 9 and 13 are earlier grades, outside the target index.
@@ -127,9 +131,22 @@ def audit(rows):
         if active - tracks:
             status = 'partiel'
             topic += ' La page publiée ne distingue pas les séries ' + ' et '.join(sorted(active - tracks)) + '.'
-        if row['order'] == 12:
-            # Source p. 13 concerns cell energy. Photosynthesis is on p. 10.
-            urls.append(sources['D19']['url'] + '#page=10')
+        # Only add evidence tied to this exact content. Earlier guides may clarify
+        # a skill, but a sample class in a scenario never widens the series.
+        match = guidebook['matches'].get(str(row['order']))
+        if match and match['id'] == key:
+            src = guides[match['guide']]
+            if (not src['url'].startswith('https://dpfc-ci.net/') or not match['pages']
+                    or not all(1 <= p <= src['pages'] for p in match['pages'])):
+                raise ValueError('Page du guide non vérifiable')
+            urls.extend(src['url'] + f'#page={p}' for p in match['pages'])
+            if match['direct'] and not active - tracks:
+                status = 'direct'
+                topic = match['note']
+            elif match['note']:
+                topic += ' ' + match['note']
+        if doc['level'] == 'BAC' and not tracks:
+            topic += ' La page de terminale ne distingue pas les séries.'
         findings[key] = dict(status=status, topic=topic, urls=urls,
                              tracks=sorted(tracks & active if active else tracks))
     return findings
@@ -141,4 +158,6 @@ if __name__ == '__main__':
     choice = cli.add_mutually_exclusive_group(required=True)
     choice.add_argument('--online', action='store_true')
     choice.add_argument('--folder', type=Path)
-    print(json.dumps(verify_pdfs(cli.parse_args().folder)))
+    cli.add_argument('--guides', action='store_true', help='Contrôler les programmes et guides complémentaires')
+    args = cli.parse_args()
+    print(json.dumps(verify_pdfs(args.folder, guides=args.guides)))

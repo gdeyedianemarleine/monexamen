@@ -1,0 +1,1131 @@
+{
+  "guides": [
+    {
+      "id": "G01",
+      "url": "https://dpfc-ci.net/dpfc/programmes/maths/04.%20Prog%20%C3%89duct%20MATHS%203e%20CND%200923.pdf",
+      "pages": 32,
+      "sha256": "21b261ceb7b4499d838f71cbc63807697aa2b41d904ee78d7e9bac6bce065da6"
+    },
+    {
+      "id": "G02",
+      "url": "https://dpfc-ci.net/dpfc/programmes/maths/11.%20Prog%20%C3%89duct%20MATHS%20TA1%20CND%200923.pdf",
+      "pages": 30,
+      "sha256": "edb11276d4d7748b9a8ac09072055337c2165dd2374adfface345850cc68f7e7"
+    },
+    {
+      "id": "G03",
+      "url": "https://dpfc-ci.net/dpfc/programmes/maths/12.%20Prog%20%C3%89duct%20MATHS%20TA2%20CND%200923.pdf",
+      "pages": 26,
+      "sha256": "0dfa21ba6d12699d2eb17acbe0e899938b55d0ce7edab2ec8b07de31bad3b626"
+    },
+    {
+      "id": "G06",
+      "url": "https://dpfc-ci.net/wp-content/uploads//dpfc_fichiers/2018-2019/programmes_guides/Arts_Plastiques/PROGR_ED_AP_2018-2019_TLE_APC.pdf",
+      "pages": 27,
+      "sha256": "f4dda777b150f48568f6a63ed0d147387343ff8618d4bf1d4fd4db9bd36c8c23"
+    },
+    {
+      "id": "G07",
+      "url": "https://dpfc-ci.net/wp-content/uploads//dpfc_fichiers/2018-2019/programmes_guides/Espagnol/PROGR_ED_ESP_2018-2019_TLE_APC.pdf",
+      "pages": 32,
+      "sha256": "3e7e13fae90ca8a0874352efabed2127eb74d8a7707c2541d7d02459896d7e02"
+    },
+    {
+      "id": "G08",
+      "url": "https://dpfc-ci.net/wp-content/uploads//dpfc_fichiers/2018-2019/programmes_guides/HisToire_Geographie/PROGR_ED_HG_2018-2019_TLE_APC.pdf",
+      "pages": 46,
+      "sha256": "38299ed3fe3118535f56f6686765fdeb30fd6461669763c7389c5a2362192733"
+    },
+    {
+      "id": "G09",
+      "url": "https://dpfc-ci.net/wp-content/uploads//dpfc_fichiers/2018-2019/programmes_guides/Philosophie/PROGR_ED_Philo_2018-2019_TLE_A1_A2_APC.pdf",
+      "pages": 27,
+      "sha256": "7ac2d34537b71afd695565e16d8b7633c4c037a1d9dfd76a7bbae899622f7783"
+    },
+    {
+      "id": "G11",
+      "url": "https://dpfc-ci.net/wp-content/uploads//dpfc_fichiers/2018-2019/programmes_guides/SVT/PROGR_ED_SVT_2018-2019_TLE_A_APC.pdf",
+      "pages": 39,
+      "sha256": "7cda89510a1ce6a983c7a4d475331c392cc7850510e4d86dd79b66679e2ad145"
+    },
+    {
+      "id": "G12",
+      "url": "https://dpfc-ci.net/wp-content/uploads//dpfc_fichiers/2018-2019/programmes_guides/SVT/PROGR_ED_SVT_2018-2019_TLE_C_APC.pdf",
+      "pages": 42,
+      "sha256": "466a5eea268c18a610fe43df61c7cc697fbf953d6b781908a89104434a5874e0"
+    },
+    {
+      "id": "G16",
+      "url": "https://dpfc-ci.net/wp-content/uploads//dpfc_fichiers/Programmes/prg_secondaire/EDHC/EDHC_3eme.pdf",
+      "pages": 53,
+      "sha256": "4e21d2830b4c65dd69476f13c29f6648352c2cd255da76b399e8ba287dc704fd"
+    },
+    {
+      "id": "G17",
+      "url": "https://dpfc-ci.net/wp-content/uploads//dpfc_fichiers/Programmes/prg_secondaire/EPS/EPS_3eme.pdf",
+      "pages": 32,
+      "sha256": "c3a062efe23aa8e8418d010e1481a3894024694c7febe1047610fe65d144baea"
+    },
+    {
+      "id": "G18",
+      "url": "https://dpfc-ci.net/wp-content/uploads//dpfc_fichiers/Programmes/prg_secondaire/Education_Musicale/EDUCATION_MUSICALE_3eme.pdf",
+      "pages": 29,
+      "sha256": "e6c28059c3b355ead1d2b3c2026d02caede618094e0bd5ef7794f789461da787"
+    },
+    {
+      "id": "G20",
+      "url": "https://dpfc-ci.net/wp-content/uploads//dpfc_fichiers/Programmes/prg_secondaire/Histoire_Geographie/HISTGEO_3eme.pdf",
+      "pages": 35,
+      "sha256": "2fa00bd6356609ec3c331d2c43cf697cd1f72fc07a7282c06a80fd5482328755"
+    },
+    {
+      "id": "G21",
+      "url": "https://dpfc-ci.net/wp-content/uploads//dpfc_fichiers/Programmes/prg_secondaire/Physique_Chimie/PHYSIQUE-CHIMIE_3eme.pdf",
+      "pages": 40,
+      "sha256": "b394f24a34fd54bb76bbaacb369c54894e07ea360cfc54380d535c1d19c1a782"
+    },
+    {
+      "id": "G22",
+      "url": "https://dpfc-ci.net/wp-content/uploads//dpfc_fichiers/Programmes/prg_secondaire/SVT/SVT_3eme.pdf",
+      "pages": 42,
+      "sha256": "f23fff13cac55ef08cb7ad109eea98a4914f18af826e1fc2d4f04cc232ef83da"
+    },
+    {
+      "id": "G23",
+      "url": "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/2019-2020/programmes%20secondaires%202e%20cycle/pc/Programme%20Educatif%20-%20Terminale%20C.pdf",
+      "pages": 85,
+      "sha256": "1a1e251b8588fc46b501d75c779c87bf107342535d81666e1c77c6d8c511ee1f"
+    },
+    {
+      "id": "G25",
+      "url": "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/Programmes/prg_secondaire/Allemand/ALLEMAND_PROGRAMME_EDUCATIF_TERMINAL.pdf",
+      "pages": 12,
+      "sha256": "0bd1d9b186075c3b14b4816146d0420a816f7d42baa9812d622d09a3292cf2ee"
+    },
+    {
+      "id": "G26",
+      "url": "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/Programmes/prg_secondaire/Anglais/ANGLAIS_PROGRAMME_EDUCATIF_TERMINALE.pdf",
+      "pages": 13,
+      "sha256": "f59e3876d153ca664b2bb628696fba5a9d97fec82da8aadbaffa801442ab9a87"
+    },
+    {
+      "id": "G27",
+      "url": "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/Programmes/prg_secondaire/Arts_Plastiques/ARTS_PLASTIQUES_3eme.pdf",
+      "pages": 33,
+      "sha256": "7437d1870bf6f929d56f2fdf4a87e9fa58379a72554786dec0726e2c934e3b9f"
+    },
+    {
+      "id": "G28",
+      "url": "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/Programmes/prg_secondaire/EPS/PROGRAMME_EDUCATIF_EPS_TERMINALE.pdf",
+      "pages": 26,
+      "sha256": "504db818e59bd495cab8b5b4a111500633f1e86b18108ce69abc2b16759f574b"
+    },
+    {
+      "id": "G29",
+      "url": "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/Programmes/prg_secondaire/Fran/PROGRAMME%20EDUCATIF%203e%20VALIDE.pdf",
+      "pages": 69,
+      "sha256": "9c2bbff3a51ec81a266c195bf915d2f095658d30b2602ffbcdf1b7296d946c06"
+    },
+    {
+      "id": "G30",
+      "url": "https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/Programmes/prg_secondaire/Fran/PROGRAMME%20EDUCATIF%20TERMINALE%20VALIDE.pdf",
+      "pages": 76,
+      "sha256": "cfe10a59591d94a2c17b793a7348cdae9a25614ddb787b4fc7980121a46adc58"
+    }
+  ],
+  "matches": {
+    "9": {
+      "id": "aebae1747818e2602f94f7045909b833",
+      "guide": "G22",
+      "pages": [
+        10
+      ],
+      "note": "La circulation sanguine est documentée. Les échanges alvéolaires restent un préalable.",
+      "direct": false
+    },
+    "10": {
+      "id": "422da3c6613d961bc4cd5da9cce160ce",
+      "guide": "G22",
+      "pages": [
+        13
+      ],
+      "note": "Les propriétés du sol et sa capacité de rétention en eau sont explicitement étudiées à partir de la croissance de plants sur deux parcelles.",
+      "direct": true
+    },
+    "11": {
+      "id": "f0a6328b7e8e962369d22fbc5729c5d5",
+      "guide": "G11",
+      "pages": [
+        10
+      ],
+      "note": "La transmission des groupes sanguins humains ne suffit pas à justifier la méiose végétale.",
+      "direct": false
+    },
+    "12": {
+      "id": "3f0e5b633556c2d7d4f9e9f87d935866",
+      "guide": "G12",
+      "pages": [
+        12
+      ],
+      "note": "La terminale C étudie la respiration cellulaire comme voie de production d’énergie. Le graphique du cours mesure la consommation de dioxygène.",
+      "direct": true
+    },
+    "13": {
+      "id": "ef4a935889115326b7b6e4b0dc95c6b1",
+      "guide": "G29",
+      "pages": [
+        54
+      ],
+      "note": "Le guide demande d’appliquer les règles d’accord du participe passé. Le COD antéposé en est une application. Le cas de « en » reste à travailler.",
+      "direct": true
+    },
+    "14": {
+      "id": "66e1cd4dfa4eaf3154b8f7204484b5ff",
+      "guide": "G29",
+      "pages": [
+        14
+      ],
+      "note": "Le guide décrit le texte argumentatif, différent du texte informatif proposé.",
+      "direct": false
+    },
+    "15": {
+      "id": "cddd7409ea52ca053148dfc377cea186",
+      "guide": "G30",
+      "pages": [
+        23
+      ],
+      "note": "",
+      "direct": false
+    },
+    "16": {
+      "id": "4e09bb37d7be6178f87e6268ea35aa18",
+      "guide": "G30",
+      "pages": [
+        24
+      ],
+      "note": "",
+      "direct": false
+    },
+    "19": {
+      "id": "1b0343c911346d216d78b567d3b92496",
+      "guide": "G26",
+      "pages": [
+        8
+      ],
+      "note": "Une situation de rédaction indique A1. Elle ne précise pas A2.",
+      "direct": false
+    },
+    "20": {
+      "id": "8fb2414b94d178ea11693da9c916f95a",
+      "guide": "G26",
+      "pages": [
+        10
+      ],
+      "note": "",
+      "direct": false
+    },
+    "23": {
+      "id": "ba6f8f00e9cdd80f5cfb646d033b51fb",
+      "guide": "G07",
+      "pages": [
+        9
+      ],
+      "note": "",
+      "direct": false
+    },
+    "27": {
+      "id": "dfa8ec2052175bf443fb1f4f2d96495b",
+      "guide": "G25",
+      "pages": [
+        8
+      ],
+      "note": "Le programme évoque conflits ou environnement sans attribuer chaque structure grammaticale à une série.",
+      "direct": false
+    },
+    "28": {
+      "id": "335b81eaf483035e60976be30fbd1644",
+      "guide": "G25",
+      "pages": [
+        8
+      ],
+      "note": "Le programme évoque conflits ou environnement sans attribuer chaque structure grammaticale à une série.",
+      "direct": false
+    },
+    "29": {
+      "id": "fcf41d6e3315a50ff47e050222372ede",
+      "guide": "G20",
+      "pages": [
+        21
+      ],
+      "note": "",
+      "direct": false
+    },
+    "31": {
+      "id": "b9120051274a9bc85661000bb35eb85d",
+      "guide": "G08",
+      "pages": [
+        6
+      ],
+      "note": "Le guide cite le commentaire de documents. La confrontation de deux sources en est un exercice préparatoire.",
+      "direct": false
+    },
+    "32": {
+      "id": "fc17e615cf9e84c86a10a444fff907c0",
+      "guide": "G08",
+      "pages": [
+        27
+      ],
+      "note": "La France figure dans un ancien exemple de rotation. La progression 2026–2027 reste la référence pour le choix du pays.",
+      "direct": false
+    },
+    "33": {
+      "id": "7b206fc21eada7d7e5b53a7069ccb6c2",
+      "guide": "G16",
+      "pages": [
+        6
+      ],
+      "note": "",
+      "direct": false
+    },
+    "34": {
+      "id": "ad2a6d35c31a470f2b364fff3229dc1c",
+      "guide": "G16",
+      "pages": [
+        7
+      ],
+      "note": "",
+      "direct": false
+    },
+    "35": {
+      "id": "ef1bedc1c5eab0e84bfd47b74be23562",
+      "guide": "G16",
+      "pages": [
+        10
+      ],
+      "note": "Le rôle des alliances entre Mandé et Gour dans la préservation de la paix est explicitement travaillé. La situation de médiation en est une application.",
+      "direct": true
+    },
+    "36": {
+      "id": "cd906e93a288206afdfa35ae8fd953fd",
+      "guide": "G16",
+      "pages": [
+        11
+      ],
+      "note": "Le guide associe le dépistage volontaire du VIH aux règles de conduite relatives au statut sérologique. La protection des échanges en ligne prolonge ce point.",
+      "direct": true
+    },
+    "37": {
+      "id": "274ca23a5eb349ff7cde536c7c912b03",
+      "guide": "G09",
+      "pages": [
+        18
+      ],
+      "note": "Le guide A1-A2 demande de repérer la thèse pour porter un jugement critique.",
+      "direct": false
+    },
+    "40": {
+      "id": "604fe522e727cb26956c67d881a2a596",
+      "guide": "G09",
+      "pages": [
+        6
+      ],
+      "note": "Le guide A1-A2 traite de la justice comme finalité de l’État. Le critère d’équité demeure un approfondissement.",
+      "direct": false
+    },
+    "41": {
+      "id": "803a3d90476eadad9e5b11163d16a110",
+      "guide": "G27",
+      "pages": [
+        8
+      ],
+      "note": "",
+      "direct": false
+    },
+    "42": {
+      "id": "e13675a4fc4d7e0fae5eee6e32adea49",
+      "guide": "G27",
+      "pages": [
+        7
+      ],
+      "note": "",
+      "direct": false
+    },
+    "45": {
+      "id": "5b0260be10c5944b6ff5fd01e5d03735",
+      "guide": "G18",
+      "pages": [
+        10
+      ],
+      "note": "",
+      "direct": false
+    },
+    "46": {
+      "id": "500001b4c518aab5b103b7e986d43434",
+      "guide": "G18",
+      "pages": [
+        6
+      ],
+      "note": "",
+      "direct": false
+    },
+    "49": {
+      "id": "301f7792ef9dcee3d7391b1ad18d6f81",
+      "guide": "G17",
+      "pages": [
+        18
+      ],
+      "note": "La ligne d’arrivée et la course sur 60 mètres figurent dans le guide. L’analyse filmée ne permet pas de vérifier l’exécution.",
+      "direct": false
+    },
+    "51": {
+      "id": "e0ad72186f5197e2d20c4aef344a09ed",
+      "guide": "G28",
+      "pages": [
+        10
+      ],
+      "note": "",
+      "direct": false
+    },
+    "52": {
+      "id": "8dbea8dc3ed9f2e7d0f3dd4cde5680cc",
+      "guide": "G28",
+      "pages": [
+        18
+      ],
+      "note": "",
+      "direct": false
+    },
+    "65": {
+      "id": "565d6ca9aaf30961bfd1b92d6fb2ced8",
+      "guide": "G08",
+      "pages": [
+        8
+      ],
+      "note": "",
+      "direct": false
+    },
+    "66": {
+      "id": "b9a123241c24c11cd666c10e8097e587",
+      "guide": "G08",
+      "pages": [
+        8
+      ],
+      "note": "",
+      "direct": false
+    },
+    "67": {
+      "id": "d82f8fad6450a5e5c8a445fb61701130",
+      "guide": "G08",
+      "pages": [
+        9
+      ],
+      "note": "",
+      "direct": false
+    },
+    "68": {
+      "id": "fc1dedc5364853b612c21dbe9e190011",
+      "guide": "G08",
+      "pages": [
+        9
+      ],
+      "note": "",
+      "direct": false
+    },
+    "69": {
+      "id": "81709a7a23af835a962c0689e8853cb7",
+      "guide": "G08",
+      "pages": [
+        10
+      ],
+      "note": "",
+      "direct": false
+    },
+    "70": {
+      "id": "f86d44c2db593761d12e5f26d3980863",
+      "guide": "G08",
+      "pages": [
+        10
+      ],
+      "note": "",
+      "direct": false
+    },
+    "71": {
+      "id": "2214f397014becf2116b4bc3694d4bf4",
+      "guide": "G08",
+      "pages": [
+        10
+      ],
+      "note": "",
+      "direct": false
+    },
+    "72": {
+      "id": "8a3872ae911cc71d8d8ef0fc5435e624",
+      "guide": "G08",
+      "pages": [
+        11
+      ],
+      "note": "",
+      "direct": false
+    },
+    "73": {
+      "id": "e5256ca50fb1c20ddac7acd695bcacdc",
+      "guide": "G08",
+      "pages": [
+        11
+      ],
+      "note": "",
+      "direct": false
+    },
+    "74": {
+      "id": "2f1ce79450ce59e89b02ab6fb2e94cfd",
+      "guide": "G08",
+      "pages": [
+        25
+      ],
+      "note": "",
+      "direct": false
+    },
+    "75": {
+      "id": "ecd3732c721965f111efe2bd69e8dd5d",
+      "guide": "G08",
+      "pages": [
+        25
+      ],
+      "note": "",
+      "direct": false
+    },
+    "76": {
+      "id": "edf9dbe130930fb56bf7ead9b39b9236",
+      "guide": "G08",
+      "pages": [
+        26
+      ],
+      "note": "",
+      "direct": false
+    },
+    "77": {
+      "id": "eaea9fb86c98c6f4f8f3353be2758ea7",
+      "guide": "G08",
+      "pages": [
+        27
+      ],
+      "note": "La France figure dans un ancien exemple de rotation. La progression 2026–2027 reste la référence pour le choix du pays.",
+      "direct": false
+    },
+    "78": {
+      "id": "2e65da4ce6630a23d7770432efc694ff",
+      "guide": "G08",
+      "pages": [
+        27
+      ],
+      "note": "La France figure dans un ancien exemple de rotation. La progression 2026–2027 reste la référence pour le choix du pays.",
+      "direct": false
+    },
+    "79": {
+      "id": "0828e46eae9570b4da0e1b1815034387",
+      "guide": "G08",
+      "pages": [
+        29
+      ],
+      "note": "",
+      "direct": false
+    },
+    "80": {
+      "id": "33c7f0c32cff6c61bdcda2db3014dc92",
+      "guide": "G08",
+      "pages": [
+        29
+      ],
+      "note": "",
+      "direct": false
+    },
+    "84": {
+      "id": "12f23c3bd9d99c37419ee6832786d5cb",
+      "guide": "G06",
+      "pages": [
+        21
+      ],
+      "note": "",
+      "direct": false
+    },
+    "91": {
+      "id": "a861643dc23e63e5ac0894959ea07b0b",
+      "guide": "G28",
+      "pages": [
+        6
+      ],
+      "note": "",
+      "direct": false
+    },
+    "92": {
+      "id": "5f730b6b9d7ee743944a5382b12e856d",
+      "guide": "G28",
+      "pages": [
+        18
+      ],
+      "note": "",
+      "direct": false
+    },
+    "95": {
+      "id": "e5b82d33b78fda7f1122f1bc02dace5b",
+      "guide": "G26",
+      "pages": [
+        6
+      ],
+      "note": "",
+      "direct": false
+    },
+    "100": {
+      "id": "e231e0bb9022fed0a764f5902ff623ce",
+      "guide": "G07",
+      "pages": [
+        10
+      ],
+      "note": "",
+      "direct": false
+    },
+    "107": {
+      "id": "5e4b171cc0d6c861d7ae1baff523a787",
+      "guide": "G30",
+      "pages": [
+        24
+      ],
+      "note": "",
+      "direct": false
+    },
+    "143": {
+      "id": "59b80f9528f2e540d25373ca7f6041d6",
+      "guide": "G11",
+      "pages": [
+        9
+      ],
+      "note": "La situation d’apprentissage sur les réactions émotionnelles mentionne A1, sans précision pour A2.",
+      "direct": false
+    },
+    "144": {
+      "id": "25122ea0e81bbf457bd0d5ccf55b15c1",
+      "guide": "G11",
+      "pages": [
+        10
+      ],
+      "note": "La situation sur la lignée humaine cite A1. A2 reste à documenter.",
+      "direct": false
+    },
+    "151": {
+      "id": "bcfafc02546081d7c5c1e18af99f110e",
+      "guide": "G01",
+      "pages": [
+        5
+      ],
+      "note": "",
+      "direct": false
+    },
+    "161": {
+      "id": "05c4712dbe8efc5c4816621dd0e0e56a",
+      "guide": "G02",
+      "pages": [
+        15
+      ],
+      "note": "L’étude des suites ne suffit pas à documenter le calcul de résidus.",
+      "direct": false
+    },
+    "216": {
+      "id": "eaa659961930e1013d452eb18c85b7bf",
+      "guide": "G11",
+      "pages": [
+        9
+      ],
+      "note": "La situation d’apprentissage sur les réactions émotionnelles mentionne A1, sans précision pour A2.",
+      "direct": false
+    },
+    "217": {
+      "id": "a94a7ddcbfaa8b2d7b913e4900ea26c5",
+      "guide": "G11",
+      "pages": [
+        10
+      ],
+      "note": "La situation sur la lignée humaine cite A1. A2 reste à documenter.",
+      "direct": false
+    },
+    "218": {
+      "id": "1ddb76c0d93fbc1034652f258f7f520b",
+      "guide": "G11",
+      "pages": [
+        10
+      ],
+      "note": "",
+      "direct": false
+    },
+    "219": {
+      "id": "ce64c7866807d08e40f4d6ebcda84a37",
+      "guide": "G11",
+      "pages": [
+        11
+      ],
+      "note": "",
+      "direct": false
+    },
+    "224": {
+      "id": "45eb843ee87f10ad0a492cb2c224f237",
+      "guide": "G12",
+      "pages": [
+        9
+      ],
+      "note": "",
+      "direct": false
+    },
+    "234": {
+      "id": "92d424ab042f5b598d4890586bf527a3",
+      "guide": "G30",
+      "pages": [
+        10
+      ],
+      "note": "",
+      "direct": false
+    },
+    "235": {
+      "id": "7ca94f82e6580ccb3a9a8bae40eb9a70",
+      "guide": "G30",
+      "pages": [
+        11
+      ],
+      "note": "",
+      "direct": false
+    },
+    "236": {
+      "id": "01fb789f1eff2ce19cc232a4020ab2a2",
+      "guide": "G30",
+      "pages": [
+        13
+      ],
+      "note": "",
+      "direct": false
+    },
+    "246": {
+      "id": "620b082844a9f4cf61c313f7289c1fc8",
+      "guide": "G26",
+      "pages": [
+        5
+      ],
+      "note": "Le guide cite les services publics et présente une situation de lecture en A2. A1 reste à vérifier.",
+      "direct": false
+    },
+    "252": {
+      "id": "e0ee29497b53adfe4f2a76e6c02858d0",
+      "guide": "G07",
+      "pages": [
+        8
+      ],
+      "note": "Le guide présente le monde hispanique sans indiquer les séries de terminale concernées.",
+      "direct": false
+    },
+    "253": {
+      "id": "77d1afe80c27672ac62c47ea430ec7da",
+      "guide": "G07",
+      "pages": [
+        9
+      ],
+      "note": "",
+      "direct": false
+    },
+    "257": {
+      "id": "ca867f9eeb5c153167dd36ca7250208b",
+      "guide": "G25",
+      "pages": [
+        8
+      ],
+      "note": "Le programme évoque conflits ou environnement sans attribuer chaque structure grammaticale à une série.",
+      "direct": false
+    },
+    "258": {
+      "id": "27c2d001fb6b6a1dcd1005ef13db544b",
+      "guide": "G25",
+      "pages": [
+        8
+      ],
+      "note": "Le programme évoque conflits ou environnement sans attribuer chaque structure grammaticale à une série.",
+      "direct": false
+    },
+    "263": {
+      "id": "b0fe9208b12db1816499098d6355c7ba",
+      "guide": "G08",
+      "pages": [
+        8
+      ],
+      "note": "",
+      "direct": false
+    },
+    "264": {
+      "id": "2e489ee1c880d7e5bdf0f3413701cc3c",
+      "guide": "G08",
+      "pages": [
+        10
+      ],
+      "note": "",
+      "direct": false
+    },
+    "265": {
+      "id": "48ba1db5cfc02d57f39578d25ae429e1",
+      "guide": "G08",
+      "pages": [
+        11
+      ],
+      "note": "",
+      "direct": false
+    },
+    "266": {
+      "id": "02cafa76030f973cfad80bd2d6e98656",
+      "guide": "G08",
+      "pages": [
+        29
+      ],
+      "note": "",
+      "direct": false
+    },
+    "285": {
+      "id": "30f0dd0cc4bec6a775589296a34017e2",
+      "guide": "G06",
+      "pages": [
+        11
+      ],
+      "note": "",
+      "direct": false
+    },
+    "286": {
+      "id": "af4d0b187595ea9f037e2808200b2c71",
+      "guide": "G06",
+      "pages": [
+        11
+      ],
+      "note": "",
+      "direct": false
+    },
+    "291": {
+      "id": "738c4aa0d0f7d52a5fa700103f1d365c",
+      "guide": "G17",
+      "pages": [
+        15
+      ],
+      "note": "Le guide propose une répartition horaire. Consulter la progression annuelle pour le calendrier applicable.",
+      "direct": false
+    },
+    "297": {
+      "id": "6c18ecc0ad20b9edbe56a83e715a1d3c",
+      "guide": "G28",
+      "pages": [
+        9
+      ],
+      "note": "Exemple de répartition des activités. Le décompte des séances ne constitue pas une compétence motrice.",
+      "direct": false
+    },
+    "298": {
+      "id": "1e8d3d5a45d6744ace2ee0ce3656e10d",
+      "guide": "G28",
+      "pages": [
+        10
+      ],
+      "note": "",
+      "direct": false
+    },
+    "299": {
+      "id": "ed66ce5770a0c621901849878d62210f",
+      "guide": "G28",
+      "pages": [
+        4
+      ],
+      "note": "",
+      "direct": false
+    },
+    "300": {
+      "id": "4552e152394267a4f966e741217c2a27",
+      "guide": "G28",
+      "pages": [
+        5,
+        6
+      ],
+      "note": "",
+      "direct": false
+    },
+    "301": {
+      "id": "cccd093cabd6a3baebadcae04412ccab",
+      "guide": "G28",
+      "pages": [
+        6
+      ],
+      "note": "",
+      "direct": false
+    },
+    "302": {
+      "id": "c9dea2ceb7e4b2f6c19abc1b36ac2919",
+      "guide": "G28",
+      "pages": [
+        16,
+        18
+      ],
+      "note": "",
+      "direct": false
+    },
+    "303": {
+      "id": "41be0d385ee4f0805d93b6a9f33ec1bc",
+      "guide": "G28",
+      "pages": [
+        7
+      ],
+      "note": "",
+      "direct": false
+    },
+    "388": {
+      "id": "f440a33ad6c69db023f5c9a19cc0ca40",
+      "guide": "G11",
+      "pages": [
+        9
+      ],
+      "note": "",
+      "direct": false
+    },
+    "393": {
+      "id": "2c00c22084960129a36f9f1ee0c7597a",
+      "guide": "G30",
+      "pages": [
+        19
+      ],
+      "note": "",
+      "direct": false
+    },
+    "397": {
+      "id": "6e69a305dae2b7341383919e31e92338",
+      "guide": "G26",
+      "pages": [
+        12
+      ],
+      "note": "",
+      "direct": false
+    },
+    "401": {
+      "id": "1f313d07ca6e00e967ce1fdfc1973d68",
+      "guide": "G07",
+      "pages": [
+        9
+      ],
+      "note": "",
+      "direct": false
+    },
+    "402": {
+      "id": "1f19fb342469093025ff30cdb410c6fc",
+      "guide": "G07",
+      "pages": [
+        10
+      ],
+      "note": "",
+      "direct": false
+    },
+    "405": {
+      "id": "deeaf7370a8c28ab8c9e535684c2469f",
+      "guide": "G25",
+      "pages": [
+        8
+      ],
+      "note": "Le programme évoque conflits ou environnement sans attribuer chaque structure grammaticale à une série.",
+      "direct": false
+    },
+    "409": {
+      "id": "775fcade558c7f8bbd8d742ddbbe82da",
+      "guide": "G08",
+      "pages": [
+        9
+      ],
+      "note": "",
+      "direct": false
+    },
+    "410": {
+      "id": "fc5a1f4e976d622b78c8a1bea41d2ff5",
+      "guide": "G08",
+      "pages": [
+        29
+      ],
+      "note": "",
+      "direct": false
+    },
+    "418": {
+      "id": "968d7a99fe3476243bb79ccd400281b4",
+      "guide": "G06",
+      "pages": [
+        11
+      ],
+      "note": "",
+      "direct": false
+    },
+    "423": {
+      "id": "6f0c4c2525bcc43e46725bdf4e47bdf3",
+      "guide": "G17",
+      "pages": [
+        20
+      ],
+      "note": "L’observation est prévue dans la situation de combat. Elle ne remplace pas une pratique encadrée.",
+      "direct": false
+    },
+    "424": {
+      "id": "2af7b137317de189d5912e2f02206515",
+      "guide": "G17",
+      "pages": [
+        22
+      ],
+      "note": "",
+      "direct": false
+    },
+    "425": {
+      "id": "ba849df521e6487a62a223ddb01b0914",
+      "guide": "G28",
+      "pages": [
+        13
+      ],
+      "note": "",
+      "direct": false
+    },
+    "426": {
+      "id": "c058ddc9c9763e4ea2b90172342a1450",
+      "guide": "G28",
+      "pages": [
+        18
+      ],
+      "note": "",
+      "direct": false
+    },
+    "463": {
+      "id": "c10d7fbf12411a53893a0f9548478f7f",
+      "guide": "G21",
+      "pages": [
+        9,
+        11,
+        23
+      ],
+      "note": "Le guide demande de reconnaître les deux forces en équilibre, d’établir la condition de flottaison et de calculer les énergies cinétique, potentielle et mécanique.",
+      "direct": true
+    },
+    "464": {
+      "id": "5f0aabc24b91e62f1b64d6e36b8ee2ac",
+      "guide": "G21",
+      "pages": [
+        9,
+        22,
+        23
+      ],
+      "note": "Le guide demande de représenter la poussée, de mesurer la différence de poids et de relier le liquide déplacé à son poids.",
+      "direct": true
+    },
+    "466": {
+      "id": "8d3cf16beae8844aa08d7638d6026c95",
+      "guide": "G21",
+      "pages": [
+        9,
+        13,
+        30
+      ],
+      "note": "Les relations entre poids et masse et l’identification des gaz aux électrodes sont deux habiletés de troisième.",
+      "direct": true
+    },
+    "469": {
+      "id": "323951dcee33da37c7db954663c0f675",
+      "guide": "G01",
+      "pages": [
+        6
+      ],
+      "note": "La vue d’ensemble distingue les classes. Elle ne suffit pas à rattacher ces opérations élémentaires à la troisième.",
+      "direct": false
+    },
+    "470": {
+      "id": "2bc55c30c76bc6f3df37e307f6c8dd02",
+      "guide": "G01",
+      "pages": [
+        6
+      ],
+      "note": "La vue d’ensemble distingue les classes. Elle ne suffit pas à rattacher ces opérations élémentaires à la troisième.",
+      "direct": false
+    },
+    "484": {
+      "id": "68c7191299954b195b0637ed28dcea6f",
+      "guide": "G21",
+      "pages": [
+        21,
+        22
+      ],
+      "note": "La masse volumique est explicitement étudiée. La différence de niveaux dans une éprouvette est un outil de mesure préparatoire.",
+      "direct": false
+    },
+    "485": {
+      "id": "85a6b5a510ca8a4a3c9d33ed930c657c",
+      "guide": "G21",
+      "pages": [
+        21
+      ],
+      "note": "Le guide demande de donner les expressions de la masse volumique et de la densité. Le calcul relie ces deux grandeurs pour un matériau.",
+      "direct": true
+    },
+    "488": {
+      "id": "827690b89211a5ab85b9fc8cd40b1bbe",
+      "guide": "G21",
+      "pages": [
+        22
+      ],
+      "note": "Le guide prescrit deux mesures au dynamomètre, dans l’air et sous immersion, puis leur différence pour déterminer la poussée.",
+      "direct": true
+    },
+    "489": {
+      "id": "f8de07bfd7588d3e61094eb3cdf8557d",
+      "guide": "G21",
+      "pages": [
+        22,
+        23
+      ],
+      "note": "Le poids du liquide déplacé détermine la poussée. La condition de flottaison relie celle-ci au poids du solide.",
+      "direct": true
+    },
+    "509": {
+      "id": "47bb1356ff90d41cf1f77b53fcfb9e1c",
+      "guide": "G03",
+      "pages": [
+        1,
+        15,
+        16
+      ],
+      "note": "La réunion et le contraire figurent p. 15. Le document porte A2 en couverture et A1 dans le tableau p. 16. Faire confirmer la série.",
+      "direct": false
+    },
+    "510": {
+      "id": "464b826e950a29a04a2e79993f32b418",
+      "guide": "G03",
+      "pages": [
+        7
+      ],
+      "note": "La progression pluriannuelle ne prouve pas que le calcul de combinaisons soit exigé en terminale A2.",
+      "direct": false
+    },
+    "518": {
+      "id": "57bc335d2c88c54ef913b2edcc5f932a",
+      "guide": "G23",
+      "pages": [
+        8
+      ],
+      "note": "La terminale C demande explicitement d’appliquer le théorème de l’énergie cinétique. Déduire le travail des frottements du bilan des travaux applique ce théorème.",
+      "direct": true
+    },
+    "571": {
+      "id": "d2be021a1af482baf1b62fbc67bfb0f2",
+      "guide": "G17",
+      "pages": [
+        11
+      ],
+      "note": "La rubrique générale sur les sauts ne suffit pas à certifier une performance au triple saut.",
+      "direct": false
+    },
+    "578": {
+      "id": "df5831dc2f41c2e3780adddb225b06e0",
+      "guide": "G26",
+      "pages": [
+        11
+      ],
+      "note": "",
+      "direct": false
+    }
+  }
+}

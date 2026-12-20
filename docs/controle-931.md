@@ -1,29 +1,33 @@
 # Relecture de la banque Android
 
-Le lot `6e76dae85ebfd7c346ee36a77a17f588a10b863865fafffca2a22a5ee09cb170` contient 931 activités. Ce relevé ne décerne aucun visa. Il compare les rubriques des progressions et guides aux activités visibles par profil dans Flutter.
+Le lot `4ca7472faa3302dbeaaec5b8899bddbd64901bdadd60c76f5f6aa4eef9e05eec` contient 931 activités. Aucun visa n’est délivré par cette comparaison des progressions et guides aux contenus visibles dans Flutter.
 
 | Groupe | Direct | Partiel | Non repéré | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Cours | 307 | 132 | 160 | 599 |
-| Ateliers | 119 | 180 | 33 | 332 |
-| Ensemble | 426 | 312 | 193 | 931 |
+| Cours | 321 | 122 | 156 | 599 |
+| Ateliers | 204 | 109 | 19 | 332 |
+| Ensemble | 525 | 231 | 175 | 931 |
 
-Le contrôle par profil fait passer 72 cours du statut direct au statut partiel. Pour 58 cours, aucune série explicite ne couvre tous les profils affichés. Pour 14 autres, la mention A seule ne permet pas de conclure pour A1 et A2. Les rattachements reposent sur les index éditoriaux et sur les familles de titres des ateliers. Une notion repérée ne garantit ni la justesse des solutions ni la couverture complète du programme.
+Le lot initial 6e76dae85ebfd7c3 comptait 426 correspondances directes, 312 partielles et 193 non repérées. Parmi les 505 dernières, 87 partielles et 12 non repérées disposent maintenant d’une justification directe. Six activités supplémentaires passent de non repéré à partiel. Le classeur retrace ces changements par identifiant stable. La portée réelle des séries affichées a été vérifiée avec le filtre Flutter. Un appui ne peut devenir direct par l’ajout d’une carte que si l’énoncé et la solution correspondent au problème de transfert et que les références couvrent tous les profils concernés.
+
+La banque conserve les 599 contenus de cours et complète leur dossier documentaire. 296 ateliers comportent des modifications pédagogiques dont 204 parmi les 505 du suivi. Les 92 autres ont bénéficié des mêmes corrections de questions et de distracteurs. Les deux activités sur l’inductance et celle sur les limites en troisième ont été remplacées, à partir des mêmes sources, par la combustion du fer, la poussée d’Archimède et le calcul littéral. Les 150 cartes de transfert accompagnent un rappel par un problème résolu. Le bilan ne vaut ni approbation de la justesse des solutions ni couverture exhaustive du programme.
 
 ## Priorités de relecture
 
-- Filtrer les ateliers de troisième sur « Non repéré ». Vérifier en priorité les deux exercices sur l’inductance de bobines et celui sur la limite de 3 + 1/x. Les références identifiées concernent la terminale.
-- Obtenir les programmes correspondant aux séries techniques et à l’informatique. Un annuaire de séries ne suffit pas pour valider une compétence.
-- Relire les énoncés et les corrigés. Les contrôles automatiques couvrent les choix, les indices de réponse et la présence des explications pour 1 002 QCM et 763 réponses courtes.
-- Rattacher chaque décision à l’empreinte du contenu. Le registre produit contient uniquement des lignes A_RELIRE. Le conserver séparément des décisions signées. Les identifiants locaux et serveur peuvent différer.
+- Vérifier les 231 rapprochements partiels, notamment les mentions globales de terminale sans détail des séries et les activités diffusées en E en plus de C et D.
+- Obtenir les référentiels de spécialité. Consulter les contrôles proposés pour les 156 cours sans correspondance dans `content/dpfc/technical_review.csv`. Les 19 ateliers sans référence suffisante comprennent 18 spécialités et une conversion binaire en troisième.
+- Relire les 1 002 QCM et 763 réponses courtes. Le contrôle automatique vérifie la structure, les choix et la présence des explications.
+- Conserver les décisions signées séparément du registre vierge produit pour chaque lot. Une modification du contenu exige une nouvelle décision.
 
 ## Reproduire
 
-Depuis la racine avec Python 3.12 et Dart 3.10.8, choisir un dossier de sortie neuf. La vérification en ligne requiert PyMuPDF et l’accès aux 19 PDF officiels. Le classeur se construit séparément à partir des index du dépôt.
+Depuis la racine avec Python 3.12 et Dart 3.10.8, choisir un dossier de sortie neuf. La vérification en ligne requiert PyMuPDF et l’accès aux progressions et guides officiels. Le classeur se construit séparément à partir des index du dépôt.
 
 ```sh
 python -m pip install openpyxl==3.1.5 pymupdf
 python -m ops.dpfc_base --online
+python -m ops.dpfc_base --online --guides
+python -m ops.dpfc_technical --online
 python -m ops.national_review ../registre-relecture
 ```
 

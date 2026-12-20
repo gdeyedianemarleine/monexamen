@@ -87,12 +87,18 @@ def identity(row):
                        quiz['text'],quiz['options'][quiz['answer']],gap['text'],gap['answer'])
 
 
+def revise(row):
+    """Apply reviewed corrections before deriving identities or exporting cards."""
+    from . import fix_bepc, fix_workshop_content, transfer
+    return transfer.fix(fix_workshop_content.fix(fix_bepc.fix(row)))
+
+
 def transform(inbox, records, state, pack, texts=None):
     """Reconcile membership. A Drive ID can now own several shared workshops."""
     if not records:
         raise ValueError('Inventaire vide')
     previous = state['items']
-    existing = {r['id']:r for r in pack['lessons']}
+    existing = {r['id']:revise(r) for r in pack['lessons']}
     core_ids = state.get('core')
     if core_ids is None:
         managed = {k for v in previous.values() for k in lesson_ids(v)}
@@ -143,6 +149,7 @@ def transform(inbox, records, state, pack, texts=None):
                     for lesson in generate_many(text,level,series,subject,digest):
                         if (lesson['content']['level'], sorted(lesson['series']), lesson['content']['subject']) != (level, sorted(series), subject):
                             raise ValueError('Classe incorrecte')
+                        lesson = revise(lesson)
                         signature = identity(lesson)
                         # Avoid a collision when a shared template targets different classes.
                         lid = identities.setdefault(signature,signature[:32])

@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 import re
 
+from .fix_bepc import for_source
 from .drive_lesson import SUBJECTS, generate, _numerical, _passages, _recall
 from .workshops import TRACKS, block, digest as hash_text, plain
 
@@ -202,6 +203,17 @@ def generate_many(text: str, level: str, series: list[str], subject: str, digest
     for title, intro, question, back, quiz, value, unit, reason, gap, answer, why in _application(words,subject,n):
         options = [f'{x} {unit}'.strip() for x in (value,value+1,value*2+1)]
         applications.append(_row(metadata,(title,intro,question,back,quiz,options,reason,gap,str(answer),why,intro)))
+    if level == 'BEPC':
+        # The term “magnétique” also occurs in oxidation and ordinary force
+        # problems. Likewise, “limite” need not refer to calculus. Never
+        # assign an advanced template on the strength of such words alone.
+        applications = [for_source(row, digest) for row in applications]
+        excluded = {'Bobine', 'Auto-induction', 'Intégrateur', 'Noyaux', 'Limite'}
+        def supported(row):
+            return row['content']['title'].partition(' · ')[0] not in excluded
+
+        rows = [row for row in rows if supported(row)]
+        applications = [row for row in applications if supported(row)]
     matches = []
     for lv,sub,pattern,fields in _RULES:
         if (lv,sub)==(level,subject):
@@ -218,7 +230,12 @@ def generate_many(text: str, level: str, series: list[str], subject: str, digest
     if len(rows) < 2 and digest not in _KNOWN:
         # This branch is restricted to new, screened, readable passages. Never
         # reproduce the unedited multi-page OCR of a historical document.
-        clean = [s for s in lines if not re.search(
+        eligible = lines
+        if level == 'BEPC' and subject in ('Mathématiques', 'Physique-Chimie'):
+            # Do not reintroduce an advanced lesson through the quotation fallback.
+            advanced = r'\b(?:inductance|auto induction|bobine|integrateur|radioactiv|asymptote|limite|continuite)'
+            eligible = [s for s in lines if not re.search(advanced, plain(s))]
+        clean = [s for s in eligible if not re.search(
             r'\b(?:élève|professeur|candidat|registre|contact|domicile|inscription|nom|prénom|student|address|phone)\b'
             r'|\d{5,}|[\[\]\\]', s, re.I)]
         if not clean:

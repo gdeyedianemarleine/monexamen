@@ -51,10 +51,38 @@ class WorkshopMappingTest(unittest.TestCase):
         ref = self.ref("Prédire l’attraction gravitationnelle", "BAC", series=["C", "D", "E"])
         self.assertEqual(ref["status"], "partiel")
         self.assertEqual(ref["tracks"], ["C"])
-        self.assertTrue(ref["urls"][0].endswith("#page=10"))
+        self.assertTrue(ref["urls"][0].endswith("#page=8"))
         ref = self.ref("Limite", "BAC", "Mathématiques", ["A", "A1", "A2", "C", "D", "E"])
         self.assertEqual(ref["tracks"], ["A1", "A2", "C", "D"])
         self.assertEqual(ref["status"], "partiel")
+
+    def test_support_pages(self):
+        for title, pages in {
+            "Vitesse": [7, 7], "Circuit": [17, 15], "Pesanteur": [9, 8],
+            "Volume": [27, 24], "Conversions de kg en g": [27, 24],
+            "Lumière": [22, 19], "Énergie électrique": [19, 17],
+            "Mesurer une période": [16, 14],
+        }.items():
+            with self.subTest(title=title):
+                ref = self.ref(title, "BAC", series=["C", "D"])
+                self.assertEqual(ref["status"], "partiel")
+                self.assertEqual(ref["tracks"], ["C", "D"])
+                for s, url, page in zip(ref["tracks"], ref["urls"], pages):
+                    self.assertTrue(url.endswith(f"Terminale%20{s}.pdf#page={page}"))
+        ref = self.ref("Distributivité", "BAC", "Mathématiques", ["A1", "A2", "C", "D", "E"])
+        self.assertEqual(ref["status"], "partiel")
+        self.assertEqual(ref["tracks"], ["A1", "A2", "C", "D"])
+        self.assertEqual([int(url.split("#page=")[1]) for url in ref["urls"]], [9, 9, 13, 14])
+
+    def test_technical_evidence(self):
+        ref = self.ref("Partager une imprimante sur un réseau local", subject="Informatique")
+        self.assertTrue(ref["urls"][0].endswith("/programme-TICE.pdf#page=38"))
+        ref = self.ref("Décoder un nombre binaire", subject="Informatique")
+        self.assertEqual(ref["status"], "non_repere")
+        for track in ("GC2", "G2", "F", "F4", "B"):
+            ref = self.ref("Pythagore", "BAC", "Mathématiques", [track])
+            self.assertEqual(ref["status"], "non_repere")
+            self.assertEqual(ref["tracks"], [])
 
     def test_duplicates(self):
         with self.assertRaises(ValueError):

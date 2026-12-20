@@ -28,7 +28,7 @@ jobs:
         with:
           sdk: '3.10.8'
       - run: python -m pip install openpyxl==3.1.5
-      - run: python -m unittest -q test_dpfc_base test_dpfc_workshops test_national_review ops.test_phone_bank
+      - run: python -m unittest -q test_dpfc_base test_dpfc_workshops test_dpfc_technical test_transfer test_national_review ops.test_phone_bank ops.test_fix_workshop_content
       - run: python -m ops.national_review rapport
       - uses: actions/upload-artifact@v6
         with:
