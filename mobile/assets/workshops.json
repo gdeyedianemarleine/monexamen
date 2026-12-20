@@ -4963,6 +4963,168 @@
     ],
     "source": "Atelier MISSION"
    }
+  },
+  {
+   "id": "cdaa569de129aa8db762c61c9fdd251d",
+   "series": [
+    "C",
+    "D",
+    "E"
+   ],
+   "version": 3855055,
+   "content": {
+    "title": "Auto-induction · énergie d’une bobine",
+    "subject": "Physique-Chimie",
+    "skill": "Maîtriser la notion « Auto-induction · énergie d’une bobine ».",
+    "level": "BAC",
+    "schema": 1,
+    "blocks": [
+     {
+      "type": "text",
+      "id": "text",
+      "schema": 1,
+      "settings": {},
+      "data": {
+       "text": "Une bobine d’inductance 100 mH emmagasine de l’énergie lorsque le courant la traverse. En joules, E = L × I² / 2 avec L en henrys et I en ampères."
+      },
+      "alt": ""
+     },
+     {
+      "type": "card",
+      "id": "card",
+      "schema": 1,
+      "settings": {},
+      "data": {
+       "text": "Quel effet a le doublement de l’intensité sur cette énergie à inductance constante ?",
+       "answer": "Elle est multipliée par quatre, car le courant intervient au carré."
+      },
+      "alt": ""
+     },
+     {
+      "type": "choice",
+      "id": "choice",
+      "schema": 1,
+      "settings": {
+       "points": 1
+      },
+      "data": {
+       "text": "Pour une inductance de 100 mH et un courant de 2 A, quelle énergie est stockée ?",
+       "options": [
+        "200 mJ",
+        "100 mJ",
+        "400 mJ"
+       ],
+       "answer": 0,
+       "feedback": "E = 100 × 2² / 2 = 200 mJ. Le préfixe milli correspond à un millième."
+      },
+      "alt": ""
+     },
+     {
+      "type": "gap",
+      "id": "gap",
+      "schema": 1,
+      "settings": {
+       "points": 1
+      },
+      "data": {
+       "text": "La même bobine de 100 mH est parcourue par un courant de 4 A. E = ____ mJ.",
+       "answer": "800",
+       "feedback": "E = 100 × 4² / 2 = 800 mJ."
+      },
+      "alt": ""
+     },
+     {
+      "type": "summary",
+      "id": "summary",
+      "schema": 1,
+      "settings": {},
+      "data": {
+       "text": "À courant constant, doubler l’inductance double l’énergie. À inductance constante, doubler le courant quadruple l’énergie."
+      },
+      "alt": ""
+     }
+    ],
+    "source": "Atelier MISSION"
+   }
+  },
+  {
+   "id": "ef480944fb75bcd9bac9428293a2d6d3",
+   "series": [],
+   "version": 127622358,
+   "content": {
+    "title": "Loupe et lentilles · faire la mise au point",
+    "subject": "Physique-Chimie",
+    "skill": "Maîtriser la notion « Loupe et lentilles · faire la mise au point ».",
+    "level": "BEPC",
+    "schema": 1,
+    "blocks": [
+     {
+      "type": "text",
+      "id": "text",
+      "schema": 1,
+      "settings": {},
+      "data": {
+       "text": "Une loupe utilise une lentille convergente. Si le texte est entre la lentille et son foyer, son image est droite, virtuelle et agrandie."
+      },
+      "alt": ""
+     },
+     {
+      "type": "card",
+      "id": "card",
+      "schema": 1,
+      "settings": {},
+      "data": {
+       "text": "Comment reconnaître une lentille convergente en verre dans l’air au toucher ?",
+       "answer": "Elle est plus épaisse au centre que sur les bords."
+      },
+      "alt": ""
+     },
+     {
+      "type": "choice",
+      "id": "choice",
+      "schema": 1,
+      "settings": {
+       "points": 1
+      },
+      "data": {
+       "text": "Une loupe a une distance focale de 8 cm. Où placer un timbre pour en voir une image droite et agrandie ?",
+       "options": [
+        "À 8 cm de la lentille",
+        "À 4 cm de la lentille",
+        "À 16 cm de la lentille"
+       ],
+       "answer": 1,
+       "feedback": "4 cm est inférieur à la distance focale de 8 cm. Le timbre se trouve entre le foyer et la lentille."
+      },
+      "alt": ""
+     },
+     {
+      "type": "gap",
+      "id": "gap",
+      "schema": 1,
+      "settings": {
+       "points": 1
+      },
+      "data": {
+       "text": "Pour lire de petits caractères à la loupe, on utilise une lentille ____.",
+       "answer": "convergente",
+       "feedback": "La lentille convergente permet de grossir les caractères."
+      },
+      "alt": ""
+     },
+     {
+      "type": "summary",
+      "id": "summary",
+      "schema": 1,
+      "settings": {},
+      "data": {
+       "text": "Pour observer à la loupe, rapproche la lentille du texte puis ajuste la distance. Ne regarde jamais le Soleil à travers une loupe."
+      },
+      "alt": ""
+     }
+    ],
+    "source": "Atelier MISSION"
+   }
   }
  ]
 }

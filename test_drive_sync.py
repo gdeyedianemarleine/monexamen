@@ -1,0 +1,81 @@
+import json
+import tempfile
+from hashlib import sha256
+from pathlib import Path
+import unittest
+from unittest.mock import patch
+
+from ops import drive_sync as sync
+
+
+class DriveSyncTests(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.inbox = Path(tmp.name)
+        (self.inbox/'files').mkdir()
+        self.feed = self.inbox/'pack.json'
+        self.state = self.inbox/'state.json'
+        self.initial = json.loads(sync.FEED.read_bytes())['lessons'][:1]
+        self.feed.write_text(json.dumps(dict(role=None, lessons=self.initial)))
+        self.state.write_text(json.dumps(dict(items={}, baseline=[])))
+        self.name = 'Terminale/F2/Électronique/Leçon.txt'
+        self.lines = 'Un conducteur ohmique de résistance 15 Ω est traversé par un courant électrique.'
+        self.records = {}
+
+    def update(self):
+        data = self.lines.encode()
+        digest = sha256(data).hexdigest()
+        (self.inbox/'files'/(digest+'.txt')).write_bytes(data)
+        self.records['private-id'] = dict(status='review', name=self.name, version=digest, sha256=digest)
+        self.run_batch()
+
+    def run_batch(self):
+        with patch.object(sync, 'collect', return_value=self.records):
+            sync.sync('private-folder', self.inbox, self.state, self.feed)
+        self.rows = json.loads(self.feed.read_bytes())['lessons']
+        for label in ('private-id', 'private-folder', 'Leçon.txt'):
+            self.assertNotIn(label, self.state.read_text()+self.feed.read_text())
+
+    def test_lifecycle(self):
+        self.update()
+        self.assertEqual(self.rows[-1]['series'], ['F2'])
+        self.assertEqual(self.rows[-1]['content']['subject'], 'Électronique')
+        before = self.feed.read_bytes()
+        self.records['private-id']['status'] = 'skipped'
+        self.run_batch()
+        self.assertEqual(self.feed.read_bytes(),before)
+        self.records['private-id']['status'] = 'unavailable'
+        self.run_batch()
+        self.assertEqual(self.feed.read_bytes(),before)
+        self.lines = self.lines.replace('15','16')
+        self.update()
+        self.assertNotEqual(self.feed.read_bytes(),before)
+        self.assertEqual(len(self.rows),2)
+        self.name = 'Troisième/Physique-Chimie/Leçon.txt'
+        self.update()
+        self.assertEqual(self.rows[-1]['series'],[])
+        self.assertEqual(self.rows[-1]['content']['level'],'BEPC')
+        self.records['copy'] = dict(self.records['private-id'])
+        self.run_batch()
+        self.assertEqual(len(self.rows),2)
+        self.records={'other':dict(name='Archive.zip',status='unsupported')}
+        self.run_batch()
+        self.assertEqual(self.rows,self.initial)
+
+    def test_quarantine(self):
+        for name in ['leçon.txt', 'Troisième/Terminale D/Physique-Chimie/Leçon.txt']:
+            self.name = name
+            self.update()
+            self.assertEqual(self.rows,self.initial)
+        self.name = 'Troisième/Physique-Chimie/Leçon.txt'
+        self.lines += ' Matricule 321XYZ'
+        self.update()
+        self.assertEqual(self.rows,self.initial)
+        self.assertNotIn('321XYZ',self.state.read_text()+self.feed.read_text())
+
+    def test_empty_snapshot(self):
+        before = self.feed.read_bytes()
+        with self.assertRaises(ValueError):
+            self.run_batch()
+        self.assertEqual(self.feed.read_bytes(),before)

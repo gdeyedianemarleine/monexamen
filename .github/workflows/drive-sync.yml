@@ -1,0 +1,71 @@
+name: Drive vers les ateliers
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/drive-sync.yml', 'ops/drive_*.py']
+concurrency:
+  group: drive-ateliers
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  import:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    outputs:
+      changed: ${{ steps.batch.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Installer les outils d’extraction
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils antiword tesseract-ocr-fra tesseract-ocr-eng
+      - name: Tester la chaîne pédagogique
+        run: python3 -m unittest discover -p 'test_drive_*.py'
+      - name: Collecter et transformer sans journaliser les documents
+        env:
+          MISSION_DRIVE_FOLDER: ${{ secrets.MISSION_DRIVE_FOLDER }}
+        run: python3 -m ops.drive_sync
+      - id: batch
+        run: |
+          if ! git diff --quiet -- offline/drive_sync.json mobile/assets/workshops.json; then
+            echo 'changed=true' >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/upload-artifact@v6
+        if: steps.batch.outputs.changed == 'true'
+        with:
+          name: ateliers
+          path: |
+            offline/drive_sync.json
+            mobile/assets/workshops.json
+          retention-days: 1
+          if-no-files-found: error
+  publish:
+    needs: import
+    if: needs.import.outputs.changed == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/download-artifact@v7
+        with:
+          name: ateliers
+          path: ${{ runner.temp }}/batch
+      - name: Publier les deux fichiers ensemble sans écraser une révision concurrente
+        run: |
+          for target in offline/drive_sync.json mobile/assets/workshops.json; do
+            cp "$RUNNER_TEMP/batch/$target" "$target"
+            git add -- "$target"
+          done
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Actualiser les ateliers pédagogiques du Drive"
+          git push origin HEAD:main
