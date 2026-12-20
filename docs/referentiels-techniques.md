@@ -54,3 +54,11 @@ Ces coordonnées sont des points d’entrée publics. Aucun courriel ni formulai
 python3 -B -m unittest test_official406
 python3 -B -c 'from ops.official406 import verify_pdfs; print(verify_pdfs())'
 ```
+
+## Catalogues complémentaires contrôlés
+
+- [DAIP](daip406.md) — quatre supports publics du CQP et limites pour le baccalauréat.
+- [IPNETP](ipnetp406.md) — réponses HTTP et limites de la consultation anonyme.
+- [EduWeb](eduweb406.md) — terminales B, F2, G1, G2, matières et cours dont l’accès nécessite une connexion.
+
+Ces catalogues précisent les pistes à suivre. Aucune correspondance par compétence supplémentaire n’a été déduite des seuls intitulés.
