@@ -1,0 +1,192 @@
+"""Build a version-specific, non-authorizing evidence workbook for the public bank.
+
+Run python -m ops.national_review OUTSIDE_DIRECTORY with Dart and openpyxl.
+The companion approvals CSV is blank. This command never writes authorizations.
+"""
+from collections import Counter
+from hashlib import sha256
+import argparse
+import json
+from pathlib import Path
+import subprocess
+import tempfile
+from urllib.parse import urlsplit
+
+from approvals import digest, template
+from .drive_sync import validate
+
+ROOT = Path(__file__).resolve().parents[1]
+TITLES = {'direct':'Direct', 'partiel':'Partiel', 'non_repere':'Non repéré'}
+
+
+def read(path):
+    return json.loads(path.read_bytes())
+
+
+def load_bank():
+    manifest = read(ROOT/'offline/bank-feed.json')
+    key = manifest['sha256']
+    payload = (ROOT/'offline'/(key+'.json')).read_bytes()
+    if sha256(payload).hexdigest()!=key or len(payload)!=manifest['size']:
+        raise ValueError('Lot incohérent')
+    pack = json.loads(payload)
+    validate(pack['workshops'])
+    rows = pack['lessons'] + pack['workshops']['lessons']
+    if len({r['id'] for r in rows})!=len(rows) or len({digest(r['content']) for r in rows})!=len(rows):
+        raise ValueError('Doublon de document ou de version')
+    return key,pack
+
+
+def check_questions(doc):
+    counts=Counter()
+    for block in doc['blocks']:
+        kind=block['type']
+        if kind not in ('choice','gap'):
+            continue
+        data=block['data']
+        if not data['text'].strip() or not data['feedback'].strip():
+            raise ValueError('Énoncé ou explication absent')
+        answer=data['answer']
+        if kind=='choice':
+            choices=[s.strip().casefold() for s in data['options']]
+            if (type(answer)!=int or not 0<=answer<len(choices) or len(choices)<2
+                    or '' in choices or len(set(choices))!=len(choices)):
+                raise ValueError('QCM incohérent')
+        elif not isinstance(answer,str) or not answer.strip():
+            raise ValueError('Réponse courte invalide')
+        counts[kind]+=1
+    if not counts['choice']:
+        raise ValueError('Quiz manquant')
+    return counts
+
+
+def audit_bank(pack,profiles):
+    from . import dpfc_base, dpfc_workshops
+    ws=pack['workshops']['lessons']
+    refs={**dpfc_base.audit(pack['lessons']), **dpfc_workshops.audit(ws)}
+    rows=pack['lessons']+ws
+    if set(refs)!={r['id'] for r in rows} or set(profiles)!=set(refs):
+        raise ValueError('Références ou profils incomplets')
+    records=[]
+    for i,r in enumerate(rows):
+        doc=r['content']
+        if any(doc[field].lstrip().startswith(('=', '+', '-', '@')) for field in ('subject','level','title')):
+            raise ValueError('Valeur incompatible avec le registre CSV')
+        ref=refs[r['id']]
+        status=ref['status']
+        if status not in TITLES or not ref['topic'].strip():
+            raise ValueError('Justification requise')
+        urls=list(dict.fromkeys(ref['urls']))
+        if any(urlsplit(u).scheme!='https' for u in urls):
+            raise ValueError('Lien invalide')
+        actual=profiles[r['id']]
+        if not actual:
+            raise ValueError('Aucun profil élève')
+        tracks=set(ref.get('tracks',[]))
+        missing=[s for s in actual if s!='3e' and s not in tracks]
+        if status=='direct' and (not urls or missing):
+            status='partiel' if urls else 'non_repere'
+        counts=check_questions(doc)
+        records.append(dict(id=r['id'],digest=digest(doc),type='Cours' if i<len(pack['lessons']) else 'Atelier',
+                            level=doc['level'],subject=doc['subject'],title=doc['title'],status=status,
+                            actual=actual,missing=missing,topic=ref['topic'],urls=urls,
+                            choice=counts['choice'],gap=counts['gap']))
+    return records
+
+
+def workbook(key,records,path):
+    from openpyxl import Workbook
+    from openpyxl.styles import Font,PatternFill,Alignment
+    from openpyxl.utils import get_column_letter
+    book=Workbook()
+    book.remove(book.active)
+
+    def table(name,title,subtitle,widths,columns,rows):
+        sheet=book.create_sheet(name)
+        sheet.freeze_panes='C4'
+        sheet.sheet_view.showGridLines=False
+        sheet.sheet_properties.tabColor='236D72'
+        sheet.print_title_rows='1:3'
+        sheet.page_setup.orientation='landscape'
+        sheet.page_setup.fitToWidth=1
+        sheet.page_setup.fitToHeight=0
+        sheet.sheet_properties.pageSetUpPr.fitToPage=True
+        for i,width in enumerate(widths,1):
+            sheet.column_dimensions[get_column_letter(i)].width=width
+        for i,txt in enumerate((title,subtitle),1):
+            sheet.merge_cells(start_row=i,end_row=i,start_column=1,end_column=len(columns))
+            cell=sheet.cell(i,1,txt)
+            cell.font=Font(size=15 if i==1 else 11,bold=True,color='FFFFFF')
+            cell.fill=PatternFill('solid',fgColor='222449' if i==1 else '494492')
+            cell.alignment=Alignment(vertical='center',indent=1,wrap_text=True)
+            sheet.row_dimensions[i].height=36
+        sheet.append(columns)
+        for row in rows:
+            sheet.append(row)
+        for line in sheet.iter_rows(min_row=3):
+            n=line[0].row
+            height=36
+            for c,w in zip(line,widths):
+                text=str(c.value or '')
+                if isinstance(c.value,str):
+                    c.data_type='s'
+                link=text.startswith('https://')
+                if link:
+                    c.hyperlink=text
+                    c.value='Ouvrir la référence'
+                fill='ECF1F8' if n%2==0 else 'FFFFFF'
+                fill={'Direct':'CEEFE1','Partiel':'FFF0C1','Non repéré':'FCE0DA'}.get(text,fill)
+                c.fill=PatternFill('solid',fgColor='176862' if n==3 else fill)
+                c.font=Font(bold=n==3 or c.column==1,color='FFFFFF' if n==3 else '354EB8' if link else '212342',underline='single' if link else None)
+                c.alignment=Alignment(vertical='center',indent=1,wrap_text=True)
+                if not link:
+                    height=max(height,18*(1+len(text)//max(1,int(.77*w)))+5)
+            sheet.row_dimensions[n].height=min(390,height)
+        sheet.auto_filter.ref=f'A3:{get_column_letter(len(columns))}{sheet.max_row}'
+        return sheet
+
+    groups=[('Total',records)]+[(t,[r for r in records if r['type']==t]) for t in ['Cours','Atelier']]
+    groups.extend((s,[r for r in records if r['subject']==s]) for s in sorted({r['subject'] for r in records}))
+    table('Bilan','MISSION   /   Rapprochement documentaire 2026–2027',
+          'Un rattachement direct concerne la notion et les classes identifiées. Aucun visa institutionnel n’est délivré par ce contrôle.',
+          [38,14,16,16,18,16,18],['Périmètre','Activités','Direct','Partiel','Non repéré','QCM','Réponses courtes'],
+          [[label,len(group),*[sum(x['status']==s for x in group) for s in TITLES],
+            sum(x['choice'] for x in group),sum(x['gap'] for x in group)] for label,group in groups])
+    cols=['Discipline','Activité','Type','Profil affiché','Rattachement','Séries sans preuve explicite','Justification et limites','Première référence','QCM','Exercices à trou','ID activité','SHA-256 du contenu']
+    table('Correspondances',f'{len(records)} activités   /   Lot {key[:16]}',
+          'La colonne des séries signale les écarts entre le filtre Android et les séries explicitement identifiées. Voir Sources pour les autres pages.',
+          [27,43,13,21,18,24,69,24,10,14,27,37],cols,
+          [[r['subject'],r['title'],r['type'],', '.join(r['actual']),TITLES[r['status']],', '.join(r['missing']),r['topic'],
+            next(iter(r['urls']),''),r['choice'],r['gap'],r['id'],r['digest']] for r in records])
+    table('Sources','Références par activité','Chaque ligne renvoie à une source consultée. Une source peut ne couvrir qu’une partie de l’activité.',
+          [29,44,22,22,25,60],['Discipline','Titre','Portée','Page PDF','Document','Adresse complète'],
+          [[r['subject'],r['title'],TITLES[r['status']],urlsplit(u).fragment.replace('page=',''),u,'URL  '+u]
+           for r in records for u in r['urls']])
+    table('Décisions requises','Décisions réservées à l’autorité compétente',
+          'Renseigner le registre CSV séparé après réception des décisions. Toute modification du contenu exige un nouveau contrôle.',
+          [32,88],['Contrôle','Interprétation'],[
+            ['Lot SHA-256',key],['Direct','Correspondance documentaire de la notion. Les solutions et la conformité pédagogique restent à relire.'],
+            ['Partiel','Exercice d’appui ou portée incomplète. Revoir les séries et la compétence enseignée.'],
+            ['Non repéré','Aucune correspondance suffisante dans les documents examinés. Obtenir le programme applicable au niveau et à la série.'],
+            ['Correction','La vérification technique porte sur la présence du corrigé, la structure et les choix distincts. La justesse scientifique, linguistique ou didactique nécessite une relecture.'],
+            ['Avis institutionnel','En attente. Aucun accord ne peut être déduit des couleurs ou du comptage.']])
+    book.save(path)
+
+
+def run(out):
+    key,pack=load_bank()
+    with tempfile.TemporaryDirectory() as tmp:
+        f=Path(tmp)/'profiles.json'
+        subprocess.run(['dart','ops/report_classes.dart',str(f)],cwd=ROOT,check=True)
+        records=audit_bank(pack,read(f))
+    out.mkdir(exist_ok=False,parents=True)
+    workbook(key,records,out/'MISSION-DPFC.xlsx')
+    with (out/'Registre-visas.csv').open('w',encoding='utf-8-sig',newline='') as file:
+        template([r['content'] for r in pack['lessons']+pack['workshops']['lessons']],file)
+    print(Counter((r['type'],r['status']) for r in records))
+
+
+if __name__=='__main__':
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('destination',type=Path)
+    run(parser.parse_args().destination)

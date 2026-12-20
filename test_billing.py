@@ -254,6 +254,31 @@ class BillingHTTPTests(unittest.TestCase):
         response.status = 403
         self.assertEqual(billing.merchant_status(), dict(connector=True, sales_switch=True, http=403))
 
+    @patch("billing.HTTPSConnection")
+    def test_admin_distinguishes_gateway_authentication_from_access_denied(self, connection):
+        # Production uses the API_SECRET spelling and checks the account before sales.
+        token = "fixture-admin-merchant-read-only-" * 2
+        secret = CONFIG["GENIUSPAY_SECRET_KEY"]
+        with patch.dict(os.environ, MISSION_ADMIN=token, MISSION_PASS_SALES="0",
+                        GENIUSPAY_SECRET_KEY="", GENIUSPAY_API_SECRET=secret):
+            for status in (401, 403):
+                with self.subTest(status=status):
+                    connection.reset_mock()
+                    gateway = connection.return_value
+                    response = gateway.getresponse.return_value
+                    response.status = status
+                    result = self.request("/api/operations", "POST",
+                                          json.dumps({"action": "merchantStatus"}),
+                                          Authorization="Bearer " + token)
+                    self.assertEqual(result, dict(connector=True, sales_switch=False,
+                                                   http=status, pass_courses=0))
+                    connection.assert_called_once()
+                    self.assertEqual(connection.call_args.args, ("api.geniuspay.ci",))
+                    gateway.request.assert_called_once_with("GET", "/v2/account", headers={
+                        "Authorization": "Bearer " + secret, "Accept": "application/json"})
+                    response.read.assert_not_called()
+                    gateway.close.assert_called_once()
+
     def test_webhook_and_direct_verification(self):
         from concurrent.futures import ThreadPoolExecutor
         from threading import Barrier
