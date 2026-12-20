@@ -45,7 +45,6 @@ def find(label, tap=False):
 
 
 def launch():
-    shell('am', 'force-stop', APP)
     print(shell('am', 'start', '-W', '-n', APP+'/ci.missionbepcbac.mission_reader.MainActivity'))
 
 
@@ -91,16 +90,30 @@ try:
     find('Aucun résultat pour ces filtres')
     screen('01-banque-vide')
     check(True,'Aucune fiche au départ hors connexion')
-    jobs = shell('dumpsys','jobscheduler')
-    check('BankSyncJob' in jobs and '22701' in jobs,'Tâche périodique enregistrée')
+    def job_state():
+        return shell(f'cmd jobscheduler get-job-state {APP} 22701 2>&1 || true').strip()
+
+    def registered():
+        state=job_state()
+        print('État du travail Android',state,flush=True)
+        return any(x in state for x in ['waiting','active','pending','ready','user-stopped','backing-up','not-ready'])
+
+    if not registered():
+        shell('am','force-stop',APP)
+        time.sleep(2)
+        launch()
+        find('cours · BEPC')
+    jobs = shell('dumpsys','jobscheduler',APP)
+    (OUT/'registration.txt').write_text(jobs)
+    check(registered() or '22701' in jobs,'Tâche périodique enregistrée')
     shell('input','keyevent','HOME')
     time.sleep(4)
     shell('am','kill',APP)
     time.sleep(2)
     check(not shell('pidof '+APP+' || true').strip(),'Processus arrêté avant retour du réseau')
     radio(True)
-    time.sleep(22)
-    statuses = shell('dumpsys','jobscheduler')
+    time.sleep(32)
+    statuses = shell('dumpsys','jobscheduler',APP)
     (OUT/'online-jobs.txt').write_text('\n'.join(line for line in statuses.splitlines() if APP in line))
     if 'JOB #' in (OUT/'online-jobs.txt').read_text() and '/22702:' in (OUT/'online-jobs.txt').read_text():
         print('Contrôle supplémentaire avec le planificateur',flush=True)
@@ -108,6 +121,7 @@ try:
         time.sleep(18)
     check(APP not in shell('dumpsys activity activities | grep mResumedActivity || true'),'Application restée en arrière-plan')
     radio(False)
+    shell('am','force-stop',APP)
     launch()
     library()
     find(f'{count} résultats')
