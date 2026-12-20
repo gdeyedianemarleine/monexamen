@@ -47,7 +47,6 @@ try:
     find('Enregistrer mon choix', True)
     find('Ateliers')
     screen('accueil')
-    launch()
     find('Ateliers', True)
     find('Pourquoi un objet flotte-t-il')
     screen('ateliers')
@@ -61,6 +60,11 @@ try:
     find('Elle augmente', True)
     find('Bravo')
     screen('correction')
+    launch()
+    find('cours · BEPC')
 finally:
-    screen('fin')
-    (OUT/'application.log').write_text(shell('logcat', '-d', '-s', 'flutter', 'AndroidRuntime'))
+    try:
+        screen('fin')
+        (OUT/'application.log').write_text(shell('logcat', '-d', '-s', 'flutter', 'AndroidRuntime'))
+    except subprocess.SubprocessError:
+        print('Émulateur indisponible pour la capture finale.')
