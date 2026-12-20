@@ -46,9 +46,7 @@ jobs:
           adb shell wm size 720x1600
           adb shell wm density 280
           adb shell input keyevent 82
-          adb root
           adb wait-for-device
-          adb shell id | grep 'uid=0'
           adb install package/MISSION-Sync-0.13.apk
           python3 ops/bank_device.py
       - uses: actions/upload-artifact@v6
