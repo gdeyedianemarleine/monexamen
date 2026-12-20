@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['offline/pages.json']
+    paths: ['offline/pages.json', 'ops/compact_pages.py']
 permissions:
   contents: read
 jobs:
@@ -19,3 +19,12 @@ jobs:
           path: scans
           key: pages-${{ hashFiles('offline/pages.json') }}
       - run: python3 ops/offline_scans.py fetch scans
+      - uses: actions/cache@v4
+        id: compact
+        with:
+          path: compact
+          key: compact-${{ hashFiles('offline/pages.json','ops/compact_pages.py') }}
+      - if: steps.compact.outputs.cache-hit != 'true'
+        run: |
+          python3 -m pip install Pillow==12.2.0 numpy==2.3.5
+          python3 ops/compact_pages.py scans compact
