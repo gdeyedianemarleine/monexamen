@@ -10,6 +10,7 @@ from pathlib import Path
 from urllib.request import urlopen
 
 from approvals import digest
+from .reinforcement import original
 
 URL = 'https://dpfc-ci.net/wp-content/uploads/dpfc_fichiers/2017-2018/Programmes/TICE/programme-TICE.pdf'
 SHA256 = '11f4f99a956c52b129171c01ab385e82be5f73580a45ae30353842b9be8385ca'
@@ -38,6 +39,7 @@ _EVIDENCE = {
 
 
 def lookup(row):
+    row = original(row)
     entry = _EVIDENCE.get(row.get('order'))
     doc = row.get('content')
     if (not entry or not isinstance(doc, dict) or doc.get('level') != 'BEPC'

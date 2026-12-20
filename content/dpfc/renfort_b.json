@@ -1,0 +1,429 @@
+{
+  "25122ea0e81bbf457bd0d5ccf55b15c1": [
+    "Sur deux crânes fossiles comparables, le trou occipital de K se trouve sous le crâne, près du centre de sa base. Celui de L est plus en arrière. Quelle interprétation reste prudente ?",
+    "La position observée chez K est compatible avec un port de tête redressé.",
+    "La position observée chez K démontre que K est un ancêtre direct de l’humain actuel.",
+    "La position observée chez L établit que L est le plus ancien des deux fossiles.",
+    "Le trou occipital marque la jonction du crâne et de la colonne vertébrale. Une position sous le crâne favorise l’équilibre de la tête sur une colonne verticale. Le bassin et les membres inférieurs apporteraient d’autres indices sur la locomotion. Ce caractère seul ne date pas un fossile."
+  ],
+  "bcfafc02546081d7c5c1e18af99f110e": [
+    "Un vélo vendu 50 000 F passe à 55 000 F. Le magasin baisse ensuite ce nouveau prix de 10 %. Quelle est la variation totale par rapport au prix de départ ?",
+    "Une baisse de 1 %",
+    "Une variation nulle",
+    "Une hausse de 1 %",
+    "La hausse de 5 000 F représente 10 % du prix initial. La réduction porte sur 55 000 F et vaut donc 5 500 F. Le prix final de 49 500 F est inférieur de 500 F au prix de départ. Le rapport 500 ÷ 50 000 vaut 0,01."
+  ],
+  "05c4712dbe8efc5c4816621dd0e0e56a": [
+    "Un club prévoit 45 membres au mois de rang 0, puis 6 membres de plus chaque mois. Au rang 4, il en compte 72. Quel est le résidu, défini comme l’effectif observé moins l’effectif prévu ?",
+    "+3 membres",
+    "−3 membres",
+    "+9 membres",
+    "La suite arithmétique est donnée par uₙ = 45 + 6n. Entre les rangs 0 et 4, on compte quatre augmentations. Le modèle prévoit 69 membres au rang 4. L’observation dépasse cette prévision de 72 − 69 = 3 membres."
+  ],
+  "eaa659961930e1013d452eb18c85b7bf": [
+    "Deux élèves entendent la même sonnerie. Le premier, qui attend la proclamation des résultats, signale une vive inquiétude. Le second, habitué au signal de fin de cours, reste calme. Quelle hypothèse ces témoignages invitent-ils à examiner ?",
+    "Le sens attribué au signal peut modifier la réponse émotionnelle.",
+    "Le son suffit à produire exactement la même émotion chez les deux élèves.",
+    "L’absence d’inquiétude prouve que le second élève n’a pas entendu le signal.",
+    "Les deux élèves ont perçu le signal, mais l’associent à des situations différentes. Les attentes et les souvenirs peuvent intervenir dans la réponse émotionnelle. Ces deux déclarations suggèrent une hypothèse que d’autres observations devront éprouver."
+  ],
+  "a94a7ddcbfaa8b2d7b913e4900ea26c5": [
+    "Un arbre évolutif proposé situe la séparation de la lignée du gorille et du groupe humain-chimpanzé à un nœud plus ancien que la séparation des lignées humaine et chimpanzée. Que prédit cet arbre ?",
+    "Les humains et les chimpanzés partagent entre eux un ancêtre commun plus récent qu’avec les gorilles.",
+    "Les chimpanzés vivant aujourd’hui sont les ancêtres directs des humains actuels.",
+    "Les trois lignées se sont séparées au même moment à partir d’un seul nœud.",
+    "En remontant le temps depuis les branches humaine et chimpanzée, on rencontre leur bifurcation avant celle qui réunit aussi le gorille. La parenté repose sur cet ordre des nœuds. Chaque espèce actuelle est placée à l’extrémité d’une branche."
+  ],
+  "1ddb76c0d93fbc1034652f258f7f520b": [
+    "Dans le modèle ABO classique, un parent est de groupe AB et l’autre de groupe O. Quels groupes sanguins sont possibles pour leur enfant ?",
+    "A ou B, chacun avec une probabilité de 1/2",
+    "AB ou O, chacun avec une probabilité de 1/2",
+    "A, B, AB ou O, chacun avec une probabilité de 1/4",
+    "Le parent AB transmet l’allèle A ou l’allèle B avec la même probabilité. Le parent de groupe O a le génotype OO et transmet toujours O. Les génotypes AO et BO donnent respectivement les groupes A et B."
+  ],
+  "ce64c7866807d08e40f4d6ebcda84a37": [
+    "Le ribosome commence à lire un ARN messager à partir du premier triplet de la séquence AUG – GCU – UAA – GCU. AUG code la méthionine, GCU l’alanine et UAA est un signal d’arrêt. Quel fragment produit cette traduction ?",
+    "Méthionine suivie d’alanine",
+    "Méthionine suivie de deux alanines",
+    "Alanine suivie de méthionine",
+    "Le ribosome lit les codons dans l’ordre indiqué. Les deux premiers apportent les acides aminés méthionine et alanine. Le codon UAA termine la traduction sans ajouter d’acide aminé. Le dernier GCU se trouve au-delà de cet arrêt."
+  ],
+  "45eb843ee87f10ad0a492cb2c224f237": [
+    "Deux techniques d’exploitation sont envisagées pour un même réservoir contenant initialement 360 000 m³ de pétrole. Le taux de récupération total passerait de 25 % à 35 %. Quel volume supplémentaire serait récupérable ?",
+    "36 000 m³",
+    "126 000 m³",
+    "90 000 m³",
+    "Les deux taux ont pour base le même volume en place. Les volumes récupérables sont 360 000 × 0,25 = 90 000 m³ et 360 000 × 0,35 = 126 000 m³. Leur différence de 36 000 m³ correspond à dix points de récupération supplémentaires."
+  ],
+  "92d424ab042f5b598d4890586bf527a3": [
+    "« Du fond du car, Yao aperçut un bras qui s’agitait sur le quai. Était-ce sa sœur ? La buée lui cachait le visage. » Quelle analyse du point de vue s’appuie le mieux sur cet extrait ?",
+    "Le lecteur partage momentanément les limites de la perception de Yao.",
+    "Le narrateur révèle la pensée de la personne restée sur le quai.",
+    "Yao raconte lui-même son départ à la première personne.",
+    "Le récit emploie le nom « Yao » et le pronom « lui ». La question et la buée limitent l’information à ce que Yao peut reconnaître depuis le car. La narration à la troisième personne permet ainsi une focalisation interne."
+  ],
+  "7ca94f82e6580ccb3a9a8bae40eb9a70": [
+    "Sur scène, la sœur demande « Tu as remis ma lettre ? » Le frère se tait, retire de sa poche une enveloppe encore fermée et la pose devant elle. Quelle fonction du silence la mise en scène suggère-t-elle ?",
+    "Le geste fournit une réponse implicite à la question.",
+    "Le silence annonce que la scène a changé de lieu.",
+    "Le geste permet de connaître le contenu exact de la lettre.",
+    "L’enveloppe que le frère a gardée laisse entendre qu’il ne l’a pas remise. L’action visible prend la place d’une réplique. Le spectateur peut interpréter la situation sans connaître le texte de la lettre."
+  ],
+  "01fb789f1eff2ce19cc232a4020ab2a2": [
+    "« Ici naît le sentier. / Ici s’éveille le marché. / Ici commence le voyage. » Quelle diction mettrait en relief l’anaphore et la progression des images ?",
+    "Séparer les vers par une courte pause et appuyer la reprise de « Ici ».",
+    "Lier systématiquement chaque « Ici » au dernier nom du vers précédent.",
+    "Accentuer uniquement les finales en effaçant les attaques de vers.",
+    "La reprise de « Ici » à l’ouverture des trois vers crée un point d’appui sonore. Une attaque régulière rend cette répétition audible. La diction peut ensuite distinguer le sentier, le marché et le voyage, qui élargissent la scène."
+  ],
+  "620b082844a9f4cf61c313f7289c1fc8": [
+    "A town opened a wheelchair-accessible entrance at its health centre in March. Nobody has measured the effect on attendance yet. Which sentence separates the completed action from a possible benefit?",
+    "The town opened a new entrance, which may improve access for wheelchair users.",
+    "The new entrance has already doubled attendance among wheelchair users.",
+    "The town may open an entrance in March if attendance increases.",
+    "Opened situe l’aménagement dans le passé. May suivi de la base verbale improve présente une amélioration possible. Le texte ne fournit aucune statistique de fréquentation et confirme que l’entrée est déjà ouverte."
+  ],
+  "69d3f95a7564843fa4db4d9453d4af06": [
+    "In a survey of 120 residents in one neighbourhood, 45 said they had moved there within the past year. Which statement describes the data accurately?",
+    "Among those surveyed, 37.5% had moved to the neighbourhood within the past year.",
+    "The population of the entire city grew by 37.5% last year.",
+    "Among those surveyed, 45% had arrived within the past year.",
+    "Le calcul donne 45 ÷ 120 × 100 = 37,5 %. Le nombre 45 est un effectif. L’enquête concerne un quartier et ne mesure ni les départs ni la variation totale de population de la ville."
+  ],
+  "e0ee29497b53adfe4f2a76e6c02858d0": [
+    "Un alumno cuenta un intercambio cultural ya terminado. ¿Qué formas presentan el ensayo como una acción en curso y la entrada de la invitada como un hecho puntual? « Mientras nosotros … una canción, la invitada … en el aula. »",
+    "ensayábamos / entró",
+    "ensayamos / entraba",
+    "ensayaremos / entra",
+    "L’imparfait ensayábamos installe la répétition en cours. Le passé simple entró présente l’entrée comme un événement délimité survenu pendant cette répétition. Les deux verbes s’accordent respectivement avec nosotros et la invitada."
+  ],
+  "77d1afe80c27672ac62c47ea430ec7da": [
+    "Al terminar un discurso, la portavoz expresa su esperanza para el próximo curso. Completa « Espero que el ayuntamiento … una biblioteca en nuestro barrio ».",
+    "abra",
+    "abre",
+    "abrir",
+    "La porte-parole exprime un souhait dont la réalisation dépend d’un autre sujet, el ayuntamiento. Après espero que, le verbe abrir prend ici la troisième personne du singulier du présent du subjonctif, abra."
+  ],
+  "ca867f9eeb5c153167dd36ca7250208b": [
+    "Welche Bedingung passt zur deutschen Standardsprache? « …, spart man Energie. »",
+    "Wenn man die Heizung niedriger einstellt",
+    "Wenn stellt man die Heizung niedriger ein",
+    "Wenn man stellt die Heizung niedriger ein",
+    "Dans la proposition introduite par wenn, le verbe conjugué se place à la fin. Le préfixe séparable de einstellen reste attaché dans cette subordonnée, ce qui donne einstellt. La principale commence ensuite par spart."
+  ],
+  "27c2d001fb6b6a1dcd1005ef13db544b": [
+    "Um neun Uhr ging Ben nach Hause. Um zehn Uhr begann das Gespräch. Welche Form steht im Plusquamperfekt? « Als das Gespräch begann, … Ben bereits nach Hause … »",
+    "war / gegangen",
+    "hatte / gegangen",
+    "ist / gegangen",
+    "Gehen exprime ici un déplacement et se construit avec sein. Le plus-que-parfait associe son prétérit war au participe gegangen. Ist gegangen serait au parfait. Le départ a eu lieu avant la discussion."
+  ],
+  "79dceb696737ed375e8a7396afd66d94": [
+    "Lea kaufte nichts. Welche Fortsetzung drückt das aus? « Lea verließ den Laden, … »",
+    "ohne etwas zu kaufen.",
+    "um etwas zu kaufen.",
+    "ohne etwas gekauft wird.",
+    "Lea est le sujet des deux actions. Ohne etwas zu kaufen exprime qu’elle est sortie sans rien acheter. Um etwas zu kaufen présenterait un but. Une proposition conjuguée après ohne demanderait une autre construction avec dass."
+  ],
+  "b0fe9208b12db1816499098d6355c7ba": [
+    "En 1955, la République fédérale d’Allemagne entre dans l’OTAN et la République démocratique allemande figure parmi les signataires du pacte de Varsovie. Quelle légende convient à une carte des alliances militaires européennes à la fin de 1955 ?",
+    "Deux États allemands rattachés à des alliances militaires opposées",
+    "Une Allemagne réunifiée membre des deux alliances",
+    "Deux États allemands extérieurs aux alliances militaires",
+    "La RFA est alors liée à l’alliance atlantique et la RDA au pacte de Varsovie. La frontière entre les deux États illustre la division de l’Europe pendant la guerre froide. La réunification allemande n’intervient qu’en 1990."
+  ],
+  "2e489ee1c880d7e5bdf0f3413701cc3c": [
+    "Une frise indique pour la Côte d’Ivoire l’autonomie de 1958 puis l’indépendance du 7 août 1960. Pour l’Algérie, elle situe les accords d’Évian en mars 1962 puis l’indépendance en juillet 1962. Quel rapprochement est justifié ?",
+    "Dans les deux cas, une étape politique ou négociée précède l’indépendance.",
+    "L’autonomie ivoirienne et les accords d’Évian ont immédiatement conféré la souveraineté aux deux pays.",
+    "L’Algérie a accédé à l’indépendance avant la Côte d’Ivoire.",
+    "L’autonomie de 1958 précède la souveraineté ivoirienne de 1960. En Algérie, les accords de mars ouvrent la voie à l’autodétermination avant l’indépendance en juillet. Cette succession de dates permet une comparaison tout en laissant place aux différences entre les deux processus."
+  ],
+  "48ba1db5cfc02d57f39578d25ae429e1": [
+    "Dans un atelier de tissage, des apprentis apprennent encore auprès des aînés à former un motif. Ils utilisent à présent ce motif pour confectionner des housses de téléphone. Quelle évolution les observations établissent-elles ?",
+    "Le motif continue de se transmettre et trouve un nouvel usage.",
+    "La formation auprès des aînés a cessé avec l’apparition des housses.",
+    "Le motif a nécessairement perdu toute signification pour les artisans.",
+    "Les apprentis continuent d’apprendre le geste auprès des aînés. Les housses montrent un usage nouveau du motif. Pour préciser sa signification actuelle, il faudrait aussi interroger les artisans et les acheteurs."
+  ],
+  "02cafa76030f973cfad80bd2d6e98656": [
+    "Dans un exemple fictif, un pays ACP exporte vers l’Union européenne pour 72 milliards de F CFA de biens et en importe pour 90 milliards la même année. Comment interpréter son taux de couverture ?",
+    "Il vaut 80 % et les échanges de biens présentent un déficit.",
+    "Il vaut 125 % et les échanges de biens présentent un excédent.",
+    "Il vaut 20 % et les échanges de biens sont équilibrés.",
+    "Du point de vue du pays ACP, le taux vaut 72 ÷ 90 × 100 = 80 %. Pour 100 F de biens importés, les exportations rapportent 80 F. Le solde est de 72 − 90 = −18 milliards de F CFA."
+  ],
+  "a67fe056fc0a077b22f8e5673d7e4510": [
+    "Dans une bande dessinée, le même mur rouge doit paraître plus clair au soleil dans la deuxième case. Selon le vocabulaire du mélange en peinture, quelle opération donne un ton lavé du rouge de départ ?",
+    "Incorporer progressivement du blanc au rouge.",
+    "Incorporer progressivement du noir au rouge.",
+    "Remplacer le rouge par un jaune pur.",
+    "En ajoutant du blanc, on obtient une valeur plus claire du rouge, appelée ton lavé. Le noir donnerait un ton rabattu. Le jaune modifierait la teinte du mur et compliquerait la reconnaissance du décor."
+  ],
+  "30f0dd0cc4bec6a775589296a34017e2": [
+    "Un fabricant présente une gourde dotée d’une poignée qui se replie dans le bouchon. Quelle image publicitaire permet au public de vérifier visuellement cette fonction ?",
+    "Deux vues du même bouchon, poignée relevée puis repliée, prises sous le même angle.",
+    "Un gros plan du seul logo sur le corps de la gourde, avec un slogan de solidité.",
+    "Deux vues de gourdes de tailles différentes, montrant seulement leurs bases.",
+    "Un cadrage identique permet de comparer les deux positions de la poignée et son logement. Le logo identifie la marque et les bases renseignent sur la forme, sans montrer le mécanisme annoncé."
+  ],
+  "af4d0b187595ea9f037e2808200b2c71": [
+    "Une exposition réunit un pagne tissé et une affiche contemporaine créés en Côte d’Ivoire. L’affichiste explique dans un entretien qu’elle a repris la bordure du pagne. Les deux cartels précisent les techniques utilisées. Quelle conclusion est étayée ?",
+    "L’affichiste a transféré un motif textile vers une composition graphique.",
+    "Les deux objets ont eu la même fonction sociale dès leur création.",
+    "Les deux objets proviennent nécessairement du même atelier de tissage.",
+    "L’entretien documente l’emprunt volontaire et les cartels distinguent les techniques. L’origine du motif peut donc être reliée à l’affiche. Établir un usage social commun ou un lieu de fabrication identique demanderait des sources supplémentaires."
+  ],
+  "baf1a2ddb01c21d142e1c547b28af76f": [
+    "Dans une mesure à 6/8 organisée en deux pulsations égales, un élève écrit une noire pointée puis deux croches. Quelle figure unique faut-il ajouter pour compléter la mesure sans silence ?",
+    "Une croche",
+    "Une noire",
+    "Une double croche",
+    "La noire pointée occupe trois croches, soit la première pulsation. Les deux croches suivantes portent le total à cinq. La mesure complète en exige six, il manque donc une croche."
+  ],
+  "e7dc04f70894017c4536d0effa8ec62e": [
+    "Au même tempo, une flûte joue deux doubles croches puis une croche. Un clavier reprend les mêmes hauteurs mais joue une croche puis deux doubles croches. Qu’est-ce qui change ?",
+    "Le timbre et le rythme changent à durée totale égale.",
+    "Seul le timbre change, le rythme est identique.",
+    "Le motif au clavier dure deux fois plus longtemps.",
+    "En unités de double croche, on passe de 1 + 1 + 2 à 2 + 1 + 1. Les deux motifs valent une noire, avec des attaques réparties différemment. Le changement d’instrument modifie aussi la couleur sonore."
+  ],
+  "738c4aa0d0f7d52a5fa700103f1d365c": [
+    "Dans un exemple de progression de troisième, le cycle de lancer de poids occupe cinq semaines. Le professeur prévoit une séance par semaine, réserve la première à l’observation et la dernière au bilan. Combien de séances intermédiaires peut-il programmer ?",
+    "Trois séances",
+    "Quatre séances",
+    "Cinq séances",
+    "Cinq semaines à raison d’une séance chacune donnent cinq séances. Les deux séances réservées laissent les semaines 2, 3 et 4 pour l’apprentissage. Ce calcul concerne le calendrier proposé, adaptable par l’enseignant."
+  ],
+  "6c18ecc0ad20b9edbe56a83e715a1d3c": [
+    "Un exemple de calendrier de terminale prévoit sept semaines de lancer de poids puis cinq semaines de saut en hauteur. Le club numérote ces douze semaines de 1 à 12 sans interruption. Quand a lieu la deuxième semaine de hauteur ?",
+    "Semaine 9",
+    "Semaine 8",
+    "Semaine 10",
+    "Les semaines 1 à 7 sont occupées par le lancer de poids. Le saut en hauteur commence en semaine 8, sa deuxième semaine correspond à la semaine 9. La numérotation porte seulement sur les deux cycles décrits."
+  ],
+  "1e8d3d5a45d6744ace2ee0ce3656e10d": [
+    "En trois intervalles de même durée, Mariam parcourt successivement 410 m, 400 m et 390 m. Adama parcourt 450 m, 420 m et 330 m. Qui présente l’allure la plus régulière selon l’étendue des distances ?",
+    "Mariam, avec une étendue de 20 m",
+    "Adama, avec une étendue de 30 m",
+    "Les deux, puisque chacun couvre 1 200 m",
+    "Sur des intervalles de même durée, on compare le maximum et le minimum de chaque série. Mariam a une étendue de 410 − 390 = 20 m, contre 450 − 330 = 120 m pour Adama. Leurs distances totales égales masquent cet écart de régularité."
+  ],
+  "ed66ce5770a0c621901849878d62210f": [
+    "Sur une portion de course, un élève effectue 18 pas en 4 secondes. Chaque pas mesure en moyenne 1,20 m. Quelle est sa vitesse moyenne sur cette portion ?",
+    "5,4 m/s",
+    "4,5 m/s",
+    "21,6 m/s",
+    "La fréquence est 18 ÷ 4 = 4,5 pas par seconde. En la multipliant par 1,20 m par pas, on obtient 5,4 m/s. Les 21,6 m représentent la distance totale des quatre secondes."
+  ],
+  "4552e152394267a4f966e741217c2a27": [
+    "Deux observateurs d’un duel doivent compter les sorties de zone à partir de la même vidéo. Quelle consigne leur permet de compter les mêmes événements ?",
+    "Compter chaque passage des deux pieds hors du cercle une seule fois, jusqu’au retour.",
+    "Compter une sortie chaque fois que le participant semble avoir peur de son adversaire.",
+    "Compter une sortie à chaque image où le participant paraît trop proche de la limite.",
+    "La position des deux pieds fournit un critère visible. Attendre le retour dans le cercle empêche de compter plusieurs fois la même sortie. La peur et la proximité jugée excessive reposeraient sur une appréciation personnelle."
+  ],
+  "cccd093cabd6a3baebadcae04412ccab": [
+    "Sur une fiche de triple saut, les positions cumulées à partir de l’appel sont 2,85 m, 5,30 m et 8,40 m. Quel bond est le plus long ?",
+    "Le troisième, avec 3,10 m",
+    "Le deuxième, avec 5,30 m",
+    "Le premier, avec 2,85 m",
+    "Le premier bond vaut 2,85 m. Le deuxième vaut 5,30 − 2,85 = 2,45 m. Le troisième vaut 8,40 − 5,30 = 3,10 m. La position cumulée de 5,30 m inclut déjà les deux premiers bonds."
+  ],
+  "c9dea2ceb7e4b2f6c19abc1b36ac2919": [
+    "Au handball, une équipe veut savoir si les appels de balle aboutissent plus souvent à une réception. En première période, 6 appels sur 10 aboutissent. En deuxième période, 8 appels sur 16 aboutissent. Quelle conclusion convient ?",
+    "Le taux de réussite diminue de 10 points de pourcentage.",
+    "Le taux de réussite augmente de 2 points de pourcentage.",
+    "Le taux de réussite reste inchangé.",
+    "Les proportions sont 6 ÷ 10 = 60 % et 8 ÷ 16 = 50 %. Le nombre de réceptions augmente de deux, mais le nombre d’appels augmente davantage en proportion. La baisse du taux est de dix points."
+  ],
+  "41be0d385ee4f0805d93b6a9f33ec1bc": [
+    "Dans un tournoi de handball, chacune des quatre équipes affronte les trois autres une seule fois. Un seul terrain est disponible. Chaque match dure 12 minutes et une pause de 3 minutes sépare deux matchs consécutifs. Quelle durée faut-il prévoir du premier coup d’envoi à la fin du dernier match ?",
+    "87 minutes",
+    "90 minutes",
+    "72 minutes",
+    "Les quatre équipes forment 4 × 3 ÷ 2 = 6 paires. Les matchs durent au total 6 × 12 = 72 minutes. Il y a cinq intervalles entre six matchs, soit 15 minutes de pause. Le tournoi dure donc 87 minutes."
+  ],
+  "f440a33ad6c69db023f5c9a19cc0ca40": [
+    "Pour une tâche de lecture, une carte affiche le contraste « lecture moins observation de symboles ». Dans une région, les signaux moyens sont respectivement 18 et 23 unités. Comment interpréter cette valeur ?",
+    "Le contraste vaut −5 unités, le signal est plus faible pendant la lecture.",
+    "Le contraste vaut +5 unités, le signal est plus fort pendant la lecture.",
+    "Le contraste est négatif, la région cesse toute activité pendant la lecture.",
+    "Le sens de la soustraction est fixé. On calcule 18 − 23 = −5. Les deux mesures sont positives. Un contraste négatif indique ici un signal plus faible dans la première condition, sans prouver un arrêt de l’activité."
+  ],
+  "2c00c22084960129a36f9f1ee0c7597a": [
+    "Pour expliquer à l’oral « À chaque bruit de moteur, elle courait à la fenêtre. À chaque silence, elle revenait s’asseoir », quelle proposition relie précisément un procédé à un effet ?",
+    "La reprise de « À chaque » et les gestes opposés rendent sensible une attente répétée.",
+    "La présence de deux phrases prouve que le personnage attend depuis deux jours.",
+    "Le mot « moteur » révèle que le personnage travaille dans un garage.",
+    "Le parallélisme rapproche le bruit et le silence, puis oppose la course vers la fenêtre au retour sur le siège. La répétition suggère une alternance d’espoir et de déception. Le passage laisse ouvertes la durée exacte et la profession du personnage."
+  ],
+  "6e69a305dae2b7341383919e31e92338": [
+    "A newspaper has only this statement from a shop owner. “I believe the supplier sent fewer boxes than we paid for.” Which report preserves the status of the claim?",
+    "The shop owner claims that the supplier sent fewer boxes than were paid for.",
+    "The court found the supplier guilty of delivering too few boxes.",
+    "The supplier admitted sending fewer boxes than the shop ordered.",
+    "Claims attribue la déclaration au commerçant et en préserve le caractère contestable. La source ne mentionne ni décision judiciaire ni aveu du fournisseur. Une vérification demanderait notamment les documents de commande et de livraison."
+  ],
+  "1f313d07ca6e00e967ce1fdfc1973d68": [
+    "Elige el conector que permite corregir la causa indicada tras la negación. « El museo no cerró por falta de visitantes, … estaba en obras. »",
+    "sino que",
+    "sino",
+    "aunque",
+    "Après la négation, la correction introduit une proposition avec le verbe conjugué estaba. On emploie sino que devant cette proposition. Avec un simple groupe nominal, on pourrait dire « no por falta de visitantes, sino por obras »."
+  ],
+  "1f19fb342469093025ff30cdb410c6fc": [
+    "La profesora da un consejo a todos los alumnos. Completa « Les recomiendo que … las fechas antes de entregar el informe ».",
+    "verifiquen",
+    "verifican",
+    "verificar",
+    "La recommandation vise plusieurs destinataires et appelle le présent du subjonctif après que. Verificar devient verifiquen à la troisième personne du pluriel. Le passage de c à qu devant e conserve le son /k/ de verificar."
+  ],
+  "deeaf7370a8c28ab8c9e535684c2469f": [
+    "Welche Empfehlung ist grammatisch richtig?",
+    "Im Winter sollte man die Fenster nach dem Lüften schließen.",
+    "Im Winter sollten man die Fenster nach dem Lüften schließen.",
+    "Im Winter man sollte die Fenster nach dem Lüften schließen.",
+    "Im Winter occupe la première position. Le verbe conjugué sollte vient ensuite et s’accorde au singulier avec man. L’infinitif schließen se place à la fin. Le conseil porte sur la fermeture des fenêtres après l’aération."
+  ],
+  "04bd84377bf1392bdd4a9cd432f6965d": [
+    "Ergänze den Relativsatz. « … die Jury auswählt, der erhält ein Stipendium. » Gemeint ist die Person, die von der Jury ausgewählt wird.",
+    "Wen",
+    "Wem",
+    "Wer",
+    "La personne retenue est le complément direct de auswählen. Dans la relative, die Jury est le sujet et le pronom doit être à l’accusatif, wen. Dans la principale, der devient sujet de erhält et prend le nominatif."
+  ],
+  "775fcade558c7f8bbd8d742ddbbe82da": [
+    "Une exposition associe une photographie du passage des Berlinois à travers le mur le 9 novembre 1989 et une déclaration de décembre 1991 constatant la disparition de l’URSS. Quel titre rend compte de ces deux pièces sans les confondre ?",
+    "De l’ouverture du mur de Berlin à la disparition du pôle soviétique",
+    "La disparition de l’URSS lors de l’ouverture du mur de Berlin",
+    "La création de deux alliances militaires entre 1989 et 1991",
+    "Le premier document concerne la circulation entre les deux parties de Berlin. Le second concerne l’existence même de l’État soviétique. Les deux pièces éclairent des étapes différentes de la fin de la bipolarisation, séparées de plus de deux ans."
+  ],
+  "fc5a1f4e976d622b78c8a1bea41d2ff5": [
+    "Sur un trajet commercial fictif entre deux pays de la CEDEAO, une procédure commune réduit les frais administratifs de 40 000 à 10 000 F CFA. Les autres frais restent à 160 000 F CFA. De quel pourcentage baisse le coût total du trajet ?",
+    "15 %",
+    "75 %",
+    "18,75 %",
+    "Le coût initial est de 40 000 + 160 000 = 200 000 F CFA. Le coût final est de 170 000 F CFA. On rapporte l’économie de 30 000 F au total initial, soit 15 %. Les 75 % correspondent à la baisse du seul poste administratif."
+  ],
+  "f5c886b3f08f1a8b36a08afabd9317e2": [
+    "Une bande dessinée montre une couturière traçant un patron sur un tissu rayé. Quelle deuxième case suggère le mieux, par une ellipse, que plusieurs étapes de fabrication ont eu lieu ?",
+    "La couturière suspend une chemise terminée portant les mêmes rayures.",
+    "Un gros plan montre la pointe de la craie en train de tracer le même trait.",
+    "La même scène est redessinée de plus loin, au même moment.",
+    "Les rayures relient le tissu à la chemise. Le vêtement fini permet de déduire les étapes de découpe et d’assemblage qui ont été omises. Un changement de cadrage à lui seul peut montrer un autre angle du même instant."
+  ],
+  "968d7a99fe3476243bb79ccd400281b4": [
+    "Sur la photographie de face d’une statue, la main semble toucher le torse. Une vue de profil montre un espace entre les doigts et la poitrine. Quelle observation faut-il inscrire dans la fiche de l’œuvre ?",
+    "La main se détache du torse en profondeur malgré leur superposition de face.",
+    "La main est soudée au torse puisque les deux formes se superposent de face.",
+    "Le sculpteur a voulu exprimer le refus de parler.",
+    "La photographie de face projette les volumes sur un seul plan. Le profil révèle l’espace masqué par la superposition. La position de la main est observable, tandis que l’intention du sculpteur demanderait des indices supplémentaires."
+  ],
+  "2667a2dd883ec2f91eb2c80293428bd3": [
+    "Un programme de concert décrit une œuvre en cinq mouvements dans laquelle un thème associé à la figure aimée réapparaît sous des formes différentes à l’orchestre. Parmi les œuvres étudiées, laquelle correspond à cette description ?",
+    "La Symphonie fantastique de Berlioz, avec son idée fixe",
+    "Le Roi des aulnes de Schubert, dans sa version pour voix et piano",
+    "Un chant à l’unisson sans accompagnement instrumental",
+    "Dans la Symphonie fantastique, Berlioz fait revenir une mélodie liée à la figure aimée au fil des cinq mouvements. Cette idée fixe transforme le même matériau musical. Le lied de Schubert confie le récit à une voix accompagnée au piano."
+  ],
+  "12124a3f6472346a944daf983910bd7a": [
+    "Une percussion enregistrée dure 2 secondes. Le logiciel la lit à vitesse double, sans conserver séparément la durée, puis joue le fragment obtenu huit fois de suite, sans pause ni chevauchement. Quelle est la durée totale ?",
+    "8 secondes",
+    "16 secondes",
+    "32 secondes",
+    "À vitesse double, le logiciel parcourt les deux secondes de l’enregistrement en une seconde. Huit lectures successives de ce fragment raccourci occupent donc 8 × 1 = 8 secondes."
+  ],
+  "6f0c4c2525bcc43e46725bdf4e47bdf3": [
+    "En observant un duel filmé, on relève 12 signaux d’arrêt. Deux séquences sont masquées. Parmi les autres, les partenaires s’arrêtent immédiatement à 8 reprises. Quel taux d’arrêt immédiat peut-on calculer sur les séquences observables ?",
+    "80 %",
+    "Environ 67 %",
+    "100 %",
+    "On peut juger 12 − 2 = 10 séquences. Parmi elles, huit respectent le critère, soit 8 ÷ 10 × 100 = 80 %. Les séquences masquées ne peuvent être classées comme des réussites ou des échecs."
+  ],
+  "2af7b137317de189d5912e2f02206515": [
+    "Lors d’un concours scolaire de poids, le règlement retient le meilleur essai valable, puis le deuxième meilleur pour départager les ex æquo. Aïcha obtient 5,10 m, 5,35 m et un essai non valable. Binta obtient 5,35 m, 5,08 m et 5,20 m. Qui est classée devant ?",
+    "Binta grâce à son deuxième meilleur essai de 5,20 m",
+    "Aïcha grâce à son premier essai de 5,10 m",
+    "Les deux restent à égalité après le départage",
+    "La meilleure marque est de 5,35 m pour chacune. La deuxième meilleure marque de Binta est 5,20 m, contre 5,10 m pour Aïcha. L’ordre chronologique des essais ne détermine pas leur rang dans ce classement."
+  ],
+  "ba849df521e6487a62a223ddb01b0914": [
+    "Une séquence au sol comprend six éléments. Les juges relèvent un arrêt imprévu dans deux liaisons distinctes. Une posture tenue prévue figure aussi parmi les six éléments. Quelle proportion des liaisons internes reste continue ?",
+    "3 sur 5",
+    "3 sur 6",
+    "2 sur 5",
+    "Six éléments successifs forment cinq liaisons internes. Deux sont interrompues, donc trois restent continues. La posture tenue fait partie de la composition et n’ajoute aucune rupture entre les éléments."
+  ],
+  "c058ddc9c9763e4ea2b90172342a1450": [
+    "En handball, l’équipe progresse vers la droite. Devant le porteur, Fatou est démarquée mais un défenseur coupe la ligne de passe. En retrait à gauche, Luc est libre et sa ligne de passe est dégagée. Quelle passe directe est dégagée ?",
+    "Le soutien de Luc en retrait",
+    "L’appui de Fatou vers l’avant",
+    "Le soutien de Fatou vers l’avant",
+    "Un appui se situe vers l’avant et un soutien en retrait. Fatou occupe une position d’appui, mais un défenseur bloque le trajet du ballon. Luc offre à la fois un soutien et une ligne de passe libre."
+  ],
+  "323951dcee33da37c7db954663c0f675": [
+    "Un élève calcule −3 × (2 − 6) − 2². Quel résultat respecte les priorités opératoires ?",
+    "8",
+    "16",
+    "−16",
+    "La parenthèse vaut −4 et la puissance 2² vaut 4. Le produit de −3 par −4 donne +12. La soustraction finale donne 12 − 4 = 8. Le signe devant 2² indique ici qu’il faut soustraire le carré."
+  ],
+  "2bc55c30c76bc6f3df37e307f6c8dd02": [
+    "Un club consacre 3/8 de son budget initial aux livres et 1/6 de ce même budget au transport. Il réserve ensuite la moitié du solde à une exposition. Quelle fraction du budget initial finance l’exposition ?",
+    "11/48",
+    "13/48",
+    "11/24",
+    "Les deux premières dépenses représentent 9/24 + 4/24 = 13/24 du budget. Il reste 11/24. La moitié de ce reste vaut 1/2 × 11/24 = 11/48 du budget initial."
+  ],
+  "68c7191299954b195b0637ed28dcea6f": [
+    "Une pierre non poreuse de 81 g est entièrement immergée dans une éprouvette sans éclaboussures ni bulles. Le niveau passe de 46 mL à 76 mL. Quelle est la masse volumique de la pierre ?",
+    "2,7 g/cm³",
+    "Environ 1,07 g/cm³",
+    "Environ 0,37 g/cm³",
+    "La pierre déplace 76 − 46 = 30 mL d’eau, soit 30 cm³. Sa masse volumique vaut ρ = m/V = 81 ÷ 30 = 2,7 g/cm³. La lecture finale inclut aussi le volume initial de l’eau."
+  ],
+  "47bb1356ff90d41cf1f77b53fcfb9e1c": [
+    "Parmi 100 candidats, 58 suivent un atelier de rédaction, 37 un atelier de lecture et 15 les deux. On choisit au hasard un candidat, chaque candidat ayant la même chance. Quelle est la probabilité qu’il ne suive aucun de ces deux ateliers ?",
+    "0,20",
+    "0,05",
+    "0,80",
+    "L’addition 58 + 37 compte deux fois les 15 participants communs. Au moins un atelier concerne donc 58 + 37 − 15 = 80 candidats. Les 20 autres n’en suivent aucun, soit une probabilité de 20/100."
+  ],
+  "464b826e950a29a04a2e79993f32b418": [
+    "Un comité de quatre personnes, sans répartition des rôles, doit réunir exactement un représentant parmi cinq délégués et trois membres parmi quatre volontaires. Les deux groupes sont disjoints. Combien de comités distincts peut-on former ?",
+    "20",
+    "60",
+    "120",
+    "On dispose de cinq choix pour le délégué. Parmi quatre volontaires, choisir trois personnes revient à déterminer celle qui reste en dehors, soit quatre possibilités. Le produit 5 × 4 donne 20 comités. Permuter les trois volontaires ne crée aucun nouveau comité."
+  ],
+  "38385033d5873327ce501ef7061f373f": [
+    "Sur le réseau du collège, un dossier partagé est accessible en lecture seule aux élèves. La création de copies personnelles est autorisée. Un élève veut conserver sa version modifiée. Quelle démarche respecte les droits d’accès ?",
+    "Enregistrer une copie modifiée dans son espace personnel autorisé.",
+    "Redémarrer le routeur pour obtenir automatiquement un droit d’écriture.",
+    "Utiliser la session ouverte d’un professeur pour écraser le fichier.",
+    "La lecture seule autorise la consultation et protège l’original contre les modifications. Pour travailler, l’élève peut conserver une copie dans un dossier où il a le droit d’écrire. Modifier les autorisations du partage relève de la personne responsable."
+  ],
+  "47a5a4bd769eaf7bbf84500dd334b4a6": [
+    "Sur un ordinateur connecté à Internet, une élève ouvre Firefox, saisit l’adresse complète d’une page dans la barre d’adresse et lit un article. Quelle description identifie correctement le rôle des outils ?",
+    "Firefox est le navigateur qui demande et affiche la page Web désignée par l’adresse.",
+    "Firefox est le réseau Internet qui transporte physiquement les données.",
+    "L’adresse de la page est un moteur de recherche qui classe les résultats.",
+    "Internet relie les réseaux. Le Web permet d’accéder aux pages. Firefox est le logiciel de navigation et l’adresse indique la ressource demandée. Une adresse complète permet d’ouvrir une page sans passer par une recherche par mots-clés."
+  ],
+  "d2be021a1af482baf1b62fbc67bfb0f2": [
+    "Une fiche de triple saut indique un appel du pied gauche, une réception du premier bond sur le pied droit, puis un appui gauche avant la fosse. Où apparaît la première erreur par rapport au modèle du cloche-pied suivi de la foulée bondissante ?",
+    "À la réception du premier bond, qui devrait se faire sur le pied gauche.",
+    "Au départ, car tout appel doit se faire du pied droit.",
+    "Uniquement au dernier saut, car les deux bonds précédents sont conformes.",
+    "Le cloche-pied exige de retrouver le pied d’appel. Avec un appel gauche, les appuis attendus sont gauche, gauche puis droit avant la réception dans la fosse. La fiche indique déjà un changement de pied au premier bond."
+  ],
+  "df5831dc2f41c2e3780adddb225b06e0": [
+    "In a class exchange, 12 of 20 pupils in one group and 18 of 40 in another say they greet a visitor with a handshake. Which conclusion compares the groups fairly?",
+    "A higher proportion of respondents in the smaller group reported shaking hands.",
+    "A higher proportion in the larger group reported shaking hands because eighteen is greater than twelve.",
+    "Everyone in the smaller group greets visitors with a handshake.",
+    "Les effectifs diffèrent. Il faut comparer 12/20 = 60 % et 18/40 = 45 %. La proportion est plus élevée dans le petit groupe, même si le nombre de réponses positives y est plus faible. Ces déclarations concernent uniquement les élèves interrogés."
+  ]
+}

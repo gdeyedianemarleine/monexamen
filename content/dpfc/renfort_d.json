@@ -1,0 +1,548 @@
+{
+  "d0183de6887b5886664594d14a080c89": [
+    "Une association demande par courrier R18 le prêt de douze bancs. Huit sont disponibles à condition de répondre avant le 9 juin. Quelle phrase peut suivre la formule d’appel ?",
+    "En réponse à R18, nous proposons huit bancs. Merci de confirmer par courriel avant le 9 juin.",
+    "Votre demande R18 est acceptée en totalité. Répondez avant le 9 juin.",
+    "Huit bancs vous sont réservés sans condition à compter du 9 juin.",
+    "Le rappel de R18 identifie la demande. La quantité réduite constitue une offre à confirmer, avec une échéance et un canal explicites."
+  ],
+  "e1f8b625db3b707482fe91c9e863d33e": [
+    "Dès le 14 mai, le responsable de chaque dépôt doit transmettre son inventaire à la direction tous les vendredis avant midi. Quelle consigne conserve toutes les obligations ?",
+    "À partir du 14 mai, chaque responsable de dépôt envoie son inventaire à la direction chaque vendredi avant 12 h.",
+    "Le 14 mai avant midi, les dépôts transmettent leur inventaire à la direction.",
+    "Dès le 14 mai, la direction adresse chaque vendredi son inventaire aux responsables de dépôt.",
+    "Le 14 mai fixe le début d’une obligation récurrente. Le destinataire est la direction et la responsabilité revient à chaque responsable de dépôt."
+  ],
+  "bec5b9b048acce6c56c28ca12e0b9d3f": [
+    "Une médiathèque visait 80 prêts en avril. Elle en a réalisé 68 sans recueillir de motifs. Quel extrait distingue constat et suite proposée ?",
+    "Objectif atteint à 85 %. Interrogeons les usagers sur les horaires.",
+    "Le manque de personnel a fait perdre 12 prêts. Recrutons.",
+    "Le taux de réalisation est de 15 %. Modifions les horaires.",
+    "68 ÷ 80 donne 85 % de réalisation. Les 15 % restants mesurent l’écart. Une enquête peut explorer les causes sans les supposer établies."
+  ],
+  "bce214b0de4c6d1a99183ea618f9ba22": [
+    "Le bordereau L91 annonce 36 cartons. Les 36 arrivent, dont 4 détrempés et inutilisables. Que réclamer en joignant les photos et les réserves du bon ?",
+    "Le remplacement des quatre cartons endommagés de L91",
+    "La livraison des quatre cartons manquants de L91",
+    "Le remboursement des trente-six cartons absents de L91",
+    "Le nombre livré correspond au bordereau. Le défaut concerne l’état de quatre cartons identifiés et justifie une demande ciblée de remplacement."
+  ],
+  "6b49a8849c1c8c67c853300b398a7e4e": [
+    "Une navette de 16 h est complète. Il reste cinq places à 17 h, sans option posée. Comment répondre à une demande pour quatre personnes à 16 h ?",
+    "Le départ de 16 h est complet. Souhaitez-vous réserver quatre places à 17 h, sous réserve de disponibilité à votre réponse ?",
+    "Nous confirmons automatiquement vos quatre places à 17 h.",
+    "Aucun départ ne peut accueillir votre groupe aujourd’hui.",
+    "L’autre départ peut convenir au groupe mais son accord reste nécessaire. Le message refuse clairement le créneau demandé et évite de garantir des places sans réservation."
+  ],
+  "3dd41f3bcb5c2f931a3ce48944d71d6d": [
+    "Une réunion décide que le magasinier remettra avant le 12 mars trois offres au trésorier, qui les comparera le 14. Quelle ligne du tableau de suivi décrit la première action ?",
+    "Magasinier — transmettre trois offres au trésorier — avant le 12 mars",
+    "Trésorier — obtenir trois offres — le 14 mars",
+    "Magasinier — choisir un fournisseur — avant le 12 mars",
+    "La transmission précède la comparaison. Le suivi précise le responsable, le livrable, son destinataire et la date limite sans ajouter de décision d’achat."
+  ],
+  "17980ae09a37b671320dade4e4169d97": [
+    "Un bilan en milliers de F CFA indique 820 de matériel brut, 140 d’amortissements cumulés, 210 d’autres actifs nets et 365 de dettes, seules ressources externes. Quels sont les capitaux propres ?",
+    "525 milliers de F CFA",
+    "665 milliers de F CFA",
+    "805 milliers de F CFA",
+    "Le matériel net vaut 820 − 140 = 680. Le total de l’actif après amortissements vaut 680 + 210 = 890. Le solde après déduction des dettes est de 890 − 365 = 525."
+  ],
+  "c7104b92e1c5752db99755bed7b1fb30": [
+    "Un atelier règle par virement 42 000 F CFA sur une dette fournisseur déjà enregistrée de 60 000 F CFA. Quelle écriture passer pour ce règlement ?",
+    "Débiter Fournisseurs et créditer Banque de 42 000 F CFA",
+    "Débiter Banque et créditer Fournisseurs de 42 000 F CFA",
+    "Débiter Achats et créditer Banque de 60 000 F CFA",
+    "Débiter le compte Fournisseurs réduit la dette à 18 000 F CFA. Créditer le compte Banque réduit l’avoir bancaire de 42 000 F CFA. L’achat avait déjà été comptabilisé."
+  ],
+  "b25a4f5aa0945e0db169ce7303d24680": [
+    "Une balance présente 974 000 F CFA de mouvements débiteurs et 938 000 de mouvements créditeurs. Une somme a été inscrite au débit au lieu du crédit, seule erreur. Quel montant faut-il reclasser ?",
+    "18 000 F CFA",
+    "36 000 F CFA",
+    "72 000 F CFA",
+    "L’écart de 36 000 correspond à deux fois la somme mal classée. En ôtant 18 000 au débit et en les ajoutant au crédit, chaque total devient 956 000."
+  ],
+  "1542453f9ea7604630e52e5e5370abe1": [
+    "Sur la période, un cabinet encaisse 450 000 F CFA pour les services rendus durant cette période et 90 000 d’avances pour des services futurs. Il a aussi réalisé et facturé 65 000 de services impayés. Avec 388 000 de charges et aucun autre produit, quel est le résultat avant impôt ?",
+    "127 000 F CFA de bénéfice",
+    "217 000 F CFA de bénéfice",
+    "62 000 F CFA de bénéfice",
+    "Les avances de 90 000 F CFA concernent des prestations futures. Les produits de la période valent 450 000 + 65 000 = 515 000 F CFA. Le bénéfice vaut 515 000 − 388 000 = 127 000 F CFA."
+  ],
+  "7b6b7934b6c9797779847498e1ef8200": [
+    "Le 1er septembre, un transporteur comptabilise en charge une assurance de 216 000 F CFA pour dix-huit mois à coût uniforme. Quelle charge constatée d’avance isoler au 31 décembre suivant, quatre mois après le début ?",
+    "168 000 F CFA",
+    "48 000 F CFA",
+    "144 000 F CFA",
+    "La prime mensuelle vaut 216 000 ÷ 18 = 12 000. Quatorze mois concernent les exercices futurs, soit 14 × 12 000 = 168 000 à reporter."
+  ],
+  "df9e29e0e80b9f82f5e314229a5aa7ae": [
+    "Un magasin vend pour 720 000 F CFA de marchandises. Les achats nets atteignent 480 000, le stock passe de 130 000 à 95 000. Quelle marge commerciale obtient-il, hors taxes et sans frais annexes ?",
+    "205 000 F CFA",
+    "275 000 F CFA",
+    "240 000 F CFA",
+    "Le déstockage de 35 000 augmente le coût vendu, qui atteint 480 000 + 35 000 = 515 000. La marge est de 720 000 − 515 000 = 205 000."
+  ],
+  "6888c77b1e44d68c679a079652c1fe9c": [
+    "Les créances des trois fiches clients valent 85, 42 et 63 milliers de F CFA. Le collectif affiche 208. Une facture de 18 figure au collectif seulement, pour le deuxième client. Quel solde inscrire sur sa fiche après correction ?",
+    "60 milliers de F CFA",
+    "24 milliers de F CFA",
+    "81 milliers de F CFA",
+    "Le détail totalise 190 avant correction. L’ajout de la facture à la deuxième fiche donne 42 + 18 = 60. Les trois fiches totalisent alors 208 comme le collectif."
+  ],
+  "36edf06275cfda53d679a01be55c73ac": [
+    "Une caisse fixe de 72 000 F CFA contient 26 500 en espèces et des justificatifs de 44 000. Avant tout réapprovisionnement, quel écart signaler ?",
+    "Un manquant de 1 500 F CFA",
+    "Un excédent de 1 500 F CFA",
+    "Un manquant de 17 500 F CFA",
+    "Le disponible attendu est de 72 000 − 44 000 = 28 000. Le comptage est inférieur de 1 500. Il faut rechercher et documenter l’écart."
+  ],
+  "df47ddd26404286bda20fbb3f2325a5f": [
+    "Le relevé bancaire indique 615 000 F CFA disponibles. Un chèque émis de 54 000 et une remise de 82 000 sont déjà inscrits dans les livres mais absents du relevé. Quel avoir bancaire rapproché obtenir ?",
+    "643 000 F CFA",
+    "587 000 F CFA",
+    "751 000 F CFA",
+    "La remise augmente l’avoir et le chèque le réduit. En partant du relevé, on obtient 615 000 + 82 000 − 54 000 = 643 000. Les livres intègrent déjà les deux opérations."
+  ],
+  "7e059692dfd9f7e0a942a84f07eb7f82": [
+    "Un stock comprend successivement 7 rouleaux à 800, 9 à 900 puis 5 à 950 F CFA. Après une sortie de 13 selon la méthode du premier entré, premier sorti, quelle est la valeur restante ?",
+    "7 450 F CFA",
+    "11 000 F CFA",
+    "6 400 F CFA",
+    "La sortie consomme les 7 plus anciens puis 6 du deuxième lot. Il reste 3 rouleaux à 900 et 5 à 950, soit 2 700 + 4 750 = 7 450."
+  ],
+  "e0ae1c0a99bc369836f2a44b09a8205a": [
+    "Un four mis en service le 1er juillet coûte 1 320 000 F CFA. Valeur résiduelle prévue 120 000, durée quatre ans. En linéaire avec prorata mensuel, quelle valeur nette au 31 décembre de la même année ?",
+    "1 170 000 F CFA",
+    "1 020 000 F CFA",
+    "1 155 000 F CFA",
+    "La base amortissable vaut 1 200 000. La dotation annuelle de 300 000 est réduite à 150 000 pour six mois. La valeur nette est le coût de 1 320 000 diminué de cette dotation."
+  ],
+  "b225a8fb20541cf5b9d5d764f0dfbdbd": [
+    "Une entreprise a 480 000 F CFA d’actif courant et 320 000 de dettes à court terme. Elle en règle 80 000 avec sa trésorerie. Quel est son nouveau ratio de liquidité générale, arrondi au centième ?",
+    "1,67",
+    "1,25",
+    "1,50",
+    "Le règlement diminue les deux termes du ratio. L’actif courant devient 400 000 et le passif courant 240 000. Le quotient 400 000 ÷ 240 000 vaut environ 1,67."
+  ],
+  "9423a583027f88066651d9e7a77ab5b5": [
+    "Un capteur est relié à sa source par deux conducteurs identiques de 40 m chacun, de résistivité 0,0175 Ω·mm²/m. Quelle section minimale par conducteur limite la résistance de boucle à 0,70 Ω ?",
+    "2 mm²",
+    "1 mm²",
+    "0,5 mm²",
+    "Les deux longueurs s’ajoutent. La condition ρL/S ≤ 0,70 impose S ≥ 0,0175 × 80 ÷ 0,70 = 2 mm²."
+  ],
+  "2b448f3799c6b1654e208e45e452d1ad": [
+    "Une ligne de 0,8 Ω transporte 5 A pendant 30 min puis 10 A pendant 15 min. Quelle énergie est dissipée par effet Joule ?",
+    "30 Wh",
+    "20 Wh",
+    "50 Wh",
+    "Les pertes valent RI²t. On additionne 0,8 × 25 × 0,5 = 10 Wh et 0,8 × 100 × 0,25 = 20 Wh."
+  ],
+  "d95002a65a34a3239e0274259940b111": [
+    "Un oscilloscope indique 40 V crête à crête pour une sinusoïde centrée sur zéro. Quelle tension efficace lirait un appareil idéal ?",
+    "14,14 V environ",
+    "28,28 V environ",
+    "20 V exactement",
+    "La crête vaut la moitié des 40 V, soit 20 V. La valeur efficace est de 20 ÷ √2 ≈ 14,14 V."
+  ],
+  "69f51ad65ed41813ef509bef972bec25": [
+    "Une résistance de 5 Ω est en série avec deux résistances de 12 Ω et 4 Ω en parallèle. Sous 24 V continus appliqués à l’ensemble, quel courant traverse les 12 Ω ?",
+    "0,75 A",
+    "2 A",
+    "3 A",
+    "Le parallèle vaut 48 ÷ 16 = 3 Ω. Le courant total vaut 24 ÷ 8 = 3 A. Le parallèle reçoit 9 V, donc la branche de 12 Ω conduit 9 ÷ 12 = 0,75 A."
+  ],
+  "5493af2d6cd3b30db7d995f3cbb8552a": [
+    "Une batterie suit le modèle U = E − rI. Elle fournit 14 V à 1 A et 12 V à 5 A. Quelle tension prévoir à 3 A ?",
+    "13 V",
+    "12,5 V",
+    "14,5 V",
+    "La pente donne r = (14 − 12) ÷ (5 − 1) = 0,5 Ω. La tension à vide vaut 14,5 V. À 3 A, la chute interne atteint 1,5 V."
+  ],
+  "58ddd344984ea7d1c91ddf829ba76390": [
+    "Une source idéale de 30 V alimente une résistance de 2 Ω puis un nœud de deux branches parallèles. Il arrive 6 A au nœud et une branche prend 4 A. Quelle est la résistance de l’autre branche, supposée ohmique ?",
+    "9 Ω",
+    "15 Ω",
+    "4,5 Ω",
+    "La loi des nœuds donne 6 − 4 = 2 A. La maille laisse 30 − 2 × 6 = 18 V aux branches. On trouve R = 18 ÷ 2 = 9 Ω."
+  ],
+  "512d8df15802ad32b640566f9d886df8": [
+    "Une bobine plane de 80 spires de 50 cm² chacune conduit 3 A. Sa normale fait 30° avec un champ uniforme de 0,2 T. Quel est le module du couple ?",
+    "0,12 N·m",
+    "0,24 N·m",
+    "1,2 N·m",
+    "La surface vaut 0,005 m². Le couple vaut NISB sin 30° = 80 × 3 × 0,005 × 0,2 × 0,5 = 0,12 N·m."
+  ],
+  "1ed3fd86875d92f7ddb91d1930137e62": [
+    "Dans une bobine de 240 spires, le flux orienté par spire passe de +2 mWb à −1 mWb en 12 ms. Avec e = −N ΔΦ/Δt en moyenne, quelle tension moyenne obtient-on ?",
+    "+60 V",
+    "−60 V",
+    "+20 V",
+    "La variation signée est −3 mWb. Le signe de Faraday donne −240 × (−0,003) ÷ 0,012 = +60 V."
+  ],
+  "727afe5bc8879d193914f1ad480d6207": [
+    "Un moteur à courant continu alimenté sous 36 V possède un induit de 1,5 Ω. En régime établi, son courant passe de 4 A à 8 A entre deux réglages. Comment varie sa force contre-électromotrice, balais idéaux ?",
+    "Elle diminue de 6 V.",
+    "Elle augmente de 6 V.",
+    "Elle diminue de 12 V.",
+    "En régime établi E = U − RI. Les deux valeurs sont 30 V et 24 V. La variation vaut 24 − 30 = −6 V."
+  ],
+  "4ac758f986d5ce3ccf71df5c97839bb8": [
+    "Un transformateur idéal porte 900 spires au primaire et 150 au secondaire. Une charge résistive appelle 3,6 A efficaces au secondaire. Quel courant efficace circule au primaire ?",
+    "0,6 A",
+    "21,6 A",
+    "3,6 A",
+    "Le secondaire reçoit un sixième de la tension primaire. La conservation de la puissance donne Ip = Is × Ns/Np = 3,6 ÷ 6 = 0,6 A."
+  ],
+  "0c4928b693aaaf2f9d16f3a31fb4d28b": [
+    "Dans un circuit série, à 60 Hz, XL vaut 18 Ω et XC vaut 50 Ω. Quelle réactance totale XL − XC obtient-on à 120 Hz, pour L et C constants ?",
+    "+11 Ω",
+    "−64 Ω",
+    "−16 Ω",
+    "Doubler la fréquence double XL et divise XC par deux. La différence devient 36 − 25 = 11 Ω, de caractère inductif."
+  ],
+  "297bcc7ad871cca31eb700baa5c52cc9": [
+    "Un RLC série présente R = 12 Ω, XL = 5 Ω et XC = 14 Ω. Sous 45 V efficaces sinusoïdaux, quelle puissance active absorbe-t-il ?",
+    "108 W",
+    "135 W",
+    "81 W",
+    "La réactance vaut −9 Ω et le module de l’impédance √(12² + 9²) = 15 Ω. Le courant vaut 3 A. Seule R dissipe une puissance moyenne, soit 12 × 3² = 108 W."
+  ],
+  "c74f95fbdf227d0873fc1cd8091e8f53": [
+    "Un compteur non signé sur six bits affiche 101101 en base deux. Quel nombre décimal représente-t-il ?",
+    "45",
+    "43",
+    "53",
+    "Les bits à 1 valent 32, 8, 4 et 1. Leur somme est 45. Le bit de poids 16 est nul."
+  ],
+  "e3fe257b819f06413faa5ddeb7b1e707": [
+    "Deux compteurs binaires indiquent 11011 et 10110. Quelle somme exacte faut-il afficher sur six bits ?",
+    "110001",
+    "100001",
+    "101101",
+    "Les valeurs sont 27 et 22. La somme 49 se décompose en 32 + 16 + 1. Les retenues produisent donc un sixième bit."
+  ],
+  "26f54579df95705df8640306d66c6f1e": [
+    "Une page de quiz doit avoir une liste ordonnée de consignes, une marge autour de la liste et un compteur recalculé dans le navigateur à chaque réponse. Quelle répartition convient dans cet ordre ?",
+    "HTML, CSS, JavaScript",
+    "CSS, HTML, JavaScript",
+    "HTML, JavaScript, CSS",
+    "HTML structure les consignes avec une liste ordonnée. CSS règle la marge. Un gestionnaire JavaScript réagit aux réponses et recalcule le score."
+  ],
+  "13c38e70a95df7bce2a048f12522dfca": [
+    "Un caisson homogène de poids 800 N repose sur une base de 0,80 m dans le sens de poussée. Une force horizontale croît lentement à 0,50 m du sol. Pour μs = 0,35, quel seuil est atteint en premier ?",
+    "Glissement à 280 N",
+    "Basculement à 640 N",
+    "Basculement à 320 N",
+    "Le frottement limite vaut 0,35 × 800 = 280 N. La limite théorique de basculement serait 800 × 0,40 ÷ 0,50 = 640 N. Le glissement survient avant."
+  ],
+  "a7c4d5d67cd9258826f26a5b4e72a6f4": [
+    "Deux masselottes ponctuelles de 0,25 kg chacune passent symétriquement du rayon 0,08 m au rayon 0,16 m. De combien augmente le moment d’inertie du rotor autour de son axe ?",
+    "0,0096 kg·m²",
+    "0,0128 kg·m²",
+    "0,0032 kg·m²",
+    "La partie fixe conserve son inertie. Pour les deux masses, ΔJ = 2 × 0,25 × (0,16² − 0,08²) = 0,0096 kg·m²."
+  ],
+  "250db6c888568e9fafa9a7388f65ef50": [
+    "Une courroie plate admet un rapport maximal des tensions de 2,4 avant glissement. Si le brin tendu porte 360 N, quelle tension minimale maintenir sur le brin mou ?",
+    "150 N",
+    "864 N",
+    "210 N",
+    "La condition d’adhérence est 360/t ≤ 2,4. Elle impose t ≥ 360 ÷ 2,4 = 150 N."
+  ],
+  "e90ae45d0cf42fd0dd82dae4fd3e83e4": [
+    "Une trappe verticale de largeur 2 m s’étend de 1 m à 3 m sous la surface de l’eau. L’autre face est à l’air. Avec un poids volumique de 9,8 kN/m³, quelle poussée résultante subit-elle ?",
+    "78,4 kN",
+    "117,6 kN",
+    "39,2 kN",
+    "La pression relative moyenne correspond au centre de la trappe à 2 m de profondeur, soit 19,6 kPa. Sur 2 × 2 = 4 m², la force vaut 78,4 kN."
+  ],
+  "a50702dc12423752688fac9e83957668": [
+    "Deux barres symétriques descendent du sommet d’une ferme à 60° de l’horizontale. Une charge verticale de 24 kN agit vers le bas au sommet articulé. Quel effort chaque barre doit-elle exercer pour l’équilibre ?",
+    "13,86 kN environ en compression",
+    "24 kN en compression",
+    "13,86 kN environ en traction",
+    "Les composantes horizontales s’annulent. Les composantes verticales doivent pousser le sommet vers le haut, donc les barres sont comprimées. L’effort vaut 24 ÷ (2 sin 60°) ≈ 13,86 kN."
+  ],
+  "06823e6ab77a87f5cfd604b883548c08": [
+    "Une poutre de section rectangulaire 5 cm × 15 cm passe d’une hauteur de 5 cm à une hauteur de 15 cm. Par quel nombre son moment quadratique autour de l’axe horizontal central est-il multiplié ?",
+    "9",
+    "27",
+    "3",
+    "Avec I = bh³/12, la hauteur triple et la largeur est divisée par trois. Le rapport est 3³ ÷ 3 = 9."
+  ],
+  "4092ada97afa2ba7a22d615cded64d3a": [
+    "Le diamètre maximal admis est 18,50 mm. L’appareil mesure 18,54 mm mais le compte rendu affiche un seul chiffre après la virgule. Si la décision repose sur la mesure brute, que conclure ?",
+    "Refuser malgré l’affichage de 18,5 mm.",
+    "Accepter car l’affichage est de 18,5 mm.",
+    "Refuser car l’affichage est de 18,6 mm.",
+    "Le centième 4 laisse le dixième inchangé. L’arrondi masque un dépassement réel de 18,54 − 18,50 = 0,04 mm."
+  ],
+  "39d54977e25c454603b658c1a44380b8": [
+    "Dans une cuve cylindrique verticale de diamètre intérieur 1,20 m, on verse 90π litres. Sans débordement, quelle hausse de niveau prévoir ?",
+    "25 cm",
+    "6,25 cm",
+    "50 cm",
+    "Le rayon est de 6 dm. La base mesure 36π dm². Les 90π dm³ ajoutés relèvent le niveau de 90π ÷ 36π = 2,5 dm, soit 25 cm."
+  ],
+  "89e74a556a5940f22be76f25f5c4232c": [
+    "On refond sans perte 27 billes pleines identiques de diamètre 4 cm en une seule boule de même matière et de même densité. Quel est son diamètre ?",
+    "12 cm",
+    "108 cm",
+    "36 cm",
+    "À densité constante, le volume est multiplié par 27. Comme le volume est proportionnel au cube du diamètre, le diamètre est multiplié par 3."
+  ],
+  "56a320731af6e0534d26d49c1ab826eb": [
+    "Deux condensateurs de 9 µF et 18 µF en série sont branchés en parallèle avec un troisième de 4 µF. Quelle capacité équivalente obtient-on ?",
+    "10 µF",
+    "31 µF",
+    "2,4 µF",
+    "La paire en série vaut 9 × 18 ÷ (9 + 18) = 6 µF. Le condensateur en parallèle ajoute 4 µF à cette valeur."
+  ],
+  "b9ec7310a707da12ae2899427c1c9dda": [
+    "Un condensateur de 2 200 µF se décharge de 10 V à 6 V. Un convertisseur transmet 75 % de l’énergie libérée. Quelle énergie utile atteint la charge ?",
+    "52,8 mJ",
+    "70,4 mJ",
+    "82,5 mJ",
+    "La diminution d’énergie vaut 0,5 × 0,0022 × (100 − 36) = 0,0704 J. Les trois quarts représentent 0,0528 J."
+  ],
+  "b4a25c3be32318d54d73dadf90d30cdb": [
+    "Un capteur équivaut à une source idéale de 9 V en série avec 30 kΩ. On branche un voltmètre de 90 kΩ directement aux bornes de sortie, sans autre charge. Quelle sous-estimation relative obtient-on par rapport à la tension à vide ?",
+    "25 %",
+    "75 %",
+    "33,3 %",
+    "Le voltmètre lit 9 × 90 ÷ 120 = 6,75 V. La perte de 2,25 V se rapporte à la tension initiale de 9 V, soit 25 %."
+  ],
+  "766598015f48226d0e8ad122b6e23b6c": [
+    "Un conducteur rectiligne de 25 cm parcouru par 4 A fait un angle de 30° avec un champ magnétique uniforme de 0,6 T. Quel est le module de la force de Laplace ?",
+    "0,30 N",
+    "0,60 N",
+    "0,52 N",
+    "La longueur active vaut 0,25 m. On applique F = BIL sin 30° = 0,6 × 4 × 0,25 × 0,5 = 0,30 N."
+  ],
+  "420faaf518e89033f61b13ff9486e395": [
+    "On double le nombre de spires d’un solénoïde long à air en allongeant sa longueur de 50 %, sans modifier le courant. Que devient son champ central dans le modèle idéal ?",
+    "Il est multiplié par 4/3.",
+    "Il est multiplié par 2.",
+    "Il est multiplié par 3/4.",
+    "Le champ est proportionnel au nombre de spires par mètre. La nouvelle densité est multipliée par 2 ÷ 1,5 = 4/3."
+  ],
+  "201a61373a912f2acf9a5bf7a814b82d": [
+    "Une bobine de 200 mH forme avec une résistance totale de 50 Ω un circuit alimenté par un échelon de 10 V. Le courant initial est nul. Quel courant attendre après 4 ms ?",
+    "126 mA environ",
+    "200 mA environ",
+    "74 mA environ",
+    "La constante de temps vaut 0,2 ÷ 50 = 0,004 s. À cet instant, le courant atteint 63,2 % de 10 ÷ 50 = 0,2 A, soit 126,4 mA."
+  ],
+  "bfad179b3317a63c8cd8cbd59927731f": [
+    "Sur un sol horizontal, une caisse de poids 360 N subit une traction horizontale de 90 N. Le coefficient de frottement statique est 0,30. Quelle force de frottement maintient la caisse initialement immobile, sans basculement ?",
+    "90 N à l’opposé de la traction",
+    "108 N à l’opposé de la traction",
+    "18 N dans le sens de la traction",
+    "La limite statique vaut 0,30 × 360 = 108 N. Les 90 N nécessaires à l’équilibre restent sous cette limite. Le frottement s’ajuste à 90 N."
+  ],
+  "850f7a99d909a0fb358561cfeb7a9d71": [
+    "Un panneau isolant plan de 6 m² et de conductivité 0,03 W/(m·K) sépare deux faces à 20 K d’écart. En conduction stationnaire seule, quelle épaisseur limite la puissance à 45 W ?",
+    "8 cm",
+    "4 cm",
+    "12 mm",
+    "La puissance est λSΔT/e. L’épaisseur seuil vaut 0,03 × 6 × 20 ÷ 45 = 0,08 m, soit 8 cm."
+  ],
+  "324ac8a7664b7d18e454bc5f4c914c4a": [
+    "Un levier idéal équilibre une charge de 420 N placée à 15 cm du pivot. À quelle distance de l’autre côté appliquer une force de 70 N, les deux actions étant perpendiculaires au levier ?",
+    "90 cm",
+    "60 cm",
+    "2,5 cm",
+    "L’équilibre des moments impose 70 × d = 420 × 15 en N·cm. Il faut donc un bras de 90 cm pour diviser par six l’effort."
+  ],
+  "eac654e72eca7e11874f7192ce8da79e": [
+    "En une heure, un atelier de Bouaké fabrique 8 paniers ou 12 nattes et un atelier de Man 10 paniers ou 20 nattes. À productivités constantes, qui renonce au moins de nattes pour un panier ?",
+    "Bouaké, avec 1,5 natte par panier",
+    "Man, avec 0,5 natte par panier",
+    "Man, avec 2 nattes par panier",
+    "Bouaké sacrifie 12 ÷ 8 = 1,5 natte contre 20 ÷ 10 = 2 à Man. Le coût d’opportunité du panier est donc plus faible à Bouaké."
+  ],
+  "0cff1d2402598ca9375a2e4d5c3d2e77": [
+    "Une courbe de Lorenz indique que les 40 % les plus modestes reçoivent 14 % du revenu et les 80 % les plus modestes 57 %. Quelle part revient aux ménages entre ces deux seuils ?",
+    "43 %",
+    "71 %",
+    "40 %",
+    "Les ordonnées sont cumulées. Il faut soustraire les 14 % du premier groupe aux 57 % du groupe élargi pour isoler la tranche intermédiaire."
+  ],
+  "9b8c6af1a8a48751b0a4ba32978ba820": [
+    "Quatre boutiques profiteront chacune à hauteur de 12 000 F CFA d’un éclairage collectif coûtant 40 000. Trois sont prêtes à payer 10 000 chacune. La quatrième souhaite profiter gratuitement de l’installation. Quel diagnostic est exact ?",
+    "Le gain collectif potentiel est de 8 000 F CFA et le financement manque de 10 000.",
+    "Le projet crée une perte collective de 10 000 F CFA.",
+    "Le projet est entièrement financé car les avantages dépassent le coût.",
+    "Les avantages totalisent 48 000 pour un coût de 40 000. Les contributions promises ne totalisent que 30 000. Le comportement de passager clandestin menace la réalisation d’un projet bénéfique."
+  ],
+  "78780a6adce47eb1318e833183ed92a0": [
+    "Un premier relevé dénombre 64 places attribuées. Un rectificatif annonce 9 désistements, dont 5 places déjà réattribuées. Quelle synthèse décrit le nouvel effectif ?",
+    "60 places restent attribuées après quatre départs non remplacés.",
+    "55 places restent attribuées après les neuf désistements.",
+    "69 places sont attribuées après les cinq nouvelles inscriptions.",
+    "Il faut retirer les neuf désistements puis ajouter les cinq remplacements. Le bilan donne 64 − 9 + 5 = 60."
+  ],
+  "fc4b0a3a1cc89813a015a391790bcf2d": [
+    "L’impression de 300 badges coûte 250 F CFA l’unité en interne. Un prestataire facture un forfait de 24 000 puis 150 par badge, qualité et délai identiques. Quelle proposition minimise la dépense totale ?",
+    "Externaliser pour économiser 6 000 F CFA.",
+    "Externaliser pour économiser 30 000 F CFA.",
+    "Produire en interne pour économiser 24 000 F CFA.",
+    "Le coût interne vaut 75 000. Le devis externe atteint 24 000 + 45 000 = 69 000. L’économie nette intègre le forfait et vaut 6 000."
+  ],
+  "7de19364e946a567269713a2bff26bc9": [
+    "Un stagiaire a vérifié seul 75 étiquettes, repéré 6 doublons puis transmis la liste au responsable. Quelle réponse illustre sa rigueur sans exagérer son rôle ?",
+    "J’ai comparé les 75 références et signalé les six doublons au responsable.",
+    "J’ai supprimé six commandes erronées du système.",
+    "Grâce à mon intervention, le service ne commet plus aucune erreur.",
+    "La réponse étaye la compétence par une tâche, une méthode et un résultat vérifiable. Ni la suppression des commandes ni l’absence durable d’erreurs ne sont établies."
+  ],
+  "c2acd8d604f2fc562097eecb8b82cdea": [
+    "Un commerce présente des stocks initial et final de 260 000 et 340 000 F CFA. Le coût annuel des marchandises vendues atteint 1 800 000. Sur une base de 360 jours, quelle est la durée moyenne de stockage estimée à partir des deux stocks ?",
+    "60 jours",
+    "50 jours",
+    "68 jours",
+    "Le stock moyen est de 300 000. Il tourne 1 800 000 ÷ 300 000 = 6 fois par an. La durée moyenne vaut 360 ÷ 6 = 60 jours."
+  ],
+  "ed9470460b77879cb7a413f7ecde9d7d": [
+    "Une machine coûte 2 000 000 F CFA avant remise de 8 %. L’installation indispensable coûte 95 000 et la formation ultérieure du personnel 45 000. Hors taxes, quel coût immobiliser en excluant la formation ?",
+    "1 935 000 F CFA",
+    "1 980 000 F CFA",
+    "2 095 000 F CFA",
+    "La remise de 160 000 ramène le prix à 1 840 000. L’installation nécessaire à la mise en service entre dans le coût, soit 1 840 000 + 95 000."
+  ],
+  "f7dd068d8be956fd6b7b51f2b360ceb3": [
+    "Un prêt de 900 000 F CFA au taux simple annuel de 8 % court du 1er novembre au 1er avril suivant. Tous les intérêts sont payables en avril. En mois entiers, quelle charge constater à la clôture du 31 décembre ?",
+    "12 000 F CFA",
+    "30 000 F CFA",
+    "0 F CFA",
+    "Deux mois concernent l’exercice clos. L’intérêt correspondant vaut 900 000 × 0,08 × 2 ÷ 12 = 12 000. Le paiement futur ne modifie pas ce rattachement."
+  ],
+  "93d2206cd82ccce623d2d272d3cc20db": [
+    "Une liste de publipostage comporte 86 lignes, dont 7 copies excédentaires de dossiers valides et 4 autres dossiers sans adresse. Combien de convocations uniques et entièrement adressées peut-on fusionner immédiatement ?",
+    "75",
+    "79",
+    "82",
+    "Le dédoublonnage laisse 86 − 7 = 79 dossiers distincts. Les quatre adresses absentes imposent d’écarter provisoirement quatre dossiers supplémentaires, soit 75 prêts à fusionner."
+  ],
+  "c3a6bcf8206d7df867b7042c4a32c8c8": [
+    "Une feuille contient les quantités en C, les prix unitaires en D et le taux unique de taxe en H2. Quelle formule saisir en E5 puis recopier vers le bas pour calculer le montant taxes comprises de chaque ligne ?",
+    "=C5*D5*(1+$H$2)",
+    "=C5*D5*(1+H2)",
+    "=$C$5*$D$5*(1+$H$2)",
+    "La ligne des quantités et prix doit évoluer. Le taux reste en H2 grâce aux deux signes $. En E6 on obtient donc =C6*D6*(1+$H$2)."
+  ],
+  "2676f64b6ec4c144432c74772b33d2d0": [
+    "Un registre exige un nombre entier de places de 1 à 12 inclus et un code renseigné. Parmi les couples suivants, lequel passe les deux contrôles ?",
+    "Code R27, 12 places",
+    "Code vide, 8 places",
+    "Code R19, 4,5 places",
+    "La borne supérieure de 12 est admise. Huit places sans code échouent au contrôle de présence et 4,5 ne satisfait pas l’exigence d’un entier."
+  ],
+  "fbda0a6c752b293e8579374eeb430ead": [
+    "Au 18 août, on relance les dossiers en attente dont l’échéance est strictement antérieure à ce jour. K2 est en attente depuis son échéance du 17, K3, dont l’échéance était le 17, a été réglé le 16 et K4 est en attente avec échéance le 18. Quel filtre et quel résultat conviennent ?",
+    "En attente ET échéance avant le 18, uniquement K2",
+    "En attente ET échéance au plus tard le 18, K2 et K4",
+    "En attente OU échéance avant le 18, les trois dossiers",
+    "Les deux critères doivent être vrais simultanément. K3 est réglé et K4 n’est pas encore en retard. Seul K2 remplit les deux conditions."
+  ],
+  "744fb0cac6baa66506d33a672f4eba61": [
+    "Une commande de 15 tabourets absorbe 126 000 F CFA de bois et 54 000 de travail direct. Elle consomme 18 heures-machine. Les frais indirects de production représentent 420 000 pour 210 heures-machine. Quel coût de production unitaire calculer ?",
+    "14 400 F CFA",
+    "12 000 F CFA",
+    "16 800 F CFA",
+    "Le taux horaire est 420 000 ÷ 210 = 2 000. La commande supporte 36 000 de frais indirects. Son coût de 216 000 réparti sur 15 unités donne 14 400 par tabouret."
+  ],
+  "136cb6149a2aa96f34f408febdda384b": [
+    "En milliers de F CFA, les ventes de mars et avril valent 400 et 600. Les clients règlent 25 % immédiatement et le reste le mois suivant. Avec 90 en caisse début avril et 490 de décaissements en avril, sans autre flux, quel solde final prévoir ?",
+    "50 milliers de F CFA",
+    "150 milliers de F CFA",
+    "200 milliers de F CFA",
+    "Avril reçoit 75 % de 400 et 25 % de 600, soit 300 + 150 = 450. Le solde final vaut 90 + 450 − 490 = 50."
+  ],
+  "56a2160e0fb3c3bdd4e9b696fd25d11e": [
+    "Pour sa production réelle, une usine devait utiliser 320 kg de matière à 500 F CFA par kg. Elle utilise 300 kg à 560 F CFA par kg. Quel écart global par rapport au coût prévu constater ?",
+    "8 000 F CFA défavorables",
+    "10 000 F CFA favorables",
+    "18 000 F CFA défavorables",
+    "Le coût réel de 168 000 dépasse le coût prévu de 160 000. L’économie de quantité de 10 000 au prix standard compense en partie le surcoût de prix de 18 000 sur les 300 kg utilisés."
+  ],
+  "e2f0e1de5a5fac1c9fd9673b61363456": [
+    "Un atelier dispose de capacité libre pour 160 sacs vendus exceptionnellement 1 400 F CFA chacun. Chaque sac coûte 950 en charges variables. Une livraison spéciale de 58 000 est nécessaire. Sans autre impact, de combien évoluerait le résultat ?",
+    "Hausse de 14 000 F CFA",
+    "Hausse de 72 000 F CFA",
+    "Baisse de 58 000 F CFA",
+    "La marge additionnelle vaut 160 × (1 400 − 950) = 72 000. Après la livraison supplémentaire, il subsiste 14 000 de gain. Les charges fixes inchangées ne modifient pas la décision."
+  ],
+  "6625e08c7b392114844e2f149f6c1bf7": [
+    "Parmi neuf volontaires, on forme un comité de trois sans fonction distincte. Une volontaire précise doit obligatoirement en faire partie. Combien de comités sont possibles ?",
+    "28",
+    "56",
+    "84",
+    "Il reste deux membres à choisir parmi huit. Les 8 × 7 choix ordonnés comptent chaque paire deux fois, d’où 56 ÷ 2 = 28."
+  ],
+  "8b3308a88bd06a12398620c25eb5c67f": [
+    "Dans un club de 120 élèves, 48 font du théâtre. Parmi les 30 internes du club, 12 font du théâtre. Quelle proportion des membres du théâtre sont internes ?",
+    "25 %",
+    "40 %",
+    "10 %",
+    "Le groupe de référence est celui des 48 élèves de théâtre. Les 12 internes représentent 12 ÷ 48 = 25 %. Calculer 12 ÷ 30 répondrait à la question inverse."
+  ],
+  "41e838157bcc21c78253521266807681": [
+    "Sur 80 cartes équiprobables, 32 sont rouges, 20 portent une étoile et 10 cumulent ces deux propriétés. Les événements « rouge » et « étoile » sont-ils indépendants ?",
+    "Non, l’indépendance exigerait 8 cartes rouges étoilées.",
+    "Oui, car 10 cartes possèdent les deux propriétés.",
+    "Non, l’indépendance interdirait toute carte rouge étoilée.",
+    "Le produit des probabilités vaut (32 ÷ 80) × (20 ÷ 80) = 0,10. Il faudrait donc 8 cartes communes sur 80. La proportion observée de 10 sur 80 est différente."
+  ],
+  "a04dc0c207c31f3386eba12918d2cc22": [
+    "Une réparation coûte 4 000 F CFA avec probabilité 0,6 et 14 000 sinon. Un contrat couvre totalement cette réparation pour 8 500 F CFA. Par rapport au paiement direct, comment évolue le coût moyen avec le contrat ?",
+    "Hausse de 500 F CFA",
+    "Baisse de 500 F CFA",
+    "Hausse de 4 500 F CFA",
+    "Le coût espéré sans contrat est 0,6 × 4 000 + 0,4 × 14 000 = 8 000. La prime fixe dépasse cette moyenne de 500, en supprimant l’incertitude sur la dépense."
+  ],
+  "0e1ef9b1f73b2e1a15294cb704c55ca7": [
+    "Une teinturerie peut installer un filtre coûtant 90 000 F CFA par an. Les dommages annuels des rejets aux riverains passeraient de 170 000 à 35 000. À production inchangée, quel gain collectif annuel net en résulte ?",
+    "45 000 F CFA",
+    "135 000 F CFA",
+    "80 000 F CFA",
+    "Le dommage évité vaut 170 000 − 35 000 = 135 000. Le filtre coûte 90 000. Le gain net collectif est donc de 45 000, même si l’entreprise supporte seule la dépense."
+  ],
+  "8d08f8ed369d7b5835aef1a14962d67e": [
+    "Quatre machines indépendantes, chacune mesurée seule à 68 dB au même point, fonctionnent ensemble sans autre bruit. En additionnant leurs intensités, quel niveau obtient-on au décibel près ?",
+    "74 dB",
+    "71 dB",
+    "272 dB",
+    "L’intensité totale est quadruplée. L’augmentation vaut 10 log₁₀(4) ≈ 6,02 dB, donc le niveau final approche 74 dB."
+  ],
+  "ee0b75431cd3a274ef3accb984b7efea": [
+    "Un volant d’inertie de 1,2 kg·m² ralentit de 90 à 70 rad/s. La transmission fournit 80 % de l’énergie cédée à une presse exigeant 1 500 J. Quelle marge utile reste-t-il ?",
+    "36 J disponibles en plus",
+    "420 J disponibles en plus",
+    "264 J manquants",
+    "Le volant cède 0,5 × 1,2 × (90² − 70²) = 1 920 J. La presse reçoit 0,8 × 1 920 = 1 536 J, soit 36 J de plus que requis."
+  ],
+  "cdecf57595a8e68e753a21c036d454c6": [
+    "Un capteur Hall à réponse affine délivre 1,20 V pour −10 mT et 2,40 V pour +30 mT. Quel champ correspond à 1,65 V ?",
+    "+5 mT",
+    "+15 mT",
+    "−5 mT",
+    "La sensibilité vaut (2,40 − 1,20) ÷ 40 = 0,030 V/mT. L’écart de 0,45 V au premier point correspond à 15 mT supplémentaires. Le champ vaut donc −10 + 15 = 5 mT."
+  ],
+  "f7c114664b9be690dbc24abbee4bbe86": [
+    "Une bobine de 0,12 H voit son courant passer de 5 A à 2 A. Un récupérateur transmet 70 % de la baisse d’énergie magnétique. Quelle énergie récupère-t-il ?",
+    "0,882 J",
+    "1,260 J",
+    "0,378 J",
+    "La réserve diminue de 0,5 × 0,12 × (25 − 4) = 1,26 J. La fraction récupérée vaut 0,70 × 1,26 = 0,882 J. Le courant final conserve une partie de l’énergie."
+  ],
+  "c1d6196a2b31f09c3500a04cf942f13b": [
+    "Une cuve vide étanche de poids 26 kN déplace 4,5 m³ d’eau lorsqu’elle est totalement immergée. L’eau pèse 10 kN/m³. Sans autre appui ni marge de sécurité, quel effort vertical minimal vers le bas doit fournir un ancrage pour équilibrer la poussée ?",
+    "19 kN",
+    "45 kN",
+    "71 kN",
+    "La poussée d’Archimède vaut 10 × 4,5 = 45 kN vers le haut. Le poids compense déjà 26 kN. L’ancrage doit fournir les 19 kN restants dans ce modèle statique."
+  ]
+}

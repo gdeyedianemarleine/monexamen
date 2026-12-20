@@ -62,18 +62,32 @@ def check_questions(doc):
 
 
 def audit_bank(pack,profiles):
-    from . import dpfc_base, dpfc_workshops, transfer
+    from . import dpfc_base, dpfc_workshops, transfer, scope406, reinforcement, official406, competences406
     ws=pack['workshops']['lessons']
     refs={**dpfc_base.audit(pack['lessons']), **dpfc_workshops.audit(ws)}
     rows=pack['lessons']+ws
     if set(refs)!={r['id'] for r in rows} or set(profiles)!=set(refs):
         raise ValueError('Références ou profils incomplets')
+    supplements = {}
+    for sheet in pack.get('sources', []):
+        if sheet['title'].startswith('Renforcement · ') and sheet['kind'] == 'Exercice':
+            for index, wid in enumerate(sheet['related']):
+                if wid in supplements:
+                    raise ValueError('Doublon de renforcement')
+                quiz = sheet['quiz'][index]
+                task = reinforcement.question(wid)['data']
+                if quiz != [index, task['text'], task['options'],task['answer'],task['feedback']]:
+                    raise ValueError('QCM de renforcement incohérent')
+                supplements[wid] = sheet['title']
     records=[]
     for i,r in enumerate(rows):
         doc=r['content']
         if any(doc[field].lstrip().startswith(('=', '+', '-', '@')) for field in ('subject','level','title')):
             raise ValueError('Valeur incompatible avec le registre CSV')
-        ref=refs[r['id']]
+        initial = reinforcement.original(r)
+        ref = scope406.enrich(initial, refs[r['id']])
+        ref = official406.enrich(initial, ref)
+        ref = competences406.enrich(r, ref)
         status=ref['status']
         if status not in TITLES or not ref['topic'].strip():
             raise ValueError('Justification requise')
@@ -86,17 +100,22 @@ def audit_bank(pack,profiles):
         tracks=set(ref.get('tracks',[]))
         missing=[s for s in actual if s!='3e' and s not in tracks]
         application = transfer.evidence(r) if i >= len(pack['lessons']) else None
-        if application and urls:
+        if application and urls and refs[r['id']]['status'] == 'partiel':
             ref = dict(ref, topic=ref['topic'] + ' Carte d’application corrigée — ' + application + '.')
             if status == 'partiel' and not missing:
                 status = 'direct'
         if status=='direct' and (not urls or missing):
             status='partiel' if urls else 'non_repere'
         counts=check_questions(doc)
+        extra = supplements.get(r['id'])
+        if extra:
+            counts['choice'] += 1
+        elif initial is not r:
+            extra = 'Cours • avant la synthèse'
         records.append(dict(id=r['id'],digest=digest(doc),type='Cours' if i<len(pack['lessons']) else 'Atelier',
                             level=doc['level'],subject=doc['subject'],title=doc['title'],status=status,
                             actual=actual,missing=missing,topic=ref['topic'],urls=urls,
-                            choice=counts['choice'],gap=counts['gap']))
+                            placement=extra,choice=counts['choice'],gap=counts['gap']))
     return records
 
 
@@ -153,8 +172,8 @@ def workbook(key,records,path):
 
     groups=[('Total',records)]+[(t,[r for r in records if r['type']==t]) for t in ['Cours','Atelier']]
     groups.extend((s,[r for r in records if r['subject']==s]) for s in sorted({r['subject'] for r in records}))
-    table('Bilan','MISSION   /   Rapprochement documentaire 2026–2027',
-          'Un rattachement direct concerne la notion et les classes identifiées. Aucun visa institutionnel n’est délivré par ce contrôle.',
+    table('Bilan','MISSION   /   Progressions 2026–2027 et guides complémentaires',
+          'Les sources incluent des programmes historiques. Les QCM incluent les fiches de renforcement. Aucun visa institutionnel n’est délivré par ce contrôle.',
           [38,14,16,16,18,16,18],['Périmètre','Activités','Direct','Partiel','Non repéré','QCM','Réponses courtes'],
           [[label,len(group),*[sum(x['status']==s for x in group) for s in TITLES],
             sum(x['choice'] for x in group),sum(x['gap'] for x in group)] for label,group in groups])
@@ -168,6 +187,22 @@ def workbook(key,records,path):
           [29,44,22,22,25,60],['Discipline','Titre','Portée','Page PDF','Document','Adresse complète'],
           [[r['subject'],r['title'],TITLES[r['status']],urlsplit(u).fragment.replace('page=',''),u,'URL  '+u]
            for r in records for u in r['urls']])
+    from .reinforcement import TARGETS, catalogue
+    review = []
+    for item in records:
+        key_id = item['id']
+        if key_id not in TARGETS:
+            continue
+        task = catalogue()[key_id]
+        review.append([item['subject'], item['title'], ', '.join(item['actual']),
+                       TITLES[TARGETS[key_id][0]], TITLES[item['status']], item['placement'] or 'Version à contrôler',
+                       task['text'], *task['options'], task['options'][task['answer']], task['feedback'],
+                       item['topic'], next(iter(item['urls']), ''), key_id, digest(task)])
+    table('Renforts 406','Relecture des 406 activités et corrigés',
+          'Les références concernent la compétence visée. Une activité enrichie reste à relire. La colonne F indique où trouver la nouvelle question.',
+          [25,35,24,16,16,34,52,26,26,26,28,52,58,23,34,40],
+          ['Matière','Activité','Classe','Avant','Après','Emplacement','Question','Choix 1','Choix 2','Choix 3',
+           'Réponse correcte','Correction','Justification','Source','Identifiant','SHA-256 du QCM'],sorted(review))
     original = read(ROOT/'content/dpfc/relecture505.json')
     with (ROOT/'content/dpfc/technical_review.csv').open(encoding='utf-8') as stream:
         checks = {row['Identifiant']:row['Vérification pédagogique proposée']
@@ -205,6 +240,24 @@ def workbook(key,records,path):
     book.save(path)
 
 
+def practice_page(pack, records, path):
+    """Standalone teacher copy. Do not distribute missing or replaced questions."""
+    from .reinforcement import TARGETS, BLOCK, question
+    activities = []
+    for item, row in zip(records, pack['lessons'] + pack['workshops']['lessons'], strict=True):
+        key = item['id']
+        if key not in TARGETS or not item['placement']:
+            continue
+        extra = dict(kind='choice', extra=True, **question(key)['data'])
+        blocks = [dict(kind=b['type'], **b['data']) for b in row['content']['blocks'] if b['id'] != BLOCK]
+        activities.append(dict(title=item['title'], subject=item['subject'], group=item['actual'],
+                               old=TITLES[TARGETS[key][0]], now=TITLES[item['status']], topic=item['topic'],
+                               where=item['placement'], urls=item['urls'], blocks=[extra, *blocks]))
+    template_html = Path(__file__).with_name('atelier406.html').read_text(encoding='utf-8')
+    payload = json.dumps(activities, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')
+    path.write_text(template_html.replace('__DATA__', payload), encoding='utf-8')
+
+
 def run(out):
     key,pack=load_bank()
     with tempfile.TemporaryDirectory() as tmp:
@@ -213,6 +266,7 @@ def run(out):
         records=audit_bank(pack,read(f))
     out.mkdir(exist_ok=False,parents=True)
     workbook(key,records,out/'MISSION-DPFC.xlsx')
+    practice_page(pack,records,out/'Atelier-406.html')
     with (out/'Registre-visas.csv').open('w',encoding='utf-8-sig',newline='') as file:
         template([r['content'] for r in pack['lessons']+pack['workshops']['lessons']],file)
     print(Counter((r['type'],r['status']) for r in records))

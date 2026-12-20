@@ -1,0 +1,50 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>Mission · Renforcement par classe et matière</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5fa;color:#172440;font:16px/1.5 system-ui,sans-serif}header{background:#142249;color:white;padding:17px max(4%,(100% - 1180px)/2);display:flex;align-items:center;justify-content:space-between;gap:10px}header b{letter-spacing:.08em}header span{font-size:14px;color:#b7e9e2}
+main{max-width:1220px;margin:auto;padding:20px;display:grid;grid-template-columns:minmax(235px,30%) 1fr;gap:22px}h1{font-size:clamp(21px,3vw,32px);line-height:1.15;margin:12px 0}h2{font-size:17px;margin:3px 0 6px}p{margin:8px 0;white-space:pre-wrap}article{min-width:0;overflow-wrap:anywhere}section,details{border-radius:15px;background:white;padding:18px;margin:12px 0;box-shadow:0 2px 6px #19285709}details{background:#e5f3ef}button,select,input{display:block;min-width:0;max-width:100%;font:inherit;color:inherit;border:1px solid #cdd4e5;border-radius:10px;background:white;text-align:left;cursor:pointer;padding:11px;margin:6px 0;width:100%;white-space:normal}input{cursor:text}button:hover,button[aria-current=true]{border-color:#4240ad;background:#ecebfd;color:#262488}button:disabled{cursor:default;opacity:1}button.yes,.yes{background:#ddf7ea;color:#08503a}button.no,.no{background:#fde4da;color:#922921}summary{cursor:pointer;font-weight:650}small,a{color:#154e73}a{display:inline-block;margin:6px 12px 0 0}nav{display:flex;gap:12px}nav button{text-align:center}nav button:last-child,.go{background:#32358f;color:white}nav button:disabled{opacity:.45}.go:hover{background:#1d2170;color:white}aside{position:sticky;top:12px;align-self:start}#list{max-height:54vh;overflow:auto}#list button{font-size:14px}.flag{display:inline-block;border-radius:18px;background:#e6e5fc;color:#3a3086;font-weight:650;font-size:13px;padding:5px 12px}.hint{padding:12px;border-radius:9px}
+@media(max-width:740px){main{display:block;padding:12px}aside{position:static;display:grid;grid-template-columns:1fr 1fr;gap:4px 8px}#list,#count{grid-column:1/-1}#list{max-height:136px}article{padding-top:12px}header{font-size:13px}header span{font-size:12px}input,select{margin:0}section,details{padding:13px}}
+</style>
+<header><b>MISSION BEPC & BAC</b><span>Exercices corrigés</span></header>
+<main><aside><select id="cls" aria-label="Classe"></select><select id="sub" aria-label="Matière"></select><select id="state" aria-label="Correspondance"></select><input type="search" placeholder="Rechercher…" aria-label="Titre" id="search"><small id="count" aria-live="polite"></small><div id="list"></div></aside><article id="lesson"></article></main>
+<script>
+const all=__DATA__;
+const el=id=>document.getElementById(id), area=el('lesson'), cls=el('cls'),sub=el('sub'),state=el('state'),query=el('search');
+const add=(parent,kind,text='',c='')=>{const n=document.createElement(kind);n.textContent=text;n.className=c;parent.append(n);return n};
+function options(sel,first,values){sel.replaceChildren(new Option(first,''));for(const v of [...new Set(values)].sort((a,b)=>a.localeCompare(b,'fr',{numeric:true})))sel.add(new Option(v,v))}
+options(cls,'Classes',all.flatMap(r=>r.group)); options(state,'Tous les statuts',all.map(r=>r.now));
+function subjects(){options(sub,'Matières',all.filter(r=>!cls.value||r.group.includes(cls.value)).map(r=>r.subject))}
+const names={situation:'Situation',objective:'Objectif',prior:'Prérequis',discovery:'Découverte',summary:'À retenir',text:'La notion',guided:'Solution guidée',remedy:'En cas de difficulté',practice:'Entraînement',example:'Exemple',next:'Pour aller plus loin'};
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+let visible=[];
+function filter(){
+ visible=all.filter(r=>(!cls.value||r.group.includes(cls.value))&&(!sub.value||r.subject===sub.value)&&(!state.value||r.now===state.value)&&norm(r.title).includes(norm(query.value)));
+ el('count').textContent=visible.length+' sur '+all.length+' activités';el('list').replaceChildren();
+ visible.forEach((r,i)=>{add(el('list'),'button',r.title).onclick=()=>show(i,true)});show(0,false);
+}
+function show(i,move){
+ const r=visible[i];area.replaceChildren();
+ if(!r){add(area,'h1','Aucun résultat');add(area,'p','Modifiez la matière, la classe ou le statut.');return}
+ const items=el('list').children;for(const item of items)item.removeAttribute('aria-current');items[i].setAttribute('aria-current','true');
+ if(move){items[i].scrollIntoView({block:'nearest'});area.scrollIntoView({block:'start'})}
+ add(area,'span',r.subject+' · '+r.group.join(', '),'flag');add(area,'h1',r.title);
+ const note=add(area,'details');add(note,'summary','Correspondance documentaire · '+r.old+' → '+r.now);add(note,'p',r.topic);add(note,'small','Dans l’application · '+r.where+' • Relecture en attente de visa.');
+ r.urls.forEach((u,j)=>{const a=add(note,'a','Source '+(j+1)+' · p. '+u.split('#page=')[1]);a.href=u;a.target='_blank';a.rel='noopener noreferrer'});
+ if(r.urls.length)add(note,'small','Les sources nécessitent une connexion.');
+ let done=0,score=0;const total=r.blocks.filter(b=>['choice','gap'].includes(b.kind)).length;
+ const results=add(area,'small','Questions · '+total); results.setAttribute('aria-live','polite');
+ function record(ok){done++;score+=Number(ok);results.textContent='Bonnes réponses · '+score+' / '+done+'  —  '+(total-done)+' à faire'}
+ for(const b of r.blocks){
+  if(b.kind==='choice' && b.extra)add(area,'span','Exercice supplémentaire','flag');
+  if(b.kind==='card'){const card=add(area,'details');add(card,'summary',b.text);add(card,'p',b.answer);continue}
+  const box=add(area,'section');
+  if(['choice','gap'].includes(b.kind)){
+   add(box,'h2',b.text);const feedback=add(box,'div');feedback.setAttribute('aria-live','polite');
+   function answer(ok,solution){record(ok);feedback.className=(ok?'yes':'no')+' hint';feedback.textContent=(ok?'Bravo. ':'Réponse attendue — '+solution+'. ')+b.feedback;box.append(feedback)}
+   if(b.kind==='choice'){const buttons=b.options.map((text,j)=>{const btn=add(box,'button',text);btn.onclick=()=>{buttons.forEach((n,k)=>{n.disabled=true;if(k===b.answer)n.className='yes'});if(j!==b.answer)btn.className='no';answer(j===b.answer,b.options[b.answer])};return btn})}
+   else{const form=add(box,'form'),field=add(form,'input');field.setAttribute('aria-label',b.text);field.placeholder='Votre réponse';field.required=true;const btn=add(form,'button','Vérifier','go');form.onsubmit=e=>{e.preventDefault();if(!field.value.trim())return;const simplify=v=>v.trim().toLowerCase().replace(/(\d),(?=\d)/g,'$1.').replace(/(\d)\s+(?=\d)/g,'$1');field.disabled=btn.disabled=true;answer(simplify(field.value)===simplify(b.answer),b.answer)}}
+  }else{add(box,'h2',names[b.kind]||'Repère');add(box,'p',b.text)}
+ }
+ const nav=add(area,'nav');for(const [name,j] of [['Précédent',i-1],['Reprendre',i],['Suivant',i+1]]){const btn=add(nav,'button',name);btn.disabled=!visible[j];btn.onclick=()=>show(j,true)}
+}
+cls.onchange=()=>{subjects();filter()};sub.onchange=state.onchange=query.oninput=filter;subjects();filter();
+</script></html>

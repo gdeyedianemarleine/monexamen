@@ -1,0 +1,898 @@
+{
+ "61bea342917dce6fd9080475530674d9": [
+  "Un mobile suit x(t) = 2t² − 5t + 3 en unités SI. Quelle est sa vitesse algébrique à 2 s ?",
+  "3 m/s",
+  "1 m/s",
+  "8 m/s",
+  "La dérivée est v(t) = 4t − 5. À 2 s on obtient 8 − 5 = 3 m/s. La position à cet instant est 1 m."
+ ],
+ "4ac90f01f13d3906134b3b5680dcc644": [
+  "Une force horizontale de 14 N entraîne un chariot de 4 kg. Les frottements opposent 6 N et les forces verticales se compensent. Quelle accélération obtient-on ?",
+  "2 m/s²",
+  "3,5 m/s²",
+  "5 m/s²",
+  "La résultante vaut 14 − 6 = 8 N. La deuxième loi de Newton donne a = 8/4."
+ ],
+ "ad73cd39975718f6f37ce346a9fe2db4": [
+  "La masse d’un astre double et la distance entre son centre et une sonde double aussi. La masse de la sonde reste constante. Que devient la force gravitationnelle exercée sur elle ?",
+  "Elle est divisée par 2",
+  "Elle est divisée par 4",
+  "Elle reste inchangée",
+  "Dans F = GmM/r², la masse double au numérateur et le carré de la distance quadruple au dénominateur. Le rapport des forces vaut 2/4 = 1/2."
+ ],
+ "4ae82f62dfd5a0e003e4f7b26f0465fc": [
+  "Un oscillogramme présente six crêtes successives de même signe. La première et la dernière sont séparées de 15 ms. Quelle est la période ?",
+  "3 ms",
+  "2,5 ms",
+  "15 ms",
+  "Six crêtes consécutives délimitent cinq intervalles. La période est 15/5 = 3 ms."
+ ],
+ "cfa27d1141991efa74dc5eddd5e34c59": [
+  "Un proton entre dans un champ magnétique uniforme avec une vitesse parallèle au champ. Quel est l’effet de la seule force magnétique ?",
+  "La vitesse reste constante en valeur et en direction",
+  "La vitesse s’annule",
+  "Le proton décrit un cercle",
+  "La norme de la force magnétique vaut qvB sin θ. Pour θ = 0 le sinus est nul, donc aucune accélération."
+ ],
+ "ec3b2af0deff0c027b010ce23abb5f99": [
+  "Le courant dans une bobine idéale de 0,2 H passe linéairement de 1 à 4 A en 0,1 s. Quelle est la valeur absolue de la tension ?",
+  "6 V",
+  "0,6 V",
+  "8 V",
+  "La pente du courant vaut (4 − 1)/0,1 = 30 A/s. La tension a pour valeur absolue 0,2 × 30 = 6 V."
+ ],
+ "620f155806e1631c0e9b5a59bd4d83cc": [
+  "Une tension constante non nulle alimente un dérivateur idéal, loin des instants de commutation. Quelle sortie prévoit le modèle ?",
+  "Une tension nulle",
+  "Une rampe croissante",
+  "Une copie de l’entrée",
+  "La sortie est proportionnelle à la dérivée de l’entrée. Une constante a une dérivée nulle."
+ ],
+ "bd1903543b8e07ba665ea5e7146f88b3": [
+  "Un moteur monophasé absorbe 5 A sous 220 V efficaces en régime sinusoïdal, avec un facteur de puissance de 0,8. Quelle est la puissance active ?",
+  "880 W",
+  "1 100 W",
+  "1 375 W",
+  "La puissance apparente vaut 220 × 5 = 1 100 VA. La puissance active est 1 100 × 0,8 = 880 W."
+ ],
+ "b971ddb09c2aebe176b7a7c4d9b5ce5a": [
+  "Dans le vide, quelle est l’énergie d’un photon de 400 nm comparée à celle d’un photon de 600 nm ?",
+  "1,5 fois celle du second",
+  "Deux tiers de celle du second",
+  "La même énergie",
+  "E = hc/λ. Le rapport des énergies vaut 600/400 = 1,5. Le photon de plus petite longueur d’onde est plus énergétique."
+ ],
+ "207261c17dde4856964464334d1ddd0e": [
+  "Un noyau de nombre de masse 210 et de numéro atomique 84 émet une particule alpha. Quels sont les nombres du noyau fils ?",
+  "A = 206 et Z = 82",
+  "A = 206 et Z = 84",
+  "A = 208 et Z = 80",
+  "La particule alpha emporte quatre nucléons dont deux protons. On soustrait 4 à A et 2 à Z."
+ ],
+ "cbbb746009241f7acd88fb3740efd74b": [
+  "Quelle molécule appartient à la famille des acides carboxyliques ?",
+  "CH₃CH₂COOH",
+  "CH₃CH₂CHO",
+  "CH₃CH₂CH₂OH",
+  "Le groupe carboxyle se note –COOH. Les deux autres composés sont un aldéhyde et un alcool."
+ ],
+ "f4fadd3bc1e9a0a4161efd8cb1b23979": [
+  "Dans une solution diluée, le pH passe de 5 à 3. Comment varie la concentration en ions oxonium ?",
+  "Elle est multipliée par 100",
+  "Elle est divisée par 100",
+  "Elle est multipliée par 2",
+  "Avec la relation approchée [H₃O⁺] = 10⁻ᵖᴴ mol/L, le rapport vaut 10⁻³/10⁻⁵ = 100."
+ ],
+ "13d67d1850cf4d95adadbabac183f47b": [
+  "Un cycliste tourne à 8 m/s sur un cercle de rayon 16 m à vitesse constante en norme. Quelle est son accélération ?",
+  "4 m/s² vers le centre",
+  "4 m/s² vers l’extérieur",
+  "0 m/s²",
+  "La direction de la vitesse change. La composante centripète vaut v²/R = 64/16 = 4 m/s²."
+ ],
+ "e891c1ab1fcbca352eb56e250b0ba3ad": [
+  "Quelle droite est asymptote à la courbe de f(x) = (6x − 1)/(2x + 5) quand x tend vers +∞ ?",
+  "y = 3",
+  "y = 6",
+  "x = 3",
+  "En divisant les deux termes du quotient par x, on obtient (6 − 1/x)/(2 + 5/x), qui tend vers 3."
+ ],
+ "1b463f396e2b21ade7d0e3f185266897": [
+  "Pour x différent de 4, f(x) = (x² − 16)/(x − 4). Quelle valeur faut-il donner à f(4) pour obtenir une fonction continue ?",
+  "8",
+  "0",
+  "4",
+  "La factorisation donne (x − 4)(x + 4). Pour x différent de 4 on simplifie, puis on prend la limite de x + 4 en 4."
+ ],
+ "70cfdadf9a83e028cfc823616e8c05f3": [
+  "Pour f(x) = x² − 6x, à quelle abscisse la tangente est-elle horizontale ?",
+  "3",
+  "6",
+  "0",
+  "Une pente nulle impose f′(x) = 2x − 6 = 0. On trouve x = 3."
+ ],
+ "b54c40da0a1842de9ac21b7fcf1453fe": [
+  "Quelle est l’intégrale de 3x² entre 1 et 3 ?",
+  "26",
+  "27",
+  "8",
+  "Une primitive est x³. On retranche la valeur en 1 à celle en 3, soit 27 − 1 = 26."
+ ],
+ "f1d76da846fa28c96231c6568f42c76f": [
+  "Parmi 30 élèves, 18 font du sport et 12 de ces sportifs jouent au football. On choisit au hasard un sportif. Quelle probabilité a-t-il de jouer au football ?",
+  "2/3",
+  "2/5",
+  "3/5",
+  "L’univers est réduit aux 18 sportifs. Parmi eux, 12 jouent au football. Le rapport vaut 12/18 = 2/3."
+ ],
+ "94cd76d4442cb19034ea785858307dcd": [
+  "Un joueur réussit chaque essai avec une probabilité de 0,6. Les deux essais sont indépendants. Quelle est la probabilité d’exactement une réussite ?",
+  "0,48",
+  "0,36",
+  "0,24",
+  "Les deux ordres possibles sont succès puis échec ou échec puis succès. On additionne 0,6 × 0,4 et 0,4 × 0,6."
+ ],
+ "1f5a04fb1405c3ac3c1ab9b4314b54cc": [
+  "A et B ont pour abscisses 2 et 10 et pour coefficients respectifs 3 et 1. Quelle est l’abscisse de leur barycentre ?",
+  "4",
+  "6",
+  "8",
+  "La moyenne pondérée vaut (3 × 2 + 1 × 10)/(3 + 1) = 4. Le point est plus près de A."
+ ],
+ "8085f53cb703098be5c181d50c517cd6": [
+  "Quelle est l’affixe du symétrique du point d’affixe −3 + 4i par rapport à l’axe réel ?",
+  "−3 − 4i",
+  "3 + 4i",
+  "3 − 4i",
+  "La symétrie conserve l’abscisse et change le signe de l’ordonnée. On obtient le conjugué."
+ ],
+ "f8bd83ea21a724c3a8b379f7bf16203a": [
+  "Un stock de 2 000 unités baisse de 10 % par an. Combien en reste-t-il après deux baisses successives ?",
+  "1 620",
+  "1 600",
+  "1 800",
+  "Le coefficient multiplicateur annuel est 0,9. La deuxième baisse porte sur 1 800 unités, d’où 2 000 × 0,9² = 1 620."
+ ],
+ "6e5ec374f94799c1764754bacc746e1b": [
+  "Sur un réseau du collège, un ordinateur affiche le code binaire 10110. Quelle est sa valeur en écriture décimale ?",
+  "22",
+  "11",
+  "26",
+  "Les positions de gauche à droite valent 16, 8, 4, 2 et 1. Les bits à 1 donnent 16 + 4 + 2 = 22."
+ ],
+ "b401faf1a6894335abe2ed9b32483ef7": [
+  "Une urne contient exactement cinq boules distinctes. On en tire trois successivement sans remise. Combien de suites ordonnées différentes peut-on obtenir ?",
+  "60",
+  "10",
+  "125",
+  "Il reste successivement 5, 4 puis 3 choix. Leur produit vaut 60. Diviser par 6 ferait perdre l’ordre."
+ ],
+ "a588c49307202507967d94dbe2817e4c": [
+  "Un trait de 4,6 cm doit être prolongé de 9 mm. Quelle est sa longueur finale en millimètres ?",
+  "55 mm",
+  "13,6 mm",
+  "469 mm",
+  "À raison de 10 mm par centimètre, 4,6 cm valent 46 mm. La somme vaut 55 mm."
+ ],
+ "8972628f373177dd34e5f37ede6b8105": [
+  "Deux échantillons ont des masses de 0,45 g et 80 mg. Quelle est leur masse totale ?",
+  "530 mg",
+  "125 mg",
+  "4 580 mg",
+  "Un gramme vaut 1 000 mg. Il faut additionner 450 mg et 80 mg."
+ ],
+ "ec05c7a150135eaeb24d2eea504dd4dd": [
+  "Un colis de 2,4 kg contient un emballage de 150 g. Quelle est la masse nette en grammes ?",
+  "2 250 g",
+  "2 550 g",
+  "225 g",
+  "La masse brute vaut 2 400 g. En retirant les 150 g de tare, on obtient 2 250 g."
+ ],
+ "1e4cda63591b94c8ac6b7399ffd2c173": [
+  "Un capteur consomme 0,7 mA au repos et 950 µA en activité. Quel est le supplément de courant ?",
+  "250 µA",
+  "1 650 µA",
+  "880 µA",
+  "0,7 mA vaut 700 µA. La différence entre activité et repos vaut 950 − 700 = 250 µA."
+ ],
+ "98784e3d9acb175a522babf7b71a2396": [
+  "Une pipette contient 1,2 mL. Combien de prélèvements complets de 150 µL permet-elle sans perte ?",
+  "8",
+  "80",
+  "6",
+  "1,2 mL correspond à 1 200 µL. Le quotient 1 200/150 vaut 8."
+ ],
+ "b9e9dba8a442a0b142953cccb1e0a51a": [
+  "Une tension passe de 350 µV à 1,1 mV. Quelle est la hausse en microvolts ?",
+  "750 µV",
+  "1 450 µV",
+  "240 µV",
+  "La valeur finale vaut 1 100 µV. La hausse est 1 100 − 350 = 750 µV."
+ ],
+ "0a0edf03c5ba27be299f0f0b457c7d1b": [
+  "Une impulsion de 250 µs est répétée quatre fois sans pause. Quelle durée totale obtient-on ?",
+  "1 ms",
+  "10 ms",
+  "0,1 ms",
+  "La durée totale vaut 4 × 250 = 1 000 µs, soit 1 ms."
+ ],
+ "de5d0e55ea33b257471a6d618f468823": [
+  "Un magasin applique une remise de 20 % puis de 10 % sur le prix réduit. Quelle remise unique est équivalente ?",
+  "28 %",
+  "30 %",
+  "18 %",
+  "Le client paie 0,8 × 0,9 = 0,72 du prix initial. La baisse représente donc 1 − 0,72 = 28 %."
+ ],
+ "5f6dd10e5b6434e3a9e0b297756e6397": [
+  "Les exportations de biens passent de 90 à 108 milliards de F et les importations de 100 à 112 milliards de F. Comment évolue le solde commercial ?",
+  "Il s’améliore de 6 milliards",
+  "Il se dégrade de 4 milliards",
+  "Il devient excédentaire de 6 milliards",
+  "Le solde passe de 90 − 100 = −10 à 108 − 112 = −4. Le déficit diminue de 6 milliards de F."
+ ],
+ "19b3f73b0eb03ea517f43051f02b0611": [
+  "Une cote est prescrite à 25,00 mm avec écarts admissibles de −0,03 à +0,02 mm, bornes incluses. Quelle mesure est conforme ?",
+  "24,97 mm",
+  "25,03 mm",
+  "24,96 mm",
+  "L’intervalle va de 24,97 à 25,02 mm. La borne inférieure est autorisée."
+ ],
+ "7e5c82913654de40f0b51ce180051915": [
+  "Une machine fournit 900 J de travail utile avec un rendement de 75 %. Quelle énergie a-t-elle reçue ?",
+  "1 200 J",
+  "675 J",
+  "975 J",
+  "Le rendement est le rapport utile/reçue. Il faut donc calculer 900/0,75 = 1 200 J."
+ ],
+ "125954e790766e4aeef264c577d62fac": [
+  "Une force de 40 N agit perpendiculairement à un levier à 0,30 m du pivot. À 0,20 m, quelle force perpendiculaire de même sens conserve le moment ?",
+  "60 N",
+  "40 N",
+  "24 N",
+  "Le moment initial vaut 40 × 0,30 = 12 N·m. Le nouveau bras de levier impose 12/0,20 = 60 N."
+ ],
+ "8328c1769f7f613293a17cdb3f02f988": [
+  "Un pignon de 18 dents tourne à 900 tr/min et entraîne directement une roue extérieure de 54 dents. Comment tourne la roue ?",
+  "300 tr/min en sens inverse",
+  "300 tr/min dans le même sens",
+  "2 700 tr/min en sens inverse",
+  "La vitesse vaut 900 × 18/54 = 300 tr/min et le contact extérieur inverse le sens."
+ ],
+ "a8d408d1698d9d275399d3aa86e0271c": [
+  "Deux résistances de 2 kΩ et 4 kΩ sont en série sous 12 V continus. Un voltmètre idéal mesure la tension aux bornes de la résistance de 4 kΩ. Quelle valeur lit-on ?",
+  "8 V",
+  "4 V",
+  "6 V",
+  "Le diviseur non chargé donne 12 × 4/(2 + 4) = 8 V."
+ ],
+ "5bb177e5c6bea40ba2f9e4364cbb7609": [
+  "Un oscilloscope affiche quatre périodes sur huit divisions. La base de temps vaut 0,5 ms par division. Quelle est la fréquence ?",
+  "1 kHz",
+  "250 Hz",
+  "2 kHz",
+  "Une période occupe deux divisions, donc 1 ms. La fréquence est 1/0,001 = 1 000 Hz."
+ ],
+ "e45ca179f7592fdb3305d5ad4d2d1869": [
+  "Un appareil absorbe 600 W pendant 10 min puis 60 W pendant 20 min. Quelle énergie consomme-t-il sur le cycle ?",
+  "120 Wh",
+  "330 Wh",
+  "660 Wh",
+  "On exprime les durées en heures. Les deux phases consomment 600/6 = 100 Wh et 60/3 = 20 Wh."
+ ],
+ "aaa2bdf055db3b0119c1e56a8b1299c3": [
+  "Un transformateur idéal abaisse une tension efficace de 230 V à 23 V. Si le secondaire fournit 4 A, quelle est l’intensité efficace au primaire ?",
+  "0,4 A",
+  "40 A",
+  "4 A",
+  "Le rapport de courant est inverse du rapport des tensions. On obtient 4 × 23/230 = 0,4 A."
+ ],
+ "0fec5000c865294223f12ad43c3f8fd3": [
+  "Une pièce rectangulaire mesure 6 m sur 4 m. Quelle aire occupe-t-elle sur un plan au 1/100 ?",
+  "24 cm²",
+  "2 400 cm²",
+  "240 cm²",
+  "Chaque longueur est divisée par 100 dans la même unité. Les dimensions dessinées sont 6 cm et 4 cm."
+ ],
+ "d96483035dac38b89afc041eb36fd37d": [
+  "Une dalle de 6 m sur 5 m, épaisse de 12 cm, comporte une ouverture de 2 m² sur toute l’épaisseur. Quel volume net de béton faut-il hors pertes ?",
+  "3,36 m³",
+  "3,60 m³",
+  "33,6 m³",
+  "La surface nette vaut 6 × 5 − 2 = 28 m². On multiplie par 0,12 m, soit 3,36 m³."
+ ],
+ "582607fe0f15c1b6d9ad44676f5feac2": [
+  "Une équipe traite 15 dossiers par heure de 8 h à 11 h avec 20 minutes de pause. Combien de dossiers termine-t-elle à cadence constante ?",
+  "40",
+  "45",
+  "35",
+  "La durée travaillée est de 160 minutes. Un dossier demande 60/15 = 4 minutes, donc 160/4 = 40."
+ ],
+ "883b681379d3d6dcd620320bcab72410": [
+  "Un fichier de 100 lignes contient quatre groupes de trois lignes identiques chacun. Toutes les autres lignes sont uniques. Combien de lignes garder après dédoublonnage ?",
+  "92",
+  "88",
+  "96",
+  "Chaque groupe conserve une ligne et en perd deux. Il faut retirer 4 × 2 = 8 lignes."
+ ],
+ "8becdcb3bab8c2d6f9a4556822e49103": [
+  "Une facture brute de 150 000 F bénéficie d’une remise de 8 % puis d’un rabais de 5 % sur le reste. Quel est le net commercial hors taxes ?",
+  "131 100 F",
+  "130 500 F",
+  "138 000 F",
+  "Le premier net vaut 150 000 × 0,92 = 138 000 F. Le deuxième vaut 138 000 × 0,95 = 131 100 F."
+ ],
+ "eb7ccdaaea59ece25ed49622dc784016": [
+  "Le solde attendu est de 92 000 F. Le comptage donne 93 500 F. Quel écart doit-on expliquer ?",
+  "Un excédent de 1 500 F",
+  "Un manque de 1 500 F",
+  "Aucun écart",
+  "L’écart physique moins théorique vaut 93 500 − 92 000 = +1 500 F. Il faut rapprocher les justificatifs des mouvements."
+ ],
+ "a31639b25118a573708421c40c3b8b85": [
+  "Dix personnes peuvent former un binôme sans ordre. Combien de binômes incluent une personne désignée à l’avance ?",
+  "9",
+  "18",
+  "45",
+  "Une place est déjà occupée. Chacune des neuf autres personnes peut être choisie une seule fois."
+ ],
+ "9aea25d9a88c61f98fe73679245478bd": [
+  "Une note de 12 a un coefficient 2. Quelle note de coefficient 3 donne une moyenne pondérée de 15 ?",
+  "17",
+  "18",
+  "16",
+  "Il faut un total pondéré de 15 × 5 = 75. Après les 24 points de la première note, il reste 51 points, donc 51/3 = 17."
+ ],
+ "031bc64230450f948ce6bd7f06c53d5e": [
+  "Une solution diluée a un pH de 4. Après dilution son pH mesuré est 6. Par quel facteur la concentration en ions oxonium a-t-elle été divisée ?",
+  "100",
+  "2",
+  "20",
+  "Le pH augmente de 6 − 4 = 2. Une unité correspond à un facteur dix, soit au total 10² = 100 dans le modèle des solutions diluées."
+ ],
+ "07e843804e74a12f23094413dbdb9d7c": [
+  "Une rame roule à 69 km/h sans changer de vitesse. Combien de mètres parcourt-elle en 12 secondes ?",
+  "230 m",
+  "828 m",
+  "276 m",
+  "On convertit les km/h en m/s en divisant par 3,6. La distance vaut 69 × 12/3,6 = 230 m."
+ ],
+ "082b525352f4468e5cf06c359d69d0de": [
+  "Une rame roule à 57 km/h sans changer de vitesse. Combien de mètres parcourt-elle en 12 secondes ?",
+  "190 m",
+  "684 m",
+  "228 m",
+  "On convertit les km/h en m/s en divisant par 3,6. La distance vaut 57 × 12/3,6 = 190 m."
+ ],
+ "08d03441ed980154493f6811a8fc4c7f": [
+  "Un treuil soulève verticalement un colis de 51 kg. Son énergie potentielle de pesanteur augmente de 2040 J. Avec g = 10 N/kg, quelle hauteur a-t-il gagnée ?",
+  "4 m",
+  "40 m",
+  "0,4 m",
+  "Le poids vaut 51 × 10 = 510 N. Le gain d’énergie est le produit du poids par la hauteur. La montée vaut donc 2040 ÷ 510 = 4 m."
+ ],
+ "09e88afc97b56a18100193d99689cedb": [
+  "Une rame roule à 36 km/h sans changer de vitesse. Combien de mètres parcourt-elle en 12 secondes ?",
+  "120 m",
+  "432 m",
+  "144 m",
+  "On convertit les km/h en m/s en divisant par 3,6. La distance vaut 36 × 12/3,6 = 120 m."
+ ],
+ "0d8fb30d138698c4d4e4f28ab975aae7": [
+  "Trois lampes de 28 W fonctionnent ensemble pendant 40 minutes. Quelle énergie consomment-elles ?",
+  "56 Wh",
+  "84 Wh",
+  "3360 Wh",
+  "La puissance totale vaut 84 W. La durée vaut 40/60 h, donc l’énergie vaut 84 × 2/3 = 56 Wh."
+ ],
+ "0e002fce9f94e00444fdb9319e18ce51": [
+  "Un signal lumineux reste 28 µs dans un milieu où il parcourt 200 m par µs. Quelle distance parcourt-il en un seul trajet ?",
+  "5600 m",
+  "2800 m",
+  "8400 m",
+  "La vitesse donnée est celle du milieu. On multiplie 200 par 28 sans diviser par deux, soit 5600 m."
+ ],
+ "0e4c1e16cefdecb9bffc976d75525f35": [
+  "Une rame roule à 135 km/h sans changer de vitesse. Combien de mètres parcourt-elle en 12 secondes ?",
+  "450 m",
+  "1620 m",
+  "540 m",
+  "On convertit les km/h en m/s en divisant par 3,6. La distance vaut 135 × 12/3,6 = 450 m."
+ ],
+ "0f2f87e0f18c25b94159118f74c8f7f3": [
+  "Un treuil soulève verticalement un colis de 49 kg. Son énergie potentielle de pesanteur augmente de 2940 J. Avec g = 10 N/kg, quelle hauteur a-t-il gagnée ?",
+  "6 m",
+  "60 m",
+  "0,6 m",
+  "Le poids vaut 49 × 10 = 490 N. Le gain d’énergie est le produit du poids par la hauteur. La montée vaut donc 2940 ÷ 490 = 6 m."
+ ],
+ "0fc97136a9c8fbdfcc023ab94890d570": [
+  "Trois lampes de 51 W fonctionnent ensemble pendant 40 minutes. Quelle énergie consomment-elles ?",
+  "102 Wh",
+  "153 Wh",
+  "6120 Wh",
+  "La puissance totale vaut 153 W. La durée vaut 40/60 h, donc l’énergie vaut 153 × 2/3 = 102 Wh."
+ ],
+ "146ef19ecf1875978344a1a123d74baf": [
+  "Le courant dans une bobine idéale de 38 mH décroît de 3 A à 1 A en 1 ms de façon linéaire. Quelle est la valeur absolue de la tension ?",
+  "76 V",
+  "38 V",
+  "114 V",
+  "La variation absolue vaut 2 A. Les facteurs milli de L et de la durée se compensent dans L × 2/Δt. On trouve 38 × 2 = 76 V."
+ ],
+ "15a81dc30dd3538b14e43c522c70db22": [
+  "Le courant dans une bobine idéale de 35 mH décroît de 3 A à 1 A en 1 ms de façon linéaire. Quelle est la valeur absolue de la tension ?",
+  "70 V",
+  "35 V",
+  "105 V",
+  "La variation absolue vaut 2 A. Les facteurs milli de L et de la durée se compensent dans L × 2/Δt. On trouve 35 × 2 = 70 V."
+ ],
+ "1c90a4a3594687ddeb63f5ff018e19bb": [
+  "Une solution diluée a un pH de 2. Après dilution son pH mesuré est 4. Par quel facteur la concentration en ions oxonium a-t-elle été divisée ?",
+  "100",
+  "2",
+  "20",
+  "Le pH augmente de 4 − 2 = 2. Une unité correspond à un facteur dix, soit au total 10² = 100 dans le modèle des solutions diluées."
+ ],
+ "245b2f8079681db387fda4cc84579cb4": [
+  "Le courant dans une bobine idéale de 47 mH décroît de 3 A à 1 A en 1 ms de façon linéaire. Quelle est la valeur absolue de la tension ?",
+  "94 V",
+  "47 V",
+  "141 V",
+  "La variation absolue vaut 2 A. Les facteurs milli de L et de la durée se compensent dans L × 2/Δt. On trouve 47 × 2 = 94 V."
+ ],
+ "26bbbfa91914ac06e27cf5e657de7f73": [
+  "Trois lampes de 97 W fonctionnent ensemble pendant 40 minutes. Quelle énergie consomment-elles ?",
+  "194 Wh",
+  "291 Wh",
+  "11640 Wh",
+  "La puissance totale vaut 291 W. La durée vaut 40/60 h, donc l’énergie vaut 291 × 2/3 = 194 Wh."
+ ],
+ "310349a0d86d110b0f67f17224484aff": [
+  "Deux résistances identiques de 49 Ω sont en parallèle. On place en série avec ce groupe une résistance de 98 Ω. Quelle est la résistance équivalente ?",
+  "245/2 Ω",
+  "196 Ω",
+  "147 Ω",
+  "La branche parallèle équivaut à 49/2 Ω car les conductances s’additionnent. La résistance totale vaut 98 + 49/2 = 245/2 Ω."
+ ],
+ "324f0c6426a0b51960291cebac2d5e89": [
+  "Trois lampes de 45 W fonctionnent ensemble pendant 40 minutes. Quelle énergie consomment-elles ?",
+  "90 Wh",
+  "135 Wh",
+  "5400 Wh",
+  "La puissance totale vaut 135 W. La durée vaut 40/60 h, donc l’énergie vaut 135 × 2/3 = 90 Wh."
+ ],
+ "349d3a4c10c8e75650110817d8767990": [
+  "Une rame roule à 141 km/h sans changer de vitesse. Combien de mètres parcourt-elle en 12 secondes ?",
+  "470 m",
+  "1692 m",
+  "564 m",
+  "On convertit les km/h en m/s en divisant par 3,6. La distance vaut 141 × 12/3,6 = 470 m."
+ ],
+ "358acab1483e825e94e2bca9a7845180": [
+  "Un point du plan complexe a pour affixe 5 − 12i. Quel est le carré de sa distance à l’origine dans un repère orthonormé ?",
+  "169",
+  "13",
+  "119",
+  "Le carré du module vaut 5² + (−12)² = 169. Sa racine 13 donne la distance elle-même."
+ ],
+ "3d5a7cb9669f5757344548ffc3cf4f28": [
+  "Deux résistances identiques de 35 Ω sont en parallèle. On place en série avec ce groupe une résistance de 70 Ω. Quelle est la résistance équivalente ?",
+  "175/2 Ω",
+  "140 Ω",
+  "105 Ω",
+  "La branche parallèle équivaut à 35/2 Ω car les conductances s’additionnent. La résistance totale vaut 70 + 35/2 = 175/2 Ω."
+ ],
+ "42e82ed2e442969c7b35a2c8afd91615": [
+  "Le courant dans une bobine idéale de 90 mH décroît de 3 A à 1 A en 1 ms de façon linéaire. Quelle est la valeur absolue de la tension ?",
+  "180 V",
+  "90 V",
+  "270 V",
+  "La variation absolue vaut 2 A. Les facteurs milli de L et de la durée se compensent dans L × 2/Δt. On trouve 90 × 2 = 180 V."
+ ],
+ "441988636eecc6bf8629e61db666910f": [
+  "Deux résistances identiques de 74 Ω sont en parallèle. On place en série avec ce groupe une résistance de 148 Ω. Quelle est la résistance équivalente ?",
+  "370/2 Ω",
+  "296 Ω",
+  "222 Ω",
+  "La branche parallèle équivaut à 74/2 Ω car les conductances s’additionnent. La résistance totale vaut 148 + 74/2 = 370/2 Ω."
+ ],
+ "45f086cfe813e385823aa7157e4c788b": [
+  "Une rame roule à 189 km/h sans changer de vitesse. Combien de mètres parcourt-elle en 12 secondes ?",
+  "630 m",
+  "2268 m",
+  "756 m",
+  "On convertit les km/h en m/s en divisant par 3,6. La distance vaut 189 × 12/3,6 = 630 m."
+ ],
+ "45f7782f72084babd47e466fe7b7ad80": [
+  "Une rame roule à 153 km/h sans changer de vitesse. Combien de mètres parcourt-elle en 12 secondes ?",
+  "510 m",
+  "1836 m",
+  "612 m",
+  "On convertit les km/h en m/s en divisant par 3,6. La distance vaut 153 × 12/3,6 = 510 m."
+ ],
+ "4848ff79c8d6e604d4a413190683c52e": [
+  "Un solide de 28 cm³ a une masse de 84 g. Quel volume occuperait une masse de 252 g du même matériau homogène dans les mêmes conditions ?",
+  "84 cm³",
+  "252 cm³",
+  "28 cm³",
+  "La masse volumique vaut 84/28 = 3 g/cm³. Le nouveau volume est 252/3 = 84 cm³."
+ ],
+ "4960bb8c5f46d4ecab726a5422b3d959": [
+  "Le courant dans une bobine idéale de 45 mH décroît de 3 A à 1 A en 1 ms de façon linéaire. Quelle est la valeur absolue de la tension ?",
+  "90 V",
+  "45 V",
+  "135 V",
+  "La variation absolue vaut 2 A. Les facteurs milli de L et de la durée se compensent dans L × 2/Δt. On trouve 45 × 2 = 90 V."
+ ],
+ "49efaf73554d6b1feebcff2f154ed212": [
+  "Un signal lumineux reste 63 µs dans un milieu où il parcourt 200 m par µs. Quelle distance parcourt-il en un seul trajet ?",
+  "12600 m",
+  "6300 m",
+  "18900 m",
+  "La vitesse donnée est celle du milieu. On multiplie 200 par 63 sans diviser par deux, soit 12600 m."
+ ],
+ "4c4ad924f2696c452cf9ad66a0ed569b": [
+  "Deux résistances identiques de 28 Ω sont en parallèle. On place en série avec ce groupe une résistance de 56 Ω. Quelle est la résistance équivalente ?",
+  "140/2 Ω",
+  "112 Ω",
+  "84 Ω",
+  "La branche parallèle équivaut à 28/2 Ω car les conductances s’additionnent. La résistance totale vaut 56 + 28/2 = 140/2 Ω."
+ ],
+ "4dfe71e9a00dfcff42442e7aaf6ce062": [
+  "Pour x strictement positif, comment la courbe de f(x) = 6 − 2/x rejoint-elle son asymptote quand x tend vers +∞ ?",
+  "Elle approche y = 6 par dessous",
+  "Elle approche y = 6 par dessus",
+  "Elle tend vers −∞",
+  "La différence f(x) − 6 = −2/x est négative et tend vers zéro. La courbe reste sous la droite horizontale."
+ ],
+ "513c51dcefb80d07dd321f05bfada4e1": [
+  "Un lot comporte 11 cartes rouges et 11 cartes vertes, toutes distinctes. Combien de paires sans ordre contiennent une carte de chaque couleur ?",
+  "121",
+  "22",
+  "242",
+  "Pour chacune des 11 cartes rouges, on peut retenir l’une des 11 vertes. Le produit donne 121 paires, sans compter les deux ordres séparément."
+ ],
+ "597b2f87fed67c77344d40abeca3f92d": [
+  "Trois lampes de 35 W fonctionnent ensemble pendant 40 minutes. Quelle énergie consomment-elles ?",
+  "70 Wh",
+  "105 Wh",
+  "4200 Wh",
+  "La puissance totale vaut 105 W. La durée vaut 40/60 h, donc l’énergie vaut 105 × 2/3 = 70 Wh."
+ ],
+ "5a8b8fe6122d2dcfd4ac6615e414f11a": [
+  "Trois lampes de 90 W fonctionnent ensemble pendant 40 minutes. Quelle énergie consomment-elles ?",
+  "180 Wh",
+  "270 Wh",
+  "10800 Wh",
+  "La puissance totale vaut 270 W. La durée vaut 40/60 h, donc l’énergie vaut 270 × 2/3 = 180 Wh."
+ ],
+ "6930a8a725d4774e28c358b06e59ff6c": [
+  "Un treuil soulève verticalement un colis de 48 kg. Son énergie potentielle de pesanteur augmente de 1440 J. Avec g = 10 N/kg, quelle hauteur a-t-il gagnée ?",
+  "3 m",
+  "30 m",
+  "0,3 m",
+  "Le poids vaut 48 × 10 = 480 N. Le gain d’énergie est le produit du poids par la hauteur. La montée vaut donc 1440 ÷ 480 = 3 m."
+ ],
+ "6e117ea58a4f7054a042fe3e4eeaf069": [
+  "Deux résistances identiques de 90 Ω sont en parallèle. On place en série avec ce groupe une résistance de 180 Ω. Quelle est la résistance équivalente ?",
+  "450/2 Ω",
+  "360 Ω",
+  "270 Ω",
+  "La branche parallèle équivaut à 90/2 Ω car les conductances s’additionnent. La résistance totale vaut 180 + 90/2 = 450/2 Ω."
+ ],
+ "771462631cfc4b5036733dc113d4b6e4": [
+  "Deux résistances identiques de 76 Ω sont en parallèle. On place en série avec ce groupe une résistance de 152 Ω. Quelle est la résistance équivalente ?",
+  "380/2 Ω",
+  "304 Ω",
+  "228 Ω",
+  "La branche parallèle équivaut à 76/2 Ω car les conductances s’additionnent. La résistance totale vaut 152 + 76/2 = 380/2 Ω."
+ ],
+ "7b1c47be1608b6bf5d6a63e37af87498": [
+  "Un élève développe 53(2x − 6) puis ajoute 53 au résultat. Quelle expression réduite obtient-il ?",
+  "106x − 265",
+  "106x − 318",
+  "53x − 265",
+  "On distribue 53 aux deux termes. On obtient 106x − 318, puis on ajoute 53. La partie constante vaut −318 + 53 = −265."
+ ],
+ "7c6f44b9454a605e6213a3d903bbf814": [
+  "Un lot comporte 52 cartes rouges et 52 cartes vertes, toutes distinctes. Combien de paires sans ordre contiennent une carte de chaque couleur ?",
+  "2704",
+  "104",
+  "5408",
+  "Pour chacune des 52 cartes rouges, on peut retenir l’une des 52 vertes. Le produit donne 2704 paires, sans compter les deux ordres séparément."
+ ],
+ "7db5c35c46fbcb826f25bfadb497228d": [
+  "Un treuil soulève verticalement un colis de 19 kg. Son énergie potentielle de pesanteur augmente de 1520 J. Avec g = 10 N/kg, quelle hauteur a-t-il gagnée ?",
+  "8 m",
+  "80 m",
+  "0,8 m",
+  "Le poids vaut 19 × 10 = 190 N. Le gain d’énergie est le produit du poids par la hauteur. La montée vaut donc 1520 ÷ 190 = 8 m."
+ ],
+ "7f52bc71303166e524ed00828743d209": [
+  "Deux résistances identiques de 51 Ω sont en parallèle. On place en série avec ce groupe une résistance de 102 Ω. Quelle est la résistance équivalente ?",
+  "255/2 Ω",
+  "204 Ω",
+  "153 Ω",
+  "La branche parallèle équivaut à 51/2 Ω car les conductances s’additionnent. La résistance totale vaut 102 + 51/2 = 255/2 Ω."
+ ],
+ "8008dbc42d3d3ca5c6da55d316b5a194": [
+  "Deux résistances identiques de 45 Ω sont en parallèle. On place en série avec ce groupe une résistance de 90 Ω. Quelle est la résistance équivalente ?",
+  "225/2 Ω",
+  "180 Ω",
+  "135 Ω",
+  "La branche parallèle équivaut à 45/2 Ω car les conductances s’additionnent. La résistance totale vaut 90 + 45/2 = 225/2 Ω."
+ ],
+ "8042f417219420e6a55ce0493079dd2a": [
+  "Un treuil soulève verticalement un colis de 40 kg. Son énergie potentielle de pesanteur augmente de 4800 J. Avec g = 10 N/kg, quelle hauteur a-t-il gagnée ?",
+  "12 m",
+  "120 m",
+  "1,2 m",
+  "Le poids vaut 40 × 10 = 400 N. Le gain d’énergie est le produit du poids par la hauteur. La montée vaut donc 4800 ÷ 400 = 12 m."
+ ],
+ "82220bffc159f0a0de18ecfc825b9fe0": [
+  "Un treuil soulève verticalement un colis de 47 kg. Son énergie potentielle de pesanteur augmente de 2350 J. Avec g = 10 N/kg, quelle hauteur a-t-il gagnée ?",
+  "5 m",
+  "50 m",
+  "0,5 m",
+  "Le poids vaut 47 × 10 = 470 N. Le gain d’énergie est le produit du poids par la hauteur. La montée vaut donc 2350 ÷ 470 = 5 m."
+ ],
+ "82b260d7bada1049ea2ff6b75503f651": [
+  "Une rame roule à 183 km/h sans changer de vitesse. Combien de mètres parcourt-elle en 12 secondes ?",
+  "610 m",
+  "2196 m",
+  "732 m",
+  "On convertit les km/h en m/s en divisant par 3,6. La distance vaut 183 × 12/3,6 = 610 m."
+ ],
+ "84513044d3830d63288cedb166a2bc57": [
+  "Pour x strictement positif, comment la courbe de f(x) = 11 − 2/x rejoint-elle son asymptote quand x tend vers +∞ ?",
+  "Elle approche y = 11 par dessous",
+  "Elle approche y = 11 par dessus",
+  "Elle tend vers −∞",
+  "La différence f(x) − 11 = −2/x est négative et tend vers zéro. La courbe reste sous la droite horizontale."
+ ],
+ "8496d62a6482876deb5b1db0a29622c9": [
+  "Deux résistances identiques de 40 Ω sont en parallèle. On place en série avec ce groupe une résistance de 80 Ω. Quelle est la résistance équivalente ?",
+  "200/2 Ω",
+  "160 Ω",
+  "120 Ω",
+  "La branche parallèle équivaut à 40/2 Ω car les conductances s’additionnent. La résistance totale vaut 80 + 40/2 = 200/2 Ω."
+ ],
+ "865f3906345b2561b2e0e6c96251a371": [
+  "Trois lampes de 47 W fonctionnent ensemble pendant 40 minutes. Quelle énergie consomment-elles ?",
+  "94 Wh",
+  "141 Wh",
+  "5640 Wh",
+  "La puissance totale vaut 141 W. La durée vaut 40/60 h, donc l’énergie vaut 141 × 2/3 = 94 Wh."
+ ],
+ "88918353c6f7cb3d19f15df7483c080d": [
+  "Le courant dans une bobine idéale de 48 mH décroît de 3 A à 1 A en 1 ms de façon linéaire. Quelle est la valeur absolue de la tension ?",
+  "96 V",
+  "48 V",
+  "144 V",
+  "La variation absolue vaut 2 A. Les facteurs milli de L et de la durée se compensent dans L × 2/Δt. On trouve 48 × 2 = 96 V."
+ ],
+ "89a30e6438b428be04a2f78c17e63176": [
+  "Une rame roule à 285 km/h sans changer de vitesse. Combien de mètres parcourt-elle en 12 secondes ?",
+  "950 m",
+  "3420 m",
+  "1140 m",
+  "On convertit les km/h en m/s en divisant par 3,6. La distance vaut 285 × 12/3,6 = 950 m."
+ ],
+ "8b7a7c6415a023ba1e0b205417908558": [
+  "Deux résistances identiques de 47 Ω sont en parallèle. On place en série avec ce groupe une résistance de 94 Ω. Quelle est la résistance équivalente ?",
+  "235/2 Ω",
+  "188 Ω",
+  "141 Ω",
+  "La branche parallèle équivaut à 47/2 Ω car les conductances s’additionnent. La résistance totale vaut 94 + 47/2 = 235/2 Ω."
+ ],
+ "8c55bd6126147b920b6a378dd86824ae": [
+  "Un treuil soulève verticalement un colis de 45 kg. Son énergie potentielle de pesanteur augmente de 4050 J. Avec g = 10 N/kg, quelle hauteur a-t-il gagnée ?",
+  "9 m",
+  "90 m",
+  "0,9 m",
+  "Le poids vaut 45 × 10 = 450 N. Le gain d’énergie est le produit du poids par la hauteur. La montée vaut donc 4050 ÷ 450 = 9 m."
+ ],
+ "8fb08f8ac2562ba5687ba02364b3224f": [
+  "Un treuil soulève verticalement un colis de 12 kg. Son énergie potentielle de pesanteur augmente de 840 J. Avec g = 10 N/kg, quelle hauteur a-t-il gagnée ?",
+  "7 m",
+  "70 m",
+  "0,7 m",
+  "Le poids vaut 12 × 10 = 120 N. Le gain d’énergie est le produit du poids par la hauteur. La montée vaut donc 840 ÷ 120 = 7 m."
+ ],
+ "943b79e851436fa65c7777762a3f2500": [
+  "Un lot comporte 6 cartes rouges et 6 cartes vertes, toutes distinctes. Combien de paires sans ordre contiennent une carte de chaque couleur ?",
+  "36",
+  "12",
+  "72",
+  "Pour chacune des 6 cartes rouges, on peut retenir l’une des 6 vertes. Le produit donne 36 paires, sans compter les deux ordres séparément."
+ ],
+ "962a278ac179663830d9d3e288a58451": [
+  "Pour x strictement positif, comment la courbe de f(x) = 52 − 2/x rejoint-elle son asymptote quand x tend vers +∞ ?",
+  "Elle approche y = 52 par dessous",
+  "Elle approche y = 52 par dessus",
+  "Elle tend vers −∞",
+  "La différence f(x) − 52 = −2/x est négative et tend vers zéro. La courbe reste sous la droite horizontale."
+ ],
+ "974fec1b77ea291e179d2d4fd836f486": [
+  "Un solide de 36 cm³ a une masse de 108 g. Quel volume occuperait une masse de 324 g du même matériau homogène dans les mêmes conditions ?",
+  "108 cm³",
+  "324 cm³",
+  "36 cm³",
+  "La masse volumique vaut 108/36 = 3 g/cm³. Le nouveau volume est 324/3 = 108 cm³."
+ ],
+ "984e908cd694eb6764b8e5728f9419ce": [
+  "Un radionucléide de période 5 jours a une masse initiale de 312 mg. Après combien de temps en restera-t-il en moyenne 78 mg ?",
+  "10 jours",
+  "5 jours",
+  "20 jours",
+  "De 312 à 156 mg, puis de 156 à 78 mg, il s’écoule deux demi-vies, donc 2 × 5 jours."
+ ],
+ "9c00fc80fbac20af8cb8582ad40494d6": [
+  "Un treuil soulève verticalement un colis de 76 kg. Son énergie potentielle de pesanteur augmente de 1520 J. Avec g = 10 N/kg, quelle hauteur a-t-il gagnée ?",
+  "2 m",
+  "20 m",
+  "0,2 m",
+  "Le poids vaut 76 × 10 = 760 N. Le gain d’énergie est le produit du poids par la hauteur. La montée vaut donc 1520 ÷ 760 = 2 m."
+ ],
+ "9c6746cc9080eb869eb8f274114529c5": [
+  "Le courant dans une bobine idéale de 74 mH décroît de 3 A à 1 A en 1 ms de façon linéaire. Quelle est la valeur absolue de la tension ?",
+  "148 V",
+  "74 V",
+  "222 V",
+  "La variation absolue vaut 2 A. Les facteurs milli de L et de la durée se compensent dans L × 2/Δt. On trouve 74 × 2 = 148 V."
+ ],
+ "a6a8a6d3368eddc6d2b2dc231bf43276": [
+  "Un signal lumineux reste 95 µs dans un milieu où il parcourt 200 m par µs. Quelle distance parcourt-il en un seul trajet ?",
+  "19000 m",
+  "9500 m",
+  "28500 m",
+  "La vitesse donnée est celle du milieu. On multiplie 200 par 95 sans diviser par deux, soit 19000 m."
+ ],
+ "ad0d13e75af6a4bc37b1640fe3e706f5": [
+  "Un treuil soulève verticalement un colis de 78 kg. Son énergie potentielle de pesanteur augmente de 11700 J. Avec g = 10 N/kg, quelle hauteur a-t-il gagnée ?",
+  "15 m",
+  "150 m",
+  "1,5 m",
+  "Le poids vaut 78 × 10 = 780 N. Le gain d’énergie est le produit du poids par la hauteur. La montée vaut donc 11700 ÷ 780 = 15 m."
+ ],
+ "b08691e6ccbe47ae188f1c040c92e0c1": [
+  "Trois lampes de 40 W fonctionnent ensemble pendant 40 minutes. Quelle énergie consomment-elles ?",
+  "80 Wh",
+  "120 Wh",
+  "4800 Wh",
+  "La puissance totale vaut 120 W. La durée vaut 40/60 h, donc l’énergie vaut 120 × 2/3 = 80 Wh."
+ ],
+ "b250b61d5ed535be0262c6b4aba8f845": [
+  "Une rame roule à 84 km/h sans changer de vitesse. Combien de mètres parcourt-elle en 12 secondes ?",
+  "280 m",
+  "1008 m",
+  "336 m",
+  "On convertit les km/h en m/s en divisant par 3,6. La distance vaut 84 × 12/3,6 = 280 m."
+ ],
+ "b4bad2d8a78402bc454a2e81616f3ea9": [
+  "Deux résistances identiques de 97 Ω sont en parallèle. On place en série avec ce groupe une résistance de 194 Ω. Quelle est la résistance équivalente ?",
+  "485/2 Ω",
+  "388 Ω",
+  "291 Ω",
+  "La branche parallèle équivaut à 97/2 Ω car les conductances s’additionnent. La résistance totale vaut 194 + 97/2 = 485/2 Ω."
+ ],
+ "b7ba1ae1fb209e013b55505de7251434": [
+  "Un élève développe 11(5x − 3) puis ajoute 11 au résultat. Quelle expression réduite obtient-il ?",
+  "55x − 22",
+  "55x − 33",
+  "11x − 22",
+  "On distribue 11 aux deux termes. On obtient 55x − 33, puis on ajoute 11. La partie constante vaut −33 + 11 = −22."
+ ],
+ "bec462d62d3ae58e6bb2da2bcd078182": [
+  "Trois lampes de 49 W fonctionnent ensemble pendant 40 minutes. Quelle énergie consomment-elles ?",
+  "98 Wh",
+  "147 Wh",
+  "5880 Wh",
+  "La puissance totale vaut 147 W. La durée vaut 40/60 h, donc l’énergie vaut 147 × 2/3 = 98 Wh."
+ ],
+ "c1c5b92bd83acfd6d79b1ece354dde33": [
+  "Pour x strictement positif, comment la courbe de f(x) = 53 − 2/x rejoint-elle son asymptote quand x tend vers +∞ ?",
+  "Elle approche y = 53 par dessous",
+  "Elle approche y = 53 par dessus",
+  "Elle tend vers −∞",
+  "La différence f(x) − 53 = −2/x est négative et tend vers zéro. La courbe reste sous la droite horizontale."
+ ],
+ "c537ca79a7726d7b41371f1dac734e13": [
+  "Un élève développe 6(4x − 6) puis ajoute 6 au résultat. Quelle expression réduite obtient-il ?",
+  "24x − 30",
+  "24x − 36",
+  "6x − 30",
+  "On distribue 6 aux deux termes. On obtient 24x − 36, puis on ajoute 6. La partie constante vaut −36 + 6 = −30."
+ ],
+ "ca2ff165e04f59d3079418fdd53d76d7": [
+  "Trois lampes de 38 W fonctionnent ensemble pendant 40 minutes. Quelle énergie consomment-elles ?",
+  "76 Wh",
+  "114 Wh",
+  "4560 Wh",
+  "La puissance totale vaut 114 W. La durée vaut 40/60 h, donc l’énergie vaut 114 × 2/3 = 76 Wh."
+ ],
+ "caf85c61d7a8596a7d28c835acaea2d2": [
+  "Un radionucléide de période 5 jours a une masse initiale de 296 mg. Après combien de temps en restera-t-il en moyenne 74 mg ?",
+  "10 jours",
+  "5 jours",
+  "20 jours",
+  "De 296 à 148 mg, puis de 148 à 74 mg, il s’écoule deux demi-vies, donc 2 × 5 jours."
+ ],
+ "cdaa569de129aa8db762c61c9fdd251d": [
+  "Dans une bobine idéale, le courant est divisé par trois à inductance constante. Comment varie l’énergie magnétique ?",
+  "Elle est divisée par neuf",
+  "Elle est divisée par trois",
+  "Elle est multipliée par neuf",
+  "L’énergie vaut LI²/2. Remplacer I par I/3 multiplie le carré par 1/9."
+ ],
+ "cfcc448698cdaccc2311f7b045951989": [
+  "Deux résistances identiques de 38 Ω sont en parallèle. On place en série avec ce groupe une résistance de 76 Ω. Quelle est la résistance équivalente ?",
+  "190/2 Ω",
+  "152 Ω",
+  "114 Ω",
+  "La branche parallèle équivaut à 38/2 Ω car les conductances s’additionnent. La résistance totale vaut 76 + 38/2 = 190/2 Ω."
+ ],
+ "cff234a92ae8a44f0220cc45d6ef74fe": [
+  "Le courant dans une bobine idéale de 6 mH décroît de 3 A à 1 A en 1 ms de façon linéaire. Quelle est la valeur absolue de la tension ?",
+  "12 V",
+  "6 V",
+  "18 V",
+  "La variation absolue vaut 2 A. Les facteurs milli de L et de la durée se compensent dans L × 2/Δt. On trouve 6 × 2 = 12 V."
+ ],
+ "d09851d4a626d09c504cefaa59e6ea3e": [
+  "Pour x strictement positif, comment la courbe de f(x) = 71 − 2/x rejoint-elle son asymptote quand x tend vers +∞ ?",
+  "Elle approche y = 71 par dessous",
+  "Elle approche y = 71 par dessus",
+  "Elle tend vers −∞",
+  "La différence f(x) − 71 = −2/x est négative et tend vers zéro. La courbe reste sous la droite horizontale."
+ ],
+ "d2e799343ed6570a2f0dae85e1b7d4c9": [
+  "Trois lampes de 74 W fonctionnent ensemble pendant 40 minutes. Quelle énergie consomment-elles ?",
+  "148 Wh",
+  "222 Wh",
+  "8880 Wh",
+  "La puissance totale vaut 222 W. La durée vaut 40/60 h, donc l’énergie vaut 222 × 2/3 = 148 Wh."
+ ],
+ "d47f4e2278b6ce0aa4dec9c60aa8ec72": [
+  "Trois lampes de 76 W fonctionnent ensemble pendant 40 minutes. Quelle énergie consomment-elles ?",
+  "152 Wh",
+  "228 Wh",
+  "9120 Wh",
+  "La puissance totale vaut 228 W. La durée vaut 40/60 h, donc l’énergie vaut 228 × 2/3 = 152 Wh."
+ ],
+ "df15352aca7af6ea78aaab9052a70602": [
+  "Trois lampes de 48 W fonctionnent ensemble pendant 40 minutes. Quelle énergie consomment-elles ?",
+  "96 Wh",
+  "144 Wh",
+  "5760 Wh",
+  "La puissance totale vaut 144 W. La durée vaut 40/60 h, donc l’énergie vaut 144 × 2/3 = 96 Wh."
+ ],
+ "e5905503baff5a93c8342fc9f9e264ac": [
+  "Deux résistances identiques de 48 Ω sont en parallèle. On place en série avec ce groupe une résistance de 96 Ω. Quelle est la résistance équivalente ?",
+  "240/2 Ω",
+  "192 Ω",
+  "144 Ω",
+  "La branche parallèle équivaut à 48/2 Ω car les conductances s’additionnent. La résistance totale vaut 96 + 48/2 = 240/2 Ω."
+ ],
+ "f1e8976ef36e806a145bc3e7b44f4eee": [
+  "Un élève développe 71(3x − 2) puis ajoute 71 au résultat. Quelle expression réduite obtient-il ?",
+  "213x − 71",
+  "213x − 142",
+  "71x − 71",
+  "On distribue 71 aux deux termes. On obtient 213x − 142, puis on ajoute 71. La partie constante vaut −142 + 71 = −71."
+ ],
+ "f8547570ce73fb6ace9d09411629e4f8": [
+  "Un lot comporte 53 cartes rouges et 53 cartes vertes, toutes distinctes. Combien de paires sans ordre contiennent une carte de chaque couleur ?",
+  "2809",
+  "106",
+  "5618",
+  "Pour chacune des 53 cartes rouges, on peut retenir l’une des 53 vertes. Le produit donne 2809 paires, sans compter les deux ordres séparément."
+ ],
+ "fb37c3bc9f476ef882a37724da48f1ac": [
+  "Un intégrateur idéal non saturé démarre à −2 V et sa sortie croît à 4 V/s. Quand la sortie atteint-elle +1 V ?",
+  "0,75 s",
+  "0,25 s",
+  "1,5 s",
+  "La variation nécessaire vaut 1 − (−2) = 3 V. À 4 V/s, la durée est 3/4 s."
+ ]
+}

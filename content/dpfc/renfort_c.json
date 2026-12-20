@@ -1,0 +1,548 @@
+{
+  "1ccfa7588e8ac0baa9e23b484d79f665": [
+    "Avec 9 200 F entièrement dépensés en repas à 1 200 F et jus à 400 F, un groupe achète huit jus. À budget constant, à combien de jus doit-il renoncer pour ajouter deux repas ?",
+    "6 jus",
+    "3 jus",
+    "2 jus",
+    "Les deux repas coûtent 2 × 1 200 = 2 400 F. Chaque jus supprimé libère 400 F. Il faut donc en retirer six."
+  ],
+  "e0888acfab82e2b16ca17efbd1b80c75": [
+    "Sur un marché, la demande vaut 210 − 3p et l’offre 10 + 2p, où p est le prix en centaines de francs. Quel couple réalise l’équilibre ?",
+    "4 000 F et 90 unités",
+    "40 F et 90 unités",
+    "4 000 F et 130 unités",
+    "L’égalité 210 − 3p = 10 + 2p donne 5p = 200, donc p = 40 centaines de francs. Les deux quantités valent alors 90."
+  ],
+  "a2b671d4562716de7ba452bf3db7a493": [
+    "Une nouvelle irrigation augmente les récoltes à chaque prix. Si la demande reste strictement décroissante et inchangée et l’offre croissante, comment évolue l’équilibre ?",
+    "Prix en baisse et quantité en hausse",
+    "Prix et quantité en hausse",
+    "Prix en hausse et quantité en baisse",
+    "Au prix initial, l’offre excède désormais la demande. La baisse du prix accroît la quantité demandée jusqu’au nouvel équilibre."
+  ],
+  "598b7c31c5200d98fdeffb4d58824fa0": [
+    "Le prix d’un trajet passe de 900 à 1 100 F et les trajets vendus de 120 à 80. Par la méthode du point milieu, quelle est l’élasticité-prix de la demande en valeur absolue ?",
+    "2",
+    "0,5",
+    "1,5",
+    "La quantité baisse de 40 pour une moyenne de 100, soit 40 %. Le prix augmente de 200 pour une moyenne de 1 000, soit 20 %. Le rapport vaut 40 ÷ 20 = 2."
+  ],
+  "93eced803b4597d2ea9d592567e7555f": [
+    "En une heure, trois ouvriers assemblent 84 cadres et quatre en assemblent 104 avec le même matériel. Que valent la productivité moyenne à quatre et la productivité marginale du quatrième ?",
+    "26 et 20 cadres par heure",
+    "28 et 26 cadres par heure",
+    "20 et 26 cadres par heure",
+    "La moyenne est 104 ÷ 4 = 26 par ouvrier. L’apport du quatrième est la différence entre les productions, soit 104 − 84 = 20."
+  ],
+  "b94b750db5c8548035fb219305c0ee67": [
+    "Un vendeur supporte 17 500 F de frais fixes. Chaque sac vendu 850 F lui coûte 550 F de charges variables. Combien de sacs entiers doit-il vendre au minimum pour éviter une perte ?",
+    "59",
+    "58",
+    "32",
+    "La marge par sac est de 300 F. Avec 58 sacs, elle atteint 17 400 F, soit 100 F de moins que les charges fixes. Avec 59, elle atteint 17 700 F."
+  ],
+  "a6c8a7c147d4a52cc16b685eb22b2ae3": [
+    "Un moulin achète du grain pour 72 000 F et vend sa farine 104 000 F à une boulangerie. Celle-ci vend son pain 159 000 F. Sans autre consommation intermédiaire, quelle valeur ajoutée créent ensemble moulin et boulangerie ?",
+    "87 000 F",
+    "159 000 F",
+    "263 000 F",
+    "Le moulin ajoute 104 000 − 72 000 = 32 000 F et la boulangerie 159 000 − 104 000 = 55 000 F. Leur somme exclut la valeur du grain acheté."
+  ],
+  "6e7d45ad240f07286fdfcd02f28e0cf7": [
+    "Le PIB nominal passe de 500 à 550 milliards et son déflateur de 100 à 110. Quelle croissance réelle observe-t-on ?",
+    "0 %",
+    "10 %",
+    "21 %",
+    "À prix constants, le PIB final vaut 550 × 100 ÷ 110 = 500 milliards. La hausse nominale est entièrement expliquée par les prix."
+  ],
+  "80b76992b7aa75488fd83166fa3b6a9b": [
+    "Parmi 2 000 adultes en âge de travailler, 1 350 ont un emploi et 150 sont au chômage. Quels sont les taux d’activité et de chômage, dans cet ordre ?",
+    "75 % et 10 %",
+    "75 % et 7,5 %",
+    "67,5 % et 10 %",
+    "Les 1 500 actifs représentent 75 % des 2 000 adultes. Les 150 chômeurs représentent 10 % des actifs, population de référence du chômage."
+  ],
+  "86e4537ed78c09ebae77ff023721349a": [
+    "Un panier fixe contient quatre pains et un litre de lait. Le pain passe de 150 à 175 F et le lait reste à 400 F. Quel est le nouvel indice des prix, base 100 au départ ?",
+    "110",
+    "116,7",
+    "105",
+    "Le panier passe de 4 × 150 + 400 = 1 000 F à 4 × 175 + 400 = 1 100 F. L’indice vaut 100 × 1 100 ÷ 1 000 = 110."
+  ],
+  "0771723cc2fd0abeaaf6f5a8329f444d": [
+    "Un pays importe pour 240 milliards de biens et en exporte pour 180 milliards. Quel est le solde commercial et quel est le taux de couverture ?",
+    "−60 milliards et 75 %",
+    "+60 milliards et 75 %",
+    "−60 milliards et 133,3 %",
+    "Le solde vaut 180 − 240 = −60 milliards. Les exportations couvrent 180 ÷ 240 = 0,75 des importations."
+  ],
+  "54c67975ac5bb3aa5844ea51dfd17bf4": [
+    "Une dette de 92 milliards augmente d’un déficit de 13 milliards financé par emprunt. L’année suivante, un excédent de 5 milliards sert intégralement au remboursement. Sans autre variation, quelle dette reste-t-il ?",
+    "100 milliards",
+    "110 milliards",
+    "8 milliards",
+    "Après le déficit, la dette atteint 105 milliards. Le remboursement la ramène à 100 milliards. Les 8 milliards représentent seulement la variation nette."
+  ],
+  "b666157e48de741365b483d741cf8313": [
+    "Une plaque pleine mesure 800 mm sur 250 mm et son épaisseur vaut 6 mm. Quel est son volume en mètres cubes ?",
+    "0,0012 m³",
+    "0,012 m³",
+    "1,2 m³",
+    "Les trois dimensions valent 0,8 m, 0,25 m et 0,006 m. Leur produit donne 0,0012 m³. Il faut convertir aussi l’épaisseur."
+  ],
+  "bff2b6250e6f35ea3a1c97d611d4300b": [
+    "Une cale étalon mesure 25,00 mm. Les lectures sont 24,96 mm, 25,00 mm et 25,04 mm. Qu’observe-t-on ?",
+    "Moyenne exacte et étendue de 0,08 mm",
+    "Moyenne exacte et étendue nulle",
+    "Moyenne de 25,04 mm et étendue de 0,04 mm",
+    "Les écarts opposés se compensent dans la moyenne. L’étendue est la différence entre valeurs extrêmes, soit 25,04 − 24,96 = 0,08 mm."
+  ],
+  "49804144ab175a4df9a3d49e0dbaf238": [
+    "Un bloc homogène de 1,35 kg occupe 500 cm³. Quelle est sa masse volumique en g/cm³ ?",
+    "2,7 g/cm³",
+    "0,0027 g/cm³",
+    "27 g/cm³",
+    "La masse vaut 1 350 g. En divisant par 500 cm³, on obtient 2,7 g/cm³."
+  ],
+  "21e52256ba0a5713ce4e4bdb646f8538": [
+    "Un colis avance à 2 m/s pendant 18 s, attend 12 s, puis avance dans le même sens à 1 m/s pendant 10 s. Quelle est sa vitesse moyenne sur tout le trajet ?",
+    "1,15 m/s",
+    "1,50 m/s",
+    "1,64 m/s",
+    "Le colis parcourt 36 + 10 = 46 m en 18 + 12 + 10 = 40 s. L’arrêt compte dans la durée, donc la moyenne vaut 46 ÷ 40."
+  ],
+  "fca3b0338b1aa476cbfbe66d86766836": [
+    "Une force constante de 80 N fait un angle de 120° avec un déplacement de 3 m. Sachant que cos 120° = −0,5, quel travail fournit-elle ?",
+    "−120 J",
+    "120 J",
+    "−240 J",
+    "Seule la projection selon le déplacement travaille. Elle vaut 80 × (−0,5) = −40 N. Le travail résistant vaut −40 × 3 = −120 J."
+  ],
+  "534a2187bc47f5b1e98fcb8284536032": [
+    "Un treuil absorbe 18 kJ en 6 s et fournit 13,5 kJ au câble. Quelle est sa puissance utile moyenne et quel est son rendement ?",
+    "2,25 kW et 75 %",
+    "3 kW et 75 %",
+    "2,25 kW et 25 %",
+    "La puissance utile vaut 13,5 ÷ 6 = 2,25 kJ/s, soit 2,25 kW. Le rendement est le rapport 13,5 ÷ 18 = 0,75."
+  ],
+  "7309b250c5439e58b6510a175031088a": [
+    "Un socle reçoit une force normale de 900 N répartie sur deux patins de 15 cm² chacun. Quelle pression moyenne s’exerce sur la surface totale de contact ?",
+    "300 kPa",
+    "600 kPa",
+    "30 kPa",
+    "Les deux patins couvrent 30 cm², soit 0,003 m². La pression vaut 900 ÷ 0,003 = 300 000 Pa, donc 300 kPa."
+  ],
+  "2826e15187c4f943dcc5bd6f97a33218": [
+    "Un réservoir de 1,2 m³ contient déjà 300 L. Un robinet débite 0,75 L/s sans perte. Combien de minutes faut-il pour le remplir ?",
+    "20 min",
+    "1 200 min",
+    "26 min 40 s",
+    "La capacité est de 1 200 L. Il manque 900 L. Le débit vaut 0,75 × 60 = 45 L/min. La durée est 900 ÷ 45 = 20 min."
+  ],
+  "8705c8d0f6ca444655fa5cd71b09f17e": [
+    "Une barre libre de 2,5 m passe de 15 à 55 °C. Son coefficient de dilatation linéaire vaut 12 × 10⁻⁶ par °C. De combien s’allonge-t-elle ?",
+    "1,2 mm",
+    "1,65 mm",
+    "0,12 mm",
+    "L’écart thermique est 55 − 15 = 40 °C. L’allongement vaut 2,5 × 12 × 10⁻⁶ × 40 = 0,0012 m, soit 1,2 mm."
+  ],
+  "70ef8a8b9350241b2cc94374840a802a": [
+    "On fournit 63 kJ à 1,5 kg d’eau initialement à 24 °C. Avec une capacité thermique massique de 4,2 kJ/(kg·°C), sans perte ni changement d’état, quelle température atteint-elle ?",
+    "34 °C",
+    "10 °C",
+    "39 °C",
+    "L’élévation vaut 63 ÷ (1,5 × 4,2) = 10 °C. On ajoute cette variation aux 24 °C initiaux."
+  ],
+  "76c25f156ea6a100e8caf146a7ba266e": [
+    "Une machine marque une pièce tous les 125 ms, sans interruption. Combien de pièces marque-t-elle en une minute ?",
+    "480 pièces",
+    "8 pièces",
+    "750 pièces",
+    "Une période vaut 0,125 s. La cadence est de 1 ÷ 0,125 = 8 pièces par seconde, donc 480 en 60 s."
+  ],
+  "0acc2b24a21c8f282e1e9175f4e5e58d": [
+    "Trois lampes de 80 W fonctionnent chacune 5 h par jour pendant 20 jours. À 125 F par kWh, quel est leur coût total hors abonnement ?",
+    "3 000 F",
+    "1 000 F",
+    "150 F",
+    "La puissance totale vaut 0,24 kW. En 100 h, l’énergie consommée est 24 kWh. Son coût atteint 24 × 125 = 3 000 F."
+  ],
+  "9660e5cbce420a91e6c73c5dc7d7524d": [
+    "Une caisse est suspendue par deux câbles et ne touche rien d’autre. En négligeant l’air, quelles actions extérieures faut-il représenter sur la caisse isolée ?",
+    "Son poids et les deux tensions exercées par les câbles",
+    "Son poids et les forces de la caisse sur les câbles",
+    "Les deux tensions seules",
+    "La Terre attire la caisse et chaque câble tire sur elle. Les forces exercées en retour par la caisse agissent sur les câbles, hors du système isolé."
+  ],
+  "2babb70969d79610d2be57f2c4161c9d": [
+    "Une bielle exerce une force de 650 N orientée dans le sens du vecteur (5, −12). Quelles sont ses composantes horizontale et verticale ?",
+    "250 N et −600 N",
+    "−250 N et 600 N",
+    "600 N et −250 N",
+    "La norme du vecteur directeur vaut √(25 + 144) = 13. On multiplie chaque coordonnée par 650 ÷ 13 = 50 en conservant son signe."
+  ],
+  "4ae20627c989cfb8af0947e26d46db7a": [
+    "Un point situé à 25 cm à gauche d’un pivot reçoit une force verticale de 60 N vers le haut. Quel est le moment de cette force si le sens antihoraire est positif ?",
+    "−15 N·m",
+    "+15 N·m",
+    "−1 500 N·m",
+    "À gauche du pivot, une poussée vers le haut entraîne une rotation horaire. Le bras de levier vaut 0,25 m. Le moment signé est −60 × 0,25."
+  ],
+  "8f5ed9c19268f731c23b6b8cd467e198": [
+    "Deux forces parallèles opposées de 35 N chacune agissent sur un volant. Leurs lignes d’action sont distantes de 40 cm. Quelles sont les intensités de la résultante et du moment du couple ?",
+    "0 N et 14 N·m",
+    "70 N et 14 N·m",
+    "0 N et 28 N·m",
+    "Les forces se compensent en translation. Leur moment vaut une seule intensité multipliée par la distance entre les lignes d’action, soit 35 × 0,40 = 14 N·m."
+  ],
+  "9756ee75ab6084a44f7caeaed5498533": [
+    "Un arbre horizontal sans poids repose sur deux paliers distants de 1,2 m. Une seule charge verticale de 600 N agit vers le bas à 0,3 m du palier gauche. Quelle réaction verticale exerce le palier droit ?",
+    "150 N vers le haut",
+    "450 N vers le haut",
+    "300 N vers le haut",
+    "Autour du palier gauche, la réaction droite équilibre le moment de la charge. Elle vaut 600 × 0,3 ÷ 1,2 = 150 N. Le palier gauche reprend les 450 N restants."
+  ],
+  "f401f2d65c8aa883d4f0d3a2bd91fd74": [
+    "Une traverse horizontale reçoit 2,5 kN/m vers le bas entre les abscisses 1 m et 5 m seulement. Quelle force unique reproduit les mêmes effets extérieurs ?",
+    "10 kN vers le bas à 3 m",
+    "12,5 kN vers le bas à 2,5 m",
+    "10 kN vers le bas à 2 m",
+    "La charge couvre 5 − 1 = 4 m. La résultante vaut 2,5 × 4 = 10 kN et s’applique au milieu de la zone chargée, à (1 + 5) ÷ 2 = 3 m."
+  ],
+  "15167549a181924c71402b0d0ac8bc5e": [
+    "Un patin au repos est pressé normalement contre un rail avec 320 N. Le coefficient d’adhérence vaut 0,25. Une traction tangentielle de 90 N agit seule contre le frottement. Que se passe-t-il ?",
+    "Le patin commence à glisser car le seuil est de 80 N",
+    "Le patin reste immobile avec un frottement de 90 N",
+    "Le patin reste immobile car le seuil est de 320 N",
+    "L’adhérence peut fournir au maximum 0,25 × 320 = 80 N. Les 90 N requis dépassent cette limite. Le frottement en mouvement nécessiterait une autre donnée."
+  ],
+  "d08334deefe44290ecebf6bc7acd1065": [
+    "Sur une tige de masse négligeable, on fixe 2 kg à −30 cm et 3 kg à +20 cm. Où se situe le centre de masse ?",
+    "À 0 cm",
+    "À −5 cm",
+    "À +5 cm",
+    "Les moments de masse valent −60 et +60 kg·cm. Leur somme divisée par la masse totale de 5 kg donne zéro. Une moyenne simple oublierait les masses différentes."
+  ],
+  "00c967c6ff6b67f0497c960039d035a8": [
+    "Un tirant supporte une traction axiale centrée de 18 kN. Pour limiter la contrainte moyenne à 120 MPa, quelle section minimale faut-il prévoir ?",
+    "150 mm²",
+    "15 mm²",
+    "2 160 mm²",
+    "Comme 1 MPa = 1 N/mm², la section minimale vaut 18 000 N ÷ 120 N/mm² = 150 mm². Une section moindre dépasserait la limite."
+  ],
+  "9c2324946f709db5d80eee561fce26d9": [
+    "Une poulie motrice de diamètre primitif 90 mm tourne à 1 440 tr/min. Une courroie sans glissement entraîne une poulie de diamètre primitif 240 mm. Quelle est sa vitesse ?",
+    "540 tr/min",
+    "3 840 tr/min",
+    "1 440 tr/min",
+    "La vitesse linéaire de la courroie est commune aux poulies. Le produit du diamètre par la vitesse de rotation est donc constant. La grande poulie tourne à 1 440 × 90 ÷ 240."
+  ],
+  "16e0c4b10073f73b6f6df556b29f54c4": [
+    "Une presse idéale possède des pistons de 6 et 90 cm². On pousse le petit piston avec 120 N sur 45 mm. Quelle force et quelle course obtient-on au grand piston ?",
+    "1 800 N et 3 mm",
+    "1 800 N et 675 mm",
+    "8 N et 3 mm",
+    "Le rapport des aires vaut 90 ÷ 6 = 15. À pression égale, la force est multipliée par 15. La conservation du volume divise la course par 15."
+  ],
+  "70456261b07afcca6634aed80ff1dc64": [
+    "Une console horizontale de 2 m, de poids négligeable, reçoit 400 N verticalement à son extrémité libre. À 0,5 m de l’encastrement, quelles sont les valeurs absolues de l’effort tranchant et du moment fléchissant ?",
+    "400 N et 600 N·m",
+    "400 N et 200 N·m",
+    "0 N et 800 N·m",
+    "Le tronçon libre mesure 2 − 0,5 = 1,5 m. La coupe équilibre la force de 400 N et son moment de 400 × 1,5 = 600 N·m."
+  ],
+  "c4b6798a168b56116a3d3adb148fe2a6": [
+    "Un pont diviseur sous 9 V comporte deux résistances de 4 kΩ en série. Une charge de 4 kΩ est branchée en parallèle sur celle du bas. Quelle tension reçoit la charge ?",
+    "3 V",
+    "4,5 V",
+    "6 V",
+    "Les deux résistances du bas en parallèle équivalent à 2 kΩ. La tension aux bornes de cet ensemble vaut 9 × 2 ÷ (4 + 2) = 3 V."
+  ],
+  "707db4a7e75f92eacd816ddd282a17de": [
+    "Un condensateur initialement déchargé de 22 µF se charge à travers 5 kΩ sous tension constante. Après quelle durée atteint-il environ 63 % de la tension finale ?",
+    "110 ms",
+    "22 ms",
+    "550 ms",
+    "À une constante de temps, la charge atteint environ 63,2 %. Le produit RC vaut 5 000 × 22 × 10⁻⁶ = 0,110 s. À cinq constantes de temps, la charge serait presque complète."
+  ],
+  "afae6faa2ac3d134a8033a8084ddf8ac": [
+    "Un filtre RC passe-bas à vide, sortie sur le condensateur, utilise 10 kΩ et 100 nF. Avec π ≈ 3,14, quelle est sa fréquence de coupure ?",
+    "Environ 159 Hz",
+    "Environ 1 000 Hz",
+    "Environ 6 280 Hz",
+    "Le produit RC vaut 0,001 s. La fréquence de coupure est 1 ÷ (2πRC), soit environ 159 Hz. La valeur 1 000 correspond à la pulsation en rad/s."
+  ],
+  "e2de0a8d35415fc3a03b89d84cff9dac": [
+    "Un comparateur idéal sans hystérésis délivre 5 V à l’état haut et 0 V à l’état bas. Son entrée positive reste à 2,4 V et son entrée négative passe de 1,9 à 2,8 V. Comment évolue la sortie ?",
+    "Elle passe de 5 V à 0 V",
+    "Elle passe de 0 V à 5 V",
+    "Elle reste à 5 V",
+    "La différence entre entrées passe de +0,5 V à −0,4 V. Quand l’entrée négative dépasse la référence positive, la sortie bascule à l’état bas."
+  ],
+  "94a7b0b3366f8f8dc640a5f1a3a8a327": [
+    "Un capteur équivaut à une source de 3 V en série avec 20 kΩ. On lui relie une charge de 10 kΩ, puis on intercale un suiveur idéal. Quelle tension lit-on sur la charge avant et après insertion ?",
+    "1 V puis 3 V",
+    "2 V puis 3 V",
+    "3 V puis 1 V",
+    "En liaison directe, la charge reçoit 3 × 10 ÷ (20 + 10) = 1 V. Le suiveur ne prélève aucun courant à l’entrée et reproduit les 3 V sur la charge."
+  ],
+  "90824518f6ec8d37f699094455211743": [
+    "Un amplificateur non inverseur a 15 kΩ entre sortie et entrée négative et 5 kΩ entre cette entrée et la masse. Sa sortie est limitée à ±9 V. Pour une entrée de 2,5 V, quelle sortie obtient-on ?",
+    "+9 V",
+    "+10 V",
+    "+7,5 V",
+    "Le gain linéaire vaut 1 + 15 ÷ 5 = 4. La valeur théorique de 10 V dépasse la limite positive. La sortie sature donc à 9 V."
+  ],
+  "5d6508275eb34c57da8fe202bfe946b6": [
+    "Un sommateur inverseur idéal reçoit 1,5 V via 10 kΩ et −1 V via 20 kΩ. La résistance de rétroaction vaut 20 kΩ et l’entrée positive est à la masse. Hors saturation, quelle est la sortie ?",
+    "−2 V",
+    "+2 V",
+    "−4 V",
+    "La première contribution vaut −(20 ÷ 10) × 1,5 = −3 V. La seconde vaut −(20 ÷ 20) × (−1) = +1 V. La somme donne −2 V."
+  ],
+  "ae651d0fe2fa81f3cda6851b3aef4762": [
+    "Un intégrateur inverseur idéal a RC = 4 ms. Sa sortie débute à +1 V. On applique +2 V pendant 6 ms, sans saturation. Quelle est la tension de sortie finale ?",
+    "−2 V",
+    "−3 V",
+    "+4 V",
+    "La pente est −2 ÷ 4 = −0,5 V/ms. En 6 ms, la variation vaut −3 V. Il faut l’ajouter à la valeur initiale de +1 V."
+  ],
+  "4435df082dca4f1d5dc1ea3b37364eef": [
+    "Un pont redresseur monophasé double alternance sans condensateur reçoit une sinusoïde de crête 15 V à 50 Hz. Chaque diode conductrice perd 0,7 V. Quelle crête et quelle fréquence observe-t-on sur une résistance de charge ?",
+    "13,6 V et 100 Hz",
+    "14,3 V et 50 Hz",
+    "12,2 V et 100 Hz",
+    "Deux diodes conduisent à chaque alternance. La crête vaut 15 − 1,4 = 13,6 V. Les deux alternances produisent chacune une impulsion positive, soit 100 par seconde."
+  ],
+  "d88c1785c0b8f76915736f598e1f7210": [
+    "Un NPN saturé à émetteur à la masse commande une résistance de 470 Ω entre son collecteur et +9,6 V. Si la tension collecteur-émetteur vaut 0,2 V, quel courant traverse la résistance ?",
+    "20 mA",
+    "0,43 mA",
+    "200 mA",
+    "Il reste 9,6 − 0,2 = 9,4 V aux bornes de la résistance. La loi d’Ohm donne 9,4 ÷ 470 = 0,020 A, soit 20 mA."
+  ],
+  "639c055d52cf847eaa1ffd9338074229": [
+    "Un convertisseur de 12 bits partage uniformément une plage allant de −2,048 V à +2,048 V en autant d’intervalles que de codes. Quel est le pas de quantification ?",
+    "1 mV",
+    "0,5 mV",
+    "2 mV",
+    "L’étendue vaut 2,048 − (−2,048) = 4,096 V. On la divise par 2¹² = 4 096 intervalles pour obtenir 0,001 V."
+  ],
+  "9eb3cc035e850cdaad7062de2149c6fb": [
+    "Un enregistreur échantillonne à 8 kHz. Une sinusoïde parasite de 5 kHz atteint son entrée sans filtrage. À quelle fréquence apparaît-elle par repliement dans la bande de 0 à 4 kHz ?",
+    "3 kHz",
+    "4 kHz",
+    "2,5 kHz",
+    "Le seuil de Nyquist est 8 ÷ 2 = 4 kHz. Le parasite situé 1 kHz au-dessus se replie 1 kHz au-dessous, à 8 − 5 = 3 kHz."
+  ],
+  "6fe0f358c0a7883ebc9c877337839737": [
+    "Une visée inclinée mesure 26 m avec une dénivelée de 10 m. Quelle longueur tracer pour sa projection horizontale sur un plan au 1/500 ?",
+    "4,8 cm",
+    "5,2 cm",
+    "3,2 cm",
+    "La projection vaut √(26² − 10²) = √576 = 24 m. À l’échelle indiquée, 2 400 cm sur le terrain donnent 2 400 ÷ 500 = 4,8 cm."
+  ],
+  "3b376b5803984488a65c3278c602ef5f": [
+    "Deux rubans partent du même piquet sur terrain horizontal. Ils mesurent 4,5 m et 6 m. Leurs extrémités sont distantes de 7,4 m. Que faire pour former un angle droit sans modifier les longueurs des rubans tendus ?",
+    "Écarter les extrémités de 10 cm supplémentaires",
+    "Rapprocher les extrémités de 10 cm",
+    "Conserver l’écartement actuel",
+    "Les longueurs 4,5 et 6 sont 3 et 4 multipliés par 1,5. La diagonale doit donc mesurer 5 × 1,5 = 7,5 m. Il manque 0,1 m."
+  ],
+  "1a8bd8014ffe9d07198072d7c16132c7": [
+    "Le géomètre vise le jalon sud depuis le jalon nord avec un azimut de 204° mesuré depuis le nord dans le sens horaire. Quel azimut doit-il lire en visant exactement en sens inverse ?",
+    "24°",
+    "156°",
+    "294°",
+    "La visée inverse diffère de 180°. En soustrayant 180° à 204°, on obtient 24°, déjà dans l’intervalle de 0° à 360°."
+  ],
+  "bbc241caa69b0afea9a9cb976a5cb8df": [
+    "Une canalisation part à la cote 108,42 m et descend de 1,5 % sur 36 m horizontaux. Quelle est la cote d’arrivée ?",
+    "107,88 m",
+    "108,96 m",
+    "106,92 m",
+    "Le dénivelé vaut −0,015 × 36 = −0,54 m. La cote d’arrivée est donc 108,42 − 0,54 = 107,88 m."
+  ],
+  "e7bc2eadb3aabab75647261b80a55559": [
+    "Sur une même ligne de base, les abscisses de deux angles de bâtiment sont 7 m et 19 m. Leurs déports perpendiculaires signés sont −2 m et +3 m. Quelle distance horizontale sépare les angles ?",
+    "13 m",
+    "17 m",
+    "12 m",
+    "L’écart longitudinal vaut 12 m et l’écart transversal vaut 3 − (−2) = 5 m. La distance directe est √(12² + 5²) = 13 m."
+  ],
+  "85dbd83472a8a173e879360b741fb91e": [
+    "Une mire sur un repère de cote 82,350 m donne une lecture arrière de 1,425 m. Depuis la même station, on lit 1,865 m en avant sur un seuil. Quelle est la cote du seuil ?",
+    "81,910 m",
+    "82,790 m",
+    "83,775 m",
+    "La ligne de visée est à 82,350 + 1,425 = 83,775 m. On retranche la lecture avant, soit 83,775 − 1,865 = 81,910 m."
+  ],
+  "3ae3c24f37ca13eaf938f42c1fe10ef4": [
+    "Un cheminement relie deux repères de cotes 60,000 m et 61,250 m. Les dénivelées mesurées totalisent +1,258 m. Pour une tolérance de ±10 mm, que conclure sur l’écart mesuré moins attendu ?",
+    "+8 mm, dans la tolérance",
+    "−8 mm, dans la tolérance",
+    "+80 mm, hors tolérance",
+    "La hausse connue vaut 1,250 m. La différence 1,258 − 1,250 = 0,008 m vaut +8 mm. Sa valeur absolue est inférieure à 10 mm."
+  ],
+  "25b93ace67cbce91f3c705eab548b440": [
+    "À deux profils successifs, le terrain est à 72,30 m puis 72,90 m. La plateforme doit rester à 72,50 m. Quelles hauteurs de terrassement faut-il prévoir dans l’ordre ?",
+    "Remblai de 0,20 m puis déblai de 0,40 m",
+    "Déblai de 0,20 m puis remblai de 0,40 m",
+    "Remblai de 0,20 m puis remblai de 0,40 m",
+    "Au premier profil, il manque 0,20 m pour atteindre le projet. Au second, le terrain dépasse le projet de 0,40 m. Il faut donc retirer cette épaisseur."
+  ],
+  "13d92975e47de72eddf7b7b4ddfa483a": [
+    "Un terrain occupe 32 cm² sur un plan au 1/250. Quelle est son aire réelle ?",
+    "200 m²",
+    "80 m²",
+    "2 000 m²",
+    "Un centimètre représente 2,5 m. Un centimètre carré représente donc 2,5² = 6,25 m². L’aire réelle est 32 × 6,25 = 200 m²."
+  ],
+  "490f71261db6d57b3e008a1f99786bbc": [
+    "Aux abscisses 0, 5 et 12 m, les largeurs d’une parcelle valent 4, 8 et 6 m. Quelle aire obtient-on par la méthode des trapèzes ?",
+    "79 m²",
+    "72 m²",
+    "114 m²",
+    "Le premier intervalle couvre 5 × (4 + 8) ÷ 2 = 30 m². Le second mesure 7 m et couvre 7 × (8 + 6) ÷ 2 = 49 m². On additionne les deux aires."
+  ],
+  "0054c65eef8cc686678ca8c551a32a8f": [
+    "Une dalle de 8 m sur 5 m et de 15 cm d’épaisseur comporte une ouverture traversante de 2 m sur 1,5 m. Quel volume net de béton prévoir sans pertes ?",
+    "5,55 m³",
+    "6 m³",
+    "3 m³",
+    "L’ouverture retire 3 m² aux 40 m² bruts. L’épaisseur vaut 0,15 m, donc le volume net est 37 × 0,15 = 5,55 m³."
+  ],
+  "a9b2fe938b1e117113fac95b6c1384f1": [
+    "Une buse cylindrique de 2 m de long présente un diamètre extérieur de 1 m et un diamètre intérieur de 0,8 m. Quel est le volume de matière, sans emboîture ?",
+    "0,18π m³",
+    "0,72π m³",
+    "0,02π m³",
+    "Les rayons valent 0,5 et 0,4 m. On soustrait les sections circulaires puis on multiplie par la longueur, soit 2π × (0,5² − 0,4²) = 0,18π m³."
+  ],
+  "4da3048f4ba65520d6ae99e342318498": [
+    "Un lot de 84 boulons contient cinq petits modèles pour deux grands. Combien de grands modèles faut-il préparer ?",
+    "24",
+    "60",
+    "42",
+    "Les sept parts égales contiennent chacune 84 ÷ 7 = 12 boulons. Deux parts sont réservées aux grands, soit 2 × 12 = 24."
+  ],
+  "b6565109918be62b62e63e3d09480239": [
+    "Après découpe, 12 % de la masse initiale part en chutes. Quelle masse brute commander pour obtenir exactement 66 kg utiles à rendement constant ?",
+    "75 kg",
+    "73,92 kg",
+    "58,08 kg",
+    "Il reste 88 % de la masse brute. On résout 0,88 × masse brute = 66, ce qui donne 66 ÷ 0,88 = 75 kg."
+  ],
+  "74c1dc16266f6ef1a0c4b3c82437fef5": [
+    "Une machine affichée à 80 000 F bénéficie d’une remise de 25 %, puis le prix réduit augmente de 20 %. Quel montant obtient-on ?",
+    "72 000 F",
+    "76 000 F",
+    "80 000 F",
+    "La remise ramène le prix à 60 000 F. La hausse porte sur ce nouveau montant et ajoute 12 000 F. Le facteur global est 0,75 × 1,20 = 0,90."
+  ],
+  "d7c13ecb1ea19c05f8e5e0fb8ba26789": [
+    "Une imprimerie facture 2 750 F de préparation et 125 F par affiche. Une commande coûte 7 375 F. Combien d’affiches contient-elle ?",
+    "37",
+    "59",
+    "81",
+    "La part variable vaut 7 375 − 2 750 = 4 625 F. À 125 F par affiche, cela correspond à 4 625 ÷ 125 = 37 affiches."
+  ],
+  "5ca688f3f4dc1e01519e3d0b66a75037": [
+    "Un four passe de 104 à 158 °F. Avec la conversion °C = (°F − 32) × 5/9, de combien sa température augmente-t-elle en degrés Celsius ?",
+    "30 °C",
+    "70 °C",
+    "54 °C",
+    "La constante 32 s’annule dans la différence. La variation vaut (158 − 104) × 5/9 = 30 °C. La valeur de 70 °C est la température finale."
+  ],
+  "2250ef01ccff3cd7caeb5ff9bbe30341": [
+    "Sur un rail de 2 m, on réserve successivement 0,85 m, 64 cm et 315 mm. Sans espace entre les segments, quelle longueur reste disponible ?",
+    "195 mm",
+    "205 mm",
+    "1 805 mm",
+    "Le rail mesure 2 000 mm. Les segments occupent 850 + 640 + 315 = 1 805 mm. Il reste 2 000 − 1 805 = 195 mm."
+  ],
+  "dd208fedf8507bc67430e34c128cb098": [
+    "Deux bandes de 20 cm sur 4 cm se croisent à angle droit en leur milieu pour former une croix. Quelle aire de tôle occupe cette croix ?",
+    "144 cm²",
+    "160 cm²",
+    "128 cm²",
+    "Les bandes totalisent 160 cm², mais le carré central de 4 × 4 cm est compté deux fois. On le retire une seule fois, soit 160 − 16 = 144 cm²."
+  ],
+  "7ecf5c36260ef79ea2a1a710b3297705": [
+    "Cinq livraisons ont pris 12, 14, 13, 15 et 96 minutes. Quelle valeur décrit le centre de la série tout en limitant l’influence du retard exceptionnel ?",
+    "La médiane de 14 min",
+    "La moyenne de 30 min",
+    "La médiane de 13 min",
+    "Après classement, les durées sont 12, 13, 14, 15 et 96. La troisième donne la médiane. Le retard tire la moyenne vers le haut sans changer ce rang central."
+  ],
+  "16293351c93418ee35a886f4514e953c": [
+    "Trois diamètres mesurent 18, 20 et 22 mm. Quelle est la variance corrigée de cet échantillon, avec un diviseur égal à l’effectif moins un ?",
+    "4 mm²",
+    "8 mm²",
+    "Environ 2,67 mm²",
+    "La moyenne vaut 20 mm. Les écarts au carré totalisent 4 + 0 + 4 = 8 mm². Le diviseur corrigé vaut 3 − 1 = 2, donc la variance vaut 4 mm²."
+  ],
+  "1b9bd7bec0a7e694e1b078b318daba7b": [
+    "Dans un histogramme dont les aires représentent les effectifs, 12 mesures sont dans [0, 3[ et 15 dans [3, 8[. Quelles hauteurs choisir en mesures par unité ?",
+    "4 puis 3",
+    "12 puis 15",
+    "3 puis 4",
+    "La hauteur est l’effectif divisé par la largeur de classe. On trouve 12 ÷ 3 = 4 puis 15 ÷ 5 = 3. La seconde barre est plus large malgré sa hauteur moindre."
+  ],
+  "af549b83ddf272baf3e9dff5aee8a04a": [
+    "Sur douze journées, les ventes de ventilateurs augmentent généralement avec la température. Le graphique ne contient aucune information sur les promotions. Quelle conclusion est défendable ?",
+    "Les deux variables présentent une association positive sur ces journées",
+    "La température explique à elle seule toutes les ventes",
+    "Chaque degré supplémentaire garantit la même hausse des ventes",
+    "La tendance croissante décrit une association observée. Elle ne fixe pas un gain constant par degré et n’isole pas l’effet de la température des autres facteurs."
+  ],
+  "4718132b3e8d056faac235107adf260f": [
+    "Sur trois jours consécutifs, un atelier produit 18, 27 et 21 pièces. Le quatrième jour, il en produit 33. Quelle est la nouvelle moyenne mobile sur trois jours ?",
+    "27 pièces",
+    "24,75 pièces",
+    "22 pièces",
+    "On enlève les 18 pièces du premier jour et on ajoute les 33 du quatrième. La nouvelle fenêtre contient 27, 21 et 33, dont la somme 81 divisée par 3 donne 27."
+  ],
+  "a4091b26268124adbc7b49b247f591e5": [
+    "Le secrétariat attend avant jeudi midi un état signé des absences du lundi. Quelle demande précise le responsable, le livrable et l’échéance ?",
+    "Chaque chef de classe remettra au secrétariat la liste signée des absents du lundi avant jeudi à 12 h.",
+    "Merci de faire suivre les absences du lundi au secrétariat aussi vite que possible.",
+    "Les chefs de classe signaleront jeudi au secrétariat les difficultés de présence.",
+    "Une consigne complète doit permettre de vérifier qui remet quoi et quand. La signature, le jour des absences et l’heure limite permettent de contrôler la remise."
+  ],
+  "588eb4ebb4e25b5b1a7941532d6adef5": [
+    "Vendredi, les inscriptions se feront en salle 6 de 8 h à 12 h. Le guichet habituel rouvrira lundi. Deux agents transporteront les dossiers à 7 h. Quel avis afficher pour orienter les familles ?",
+    "Vendredi, inscriptions en salle 6 de 8 h à 12 h. Retour au guichet habituel lundi.",
+    "Vendredi, les agents déplaceront les dossiers à 7 h avant l’ouverture.",
+    "Inscriptions déplacées en salle 6 jusqu’à nouvel ordre.",
+    "Les familles ont besoin du lieu, des horaires et de la durée du changement. Le transport des dossiers relève de l’organisation interne et le déplacement est temporaire."
+  ],
+  "6ff70ecd8a24da4f52a11da4d54b40fb": [
+    "Une erreur de paie individuelle doit être signalée immédiatement au gestionnaire habilité et la demande doit rester traçable. Quel procédé convient ?",
+    "Appeler le gestionnaire vérifié puis déposer la demande dans le portail RH sécurisé.",
+    "Envoyer la fiche de paie à tout le groupe de travail pour obtenir une réponse rapide.",
+    "Laisser uniquement un message oral à un collègue de passage.",
+    "L’appel direct alerte rapidement le responsable. Le portail restreint l’accès à la demande et conserve une trace. Une diffusion collective exposerait des données confidentielles."
+  ],
+  "d22c8b581cc0b24b3fd75fe48167054d": [
+    "Une capture non datée annonce le déplacement d’une épreuve de gestion. Le site du rectorat publie plusieurs calendriers selon les centres. Que vérifier avant d’avertir la classe ?",
+    "Le dernier avis signé applicable à la session, au centre et à l’épreuve concernés",
+    "Le nombre de partages de la capture dans les groupes de classe",
+    "La date du calendrier le plus récent, même si son centre diffère",
+    "La signature permet d’identifier l’autorité. Il faut ensuite vérifier la version en vigueur et le champ d’application. Un avis récent destiné à un autre centre ne modifie pas cette session."
+  ],
+  "cc913383954c4dbef8969e4a256f34c4": [
+    "Un bureau veut trier les demandes par échéance et retrouver immédiatement le service qui doit agir. Quelle organisation du tableau facilite ces opérations ?",
+    "Une ligne par demande et des colonnes distinctes pour référence, service, échéance et état",
+    "Une ligne par service regroupant toutes les dates dans une seule cellule",
+    "Une colonne unique de commentaires rédigés dans l’ordre d’arrivée",
+    "Des dates dans une colonne dédiée permettent le tri chronologique. La référence conserve l’identité de chaque dossier et le service reste associé à la bonne demande."
+  ],
+  "f6614e40beb34fdcaf9646b852f34be4": [
+    "La direction demande le devis révisé et son bordereau signé. Le brouillon du courriel contient encore le devis précédent. Quelle opération effectuer avant l’envoi ?",
+    "Retirer l’ancien devis, joindre les deux documents demandés puis ouvrir les pièces du brouillon pour contrôler révision et signature.",
+    "Conserver les deux devis sous le même nom et préciser que le plus récent est valable.",
+    "Renommer le devis précédent en version finale et joindre le bordereau signé.",
+    "Le nom du fichier ne prouve pas sa version. Ouvrir les pièces effectivement jointes permet de confirmer la révision, la signature du bordereau et l’absence de l’ancien devis."
+  ]
+}

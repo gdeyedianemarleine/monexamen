@@ -224,6 +224,12 @@ def save_bank(state,pack,directory):
     for guide in guides():
         sheets[guide['id']]=guide
     base=json.loads((FEED.parent/'offline.json').read_bytes())['lessons']
+    from . import reinforcement
+    base = [reinforcement.course(row) for row in base]
+    for extra in reinforcement.sheets(client['lessons']):
+        if extra['id'] in sheets:
+            raise ValueError('Collision de fiches')
+        sheets[extra['id']] = extra
     data=encoded(dict(version=1,workshops=client,aliases=aliases,lessons=base,
                       removed=state['removed'],sources=[sheets[k] for k in sorted(sheets)]))
     if len(data)>24*1024*1024 or len(encoded(pack))>12*1024*1024:

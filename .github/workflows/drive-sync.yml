@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/drive-sync.yml', 'ops/drive_*.py', 'ops/feed_sources.py', 'ops/series_practice.py', 'ops/bank_papers_feed.py', 'mobile/assets/epreuves.json', 'mobile/assets/offline.json']
+    paths: ['.github/workflows/drive-sync.yml', 'ops/drive_*.py', 'ops/reinforcement.py', 'content/dpfc/renfort_*.json', 'content/dpfc/relecture406.json', 'ops/feed_sources.py', 'ops/series_practice.py', 'ops/bank_papers_feed.py', 'mobile/assets/epreuves.json', 'mobile/assets/offline.json']
 concurrency:
   group: drive-ateliers
   cancel-in-progress: false
@@ -84,7 +84,7 @@ jobs:
               # or publish a batch generated with superseded pedagogical rules.
               git diff --quiet "$GITHUB_SHA" "$tip" -- \
                 .github/workflows/drive-sync.yml offline/ mobile/assets/ content/ web/catalog.json \
-                document_extract.py ops/drive_*.py ops/bank*.py ops/workshop*.py \
+                document_extract.py ops/drive_*.py ops/reinforcement.py ops/bank*.py ops/workshop*.py \
                 ops/feed_sources.py ops/series_practice.py || {
                   echo "La banque a changé pendant la collecte. Le lot sera recalculé."
                   exit 1

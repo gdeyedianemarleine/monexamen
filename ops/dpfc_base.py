@@ -12,6 +12,7 @@ from urllib.request import urlopen
 
 from approvals import digest
 from .dpfc_technical import lookup
+from .reinforcement import original
 
 CONTENT = Path(__file__).resolve().parents[1] / 'content'
 
@@ -83,6 +84,7 @@ def audit(rows):
     complements = _read('dpfc/complements')
     findings = {}
     for row in rows:
+        row = original(row)
         key, doc = row['id'], row['content']
         if key in findings:
             raise ValueError('Identifiant en double')
