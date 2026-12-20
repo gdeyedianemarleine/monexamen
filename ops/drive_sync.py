@@ -12,6 +12,7 @@ import tempfile
 from .drive_delta import collect
 from .drive_class import classify
 from .drive_multi import generate_many
+from .series_practice import supplement
 from .feed_sources import source
 from .bank_papers_feed import guides
 from .drive_text import extract
@@ -259,6 +260,8 @@ def publish(updated,feed,state_path,feed_path):
 def sync(folder,inbox,state_path=STATE,feed_path=FEED):
     state=json.loads(state_path.read_bytes())
     pack=previous_pack(state_path,feed_path)
+    if state_path==STATE:
+        state,pack=supplement(state,pack)
 
     def skip(key,name,version):
         return bool(version and state['items'].get(fingerprint(key),{}).get('signature') ==

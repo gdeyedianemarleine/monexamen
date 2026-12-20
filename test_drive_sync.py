@@ -102,3 +102,15 @@ class DriveSyncTests(unittest.TestCase):
         pack,aliases=sync.presentation(dict(lessons=[base,narrower,other_level]))
         self.assertEqual(pack['lessons'],[base,other_level])
         self.assertEqual(aliases[narrower['id']],dict(target=base['id'],series=['D']))
+
+    def test_supplement(self):
+        from collections import Counter
+        core = [r['id'] for r in self.initial]
+        state,pack = sync.supplement(dict(core=core),dict(lessons=self.initial))
+        sync.validate(pack)
+        self.assertEqual((state,pack),sync.supplement(state,pack))
+        expected = {s:2 for s in 'B F F1 F2 F3 F4 G1 G2 GC2'.split()}
+        rows=pack['lessons'][1:]
+        self.assertEqual(Counter(r['series'][0] for r in rows),expected)
+        self.assertTrue(all(r['content']['level']=='BAC' and len(r['series'])==1 for r in rows))
+        self.assertEqual(len(set(r['content']['title'] for r in rows)),18)

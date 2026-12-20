@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/drive-sync.yml', 'ops/drive_*.py', 'ops/feed_sources.py', 'ops/bank_papers_feed.py', 'mobile/assets/epreuves.json', 'mobile/assets/offline.json']
+    paths: ['.github/workflows/drive-sync.yml', 'ops/drive_*.py', 'ops/feed_sources.py', 'ops/series_practice.py', 'ops/bank_papers_feed.py', 'mobile/assets/epreuves.json', 'mobile/assets/offline.json']
 concurrency:
   group: drive-ateliers
   cancel-in-progress: false
