@@ -43,7 +43,7 @@ jobs:
             printf 'avd.ini.encoding=UTF-8\npath=%s/revision.avd\ntarget=android-35\n' "$ANDROID_AVD_HOME" > "$ANDROID_AVD_HOME/revision.ini"
           fi
           emulator -list-avds | grep revision
-          emulator -avd revision -no-snapshot -no-window -no-audio -no-boot-anim -gpu swiftshader_indirect -memory 3072 >emulator.log 2>&1 &
+          emulator -avd revision -no-snapshot -no-window -no-audio -no-boot-anim -gpu swiftshader -feature -Vulkan -memory 3072 >emulator.log 2>&1 &
           pid=$!
           trap 'tail -25 emulator.log; adb emu kill || true' EXIT
           for i in {1..80}; do
@@ -52,6 +52,8 @@ jobs:
             sleep 3
           done
           adb shell getprop sys.boot_completed | grep 1
+          adb shell wm size 720x1600
+          adb shell wm density 280
           adb shell input keyevent 82
           adb shell cmd connectivity airplane-mode enable
           adb shell cmd connectivity airplane-mode | grep enabled
