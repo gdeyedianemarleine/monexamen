@@ -176,17 +176,37 @@ def encoded(data):
     return (json.dumps(data,ensure_ascii=False,separators=(',',':'))+'\n').encode()
 
 
+def presentation(pack):
+    # Keep each sheet scoped to its source. Reuse an already available workshop
+    # only when its exact questions already cover every series of that sheet.
+    groups={}
+    for row in pack['lessons']:
+        k=identity(dict(row, series=[]))
+        groups.setdefault(k,[]).append(row)
+    aliases={}
+    for group in groups.values():
+        group.sort(key=lambda r:-len(r['series']))
+        for row in group:
+            match=next(r for r in group if set(row['series'])<=set(r['series']))
+            if match['id']!=row['id']:
+                aliases[row['id']]=dict(target=match['id'],series=row['series'])
+    return dict(pack,lessons=[r for r in pack['lessons'] if r['id'] not in aliases]),aliases
+
+
 def save_bank(state,pack,directory):
     """Content-addressed bank and tiny manifest. No raw files or Drive locations."""
     by_id = {r['id']:r for r in pack['lessons']}
     curated = {r['sha256']:r for r in registry()}
     sheets = {}
+    client,aliases=presentation(pack)
     for info in state['items'].values():
         if not info.get('digest'):
             continue
         digest=info['digest']
-        rows=[by_id[k] for k in lesson_ids(info)]
+        rows=[dict(by_id[aliases[k]['target']],series=by_id[k]['series']) if k in aliases
+              else by_id[k] for k in lesson_ids(info)]
         sheet=source(rows,digest,'',curated.get(digest))
+        sheet['related']=[aliases[k]['target'] if k in aliases else k for k in sheet['related']]
         if 'origin' in info:
             sheet['origin']=info['origin']
         else:
@@ -196,14 +216,15 @@ def save_bank(state,pack,directory):
     for guide in guides():
         sheets[guide['id']]=guide
     base=json.loads((FEED.parent/'offline.json').read_bytes())['lessons']
-    data=encoded(dict(version=1,workshops=pack,lessons=base,
+    data=encoded(dict(version=1,workshops=client,aliases=aliases,lessons=base,
                       removed=state['removed'],sources=[sheets[k] for k in sorted(sheets)]))
     if len(data)>24*1024*1024 or len(encoded(pack))>12*1024*1024:
         raise ValueError('Capacité de la banque atteinte')
     h=sha256(data).hexdigest()
     (directory/(h+'.json')).write_bytes(data)
     (directory/'bank-feed.json').write_bytes(encoded(dict(version=1,sha256=h,size=len(data))))
-    print('Banque',len(sheets),'fiches',len(base),'cours',len(data),'octets')
+    print('Banque',len(sheets),'fiches',len(base),'cours',len(client['lessons']),'ateliers distincts',len(data),'octets')
+    return client
 
 
 def previous_pack(state_path,feed_path):
@@ -216,11 +237,16 @@ def previous_pack(state_path,feed_path):
     data=manifest.with_name(h+'.json').read_bytes()
     if sha256(data).hexdigest()!=h:
         raise ValueError('Banque incomplète')
-    return json.loads(data)['workshops']
+    bundle=json.loads(data)
+    pack=bundle['workshops']
+    rows={r['id']:r for r in pack['lessons']}
+    for key,ref in bundle.get('aliases',{}).items():
+        pack['lessons'].append(dict(rows[ref['target']],id=key,series=ref['series']))
+    return pack
 
 
 def publish(updated,feed,state_path,feed_path):
-    save_bank(updated,feed,state_path.parent)
+    feed=save_bank(updated,feed,state_path.parent)
     legacy=encoded(feed)
     # Keep the existing 0.12 feed working even when the full bank grows beyond it.
     if len(legacy)<=2_000_000 and len(feed['lessons'])<=1500:

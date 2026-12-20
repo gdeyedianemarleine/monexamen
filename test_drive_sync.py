@@ -91,3 +91,14 @@ class DriveSyncTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.run_batch()
         self.assertEqual(self.feed.read_bytes(),before)
+
+    def test_same_activity_for_overlapping_classes(self):
+        from copy import deepcopy
+        base=next(row for row in json.loads(sync.FEED.read_bytes())['lessons']
+                  if row['series']==['C','D','E'])
+        narrower=dict(deepcopy(base),series=['D'],id='a'*32)
+        other_level=dict(deepcopy(base),series=[],id='b'*32)
+        other_level['content']['level']='BEPC'
+        pack,aliases=sync.presentation(dict(lessons=[base,narrower,other_level]))
+        self.assertEqual(pack['lessons'],[base,other_level])
+        self.assertEqual(aliases[narrower['id']],dict(target=base['id'],series=['D']))
