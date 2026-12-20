@@ -90,6 +90,18 @@ def _passages(text):
 
 def _numerical(lines, subject):
     for line in lines:
+        if subject == 'Physique-Chimie' and re.search(r'\bmasse et (?:le )?poids\b', line, re.I):
+            return (
+                'Masse et poids · du kilogramme au newton',
+                'La masse se mesure en kilogrammes avec une balance. Le poids est une force mesurée en newtons avec un dynamomètre. On utilise P = m × g.',
+                'Si on transporte un sac de la Terre à la Lune, quelle grandeur reste identique ?',
+                'Sa masse ne change pas. Son poids diminue car la pesanteur lunaire est plus faible.',
+                'Sur Terre, on prend g = 10 N/kg. Quel est le poids d’une bouteille de 750 g ?',
+                ['7,5 N', '75 N', '7 500 N'],
+                'Convertis 750 g en 0,75 kg. Le poids vaut 0,75 × 10 = 7,5 N.',
+                'Un cartable pèse 30 N dans un lieu où g = 10 N/kg. Sa masse est de ____ kg.',
+                '3', 'La masse vaut P ÷ g, soit 30 ÷ 10 = 3 kg.',
+                'Avant de calculer le poids, convertis la masse en kilogrammes. Exprime le résultat en newtons.')
         if subject == 'Physique-Chimie' and re.search(r'\bloupe\b.*\blentilles?\b', line, re.I):
             return (
                 'Loupe et lentilles · faire la mise au point',

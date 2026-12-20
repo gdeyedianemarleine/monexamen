@@ -95,3 +95,13 @@ class DriveLesson(unittest.TestCase):
             ('BAC','GC2','EPS',SHA), ('BEPC',[],'EPS','')]:
             with self.subTest(level=lv,series=series), self.assertRaises(ValueError):
                 generate(TEXT,lv,series,subject,digest)
+
+    def test_physics_applications(self):
+        for text,answer in [
+            ('La masse et le poids sont deux grandeurs différentes.', '3'),
+            ('La loupe et les lunettes sont constituées de lentilles.', 'convergente'),
+            ('Une bobine d’inductance L=100mH est parcourue par un courant.', '800')
+        ]:
+            row=generate(text,'BEPC',[],'Physique-Chimie',SHA)
+            self.check_row(row)
+            self.assertEqual(row['content']['blocks'][3]['data']['answer'],answer)
