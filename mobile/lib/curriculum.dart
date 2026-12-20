@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'document_reader.dart';
 
 const statuses = {
   'revision': 'Révision ciblée',
@@ -23,9 +22,7 @@ class SourceLink extends StatelessWidget {
       title: Text(page != null && int.tryParse(page) != null
           ? '$title · Page $page'
           : title),
-      subtitle: Align(
-          alignment: Alignment.centerLeft,
-          child: DocumentButton(source: url, title: title)),
+      leading: const Icon(Icons.school_outlined),
     );
   }
 }

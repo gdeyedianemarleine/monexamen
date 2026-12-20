@@ -5,7 +5,7 @@ import subprocess
 import time
 from xml.etree import ElementTree
 
-APP = 'ci.missionbepcbac.compacte'
+APP = 'ci.missionbepcbac.ateliers'
 OUT = Path('evidence')
 OUT.mkdir(exist_ok=True)
 
@@ -45,16 +45,22 @@ try:
     launch()
     find('Classe de troisième', True)
     find('Enregistrer mon choix', True)
-    find('Documents')
+    find('Ateliers')
     screen('accueil')
     launch()
-    find('Documents', True)
-    find('338 documents')
-    find('Hier und jetzt', True)
-    find('page numérisée 1 sur 8')
-    find('Page suivante', True)
-    find('page numérisée 2 sur 8')
-    screen('lecture')
+    find('Ateliers', True)
+    find('Pourquoi un objet flotte-t-il')
+    screen('ateliers')
+    find('Pourquoi un objet flotte-t-il', True)
+    find('Explication')
+    find('Suivant', True)
+    find('Retourner la carte', True)
+    find('Une balle flotte')
+    screen('carte')
+    find('Suivant', True)
+    find('Elle augmente', True)
+    find('Bravo')
+    screen('correction')
 finally:
     screen('fin')
     (OUT/'application.log').write_text(shell('logcat', '-d', '-s', 'flutter', 'AndroidRuntime'))

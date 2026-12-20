@@ -49,7 +49,7 @@ class _Question {
   final Set<int> answers;
   _Question(this.subject, this.topic, this.level, this.text, this.exam,
       this.minutes, this.options, this.steps, this.answers);
-  String get key => jsonEncode([subject, exam, topic, text, options]);
+  late final String key = jsonEncode([subject, exam, topic, text, options]);
   _Doc get json => {
         'subject': subject,
         'topic': topic,
@@ -107,10 +107,11 @@ void _indexExercises() {
           {data['answer'] as int}));
     }
   }
+  _questionsByKey = {for (final q in _bank) q.key: q};
 }
 
-_Question? _findExercise(String key) =>
-    _bank.where((e) => e.key == key).firstOrNull;
+Map<String, _Question> _questionsByKey = {for (final q in _bank) q.key: q};
+_Question? _findExercise(String key) => _questionsByKey[key];
 
 class _Attempt {
   final _Question item;
@@ -137,6 +138,11 @@ class _Attempt {
 }
 
 extension _Exercise on _StudentState {
+  bool attemptInTrack(_Attempt a) =>
+      !scoped ||
+      (a.item.exam == 'Tous' || a.item.exam == study.exam) &&
+          _findExercise(a.item.key) != null;
+
   void launch(String index) {
     s.exercise = index;
     s.picks.clear();
@@ -152,6 +158,7 @@ extension _Exercise on _StudentState {
 
   List<Widget> exercises() {
     final ex = _findExercise(s.exercise) ?? _bank.first;
+    final attempts = s.attempts.where(attemptInTrack);
     final available = _bank.where((b) => b.exam == s.exam || b.exam == 'Tous');
     final list = available.where((b) {
       return matches('searchEx', '${b.subject} ${b.topic} ${b.text}') &&
@@ -312,12 +319,17 @@ extension _Exercise on _StudentState {
           link(34, 'Retour à la question'),
         ];
       case 37:
-        if (s.attempts.isEmpty)
+        if (attempts.isEmpty)
           return [
             const Text('Commence par une question pour obtenir sa correction.'),
             link(31)
           ];
-        final result = s.attempts[s.focus], item = result.item;
+        final result = s.focus < s.attempts.length &&
+                    s.focus >= 0 &&
+                    attemptInTrack(s.attempts[s.focus])
+                ? s.attempts[s.focus]
+                : attempts.last,
+            item = result.item;
         final next = available.toList();
         return [
           _StudyBanner(
@@ -340,7 +352,7 @@ extension _Exercise on _StudentState {
           link(38),
         ];
       case 38:
-        final errors = s.attempts.where((a) => !a.correct);
+        final errors = attempts.where((a) => !a.correct);
         return [
           if (errors.isEmpty)
             const _StudyBanner('Pas d’erreur enregistrée.',
@@ -355,8 +367,13 @@ extension _Exercise on _StudentState {
         return dashboard();
       default:
         return [
-          if (s.attempts.isEmpty) const Text('Aucune tentative enregistrée.'),
-          for (final e in s.attempts.asMap().entries.toList().reversed)
+          if (attempts.isEmpty) const Text('Aucune tentative enregistrée.'),
+          for (final e in s.attempts
+              .asMap()
+              .entries
+              .where((e) => attemptInTrack(e.value))
+              .toList()
+              .reversed)
             tile('Essai ${e.key + 1} · ${_date(e.value.date)}', e.value.summary,
                 () => solution(e.key)),
           link(31),

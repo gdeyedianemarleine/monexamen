@@ -9,14 +9,13 @@ import 'offline_catalog.dart';
 import 'tools.dart' show courseWorkspace;
 import 'learning_live_media_local.dart' show OfflineAnimations;
 import 'campus_feed.dart';
-import 'document_reader.dart' show ClassDocumentsPage, ScanLibrary;
+import 'workshops.dart';
 import 'community_live.dart';
 import 'design.dart';
 import 'directory.dart' show liveRoute, screenFor, Laboratory;
 import 'lab3d.dart';
 import 'main.dart' show Lesson, decodeLibrary, remembersLessons;
 import 'practice.dart';
-import 'series.dart';
 import 'study.dart';
 import 'welcome.dart' show StudyChoice, onboardingTour, returnToEntry;
 import 'campus_index.dart';
@@ -133,6 +132,15 @@ class _CampusState extends State<Campus> {
 
   void go(int id) {
     if (!current) return;
+    if (id == 26) {
+      push(
+          Workshops(
+              onLesson: lesson,
+              onRefresh: offline ? load : null,
+              courses: offline ? null : rows),
+          name: '/26');
+      return;
+    }
     if (id == 153) {
       push(CampusIndex(go));
       return;
@@ -140,11 +148,9 @@ class _CampusState extends State<Campus> {
     if (offline && id >= 1 && id <= 150 && !const {7, 8, 11, 12}.contains(id)) {
       final page = switch (id) {
         24 => const OfflineAnimations(),
-        26 => const ScanLibrary(),
         >= 51 && <= 90 => courseWorkspace(id, go, [
             for (final row in rows)
-              if (matchesSeries(row, study.exam, study.series))
-                row['content'] as _Row
+              if (inClass(row, study.exam, study.series)) row['content'] as _Row
           ]),
         _ => screenFor(id, go),
       };
@@ -169,9 +175,8 @@ class _CampusState extends State<Campus> {
       return;
     }
     if (learningRoutes.contains(id) || activityRoutes.contains(id)) {
-      final filtered = rows
-          .where((r) => matchesSeries(r, study.exam, study.series))
-          .toList();
+      final filtered =
+          rows.where((r) => inClass(r, study.exam, study.series)).toList();
       push(
           learningRoutes.contains(id)
               ? liveLearning(id, go, filtered)
@@ -253,8 +258,8 @@ class _CampusState extends State<Campus> {
       case 'Labo':
         push(const Lab3D());
         break;
-      case 'Documents de classe':
-        push(ClassDocumentsPage(exam: study.exam, series: study.series));
+      case 'Ateliers':
+        go(26);
         break;
       case 'Annales':
         go(41);
@@ -283,6 +288,7 @@ class _CampusState extends State<Campus> {
   }
 
   Future<void> lesson(_Row row) async {
+    if (!inClass(row, study.exam, study.series)) return;
     if (!current || store == null) return;
     final key = row['id'].toString();
     setState(() =>
@@ -312,11 +318,11 @@ class _CampusState extends State<Campus> {
   @override
   Widget build(BuildContext context) {
     final wide = MediaQuery.sizeOf(context).width >= 920;
-    final matching =
-        rows.where((r) => matchesSeries(r, study.exam, study.series));
+    final matching = rows.where((r) => inClass(r, study.exam, study.series));
     final filtered = [
-      ...matching.where((r) => r['series'] is List),
+      ...matching.where((r) => r['series'] is List && r['order'] != null),
       ...matching.where((r) => r['series'] is! List),
+      ...matching.where((r) => r['series'] is List && r['order'] == null),
     ];
     final body = tab == 2
         ? _Profile(open: open, go: go, change: changeTrack)
@@ -435,9 +441,9 @@ class _CampusState extends State<Campus> {
                                         child: TextButton.icon(
                                             onPressed:
                                                 loading ? null : () => go(26),
-                                            icon: const Icon(
-                                                Icons.library_books_outlined),
-                                            label: const Text('Documents',
+                                            icon:
+                                                const Icon(Icons.bolt_rounded),
+                                            label: const Text('Ateliers',
                                                 textAlign: TextAlign.center)))
                                   ])),
                             if (premiumUnavailable && !loading && !failed)
@@ -511,7 +517,7 @@ class _Profile extends StatelessWidget {
           ('Agenda', Icons.event_outlined),
           ('Outils', Icons.grid_view_rounded),
           ('Annales', Icons.inventory_2_outlined),
-          ('Documents de classe', Icons.folder_copy_outlined)
+          ('Ateliers', Icons.bolt_rounded)
         ])
           ListTile(
               minTileHeight: 48,

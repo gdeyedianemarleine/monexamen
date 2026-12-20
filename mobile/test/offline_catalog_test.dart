@@ -19,9 +19,10 @@ void main() {
     SharedPreferences.setMockInitialValues({});
     study.clear();
   });
-  test('599 cours accessibles et profils isolés par série', () async {
+  test('Cours et ateliers accessibles et profils isolés par série', () async {
     final all = await offlineRows();
-    expect(all, hasLength(599));
+    expect(all.where((r) => r['order'] != null), hasLength(599));
+    expect(all.length, greaterThan(599));
     final keys = <Object>{};
     for (final track in ['', ...bacSeries]) {
       final exam = track.isEmpty ? 'BEPC' : 'BAC';
@@ -31,12 +32,13 @@ void main() {
       expect(filtered.every((d) => d['level'] == exam), isTrue);
       for (final r in all.where((r) => matchesSeries(r, exam, track))) {
         keys.add(r['id']);
-        if (r['series'] is List) expect(r['series'], contains(track));
+        if (exam == 'BAC' && r['series'] is List)
+          expect(r['series'], contains(track));
       }
     }
     expect(all.where((r) => !keys.contains(r['id'])).map((r) => r['order']),
         isEmpty);
-    expect(keys, hasLength(599));
+    expect(keys, hasLength(all.length));
     await study.record('Jeux', 'Mathématiques', 2, 3);
     study.clear();
     await study.load();

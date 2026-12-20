@@ -23,7 +23,7 @@ const offlineLabels = <int, String>{
   100: 'Aide hors ligne',
   111: 'Studio local',
   24: 'Animations scientifiques',
-  26: 'Tous les documents numérisés',
+  26: 'Ateliers interactifs',
   51: 'Guide des cours',
   52: 'Questions sur mes cours',
   53: 'Guides par matière',

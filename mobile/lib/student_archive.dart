@@ -32,7 +32,7 @@ extension _Archive on _StudentState {
       return [
         Wrap(spacing: 8, children: [
           ChoiceChip(
-              label: const Text('Documents sources'),
+              label: const Text('Annales'),
               selected: !localPapers,
               onSelected: (_) async {
                 if (_papers == null) await preloadStudentPapers();
@@ -107,7 +107,7 @@ extension _Archive on _StudentState {
           if (s.exam == 'BEPC')
             link(44, 'BEPC · sans série')
           else
-            for (final v in _series)
+            for (final v in scoped ? [study.series] : _series)
               tile('Série $v', '1 exercice transversal de révision · $year',
                   () {
                 s.values['archiveSeries'] = v;

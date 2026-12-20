@@ -111,7 +111,7 @@ extension _Access on _StudentState {
       if (id == 1)
         return [
           const _StudyBanner('MISSION Intégrale',
-              'Tes cours et tes documents sont sur cet appareil.',
+              'Tes cours et tes ateliers sont sur cet appareil.',
               eyebrow: 'HORS LIGNE'),
           _Continue('Découvrir le parcours', () => finishTour(2)),
           link(11, 'Accéder au tableau de bord'),

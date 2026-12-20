@@ -39,9 +39,7 @@ Iterable<Uri> _resources(_Doc row, int id) sync* {
         u.hasPort ||
         u.hasQuery) continue;
     final path = u.path.toLowerCase();
-    if (id == 26) {
-      if (isPaperUri(u) && path.endsWith('.pdf')) yield u;
-    } else if (['dpfc-ci.net', 'ecole-ci.org', 'monexamen.vercel.app']
+    if (['dpfc-ci.net', 'ecole-ci.org', 'monexamen.vercel.app']
             .contains(u.host) &&
         !u.hasFragment) {
       final allowed =
@@ -52,15 +50,12 @@ Iterable<Uri> _resources(_Doc row, int id) sync* {
 }
 
 extension _Sources on _LearningState {
-  Widget document(Uri url, String caption) => Card(
-      child: Padding(
-          padding: const EdgeInsets.all(14),
-          child:
-              Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text(caption, style: Theme.of(context).textTheme.titleMedium),
-            const SizedBox(height: 8),
-            DocumentButton(source: url.toString(), title: caption),
-          ])));
+  Widget linkToWorkshops([String? topic]) => action(
+      topic == null ? 'Mes ateliers' : 'Ateliers · $topic',
+      () => Navigator.of(context).push(MaterialPageRoute<void>(
+          builder: (_) =>
+              topic == null ? const Workshops() : Workshops(subject: topic))),
+      icon: Icons.extension_outlined);
 
   List<Widget> media() {
     final resources = <Uri, _Doc>{};
@@ -76,31 +71,21 @@ extension _Sources on _LearningState {
     return [
       heading(
           titles[id - 1],
-          switch (id) {
-            24 => 'Vidéos jointes aux cours publiés.',
-            25 =>
-              'Pistes publiées et synthèses de cours libres. La lecture vocale nécessite une voix française locale.',
-            _ =>
-              'Lis les documents associés à tes cours sans quitter l’application.',
-          }),
+          id == 24
+              ? 'Vidéos jointes aux cours publiés.'
+              : 'Pistes publiées et synthèses de cours libres. La lecture vocale nécessite une voix française locale.'),
       search(),
       subjects(widget.rows.map(_subject)),
       if (resources.isEmpty)
-        Text(switch (id) {
-          24 => 'Aucune vidéo associée aux cours sélectionnés.',
-          25 => 'Aucune piste audio enregistrée pour cette sélection.',
-          _ => 'Aucun PDF joint à cette sélection.',
-        }),
+        Text(id == 24
+            ? 'Aucune vidéo associée aux cours sélectionnés.'
+            : 'Aucune piste audio enregistrée pour cette sélection.'),
       if (id == 24) link(23),
-      if (id == 26) link(45),
       for (final entry in resources.entries)
-        if (id == 26)
-          document(entry.key, _title(entry.value))
-        else
-          Card(
-              child: ExpansionTile(
-                  title: Text(_title(entry.value)),
-                  children: [mediaPlayer(entry.key, id == 24)])),
+        Card(
+            child: ExpansionTile(
+                title: Text(_title(entry.value)),
+                children: [mediaPlayer(entry.key, id == 24)])),
       if (id == 25)
         ...paginate(
             summaries.toList(),
@@ -151,7 +136,7 @@ extension _Sources on _LearningState {
     }
     final p = selected;
     if (p != null) {
-      final url = _source(p);
+      final proposal = p['proposal'];
       final docs = corrections(p);
       return [
         heading(
@@ -169,7 +154,7 @@ extension _Sources on _LearningState {
             icon: Icons.arrow_back),
         if (id == 49) ...[
           const Text(
-              'Compose sur papier. Démarre le chronomètre avant d’ouvrir le sujet, puis reviens ici pour vérifier ta copie.'),
+              'Démarre le chronomètre, entraîne-toi dans un atelier de cette matière puis reviens ici pour évaluer ton travail.'),
           if (!showCorrection)
             action(
                 timer.isRunning
@@ -188,11 +173,23 @@ extension _Sources on _LearningState {
           else
             Text('Temps mesuré · ${timer.elapsed.inSeconds} s'),
         ],
-        if (id != 47 && url != null) document(url, 'Sujet · page ${p['page']}'),
+        if (id != 47) linkToWorkshops(_text(p['subject'])),
+        if ((id != 49 || showCorrection) &&
+            proposal is Map &&
+            _text(proposal['text']).isNotEmpty)
+          Card(
+              child: ExpansionTile(
+                  title: const Text('Comparer avec la solution MISSION'),
+                  childrenPadding: const EdgeInsets.all(16),
+                  children: [
+                if (_text(proposal['limit']).isNotEmpty)
+                  Text(_text(proposal['limit'])),
+                Text(_text(proposal['text']))
+              ])),
         if (id == 47 || showCorrection) ...[
           for (final c in docs) ...[
-            document(_source(c)!,
-                "${c['kind']} · pages ${c['page']}–${c['end'] ?? c['page']}"),
+            Text(_text(c['kind']),
+                style: Theme.of(context).textTheme.titleSmall),
             Text(_text(c['note'])),
           ],
           if (id == 49) ...[
@@ -246,9 +243,8 @@ extension _Sources on _LearningState {
             47 =>
               'Barèmes et grilles signalés dans les références de correction.',
             48 =>
-              'Chaque page se télécharge à la demande. Les dernières pages restent en mémoire pendant la lecture.',
-            _ =>
-              'Sujets avec corrigé complet. Compare ta copie au document source et conserve ta propre note.',
+              'Choisis une épreuve pour travailler les notions de sa discipline.',
+            _ => 'Chronomètre ton entraînement et conserve ton autoévaluation.',
           }),
       if (id == 49) link(50),
       search('Année, session ou sujet'),
@@ -260,7 +256,7 @@ extension _Sources on _LearningState {
               "${p['year']} · ${p['series']} · ${p['subject']}",
               () => update(() => selected = p),
               icon: id == 48
-                  ? Icons.download_outlined
+                  ? Icons.extension_outlined
                   : Icons.assignment_outlined)),
     ];
   }

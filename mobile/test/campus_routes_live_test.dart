@@ -10,7 +10,7 @@ import 'package:mission_reader/api_config.dart';
 import 'package:mission_reader/campus.dart';
 import 'package:mission_reader/campus_index.dart';
 import 'package:mission_reader/design.dart';
-import 'package:mission_reader/document_reader.dart';
+import 'package:mission_reader/workshops.dart';
 import 'package:mission_reader/study.dart';
 import 'package:mission_reader/welcome.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -33,6 +33,7 @@ void main() {
     t.view.devicePixelRatio = 1;
     addTearDown(t.view.reset);
     SharedPreferences.setMockInitialValues({});
+    await t.runAsync(workshopRows);
     final raw =
         await t.runAsync(() => rootBundle.loadString('assets/lessons.json'));
     final docs =
@@ -120,7 +121,7 @@ void main() {
           expect(visits.stack.length, 1, reason: label);
           expect(campus.tab, {12: 2, 90: 1}[i] ?? 0, reason: label);
           if (i == 12 || i == 90) {
-            final docs = find.text('Documents de classe');
+            final docs = find.text('Ateliers');
             expect(docs, findsOneWidget);
             await t.ensureVisible(docs);
             await frame();
@@ -129,12 +130,10 @@ void main() {
             expect(bounds.right, lessThanOrEqualTo(320));
             await t.tap(docs);
             await frame();
-            expect(find.byType(ClassDocumentsPage), findsOneWidget);
-            final reader =
-                t.widget<ClassDocumentsPage>(find.byType(ClassDocumentsPage));
-            expect(reader.exam, 'BAC');
-            expect(reader.series, 'GC2');
-            expect(find.text('Documents de classe'), findsOneWidget);
+            expect(find.byType(Workshops), findsOneWidget);
+            expect(study.exam, 'BAC');
+            expect(study.series, 'GC2');
+            expect(find.text('Ateliers'), findsOneWidget);
             await t.binding.handlePopRoute();
             await frame();
             expect(campus.tab, i == 12 ? 2 : 1);

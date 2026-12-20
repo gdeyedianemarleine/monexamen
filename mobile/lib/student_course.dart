@@ -3,11 +3,24 @@ part of 'student.dart';
 typedef _Doc = Map<String, dynamic>;
 List<_Doc> _courses = [];
 String? _courseTrack;
+int? _generationOfCourses;
 Future<void> preloadStudentLessons() async {
-  if (_courses.isNotEmpty && (!offline || study.label == _courseTrack)) return;
+  if (_courses.isNotEmpty &&
+      (!offline ||
+          study.label == _courseTrack &&
+              _generationOfCourses == catalogueGeneration)) return;
   if (offline) {
-    _courses = await offlineDocuments();
-    _courseTrack = study.label;
+    final track = study.label;
+    if (track != _courseTrack) {
+      _courses = [];
+      _courseTrack = null;
+      _indexExercises();
+    }
+    final courses = await offlineDocuments();
+    if (study.label != track) return;
+    _courses = courses;
+    _courseTrack = track;
+    _generationOfCourses = catalogueGeneration;
     _indexExercises();
     return;
   }
@@ -228,7 +241,7 @@ extension _Course on _StudentState {
               link(29),
           ]),
           favorite(23),
-          link(151, 'Lecteur interactif complet'),
+          link(151, 'Explorer les cours'),
           Wrap(spacing: 8, runSpacing: 8, children: [
             for (final n in [24, 25, 26, 27, 28, 29]) link(n),
             link(52, 'Poser une question'),
@@ -255,35 +268,13 @@ extension _Course on _StudentState {
           link(23),
         ];
       case 26:
-        final zoom = double.parse(s.value('zoom', '1'));
         return [
-          panel('Aperçu paginé · texte local',
-              'Document de travail sans fichier PDF. Page ${page + 1} sur ${body.length}.'),
-          field('find', 'Recherche dans le texte', live: true),
-          if (s.value('find').trim().isNotEmpty)
-            for (final entry in body.asMap().entries)
-              if (matches('find', entry.value['data']['text']))
-                action('Page ${entry.key + 1}', () {
-                  selectPage(entry.key);
-                }, secondary: true),
-          field('goto', 'Page à ouvrir', number: true, local: true),
-          action('Afficher la page', () {
-            final dest = int.tryParse(draft['goto'] ?? '') ?? 0;
-            if (dest < 1 || dest > body.length)
-              return notice('Saisis une page de 1 à ${body.length}.');
-            selectPage(dest - 1);
-          }),
-          Slider(
-              value: zoom,
-              min: 1,
-              max: 2,
-              onChanged: (x) {
-                s.values['zoom'] = '$x';
-                refresh();
-              }),
-          Text(content, style: TextStyle(fontSize: 16 * zoom)),
-          check('bookmark:$title:$page', 'Marquer cette page'),
-          link(28),
+          panel(title, doc['skill'], icon: Icons.extension_outlined),
+          action(
+              'Ateliers · ${s.subject}',
+              () => Navigator.of(context).push(MaterialPageRoute<void>(
+                  builder: (_) => Workshops(subject: s.subject)))),
+          link(29, 'Tester ma compréhension'),
         ];
       case 27:
         return [
@@ -383,7 +374,8 @@ extension _Course on _StudentState {
             selected = null;
             if (quiz.length == q.length) {
               s.results.add(_QuizScore(title, s.subject, s.exam,
-                  quiz.fold<int>(0, (a, b) => a + b), total, DateTime.now()));
+                  quiz.fold<int>(0, (a, b) => a + b), total, DateTime.now(),
+                  series: offline ? study.series : null));
               go(30);
             } else {
               scroll.jumpTo(0);

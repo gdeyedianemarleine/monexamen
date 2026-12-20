@@ -57,7 +57,7 @@ EXPECTED = [
     'heading "Lecteur de cours interactif"',
     'heading "Lecteur vidéo pédagogique"',
     'heading "Lecteur audio"',
-    'heading "Visionneuse PDF"',
+    'heading "Ateliers"',
     'heading "Synthèses et résumés"',
     'heading "Annotations et notes personnelles"',
     'heading "Quiz de fin de cours"',
@@ -447,36 +447,15 @@ class Browser:
             return action
 
         if n in [12, 90]:
-            press("Documents de classe")
-            self.p.get_by_role("heading", name="Documents de classe").first.wait_for()
-            if self.images and (self.images / "classes.json").is_file():
-                self.p.get_by_role("textbox").first.wait_for(timeout=5000)
-                assert "Réessayer" not in self.body()
-                press("3e · BEPC", "checkbox")
-                assert re.search(
-                    r"\b[1-9]\d* documents?\b", self.body()
-                ), "Catalogue BEPC vide"
+            press("Ateliers")
+            self.p.get_by_role("heading", name="Ateliers").first.wait_for()
+            self.p.get_by_role("textbox").first.wait_for(timeout=5000)
             self.p.go_back()
             self.wait(530)
             assert EXPECTED[n - 1] in self.body()
-        if n == 26 and self.images:
-            press("Lire le document")
-
-            def number():
-                self.p.get_by_role(
-                    "img", name=re.compile("page numérisée")
-                ).first.wait_for()
-                page, total = map(
-                    int,
-                    re.search(r"page numérisée (\d+) sur (\d+)", self.body()).groups(),
-                )
-                return page, total
-
-            first, total = number()
-            step = 1 if first < total else -1
-            press("Page suivante" if step == 1 else "Page précédente")
-            assert number() == (first + step, total)
-            return "Lire deux pages numérisées via images locales"
+        if n == 26:
+            self.p.get_by_role("textbox").first.wait_for(timeout=5000)
+            return "Recherche dans les ateliers de la classe"
         if n == 117 or n >= 131:
             key = "REVIEWER" if n in [117, 135] else "SUPPORT" if n == 140 else "ADMIN"
             family = n in [131, 136, 147]
@@ -893,7 +872,7 @@ def suite(origin, roles, ids, folder, images, continuity=False):
                         p.screenshot(path=folder / f"E{n:03}.png")
                     action = ctx.act(n, s)
                     if n in [12, 90]:
-                        action = "Documents de classe, retour, puis " + action
+                        action = "Ateliers, retour, puis " + action
                 except Exception as ex:
                     action = "KO"
                     print(

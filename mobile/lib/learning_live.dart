@@ -1,6 +1,6 @@
 import 'dart:convert';
 import 'package:flutter/material.dart';
-import 'document_reader.dart';
+import 'workshops.dart' show Workshops;
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'account.dart' show account;
@@ -58,7 +58,9 @@ Widget liveLearning(
         id: id,
         go: go,
         paperFeed: paperFeed,
-        rows: rows);
+        rows: rows
+            .where((r) => matchesSeries(r, study.exam, study.series))
+            .toList());
 
 const _purple = Color(0xff6746f6);
 const _night = Color(0xff211c45);
@@ -451,7 +453,7 @@ class _LearningState extends State<_Learning> {
             18 => 'Mes cours favoris',
             19 => 'Reprendre une lecture',
             22 => 'Par chapitre',
-            23 => 'Ouvrir le lecteur',
+            23 => 'Commencer le cours',
             27 => 'L’essentiel à retenir',
             28 => 'Mon carnet',
             29 => 'Teste tes acquis',
@@ -517,7 +519,9 @@ class _LearningState extends State<_Learning> {
         const Center(child: CircularProgressIndicator())
       else if (id >= 47)
         ...annales()
-      else if (id >= 24 && id <= 26)
+      else if (id == 26)
+        linkToWorkshops()
+      else if (id >= 24 && id <= 25)
         ...media()
       else if (round.isNotEmpty)
         ...session()

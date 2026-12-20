@@ -15,7 +15,7 @@ class _PaperFilters {
   _Paper? paper;
   void changeExam(String next) {
     exam = next;
-    localSolutions = false;
+    completeOnly = sessionsOnly = localSolutions = false;
     series = null;
     year = null;
     subject = null;
@@ -25,11 +25,7 @@ class _PaperFilters {
 }
 
 class _SourceDocument {
-  final Uri source;
-  final String format;
-  final int page, end;
-  const _SourceDocument._(this.source, this.format, this.page, this.end);
-
+  const _SourceDocument._();
   factory _SourceDocument.read(_Doc row, {bool range = false}) {
     final uri = Uri.parse((row['url'] as String).trim());
     final page = row['page'] as int;
@@ -41,26 +37,9 @@ class _SourceDocument {
         end < page) {
       throw const FormatException();
     }
-    final path = uri.path.toLowerCase();
-    final type = (row['format'] ?? '').toString().toLowerCase();
-    final format = path.endsWith('.pdf') || type == 'pdf'
-        ? 'PDF'
-        : path.endsWith('.doc') ||
-                path.endsWith('.docx') ||
-                ['doc', 'docx', 'word'].contains(type)
-            ? 'Word'
-            : 'Document';
-    return _SourceDocument._(uri, format, page, end);
+    return const _SourceDocument._();
   }
-  bool get isPdf => format == 'PDF';
-  Uri get link => source.replace(fragment: 'page=$page');
-  String get pageHint {
-    final span = page == end ? 'page $page' : 'pages $page–$end';
-    return isPdf ? 'PDF · $span' : '$format · $span · pagination indicative';
-  }
-
-  IconData get icon =>
-      isPdf ? Icons.picture_as_pdf_outlined : Icons.description_outlined;
+  IconData get icon => Icons.psychology_outlined;
 }
 
 class _Correction {
@@ -230,7 +209,7 @@ extension _PaperBrowser on _StudentState {
       _skippedCorrections = 0;
       examsView.start = 0;
       examsView.paper = null;
-      notice('Catalogue chargé · ${ready.length} références.');
+      notice('Catalogue actualisé.');
     } catch (_) {
       if (mounted)
         notice(_papers == null
@@ -261,14 +240,14 @@ extension _PaperBrowser on _StudentState {
     ]);
   }
 
-  List<Widget> sourceActions(_SourceDocument doc, String title) => [
-        panel(
-            doc.pageHint,
-            doc.isPdf
-                ? 'Lecture dans l’application, une page à la fois.'
-                : 'Pagination indicative après conversion du document.',
-            child: DocumentButton(source: doc.link.toString(), title: title)),
-      ];
+  Widget trainSubject(_Paper p) => action(
+      'Ateliers · ${p.subject}',
+      () => Navigator.of(context).push(MaterialPageRoute<void>(
+          builder: (_) => Workshops(subject: p.subject))),
+      secondary: true);
+
+  bool revealedPart(_Paper p, int i) =>
+      draft['correction:${p.title}:$i'] == 'yes';
 
   List<Widget> solutionReader(_Paper p) {
     final parts = p.proposal
@@ -298,7 +277,7 @@ extension _PaperBrowser on _StudentState {
             child: ExpansionTile(
                 key: PageStorageKey(
                     '${p.series}-${p.year}-${p.title}-${part.key}'),
-                initiallyExpanded: part.key == 0,
+                initiallyExpanded: false,
                 leading: CircleAvatar(
                     radius: 15,
                     child: Text('${part.key + 1}',
@@ -307,18 +286,44 @@ extension _PaperBrowser on _StudentState {
                     style: const TextStyle(fontWeight: FontWeight.bold)),
                 childrenPadding: const EdgeInsets.fromLTRB(17, 0, 17, 20),
                 children: [
-              Align(
-                  alignment: Alignment.centerLeft,
-                  child: SelectableText(
-                      part.value.split('\n').skip(1).join('\n').trim(),
-                      key: const PageStorageKey("solution-body"),
-                      style: const TextStyle(
-                          height: 1.58,
-                          fontSize: 15.5,
-                          fontFamilyFallback: ['DejaVu'])))
+              TextFormField(
+                  key: PageStorageKey((p.title, part.key)),
+                  initialValue: draft['answer:${p.title}:${part.key}'],
+                  onChanged: (v) => draft['answer:${p.title}:${part.key}'] = v,
+                  maxLines: 3,
+                  maxLength: 1000,
+                  decoration: const InputDecoration(
+                      labelText: 'Ma démarche',
+                      helperText: 'Brouillon pour cette séance')),
+              TextButton.icon(
+                  icon: Icon(revealedPart(p, part.key)
+                      ? Icons.visibility_off_outlined
+                      : Icons.visibility_outlined),
+                  label: Text(revealedPart(p, part.key)
+                      ? 'Masquer la solution'
+                      : 'Comparer avec la solution'),
+                  onPressed: () {
+                    final key = 'correction:${p.title}:${part.key}';
+                    if (revealedPart(p, part.key)) {
+                      draft.remove(key);
+                    } else {
+                      draft[key] = 'yes';
+                    }
+                    refresh(save: false);
+                  }),
+              if (revealedPart(p, part.key))
+                Align(
+                    alignment: Alignment.centerLeft,
+                    child: SelectableText(
+                        part.value.split('\n').skip(1).join('\n').trim(),
+                        key: const PageStorageKey("solution-body"),
+                        style: const TextStyle(
+                            height: 1.58,
+                            fontSize: 15.5,
+                            fontFamilyFallback: ['DejaVu'])))
             ])),
       if (p.corrections.isNotEmpty)
-        const Text('Documents de correction',
+        const Text('Indications de correction',
             style: TextStyle(fontWeight: FontWeight.w700)),
     ];
   }
@@ -359,7 +364,7 @@ extension _PaperBrowser on _StudentState {
             icon: correction.doc.icon),
         if (correction.evidence.isNotEmpty)
           panel('Origine et correspondance', correction.evidence),
-        ...sourceActions(correction.doc, correction.label),
+        trainSubject(p),
       ],
       link(45, 'Revoir le sujet'),
       link(41, 'Retour au catalogue'),
@@ -367,7 +372,11 @@ extension _PaperBrowser on _StudentState {
   }
 
   List<Widget> paperBrowser() {
-    final all = _papers;
+    bool allowed(_Paper p) =>
+        !scoped ||
+        (p.exam == study.exam &&
+            (p.exam == 'BEPC' || p.series == study.series));
+    final all = _papers?.where(allowed).toList();
     final v = examsView;
     if (all == null)
       return [
@@ -386,10 +395,10 @@ extension _PaperBrowser on _StudentState {
       ];
     if (id == 45 || id == 46) {
       final p = v.paper;
-      if (p == null)
+      if (p == null || !allowed(p))
         return [
           panel('Aucune référence sélectionnée',
-              'Choisis un document dans le catalogue pour consulter sa source.'),
+              'Choisis un sujet de ton parcours.'),
           link(41)
         ];
       if (id == 46) return correctionBrowser(p);
@@ -400,7 +409,7 @@ extension _PaperBrowser on _StudentState {
         if (p.isSession && (p.session.isNotEmpty || p.evidence.isNotEmpty))
           panel('Identification de la session',
               [p.session, p.evidence].where((e) => e.isNotEmpty).join('\n')),
-        ...sourceActions(p.doc, p.title),
+        trainSubject(p),
         if (p.proposal.isNotEmpty)
           action('Lire la solution MISSION', () => go(46)),
         if (p.corrections.isNotEmpty || p.proposal.isEmpty)
@@ -412,13 +421,13 @@ extension _PaperBrowser on _StudentState {
       ];
     }
     final refs = all.where((p) => p.exam == v.exam).toList();
-    final scoped =
+    final bySeries =
         refs.where((p) => v.series == null || v.series == p.series).toList();
     final dated =
-        scoped.where((p) => v.year == null || v.year == p.year).toList();
+        bySeries.where((p) => v.year == null || v.year == p.year).toList();
     final years = <String>{
       if (v.year != null) v.year!,
-      ...scoped.map((p) => p.year)
+      ...bySeries.map((p) => p.year)
     }.toList()
       ..sort((a, b) => b.compareTo(a));
     final subjects = dated.map((p) => p.subject).toSet().toList()..sort();
@@ -443,18 +452,24 @@ extension _PaperBrowser on _StudentState {
     }
 
     return [
-      Wrap(spacing: 8, children: [
-        for (final exam in ['BEPC', 'BAC'])
-          ChoiceChip(
-              label: Text(exam),
-              selected: v.exam == exam,
-              onSelected: (_) {
-                v.changeExam(exam);
-                refresh(save: false);
-              })
-      ]),
-      if (v.exam == 'BAC') choosePaper('Série', _bacSeries, v.series, series),
-      if (v.exam == 'BAC' && missing.isNotEmpty)
+      if (scoped)
+        panel(
+            'Annales · ${study.label}', 'Révise les épreuves de ton parcours.',
+            icon: Icons.school_outlined)
+      else
+        Wrap(spacing: 8, children: [
+          for (final exam in ['BEPC', 'BAC'])
+            ChoiceChip(
+                label: Text(exam),
+                selected: v.exam == exam,
+                onSelected: (_) {
+                  v.changeExam(exam);
+                  refresh(save: false);
+                })
+        ]),
+      if (!scoped && v.exam == 'BAC')
+        choosePaper('Série', _bacSeries, v.series, series),
+      if (!scoped && v.exam == 'BAC' && missing.isNotEmpty)
         Text(
             'Aucune référence pour les séries suivantes · ${missing.join(', ')}.'),
       Wrap(spacing: 8, children: [
@@ -515,7 +530,7 @@ extension _PaperBrowser on _StudentState {
             'Les séries sont filtrées selon la mention du document. Une série générique ne prouve pas la couverture de ses spécialités.'),
       Wrap(spacing: 6, runSpacing: 6, children: [
         if (id != 42) link(42, v.year ?? 'Années'),
-        if (id != 43 && v.exam == 'BAC') link(43, 'Séries'),
+        if (!scoped && id != 43 && v.exam == 'BAC') link(43, 'Séries'),
         if (id != 44) link(44, v.subject ?? 'Matières'),
         if (id != 41) link(41, 'Catalogue'),
       ]),
@@ -547,7 +562,7 @@ extension _PaperBrowser on _StudentState {
             '${results.length} ${results.length == 1 ? 'référence' : 'références'} · page ${offset ~/ 8 + 1} sur ${(results.length + 7) ~/ 8}'),
         for (final p in results.skip(offset).take(8))
           tile(p.title,
-              '${p.label} · ${p.subject} · ${p.year}\n${p.nature} · ${p.doc.pageHint}\n${p.caption}',
+              '${p.label} · ${p.subject} · ${p.year}\n${p.nature}\n${p.caption}',
               () {
             v.paper = p;
             go(45);

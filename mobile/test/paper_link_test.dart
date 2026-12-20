@@ -89,7 +89,7 @@ void main() {
             body: SourceLink('https://example.org/source.pdf#page=13'))));
     await t.pumpAndSettle();
     expect(find.textContaining('Page 13'), findsOneWidget);
-    expect(find.textContaining('Document indisponible'), findsOneWidget);
+    expect(find.byType(DocumentButton), findsNothing);
     expect(find.textContaining('https:'), findsNothing);
     expect(find.byType(SelectableText), findsNothing);
     expect(find.byIcon(Icons.open_in_new), findsNothing);

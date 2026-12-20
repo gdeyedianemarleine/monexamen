@@ -61,6 +61,20 @@ extension _Dashboard on _StudentState {
   }
 
   List<Widget> dashboard() {
+    final history = s.history.values.where(inTrack).toList();
+    final attempts = s.attempts.where(attemptInTrack).toList();
+    final scores = s.results
+        .where((r) =>
+            !scoped ||
+            r.exam == study.exam &&
+                (!offline ||
+                    (r.series != null
+                        ? r.series == study.series
+                        : _courses.any((c) =>
+                            c['level'] == r.exam &&
+                            c['subject'] == r.subject &&
+                            c['title'] == r.title))))
+        .toList();
     final now = DateTime.now();
     final upcoming = s.agenda.keys.where((d) => d.isAfter(now)).toList()
       ..sort();
@@ -69,21 +83,18 @@ extension _Dashboard on _StudentState {
         final diagnostic = s.diagnostic.length == _pretest.length
             ? '${s.diagnostic.reduce((a, b) => a + b)} / ${_pretest.length}'
             : 'Niveau inconnu';
-        final hits = s.attempts.where((a) => a.correct).length;
+        final hits = attempts.where((a) => a.correct).length;
         final unread =
             _inbox.where((item) => !s.flags.contains('read${item.$1}')).length;
         return [
           _StudyBanner(
               'Bonjour ${s.name}',
-              s.history.isEmpty
+              history.isEmpty
                   ? 'Choisis une matière pour commencer.'
-                  : s.history.values.last.label,
+                  : history.last.label,
               eyebrow: 'OBJECTIF  ·  ${s.profile}',
-              child: _Continue(
-                  'Reprendre mes révisions',
-                  () => s.history.isEmpty
-                      ? go(21)
-                      : resume(s.history.values.last),
+              child: _Continue('Reprendre mes révisions',
+                  () => history.isEmpty ? go(21) : resume(history.last),
                   onDark: true)),
           _Stats(items: [
             (
@@ -92,7 +103,7 @@ extension _Dashboard on _StudentState {
               'Exercices',
               _indigo
             ),
-            (Icons.task_alt_rounded, '${s.attempts.length}', 'Essais', _jade),
+            (Icons.task_alt_rounded, '${attempts.length}', 'Essais', _jade),
             (
               Icons.flag_rounded,
               diagnostic,
@@ -100,10 +111,10 @@ extension _Dashboard on _StudentState {
               const Color(0xff935412)
             ),
           ]),
-          if (s.results.isNotEmpty)
+          if (scores.isNotEmpty)
             _Shortcut(
                 'Dernier quiz',
-                '${s.results.last.title} · ${s.results.last.points}/${s.results.last.max}',
+                '${scores.last.title} · ${scores.last.points}/${scores.last.max}',
                 Icons.fact_check_outlined,
                 _jade,
                 () => go(16)),
@@ -174,7 +185,8 @@ extension _Dashboard on _StudentState {
           field('alias', 'Surnom sur cet appareil', live: true),
           const Text(
               'N’utilise pas ton nom complet. Le surnom n’affecte pas ton identifiant de connexion.'),
-          if (s.exam == 'BAC') choices('series', _series, label: 'Série'),
+          if (!scoped && s.exam == 'BAC')
+            choices('series', _series, label: 'Série'),
           action('Enregistrer mon profil', () => go(11)),
           link(7),
           link(13),
@@ -341,13 +353,13 @@ extension _Dashboard on _StudentState {
         ];
       case 16:
         final count = int.parse(s.value('period', '7'));
-        final data = s.attempts
+        final data = attempts
             .where((a) => now.difference(a.date).inDays < count)
             .toList();
         return [
           choices('period', ['7', '30', '90'], label: 'Période en jours'),
           if (live) ...[
-            if (s.results.isEmpty)
+            if (scores.isEmpty)
               const Text(
                   'À la fin de chaque leçon, enregistre ton résultat pour le retrouver ici.'),
             link(21, 'Ouvrir les leçons'),
@@ -367,7 +379,7 @@ extension _Dashboard on _StudentState {
               s.values.remove('offset');
               go(31);
             }),
-          for (final result in s.results.reversed
+          for (final result in scores.reversed
               .where((r) => now.difference(r.date).inDays < count))
             panel(result.title,
                 '${result.subject} · ${result.exam} · ${_date(result.date)} · ${result.points}/${result.max}'),
@@ -378,6 +390,7 @@ extension _Dashboard on _StudentState {
       case 18:
       case 39:
         final favorites = s.favorites.values
+            .where(inTrack)
             .where((n) =>
                 (id != 39 || n.id == 34 || n.id == 35) &&
                 matches('favSearch', n.label))
@@ -409,9 +422,9 @@ extension _Dashboard on _StudentState {
         ];
       case 19:
         return [
-          if (s.history.isEmpty)
+          if (history.isEmpty)
             const Text('Aucune activité dans cette session.'),
-          for (final n in s.history.values.toList().reversed)
+          for (final n in history.reversed)
             tile(
                 n.label,
                 '${_date(n.date)} · ${TimeOfDay.fromDateTime(n.date).format(context)}',
@@ -420,7 +433,8 @@ extension _Dashboard on _StudentState {
         ];
       default:
         return [
-          if (s.values.containsKey('offline'))
+          if (s.values.containsKey('offline') &&
+              (!scoped || s.value('offline').startsWith('${study.label} · ')))
             panel(
                 'Copie prête · ${utf8.encode(s.value('offline')).length} octets',
                 s.value('offline'),

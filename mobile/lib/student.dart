@@ -8,7 +8,7 @@ import 'dart:async';
 import 'dart:convert';
 import 'account.dart' show account;
 import 'paper_feed.dart';
-import 'document_reader.dart';
+import 'workshops.dart' show Workshops;
 import 'lab.dart' show ScienceLab;
 import 'package:http/http.dart' show ClientException;
 import 'package:flutter/material.dart';
@@ -27,7 +27,8 @@ part 'student_papers.dart';
 /// Routes élève. Les apprentissages sont stockés sur cet appareil.
 Widget studentScreen(int id, void Function(int) go,
         {Future<List<dynamic>> Function() paperFeed = loadPaperFeed}) =>
-    _Student(key: ValueKey(id), id: id, go: go, paperFeed: paperFeed);
+    _Student(
+        key: ValueKey((id, study.label)), id: id, go: go, paperFeed: paperFeed);
 
 const _titles = [
   '',
@@ -56,7 +57,7 @@ const _titles = [
   'Leçon',
   offline ? 'Animations scientifiques' : 'Vidéo',
   'Audio',
-  'Document PDF',
+  'Ateliers interactifs',
   'Synthèse',
   'Annotations',
   'Quiz de leçon',
@@ -132,6 +133,28 @@ class _Student extends StatefulWidget {
 
 class _StudentState extends State<_Student> with WidgetsBindingObserver {
   final s = _sessionForUser();
+  final track = study.label;
+  bool get scoped => study.exam.isNotEmpty;
+  bool inTrack(_Visit visit) {
+    if (!scoped) return true;
+    if (visit.state['exam'] != null && visit.state['exam'] != study.exam)
+      return false;
+    if (visit.state['series'] != null && visit.state['series'] != study.series)
+      return false;
+    if (visit.id == 34)
+      return _findExercise(visit.state['exercise'] ?? '') != null;
+    if (visit.id >= 23 && visit.id <= 29) {
+      return _courses.any((d) =>
+          d['subject'] == visit.state['subject'] &&
+          d['level'] == study.exam &&
+          d['title'] == visit.state['lesson']);
+    }
+    if (visit.id >= 45)
+      return study.exam == 'BEPC' ||
+          visit.state['archiveSeries'] == study.series;
+    return visit.state['exam'] == study.exam;
+  }
+
   bool busy = false;
   bool localPapers = false;
   late final _PaperFilters examsView =
@@ -158,6 +181,7 @@ class _StudentState extends State<_Student> with WidgetsBindingObserver {
     super.initState();
     WidgetsBinding.instance.addObserver(this);
     account.addListener(_accountChanged);
+    study.addListener(_accountChanged);
     _open();
   }
 
@@ -167,22 +191,47 @@ class _StudentState extends State<_Student> with WidgetsBindingObserver {
       _issued = null;
     }
     if (!s.ready) await s.loading;
-    if ((live || offline) && s.current && study.exam.isNotEmpty) {
+    if (!mounted || track != study.label || !s.current) return;
+    if (scoped) {
+      if (s.profile != study.label) {
+        for (final key in [
+          'lesson',
+          'query',
+          'skill',
+          'level',
+          'offset',
+          'searchEx',
+          'archives',
+          'archiveSubject',
+          'favSearch'
+        ]) {
+          s.values.remove(key);
+        }
+      }
       s.values['exam'] = study.exam;
       s.values['series'] = study.series;
-      if (id >= 41 && id <= 44 && (_paperFilters[s] == null || id == 41)) {
+      s.values['archiveSeries'] = study.series;
+      final series = study.series.isEmpty ? null : study.series;
+      if (id >= 41 &&
+          id <= 46 &&
+          (examsView.exam != study.exam || examsView.series != series)) {
+        examsView.training = false;
         examsView.changeExam(study.exam);
-        examsView.series = study.series.isEmpty ? null : study.series;
+        examsView.series = series;
       }
     }
-    if (group == 2 || group == 3 || id == 18 || id == 19 || id == 11)
-      await loadCourses();
+    if (group == 2 ||
+        group == 3 ||
+        id == 18 ||
+        id == 19 ||
+        id == 11 ||
+        (scoped && id == 16)) await loadCourses();
     if (id >= 41 && id <= 46) {
       localPapers = examsView.training;
       examsView.training = false;
       if (!localPapers && _papers == null) await preloadStudentPapers();
     }
-    if (!mounted || !s.current) return;
+    if (!mounted || !s.current || track != study.label) return;
     if (id == 5) s.flags.remove('savedCode');
     if (group == 2 && id != 21) {
       final lessons = _courses
@@ -251,6 +300,7 @@ class _StudentState extends State<_Student> with WidgetsBindingObserver {
   void dispose() {
     WidgetsBinding.instance.removeObserver(this);
     account.removeListener(_accountChanged);
+    study.removeListener(_accountChanged);
     clock?.cancel();
     secret.dispose();
     pages.dispose();
@@ -387,6 +437,8 @@ class _StudentState extends State<_Student> with WidgetsBindingObserver {
   }
 
   void resume(_Visit ref) {
+    if (!inTrack(ref))
+      return notice('Cette activité ne fait pas partie de ton parcours.');
     if (ref.id == 34) {
       final key = ref.state['exercise']!;
       if (_findExercise(key) == null)
@@ -429,6 +481,11 @@ class _StudentState extends State<_Student> with WidgetsBindingObserver {
 
   @override
   Widget build(BuildContext context) {
+    if (track != study.label)
+      return Scaffold(
+          appBar: AppBar(),
+          body: const Center(
+              child: Text('Ton parcours a changé. Reviens à l’accueil.')));
     if (!s.current)
       return Scaffold(
           body: Center(

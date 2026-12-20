@@ -207,7 +207,9 @@ class _Session {
   }
 
   _Visit location(int id) {
-    final meta = <String, String>{};
+    final meta = <String, String>{
+      if (study.exam.isNotEmpty) ...{'exam': study.exam, 'series': study.series}
+    };
     String title = _titles[id];
     if (id >= 23 && id <= 30) {
       meta.addAll(
@@ -274,20 +276,24 @@ class _Note {
 
 class _QuizScore {
   final String title, subject, exam;
+  final String? series;
   final int points, max;
   final DateTime date;
   _QuizScore(
-      this.title, this.subject, this.exam, this.points, this.max, this.date);
+      this.title, this.subject, this.exam, this.points, this.max, this.date,
+      {this.series});
   _Doc get json => {
         'title': title,
         'subject': subject,
         'exam': exam,
+        if (series != null) 'series': series,
         'points': points,
         'max': max,
         'date': date.toIso8601String()
       };
   factory _QuizScore.read(_Doc d) => _QuizScore(d['title'], d['subject'],
-      d['exam'], d['points'], d['max'], DateTime.parse(d['date']));
+      d['exam'], d['points'], d['max'], DateTime.parse(d['date']),
+      series: d['series']);
 }
 
 _Session? _activeSession;
@@ -312,7 +318,8 @@ Future<bool> recordLiveResult(
   if (!profile.current || !profile.saveProgress || profile.unreadable)
     return false;
   profile.results.add(_QuizScore(doc['title'], doc['subject'], doc['level'],
-      points, maximum, DateTime.now()));
+      points, maximum, DateTime.now(),
+      series: offline ? study.series : null));
   await profile.save();
   return !profile.failed;
 }

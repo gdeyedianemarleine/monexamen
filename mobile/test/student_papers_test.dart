@@ -1,5 +1,6 @@
 import 'dart:convert';
 import 'package:mission_reader/paper_feed.dart';
+import 'package:mission_reader/study.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -96,6 +97,7 @@ void main() {
     await preloadStudentPapers(bundle: _Fixture());
   });
   setUp(() async {
+    study.clear();
     SharedPreferences.setMockInitialValues({});
     await restartStudentSession();
   });
@@ -120,6 +122,32 @@ void main() {
     await t.pumpAndSettle();
   }
 
+  testWidgets(
+      'Un changement de parcours invalide le sujet et les filtres mémorisés',
+      (t) async {
+    study.exam = 'BEPC';
+    await open(t);
+    expect(find.text('Document 3e'), findsOneWidget);
+    expect(find.text('Document F2'), findsNothing);
+    expect(find.text('BAC'), findsNothing);
+    await tap(t, 'Document 3e');
+    expect(find.text('Ateliers · Électricité'), findsOneWidget);
+    await t.pumpWidget(const SizedBox.shrink());
+    study.exam = 'BAC';
+    study.series = 'F2';
+    await open(t);
+    expect(find.text('Document 3e'), findsNothing);
+    expect(find.text('Document F2'), findsOneWidget);
+    expect(find.text('Document F1'), findsNothing);
+    expect(find.text('BEPC'), findsNothing);
+    expect(find.text('Séries'), findsNothing);
+    await tap(t, 'Document F2');
+    await t.pumpWidget(const SizedBox.shrink());
+    study.series = 'F1';
+    await open(t);
+    expect(find.text('Document F1'), findsOneWidget);
+    expect(find.text('Document F2'), findsNothing);
+  });
   testWidgets('Corrigé MISSION hors ligne et références distinctes', (t) async {
     await open(t);
     await tap(t, 'BAC');
@@ -130,12 +158,13 @@ void main() {
     expect(find.text('Une annexe manque.'), findsOneWidget);
     expect(find.text('Démarche'), findsOneWidget);
     await tap(t, 'Résultat');
+    expect(find.text('Un milliampère.'), findsNothing);
+    await tap(t, 'Comparer avec la solution');
     expect(find.text('Un milliampère.'), findsOneWidget);
     expect(find.text('Corrigé complet'), findsNothing);
   });
 
-  testWidgets('Séries distinctes, absence explicite et repère de page',
-      (t) async {
+  testWidgets('Séries distinctes et ateliers sans lecteur', (t) async {
     String? copied;
     t.binding.defaultBinaryMessenger
         .setMockMethodCallHandler(SystemChannels.platform, (message) async {
@@ -173,8 +202,8 @@ void main() {
     await tap(t, 'F');
     expect(find.text('Document F1'), findsNothing);
     await tap(t, 'Document F');
-    expect(find.text('PDF · page 12'), findsOneWidget);
-    expect(find.textContaining('Document indisponible'), findsOneWidget);
+    expect(find.text('Ateliers · Électricité'), findsOneWidget);
+    expect(find.textContaining('Document indisponible'), findsNothing);
     expect(find.textContaining('https:'), findsNothing);
     expect(copied, isNull);
     await tap(t, 'Exercices locaux');
@@ -199,11 +228,11 @@ void main() {
     await t.enterText(find.byType(TextFormField), 'Histoire');
     await t.pumpAndSettle();
     await tap(t, 'Histoire 2024');
-    expect(find.textContaining('Pagination indicative'), findsOneWidget);
+    expect(find.textContaining('Pagination indicative'), findsNothing);
     expect(find.textContaining('hors annales'), findsOneWidget);
     expect(find.text('Copier le lien Word'), findsNothing);
     expect(find.byType(SelectableText), findsNothing);
-    expect(find.textContaining('Document indisponible'), findsOneWidget);
+    expect(find.textContaining('Document indisponible'), findsNothing);
   });
 
   testWidgets('Sessions avec corrigé complet, avertissement et barème séparés',
@@ -225,13 +254,13 @@ void main() {
     expect(find.text('Solutions détaillées.'), findsOneWidget);
     expect(
         find.text('Session identique sur les deux feuilles.'), findsOneWidget);
-    expect(find.text('PDF · pages 13–18'), findsOneWidget);
+    expect(find.text('Ateliers · Électricité'), findsOneWidget);
     expect(find.byType(SelectableText), findsNothing);
-    expect(find.textContaining('Document indisponible'), findsOneWidget);
+    expect(find.textContaining('Document indisponible'), findsNothing);
     await tap(t, '2 · Barème');
     expect(find.textContaining('Répartition sur 20.'), findsOneWidget);
     expect(find.byType(SelectableText), findsNothing);
-    expect(find.textContaining('Pagination indicative'), findsOneWidget);
+    expect(find.textContaining('Pagination indicative'), findsNothing);
     await tap(t, 'Revoir le sujet');
     expect(find.text('Document F1'), findsOneWidget);
     expect(find.text('Composer librement'), findsNothing);

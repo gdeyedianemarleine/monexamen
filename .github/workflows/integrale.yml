@@ -47,30 +47,12 @@ jobs:
           python3 ../ops/offline_lessons.py
           git diff --exit-code -- assets/offline.json
           flutter analyze --no-pub
-          flutter build apk --release --no-pub --dart-define=MISSION_OFFLINE=true --dart-define=MISSION_COMPACT=true --build-number="$GITHUB_RUN_NUMBER"
-      - uses: actions/cache@v4
-        with:
-          path: scans
-          key: pages-${{ hashFiles('offline/pages.json') }}
-      - name: Contrôler les documents et les 150 parcours
-        run: |
-          python3 ../ops/offline_scans.py fetch ../scans
-          flutter test --no-pub --dart-define=MISSION_OFFLINE=true --dart-define=MISSION_TEST_SCANS="$GITHUB_WORKSPACE/scans" test/*offline*test.dart
-      - uses: actions/cache@v4
-        id: compact
-        with:
-          path: compact
-          key: compact-${{ hashFiles('offline/pages.json','ops/compact_pages.py') }}
-      - if: steps.compact.outputs.cache-hit != 'true'
+          flutter build apk --release --no-pub --dart-define=MISSION_OFFLINE=true --dart-define=MISSION_WORKSHOP_SYNC=true --build-number="$GITHUB_RUN_NUMBER"
+      - name: Contrôler les ateliers et les 150 parcours
+        run: flutter test --no-pub --dart-define=MISSION_OFFLINE=true --dart-define=MISSION_WORKSHOP_SYNC=true test/*offline*test.dart
+      - name: Signer le paquet de test et vérifier l’absence de documents bruts
         working-directory: .
-        run: |
-          python3 -m pip install Pillow==12.2.0 numpy==2.3.5
-          python3 ops/compact_pages.py scans compact
-      - name: Vérifier la navigation et le lecteur WebP
-        run: flutter test --no-pub --dart-define=MISSION_OFFLINE=true --dart-define=MISSION_COMPACT=true --dart-define=MISSION_TEST_SCANS="$GITHUB_WORKSPACE/compact" test/offline_routes_test.dart
-      - name: Signer le paquet de test complet et vérifier chaque page
-        working-directory: .
-        run: bash ops/offline_apk.sh compact dist
+        run: bash ops/offline_apk.sh dist
       - uses: actions/upload-artifact@v6
         with:
           name: mission-integrale
@@ -88,6 +70,6 @@ jobs:
         run: |
           sha256sum -c MISSION-Integrale.apk.sha256
           gh release create "integrale-$GITHUB_RUN_ID" --target "$GITHUB_SHA" --prerelease \
-            --title "MISSION Révisions · Android hors ligne · $GITHUB_RUN_ID" \
-            --notes "Version de test signée Android Debug, sans permission Internet. 599 activités et 10 126 pages compressées. Les détails fins peuvent perdre en précision. Installation distincte de MISSION Intégrale, sans transfert de données. Les résultats restent sur le téléphone. Les espaces distants sont adaptés au travail local, sans paiement ni compte. Contenus sans visa institutionnel. Essais physiques en attente. Des signatures de test différentes peuvent empêcher la mise à jour. Sauvegardez vos données avant toute désinstallation." \
+            --title "MISSION Ateliers · Android · $GITHUB_RUN_ID" \
+            --notes "Préversion de test signée Android Debug. Cours, défis et quiz sans PDF, utilisables hors ligne. La synchronisation des ateliers nécessite Internet. Installation distincte de MISSION Révisions, sans migration automatique. Ni visa institutionnel ni validation sur téléphone physique." \
             MISSION-Integrale.apk MISSION-Integrale.apk.sha256

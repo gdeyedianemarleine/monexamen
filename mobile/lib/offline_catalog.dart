@@ -1,11 +1,18 @@
 import 'package:flutter/services.dart';
 import 'main.dart' show decodeLibrary;
-import 'series.dart' show matchesSeries;
+import 'workshops.dart' show workshopRows, inClass;
 import 'study.dart' show study;
 
 typedef _Row = Map<String, dynamic>;
 Future<List<_Row>>? _bundle;
 List<_Row>? _cached;
+
+int catalogueGeneration = 0;
+void invalidateCatalogue() {
+  catalogueGeneration++;
+  _bundle = null;
+  _cached = null;
+}
 
 /// The local catalogue never depends on account, cache, or API availability.
 Future<List<_Row>> offlineRows() =>
@@ -18,7 +25,8 @@ Future<List<_Row>> _read() async {
     if (rows.isEmpty || rows.any((r) => r['reserved'] == true)) {
       throw const FormatException('Catalogue local invalide.');
     }
-    return _cached = List<_Row>.unmodifiable(rows);
+    return _cached =
+        List<_Row>.unmodifiable([...rows, ...await workshopRows()]);
   } catch (_) {
     _bundle = null;
     rethrow;
@@ -27,6 +35,5 @@ Future<List<_Row>> _read() async {
 
 Future<List<_Row>> offlineDocuments() async => [
       for (final row in await offlineRows())
-        if (matchesSeries(row, study.exam, study.series))
-          row['content'] as _Row,
+        if (inClass(row, study.exam, study.series)) row['content'] as _Row,
     ];

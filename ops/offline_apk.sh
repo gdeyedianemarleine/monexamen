@@ -1,9 +1,8 @@
 #!/usr/bin/env bash
-# Finish the offline build with the verified scans. Do not ship the intermediate APK.
+# Verify and sign the interactive build. Do not ship the intermediate APK.
 set -euo pipefail
 cd "$(dirname "$0")/.."
-pages="${1:?Dossier des scans requis}"
-dest="${2:?Dossier de sortie requis}"
+dest="${1:?Dossier de sortie requis}"
 tools="$ANDROID_HOME/build-tools/36.0.0"
 key="${ANDROID_USER_HOME:-$HOME/.android}/debug.keystore"
 mkdir -p "$dest"
@@ -32,14 +31,11 @@ case "${MISSION_OFFLINE_SIGNING:-test}" in
 esac
 base=mobile/build/app/outputs/flutter-apk/app-release.apk
 "$tools/aapt2" dump permissions "$base" > "$dest/permissions.txt"
-grep -q 'ci.missionbepcbac.compacte' "$dest/permissions.txt"
-if grep -qE 'android.permission.(INTERNET|ACCESS_NETWORK_STATE)' "$dest/permissions.txt"; then
-    echo 'Permission réseau interdite' >&2
-    exit 1
-fi
+grep -q 'ci.missionbepcbac.ateliers' "$dest/permissions.txt"
+grep -q 'android.permission.INTERNET' "$dest/permissions.txt"
 python3 mobile/android/verify_apk.py "$base"
 cp "$base" "$dest/assemblage.apk"
-python3 ops/offline_scans.py add "$pages" "$dest/assemblage.apk"
+
 "$tools/zipalign" -f -P 16 4 "$dest/assemblage.apk" "$dest/aligne.apk"
 "$tools/apksigner" sign --v4-signing-enabled false --ks "$key" "${sign[@]}" --out "$dest/candidate.apk" "$dest/aligne.apk"
 "$tools/apksigner" verify --verbose --print-certs "$dest/candidate.apk" | tee "$dest/signature.txt"
@@ -50,12 +46,15 @@ if [[ "${MISSION_OFFLINE_SIGNING:-test}" == distribution ]]; then
 fi
 apk="$dest/candidate.apk"
 "$tools/zipalign" -c -P 16 4 "$apk"
-python3 ops/offline_scans.py verify "$pages" "$apk"
+if unzip -Z1 "$apk" | grep -E '/scans/|\.pdf$|\.docx?$|/scans_catalog.json$'; then
+    echo "Source brute présente" >&2
+    exit 1
+fi
 python3 mobile/android/verify_apk.py "$apk"
 
 
 size=$(stat -c%s "$apk")
 echo "Taille finale : $size octets"
-test "$size" -lt 300673957
+test "$size" -lt 50000000
 mv "$apk" "$dest/MISSION-Integrale.apk"
 (cd "$dest" && sha256sum MISSION-Integrale.apk > MISSION-Integrale.apk.sha256)

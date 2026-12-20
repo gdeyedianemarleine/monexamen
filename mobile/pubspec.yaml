@@ -1,5 +1,5 @@
 name: mission_reader
-description: Lecteur de leçons MISSION BEPC & BAC
+description: Ateliers et cours interactifs MISSION BEPC & BAC
 publish_to: none
 version: 0.10.0+11
 environment:
@@ -20,7 +20,7 @@ flutter:
     - assets/curriculum.json
     - assets/epreuves.json
     - assets/annales_g.json
-    - assets/scans_catalog.json
+    - assets/workshops.json
     - assets/documents.json
     - assets/figures/
     - assets/fonts/Roboto_LICENSE.txt

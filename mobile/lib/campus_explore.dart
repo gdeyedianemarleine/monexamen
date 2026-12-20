@@ -188,13 +188,12 @@ class _ExploreState extends State<_Explore> {
                       Flexible(
                           flex: 2,
                           child: TextButton.icon(
-                            onPressed: () => widget.open('Documents de classe'),
+                            onPressed: () => widget.open('Ateliers'),
                             style: TextButton.styleFrom(
                                 padding:
                                     const EdgeInsets.symmetric(horizontal: 5)),
-                            icon: const Icon(Icons.folder_copy_outlined,
-                                size: 19),
-                            label: const Text('Documents de classe',
+                            icon: const Icon(Icons.bolt_rounded, size: 19),
+                            label: const Text('Ateliers',
                                 textAlign: TextAlign.center,
                                 style: TextStyle(
                                     fontSize: 13, fontWeight: FontWeight.w700)),
