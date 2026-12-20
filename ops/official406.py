@@ -153,7 +153,6 @@ def enrich(row, ref):
 
 
 def verify_pdfs(folder=None):
-    import fitz
     found = {}
     for code, (url, pages, expected) in SOURCES.items():
         if folder is None:
@@ -163,6 +162,7 @@ def verify_pdfs(folder=None):
             data = (Path(folder) / f'{code}.pdf').read_bytes()
         if sha256(data).hexdigest() != expected:
             raise ValueError(f'Module {code} modifié, vérifier les citations.')
+        import fitz
         with fitz.open(stream=data, filetype='pdf') as pdf:
             if len(pdf) != pages:
                 raise ValueError(f'Pagination du module {code} modifiée.')
