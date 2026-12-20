@@ -36,10 +36,22 @@ jobs:
           sudo chmod g+rw /dev/kvm
           image='system-images;android-35;google_apis;x86_64'
           sdkmanager 'emulator' 'platform-tools' "$image" </dev/null
-          echo no | avdmanager create avd -n revision -k "$image" --device pixel_6
+          export ANDROID_AVD_HOME="$HOME/.android/avd"
+          mkdir -p "$ANDROID_AVD_HOME"
+          avdmanager create avd --force -n revision -k "$image" --device pixel_6 --path "$ANDROID_AVD_HOME/revision.avd" <<<no
+          if [ ! -e "$ANDROID_AVD_HOME/revision.ini" ]; then
+            printf 'avd.ini.encoding=UTF-8\npath=%s/revision.avd\ntarget=android-35\n' "$ANDROID_AVD_HOME" > "$ANDROID_AVD_HOME/revision.ini"
+          fi
+          emulator -list-avds | grep revision
           emulator -avd revision -no-snapshot -no-window -no-audio -no-boot-anim -gpu swiftshader_indirect -memory 3072 >emulator.log 2>&1 &
+          pid=$!
           trap 'tail -25 emulator.log; adb emu kill || true' EXIT
-          timeout 240 bash -c 'until adb shell getprop sys.boot_completed 2>/dev/null | grep -q 1; do sleep 3; done'
+          for i in {1..80}; do
+            kill -0 "$pid"
+            if adb shell getprop sys.boot_completed 2>/dev/null | grep -q 1; then break; fi
+            sleep 3
+          done
+          adb shell getprop sys.boot_completed | grep 1
           adb shell input keyevent 82
           adb shell cmd connectivity airplane-mode enable
           adb shell cmd connectivity airplane-mode | grep enabled
