@@ -38,3 +38,17 @@ python3 -m ops.drive_sync --inbox ../mission-import-prive
 ```
 
 Le traitement vérifie les en-têtes de version puis le contenu si nécessaire. Un fournisseur peut tarder à signaler certaines modifications. Si le lot dépasse les limites du client ou si la collecte échoue, la dernière version publiée reste disponible. Vérifier périodiquement la planification, que GitHub peut suspendre après 60 jours d’inactivité du dépôt public.
+
+## Vérifier les contenus d’une publication
+
+La mise à jour de décembre comprend deux ateliers de révision originaux pour chacune des séries B, F, F1, F2, F3, F4, G1, G2 et GC2. Ils sont indépendants du dossier Drive. Par exemple, le titre « Comparer deux remises successives » est visible en série B après réception de ce lot. Les exercices originaux ne constituent ni une annale officielle ni un visa institutionnel.
+
+Depuis la racine du dépôt à jour, avec le SDK Dart et la bibliothèque Python openpyxl, générer un classeur de relecture hors dépôt avec la commande suivante.
+
+```sh
+python3 ops/review_bank.py ../Relecture.xlsx
+```
+
+Le rapport vérifie le rattachement des fiches aux ateliers et utilise les mêmes filtres de classe que l’application. Les onglets Ateliers, Fiches et Cours permettent de consigner les décisions pédagogiques. Les avis restent dans le classeur. Ils ne sont pas transmis à GitHub.
+
+Le contrôle automatisé [Banque Android en arrière-plan](https://github.com/gdeyedianemarleine/monexamen/actions/workflows/bank-device.yml) utilise une copie dont les transcriptions privées ont été retirées. La branche qa-sync-013 sert uniquement à ce test. Le test vérifie d’abord que le profil de troisième ne dispose d’aucune fiche, puis réactive le réseau après avoir quitté l’application. Au redémarrage hors ligne, la liste doit contenir le nombre attendu de fiches BEPC du flux et permettre d’ouvrir une annale.
