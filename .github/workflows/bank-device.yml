@@ -45,6 +45,8 @@ jobs:
           adb shell getprop sys.boot_completed | grep 1
           adb shell wm size 720x1600
           adb shell wm density 280
+          adb shell settings put global hide_error_dialogs 1
+          adb shell settings put system screen_off_timeout 900000
           adb shell input keyevent 82
           adb wait-for-device
           adb install package/MISSION-Sync-0.13.apk

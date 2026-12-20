@@ -20,12 +20,19 @@ def screen(label):
 
 
 def find(label, tap=False):
-    for _ in range(6):
+    for _ in range(10):
         time.sleep(1)
         shell('uiautomator', 'dump', '/sdcard/mission.xml')
         xml = shell('cat', '/sdcard/mission.xml')
         (OUT / 'last.xml').write_text(xml)
-        for item in ElementTree.fromstring(xml).iter('node'):
+        nodes=list(ElementTree.fromstring(xml).iter('node'))
+        if "Pixel Launcher isn't responding" in xml:
+            wait=next((i for i in nodes if i.get('text')=='Wait'),None)
+            if wait is not None:
+                x,y,r,b=map(int,re.findall(r'\d+',wait.get('bounds')))
+                shell('input','tap',str((x+r)//2),str((y+b)//2))
+            continue
+        for item in nodes:
             name = item.get('content-desc', '') + ' ' + item.get('text', '')
             if label.lower() not in name.lower():
                 continue
@@ -95,7 +102,7 @@ try:
     time.sleep(22)
     statuses = shell('dumpsys','jobscheduler')
     (OUT/'online-jobs.txt').write_text('\n'.join(line for line in statuses.splitlines() if APP in line))
-    if '22702' in (OUT/'online-jobs.txt').read_text():
+    if 'JOB #' in (OUT/'online-jobs.txt').read_text() and '/22702:' in (OUT/'online-jobs.txt').read_text():
         print('Contrôle supplémentaire avec le planificateur',flush=True)
         shell('cmd','jobscheduler','run','-f',APP,'22701')
         time.sleep(18)
