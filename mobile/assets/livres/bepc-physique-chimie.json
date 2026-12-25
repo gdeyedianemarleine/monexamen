@@ -345,13 +345,13 @@
      "kind": "choice",
      "text": "Un morceau de bois plein et homogène a une densité de 0,6. Que fait-il dans l’eau ?",
      "options": [
+      "Il flotte, car sa densité est inférieure à 1",
       "Il coule, car sa densité est positive",
-      "Il coule, car le bois est un solide",
-      "Il flotte, car sa densité est inférieure à 1"
+      "Il coule, car le bois est un solide"
      ],
      "feedback": "On compare la densité du corps à celle de l’eau, qui vaut 1. Comme 0,6 < 1, le bois flotte.",
      "points": 1,
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "pc-masse-volumique-9",
@@ -378,13 +378,13 @@
      "kind": "choice",
      "text": "Un bijou jaune de 89 g occupe 10 cm³. L’or a une masse volumique de 19,3 g/cm³ et le cuivre de 8,9 g/cm³. Que conclure ?",
      "options": [
-      "Le bijou n’est pas en or massif",
       "Le bijou est en or massif",
+      "Le bijou n’est pas en or massif",
       "On ne peut rien dire sans connaître sa forme"
      ],
      "feedback": "ρ = 89 ÷ 10 = 8,9 g/cm³, bien loin de 19,3. La forme ne joue aucun rôle, seul le volume compte.",
      "points": 2,
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "pc-masse-volumique-12",
@@ -731,14 +731,14 @@
      "kind": "choice",
      "text": "Dans quelle unité s’exprime le poids d’un corps ?",
      "options": [
-      "Le newton",
       "Le kilogramme",
       "Le gramme",
+      "Le newton",
       "Le newton par kilogramme"
      ],
      "feedback": "Le poids est une force, donc il s’exprime en newtons. Le newton par kilogramme est l’unité de g.",
      "points": 1,
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "pc-masse-poids-2",
@@ -765,13 +765,13 @@
      "text": "Quelle est la direction du poids d’un corps ?",
      "options": [
       "L’horizontale",
-      "La verticale",
       "Celle du mouvement du corps",
-      "Celle du support sur lequel il repose"
+      "Celle du support sur lequel il repose",
+      "La verticale"
      ],
      "feedback": "Le poids agit toujours selon la verticale du lieu, même si le corps glisse sur une pente.",
      "points": 1,
-     "answer": 1
+     "answer": 3
     },
     {
      "id": "pc-masse-poids-5",
@@ -807,14 +807,14 @@
      "kind": "choice",
      "text": "On représente un poids de 150 N à l’échelle 1 cm pour 50 N. Quelle est la longueur du vecteur ?",
      "options": [
+      "3 cm",
       "15 cm",
       "0,33 cm",
-      "3 cm",
       "7,5 cm"
      ],
      "feedback": "On divise la valeur de la force par la valeur d’un centimètre, soit 150 ÷ 50 = 3 cm.",
      "points": 1,
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "pc-masse-poids-9",
@@ -841,14 +841,14 @@
      "text": "Un objet a un poids de 30 N sur Terre, où g = 10 N/kg. Quel est son poids sur la Lune, où g = 1,6 N/kg ?",
      "options": [
       "48 N",
+      "4,8 N",
       "30 N",
-      "3 N",
-      "4,8 N"
+      "3 N"
      ],
      "feedback": "La masse vaut 30 ÷ 10 = 3 kg. Sur la Lune, P = 3 × 1,6 = 4,8 N.",
      "points": 2,
      "indice": "Calcule d’abord la masse, qui est la même partout.",
-     "answer": 3
+     "answer": 1
     },
     {
      "id": "pc-masse-poids-12",
@@ -859,7 +859,7 @@
       "Masse des sacs : 12 × 65 = 780 kg.",
       "Masse de la camionnette : 1,8 × 1000 = 1800 kg.",
       "Masse totale : 1800 + 780 = 2580 kg.",
-      "Poids total : P = 2580 × 10 = 25800 N."
+      "Poids total : P = 2580 × 10 = 25 800 N."
      ],
      "points": 4
     }
@@ -1143,14 +1143,14 @@
      "kind": "choice",
      "text": "Laquelle de ces forces s’exerce à distance ?",
      "options": [
-      "L’action d’un aimant sur un clou éloigné",
       "La poussée du vent sur une voile",
       "La tension d’un fil",
+      "L’action d’un aimant sur un clou éloigné",
       "La réaction d’une table"
      ],
      "feedback": "L’aimant attire le clou sans le toucher. Les trois autres demandent un contact.",
      "points": 1,
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "pc-forces-2",
@@ -1159,13 +1159,13 @@
      "text": "Quel appareil mesure la valeur d’une force ?",
      "options": [
       "La balance",
-      "Le dynamomètre",
       "Le chronomètre",
-      "Le thermomètre"
+      "Le thermomètre",
+      "Le dynamomètre"
      ],
      "feedback": "Le ressort du dynamomètre s’allonge avec la force, ce qui permet de lire des newtons.",
      "points": 1,
-     "answer": 1
+     "answer": 3
     },
     {
      "id": "pc-forces-3",
@@ -1192,12 +1192,12 @@
      "text": "Un footballeur frappe un ballon immobile, qui part. Quel effet de la force observe-t-on surtout ?",
      "options": [
       "Le maintien du ballon au repos",
-      "La mise en mouvement du ballon",
-      "Le changement de masse du ballon"
+      "Le changement de masse du ballon",
+      "La mise en mouvement du ballon"
      ],
      "feedback": "Le ballon passe du repos au mouvement. Sa masse, elle, ne change pas.",
      "points": 1,
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "pc-forces-6",
@@ -1223,14 +1223,14 @@
      "kind": "choice",
      "text": "Un seau est suspendu à une corde verticale. Quel est le sens de la force exercée par la corde sur le seau ?",
      "options": [
+      "Vers le haut",
       "Vers le bas",
       "Vers la droite",
-      "Du seau vers le sol",
-      "Vers le haut"
+      "Du seau vers le sol"
      ],
      "feedback": "Un fil tendu tire toujours l’objet vers lui. Ici, la corde est au-dessus du seau.",
      "points": 1,
-     "answer": 3
+     "answer": 0
     },
     {
      "id": "pc-forces-9",
@@ -1238,14 +1238,14 @@
      "kind": "choice",
      "text": "Un livre est posé sur une table. Qui est l’acteur de la réaction qui soutient le livre ?",
      "options": [
-      "La table",
       "Le livre",
+      "La table",
       "La Terre",
       "L’air"
      ],
      "feedback": "La réaction est exercée par la table sur le livre. La Terre exerce une autre force, le poids.",
      "points": 1,
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "pc-forces-10",
@@ -1263,13 +1263,13 @@
      "kind": "choice",
      "text": "Deux élèves représentent la même force de 60 N. Le vecteur d’Ali mesure 3 cm et celui de Lou mesure 6 cm. Que peut-on dire ?",
      "options": [
-      "La force de Lou est deux fois plus grande",
       "Ils ont choisi des échelles différentes",
+      "La force de Lou est deux fois plus grande",
       "L’un des deux s’est forcément trompé"
      ],
      "feedback": "Ali a pris 1 cm pour 20 N et Lou 1 cm pour 10 N. Les deux schémas décrivent la même force.",
      "points": 2,
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "pc-forces-12",
@@ -1540,12 +1540,12 @@
      "text": "Un solide est au repos sous l’action de deux forces. Que peut-on dire de leurs sens ?",
      "options": [
       "Ils sont identiques",
-      "Ils sont tous les deux vers le bas",
-      "Ils sont opposés"
+      "Ils sont opposés",
+      "Ils sont tous les deux vers le bas"
      ],
      "feedback": "Pour que les deux effets se compensent, les forces doivent être dirigées dans des sens opposés.",
      "points": 1,
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "pc-equilibre-2",
@@ -1582,12 +1582,12 @@
      "options": [
       "0 N",
       "Plus de 3 N",
-      "Moins de 3 N",
-      "3 N"
+      "3 N",
+      "Moins de 3 N"
      ],
      "feedback": "La balle est au repos sous deux forces, son poids et la poussée. Leurs valeurs sont égales.",
      "points": 1,
-     "answer": 3
+     "answer": 2
     },
     {
      "id": "pc-equilibre-6",
@@ -1595,14 +1595,14 @@
      "kind": "choice",
      "text": "Une barque chargée flotte plus bas qu’une barque vide. Que devient la poussée d’Archimède quand on la charge ?",
      "options": [
-      "Elle augmente",
       "Elle diminue",
       "Elle ne change pas",
-      "Elle devient nulle"
+      "Elle devient nulle",
+      "Elle augmente"
      ],
      "feedback": "La barque déplace plus d’eau. La poussée augmente jusqu’à équilibrer le nouveau poids.",
      "points": 1,
-     "answer": 0
+     "answer": 3
     },
     {
      "id": "pc-equilibre-7",
@@ -1638,14 +1638,14 @@
      "kind": "choice",
      "text": "Un cube plein de 500 cm³ et de masse 400 g est lâché dans l’eau de masse volumique 1 g/cm³. Que fait-il ?",
      "options": [
-      "Il flotte avec 100 cm³ immergés",
       "Il flotte avec 400 cm³ immergés",
+      "Il flotte avec 100 cm³ immergés",
       "Il coule au fond",
       "Il flotte entièrement hors de l’eau"
      ],
      "feedback": "Sa densité 0,8 est inférieure à 1, il flotte. Il déplace alors 400 g d’eau, soit 400 cm³.",
      "points": 2,
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "pc-equilibre-11",
@@ -1968,13 +1968,13 @@
      "kind": "choice",
      "text": "Un chariot roule sur un sol horizontal. Que vaut le travail de son poids ?",
      "options": [
-      "Il est nul",
       "Il est moteur",
-      "Il est résistant"
+      "Il est résistant",
+      "Il est nul"
      ],
      "feedback": "Le poids est vertical et le déplacement horizontal. Le poids n’aide pas et ne freine pas.",
      "points": 1,
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "pc-travail-puissance-3",
@@ -2001,13 +2001,13 @@
      "text": "Quelle est l’unité légale du travail ?",
      "options": [
       "Le watt",
+      "Le joule",
       "Le newton",
-      "Le kilogramme",
-      "Le joule"
+      "Le kilogramme"
      ],
      "feedback": "Le travail est une énergie transférée, en joules. Le watt est l’unité de puissance.",
      "points": 1,
-     "answer": 3
+     "answer": 1
     },
     {
      "id": "pc-travail-puissance-6",
@@ -2015,14 +2015,14 @@
      "kind": "choice",
      "text": "Deux appareils effectuent le même travail. Le premier met deux fois moins de temps. Que dire de sa puissance ?",
      "options": [
-      "Elle est deux fois plus grande",
       "Elle est deux fois plus petite",
       "Elle est la même",
+      "Elle est deux fois plus grande",
       "Elle est quatre fois plus grande"
      ],
      "feedback": "P = W/t. À travail égal, diviser la durée par deux double la puissance.",
      "points": 1,
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "pc-travail-puissance-7",
@@ -2419,12 +2419,12 @@
      "options": [
       "De sa masse et de sa hauteur",
       "De sa hauteur seulement",
-      "De sa masse et de sa vitesse",
-      "De sa couleur"
+      "De sa couleur",
+      "De sa masse et de sa vitesse"
      ],
      "feedback": "L’énergie cinétique est liée au mouvement. La hauteur intervient dans l’énergie potentielle.",
      "points": 1,
-     "answer": 2
+     "answer": 3
     },
     {
      "id": "pc-energie-mecanique-4",
@@ -2450,14 +2450,14 @@
      "kind": "choice",
      "text": "La vitesse d’une voiture passe de 10 m/s à 20 m/s. Que devient son énergie cinétique ?",
      "options": [
+      "Elle est multipliée par 4",
       "Elle est multipliée par 2",
       "Elle est multipliée par 10",
-      "Elle ne change pas",
-      "Elle est multipliée par 4"
+      "Elle ne change pas"
      ],
      "feedback": "L’énergie cinétique dépend du carré de la vitesse. Doubler v multiplie v² par 4.",
      "points": 1,
-     "answer": 3
+     "answer": 0
     },
     {
      "id": "pc-energie-mecanique-7",
@@ -2474,13 +2474,13 @@
      "kind": "choice",
      "text": "Un ballon monte après avoir été lancé vers le haut. Quelle transformation d’énergie a lieu ?",
      "options": [
-      "L’énergie cinétique devient de l’énergie potentielle",
       "L’énergie potentielle devient de l’énergie cinétique",
+      "L’énergie cinétique devient de l’énergie potentielle",
       "Les deux énergies augmentent ensemble"
      ],
      "feedback": "Le ballon ralentit, donc Ec diminue. Il gagne de la hauteur, donc Ep augmente.",
      "points": 1,
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "pc-energie-mecanique-9",
@@ -2509,12 +2509,12 @@
      "text": "Un cycliste descend une côte en freinant et arrive en bas à la même vitesse qu’en haut. Que dire de son énergie mécanique ?",
      "options": [
       "Elle s’est conservée",
-      "Elle a diminué",
-      "Elle a augmenté"
+      "Elle a augmenté",
+      "Elle a diminué"
      ],
      "feedback": "Ec n’a pas changé et Ep a diminué, donc la somme a diminué. Les freins ont transformé la différence en chaleur.",
      "points": 2,
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "pc-energie-mecanique-12",
@@ -2830,13 +2830,13 @@
      "text": "Quel gaz se dégage à la cathode pendant l’électrolyse de l’eau ?",
      "options": [
       "Le dioxygène",
-      "Le dioxyde de carbone",
       "Le dihydrogène",
+      "Le dioxyde de carbone",
       "Le diazote"
      ],
      "feedback": "La cathode est reliée à la borne négative. Il s’y forme le dihydrogène, gaz le plus abondant.",
      "points": 1,
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "pc-electrolyse-synthese-eau-2",
@@ -2885,14 +2885,14 @@
      "kind": "choice",
      "text": "Quelle équation-bilan de la synthèse de l’eau est équilibrée ?",
      "options": [
-      "2 H₂ + O₂ → 2 H₂O",
       "H₂ + O₂ → H₂O",
       "H₂ + O₂ → H₂O₂",
+      "2 H₂ + O₂ → 2 H₂O",
       "4 H₂ + O₂ → 4 H₂O"
      ],
      "feedback": "À gauche et à droite, on compte 4 atomes H et 2 atomes O.",
      "points": 1,
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "pc-electrolyse-synthese-eau-7",
@@ -2938,13 +2938,13 @@
      "text": "On mélange 50 mL de dihydrogène et 20 mL de dioxygène, puis on déclenche la synthèse de l’eau. Quel gaz reste-t-il ?",
      "options": [
       "30 mL de dihydrogène",
-      "10 mL de dihydrogène",
       "5 mL de dioxygène",
-      "Aucun gaz"
+      "Aucun gaz",
+      "10 mL de dihydrogène"
      ],
      "feedback": "20 mL de O₂ consomment 2 × 20 = 40 mL de H₂. Il reste 50 − 40 = 10 mL de dihydrogène.",
      "points": 2,
-     "answer": 1
+     "answer": 3
     },
     {
      "id": "pc-electrolyse-synthese-eau-12",
@@ -3313,14 +3313,14 @@
      "kind": "choice",
      "text": "Quelle formule est celle d’un alcane ?",
      "options": [
+      "C₃H₈",
       "C₂H₄",
       "C₃H₆",
-      "C₃H₈",
       "CO₂"
      ],
      "feedback": "Pour n = 3, on a 2 × 3 + 2 = 8 atomes d’hydrogène. Seule C₃H₈ suit la formule CₙH₂ₙ₊₂.",
      "points": 1,
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "pc-alcanes-2",
@@ -3347,13 +3347,13 @@
      "text": "Quels sont les seuls produits de la combustion complète d’un alcane ?",
      "options": [
       "Le carbone et l’eau",
+      "Le dioxyde de carbone et l’eau",
       "Le monoxyde de carbone et le dihydrogène",
-      "Le dioxygène et l’eau",
-      "Le dioxyde de carbone et l’eau"
+      "Le dioxygène et l’eau"
      ],
      "feedback": "Avec assez de dioxygène, tout le carbone passe dans CO₂ et tout l’hydrogène dans H₂O.",
      "points": 1,
-     "answer": 3
+     "answer": 1
     },
     {
      "id": "pc-alcanes-5",
@@ -3379,14 +3379,14 @@
      "kind": "choice",
      "text": "Que sont deux corps de même formule brute C₄H₁₀ mais de formules développées différentes ?",
      "options": [
-      "Des isomères",
       "Des ions",
       "Des atomes",
+      "Des isomères",
       "Des mélanges"
      ],
      "feedback": "C’est la définition des isomères. Le butane et le méthylpropane en sont un exemple.",
      "points": 1,
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "pc-alcanes-8",
@@ -3404,13 +3404,13 @@
      "kind": "choice",
      "text": "Quel test permet de reconnaître le dioxyde de carbone ?",
      "options": [
-      "Il trouble l’eau de chaux",
       "Il bleuit le sulfate de cuivre anhydre",
+      "Il trouble l’eau de chaux",
       "Il rallume une bûchette incandescente"
      ],
      "feedback": "Le trouble de l’eau de chaux caractérise CO₂. Le sulfate de cuivre anhydre détecte l’eau.",
      "points": 1,
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "pc-alcanes-10",
@@ -3420,12 +3420,12 @@
      "options": [
       "C₂H₆ + 3 O₂ → 2 CO₂ + 3 H₂O",
       "2 C₂H₆ + 5 O₂ → 4 CO₂ + 6 H₂O",
-      "2 C₂H₆ + 7 O₂ → 4 CO₂ + 6 H₂O",
-      "C₂H₆ + O₂ → CO₂ + H₂O"
+      "C₂H₆ + O₂ → CO₂ + H₂O",
+      "2 C₂H₆ + 7 O₂ → 4 CO₂ + 6 H₂O"
      ],
      "feedback": "De chaque côté, on compte 4 atomes C, 12 atomes H et 14 atomes O.",
      "points": 2,
-     "answer": 2
+     "answer": 3
     },
     {
      "id": "pc-alcanes-11",
@@ -3904,13 +3904,13 @@
      "kind": "choice",
      "text": "Un objet est placé entre le foyer objet et le centre optique d’une lentille convergente. Comment est son image ?",
      "options": [
-      "Réelle, renversée et agrandie",
       "Virtuelle, droite et agrandie",
+      "Réelle, renversée et agrandie",
       "Réelle, renversée et réduite"
      ],
      "feedback": "C’est le principe de la loupe. L’image ne peut pas être reçue sur un écran.",
      "points": 1,
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "pc-lentilles-8",
@@ -3928,13 +3928,13 @@
      "text": "Un objet est à 40 cm d’une lentille convergente de distance focale 20 cm. Où se forme son image ?",
      "options": [
       "À 20 cm, renversée et réduite",
-      "À 40 cm, droite et de même taille",
       "À 40 cm, renversée et de même taille",
+      "À 40 cm, droite et de même taille",
       "À 80 cm, renversée et agrandie"
      ],
      "feedback": "L’objet est à deux fois la distance focale. Son image est à la même distance de l’autre côté, renversée et de même taille.",
      "points": 1,
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "pc-lentilles-10",
@@ -3952,13 +3952,13 @@
      "kind": "choice",
      "text": "On a trois lentilles convergentes de distances focales 5 cm, 10 cm et 50 cm. Laquelle est la plus convergente ?",
      "options": [
-      "Celle de 5 cm, avec 20 δ",
       "Celle de 50 cm, avec 2 δ",
+      "Celle de 5 cm, avec 20 δ",
       "Celle de 10 cm, avec 10 δ"
      ],
      "feedback": "Plus la distance focale est courte, plus la vergence est grande. Pour 5 cm, C = 1 ÷ 0,05 = 20 δ.",
      "points": 2,
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "pc-lentilles-12",
@@ -4251,14 +4251,14 @@
      "kind": "choice",
      "text": "Dans le modèle de l’œil, quel élément joue le rôle de l’écran ?",
      "options": [
-      "La rétine",
       "Le cristallin",
       "L’iris",
+      "La rétine",
       "La pupille"
      ],
      "feedback": "La rétine reçoit l’image. Le cristallin joue le rôle de lentille et l’iris celui de diaphragme.",
      "points": 1,
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "pc-oeil-2",
@@ -4344,14 +4344,14 @@
      "kind": "choice",
      "text": "Où se formerait l’image d’un objet éloigné dans un œil hypermétrope qui n’accommode pas ?",
      "options": [
-      "Derrière la rétine",
       "Devant la rétine",
       "Exactement sur la rétine",
-      "Sur la cornée"
+      "Sur la cornée",
+      "Derrière la rétine"
      ],
      "feedback": "Cet œil n’est pas assez convergent. Les rayons atteignent la rétine avant de se croiser.",
      "points": 1,
-     "answer": 0
+     "answer": 3
     },
     {
      "id": "pc-oeil-10",
@@ -4369,13 +4369,13 @@
      "kind": "choice",
      "text": "Un œil au repos forme l’image d’un arbre lointain 1 mm devant la rétine. Que faut-il faire pour rendre l’image nette ?",
      "options": [
-      "Diminuer la convergence avec une lentille divergente",
       "Augmenter la convergence avec une lentille convergente",
-      "Demander à l’œil d’accommoder"
+      "Demander à l’œil d’accommoder",
+      "Diminuer la convergence avec une lentille divergente"
      ],
      "feedback": "L’image est trop en avant. Accommoder augmenterait encore la convergence et aggraverait le flou.",
      "points": 2,
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "pc-oeil-12",
@@ -4714,14 +4714,14 @@
      "kind": "choice",
      "text": "Quel gaz réagit avec un corps pur simple lors de son oxydation, au sens étudié en troisième ?",
      "options": [
+      "Le dioxygène",
       "Le diazote",
       "Le dihydrogène",
-      "Le dioxygène",
       "Le dioxyde de carbone"
      ],
      "feedback": "L’oxydation est une réaction avec le dioxygène, qui forme environ un cinquième de l’air.",
      "points": 1,
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "pc-oxydation-2",
@@ -4730,13 +4730,13 @@
      "text": "Quel est le produit de la combustion complète du carbone dans le dioxygène ?",
      "options": [
       "Le dioxyde de soufre",
+      "Le dioxyde de carbone",
       "L’eau",
-      "L’alumine",
-      "Le dioxyde de carbone"
+      "L’alumine"
      ],
      "feedback": "C + O₂ → CO₂. Ce gaz trouble l’eau de chaux.",
      "points": 1,
-     "answer": 3
+     "answer": 1
     },
     {
      "id": "pc-oxydation-3",
@@ -4762,14 +4762,14 @@
      "kind": "choice",
      "text": "De quelle couleur est l’oxyde formé à la surface du cuivre chauffé dans l’air ?",
      "options": [
-      "Noir",
       "Blanc",
       "Bleu",
+      "Noir",
       "Jaune"
      ],
      "feedback": "Il se forme de l’oxyde de cuivre CuO, un solide noir.",
      "points": 1,
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "pc-oxydation-6",
@@ -4778,13 +4778,13 @@
      "text": "Quelle équation-bilan de l’oxydation de l’aluminium est équilibrée ?",
      "options": [
       "2 Al + O₂ → Al₂O₃",
-      "4 Al + 3 O₂ → 2 Al₂O₃",
       "2 Al + 3 O₂ → Al₂O₃",
-      "Al + O₂ → AlO₂"
+      "Al + O₂ → AlO₂",
+      "4 Al + 3 O₂ → 2 Al₂O₃"
      ],
      "feedback": "De chaque côté, il y a 4 atomes Al et 6 atomes O.",
      "points": 1,
-     "answer": 1
+     "answer": 3
     },
     {
      "id": "pc-oxydation-7",
@@ -4810,13 +4810,13 @@
      "kind": "choice",
      "text": "Pourquoi une gouttière en aluminium résiste-t-elle bien à l’air ?",
      "options": [
+      "Sa couche d’alumine imperméable la protège",
       "L’aluminium ne réagit jamais avec le dioxygène",
-      "Sa couche d’oxyde est poreuse",
-      "Sa couche d’alumine imperméable la protège"
+      "Sa couche d’oxyde est poreuse"
      ],
      "feedback": "L’aluminium s’oxyde très vite en surface, mais l’alumine formée empêche l’air d’aller plus loin.",
      "points": 1,
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "pc-oxydation-10",
@@ -4833,14 +4833,14 @@
      "kind": "choice",
      "text": "Quatre clous identiques sont placés une semaine dans des tubes différents. Lequel sera le plus rouillé ?",
      "options": [
+      "Celui laissé dans l’eau salée au contact de l’air",
       "Celui laissé dans l’air sec",
       "Celui recouvert d’huile",
-      "Celui laissé dans l’eau bouillie sans air",
-      "Celui laissé dans l’eau salée au contact de l’air"
+      "Celui laissé dans l’eau bouillie sans air"
      ],
      "feedback": "L’eau et le dioxygène sont réunis et le sel accélère la réaction. Les autres clous manquent d’eau ou de dioxygène.",
      "points": 2,
-     "answer": 3
+     "answer": 0
     },
     {
      "id": "pc-oxydation-12",
@@ -5132,14 +5132,14 @@
      "kind": "choice",
      "text": "Que perd un oxyde métallique quand il est réduit ?",
      "options": [
-      "De l’oxygène",
       "De l’hydrogène",
+      "De l’oxygène",
       "Du métal",
       "De l’eau"
      ],
      "feedback": "La réduction enlève l’oxygène de l’oxyde et laisse le métal.",
      "points": 1,
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "pc-reduction-oxydes-2",
@@ -5148,13 +5148,13 @@
      "text": "Dans 2 CuO + C → 2 Cu + CO₂, quel corps est réduit ?",
      "options": [
       "C",
-      "CuO",
       "Cu",
+      "CuO",
       "CO₂"
      ],
      "feedback": "CuO perd son oxygène et donne Cu. Le carbone, lui, est oxydé en CO₂.",
      "points": 1,
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "pc-reduction-oxydes-3",
@@ -5171,13 +5171,13 @@
      "kind": "choice",
      "text": "Comment montrer que la réduction de l’oxyde de cuivre par le carbone produit du dioxyde de carbone ?",
      "options": [
-      "Le gaz trouble l’eau de chaux",
       "Le gaz rallume une bûchette incandescente",
+      "Le gaz trouble l’eau de chaux",
       "Le gaz détone à l’approche d’une flamme"
      ],
      "feedback": "Le trouble de l’eau de chaux caractérise le dioxyde de carbone.",
      "points": 1,
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "pc-reduction-oxydes-5",
@@ -5582,13 +5582,13 @@
      "kind": "choice",
      "text": "À 25 °C, une solution a un pH de 3. Quelle est sa nature ?",
      "options": [
-      "Acide",
       "Basique",
-      "Neutre"
+      "Neutre",
+      "Acide"
      ],
      "feedback": "3 est inférieur à 7, donc la solution est acide.",
      "points": 1,
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "pc-solutions-ph-2",
@@ -5606,13 +5606,13 @@
      "text": "Quelle est la couleur du bleu de bromothymol dans une solution basique ?",
      "options": [
       "Jaune",
-      "Vert",
       "Bleu",
+      "Vert",
       "Incolore"
      ],
      "feedback": "Le BBT est bleu en milieu basique, jaune en milieu acide et vert en milieu neutre.",
      "points": 1,
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "pc-solutions-ph-4",
@@ -5631,12 +5631,12 @@
      "options": [
       "Le papier pH",
       "Le BBT",
-      "Le thermomètre",
-      "Le pH-mètre"
+      "Le pH-mètre",
+      "Le thermomètre"
      ],
      "feedback": "Le pH-mètre affiche une valeur chiffrée précise. Le papier pH ne donne qu’une valeur approchée.",
      "points": 1,
-     "answer": 3
+     "answer": 2
     },
     {
      "id": "pc-solutions-ph-6",
@@ -5644,14 +5644,14 @@
      "kind": "choice",
      "text": "On dilue une solution basique avec de l’eau pure. Que fait son pH ?",
      "options": [
-      "Il diminue en se rapprochant de 7",
       "Il augmente en s’éloignant de 7",
       "Il descend au-dessous de 7",
-      "Il reste toujours identique"
+      "Il reste toujours identique",
+      "Il diminue en se rapprochant de 7"
      ],
      "feedback": "L’eau pure est neutre. La solution devient moins basique, son pH baisse vers 7 sans le dépasser.",
      "points": 1,
-     "answer": 0
+     "answer": 3
     },
     {
      "id": "pc-solutions-ph-7",
@@ -5659,14 +5659,14 @@
      "kind": "choice",
      "text": "On mesure quatre pH : 1, 6, 8 et 13. Lequel correspond à la solution la plus basique ?",
      "options": [
-      "1",
       "13",
+      "1",
       "8",
       "6"
      ],
      "feedback": "Une solution est d’autant plus basique que son pH est grand. 13 est la plus grande valeur.",
      "points": 1,
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "pc-solutions-ph-8",
@@ -5675,13 +5675,13 @@
      "text": "Une solution colore le BBT en jaune et laisse la phénolphtaléine incolore. Quel peut être son pH ?",
      "options": [
       "7",
-      "9",
       "4",
+      "9",
       "12"
      ],
      "feedback": "Le BBT jaune indique un milieu acide. Parmi ces valeurs, seule 4 est nettement inférieure à 7.",
      "points": 1,
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "pc-solutions-ph-9",
@@ -5700,12 +5700,12 @@
      "options": [
       "Elle est forcément acide",
       "Elle est forcément neutre",
-      "Elle est basique",
-      "Elle est acide ou neutre"
+      "Elle est acide ou neutre",
+      "Elle est basique"
      ],
      "feedback": "La phénolphtaléine est incolore en milieu acide et neutre. Il faut un autre test pour les distinguer.",
      "points": 2,
-     "answer": 3
+     "answer": 2
     },
     {
      "id": "pc-solutions-ph-11",
@@ -6050,14 +6050,14 @@
      "kind": "choice",
      "text": "Que signifie l’inscription « 6 W » sur une lampe ?",
      "options": [
-      "Sa puissance nominale est de 6 watts",
       "Sa tension nominale est de 6 volts",
       "Elle consomme 6 joules par heure",
-      "Elle fonctionne pendant 6 heures"
+      "Elle fonctionne pendant 6 heures",
+      "Sa puissance nominale est de 6 watts"
      ],
      "feedback": "Le watt est l’unité de puissance. Une lampe de 6 W consomme 6 joules par seconde.",
      "points": 1,
-     "answer": 0
+     "answer": 3
     },
     {
      "id": "pc-puissance-energie-electriques-3",
@@ -6083,14 +6083,14 @@
      "kind": "choice",
      "text": "Quelle grandeur mesure le compteur électrique d’une maison ?",
      "options": [
-      "La puissance nominale des appareils",
       "L’énergie consommée",
+      "La puissance nominale des appareils",
       "La tension du secteur",
       "La résistance des fils"
      ],
      "feedback": "Le compteur additionne l’énergie consommée, en kilowattheures.",
      "points": 1,
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "pc-puissance-energie-electriques-6",
@@ -6127,13 +6127,13 @@
      "text": "Une lampe fonctionne 30 minutes. Quelle durée faut-il utiliser pour trouver une énergie en wattheures ?",
      "options": [
       "0,30 h",
-      "30 h",
       "0,5 h",
+      "30 h",
       "1800 h"
      ],
      "feedback": "30 min est la moitié d’une heure, soit 30 ÷ 60 = 0,5 h.",
      "points": 1,
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "pc-puissance-energie-electriques-10",
@@ -6150,13 +6150,13 @@
      "kind": "choice",
      "text": "Une ligne de 220 V est protégée par un fusible de 10 A. Quels appareils chauffants peut-on brancher ensemble ?",
      "options": [
-      "Un fer de 1100 W et un four de 2000 W",
       "Un fer de 1100 W et une bouilloire de 880 W",
+      "Un fer de 1100 W et un four de 2000 W",
       "Deux bouilloires de 1500 W"
      ],
      "feedback": "La puissance maximale est 220 × 10 = 2200 W. Seule la somme 1100 + 880 = 1980 W reste en dessous.",
      "points": 2,
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "pc-puissance-energie-electriques-12",
@@ -6582,14 +6582,14 @@
      "kind": "choice",
      "text": "Quelle est l’unité de la résistance électrique ?",
      "options": [
-      "L’ohm",
       "Le volt",
       "L’ampère",
+      "L’ohm",
       "Le watt"
      ],
      "feedback": "La résistance s’exprime en ohms, de symbole Ω.",
      "points": 1,
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "pc-conducteur-ohmique-2",
@@ -6606,13 +6606,13 @@
      "kind": "choice",
      "text": "Comment branche-t-on un voltmètre pour mesurer la tension aux bornes d’une lampe ?",
      "options": [
-      "En dérivation, aux bornes de la lampe",
       "En série avec la lampe",
+      "En dérivation, aux bornes de la lampe",
       "À la place de la lampe"
      ],
      "feedback": "Le voltmètre se branche aux deux bornes du dipôle étudié. C’est l’ampèremètre qui se place en série.",
      "points": 1,
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "pc-conducteur-ohmique-4",
@@ -6650,12 +6650,12 @@
      "options": [
       "271 Ω",
       "27 Ω",
-      "270 Ω",
-      "2700 Ω"
+      "2700 Ω",
+      "270 Ω"
      ],
      "feedback": "Les deux premiers chiffres donnent 27. Marron vaut 1, donc on ajoute un seul zéro.",
      "points": 1,
-     "answer": 2
+     "answer": 3
     },
     {
      "id": "pc-conducteur-ohmique-8",
@@ -6663,14 +6663,14 @@
      "kind": "choice",
      "text": "On garde le même conducteur ohmique et on double la tension à ses bornes. Que devient l’intensité ?",
      "options": [
+      "Elle double",
       "Elle est divisée par deux",
       "Elle ne change pas",
-      "Elle est multipliée par quatre",
-      "Elle double"
+      "Elle est multipliée par quatre"
      ],
      "feedback": "I = U/R et R ne change pas. L’intensité est proportionnelle à la tension.",
      "points": 1,
-     "answer": 3
+     "answer": 0
     },
     {
      "id": "pc-conducteur-ohmique-9",
@@ -6697,14 +6697,14 @@
      "kind": "choice",
      "text": "Deux conducteurs ohmiques de 10 Ω et 30 Ω sont en série sous une tension totale de 12 V. Quelle est la tension aux bornes de celui de 30 Ω ?",
      "options": [
-      "9 V",
       "12 V",
+      "9 V",
       "3 V",
       "6 V"
      ],
      "feedback": "La résistance totale est 40 Ω, donc I = 12 ÷ 40 = 0,3 A. Pour 30 Ω, U = 30 × 0,3 = 9 V.",
      "points": 2,
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "pc-conducteur-ohmique-12",
