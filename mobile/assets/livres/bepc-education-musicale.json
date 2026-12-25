@@ -1,0 +1,2064 @@
+{
+ "schema": 1,
+ "level": "BEPC",
+ "subject": "Éducation musicale",
+ "title": "Éducation musicale · Troisième",
+ "chapters": [
+  {
+   "id": "bepc-mus-rythme",
+   "title": "Durées, silences et rythmes",
+   "theme": "Lire la musique",
+   "series": [],
+   "refs": [
+    "D06-P05-01",
+    "D06-P06-01"
+   ],
+   "lessons": [
+    "Durées et mesure à 4/4",
+    "Quatre doubles croches régulières",
+    "Révision · Entrer après un demi-soupir"
+   ],
+   "ateliers": [],
+   "capsule": "mesure",
+   "habiletes": [
+    {
+     "verbe": "Nommer",
+     "contenu": "les figures de notes et de silences"
+    },
+    {
+     "verbe": "Calculer",
+     "contenu": "la durée d’une mesure"
+    },
+    {
+     "verbe": "Lire",
+     "contenu": "demi-soupir et croche, quatre doubles croches"
+    },
+    {
+     "verbe": "Frapper",
+     "contenu": "un rythme en gardant la pulsation"
+    }
+   ],
+   "situation": "Pour la fête du collège de Tiassalé, ton groupe tape un rythme sur des tables. La moitié des élèves accélère, l’autre entre trop tôt. Le professeur écrit une mesure au tableau avec un petit silence au début. Que faut-il compter pour jouer tous ensemble ?",
+   "sections": [
+    {
+     "title": "Figures, silences et pulsation",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Pulsation",
+       "text": "Battement régulier que l’on ressent dans une musique, comme des pas égaux. Le tempo est la vitesse de cette pulsation."
+      },
+      {
+       "type": "p",
+       "text": "Dans tout ce chapitre, la noire vaut un temps."
+      },
+      {
+       "type": "tableau",
+       "title": "Durées quand la noire vaut un temps",
+       "rows": [
+        [
+         "Figure",
+         "Durée",
+         "Silence de même durée"
+        ],
+        [
+         "ronde",
+         "4 temps",
+         "pause"
+        ],
+        [
+         "blanche",
+         "2 temps",
+         "demi-pause"
+        ],
+        [
+         "noire",
+         "1 temps",
+         "soupir"
+        ],
+        [
+         "croche",
+         "1/2 temps",
+         "demi-soupir"
+        ],
+        [
+         "double croche",
+         "1/4 de temps",
+         "quart de soupir"
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Diviser par deux",
+       "text": "Chaque figure du tableau vaut deux fois la suivante. Une ronde vaut donc deux blanches, quatre noires, huit croches ou seize doubles croches."
+      },
+      {
+       "type": "definition",
+       "title": "Point",
+       "text": "Un point placé après une note augmente sa durée de moitié. Une blanche pointée dure 2 + 1 = 3 temps."
+      },
+      {
+       "type": "attention",
+       "text": "Un silence se compte comme une note. Se taire pendant un soupir dure exactement autant que chanter une noire."
+      }
+     ]
+    },
+    {
+     "title": "Remplir une mesure",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Mesure",
+       "text": "Groupe de temps compris entre deux barres. Dans 2/4, 3/4 et 4/4, le chiffre du haut donne le nombre de temps et le 4 du bas indique que la noire vaut un temps."
+      },
+      {
+       "type": "methode",
+       "title": "Vérifier une mesure",
+       "items": [
+        "Lis le chiffre du haut : c’est le total à atteindre.",
+        "Écris la durée de chaque note et de chaque silence.",
+        "Additionne.",
+        "S’il manque quelque chose, cherche la figure qui complète."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Compléter une mesure à 4/4",
+       "text": "Une mesure à 4/4 contient une blanche, un demi-soupir et une croche. Que manque-t-il ?",
+       "items": [
+        "2 + 1/2 + 1/2 = 3 temps.",
+        "4 − 3 = 1 temps.",
+        "Il manque une noire ou un soupir."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Dans 3/4, il n’y a pas « trois quarts de temps ». La mesure contient trois temps, et chaque temps vaut une noire."
+      }
+     ]
+    },
+    {
+     "title": "Deux rythmes à maîtriser",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Un temps, deux façons de le remplir",
+       "rows": [
+        [
+         "Rythme",
+         "Calcul",
+         "Comment le dire"
+        ],
+        [
+         "demi-soupir puis croche",
+         "1/2 + 1/2 = 1",
+         "« (chut) – et »"
+        ],
+        [
+         "quatre doubles croches",
+         "4 × 1/4 = 1",
+         "« ta-ka-ta-ka »"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Avec demi-soupir et croche, le son arrive sur la seconde moitié du temps. On dit qu’il est à contretemps : le pied bat, puis la voix entre."
+      },
+      {
+       "type": "methode",
+       "title": "Travailler un rythme difficile",
+       "items": [
+        "Marque la pulsation avec le pied, lentement.",
+        "Compte « 1 et 2 et » pour les croches.",
+        "Dis le rythme avec des syllabes.",
+        "Frappe-le avec les mains, sans arrêter le pied.",
+        "Accélère seulement quand trois essais de suite sont réguliers."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Placer les sons",
+       "text": "La pulsation est de 60 noires par minute. Combien de temps, en seconde, dure chaque note d’un groupe de quatre doubles croches ?",
+       "items": [
+        "60 pulsations par minute, donc une noire dure 1 seconde.",
+        "Une double croche dure un quart de noire.",
+        "1 ÷ 4 = 0,25 seconde."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "On ne joue pas quatre doubles croches « plus vite que la pulsation ». La pulsation ne bouge pas ; c’est le temps qui est partagé en quatre."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "La pulsation est régulière, le rythme peut changer.",
+    "Ronde 4, blanche 2, noire 1, croche 1/2, double croche 1/4 quand la noire vaut un temps.",
+    "Chaque note a un silence de même durée.",
+    "Demi-soupir et croche remplissent un temps.",
+    "Quatre doubles croches valent une noire."
+   ],
+   "glossaire": [
+    {
+     "mot": "Tempo",
+     "sens": "Vitesse de la pulsation."
+    },
+    {
+     "mot": "Contretemps",
+     "sens": "Son placé sur la partie faible du temps, après un silence sur la partie forte."
+    },
+    {
+     "mot": "Barre de mesure",
+     "sens": "Trait vertical qui sépare deux mesures."
+    },
+    {
+     "mot": "Demi-soupir",
+     "sens": "Silence qui dure autant qu’une croche."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "bepc-mus-rythme-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quand la noire vaut un temps, combien dure une blanche ?",
+     "points": 1,
+     "options": [
+      "2 temps",
+      "1 temps",
+      "4 temps"
+     ],
+     "answer": 0,
+     "feedback": "Une blanche vaut deux noires. C’est la ronde qui vaut 4 temps."
+    },
+    {
+     "id": "bepc-mus-rythme-2",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Combien de doubles croches faut-il pour remplacer une noire ?",
+     "points": 1,
+     "answer": "4",
+     "feedback": "Une double croche vaut un quart de noire, donc 4 × 1/4 = 1."
+    },
+    {
+     "id": "bepc-mus-rythme-3",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel silence dure autant qu’une croche ?",
+     "points": 1,
+     "options": [
+      "le soupir",
+      "la pause",
+      "le demi-soupir"
+     ],
+     "answer": 2,
+     "feedback": "Le soupir correspond à la noire et la pause à la ronde."
+    },
+    {
+     "id": "bepc-mus-rythme-4",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Pendant un soupir, on arrête de compter la pulsation.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "Le silence a une durée. La pulsation continue pendant qu’on se tait."
+    },
+    {
+     "id": "bepc-mus-rythme-5",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "La noire vaut un temps. Quelle est la durée en temps d’une blanche pointée ?",
+     "points": 1,
+     "answer": "3",
+     "feedback": "Le point ajoute la moitié : 2 + 1 = 3 temps."
+    },
+    {
+     "id": "bepc-mus-rythme-6",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Une mesure à 3/4 contient une noire et deux croches. Quelle figure la complète ?",
+     "points": 1,
+     "options": [
+      "une blanche",
+      "une noire",
+      "une croche"
+     ],
+     "answer": 1,
+     "feedback": "1 + 1/2 + 1/2 = 2 temps. Il manque 1 temps, donc une noire."
+    },
+    {
+     "id": "bepc-mus-rythme-7",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "La noire vaut un temps. Combien de temps durent ensemble une noire, un demi-soupir et une croche ?",
+     "points": 1,
+     "answer": "2",
+     "feedback": "1 + 1/2 + 1/2 = 2 temps."
+    },
+    {
+     "id": "bepc-mus-rythme-8",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Après un demi-soupir placé au début d’un temps, la croche s’entend sur la seconde moitié du temps.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "Le demi-soupir occupe la première moitié. La croche est donc à contretemps."
+    },
+    {
+     "id": "bepc-mus-rythme-9",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Une mesure à 4/4 contient une blanche, un demi-soupir, une croche et des doubles croches. Combien de doubles croches faut-il pour la compléter ?",
+     "points": 2,
+     "answer": "4",
+     "feedback": "2 + 1/2 + 1/2 = 3 temps. Il reste 1 temps, soit 4 doubles croches.",
+     "indice": "Calcule d’abord les temps déjà occupés."
+    },
+    {
+     "id": "bepc-mus-rythme-10",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Une chanson à 4/4 compte 15 mesures. Le tempo est de 60 noires par minute. Combien de secondes dure-t-elle ?",
+     "points": 2,
+     "answer": "60",
+     "feedback": "15 × 4 = 60 noires, et chaque noire dure 1 seconde."
+    },
+    {
+     "id": "bepc-mus-rythme-11",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Quelle suite remplit exactement une mesure à 2/4 ?",
+     "points": 2,
+     "options": [
+      "blanche, noire",
+      "noire, croche",
+      "deux noires, demi-soupir",
+      "quatre doubles croches, demi-soupir, croche"
+     ],
+     "answer": 3,
+     "feedback": "1 + 1/2 + 1/2 = 2 temps. Les autres suites valent 3 temps, 1,5 temps et 2,5 temps."
+    },
+    {
+     "id": "bepc-mus-rythme-12",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Écris en toutes lettres une mesure à 4/4 qui utilise au moins un demi-soupir, une croche et quatre doubles croches. Vérifie ton total.",
+     "points": 4,
+     "solution": [
+      "Exemple : noire, demi-soupir, croche, quatre doubles croches, noire.",
+      "Total : 1 + 1/2 + 1/2 + 1 + 1 = 4 temps.",
+      "Toute mesure dont le total est 4 et qui contient les figures demandées est acceptée."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 35,
+    "contexte": "Un groupe de percussions d’Adzopé répète ces trois mesures à 4/4. Mesure 1 : blanche, noire, noire. Mesure 2 : noire, demi-soupir, croche, blanche. Mesure 3 : quatre doubles croches, noire, noire. Le tempo est de 60 noires par minute.",
+    "questions": [
+     {
+      "text": "Donne la durée de chaque mesure et repère celle qui est incomplète.",
+      "points": 6,
+      "solution": [
+       "Mesure 1 : 2 + 1 + 1 = 4 temps (2 points).",
+       "Mesure 2 : 1 + 1/2 + 1/2 + 2 = 4 temps (2 points).",
+       "Mesure 3 : 1 + 1 + 1 = 3 temps, elle est incomplète (2 points)."
+      ]
+     },
+     {
+      "text": "Propose deux façons différentes de la compléter.",
+      "points": 4,
+      "solution": [
+       "Ajouter une noire (2 points).",
+       "Ajouter un demi-soupir et une croche, ou un soupir (2 points)."
+      ]
+     },
+     {
+      "text": "Dans la mesure 2, sur quelle partie du temps entre la croche ? Nomme cet effet.",
+      "points": 4,
+      "solution": [
+       "Sur la seconde moitié du deuxième temps (2 points).",
+       "C’est un contretemps (2 points)."
+      ]
+     },
+     {
+      "text": "Une fois corrigées, combien de secondes durent les trois mesures ?",
+      "points": 3,
+      "solution": [
+       "3 × 4 = 12 temps (2 points).",
+       "À 60 noires par minute, 12 temps durent 12 secondes (1 point)."
+      ]
+     },
+     {
+      "text": "Explique au groupe comment travailler la mesure 3 sans accélérer.",
+      "points": 3,
+      "solution": [
+       "Garder la pulsation au pied, lentement (1 point).",
+       "Dire « ta-ka-ta-ka » sur un temps, puis frapper avec les mains (1 point).",
+       "Accélérer seulement quand le rythme est régulier (1 point)."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-mus-gammes",
+   "title": "Notes, intervalles et gammes mineures harmoniques",
+   "theme": "Lire la musique",
+   "series": [],
+   "refs": [
+    "D06-P05-01",
+    "D06-P06-01"
+   ],
+   "lessons": [
+    "Repères en clé de sol",
+    "La sensible en la mineur harmonique",
+    "Ré mineur harmonique • entendre la note sensible",
+    "Révision · Quatre notes en ré mineur harmonique"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Lire",
+     "contenu": "les notes en clé de sol"
+    },
+    {
+     "verbe": "Mesurer",
+     "contenu": "un intervalle en tons et demi-tons"
+    },
+    {
+     "verbe": "Construire",
+     "contenu": "les gammes de la et de ré mineur harmonique"
+    },
+    {
+     "verbe": "Reconnaître",
+     "contenu": "la note sensible"
+    }
+   ],
+   "situation": "Au clavier de la salle de musique, Ismaël joue la, si, do, ré, mi, fa, sol, la. « Il manque quelque chose à la fin », dit sa voisine. Elle remplace sol par la touche noire juste au-dessus. Aussitôt, le dernier la semble attendu. Pourquoi une seule note change-t-elle tout ?",
+   "sections": [
+    {
+     "title": "Lire et mesurer",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "La clé de sol donne son nom à la deuxième ligne de la portée, en partant du bas. À partir de ce sol, chaque ligne et chaque interligne porte la note suivante."
+      },
+      {
+       "type": "tableau",
+       "title": "Notes de la portée en clé de sol",
+       "rows": [
+        [
+         "Place, de bas en haut",
+         "Lignes",
+         "Interlignes"
+        ],
+        [
+         "1",
+         "mi",
+         "fa"
+        ],
+        [
+         "2",
+         "sol",
+         "la"
+        ],
+        [
+         "3",
+         "si",
+         "do"
+        ],
+        [
+         "4",
+         "ré",
+         "mi"
+        ],
+        [
+         "5",
+         "fa",
+         "—"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Demi-ton et ton",
+       "text": "Le demi-ton est le plus petit écart entre deux touches voisines du piano, noires comprises. Un ton vaut deux demi-tons."
+      },
+      {
+       "type": "propriete",
+       "title": "Demi-tons naturels",
+       "text": "Entre mi et fa, et entre si et do, il y a un demi-ton. Entre les autres notes voisines sans altération, il y a un ton."
+      },
+      {
+       "type": "tableau",
+       "title": "Les altérations",
+       "rows": [
+        [
+         "Signe",
+         "Effet"
+        ],
+        [
+         "dièse ♯",
+         "monte la note d’un demi-ton"
+        ],
+        [
+         "bémol ♭",
+         "baisse la note d’un demi-ton"
+        ],
+        [
+         "bécarre ♮",
+         "annule le dièse ou le bémol"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Mesurer un intervalle",
+       "text": "Combien de tons y a-t-il entre la et do ?",
+       "items": [
+        "De la à si : 1 ton.",
+        "De si à do : 1 demi-ton.",
+        "Total : 1 ton et demi, soit 3 demi-tons. C’est une tierce mineure."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Le nom de l’intervalle compte les notes, départ compris. De la à do : la, si, do, donc trois notes, une tierce."
+      }
+     ]
+    },
+    {
+     "title": "La mineur harmonique",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "La gamme de la mineur naturel ne contient aucune altération : la, si, do, ré, mi, fa, sol, la. Elle utilise les mêmes notes que do majeur, sa gamme relative."
+      },
+      {
+       "type": "definition",
+       "title": "Gamme mineure harmonique",
+       "text": "Gamme mineure dont le septième degré est haussé d’un demi-ton."
+      },
+      {
+       "type": "formule",
+       "title": "La mineur harmonique",
+       "text": "la – si – do – ré – mi – fa – sol♯ – la",
+       "items": [
+        "Écarts : 1 ton, ½ ton, 1 ton, 1 ton, ½ ton, 1 ton ½, ½ ton."
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Sensible",
+       "text": "Septième degré situé à un demi-ton sous la tonique. Il donne envie d’entendre la tonique."
+      },
+      {
+       "type": "exemple",
+       "title": "Trouver la sensible",
+       "text": "Quelle est la sensible de la mineur ?",
+       "items": [
+        "La tonique est la.",
+        "On descend d’un demi-ton : c’est sol♯.",
+        "Sol♯ est la sensible."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Le sol♯ ne se place pas à la clé. On l’écrit devant la note, dans la mesure : c’est une altération accidentelle."
+      }
+     ]
+    },
+    {
+     "title": "Ré mineur harmonique",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Ré mineur a pour gamme relative fa majeur. Les deux ont un bémol à la clé : si♭."
+      },
+      {
+       "type": "formule",
+       "title": "Ré mineur harmonique",
+       "text": "ré – mi – fa – sol – la – si♭ – do♯ – ré",
+       "items": [
+        "Écarts : 1 ton, ½ ton, 1 ton, 1 ton, ½ ton, 1 ton ½, ½ ton."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Comparer les deux gammes",
+       "rows": [
+        [
+         "Gamme",
+         "Armure",
+         "Sensible",
+         "Relative majeure"
+        ],
+        [
+         "la mineur",
+         "rien à la clé",
+         "sol♯",
+         "do majeur"
+        ],
+        [
+         "ré mineur",
+         "si♭",
+         "do♯",
+         "fa majeur"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Construire une gamme mineure harmonique",
+       "items": [
+        "Écris les huit notes dans l’ordre, de tonique à tonique.",
+        "Place les altérations de l’armure.",
+        "Hausse le septième degré d’un demi-ton.",
+        "Vérifie la suite : 1, ½, 1, 1, ½, 1½, ½.",
+        "Chante la fin en ralentissant sur la sensible."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Reconnaître une tonalité",
+       "text": "Une mélodie a un si♭ à la clé, des do♯ dans les mesures et finit sur ré. Quelle est sa tonalité ?",
+       "items": [
+        "Un bémol à la clé : fa majeur ou ré mineur.",
+        "Do♯ est la sensible de ré.",
+        "La fin sur ré confirme : ré mineur."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Regarder seulement l’armure ne suffit pas. Cherche aussi la note finale et la sensible."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "En clé de sol, sol est sur la deuxième ligne.",
+    "Mi-fa et si-do sont des demi-tons naturels.",
+    "Dans le mineur harmonique, le septième degré est haussé d’un demi-ton.",
+    "La mineur harmonique contient sol♯, ré mineur harmonique contient si♭ et do♯.",
+    "Entre le sixième et le septième degré, il y a un ton et demi."
+   ],
+   "glossaire": [
+    {
+     "mot": "Tonique",
+     "sens": "Premier degré d’une gamme, note de repos."
+    },
+    {
+     "mot": "Armure",
+     "sens": "Altérations placées juste après la clé."
+    },
+    {
+     "mot": "Degré",
+     "sens": "Rang d’une note dans la gamme."
+    },
+    {
+     "mot": "Gammes relatives",
+     "sens": "Gamme majeure et gamme mineure qui ont la même armure."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "bepc-mus-gammes-1",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "En clé de sol, quelle note se trouve sur la première ligne, tout en bas de la portée ?",
+     "points": 1,
+     "answer": "mi",
+     "feedback": "Le sol est sur la deuxième ligne. La première ligne, deux notes plus bas, porte le mi."
+    },
+    {
+     "id": "bepc-mus-gammes-2",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Entre quelles notes y a-t-il un demi-ton naturel ?",
+     "points": 1,
+     "options": [
+      "fa et sol",
+      "la et si",
+      "mi et fa"
+     ],
+     "answer": 2,
+     "feedback": "Il n’y a pas de touche noire entre mi et fa. Les autres paires sont séparées d’un ton."
+    },
+    {
+     "id": "bepc-mus-gammes-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Un dièse baisse la note d’un demi-ton.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "Le dièse monte la note d’un demi-ton. C’est le bémol qui la baisse."
+    },
+    {
+     "id": "bepc-mus-gammes-4",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quelle est la note sensible de la mineur harmonique ?",
+     "points": 1,
+     "options": [
+      "sol",
+      "sol♯",
+      "si",
+      "fa♯"
+     ],
+     "answer": 1,
+     "feedback": "La sensible est à un demi-ton sous la tonique la : c’est sol♯."
+    },
+    {
+     "id": "bepc-mus-gammes-5",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quelle altération trouve-t-on à la clé en ré mineur ?",
+     "points": 1,
+     "options": [
+      "do♯",
+      "fa♯",
+      "si♭",
+      "mi♭"
+     ],
+     "answer": 2,
+     "feedback": "Ré mineur et fa majeur sont relatives et partagent si♭. Le do♯ s’écrit dans les mesures."
+    },
+    {
+     "id": "bepc-mus-gammes-6",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Combien de demi-tons séparent la et do, en montant ?",
+     "points": 1,
+     "answer": "3",
+     "feedback": "De la à si : 2 demi-tons. De si à do : 1. Total : 3."
+    },
+    {
+     "id": "bepc-mus-gammes-7",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Dans une gamme mineure harmonique, combien de demi-tons y a-t-il entre le sixième et le septième degré ?",
+     "points": 1,
+     "answer": "3",
+     "feedback": "Par exemple, de fa à sol♯ : fa, fa♯, sol, sol♯, soit 3 demi-tons, un ton et demi."
+    },
+    {
+     "id": "bepc-mus-gammes-8",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "La mineur et do majeur ont la même armure.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "Ces gammes sont relatives : aucune altération à la clé."
+    },
+    {
+     "id": "bepc-mus-gammes-9",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Une mélodie a un bémol à la clé, contient des do♯ et se termine sur ré. Quelle est sa tonalité ?",
+     "points": 2,
+     "options": [
+      "fa majeur",
+      "la mineur",
+      "do majeur",
+      "ré mineur"
+     ],
+     "answer": 3,
+     "feedback": "Le do♯ est la sensible de ré, et la dernière note confirme la tonique ré."
+    },
+    {
+     "id": "bepc-mus-gammes-10",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Quelle suite est la gamme de ré mineur harmonique ?",
+     "points": 2,
+     "options": [
+      "ré mi fa sol la si♭ do♯ ré",
+      "ré mi fa sol la si do ré",
+      "ré mi fa♯ sol la si do♯ ré",
+      "ré mi fa sol la si♭ do ré"
+     ],
+     "answer": 0,
+     "feedback": "On garde si♭ de l’armure et on hausse do en do♯. Avec do naturel, c’est la gamme mineure naturelle ; avec fa♯ et do♯, c’est ré majeur."
+    },
+    {
+     "id": "bepc-mus-gammes-11",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Écris la gamme de la mineur harmonique, puis les écarts entre les notes. Explique le rôle de sol♯.",
+     "points": 5,
+     "solution": [
+      "La, si, do, ré, mi, fa, sol♯, la.",
+      "1 ton, ½ ton, 1 ton, 1 ton, ½ ton, 1 ton ½, ½ ton.",
+      "Sol♯ est la sensible : placée à un demi-ton de la, elle conduit l’oreille vers la tonique."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 40,
+    "contexte": "À Issia, la chorale prépare une mélodie dont voici les dernières notes : la, si♭, do♯, ré. Il y a un si♭ à la clé. Chaque note est une double croche, sauf la dernière reprise de ré, qui est une noire.",
+    "questions": [
+     {
+      "text": "Nomme la tonalité et donne deux indices.",
+      "points": 5,
+      "solution": [
+       "La mélodie est en ré mineur (2 points).",
+       "Le si♭ à la clé et la fin sur ré (2 points).",
+       "Le do♯, sensible de ré, le confirme (1 point)."
+      ]
+     },
+     {
+      "text": "Écris la gamme de ré mineur harmonique en montant.",
+      "points": 4,
+      "solution": [
+       "Ré, mi, fa, sol, la, si♭, do♯, ré (4 points, un point en moins par note fausse)."
+      ]
+     },
+     {
+      "text": "Mesure les intervalles la – si♭, si♭ – do♯ et do♯ – ré.",
+      "points": 6,
+      "solution": [
+       "La – si♭ : un demi-ton (2 points).",
+       "Si♭ – do♯ : un ton et demi, soit 3 demi-tons (2 points).",
+       "Do♯ – ré : un demi-ton (2 points)."
+      ]
+     },
+     {
+      "text": "La noire vaut un temps. Combien de temps dure le groupe des quatre doubles croches ? Cite la gamme relative majeure.",
+      "points": 5,
+      "solution": [
+       "4 × 1/4 = 1 temps (3 points).",
+       "La gamme relative est fa majeur (2 points)."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-mus-chant",
+   "title": "Chanter à deux voix et jouer de la flûte",
+   "theme": "Chanter et jouer",
+   "series": [],
+   "refs": [
+    "D06-P05-01",
+    "D06-P06-01"
+   ],
+   "lessons": [
+    "Repérer deux voix dans un chant choral",
+    "Reconnaître la forme couplet-refrain"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Préparer",
+     "contenu": "sa voix et sa respiration"
+    },
+    {
+     "verbe": "Présenter",
+     "contenu": "l’hymne national ivoirien"
+    },
+    {
+     "verbe": "Chanter",
+     "contenu": "à deux voix"
+    },
+    {
+     "verbe": "Reconnaître",
+     "contenu": "la forme couplet-refrain"
+    },
+    {
+     "verbe": "Jouer",
+     "contenu": "des notes simples à la flûte à bec"
+    }
+   ],
+   "situation": "Le jour de la remise des prix, ta classe ouvre la cérémonie avec l’Abidjanaise à deux voix, puis joue un air populaire à la flûte. À la première répétition, la seconde voix glisse vers la première et les flûtes sifflent. Comment préparer le groupe ?",
+   "sections": [
+    {
+     "title": "L’Abidjanaise à deux voix",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "L’Abidjanaise est l’hymne national de la Côte d’Ivoire depuis 1960, année de l’indépendance. Elle commence par « Salut ô terre d’espérance »."
+      },
+      {
+       "type": "tableau",
+       "title": "Fiche d’identité",
+       "rows": [
+        [
+         "Élément",
+         "Information"
+        ],
+        [
+         "paroles",
+         "Mathieu Ekra, Joachim Bony, Pierre-Marie Coty"
+        ],
+        [
+         "musique",
+         "Pierre-Marie Coty et Pierre-Michel Pango"
+        ],
+        [
+         "caractère",
+         "solennel"
+        ],
+        [
+         "attitude",
+         "debout, dans le calme et le respect"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Polyphonie",
+       "text": "Musique où plusieurs mélodies différentes s’entendent en même temps. Quand tous chantent la même mélodie, on parle d’unisson."
+      },
+      {
+       "type": "methode",
+       "title": "Apprendre un chant à deux voix",
+       "items": [
+        "Tout le monde lit le texte et apprend la première voix.",
+        "Chaque groupe apprend sa partie séparément, sur une syllabe comme « lou ».",
+        "On assemble phrase par phrase, lentement.",
+        "Chacun garde sa ligne et écoute l’autre voix.",
+        "On ajoute les paroles, les nuances et la fin commune."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Chanter à deux voix ne veut pas dire chanter deux textes à la suite. Les voix sont simultanées."
+      }
+     ]
+    },
+    {
+     "title": "Bien utiliser sa voix",
+     "blocks": [
+      {
+       "type": "liste",
+       "title": "S’échauffer",
+       "items": [
+        "relâcher les épaules et la mâchoire",
+        "inspirer sans lever les épaules, souffler longtemps sur « fff »",
+        "glisser du grave vers l’aigu, bouche presque fermée",
+        "chanter cinq notes conjointes en montant, puis en descendant"
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Les nuances",
+       "rows": [
+        [
+         "Signe",
+         "Mot italien",
+         "Sens"
+        ],
+        [
+         "p",
+         "piano",
+         "doux"
+        ],
+        [
+         "mf",
+         "mezzo forte",
+         "moyennement fort"
+        ],
+        [
+         "f",
+         "forte",
+         "fort"
+        ],
+        [
+         "cresc.",
+         "crescendo",
+         "de plus en plus fort"
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Protéger sa voix",
+       "text": "On boit de l’eau, on évite de crier, et on s’arrête dès que la gorge fait mal."
+      },
+      {
+       "type": "attention",
+       "text": "« Fort » ne signifie pas « crié ». Un son fort s’appuie sur le souffle, pas sur la gorge."
+      }
+     ]
+    },
+    {
+     "title": "La chanson populaire et sa forme",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Chanson populaire",
+       "text": "Chanson connue et reprise par un large public. Elle peut être transmise oralement ou avoir un auteur connu."
+      },
+      {
+       "type": "definition",
+       "title": "Couplet et refrain",
+       "text": "Le refrain revient avec les mêmes paroles et la même mélodie. Le couplet garde en général la même mélodie, mais ses paroles changent."
+      },
+      {
+       "type": "exemple",
+       "title": "Coder une forme",
+       "text": "Une chanson commence par le refrain, puis alterne trois couplets et le refrain. Écris sa forme avec R et C.",
+       "items": [
+        "On écrit R, puis C1 R, C2 R, C3 R.",
+        "La forme est R C1 R C2 R C3 R.",
+        "Le refrain est entendu 4 fois."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une phrase répétée deux fois dans un couplet n’est pas forcément un refrain. Le refrain est une partie entière qui revient."
+      }
+     ]
+    },
+    {
+     "title": "La flûte à bec",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "La flûte à bec est un instrument à vent de la famille des bois. L’air frappe un biseau. On bouche les trous pour changer la hauteur du son. La main gauche se place en haut."
+      },
+      {
+       "type": "tableau",
+       "title": "Trois notes de départ",
+       "rows": [
+        [
+         "Note",
+         "Trous bouchés, main gauche"
+        ],
+        [
+         "si",
+         "pouce et index"
+        ],
+        [
+         "la",
+         "pouce, index et majeur"
+        ],
+        [
+         "sol",
+         "pouce, index, majeur et annulaire"
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Boucher plus, descendre",
+       "text": "De si à sol, on ajoute un doigt à chaque note : la colonne d’air s’allonge et le son devient plus grave."
+      },
+      {
+       "type": "methode",
+       "title": "Obtenir un beau son",
+       "items": [
+        "Tiens la flûte devant toi, le dos droit.",
+        "Bouche les trous avec la pulpe des doigts, sans serrer.",
+        "Souffle doucement, comme pour faire trembler une flamme sans l’éteindre.",
+        "Commence chaque note avec la langue : « tu ».",
+        "Nettoie l’instrument et ne le partage pas sans l’avoir désinfecté."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un sifflement vient souvent d’un trou mal bouché ou d’un souffle trop fort."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "L’Abidjanaise est l’hymne national depuis 1960.",
+    "À deux voix, deux mélodies s’entendent en même temps.",
+    "Le refrain revient avec les mêmes paroles, le couplet change de texte.",
+    "On soutient le son avec le souffle, sans forcer la gorge.",
+    "À la flûte, si, la et sol se jouent avec la main gauche."
+   ],
+   "glossaire": [
+    {
+     "mot": "Unisson",
+     "sens": "Tous chantent ou jouent la même mélodie."
+    },
+    {
+     "mot": "Nuance",
+     "sens": "Degré d’intensité du son."
+    },
+    {
+     "mot": "Biseau",
+     "sens": "Bord mince qui met l’air en vibration dans la flûte."
+    },
+    {
+     "mot": "Hymne",
+     "sens": "Chant solennel qui représente un pays ou une institution."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "bepc-mus-chant-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel est le titre de l’hymne national ivoirien ?",
+     "points": 1,
+     "options": [
+      "L’Abidjanaise",
+      "La Bouakéenne",
+      "La Marche du Plateau"
+     ],
+     "answer": 0,
+     "feedback": "L’Abidjanaise est l’hymne de la Côte d’Ivoire depuis 1960."
+    },
+    {
+     "id": "bepc-mus-chant-2",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "À l’unisson, tous les chanteurs chantent la même mélodie.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "Quand les mélodies sont différentes et simultanées, on parle de polyphonie."
+    },
+    {
+     "id": "bepc-mus-chant-3",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Dans une chanson, comment appelle-t-on la partie qui revient avec les mêmes paroles et la même mélodie ?",
+     "points": 1,
+     "answer": "refrain",
+     "feedback": "Le refrain revient identique. Les couplets font avancer l’histoire."
+    },
+    {
+     "id": "bepc-mus-chant-4",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Que veut dire la nuance « f », forte ?",
+     "points": 1,
+     "options": [
+      "doux",
+      "de plus en plus vite",
+      "fort"
+     ],
+     "answer": 2,
+     "feedback": "Forte indique une intensité forte. La vitesse est donnée par le tempo."
+    },
+    {
+     "id": "bepc-mus-chant-5",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Une chanson a la forme refrain, couplet, refrain, couplet, refrain. Combien de fois entend-on le refrain ?",
+     "points": 1,
+     "answer": "3",
+     "feedback": "Le refrain ouvre, revient au milieu et termine la chanson."
+    },
+    {
+     "id": "bepc-mus-chant-6",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "À la flûte à bec, on passe de si à la en ajoutant un doigt. Que fait le son ?",
+     "points": 1,
+     "options": [
+      "il devient plus aigu",
+      "il devient plus grave",
+      "il devient plus long"
+     ],
+     "answer": 1,
+     "feedback": "En bouchant un trou de plus, on allonge la colonne d’air : le son descend."
+    },
+    {
+     "id": "bepc-mus-chant-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Pour chanter plus fort, il faut serrer la gorge.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "L’intensité vient du souffle. Serrer la gorge fatigue la voix et durcit le son."
+    },
+    {
+     "id": "bepc-mus-chant-8",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Deux groupes chantent en même temps deux mélodies différentes qui s’accordent. Comment nomme-t-on ce procédé ?",
+     "points": 1,
+     "options": [
+      "polyphonie",
+      "unisson",
+      "solo"
+     ],
+     "answer": 0,
+     "feedback": "Plusieurs lignes mélodiques simultanées forment une polyphonie. Dans un solo, une personne se détache."
+    },
+    {
+     "id": "bepc-mus-chant-9",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Un refrain dure 20 secondes et un couplet 30 secondes. Combien de secondes dure la forme R C1 R C2 R ?",
+     "points": 2,
+     "answer": "120",
+     "feedback": "3 × 20 = 60 s et 2 × 30 = 60 s, soit 120 s."
+    },
+    {
+     "id": "bepc-mus-chant-10",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Dans un chant à deux voix, la seconde voix finit toujours par chanter la mélodie de la première. Quel travail est le plus utile ?",
+     "points": 2,
+     "options": [
+      "chanter plus vite et plus fort",
+      "supprimer la première voix",
+      "répéter chaque voix seule, puis les assembler lentement"
+     ],
+     "answer": 2,
+     "feedback": "Chaque groupe doit d’abord être sûr de sa ligne. La vitesse et le volume cachent le problème."
+    },
+    {
+     "id": "bepc-mus-chant-11",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Prépare le plan d’une répétition de 30 minutes pour un chant à deux voix. Indique la durée de chaque étape.",
+     "points": 5,
+     "solution": [
+      "5 min : détente, souffle, vocalises.",
+      "5 min : lecture du texte et rappel du sens.",
+      "8 min : travail des voix séparées.",
+      "8 min : assemblage phrase par phrase.",
+      "4 min : chant entier avec nuances, puis bilan.",
+      "Total : 5 + 5 + 8 + 8 + 4 = 30 min."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 45,
+    "contexte": "Au collège de Tabou, 24 élèves préparent un programme : l’Abidjanaise à deux voix, puis une chanson populaire de forme R C1 R C2 R, accompagnée à la flûte par les notes sol, la, si.",
+    "questions": [
+     {
+      "text": "Présente l’Abidjanaise en trois informations exactes.",
+      "points": 5,
+      "solution": [
+       "C’est l’hymne national de la Côte d’Ivoire (2 points).",
+       "Il est en usage depuis 1960 (2 points).",
+       "Son caractère est solennel, ou un auteur exact est cité (1 point)."
+      ]
+     },
+     {
+      "text": "Un tiers des élèves chante la seconde voix. Calcule l’effectif de chaque voix.",
+      "points": 4,
+      "solution": [
+       "Seconde voix : 24 ÷ 3 = 8 élèves (2 points).",
+       "Première voix : 24 − 8 = 16 élèves (2 points)."
+      ]
+     },
+     {
+      "text": "Dis combien de fois on chante le refrain et explique la différence entre couplet et refrain.",
+      "points": 5,
+      "solution": [
+       "Le refrain est chanté 3 fois (2 points).",
+       "Le refrain garde ses paroles, le couplet en change (3 points)."
+      ]
+     },
+     {
+      "text": "Les flûtes montent de sol à si. Explique ce que font les doigts et le son, puis donne un conseil contre les sifflements.",
+      "points": 6,
+      "solution": [
+       "On lève l’annulaire pour la, puis le majeur pour si (2 points).",
+       "Le son devient plus aigu (2 points).",
+       "Bien couvrir les trous et souffler doucement (2 points)."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-mus-masques-fetes",
+   "title": "Musiques de masques, fêtes de générations et rituels",
+   "theme": "Écouter et situer les musiques",
+   "series": [],
+   "refs": [
+    "D06-P05-01",
+    "D06-P06-01"
+   ],
+   "lessons": [],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Situer",
+     "contenu": "les masques wè, dan et gouro"
+    },
+    {
+     "verbe": "Décrire",
+     "contenu": "la place de la musique dans une sortie de masque"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "le rôle d’une fête de génération"
+    },
+    {
+     "verbe": "Rédiger",
+     "contenu": "une fiche d’écoute respectueuse"
+    }
+   ],
+   "situation": "Pendant les vacances, Gisèle assiste à une fête de génération dans un village près d’Abidjan. Son cousin de Zuénoula lui parle du Zaouli, avec ses pas très rapides. Tous deux veulent filmer. Un ancien leur dit : « Demandez d’abord. » Que faut-il savoir pour écouter et comprendre ?",
+   "sections": [
+    {
+     "title": "Des masques qui dansent en musique",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Dans l’ouest et le centre-ouest de la Côte d’Ivoire, un masque n’est pas seulement un visage sculpté. C’est un ensemble : sculpture, costume, danse, parole, musique et public."
+      },
+      {
+       "type": "tableau",
+       "title": "Repères géographiques et musicaux",
+       "rows": [
+        [
+         "Peuple",
+         "Région",
+         "À retenir"
+        ],
+        [
+         "Wè (Guéré et Wobé)",
+         "ouest",
+         "masques aux rôles variés : sagesse, justice, chant, danse, réjouissance"
+        ],
+        [
+         "Dan (Yacouba)",
+         "ouest, région de Man",
+         "masques chanteurs, danseurs, coureurs et danseurs sur échasses"
+        ],
+        [
+         "Gouro",
+         "centre-ouest, Zuénoula, Bouaflé",
+         "Zaouli, Flali, Zamblé"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Le Zaouli est une musique et une danse des communautés gouro. L’UNESCO l’a inscrit en 2017 sur la liste représentative du patrimoine culturel immatériel de l’humanité. Tambours et flûtes dialoguent avec les pas du danseur."
+      },
+      {
+       "type": "definition",
+       "title": "Patrimoine culturel immatériel",
+       "text": "Pratiques, savoirs et expressions vivantes qu’une communauté reconnaît et transmet : chants, danses, fêtes, savoir-faire."
+      },
+      {
+       "type": "attention",
+       "text": "Ne dis pas « déguisement ». Pour beaucoup de communautés, le masque a un statut sacré ou une autorité. L’identité du porteur n’est pas un sujet de curiosité."
+      }
+     ]
+    },
+    {
+     "title": "Les fêtes de générations",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Génération ou classe d’âge",
+       "text": "Groupe de personnes d’âges proches qui franchissent ensemble une étape et reçoivent des responsabilités dans la communauté."
+      },
+      {
+       "type": "p",
+       "text": "Des fêtes de générations existent chez plusieurs peuples du sud : Ébrié (Atchan), Adjoukrou, Akyé, Abouré. Chez les Ébrié, quatre générations se succèdent : Blessoué, Gnando, Dougbo et Tchagba."
+      },
+      {
+       "type": "tableau",
+       "title": "Ce que fait la musique",
+       "rows": [
+        [
+         "Moment",
+         "Rôle de la musique"
+        ],
+        [
+         "préparation",
+         "rassembler, annoncer"
+        ],
+        [
+         "défilé ou danse guerrière",
+         "donner la cadence, montrer le courage"
+        ],
+        [
+         "présentation de la génération",
+         "louer, rappeler l’histoire"
+        ],
+        [
+         "réjouissance",
+         "faire participer le public"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Relier son et fonction",
+       "text": "Un tambour joue une pulsation régulière pendant que la nouvelle génération avance. Quel est son rôle ?",
+       "items": [
+        "La pulsation est régulière et le groupe marche.",
+        "Le tambour coordonne les pas.",
+        "Il annonce aussi l’arrivée au public."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une fête de génération n’est pas un simple anniversaire. Elle concerne tout un groupe et l’organisation du village."
+      }
+     ]
+    },
+    {
+     "title": "Écouter une musique rituelle",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Musique rituelle",
+       "text": "Musique liée à une cérémonie : initiation, funérailles, purification, fête religieuse. Ses gestes et ses moments suivent des règles."
+      },
+      {
+       "type": "tableau",
+       "title": "Familles d’instruments",
+       "rows": [
+        [
+         "Famille",
+         "Ce qui vibre",
+         "Exemples"
+        ],
+        [
+         "membranophones",
+         "une peau",
+         "tambours"
+        ],
+        [
+         "idiophones",
+         "le corps de l’instrument",
+         "balafon, cloche, hochet"
+        ],
+        [
+         "aérophones",
+         "l’air",
+         "flûte, trompe, cor"
+        ],
+        [
+         "cordophones",
+         "une corde",
+         "arc musical, kora"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Remplir une fiche d’écoute",
+       "items": [
+        "Note le lieu, la date, l’occasion et la source.",
+        "Écoute une première fois sans écrire.",
+        "Repère voix et instruments, puis leur famille.",
+        "Décris la pulsation, le tempo, l’alternance entre soliste et chœur.",
+        "Relie ces faits à la fonction, avec l’aide d’une personne de la communauté."
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Chant responsorial",
+       "text": "Chant où un soliste lance une phrase et un chœur lui répond."
+      },
+      {
+       "type": "exemple",
+       "title": "Classer un instrument",
+       "text": "Le balafon a des lames de bois que l’on frappe et des calebasses qui amplifient le son. À quelle famille appartient-il ?",
+       "items": [
+        "Il n’a pas de peau tendue qui produit la note.",
+        "Ce sont les lames elles-mêmes qui vibrent.",
+        "C’est un idiophone."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Certains chants, instruments ou lieux ne sont pas ouverts à tous. On demande l’autorisation avant d’entrer, d’enregistrer ou de publier."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Un masque réunit sculpture, costume, danse, parole et musique.",
+    "Le Zaouli gouro est inscrit au patrimoine immatériel de l’UNESCO depuis 2017.",
+    "La fête de génération donne à un groupe d’âge une place dans la communauté.",
+    "La musique y rassemble, rythme, loue et transmet.",
+    "On classe un instrument selon ce qui vibre.",
+    "On demande toujours l’autorisation avant de filmer un rituel."
+   ],
+   "glossaire": [
+    {
+     "mot": "Idiophone",
+     "sens": "Instrument dont le corps lui-même vibre."
+    },
+    {
+     "mot": "Membranophone",
+     "sens": "Instrument dont une peau tendue vibre."
+    },
+    {
+     "mot": "Soliste",
+     "sens": "Personne qui chante ou joue seule une partie."
+    },
+    {
+     "mot": "Initiation",
+     "sens": "Ensemble d’épreuves et d’enseignements qui marque un passage."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "bepc-mus-masques-fetes-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel peuple pratique le Zaouli ?",
+     "points": 1,
+     "options": [
+      "les Agni",
+      "les Gouro",
+      "les Lobi"
+     ],
+     "answer": 1,
+     "feedback": "Le Zaouli est une musique et une danse des communautés gouro, au centre-ouest."
+    },
+    {
+     "id": "bepc-mus-masques-fetes-2",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "En quelle année le Zaouli a-t-il été inscrit au patrimoine culturel immatériel de l’humanité par l’UNESCO ?",
+     "points": 1,
+     "answer": "2017",
+     "feedback": "L’inscription sur la liste représentative date de 2017."
+    },
+    {
+     "id": "bepc-mus-masques-fetes-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Un tambour à peau est un membranophone.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "La peau, ou membrane, est tendue et vibre quand on la frappe."
+    },
+    {
+     "id": "bepc-mus-masques-fetes-4",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Autour de quelle ville situe-t-on le pays dan ?",
+     "points": 1,
+     "options": [
+      "Man",
+      "Grand-Bassam",
+      "Bondoukou"
+     ],
+     "answer": 0,
+     "feedback": "Les Dan, ou Yacouba, vivent dans l’ouest montagneux, autour de Man."
+    },
+    {
+     "id": "bepc-mus-masques-fetes-5",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Le balafon appartient à quelle famille ?",
+     "points": 1,
+     "options": [
+      "les cordophones",
+      "les membranophones",
+      "les idiophones"
+     ],
+     "answer": 2,
+     "feedback": "Les lames de bois vibrent elles-mêmes. Il n’y a ni corde ni peau à l’origine de la note."
+    },
+    {
+     "id": "bepc-mus-masques-fetes-6",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Une fête de génération célèbre l’anniversaire d’une seule personne.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "Elle concerne un groupe d’âge entier qui reçoit une place et des responsabilités."
+    },
+    {
+     "id": "bepc-mus-masques-fetes-7",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Un soliste chante une phrase, le chœur répond, puis on recommence. Comment appelle-t-on ce chant ?",
+     "points": 1,
+     "options": [
+      "à l’unisson",
+      "responsorial",
+      "instrumental"
+     ],
+     "answer": 1,
+     "feedback": "L’échange entre un soliste et un chœur est un chant responsorial."
+    },
+    {
+     "id": "bepc-mus-masques-fetes-8",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Chez les Ébrié, combien de générations se succèdent, de Blessoué à Tchagba ?",
+     "points": 1,
+     "answer": "4",
+     "feedback": "Ce sont Blessoué, Gnando, Dougbo et Tchagba."
+    },
+    {
+     "id": "bepc-mus-masques-fetes-9",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Quelle conduite est la plus respectueuse avant de filmer une sortie de masque ?",
+     "points": 2,
+     "options": [
+      "demander l’accord des responsables et respecter leurs limites",
+      "filmer de loin sans rien dire",
+      "publier d’abord, demander ensuite"
+     ],
+     "answer": 0,
+     "feedback": "L’accord préalable protège les personnes et ce qui est réservé. Filmer en cachette ne supprime pas le problème."
+    },
+    {
+     "id": "bepc-mus-masques-fetes-10",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Dans une fiche d’écoute, quelle phrase est un fait vérifiable ?",
+     "points": 2,
+     "options": [
+      "Cette musique est bizarre",
+      "Le danseur est sûrement en colère",
+      "Deux tambours et une flûte jouent pendant la danse"
+     ],
+     "answer": 2,
+     "feedback": "On peut réécouter pour compter les instruments. Les autres phrases jugent ou supposent."
+    },
+    {
+     "id": "bepc-mus-masques-fetes-11",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Explique en six lignes pourquoi on ne peut pas réduire un masque à l’objet de bois exposé dans une vitrine.",
+     "points": 5,
+     "solution": [
+      "Le bois sculpté n’est qu’une partie du masque.",
+      "Le costume, la danse et la parole lui donnent sa présence.",
+      "La musique règle ses pas et annonce ses actions.",
+      "Le public et les responsables participent aussi.",
+      "Dans une vitrine, on voit la forme, mais ni le son, ni le mouvement, ni la fonction sociale."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 45,
+    "contexte": "Ton établissement prépare une exposition sonore. Extrait fictif 1 : une flûte et des tambours accompagnent les pas très rapides d’un danseur masqué, en pays gouro. Extrait fictif 2 : un tambour et un chœur accueillent une classe d’âge dans un village ébrié.",
+    "questions": [
+     {
+      "text": "Classe la flûte et le tambour dans leur famille d’instruments en justifiant.",
+      "points": 4,
+      "solution": [
+       "Flûte : aérophone, car l’air vibre (2 points).",
+       "Tambour : membranophone, car une peau vibre (2 points)."
+      ]
+     },
+     {
+      "text": "Propose une danse masquée connue qui pourrait correspondre à l’extrait 1 et donne une information sur elle.",
+      "points": 4,
+      "solution": [
+       "Le Zaouli (2 points).",
+       "Il est pratiqué par les Gouro et inscrit par l’UNESCO en 2017 (2 points)."
+      ]
+     },
+     {
+      "text": "Explique ce qu’est une fête de génération et le rôle de la musique dans l’extrait 2.",
+      "points": 7,
+      "solution": [
+       "Un groupe d’âge est présenté et reçoit une place dans la communauté (4 points).",
+       "La musique annonce, donne la cadence et rassemble (3 points)."
+      ]
+     },
+     {
+      "text": "Écris trois règles de respect pour les élèves qui vont enregistrer.",
+      "points": 5,
+      "solution": [
+       "Demander l’autorisation aux responsables (2 points).",
+       "Accepter qu’une partie reste réservée (2 points).",
+       "Citer le lieu, la date et les personnes qui ont donné leur accord (1 point)."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-mus-messages",
+   "title": "Des chansons pour informer et protéger",
+   "theme": "Chanter et jouer",
+   "series": [],
+   "refs": [
+    "D06-P05-01",
+    "D06-P06-01"
+   ],
+   "lessons": [],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Identifier",
+     "contenu": "le message et le public d’une chanson"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "les enjeux abordés : impôt, mines, drogues, alcool, guerre"
+    },
+    {
+     "verbe": "Écrire",
+     "contenu": "un refrain de sensibilisation"
+    },
+    {
+     "verbe": "Évaluer",
+     "contenu": "l’exactitude d’un message chanté"
+    }
+   ],
+   "situation": "La radio locale de Duékoué offre deux minutes d’antenne à ta classe. Chaque groupe choisit un sujet : l’impôt, les mines antipersonnel, les drogues ou la vie d’un enfant témoin de la guerre. Comment écrire une chanson que l’on retient et qui ne dit rien de faux ?",
+   "sections": [
+    {
+     "title": "Une chanson, un message",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Chanson engagée ou de sensibilisation",
+       "text": "Chanson qui défend une idée ou fait connaître un problème pour changer un comportement."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lien entre musique et message",
+       "rows": [
+        [
+         "Choix musical",
+         "Effet possible"
+        ],
+        [
+         "refrain court et répété",
+         "on mémorise l’essentiel"
+        ],
+        [
+         "tempo modéré",
+         "on comprend les paroles"
+        ],
+        [
+         "mode mineur, nuance douce",
+         "gravité, émotion"
+        ],
+        [
+         "appel et réponse",
+         "le public participe"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Analyser une chanson à message",
+       "items": [
+        "Qui parle, et à qui ?",
+        "Quel problème est raconté ?",
+        "Quel geste est demandé, et dans quelle phrase ?",
+        "Quels choix musicaux renforcent le message ?",
+        "Les faits cités sont-ils exacts ?"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une émotion forte ne prouve pas qu’une information est vraie. Vérifie avant de chanter."
+      }
+     ]
+    },
+    {
+     "title": "L’impôt",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Impôt",
+       "text": "Contribution obligatoire versée à l’État ou aux collectivités pour financer les dépenses publiques."
+      },
+      {
+       "type": "p",
+       "text": "L’impôt aide à payer les écoles, les hôpitaux, les routes, la sécurité et les salaires des agents publics. On ne reçoit pas un service en échange direct de son paiement : on participe à une caisse commune."
+      },
+      {
+       "type": "exemple",
+       "title": "Transformer une idée en refrain",
+       "text": "Idée : l’impôt payé par chacun finance des services pour tous. Écris deux vers simples.",
+       "items": [
+        "On garde un verbe et une image connue.",
+        "« Ma part et ta part, mises en commun, »",
+        "« Ouvrent l’école et soignent quelqu’un. » (texte original)"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "« L’impôt, c’est un cadeau que l’on donne si l’on veut » est faux : il est obligatoire et fixé par la loi."
+      }
+     ]
+    },
+    {
+     "title": "Mines antipersonnel et guerre",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Mine antipersonnel",
+       "text": "Arme cachée dans le sol ou posée dessus, qui explose à cause de la présence ou du contact d’une personne. Elle peut blesser longtemps après la fin d’une guerre."
+      },
+      {
+       "type": "p",
+       "text": "La Convention d’Ottawa, ouverte à la signature en 1997 et entrée en vigueur en 1999, interdit l’emploi, le stockage, la production et le transfert de ces mines. La Côte d’Ivoire en fait partie. La journée internationale de sensibilisation aux mines est le 4 avril."
+      },
+      {
+       "type": "propriete",
+       "title": "Face à un objet suspect",
+       "text": "Je ne touche pas. Je n’avance plus. Je reviens par le même chemin. Je préviens un adulte et les forces de l’ordre."
+      },
+      {
+       "type": "p",
+       "text": "Être témoin en temps de guerre, c’est avoir vu ou vécu des faits graves. Les Conventions de Genève de 1949 protègent notamment les civils, les blessés et les prisonniers. Raconter peut aider la mémoire et la justice, mais personne ne doit être forcé de parler ni être mis en danger."
+      },
+      {
+       "type": "attention",
+       "text": "Dans une chanson, n’utilise pas le vrai nom d’une victime sans son accord. Change les détails qui permettent de la reconnaître."
+      }
+     ]
+    },
+    {
+     "title": "Drogues et alcool",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Dire les faits simplement",
+       "rows": [
+        [
+         "Sujet",
+         "Fait",
+         "Phrase utile"
+        ],
+        [
+         "alcool",
+         "réduit l’attention et les réflexes",
+         "« Qui a bu ne conduit pas »"
+        ],
+        [
+         "drogues",
+         "peuvent créer une dépendance et nuire à la santé",
+         "« Dire non, c’est se protéger »"
+        ],
+        [
+         "aide",
+         "on peut s’en sortir avec un accompagnement",
+         "« Parle à quelqu’un de confiance »"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Écrire un refrain utile",
+       "items": [
+        "Choisis un seul geste : refuser, partir, appeler, parler.",
+        "Écris deux ou quatre vers courts, avec le même nombre de syllabes si possible.",
+        "Place le mot important sur un temps fort.",
+        "Chante-le, puis demande à un camarade ce qu’il a retenu.",
+        "Corrige tout ce qui humilie les malades ou rend le produit attirant."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Placer un mot sur un temps fort",
+       "text": "« Dis non, pars et parle » se chante à 4/4, une syllabe par noire, sauf la dernière syllabe muette. Combien de temps faut-il ?",
+       "items": [
+        "On chante : Dis – non – pars – et – parle.",
+        "Cela fait 5 sons, donc 5 temps.",
+        "La phrase déborde d’une mesure à 4/4 : on peut chanter « pars et » en deux croches pour obtenir 4 temps."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Se moquer d’une personne dépendante ne la soigne pas. Une bonne chanson informe et montre une aide."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Une chanson de sensibilisation vise un public et un geste précis.",
+    "L’impôt est obligatoire et finance les services publics.",
+    "La Convention d’Ottawa interdit les mines antipersonnel.",
+    "Devant un objet suspect : ne pas toucher, revenir sur ses pas, prévenir.",
+    "Un message sur les drogues informe, protège et propose une aide."
+   ],
+   "glossaire": [
+    {
+     "mot": "Sensibiliser",
+     "sens": "Rendre une personne attentive à un problème."
+    },
+    {
+     "mot": "Dépendance",
+     "sens": "Besoin très difficile à contrôler de reprendre un produit."
+    },
+    {
+     "mot": "Civil",
+     "sens": "Personne qui ne participe pas aux combats."
+    },
+    {
+     "mot": "Temps fort",
+     "sens": "Temps accentué de la mesure, en général le premier."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "bepc-mus-messages-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Que finance l’impôt ?",
+     "points": 1,
+     "options": [
+      "seulement les fêtes privées",
+      "des services publics comme les écoles et les routes",
+      "uniquement les commerçants"
+     ],
+     "answer": 1,
+     "feedback": "L’impôt alimente les ressources publiques, qui servent à des dépenses pour la collectivité."
+    },
+    {
+     "id": "bepc-mus-messages-2",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Payer l’impôt est un geste facultatif.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "L’impôt est une contribution obligatoire fixée par la loi."
+    },
+    {
+     "id": "bepc-mus-messages-3",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Tu vois au sol un objet métallique étrange dans une ancienne zone de combats. Que fais-tu ?",
+     "points": 1,
+     "options": [
+      "je ne touche pas, je reviens sur mes pas et je préviens",
+      "je le déplace avec un bâton",
+      "je lance une pierre dessus"
+     ],
+     "answer": 0,
+     "feedback": "Un choc peut provoquer une explosion. S’éloigner par le même chemin et prévenir protège tout le monde."
+    },
+    {
+     "id": "bepc-mus-messages-4",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Quelle ville du Canada a donné son nom à la convention de 1997 qui interdit les mines antipersonnel ?",
+     "points": 1,
+     "answer": "Ottawa",
+     "feedback": "La Convention d’Ottawa a été ouverte à la signature en décembre 1997."
+    },
+    {
+     "id": "bepc-mus-messages-5",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel refrain donne un conseil précis contre l’alcool au volant ?",
+     "points": 1,
+     "options": [
+      "La nuit est belle ce soir",
+      "Buvons à notre santé",
+      "Tu as bu ? Donne tes clés"
+     ],
+     "answer": 2,
+     "feedback": "La première phrase vise une situation et demande un geste qui protège."
+    },
+    {
+     "id": "bepc-mus-messages-6",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Une mine antipersonnel peut encore exploser après la fin de la guerre.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "Elle peut rester active dans le sol pendant des années si elle n’est pas neutralisée par des spécialistes."
+    },
+    {
+     "id": "bepc-mus-messages-7",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Pourquoi place-t-on souvent le message principal dans le refrain ?",
+     "points": 1,
+     "options": [
+      "il est toujours plus grave",
+      "il revient plusieurs fois et se retient mieux",
+      "il ne contient pas de paroles"
+     ],
+     "answer": 1,
+     "feedback": "La répétition aide la mémoire."
+    },
+    {
+     "id": "bepc-mus-messages-8",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Combien d’années séparent la signature (1997) et l’entrée en vigueur (1999) de la Convention d’Ottawa ?",
+     "points": 1,
+     "answer": "2",
+     "feedback": "1999 − 1997 = 2 ans. Il fallait qu’assez d’États la ratifient."
+    },
+    {
+     "id": "bepc-mus-messages-9",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Une chanson raconte l’histoire d’un enfant témoin d’une attaque. Quel choix le protège le mieux ?",
+     "points": 2,
+     "options": [
+      "changer son nom et son village, et obtenir l’accord nécessaire",
+      "donner son nom complet pour faire vrai",
+      "montrer son visage sur l’affiche"
+     ],
+     "answer": 0,
+     "feedback": "On garde le sens du témoignage sans exposer l’enfant à un danger ou à une nouvelle souffrance."
+    },
+    {
+     "id": "bepc-mus-messages-10",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Un refrain de 4 mesures à 4/4 est chanté à 80 noires par minute. Combien de secondes dure-t-il ?",
+     "points": 2,
+     "answer": "12",
+     "feedback": "4 × 4 = 16 noires. 60 ÷ 80 = 0,75 s par noire, et 16 × 0,75 = 12 s."
+    },
+    {
+     "id": "bepc-mus-messages-11",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Écris un refrain original de quatre vers sur la prévention des drogues. Il doit contenir un geste et une aide.",
+     "points": 5,
+     "solution": [
+      "Exemple : « On te tend la main, le piège est dedans, »",
+      "« Tu peux dire non, tu peux dire : attends. »",
+      "« Tourne les talons, va vers la lumière, »",
+      "« Parle à un ami, un prof ou ta mère. »",
+      "On évalue l’exactitude, le geste demandé, l’aide proposée et le rythme."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 45,
+    "contexte": "Une radio de Guiglo diffuse ce refrain original : « Ce fer dans l’herbe, n’y touche pas, / Reviens tranquille dans tes pas, / Appelle un grand, dis-lui l’endroit, / La vie t’attend, protège-toi. »",
+    "questions": [
+     {
+      "text": "Indique le sujet, le public visé et le message principal.",
+      "points": 6,
+      "solution": [
+       "Sujet : les mines et les engins non explosés (2 points).",
+       "Public : surtout les enfants et les habitants (2 points).",
+       "Message : ne pas toucher et prévenir (2 points)."
+      ]
+     },
+     {
+      "text": "Relève trois gestes demandés dans le refrain.",
+      "points": 3,
+      "solution": [
+       "Ne pas toucher, revenir dans ses pas, appeler un adulte (1 point chacun)."
+      ]
+     },
+     {
+      "text": "Propose un tempo, une nuance et une manière de faire participer les auditeurs. Justifie.",
+      "points": 6,
+      "solution": [
+       "Tempo modéré, pour bien comprendre (2 points).",
+       "Nuance moyenne, plus forte sur « n’y touche pas » (2 points).",
+       "Le chœur répète le dernier mot ou le vers principal (2 points)."
+      ]
+     },
+     {
+      "text": "Cite la convention qui interdit les mines antipersonnel et explique en deux phrases son utilité.",
+      "points": 5,
+      "solution": [
+       "La Convention d’Ottawa (2 points).",
+       "Elle interdit d’utiliser, de produire, de stocker et de transférer ces mines, ce qui protège les civils (3 points)."
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
