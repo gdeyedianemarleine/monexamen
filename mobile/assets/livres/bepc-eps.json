@@ -1,0 +1,2494 @@
+{
+ "schema": 1,
+ "level": "BEPC",
+ "subject": "EPS",
+ "title": "EPS · Troisième",
+ "chapters": [
+  {
+   "id": "bepc-eps-preparation",
+   "title": "Préparation générale, échauffement et sécurité",
+   "theme": "Se préparer et s’organiser",
+   "series": [],
+   "refs": [
+    "D08-P07-01"
+   ],
+   "lessons": [
+    "Révision · Lire le calendrier sportif de troisième"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Lire",
+     "contenu": "un calendrier de cycles d’activités"
+    },
+    {
+     "verbe": "Construire",
+     "contenu": "un échauffement progressif"
+    },
+    {
+     "verbe": "Appliquer",
+     "contenu": "les règles de sécurité"
+    },
+    {
+     "verbe": "Réagir",
+     "contenu": "correctement en cas d’accident"
+    }
+   ],
+   "situation": "Lundi, 15 h, au collège de Bouaké. La cour est chaude et Serge veut sprinter tout de suite « pour gagner du temps ». Aminata a oublié son eau, et un caillou traîne sur la piste. Que faut-il régler avant de courir ?",
+   "sections": [
+    {
+     "title": "S’organiser dans l’année",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Cycle",
+       "text": "Suite de séances consacrées à une même activité, avec un objectif et une évaluation."
+      },
+      {
+       "type": "p",
+       "text": "Une planification de troisième peut commencer par une préparation générale, puis enchaîner plusieurs activités. Le calendrier de ton établissement peut être différent : l’ordre dépend des installations, du climat et du professeur."
+      },
+      {
+       "type": "figure",
+       "text": "Exemple d’enchaînement des cycles : préparation générale, gymnastique au sol, endurance, vitesse, lancer de poids, gymnastique au sol, football.",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Préparation générale"
+         },
+         {
+          "label": "Gymnastique au sol"
+         },
+         {
+          "label": "Endurance"
+         },
+         {
+          "label": "Vitesse"
+         },
+         {
+          "label": "Poids"
+         },
+         {
+          "label": "Gymnastique au sol"
+         },
+         {
+          "label": "Football"
+         }
+        ],
+        "cycle": false
+       }
+      },
+      {
+       "type": "definition",
+       "title": "Préparation physique générale",
+       "text": "Travail progressif qui développe les qualités utiles à toutes les activités : endurance, force, vitesse, souplesse, coordination."
+      },
+      {
+       "type": "tableau",
+       "title": "Une qualité, un exemple",
+       "rows": [
+        [
+         "Qualité",
+         "Ce qu’elle permet",
+         "Exemple"
+        ],
+        [
+         "endurance",
+         "maintenir un effort",
+         "trottiner plusieurs minutes"
+        ],
+        [
+         "vitesse",
+         "agir en très peu de temps",
+         "sprinter sur 30 m"
+        ],
+        [
+         "force",
+         "vaincre une résistance",
+         "pousser un poids"
+        ],
+        [
+         "souplesse",
+         "bouger avec amplitude",
+         "se pencher jambes tendues"
+        ],
+        [
+         "coordination",
+         "enchaîner des gestes",
+         "courir puis sauter"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Progresser ne veut pas dire tout augmenter à la fois. On augmente peu à peu la durée ou l’intensité, avec du repos."
+      }
+     ]
+    },
+    {
+     "title": "L’échauffement",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Échauffement",
+       "text": "Activité progressive qui prépare le corps et l’attention à l’effort."
+      },
+      {
+       "type": "liste",
+       "title": "Ses effets",
+       "items": [
+        "le cœur bat plus vite et envoie plus de sang aux muscles",
+        "la température des muscles augmente",
+        "les articulations bougent plus librement",
+        "l’attention se fixe sur l’activité"
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Mener un échauffement",
+       "items": [
+        "Commence par une marche rapide ou un trot léger.",
+        "Mobilise les articulations : chevilles, genoux, hanches, épaules, poignets.",
+        "Ajoute des déplacements : montées de genoux, pas chassés.",
+        "Termine par des gestes de l’activité, lents puis plus vifs.",
+        "Enchaîne sans longue attente."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Adapter la fin de l’échauffement",
+       "text": "Deux groupes ont trottiné. L’un fera du sprint, l’autre du football. Que prévoir pour finir ?",
+       "items": [
+        "Sprint : accélérations progressives sur une courte distance.",
+        "Football : passes courtes et changements de direction.",
+        "La première partie est commune, la fin est spécifique à l’activité."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un étirement forcé sur un muscle froid n’est pas un échauffement. On ne cherche jamais la douleur."
+      }
+     ]
+    },
+    {
+     "title": "Sécurité et premiers réflexes",
+     "blocks": [
+      {
+       "type": "liste",
+       "title": "Avant de pratiquer",
+       "items": [
+        "signaler un problème de santé au professeur",
+        "porter une tenue souple et des chaussures attachées",
+        "retirer montres, bijoux et objets des poches",
+        "boire et se protéger du soleil",
+        "vérifier que le sol est libre et sec"
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Que faire ?",
+       "rows": [
+        [
+         "Situation",
+         "Réaction"
+        ],
+        [
+         "fatigue inhabituelle, vertige, douleur",
+         "arrêter et prévenir le professeur"
+        ],
+        [
+         "choc à la tête",
+         "arrêter l’activité et alerter un adulte, même si tout semble aller mieux"
+        ],
+        [
+         "accident grave",
+         "protéger la zone, alerter, ne pas déplacer le blessé sans nécessité"
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Protéger, alerter, secourir",
+       "text": "On évite d’abord un second accident. On prévient ensuite un adulte et les secours. On fait seulement les gestes que l’on connaît."
+      },
+      {
+       "type": "exemple",
+       "title": "Prévenir utilement",
+       "text": "Un élève tombe et ne peut plus appuyer son pied. Que dire au professeur ?",
+       "items": [
+        "Le lieu : « près de la ligne des 50 mètres ».",
+        "Le fait : « Issa est tombé, il ne peut plus poser le pied droit ».",
+        "Ce qui est déjà fait : « il est assis et quelqu’un reste avec lui »."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Après l’effort vient le retour au calme : on marche, on respire, on boit et on range le matériel."
+      },
+      {
+       "type": "attention",
+       "text": "Ne tire pas sur une articulation douloureuse pour la « remettre en place ». Ce geste peut aggraver la blessure."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Un cycle regroupe les séances d’une même activité.",
+    "L’échauffement va du lent au rapide et du général au spécifique.",
+    "On vérifie sa tenue, son eau et le terrain avant de pratiquer.",
+    "Une douleur ou un malaise impose d’arrêter et de prévenir.",
+    "En cas d’accident : protéger, alerter, secourir."
+   ],
+   "glossaire": [
+    {
+     "mot": "Intensité",
+     "sens": "Niveau d’effort fourni."
+    },
+    {
+     "mot": "Articulation",
+     "sens": "Jonction mobile entre deux os, comme le genou."
+    },
+    {
+     "mot": "Récupération",
+     "sens": "Période pendant laquelle le corps se repose après l’effort."
+    },
+    {
+     "mot": "Retour au calme",
+     "sens": "Fin progressive de la séance."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "bepc-eps-preparation-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Par quoi commence un bon échauffement ?",
+     "points": 1,
+     "options": [
+      "une course lente",
+      "un sprint maximal",
+      "un étirement forcé"
+     ],
+     "answer": 0,
+     "feedback": "On augmente l’effort peu à peu. Un départ brutal surprend les muscles et le cœur."
+    },
+    {
+     "id": "bepc-eps-preparation-2",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "On peut garder ses bijoux pendant une séance de sport.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "Un bijou peut s’accrocher, blesser celui qui le porte ou un camarade."
+    },
+    {
+     "id": "bepc-eps-preparation-3",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quelle qualité permet surtout de maintenir un effort pendant longtemps ?",
+     "points": 1,
+     "options": [
+      "la vitesse",
+      "la souplesse",
+      "l’endurance"
+     ],
+     "answer": 2,
+     "feedback": "L’endurance retarde la fatigue. La vitesse concerne les actions très brèves."
+    },
+    {
+     "id": "bepc-eps-preparation-4",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Quel mot désigne une suite de séances consacrées à une même activité sportive ?",
+     "points": 1,
+     "answer": "cycle",
+     "feedback": "Un cycle a un objectif, plusieurs séances et une évaluation."
+    },
+    {
+     "id": "bepc-eps-preparation-5",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Un échauffement comprend 5 min de trot, 4 min de mobilité articulaire et 6 min d’exercices spécifiques. Combien de minutes dure-t-il ?",
+     "points": 1,
+     "answer": "15",
+     "feedback": "5 + 4 + 6 = 15 min."
+    },
+    {
+     "id": "bepc-eps-preparation-6",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Avant un match de football, quelle fin d’échauffement est la plus adaptée ?",
+     "points": 1,
+     "options": [
+      "roulades sur un tapis",
+      "passes courtes et changements de direction",
+      "repos assis de dix minutes"
+     ],
+     "answer": 1,
+     "feedback": "La fin de l’échauffement reprend les gestes de l’activité. Une longue pause ferait perdre ses effets."
+    },
+    {
+     "id": "bepc-eps-preparation-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Un élève qui a un vertige pendant une course doit terminer son tour avant de prévenir.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "Le vertige est un signal d’alerte. On s’arrête, on se met en sécurité et on prévient."
+    },
+    {
+     "id": "bepc-eps-preparation-8",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Un élève est à terre et la circulation est dense près du terrain. Quelle est la première action ?",
+     "points": 1,
+     "options": [
+      "protéger la zone pour éviter un autre accident",
+      "le relever aussitôt",
+      "rentrer chez soi"
+     ],
+     "answer": 0,
+     "feedback": "Protéger vient avant alerter et secourir. Déplacer un blessé sans nécessité peut aggraver son état."
+    },
+    {
+     "id": "bepc-eps-preparation-9",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Une séance dure 55 min : 12 min d’échauffement, 30 min d’activité, 5 min de bilan, et le reste pour le retour au calme. Combien de minutes reste-t-il ?",
+     "points": 2,
+     "answer": "8",
+     "feedback": "12 + 30 + 5 = 47, puis 55 − 47 = 8 min."
+    },
+    {
+     "id": "bepc-eps-preparation-10",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Un groupe court 10 min la première semaine. Quelle progression est la plus raisonnable ?",
+     "points": 2,
+     "options": [
+      "40 min dès la deuxième semaine",
+      "10 min en accélérant jusqu’à la douleur",
+      "12 min, puis 14 min, avec des jours de repos"
+     ],
+     "answer": 2,
+     "feedback": "On augmente peu à peu et on laisse le corps récupérer."
+    },
+    {
+     "id": "bepc-eps-preparation-11",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Prépare un échauffement de 12 minutes avant une séance de vitesse. Indique la durée et le but de chaque étape.",
+     "points": 5,
+     "solution": [
+      "4 min de trot léger : augmenter doucement le rythme cardiaque.",
+      "3 min de mobilité des chevilles, genoux, hanches et épaules : préparer les articulations.",
+      "3 min de montées de genoux et pas chassés : réveiller la coordination.",
+      "2 min d’accélérations progressives : préparer le sprint.",
+      "Total : 4 + 3 + 3 + 2 = 12 min."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 35,
+    "contexte": "Tu es responsable de l’échauffement de 24 camarades à Daoukro. Il est 14 h, il fait chaud. Le terrain présente un trou près du but. La séance prévoit une course de vitesse.",
+    "questions": [
+     {
+      "text": "Cite quatre vérifications avant de commencer.",
+      "points": 4,
+      "solution": [
+       "Eau, tenue et chaussures, bijoux retirés, état de santé signalé, terrain (1 point par vérification, 4 au maximum)."
+      ]
+     },
+     {
+      "text": "Que fais-tu du trou ?",
+      "points": 3,
+      "solution": [
+       "Je préviens le professeur (1 point).",
+       "On balise la zone ou on change d’espace de course (2 points)."
+      ]
+     },
+     {
+      "text": "Propose un échauffement de 15 minutes en quatre étapes.",
+      "points": 8,
+      "solution": [
+       "5 min de trot léger, 3 min de mobilité, 4 min de déplacements, 3 min d’accélérations progressives (6 points).",
+       "L’ordre est progressif et le total fait 15 min (2 points)."
+      ]
+     },
+     {
+      "text": "Un camarade se tient la cuisse et boite. Rédige ta réaction en trois phrases.",
+      "points": 5,
+      "solution": [
+       "Je lui demande d’arrêter et je l’aide à s’asseoir à l’ombre (2 points).",
+       "Je préviens le professeur en disant où et comment la douleur est apparue (2 points).",
+       "Je ne tire pas sur sa jambe (1 point)."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-eps-courses",
+   "title": "Course longue et course de vitesse",
+   "theme": "Courir et enchaîner",
+   "series": [],
+   "refs": [
+    "D08-P07-02",
+    "D08-P08-01"
+   ],
+   "lessons": [
+    "Révision · Endurance et tours de piste",
+    "Observer un 60 mètres",
+    "Observer la fin d’un 60 mètres",
+    "Révision · Mesurer un sprint et décrire un enchaînement"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Distinguer",
+     "contenu": "endurance et vitesse"
+    },
+    {
+     "verbe": "Calculer",
+     "contenu": "une distance, une vitesse et une allure"
+    },
+    {
+     "verbe": "Décrire",
+     "contenu": "les phases d’un sprint"
+    },
+    {
+     "verbe": "Observer",
+     "contenu": "une course avec une fiche"
+    }
+   ],
+   "situation": "Lors des jeux du collège d’Agnibilékrou, Fatou part très vite sur 1 500 m et marche au troisième tour. Junior, lui, gagne le 60 m mais ralentit deux mètres avant la ligne. Tous deux peuvent progresser. Quels conseils leur donner, chiffres à l’appui ?",
+   "sections": [
+    {
+     "title": "Courir longtemps",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Endurance",
+       "text": "Capacité à maintenir un effort pendant une longue durée."
+      },
+      {
+       "type": "p",
+       "text": "En course longue, on cherche une allure régulière. Un bon repère : pouvoir encore dire une courte phrase. Si le souffle manque dès les premières minutes, l’allure est trop rapide."
+      },
+      {
+       "type": "formule",
+       "title": "Vitesse moyenne",
+       "text": "vitesse = distance ÷ durée",
+       "items": [
+        "Distance en m et durée en s : vitesse en m/s. Distance en km et durée en h : vitesse en km/h."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Calculer une distance",
+       "text": "Sur une boucle de 250 m, une élève fait 7 tours complets et 100 m. Quelle distance a-t-elle courue ?",
+       "items": [
+        "7 × 250 = 1 750 m.",
+        "1 750 + 100 = 1 850 m."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Calculer une vitesse",
+       "text": "Elle a couru ces 1 850 m en 10 min. Quelle est sa vitesse moyenne en km/h ?",
+       "items": [
+        "1 850 m = 1,85 km.",
+        "10 min = 1/6 h.",
+        "1,85 × 6 = 11,1 km/h."
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Réussir une course longue",
+       "items": [
+        "Pars à l’allure que tu peux garder.",
+        "Relâche les épaules et respire régulièrement.",
+        "Prends ton temps de passage à chaque tour.",
+        "Accélère seulement à la fin, si tu te sens bien.",
+        "Marche quelques minutes après l’arrivée."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Le tour le plus rapide ne donne pas toujours la meilleure course. Un départ trop vite se paie plus tard."
+      }
+     ]
+    },
+    {
+     "title": "Courir vite",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Sprint",
+       "text": "Course de courte distance réalisée à la vitesse maximale."
+      },
+      {
+       "type": "tableau",
+       "title": "Les phases d’un 60 m",
+       "rows": [
+        [
+         "Phase",
+         "Ce que l’on observe"
+        ],
+        [
+         "départ et réaction",
+         "réponse rapide au signal"
+        ],
+        [
+         "mise en action",
+         "corps incliné, appuis puissants"
+        ],
+        [
+         "pleine vitesse",
+         "buste redressé, genoux montés, bras actifs"
+        ],
+        [
+         "finition",
+         "allure maintenue jusqu’après la ligne"
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "La fin de la course",
+       "text": "On arrête le chronomètre quand le torse du coureur atteint le plan vertical de la ligne d’arrivée. Ni la main ni le pied ne comptent."
+      },
+      {
+       "type": "exemple",
+       "title": "Mesurer un sprint",
+       "text": "Un élève court 60 m en 8 s. Quelle est sa vitesse moyenne ?",
+       "items": [
+        "60 ÷ 8 = 7,5.",
+        "Sa vitesse moyenne est de 7,5 m/s, soit 27 km/h, car 7,5 × 3,6 = 27."
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Règles et sécurité",
+       "items": [
+        "rester dans son couloir",
+        "attendre le signal, sous peine de faux départ",
+        "laisser un espace libre après l’arrivée pour ralentir",
+        "ne pas traverser la piste pendant une course"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "S’arrêter sur la ligne, c’est ralentir avant. On vise un repère placé quelques mètres plus loin."
+      }
+     ]
+    },
+    {
+     "title": "Observer avec des chiffres",
+     "blocks": [
+      {
+       "type": "figure",
+       "text": "Distance parcourue en fonction du temps. Awa court à allure constante : 200 m par minute, soit 1 000 m en 5 min. Bilé part plus vite, 600 m en 2 min, puis ralentit et atteint aussi 1 000 m en 5 min.",
+       "figure": {
+        "kind": "courbe",
+        "x": "temps (min)",
+        "y": "distance (m)",
+        "curves": [
+         {
+          "label": "Awa",
+          "points": [
+           [
+            0,
+            0
+           ],
+           [
+            1,
+            200
+           ],
+           [
+            2,
+            400
+           ],
+           [
+            3,
+            600
+           ],
+           [
+            4,
+            800
+           ],
+           [
+            5,
+            1000
+           ]
+          ]
+         },
+         {
+          "label": "Bilé",
+          "points": [
+           [
+            0,
+            0
+           ],
+           [
+            1,
+            320
+           ],
+           [
+            2,
+            600
+           ],
+           [
+            3,
+            750
+           ],
+           [
+            4,
+            880
+           ],
+           [
+            5,
+            1000
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "type": "p",
+       "text": "Les deux courses ont la même distance et la même durée, donc la même vitesse moyenne. Pourtant, leur gestion est différente : la courbe d’Awa est une droite, celle de Bilé s’incline moins à la fin."
+      },
+      {
+       "type": "methode",
+       "title": "Tenir une fiche d’observation",
+       "items": [
+        "Note la distance, la durée et les conditions.",
+        "Relève un temps à chaque tour.",
+        "Décris un geste visible : bras, appuis, buste.",
+        "Donne un seul conseil prioritaire."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Mesurer la régularité",
+       "text": "Les tours durent 80 s, 84 s et 90 s. Quel est l’écart entre le plus rapide et le plus lent ?",
+       "items": [
+        "90 − 80 = 10 s.",
+        "L’écart est de 10 s : l’élève a ralenti. Il peut partir un peu moins vite."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une moyenne cache les variations. Deux élèves de même moyenne n’ont pas forcément couru de la même façon."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "En endurance, on cherche une allure régulière que l’on peut garder.",
+    "Vitesse = distance ÷ durée ; 1 m/s = 3,6 km/h.",
+    "Un sprint enchaîne départ, mise en action, pleine vitesse et finition.",
+    "Le chronomètre s’arrête quand le torse atteint la ligne.",
+    "On garde de l’espace après l’arrivée pour ralentir."
+   ],
+   "glossaire": [
+    {
+     "mot": "Allure",
+     "sens": "Temps mis pour une distance donnée, ou rythme de course."
+    },
+    {
+     "mot": "Couloir",
+     "sens": "Bande de piste réservée à un coureur."
+    },
+    {
+     "mot": "Faux départ",
+     "sens": "Départ avant le signal."
+    },
+    {
+     "mot": "Appui",
+     "sens": "Moment où le pied pousse sur le sol."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "bepc-eps-courses-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quelle partie du corps compte pour l’arrivée d’une course de vitesse ?",
+     "points": 1,
+     "options": [
+      "la main",
+      "le torse",
+      "le pied"
+     ],
+     "answer": 1,
+     "feedback": "Le chronomètre s’arrête quand le torse atteint le plan vertical de la ligne."
+    },
+    {
+     "id": "bepc-eps-courses-2",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Dans une course longue, il vaut mieux partir à sa vitesse maximale.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "On s’épuise vite. Une allure régulière permet de mieux gérer toute la distance."
+    },
+    {
+     "id": "bepc-eps-courses-3",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Un élève fait 6 tours d’une boucle de 200 m. Quelle distance a-t-il courue, en mètres ?",
+     "points": 1,
+     "answer": "1200",
+     "feedback": "6 × 200 = 1 200 m."
+    },
+    {
+     "id": "bepc-eps-courses-4",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Dans quelle phase du sprint le corps est-il incliné vers l’avant avec des appuis puissants ?",
+     "points": 1,
+     "options": [
+      "la mise en action",
+      "la pleine vitesse",
+      "la finition"
+     ],
+     "answer": 0,
+     "feedback": "L’inclinaison aide à accélérer. Le buste se redresse ensuite."
+    },
+    {
+     "id": "bepc-eps-courses-5",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Une élève court 60 m en 10 s. Quelle est sa vitesse moyenne en m/s ?",
+     "points": 1,
+     "answer": "6",
+     "feedback": "60 ÷ 10 = 6 m/s."
+    },
+    {
+     "id": "bepc-eps-courses-6",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Un coureur parcourt 2 km en 12 min à allure constante. Quelle est sa vitesse en km/h ?",
+     "points": 1,
+     "answer": "10",
+     "feedback": "12 min = 1/5 h, donc 2 × 5 = 10 km/h.",
+     "indice": "Combien de fois 12 min dans une heure ?"
+    },
+    {
+     "id": "bepc-eps-courses-7",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Trois tours durent 75 s, 76 s et 75 s. Comment qualifier cette course ?",
+     "points": 1,
+     "options": [
+      "très irrégulière",
+      "impossible à juger",
+      "régulière"
+     ],
+     "answer": 2,
+     "feedback": "L’écart maximal est d’une seconde : l’allure est presque constante."
+    },
+    {
+     "id": "bepc-eps-courses-8",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Prévoir un espace libre après la ligne d’arrivée est une règle de sécurité utile.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "Le coureur ne peut pas s’arrêter net. Il a besoin de place pour ralentir."
+    },
+    {
+     "id": "bepc-eps-courses-9",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Un élève doit courir 1 500 m à 3 m/s. Combien de secondes lui faut-il ?",
+     "points": 2,
+     "answer": "500",
+     "feedback": "Durée = distance ÷ vitesse = 1 500 ÷ 3 = 500 s, soit 8 min 20 s."
+    },
+    {
+     "id": "bepc-eps-courses-10",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Un sprinteur atteint 8 m/s à 40 m, puis passe la ligne à 6 m/s. Quel conseil est le plus juste ?",
+     "points": 2,
+     "options": [
+      "s’arrêter pile sur la ligne",
+      "viser un repère placé après la ligne et garder ses bras actifs",
+      "partir plus lentement"
+     ],
+     "answer": 1,
+     "feedback": "La vitesse chute à la fin. Continuer à courir au-delà de la ligne aide à maintenir l’allure."
+    },
+    {
+     "id": "bepc-eps-courses-11",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Deux élèves courent 1 200 m en 6 min. Le premier passe à 600 m en 3 min, le second en 2 min 20 s. Compare leur gestion de course.",
+     "points": 5,
+     "solution": [
+      "Les deux ont la même vitesse moyenne : 1 200 ÷ 360 ≈ 3,3 m/s.",
+      "Le premier court les deux moitiés en 3 min : il est régulier.",
+      "Le second court la seconde moitié en 6 min − 2 min 20 s = 3 min 40 s.",
+      "Il a ralenti de 1 min 20 s entre les deux moitiés.",
+      "Il devrait partir moins vite pour garder des réserves."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 40,
+    "contexte": "Au collège de Vavoua, deux relevés sont affichés. Course longue : Léa parcourt 1 600 m en 8 min, avec quatre tours de 400 m en 1 min 50 s, 1 min 55 s, 2 min 05 s et 2 min 10 s. Vitesse : Paul court 60 m en 7,5 s.",
+    "questions": [
+     {
+      "text": "Vérifie la durée totale de Léa.",
+      "points": 3,
+      "solution": [
+       "110 + 115 + 125 + 130 = 480 s (2 points).",
+       "480 s = 8 min (1 point)."
+      ]
+     },
+     {
+      "text": "Calcule la vitesse moyenne de Léa en km/h et celle de Paul en m/s.",
+      "points": 6,
+      "solution": [
+       "Léa : 1,6 km en 8 min, soit 1,6 × 60 ÷ 8 = 12 km/h (3 points).",
+       "Paul : 60 ÷ 7,5 = 8 m/s (3 points)."
+      ]
+     },
+     {
+      "text": "Décris la gestion de course de Léa et donne un conseil.",
+      "points": 5,
+      "solution": [
+       "Chaque tour est plus lent que le précédent : 20 s d’écart entre le premier et le dernier (3 points).",
+       "Elle peut courir le premier tour vers 2 min et rester régulière (2 points)."
+      ]
+     },
+     {
+      "text": "Cite les phases d’un sprint et deux règles de sécurité ou de course.",
+      "points": 6,
+      "solution": [
+       "Départ, mise en action, pleine vitesse, finition (4 points).",
+       "Rester dans son couloir, laisser une zone libre après l’arrivée (2 points)."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-eps-gymnastique",
+   "title": "La gymnastique au sol",
+   "theme": "Courir et enchaîner",
+   "series": [],
+   "refs": [
+    "D08-P08-01",
+    "D08-P07-01"
+   ],
+   "lessons": [
+    "Révision · Mesurer un sprint et décrire un enchaînement"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Classer",
+     "contenu": "les éléments en familles"
+    },
+    {
+     "verbe": "Décrire",
+     "contenu": "une roulade et un équilibre"
+    },
+    {
+     "verbe": "Composer",
+     "contenu": "un enchaînement"
+    },
+    {
+     "verbe": "Assurer",
+     "contenu": "la sécurité et l’aide"
+    }
+   ],
+   "situation": "Ta classe présente un enchaînement de cinq éléments à la fête du collège de Bongouanou. Rokia sait faire une roulade, un équilibre sur un pied et un saut, mais elle marque un arrêt entre chaque geste. Comment transformer trois gestes en un vrai enchaînement ?",
+   "sections": [
+    {
+     "title": "Les familles d’éléments",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Gymnastique au sol",
+       "text": "Activité où l’on présente, sur tapis ou praticable, un enchaînement de mouvements maîtrisés, jugé sur sa réalisation et sa composition."
+      },
+      {
+       "type": "tableau",
+       "title": "Classer les éléments",
+       "rows": [
+        [
+         "Famille",
+         "Exemples"
+        ],
+        [
+         "rotations avant ou arrière",
+         "roulade avant, roulade arrière"
+        ],
+        [
+         "renversements",
+         "roue, appui tendu renversé (ATR)"
+        ],
+        [
+         "équilibres",
+         "planche, équilibre sur un pied, chandelle"
+        ],
+        [
+         "sauts",
+         "saut extension, saut groupé, saut avec demi-tour"
+        ],
+        [
+         "souplesse",
+         "pont, écart facial"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Équilibre",
+       "text": "Position tenue sans déplacement. Le corps reste stable quand son poids se projette au-dessus de la surface d’appui."
+      },
+      {
+       "type": "attention",
+       "text": "Un saut n’est pas une rotation, sauf s’il contient un tour. Classe un élément selon son action principale."
+      }
+     ]
+    },
+    {
+     "title": "Réaliser et aider",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "La roulade avant",
+       "items": [
+        "Pars accroupi, mains à plat, doigts vers l’avant.",
+        "Rentre le menton vers la poitrine et arrondis le dos.",
+        "Pousse sur les jambes, pose l’arrière des épaules, jamais le sommet de la tête.",
+        "Roule groupé et relève-toi sans les mains."
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "L’équilibre sur un pied",
+       "items": [
+        "Fixe un point devant toi.",
+        "Gaine le ventre et tends la jambe d’appui.",
+        "Ouvre les bras pour ajuster.",
+        "Tiens la position avant de repartir."
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Gainage",
+       "text": "Contraction des muscles du tronc qui garde le corps ferme et aligné."
+      },
+      {
+       "type": "liste",
+       "title": "Sécurité",
+       "items": [
+        "travailler sur des tapis en bon état et bien joints",
+        "s’échauffer les poignets, les épaules, le cou et les chevilles",
+        "attendre que le tapis soit libre",
+        "ne tenter un élément nouveau qu’avec le professeur",
+        "le pareur se place près de l’exécutant et l’aide au bassin ou aux épaules, selon la consigne"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Trouver l’erreur",
+       "text": "Une élève roule de travers et a mal au cou. Que corriger en premier ?",
+       "items": [
+        "Elle a sans doute posé la tête au lieu des épaules.",
+        "On arrête et on prévient le professeur à cause de la douleur.",
+        "Après avis, on reprend plus bas : menton rentré, dos rond, poussée égale des deux mains."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Parer n’est pas soulever à la place de l’autre. On accompagne et on protège."
+      }
+     ]
+    },
+    {
+     "title": "Composer un enchaînement",
+     "blocks": [
+      {
+       "type": "propriete",
+       "title": "Un enchaînement réussi",
+       "text": "Il a un début et une fin nets, varie les familles, relie les éléments sans arrêt inutile et occupe l’espace."
+      },
+      {
+       "type": "tableau",
+       "title": "Un exemple",
+       "rows": [
+        [
+         "Ordre",
+         "Élément",
+         "Liaison"
+        ],
+        [
+         "1",
+         "position de départ",
+         "deux pas"
+        ],
+        [
+         "2",
+         "roulade avant",
+         "se relever"
+        ],
+        [
+         "3",
+         "saut extension",
+         "réception fléchie"
+        ],
+        [
+         "4",
+         "équilibre sur un pied, tenu 3 s",
+         "un pas"
+        ],
+        [
+         "5",
+         "roue",
+         "pas chassé, position finale"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Composer",
+       "items": [
+        "Choisis des éléments que tu maîtrises.",
+        "Alterne rotation, équilibre, saut.",
+        "Dessine ton parcours sur le tapis.",
+        "Travaille les liaisons, puis l’ensemble.",
+        "Fais-toi observer par un camarade."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Calculer une note fictive",
+       "text": "Barème inventé : composition 6 points, exécution 10 points, liaisons 4 points. Un élève obtient 5, 7 et 3. Quelle est sa note ?",
+       "items": [
+        "5 + 7 + 3 = 15.",
+        "Il obtient 15 sur 20."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Ajouter un élément difficile mal maîtrisé fait souvent perdre plus de points qu’il n’en rapporte, et augmente le risque."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Les éléments se classent en rotations, renversements, équilibres, sauts et souplesse.",
+    "En roulade avant, on rentre le menton et on pose les épaules, pas la tête.",
+    "Le gainage stabilise le corps.",
+    "Un enchaînement a un début, des liaisons et une fin.",
+    "On apprend un élément nouveau avec le professeur, sur tapis."
+   ],
+   "glossaire": [
+    {
+     "mot": "Parade",
+     "sens": "Aide et protection apportées pendant un mouvement."
+    },
+    {
+     "mot": "ATR",
+     "sens": "Appui tendu renversé : équilibre sur les mains, corps à la verticale."
+    },
+    {
+     "mot": "Liaison",
+     "sens": "Passage d’un élément à un autre."
+    },
+    {
+     "mot": "Réception",
+     "sens": "Reprise de contact avec le sol après un saut."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "bepc-eps-gymnastique-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "À quelle famille appartient la roulade avant ?",
+     "points": 1,
+     "options": [
+      "les rotations",
+      "les équilibres",
+      "les sauts"
+     ],
+     "answer": 0,
+     "feedback": "Le corps tourne vers l’avant en roulant sur le dos."
+    },
+    {
+     "id": "bepc-eps-gymnastique-2",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Pendant une roulade avant, on pose le sommet de la tête au sol.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "On rentre le menton et on pose l’arrière des épaules pour protéger la nuque."
+    },
+    {
+     "id": "bepc-eps-gymnastique-3",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel élément est un équilibre ?",
+     "points": 1,
+     "options": [
+      "le saut groupé",
+      "la roulade arrière",
+      "la planche"
+     ],
+     "answer": 2,
+     "feedback": "La planche est une position tenue sur un pied. Les deux autres sont des mouvements."
+    },
+    {
+     "id": "bepc-eps-gymnastique-4",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Comment appelle-t-on le passage entre deux éléments d’un enchaînement ?",
+     "points": 1,
+     "answer": "liaison",
+     "feedback": "Une bonne liaison évite les arrêts inutiles."
+    },
+    {
+     "id": "bepc-eps-gymnastique-5",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Après un saut, comment se réceptionner ?",
+     "points": 1,
+     "options": [
+      "jambes raides",
+      "sur les deux pieds, genoux fléchis",
+      "sur les talons, buste en arrière"
+     ],
+     "answer": 1,
+     "feedback": "Fléchir les genoux amortit le choc et aide à garder l’équilibre."
+    },
+    {
+     "id": "bepc-eps-gymnastique-6",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Barème fictif : composition 4 points sur 6, exécution 8 sur 10, liaisons 3 sur 4. Quelle est la note sur 20 ?",
+     "points": 1,
+     "answer": "15",
+     "feedback": "4 + 8 + 3 = 15."
+    },
+    {
+     "id": "bepc-eps-gymnastique-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Le pareur protège et accompagne son camarade sans faire le mouvement à sa place.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "Il se place près de lui et suit la consigne du professeur."
+    },
+    {
+     "id": "bepc-eps-gymnastique-8",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel enchaînement varie le mieux les familles ?",
+     "points": 1,
+     "options": [
+      "roulade avant, planche, saut extension",
+      "roulade avant, roulade avant, roulade avant",
+      "planche, chandelle, équilibre sur un pied"
+     ],
+     "answer": 0,
+     "feedback": "Il contient une rotation, un équilibre et un saut. Les autres restent dans une seule famille."
+    },
+    {
+     "id": "bepc-eps-gymnastique-9",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Un enchaînement de 40 s comprend 5 éléments de 4 s chacun. Combien de secondes restent pour les liaisons et les positions de début et de fin ?",
+     "points": 2,
+     "answer": "20",
+     "feedback": "5 × 4 = 20 s, puis 40 − 20 = 20 s."
+    },
+    {
+     "id": "bepc-eps-gymnastique-10",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Un élève maîtrise la roue une fois sur cinq. L’évaluation est demain. Quel choix est le plus sage ?",
+     "points": 2,
+     "options": [
+      "tenter la roue sans tapis",
+      "ajouter deux roues de plus",
+      "présenter une roulade bien faite à sa place"
+     ],
+     "answer": 2,
+     "feedback": "Un élément sûr garde la qualité et la sécurité. La roue se travaillera plus tard avec le professeur."
+    },
+    {
+     "id": "bepc-eps-gymnastique-11",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Compose un enchaînement de cinq éléments avec au moins trois familles. Écris les liaisons.",
+     "points": 5,
+     "solution": [
+      "Départ debout, bras levés.",
+      "Roulade avant, je me relève et fais deux pas.",
+      "Saut extension, réception fléchie.",
+      "Planche tenue 3 s, je repose le pied et avance.",
+      "Chandelle, je roule vers l’avant pour revenir debout.",
+      "Saut avec demi-tour, position finale immobile.",
+      "Tout enchaînement réalisable, varié et relié est accepté."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 35,
+    "contexte": "Un groupe d’Arrah montre cet enchaînement : roulade avant, arrêt de 4 s, roulade avant, arrêt de 3 s, saut groupé avec réception jambes raides, planche tenue 1 s, sortie en marchant.",
+    "questions": [
+     {
+      "text": "Classe les éléments présentés par famille.",
+      "points": 4,
+      "solution": [
+       "Rotations : les deux roulades avant (2 points).",
+       "Saut : saut groupé. Équilibre : planche (2 points)."
+      ]
+     },
+     {
+      "text": "Relève trois défauts de l’enchaînement.",
+      "points": 6,
+      "solution": [
+       "Arrêts inutiles, réception raide, planche trop courte, pas de position finale (2 points par défaut, 6 au maximum)."
+      ]
+     },
+     {
+      "text": "Réécris un enchaînement amélioré.",
+      "points": 6,
+      "solution": [
+       "Position de départ, roulade avant, pas, saut groupé avec réception fléchie, planche tenue 3 s, chandelle, position finale (6 points)."
+      ]
+     },
+     {
+      "text": "Donne quatre règles de sécurité pour l’atelier.",
+      "points": 4,
+      "solution": [
+       "Tapis joints, échauffement, tapis libre, pareur bien placé (1 point chacune)."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-eps-lutte-judo",
+   "title": "Les duels : lutte africaine ou judo",
+   "theme": "S’opposer et sauter",
+   "series": [],
+   "refs": [
+    "D08-P09-01"
+   ],
+   "lessons": [
+    "Tenir une fiche d’observation en activité de duel"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Expliquer",
+     "contenu": "le but et l’esprit d’un duel"
+    },
+    {
+     "verbe": "Appliquer",
+     "contenu": "les règles de sécurité"
+    },
+    {
+     "verbe": "Distinguer",
+     "contenu": "attaque, défense et contrôle"
+    },
+    {
+     "verbe": "Observer",
+     "contenu": "un combat avec une grille"
+    }
+   ],
+   "situation": "À la fête du village, près de Tengréla, un vieux lutteur salue son adversaire avant et après le combat. « Sans lui, je ne peux pas lutter », dit-il. Au collège, deux élèves se jettent l’un sur l’autre dès que le professeur a le dos tourné. Quelle est la différence entre un duel sportif et une bagarre ?",
+   "sections": [
+    {
+     "title": "Un duel avec des règles",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Sport de combat de préhension",
+       "text": "Activité où deux adversaires se saisissent pour se déséquilibrer, se faire tomber ou se contrôler, sans se frapper."
+      },
+      {
+       "type": "tableau",
+       "title": "Deux activités",
+       "rows": [
+        [
+         "Critère",
+         "Lutte africaine",
+         "Judo"
+        ],
+        [
+         "origine",
+         "traditions de nombreux peuples d’Afrique",
+         "Japon, fondé par Jigoro Kano en 1882"
+        ],
+        [
+         "espace",
+         "aire de sable, de terre souple ou tapis",
+         "tatami"
+        ],
+        [
+         "tenue",
+         "variable selon le lieu",
+         "judogi, veste, pantalon et ceinture"
+        ],
+        [
+         "but fréquent",
+         "amener l’adversaire au sol selon la règle annoncée",
+         "projeter, immobiliser ou obtenir l’abandon, selon l’âge et le règlement"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Les règles de la lutte africaine changent d’une région à l’autre. Avant un combat, on dit donc clairement comment on gagne, combien de temps dure la reprise et ce qui est interdit."
+      },
+      {
+       "type": "propriete",
+       "title": "Respect",
+       "text": "On salue avant et après. On protège son partenaire pendant la chute. On arrête dès le signal de l’arbitre."
+      },
+      {
+       "type": "attention",
+       "text": "La force ne suffit pas. L’équilibre, le placement et le bon moment comptent autant."
+      }
+     ]
+    },
+    {
+     "title": "Déséquilibrer, chuter, contrôler",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Déséquilibre",
+       "text": "Situation où le poids du corps sort de la surface formée par les appuis."
+      },
+      {
+       "type": "tableau",
+       "title": "Les actions du duel",
+       "rows": [
+        [
+         "Action",
+         "Exemple"
+        ],
+        [
+         "se déplacer",
+         "pas glissés, sans croiser les pieds"
+        ],
+        [
+         "saisir",
+         "prise autorisée sur la tenue ou le corps"
+        ],
+        [
+         "attaquer",
+         "tirer ou pousser puis placer sa jambe ou sa hanche"
+        ],
+        [
+         "défendre",
+         "esquiver, abaisser le bassin, changer d’appui"
+        ],
+        [
+         "contrôler",
+         "tenir l’adversaire au sol sans l’étouffer"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Apprendre à chuter",
+       "items": [
+        "Commence près du sol, sur tapis, avec le professeur.",
+        "Rentre le menton.",
+        "Arrondis le dos et répartis le choc.",
+        "Au judo, frappe le tatami avec le bras allongé, paume vers le bas.",
+        "Ne pose jamais la main tendue derrière toi pour te retenir."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Utiliser la réaction de l’autre",
+       "text": "Tu pousses, ton adversaire repousse vers toi. Que peux-tu faire ?",
+       "items": [
+        "Il porte son poids vers l’avant.",
+        "Tu cesses de pousser et tu tires dans la même direction.",
+        "Son propre élan aide à le déséquilibrer."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Se rattraper sur un bras tendu peut blesser le poignet ou le coude."
+      }
+     ]
+    },
+    {
+     "title": "Sécurité, arbitrage, observation",
+     "blocks": [
+      {
+       "type": "liste",
+       "title": "Interdits à l’école",
+       "items": [
+        "coups, morsures, griffures, doigts dans les yeux",
+        "étranglements et torsions d’articulation",
+        "saisie du cou, des cheveux ou des oreilles",
+        "projection hors de l’aire prévue",
+        "combat entre élèves de gabarits très différents"
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Trois mots du judo",
+       "rows": [
+        [
+         "Mot",
+         "Sens"
+        ],
+        [
+         "hajime",
+         "commencez"
+        ],
+        [
+         "matte",
+         "arrêtez"
+        ],
+        [
+         "ippon",
+         "avantage maximal qui met fin au combat"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Observer un duel",
+       "items": [
+        "Note seulement ce que tu vois.",
+        "Compte les tentatives d’attaque et les réussites.",
+        "Repère les déplacements et les sorties de zone.",
+        "Relève les fautes signalées par l’arbitre.",
+        "Donne un conseil respectueux."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Calculer une réussite",
+       "text": "Relevé fictif : Kader tente 8 attaques et en réussit 2. Quel est son taux de réussite ?",
+       "items": [
+        "2 ÷ 8 = 0,25.",
+        "Son taux de réussite est de 25 %."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "« Il a eu peur » est une interprétation. « Il a reculé quatre fois jusqu’à la limite » est une observation."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Un duel sportif a des règles, un arbitre et du respect.",
+    "On déséquilibre en faisant sortir le poids des appuis.",
+    "On chute menton rentré, dos rond, sans tendre le bras derrière soi.",
+    "Coups, étranglements et torsions sont interdits à l’école.",
+    "Au judo, « matte » demande d’arrêter aussitôt."
+   ],
+   "glossaire": [
+    {
+     "mot": "Tatami",
+     "sens": "Surface de tapis où l’on pratique le judo."
+    },
+    {
+     "mot": "Judogi",
+     "sens": "Tenue du judoka."
+    },
+    {
+     "mot": "Esquive",
+     "sens": "Déplacement qui évite une attaque."
+    },
+    {
+     "mot": "Gabarit",
+     "sens": "Taille et poids d’une personne."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "bepc-eps-lutte-judo-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Que fait-on au signal « matte » en judo ?",
+     "points": 1,
+     "options": [
+      "on commence le combat",
+      "on arrête immédiatement",
+      "on salue le public"
+     ],
+     "answer": 1,
+     "feedback": "« Matte » interrompt le combat. « Hajime » le lance."
+    },
+    {
+     "id": "bepc-eps-lutte-judo-2",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Dans un duel scolaire, les coups sont autorisés si l’adversaire est d’accord.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "L’accord de l’adversaire ne change pas la règle : les activités de préhension excluent les coups."
+    },
+    {
+     "id": "bepc-eps-lutte-judo-3",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel sport de combat a été fondé au Japon par Jigoro Kano ?",
+     "points": 1,
+     "options": [
+      "le judo",
+      "la lutte africaine",
+      "la boxe"
+     ],
+     "answer": 0,
+     "feedback": "Jigoro Kano a fondé le judo en 1882."
+    },
+    {
+     "id": "bepc-eps-lutte-judo-4",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Quel mot japonais donne le signal du début d’un combat de judo ?",
+     "points": 1,
+     "answer": "hajime",
+     "feedback": "« Hajime » signifie « commencez »."
+    },
+    {
+     "id": "bepc-eps-lutte-judo-5",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Que fait-on pour bien se protéger dans une chute arrière ?",
+     "points": 1,
+     "options": [
+      "tendre une main derrière soi",
+      "regarder le plafond, tête en arrière",
+      "rentrer le menton et arrondir le dos"
+     ],
+     "answer": 2,
+     "feedback": "Le menton rentré éloigne la tête du sol. La main tendue risque de se blesser."
+    },
+    {
+     "id": "bepc-eps-lutte-judo-6",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Relevé fictif : une lutteuse tente 10 attaques et en réussit 4. Quel est son taux de réussite, en % ?",
+     "points": 1,
+     "answer": "40",
+     "feedback": "4 ÷ 10 = 0,40, soit 40 %."
+    },
+    {
+     "id": "bepc-eps-lutte-judo-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Abaisser son bassin aide à rester stable.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "Le poids est plus près du sol et les appuis écartés résistent mieux à la poussée."
+    },
+    {
+     "id": "bepc-eps-lutte-judo-8",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Ton adversaire repousse fort vers toi. Quelle action utilise sa réaction ?",
+     "points": 1,
+     "options": [
+      "lui donner un coup de pied",
+      "le tirer dans le sens de sa poussée",
+      "croiser les pieds"
+     ],
+     "answer": 1,
+     "feedback": "Son poids va déjà vers l’avant. On accompagne ce mouvement pour le déséquilibrer."
+    },
+    {
+     "id": "bepc-eps-lutte-judo-9",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Quelle note d’observateur est un fait ?",
+     "points": 2,
+     "options": [
+      "Il est sorti trois fois de la zone",
+      "Il n’aime pas la lutte",
+      "Il est moins courageux"
+     ],
+     "answer": 0,
+     "feedback": "On peut compter les sorties. Les deux autres phrases jugent la personne."
+    },
+    {
+     "id": "bepc-eps-lutte-judo-10",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Un tournoi de lutte réunit 8 élèves par élimination directe : le perdant sort. Combien de combats faut-il pour désigner le vainqueur ?",
+     "points": 2,
+     "answer": "7",
+     "feedback": "Chaque combat élimine un élève. Il faut en éliminer 7. On compte 4 + 2 + 1 = 7 combats.",
+     "indice": "Combien d’élèves doivent être éliminés ?"
+    },
+    {
+     "id": "bepc-eps-lutte-judo-11",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Explique en six lignes environ la différence entre un duel sportif et une bagarre.",
+     "points": 5,
+     "solution": [
+      "Le duel a un but fixé, des règles connues et une durée.",
+      "Un arbitre contrôle et peut l’arrêter.",
+      "Les adversaires se saluent et se protègent.",
+      "Les coups et gestes dangereux sont interdits.",
+      "La bagarre naît de la colère, n’a ni règle ni arbitre et cherche à faire mal."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 40,
+    "contexte": "Le professeur te confie l’organisation d’un atelier de lutte pour six élèves sur une aire de sable. Relevé fictif d’un combat : A tente 5 attaques, 2 réussies ; B tente 4 attaques, 2 réussies ; B sort deux fois de la zone.",
+    "questions": [
+     {
+      "text": "Cite quatre vérifications avant les combats.",
+      "points": 4,
+      "solution": [
+       "Sable propre et sans objet, bijoux retirés, ongles courts, gabarits proches, limites visibles (1 point par vérification, 4 au maximum)."
+      ]
+     },
+     {
+      "text": "Rédige trois règles claires, dont une sur la façon de gagner.",
+      "points": 6,
+      "solution": [
+       "Gagne celui qui amène l’autre à poser le dos au sol de façon contrôlée (2 points).",
+       "Coups, étranglements et torsions interdits (2 points).",
+       "Arrêt immédiat au signal (2 points)."
+      ]
+     },
+     {
+      "text": "Calcule le taux de réussite de A et de B.",
+      "points": 4,
+      "solution": [
+       "A : 2 ÷ 5 = 40 % (2 points).",
+       "B : 2 ÷ 4 = 50 % (2 points)."
+      ]
+     },
+     {
+      "text": "Donne à chacun un conseil fondé sur le relevé, avec des mots respectueux.",
+      "points": 6,
+      "solution": [
+       "A : mieux préparer ses attaques en déséquilibrant d’abord (3 points).",
+       "B : garder ses appuis et se déplacer vers le centre pour éviter les sorties (3 points)."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-eps-sauts",
+   "title": "Les sauts : hauteur, longueur et triple saut",
+   "theme": "S’opposer et sauter",
+   "series": [],
+   "refs": [
+    "D08-P09-01",
+    "D08-P10-01"
+   ],
+   "lessons": [
+    "Révision · Identifier les phases d’un mouvement",
+    "Révision · Comparer longueur et triple saut",
+    "Les appuis du triple saut",
+    "Triple saut • décoder les empreintes"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Nommer",
+     "contenu": "les quatre phases d’un saut"
+    },
+    {
+     "verbe": "Distinguer",
+     "contenu": "longueur, triple saut et hauteur"
+    },
+    {
+     "verbe": "Mesurer",
+     "contenu": "et valider un essai"
+    },
+    {
+     "verbe": "Appliquer",
+     "contenu": "les règles de sécurité"
+    }
+   ],
+   "situation": "Au bac à sable du collège de Dabou, Éric saute très loin, mais son pied dépasse la ligne. Sa camarade saute moins loin, sans mordre. « C’est moi qui gagne ! » dit Éric. Qui a raison, et comment un élan mieux réglé peut-il l’aider ?",
+   "sections": [
+    {
+     "title": "Les phases communes",
+     "blocks": [
+      {
+       "type": "figure",
+       "text": "Quatre phases dans l’ordre : course d’élan, appel, envol ou franchissement, réception.",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Élan"
+         },
+         {
+          "label": "Appel"
+         },
+         {
+          "label": "Envol"
+         },
+         {
+          "label": "Réception"
+         }
+        ],
+        "cycle": false
+       }
+      },
+      {
+       "type": "tableau",
+       "title": "Le rôle de chaque phase",
+       "rows": [
+        [
+         "Phase",
+         "Rôle"
+        ],
+        [
+         "élan",
+         "prendre de la vitesse et arriver placé"
+        ],
+        [
+         "appel ou impulsion",
+         "pousser sur un pied pour quitter le sol"
+        ],
+        [
+         "envol",
+         "garder l’équilibre et préparer l’arrivée"
+        ],
+        [
+         "réception",
+         "amortir et terminer sans danger"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Pied d’appel",
+       "text": "Pied qui donne la dernière poussée avant l’envol."
+      },
+      {
+       "type": "methode",
+       "title": "Régler son élan",
+       "items": [
+        "Cours plusieurs fois sans sauter, toujours avec le même départ.",
+        "Un camarade marque l’endroit où tombe ton pied d’appel.",
+        "Si le pied tombe trop loin, recule la marque de départ d’autant. S’il tombe trop près, avance-la.",
+        "Recommence jusqu’à trois passages réguliers."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Corriger une marque",
+       "text": "Ton pied d’appel dépasse la ligne de 30 cm. Que fais-tu de ta marque de départ ?",
+       "items": [
+        "Le pied arrive 30 cm trop loin.",
+        "On recule la marque de 30 cm.",
+        "Avec les mêmes foulées, l’appel tombe à la bonne place."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Raccourcir la dernière foulée au hasard fait perdre de la vitesse. Il vaut mieux régler le départ."
+      }
+     ]
+    },
+    {
+     "title": "Longueur et triple saut",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Comparer",
+       "rows": [
+        [
+         "Critère",
+         "Longueur",
+         "Triple saut"
+        ],
+        [
+         "nombre de bonds",
+         "1",
+         "3"
+        ],
+        [
+         "ordre des appuis",
+         "appel, puis réception à deux pieds",
+         "même pied, puis autre pied, puis deux pieds"
+        ],
+        [
+         "nom des bonds",
+         "saut",
+         "cloche-pied, foulée bondissante, saut"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Écrire les appuis",
+       "text": "Une élève fait son appel avec le pied gauche au triple saut. Écris les appuis.",
+       "items": [
+        "Premier bond, cloche-pied : elle retombe sur le gauche.",
+        "Deuxième bond, foulée bondissante : elle retombe sur le droit.",
+        "Troisième bond, saut : elle se reçoit sur les deux pieds.",
+        "Suite : gauche, gauche, droit, deux pieds."
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Mesurer un essai",
+       "text": "On mesure depuis la marque la plus proche de la ligne d’appel laissée par le corps dans le sable, jusqu’à la ligne, perpendiculairement."
+      },
+      {
+       "type": "liste",
+       "title": "Essai non valable",
+       "items": [
+        "le pied dépasse la ligne d’appel",
+        "le sauteur revient en marchant dans le bac vers la ligne",
+        "au triple saut, l’ordre des appuis n’est pas respecté"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "La marque la plus éloignée ne compte pas. Si tu tombes en arrière sur la main, la distance se mesure à la trace de la main."
+      }
+     ]
+    },
+    {
+     "title": "Saut en hauteur",
+     "blocks": [
+      {
+       "type": "propriete",
+       "title": "Règles simples",
+       "text": "L’appel se fait sur un seul pied. L’essai est manqué si la barre tombe à cause du sauteur. Trois échecs de suite éliminent le concurrent."
+      },
+      {
+       "type": "tableau",
+       "title": "Deux techniques",
+       "rows": [
+        [
+         "Technique",
+         "Principe",
+         "Condition"
+        ],
+        [
+         "ciseau",
+         "les jambes passent l’une après l’autre, buste droit",
+         "réception surveillée"
+        ],
+        [
+         "fosbury",
+         "passage de dos, réception sur le haut du dos",
+         "seulement avec un gros tapis adapté et un professeur"
+        ]
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Sécurité",
+       "items": [
+        "bac ratissé, sans caillou ni objet",
+        "un seul sauteur à la fois, après le signal",
+        "tapis adapté au saut en hauteur, bien placé",
+        "râteau posé loin du bac, dents vers le sol"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Lire un concours de hauteur",
+       "text": "O signifie réussi, X manqué. À 1,20 m : O. À 1,25 m : X O. À 1,30 m : X X X. Quelle est la performance ?",
+       "items": [
+        "La dernière hauteur franchie est 1,25 m, au deuxième essai.",
+        "Trois échecs de suite à 1,30 m arrêtent le concours.",
+        "La performance est 1,25 m."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "On n’essaie jamais une réception sur le dos dans le sable ou sur un tapis mince."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Un saut enchaîne élan, appel, envol et réception.",
+    "Au triple saut : même pied, autre pied, deux pieds.",
+    "On mesure depuis la trace la plus proche de la ligne d’appel.",
+    "En hauteur, l’appel se fait sur un seul pied.",
+    "Trois échecs de suite éliminent en hauteur.",
+    "La zone de réception doit être préparée et libre."
+   ],
+   "glossaire": [
+    {
+     "mot": "Mordre",
+     "sens": "Dépasser la ligne d’appel avec le pied."
+    },
+    {
+     "mot": "Cloche-pied",
+     "sens": "Bond où l’on retombe sur le pied qui a poussé."
+    },
+    {
+     "mot": "Impulsion",
+     "sens": "Poussée qui permet de quitter le sol."
+    },
+    {
+     "mot": "Bac de réception",
+     "sens": "Zone de sable où arrive le sauteur."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "bepc-eps-sauts-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel est l’ordre des phases d’un saut ?",
+     "points": 1,
+     "options": [
+      "appel, élan, réception, envol",
+      "envol, élan, appel, réception",
+      "élan, appel, envol, réception"
+     ],
+     "answer": 2,
+     "feedback": "On prend de la vitesse, on pousse, on vole, puis on se reçoit."
+    },
+    {
+     "id": "bepc-eps-sauts-2",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Combien de bonds comporte un triple saut ?",
+     "points": 1,
+     "answer": "3",
+     "feedback": "Cloche-pied, foulée bondissante, puis saut."
+    },
+    {
+     "id": "bepc-eps-sauts-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "En saut en hauteur, l’appel peut se faire sur les deux pieds.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "Le règlement impose un appel sur un seul pied."
+    },
+    {
+     "id": "bepc-eps-sauts-4",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Un sauteur en longueur dépasse la ligne d’appel. Que devient son essai ?",
+     "points": 1,
+     "options": [
+      "il compte pour moitié",
+      "il est non valable",
+      "il est mesuré depuis son pied"
+     ],
+     "answer": 1,
+     "feedback": "L’essai est dit mordu : il n’est pas mesuré."
+    },
+    {
+     "id": "bepc-eps-sauts-5",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Au triple saut, un élève fait l’appel du pied droit. Sur quel pied retombe-t-il à la fin du deuxième bond ?",
+     "points": 1,
+     "options": [
+      "le gauche",
+      "le droit",
+      "les deux pieds"
+     ],
+     "answer": 0,
+     "feedback": "Suite : appel droit, premier bond sur le droit, deuxième bond sur le gauche, puis réception à deux pieds."
+    },
+    {
+     "id": "bepc-eps-sauts-6",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Au saut en longueur, deux traces se trouvent à 3,85 m et 3,60 m de la ligne d’appel. Quelle distance mesure-t-on, en mètres ?",
+     "points": 1,
+     "answer": "3,60",
+     "feedback": "On retient la trace la plus proche de la ligne : 3,60 m."
+    },
+    {
+     "id": "bepc-eps-sauts-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Si le pied d’appel arrive 20 cm après la ligne, on recule la marque de départ de 20 cm.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "Toute la course est décalée vers l’arrière et le pied tombe 20 cm plus tôt."
+    },
+    {
+     "id": "bepc-eps-sauts-8",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Les trois bonds d’un triple saut mesurent 3,20 m, 2,60 m et 3,10 m, bout à bout. Quelle est la distance totale, en mètres ?",
+     "points": 1,
+     "answer": "8,90",
+     "feedback": "3,20 + 2,60 + 3,10 = 8,90 m."
+    },
+    {
+     "id": "bepc-eps-sauts-9",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Résultats en hauteur, O réussi et X manqué. 1,15 m : O. 1,20 m : X X O. 1,25 m : X X X. Quelle est la performance ?",
+     "points": 2,
+     "options": [
+      "1,25 m",
+      "1,15 m",
+      "1,20 m"
+     ],
+     "answer": 2,
+     "feedback": "1,20 m est franchi au troisième essai. Les trois échecs à 1,25 m terminent le concours."
+    },
+    {
+     "id": "bepc-eps-sauts-10",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Un élève réussit en longueur 3,90 m, puis un essai mordu à 4,30 m, puis 4,05 m. Quelle est sa performance, en mètres ?",
+     "points": 2,
+     "answer": "4,05",
+     "feedback": "L’essai mordu ne compte pas. Le meilleur essai valable est 4,05 m."
+    },
+    {
+     "id": "bepc-eps-sauts-11",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Les empreintes d’un triple saut sont : appel gauche, gauche, gauche, deux pieds. Explique l’erreur et propose un exercice sur une ligne tracée au sol.",
+     "points": 4,
+     "solution": [
+      "Le deuxième bond doit finir sur l’autre pied, donc le droit.",
+      "La suite correcte est : gauche, gauche, droit, deux pieds.",
+      "Exercice : marcher puis bondir doucement en disant « même, autre, deux ».",
+      "On augmente la vitesse seulement quand l’ordre est sûr."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 40,
+    "contexte": "Concours scolaire à Lakota. Longueur, Myriam : 3,75 m ; mordu ; 3,95 m. Longueur, Joël : 3,80 m ; 3,70 m ; 3,90 m. Au triple saut, les bonds de Joël mesurent 3,00 m, 2,40 m et 2,90 m.",
+    "questions": [
+     {
+      "text": "Donne la performance de chacun en longueur et le classement.",
+      "points": 5,
+      "solution": [
+       "Myriam : 3,95 m (2 points). Joël : 3,90 m (2 points).",
+       "Myriam est première (1 point)."
+      ]
+     },
+     {
+      "text": "Calcule la distance de Joël au triple saut.",
+      "points": 3,
+      "solution": [
+       "3,00 + 2,40 + 2,90 = 8,30 m (3 points)."
+      ]
+     },
+     {
+      "text": "Joël fait son appel du pied droit. Écris la suite correcte des appuis.",
+      "points": 4,
+      "solution": [
+       "Droit, droit, gauche, deux pieds (4 points)."
+      ]
+     },
+     {
+      "text": "Myriam a mordu de 15 cm. Explique la correction de son élan.",
+      "points": 4,
+      "solution": [
+       "Elle recule sa marque de départ de 15 cm (2 points).",
+       "Elle vérifie sur plusieurs courses avec les mêmes foulées (2 points)."
+      ]
+     },
+     {
+      "text": "Cite quatre consignes de sécurité pour l’aire de saut.",
+      "points": 4,
+      "solution": [
+       "Sable ratissé, un seul sauteur, départ au signal, râteau éloigné et dents vers le sol (1 point chacune)."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-eps-poids-football",
+   "title": "Lancer de poids et football",
+   "theme": "Lancer et jouer collectivement",
+   "series": [],
+   "refs": [
+    "D08-P11-01"
+   ],
+   "lessons": [
+    "Révision · Observer un lancer et une passe",
+    "Lire les résultats d’un concours de poids",
+    "Se démarquer dans un jeu collectif"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Décrire",
+     "contenu": "un lancer de poids valable"
+    },
+    {
+     "verbe": "Lire",
+     "contenu": "les résultats d’un concours"
+    },
+    {
+     "verbe": "Appliquer",
+     "contenu": "les règles essentielles du football"
+    },
+    {
+     "verbe": "Choisir",
+     "contenu": "une passe et se démarquer"
+    }
+   ],
+   "situation": "Samedi, le collège d’Anyama organise deux ateliers. Au poids, un élève traverse l’aire pour ramasser son engin pendant qu’un autre se prépare. Au football, tous courent derrière le ballon et personne n’est libre. Quelles règles et quels choix changeraient tout ?",
+   "sections": [
+    {
+     "title": "Le lancer de poids",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Lancer de poids",
+       "text": "Épreuve d’athlétisme où l’on pousse d’une seule main un engin lourd et rond, le plus loin possible dans un secteur."
+      },
+      {
+       "type": "methode",
+       "title": "Pousser le poids",
+       "items": [
+        "Pose l’engin à la base des doigts, puis contre le cou, sous la mâchoire.",
+        "Garde le coude écarté, jamais collé au corps.",
+        "Fléchis les jambes, dos vers la zone de lancer.",
+        "Pousse d’abord avec les jambes, puis tourne le tronc.",
+        "Termine par l’extension du bras et bloque l’équilibre dans le cercle."
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Essai valable",
+       "text": "Le poids tombe dans le secteur. Le lanceur ne sort pas avant la chute de l’engin, puis il sort par la moitié arrière du cercle. Le bord supérieur du butoir ne doit pas être touché."
+      },
+      {
+       "type": "liste",
+       "title": "Sécurité",
+       "items": [
+        "personne dans le secteur pendant un lancer",
+        "le lancer se fait au signal du professeur",
+        "on va chercher les poids tous ensemble, après l’autorisation",
+        "on rapporte l’engin en marchant, on ne le relance pas",
+        "on utilise la masse fixée par le professeur"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Lire une fiche de poids",
+       "text": "Résultats : 7,20 m ; X ; 7,45 m. X signifie essai nul. Quelle est la performance ?",
+       "items": [
+        "L’essai nul ne compte pas.",
+        "Entre 7,20 m et 7,45 m, le meilleur est 7,45 m."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Le poids se pousse, il ne se lance pas comme une balle. L’amener derrière l’épaule rend l’essai nul et peut blesser l’épaule ou le coude."
+      }
+     ]
+    },
+    {
+     "title": "Le football : règles essentielles",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Repères du jeu à onze",
+       "rows": [
+        [
+         "Règle",
+         "Contenu"
+        ],
+        [
+         "joueurs",
+         "11 par équipe, dont un gardien"
+        ],
+        [
+         "durée chez les adultes",
+         "2 périodes de 45 minutes"
+        ],
+        [
+         "but",
+         "le ballon franchit entièrement la ligne, entre les poteaux et sous la barre"
+        ],
+        [
+         "main",
+         "interdite volontairement aux joueurs de champ"
+        ],
+        [
+         "carton jaune, carton rouge",
+         "avertissement, exclusion"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Position de hors-jeu",
+       "text": "Dans le camp adverse, un attaquant est plus près de la ligne de but adverse que le ballon et que l’avant-dernier adversaire. Il est sanctionné s’il participe à l’action quand un partenaire lui joue le ballon."
+      },
+      {
+       "type": "p",
+       "text": "Il n’y a pas de hors-jeu sur une passe reçue directement d’une rentrée de touche, d’un coup de pied de but ou d’un corner. À l’école, le nombre de joueurs, le terrain et la durée peuvent être réduits : on applique la règle annoncée."
+      },
+      {
+       "type": "attention",
+       "text": "Un ballon posé sur la ligne n’est pas un but. Il doit la dépasser en entier."
+      }
+     ]
+    },
+    {
+     "title": "Passer et se démarquer",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Se démarquer",
+       "text": "Se déplacer pour devenir libre et recevoir le ballon dans de bonnes conditions."
+      },
+      {
+       "type": "definition",
+       "title": "Démarquage en appui et en soutien",
+       "text": "L’appui se situe vers l’avant du porteur. Le soutien se place derrière ou à côté, pour offrir une solution sûre."
+      },
+      {
+       "type": "methode",
+       "title": "Choisir une passe",
+       "items": [
+        "Lève la tête avant de recevoir le ballon.",
+        "Repère un partenaire libre et une trajectoire ouverte.",
+        "Passe au sol, dans sa course, avec l’intérieur du pied.",
+        "Bouge aussitôt après ta passe."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Trois solutions",
+       "text": "Bakary a le ballon. Un partenaire est à 6 m, libre. Un autre est à 20 m, entre deux défenseurs. Que faire ?",
+       "items": [
+        "La passe longue risque d’être interceptée.",
+        "La passe courte arrive à un joueur libre.",
+        "Le bon choix est la passe à 6 m, puis un déplacement."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Mesurer les passes",
+       "text": "Relevé fictif : 25 passes, 18 réussies. Quel est le taux de réussite ?",
+       "items": [
+        "18 ÷ 25 = 0,72.",
+        "Le taux est de 72 %."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Courir vers le porteur du ballon amène aussi ton défenseur. S’écarter crée souvent plus d’espace."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Le poids se pousse d’une main, depuis le cou.",
+    "On ne va chercher les engins qu’après l’autorisation.",
+    "La performance au poids est le meilleur essai valable.",
+    "Au football, le but compte quand tout le ballon a franchi la ligne.",
+    "Se démarquer, c’est offrir une solution au porteur."
+   ],
+   "glossaire": [
+    {
+     "mot": "Secteur",
+     "sens": "Zone où l’engin doit tomber."
+    },
+    {
+     "mot": "Butoir",
+     "sens": "Pièce fixée à l’avant du cercle de lancer."
+    },
+    {
+     "mot": "Porteur",
+     "sens": "Joueur qui a le ballon."
+    },
+    {
+     "mot": "Interception",
+     "sens": "Prise du ballon pendant une passe adverse."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "bepc-eps-poids-football-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Où place-t-on le poids avant de pousser ?",
+     "points": 1,
+     "options": [
+      "derrière la tête, bras tendu",
+      "contre le cou, sous la mâchoire",
+      "sur l’avant-bras"
+     ],
+     "answer": 1,
+     "feedback": "L’engin part du cou et se pousse d’une seule main. Derrière l’épaule, le geste devient dangereux et l’essai est nul."
+    },
+    {
+     "id": "bepc-eps-poids-football-2",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Combien de joueurs, gardien compris, une équipe de football aligne-t-elle au début d’un match à onze ?",
+     "points": 1,
+     "answer": "11",
+     "feedback": "Dix joueurs de champ et un gardien."
+    },
+    {
+     "id": "bepc-eps-poids-football-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Au football, le but est accordé si la moitié du ballon a franchi la ligne.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "Le ballon doit franchir la ligne en entier."
+    },
+    {
+     "id": "bepc-eps-poids-football-4",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quand peut-on ramasser les poids ?",
+     "points": 1,
+     "options": [
+      "quand le professeur l’autorise, tous les lancers étant terminés",
+      "dès que son propre poids tombe",
+      "entre deux lancers, en courant"
+     ],
+     "answer": 0,
+     "feedback": "Un engin en l’air ne peut pas être arrêté. Le secteur reste vide jusqu’au signal."
+    },
+    {
+     "id": "bepc-eps-poids-football-5",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Trois essais au poids donnent 6,80 m, un essai nul et 7,10 m. Quelle est la performance, en mètres ?",
+     "points": 1,
+     "answer": "7,10",
+     "feedback": "On garde le meilleur essai valable : 7,10 m."
+    },
+    {
+     "id": "bepc-eps-poids-football-6",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Au football, une équipe réussit 24 passes sur 30. Quel est son taux de réussite, en % ?",
+     "points": 1,
+     "answer": "80",
+     "feedback": "24 ÷ 30 = 0,8, soit 80 %."
+    },
+    {
+     "id": "bepc-eps-poids-football-7",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Le porteur du ballon est pressé et personne n’est libre devant. Quelle aide est la plus utile ?",
+     "points": 1,
+     "options": [
+      "tous les partenaires autour de lui",
+      "un partenaire immobile caché derrière un défenseur",
+      "un soutien derrière lui"
+     ],
+     "answer": 2,
+     "feedback": "Le soutien offre une passe de sécurité et permet de changer de côté."
+    },
+    {
+     "id": "bepc-eps-poids-football-8",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Un joueur qui reçoit directement le ballon d’une rentrée de touche peut être sanctionné pour hors-jeu.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "Il n’y a pas de hors-jeu sur une passe reçue directement d’une rentrée de touche."
+    },
+    {
+     "id": "bepc-eps-poids-football-9",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Un lanceur réalise 8 m, puis sort par l’avant du cercle. Quelle décision prend-on ?",
+     "points": 2,
+     "options": [
+      "l’essai compte 8 m",
+      "l’essai est nul",
+      "on enlève 1 m"
+     ],
+     "answer": 1,
+     "feedback": "Il doit sortir par la moitié arrière. La sortie par l’avant annule l’essai."
+    },
+    {
+     "id": "bepc-eps-poids-football-10",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Une équipe tente 40 passes et en réussit 70 %. Combien de passes sont manquées ?",
+     "points": 2,
+     "answer": "12",
+     "feedback": "Réussies : 40 × 70 ÷ 100 = 28. Manquées : 40 − 28 = 12."
+    },
+    {
+     "id": "bepc-eps-poids-football-11",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Rédige un conseil pour une équipe où tous les joueurs suivent le ballon. Utilise « appui », « soutien » et « espace ».",
+     "points": 5,
+     "solution": [
+      "Écartez-vous pour agrandir l’espace de jeu.",
+      "Un joueur se propose en appui, vers l’avant.",
+      "Un autre reste en soutien, derrière le porteur.",
+      "Après chaque passe, le passeur se déplace.",
+      "Le porteur a ainsi deux solutions et les défenseurs doivent se séparer."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 45,
+    "contexte": "Rencontre à Bingerville. Poids, essais de Sonia : 6,90 m ; 7,30 m ; X. Essais d’Alima : X ; 7,25 m ; 7,05 m. Football, équipe verte : 50 passes, 38 réussies ; équipe blanche : 40 passes, 32 réussies.",
+    "questions": [
+     {
+      "text": "Classe les deux lanceuses et justifie.",
+      "points": 4,
+      "solution": [
+       "Sonia : 7,30 m. Alima : 7,25 m (2 points).",
+       "Sonia est première grâce au meilleur essai valable (2 points)."
+      ]
+     },
+     {
+      "text": "Décris trois étapes correctes du geste au poids.",
+      "points": 4,
+      "solution": [
+       "Engin contre le cou, jambes fléchies, poussée des jambes puis extension du bras (3 points).",
+       "L’ordre est respecté (1 point)."
+      ]
+     },
+     {
+      "text": "Calcule le taux de réussite des passes de chaque équipe et compare.",
+      "points": 6,
+      "solution": [
+       "Verte : 38 ÷ 50 = 76 % (2 points).",
+       "Blanche : 32 ÷ 40 = 80 % (2 points).",
+       "L’équipe blanche est plus précise, même si elle a réussi moins de passes au total (2 points)."
+      ]
+     },
+     {
+      "text": "Donne deux règles de sécurité au poids et deux conseils de démarquage au football.",
+      "points": 6,
+      "solution": [
+       "Secteur vide, ramassage après autorisation (3 points).",
+       "S’écarter du défenseur, proposer un appui ou un soutien (3 points)."
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
