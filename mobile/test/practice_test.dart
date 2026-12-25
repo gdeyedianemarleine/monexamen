@@ -211,7 +211,11 @@ void main() {
       await tap(t, 'Envoyer');
       await tap(t, 'Question suivante');
       await tap(t, 'Indice · 1 ★');
-      expect(find.text('Sept'), findsNothing);
+      // Les options sont mélangées : la piste retirée peut être l’une ou l’autre.
+      expect(
+          find.text('Sept').evaluate().length +
+              find.text('Neuf').evaluate().length,
+          1);
       await tap(t, 'Quatre');
       await tap(t, 'Envoyer');
       await tap(t, 'Voir mon bilan');

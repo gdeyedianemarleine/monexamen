@@ -20,6 +20,7 @@ import 'audit_labels.dart' show auditLabels;
 import 'offline_catalog.dart' show offlineDocuments;
 import 'speech_field.dart';
 import 'account.dart' show account;
+import 'answers.dart';
 import 'practice.dart';
 import 'study.dart' show study;
 import 'catalog.dart' as catalog;
@@ -209,7 +210,8 @@ String _format(num n) => n
     .replaceFirst(RegExp(r'\.?0+$'), '')
     .replaceAll('.', ',');
 double? _number(String input) {
-  final n = double.tryParse(input.trim().replaceAll(',', '.'));
+  final n = readNumber(input)?.toDouble() ??
+      double.tryParse(input.trim().replaceAll(',', '.'));
   return n != null && n.isFinite ? n : null;
 }
 

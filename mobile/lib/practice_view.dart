@@ -70,8 +70,21 @@ extension _PracticeViews on _PracticeState {
   }
 
   Widget _layout() {
-    final active = _stage == _Stage.doing || _stage == _Stage.review;
-    final remaining = _duration - _elapsed;
+    final remaining = math.max(0, _duration - _elapsed);
+    return LeaveGuard(
+        active: _active,
+        message: _timed
+            ? 'Tes réponses seront perdues et aucun bilan ne sera enregistré. Le chronomètre continue pendant ce choix.'
+            : 'Tes réponses seront perdues et aucun bilan ne sera enregistré.',
+        child: Focus(
+            focusNode: _page,
+            autofocus: true,
+            includeSemantics: false,
+            onKeyEvent: _key,
+            child: _screen(remaining)));
+  }
+
+  Widget _screen(int remaining) {
     return Scaffold(
         backgroundColor: const Color(0xfff8f8fd),
         appBar: AppBar(
@@ -80,7 +93,7 @@ extension _PracticeViews on _PracticeState {
             surfaceTintColor: Colors.white,
             title: Text(widget.kind, style: _h.copyWith(fontSize: 19)),
             actions: [
-              if (active && !_sessionEnded)
+              if (_active)
                 Padding(
                     padding: const EdgeInsets.only(right: 14),
                     child: _pill(_clock(_timed ? remaining : _elapsed),
@@ -108,7 +121,7 @@ extension _PracticeViews on _PracticeState {
                             ])
                           else if (_bank.isEmpty && _game && _cards.length >= 2)
                             _pairEntry()
-                          else if (_bank.isEmpty)
+                          else if (_formats.isEmpty)
                             _box([
                               Icon(_mode.icon, size: 56, color: _purple),
                               _space,
@@ -182,11 +195,27 @@ extension _PracticeViews on _PracticeState {
   }
 
   List<Widget> _setup() {
-    final topics =
-        _bank.map((q) => q.lesson).where((s) => s.isNotEmpty).toSet().toList();
-    final size = _pool.length, count = math.min(size, _limit);
-    final choices = <int>{
-      for (final n in [5, 10, 15, 20]) math.min(n, size)
+    final quiz = _format == _Format.quiz;
+    final topics = switch (_format) {
+      _Format.quiz => _bank.map((q) => q.lesson),
+      _Format.cards => _flips.map((c) => c.chapter),
+      _Format.guided => _tasks.map((t) => t.chapter),
+    }
+        .where((s) => s.isNotEmpty)
+        .toSet()
+        .toList();
+    bool within(String chapter) => _lesson == null || chapter == _lesson;
+    final flips = _flips.where((c) => within(c.chapter)).toList();
+    final tasks = _tasks.where((t) => within(t.chapter)).toList();
+    final size = switch (_format) {
+      _Format.quiz => _pool.length,
+      _Format.cards => flips.length,
+      _Format.guided => tasks.length,
+    };
+    final count = math.min(size, _limit);
+    // Le nombre affiché est borné ; le souhait de l’élève reste intact.
+    final choices = <int, int>{
+      for (final n in [5, 10, 15, 20]) math.min(n, size): n
     };
     return [
       if (_game) ...[
@@ -199,6 +228,12 @@ extension _PracticeViews on _PracticeState {
       ] else
         _cover(_mode.title, _mode.intro),
       _space,
+      if (_formats.length > 1) ...[
+        const Text('Choisis ton format', style: _h),
+        const SizedBox(height: 10),
+        for (final f in _formats) _formatTile(f),
+        const SizedBox(height: 8),
+      ],
       _box([
         Row(children: [
           const Icon(Icons.tune_rounded, color: _purple),
@@ -208,6 +243,7 @@ extension _PracticeViews on _PracticeState {
         _space,
         if (topics.length > 1) ...[
           DropdownButtonFormField<String>(
+            key: ValueKey(_format),
             isExpanded: true,
             initialValue: _lesson ?? '',
             decoration: const InputDecoration(
@@ -228,11 +264,17 @@ extension _PracticeViews on _PracticeState {
           Text(topics.single, style: _body),
           _space
         ],
-        Text('Nombre de questions', style: _bold),
+        Text(
+            switch (_format) {
+              _Format.quiz => 'Nombre de questions',
+              _Format.cards => 'Nombre de cartes',
+              _Format.guided => 'Nombre d’exercices',
+            },
+            style: _bold),
         const SizedBox(height: 6),
         Wrap(spacing: 9, runSpacing: 6, children: [
-          for (final n in choices)
-            _chip('$n', count == n, () => _change(() => _limit = n)),
+          for (final MapEntry(key: n, value: wish) in choices.entries)
+            _chip('$n', count == n, () => _change(() => _limit = wish)),
         ]),
         if (_timed) ...[
           _space,
@@ -246,21 +288,90 @@ extension _PracticeViews on _PracticeState {
         ],
         const Divider(height: 30, color: _edge),
         Wrap(spacing: 6, runSpacing: 8, children: [
-          _pill(_count(count, 'question'), icon: Icons.layers_outlined),
+          _pill(
+              _count(
+                  count,
+                  switch (_format) {
+                    _Format.quiz => 'question',
+                    _Format.cards => 'carte',
+                    _Format.guided => 'exercice',
+                  }),
+              icon: Icons.layers_outlined),
+          if (!quiz) _pill('Sans note', icon: Icons.self_improvement_rounded),
           _pill(_timed ? _clock(count * _secondsEach) : 'Temps libre',
               icon: Icons.schedule_rounded),
         ]),
         _space,
-        _cta(_game ? 'Décoller' : 'Commencer', () => _start(), icon: _mode.icon)
+        _cta(_game ? 'Décoller' : 'Commencer', () {
+          if (quiz) {
+            _start();
+            return;
+          }
+          Navigator.of(context).push(MaterialPageRoute<void>(
+              builder: (_) => _format == _Format.cards
+                  ? _FlipSession(
+                      cards: (flips..shuffle()).take(count).toList(),
+                      subject: widget.subject)
+                  : _TaskSession(
+                      tasks: (tasks..shuffle()).take(count).toList(),
+                      subject: widget.subject)));
+        }, icon: quiz ? _mode.icon : _format.icon)
       ]),
       _space,
       Text(
           _game
               ? 'Une bonne réponse rapporte 1 étoile, puis 2 et enfin 3 par réponse consécutive. Une erreur remet la série à zéro. Les étoiles ne changent pas ta note.'
-              : 'Les points suivent le barème de chaque question. Le bilan est enregistré à la fin de la série.',
+              : quiz
+                  ? 'Les points suivent le barème de chaque question. Le bilan est enregistré à la fin de la série.'
+                  : 'Tu t’évalues toi-même : rien n’est noté ni enregistré.',
           style: _body,
           textAlign: TextAlign.center),
     ];
+  }
+
+  Widget _formatTile(_Format f) {
+    final selected = _format == f;
+    return Padding(
+        padding: const EdgeInsets.only(bottom: 10),
+        child: Semantics(
+            button: true,
+            selected: selected,
+            inMutuallyExclusiveGroup: true,
+            child: Material(
+                color: Colors.transparent,
+                child: InkWell(
+                    borderRadius: BorderRadius.circular(18),
+                    onTap: () => _change(() {
+                          _format = f;
+                          _lesson = null;
+                        }),
+                    child: AnimatedContainer(
+                        duration: _motion(175),
+                        padding: const EdgeInsets.all(14),
+                        decoration: BoxDecoration(
+                            color: selected ? _soft : Colors.white,
+                            borderRadius: BorderRadius.circular(18),
+                            border: Border.all(
+                                color: selected ? _purple : _edge, width: 1.6)),
+                        child: Row(children: [
+                          Icon(f.icon, color: _purple),
+                          const SizedBox(width: 12),
+                          Expanded(
+                              child: Column(
+                                  crossAxisAlignment: CrossAxisAlignment.start,
+                                  children: [
+                                Text(f.title, style: _bold),
+                                const SizedBox(height: 3),
+                                Text(f.intro,
+                                    style: _body.copyWith(fontSize: 13)),
+                              ])),
+                          const SizedBox(width: 8),
+                          Icon(
+                              selected
+                                  ? Icons.radio_button_checked
+                                  : Icons.radio_button_unchecked,
+                              color: selected ? _purple : _muted),
+                        ]))))));
   }
 
   Widget _chip(String label, bool selected, VoidCallback onTap) => ChoiceChip(
@@ -279,10 +390,8 @@ extension _PracticeViews on _PracticeState {
         (_instant ? _locked.length : _answers.length) / _round.length;
     final hinted = _hints.contains(i);
     final hasHint = q.hint.isNotEmpty ||
-        (_game && (q.options.length != 2 || q.feedback.isNotEmpty));
-    final skip = hinted && _game && q.options.length > 2
-        ? q.options.firstWhere((o) => o != q.answer)
-        : null;
+        (_game && (q.options.length > 2 || q.clue.isNotEmpty));
+    final skip = _removed;
     return [
       if (_game) ...[
         _Flight(fraction: amount, stars: _stars, streak: _streak),
@@ -304,7 +413,7 @@ extension _PracticeViews on _PracticeState {
               backgroundColor: const Color(0xffe6e2fa),
               color: _purple)),
       _space,
-      KeyedSubtree(
+      _Enter(
           key: ValueKey(i),
           child: _box([
             if (q.lesson.isNotEmpty) ...[
@@ -316,12 +425,18 @@ extension _PracticeViews on _PracticeState {
             if (q.options.isEmpty)
               TextField(
                   controller: _input,
+                  focusNode: _field,
                   readOnly: _checked,
                   onChanged: _answer,
                   onSubmitted: (_) {
-                    if (_instant) _check();
+                    if (_instant) {
+                      _check();
+                    } else if (_answered) {
+                      _next(keyboard: true);
+                    }
                   },
-                  textInputAction: TextInputAction.done,
+                  textInputAction:
+                      _instant ? TextInputAction.done : TextInputAction.next,
                   autocorrect: false,
                   enableSuggestions: false,
                   decoration: const InputDecoration(
@@ -342,10 +457,8 @@ extension _PracticeViews on _PracticeState {
                                   _hints.add(i);
                                   if (_game) _stars--;
                                   if (_game &&
-                                      q.options.length > 2 &&
-                                      _answers[i] ==
-                                          q.options
-                                              .firstWhere((o) => o != q.answer))
+                                      _removed != null &&
+                                      _answers[i] == _removed)
                                     _answers.remove(i);
                                 });
                               }))
@@ -356,17 +469,16 @@ extension _PracticeViews on _PracticeState {
                         _game
                             ? (skip != null
                                 ? 'Une mauvaise piste a été retirée.'
-                                : q.options.isEmpty
-                                    ? 'L’initiale est « ${q.answer.characters.first} ».'
-                                    : q.hint.isNotEmpty
-                                        ? q.hint
-                                        : q.feedback)
+                                : q.clue)
                             : q.hint,
                         style: _body)),
             ],
             if (_checked) ...[
               _space,
-              _explanation(i, q, includeResponse: false),
+              _Enter(
+                  key: _feedbackKey,
+                  shift: 0,
+                  child: _explanation(i, q, includeResponse: false)),
             ],
           ])),
       _space,
@@ -395,6 +507,16 @@ extension _PracticeViews on _PracticeState {
             _next),
         const SizedBox(height: 8),
         Wrap(alignment: WrapAlignment.spaceBetween, children: [
+          TextButton.icon(
+              icon: Icon(_flags.contains(i)
+                  ? Icons.flag_rounded
+                  : Icons.flag_outlined),
+              label: Text(_flags.contains(i)
+                  ? 'Retirer la marque'
+                  : 'Marquer à relire'),
+              onPressed: () => _change(() {
+                    if (!_flags.remove(i)) _flags.add(i);
+                  })),
           if (i > 0)
             TextButton.icon(
                 icon: const Icon(Icons.arrow_back),
@@ -420,48 +542,73 @@ extension _PracticeViews on _PracticeState {
         : wrong
             ? _berry
             : _purple;
+    // Des options nommées A ou B ne doivent pas porter une autre lettre.
+    final numbered = q.options.any(RegExp(r'^[A-F]\b|\b[A-F]$').hasMatch);
     return Padding(
         padding: const EdgeInsets.only(bottom: 10),
         child: Semantics(
             selected: selected,
             button: true,
+            enabled: !_checked,
             child: Material(
                 color: Colors.transparent,
-                child: InkWell(
-                    onTap: _checked ? null : () => _answer(option),
-                    borderRadius: BorderRadius.circular(16),
-                    child: AnimatedContainer(
-                        duration: _motion(175),
-                        padding: const EdgeInsets.all(12),
-                        decoration: BoxDecoration(
-                            color: highlighted
-                                ? color.withAlpha(17)
-                                : Colors.white,
-                            borderRadius: BorderRadius.circular(16),
-                            border: Border.all(
-                                color: highlighted ? color : _edge,
-                                width: 1.6)),
-                        child: Row(children: [
-                          CircleAvatar(
-                              radius: 16,
-                              backgroundColor: highlighted ? color : _soft,
-                              child: correct || wrong
-                                  ? Icon(correct ? Icons.check : Icons.close,
-                                      color: Colors.white, size: 18)
-                                  : Text(String.fromCharCode(65 + j),
-                                      style: _bold.copyWith(
-                                          color: highlighted
-                                              ? Colors.white
-                                              : _purple))),
-                          const SizedBox(width: 12),
-                          Expanded(
-                              child: Text(option,
-                                  style: _body.copyWith(
-                                      color: _ink,
-                                      fontWeight: selected
-                                          ? FontWeight.bold
-                                          : FontWeight.w500))),
-                        ]))))));
+                child: _Verdict(
+                    ok: correct
+                        ? true
+                        : wrong
+                            ? false
+                            : null,
+                    child: InkWell(
+                        onTap: _checked ? null : () => _answer(option),
+                        onFocusChange: (on) {
+                          if (on) {
+                            _focused = option;
+                          } else if (_focused == option) {
+                            _focused = null;
+                          }
+                        },
+                        borderRadius: BorderRadius.circular(16),
+                        child: AnimatedContainer(
+                            duration: _motion(175),
+                            padding: const EdgeInsets.all(12),
+                            decoration: BoxDecoration(
+                                color: highlighted
+                                    ? color.withAlpha(17)
+                                    : Colors.white,
+                                borderRadius: BorderRadius.circular(16),
+                                border: Border.all(
+                                    color: highlighted ? color : _edge,
+                                    width: 1.6)),
+                            child: Row(children: [
+                              CircleAvatar(
+                                  radius: 16,
+                                  backgroundColor: highlighted ? color : _soft,
+                                  child: correct || wrong
+                                      ? Icon(
+                                          correct ? Icons.check : Icons.close,
+                                          semanticLabel: correct
+                                              ? 'Bonne réponse'
+                                              : 'Ta réponse, à revoir',
+                                          color: Colors.white,
+                                          size: 18)
+                                      : Text(
+                                          numbered
+                                              ? '${j + 1}'
+                                              : String.fromCharCode(65 + j),
+                                          textScaler: TextScaler.noScaling,
+                                          style: _bold.copyWith(
+                                              color: highlighted
+                                                  ? Colors.white
+                                                  : _purple))),
+                              const SizedBox(width: 12),
+                              Expanded(
+                                  child: Text(option,
+                                      style: _body.copyWith(
+                                          color: _ink,
+                                          fontWeight: selected
+                                              ? FontWeight.bold
+                                              : FontWeight.w500))),
+                            ])))))));
   }
 
   Widget _explanation(int i, PracticeQuestion q,
@@ -484,10 +631,25 @@ extension _PracticeViews on _PracticeState {
                             : 'À revoir',
                     style: _bold.copyWith(color: color)))
           ]),
+          if (_game && !includeResponse && ok) ...[
+            const SizedBox(height: 6),
+            Text('+ $_gain ★  •  Série de $_streak',
+                semanticsLabel:
+                    '${_count(_gain, "étoile")} de plus, série de $_streak',
+                style: _bold)
+          ],
           const SizedBox(height: 8),
           if (includeResponse && own != null && !ok)
             Text('Ta réponse · $own', style: _body),
           Text('Réponse · ${q.answer}', style: _bold),
+          if (q.accentSlip(own)) ...[
+            const SizedBox(height: 6),
+            Text(
+                ok
+                    ? 'Réponse acceptée, mais attention aux accents.'
+                    : 'Tu y es presque : attention aux accents, ils comptent dans cette matière.',
+                style: _body.copyWith(color: _ink)),
+          ],
           if (q.feedback.isNotEmpty) ...[
             const SizedBox(height: 8),
             Text(q.feedback, style: _body.copyWith(color: _ink))
@@ -521,21 +683,51 @@ extension _PracticeViews on _PracticeState {
                 ? 'Le chronomètre continue pendant la relecture.'
                 : 'Sélectionne une question pour la modifier.',
             style: _body),
+        const SizedBox(height: 12),
+        Wrap(spacing: 6, runSpacing: 8, children: [
+          _pill(_count(_answers.length, 'réponse'),
+              icon: Icons.check_circle_outline, color: _green),
+          if (missing > 0)
+            _pill('$missing à compléter',
+                icon: Icons.radio_button_unchecked, color: _berry),
+          if (_flags.isNotEmpty)
+            _pill('${_flags.length} à relire', icon: Icons.flag_rounded),
+        ]),
+        const SizedBox(height: 8),
         for (final (i, q) in _round.indexed)
           ListTile(
               contentPadding: EdgeInsets.zero,
+              minTileHeight: 56,
+              leading: Icon(
+                  _answers.containsKey(i)
+                      ? Icons.check_circle
+                      : Icons.radio_button_unchecked,
+                  color: _answers.containsKey(i) ? _green : _berry),
               title: Text('${i + 1}. ${q.prompt}',
                   maxLines: 2, overflow: TextOverflow.ellipsis),
               subtitle: Text(_answers[i] ?? 'Sans réponse',
                   style: _bold.copyWith(
                       color: _answers.containsKey(i) ? _green : _berry)),
-              trailing: const Icon(Icons.edit_outlined),
+              trailing: _flags.contains(i)
+                  ? const Icon(Icons.flag_rounded,
+                      color: _purple, semanticLabel: 'À relire')
+                  : const Icon(Icons.edit_outlined),
               onTap: () => _move(i)),
       ]),
       _space,
+      if (missing > 0) ...[
+        _cta(
+            'Compléter ma copie',
+            () => _move([
+                  for (int i = 0; i < _round.length; i++)
+                    if (!_answers.containsKey(i)) i
+                ].first),
+            icon: Icons.edit_outlined),
+        const SizedBox(height: 10),
+      ],
       _cta(missing == 0 ? 'Rendre ma copie' : 'Rendre malgré les blancs',
           () => _finish(),
-          icon: Icons.task_alt),
+          icon: Icons.task_alt, secondary: missing > 0),
       TextButton(
           onPressed: () => _move(_index), child: const Text('Poursuivre')),
     ];
@@ -546,6 +738,13 @@ extension _PracticeViews on _PracticeState {
     final count = _round.length - errors.length;
     final lessons =
         errors.map((e) => e.lesson).where((s) => s.isNotEmpty).toSet();
+    final chapters = <String, List<int>>{};
+    for (final (i, q) in _round.indexed) {
+      final row =
+          chapters[q.lesson.isEmpty ? widget.subject : q.lesson] ??= [0, 0, 0];
+      row[1] += q.points;
+      q.correct(_answers[i]) ? row[0] += q.points : row[2]++;
+    }
     return [
       if (_game) ...[
         _Flight(fraction: 1, stars: _stars, streak: _best, finished: true),
@@ -568,6 +767,23 @@ extension _PracticeViews on _PracticeState {
               },
               style: _body,
               textAlign: TextAlign.center)),
+      _space,
+      _box([
+        Row(children: [
+          _ScoreRing(_total == 0 ? 0 : _score / _total),
+          const SizedBox(width: 16),
+          Expanded(
+              child: Text(
+                  '${count > 1 ? "$count bonnes réponses" : "$count bonne réponse"}, ${_count(errors.length, "question")} à revoir.',
+                  style: _bold.copyWith(fontSize: 16)))
+        ]),
+        if (chapters.length > 1) ...[
+          const Divider(height: 30, color: _edge),
+          const Text('Chapitre par chapitre', style: _h),
+          for (final MapEntry(key: name, value: row) in chapters.entries)
+            _chapter(name, row[0], row[1], row[2]),
+        ]
+      ]),
       _space,
       if (errors.isNotEmpty) ...[
         _box([
@@ -608,5 +824,39 @@ extension _PracticeViews on _PracticeState {
         _space,
       ]
     ];
+  }
+
+  Widget _chapter(String name, int points, int total, int missed) {
+    final clear = missed == 0;
+    return Padding(
+        padding: const EdgeInsets.only(top: 14),
+        child: MergeSemantics(
+            child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+              Text(name, style: _bold),
+              const SizedBox(height: 6),
+              ExcludeSemantics(
+                  child: TweenAnimationBuilder<double>(
+                      tween: Tween(begin: 0, end: points / total),
+                      duration: _motion(700),
+                      curve: Curves.easeOutCubic,
+                      builder: (_, v, __) => LinearProgressIndicator(
+                          value: v,
+                          minHeight: 8,
+                          borderRadius: BorderRadius.circular(8),
+                          backgroundColor: const Color(0xffe6e2fa),
+                          color: clear ? _green : _purple))),
+              const SizedBox(height: 6),
+              Row(children: [
+                Icon(clear ? Icons.check_circle : Icons.menu_book_rounded,
+                    size: 18, color: clear ? _green : _berry),
+                const SizedBox(width: 6),
+                Expanded(
+                    child: Text(
+                        '$points / ${_count(total, "point")} · ${clear ? "tout juste" : "$missed à revoir"}',
+                        style: _body)),
+              ]),
+            ])));
   }
 }

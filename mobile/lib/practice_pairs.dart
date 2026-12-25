@@ -56,7 +56,7 @@ class _PairGame extends StatefulWidget {
   State<_PairGame> createState() => _PairGameState();
 }
 
-class _PairGameState extends State<_PairGame> {
+class _PairGameState extends State<_PairGame> with _Pace {
   final _owner = account.id, _track = study.label;
   final _solved = <_Pair>{}, _missed = <_Pair>{};
   final _scroll = ScrollController();
@@ -86,6 +86,7 @@ class _PairGameState extends State<_PairGame> {
   void dispose() {
     account.removeListener(_check);
     study.removeListener(_check);
+    release();
     _scroll.dispose();
     super.dispose();
   }
@@ -106,6 +107,8 @@ class _PairGameState extends State<_PairGame> {
 
   Future<void> _match(_Pair candidate) async {
     final current = _selected;
+    if (held) return;
+    hold();
     if (_expired || current == null || _done || _solved.contains(current))
       return;
     setState(() {
@@ -139,7 +142,13 @@ class _PairGameState extends State<_PairGame> {
                   shape: RoundedRectangleBorder(
                       borderRadius: BorderRadius.circular(16))),
               onPressed: onTap,
-              child: Text(label, style: _bold)));
+              child: wrong
+                  ? Row(children: [
+                      Expanded(child: Text(label, style: _bold)),
+                      const Icon(Icons.close,
+                          color: _berry, semanticLabel: 'Déjà essayée')
+                    ])
+                  : Text(label, style: _bold)));
   Widget _pair(_Pair card) => Card(
       color: const Color(0xffe5f8ef),
       elevation: 0,
@@ -160,6 +169,14 @@ class _PairGameState extends State<_PairGame> {
   @override
   Widget build(BuildContext context) {
     final q = _selected;
+    return LeaveGuard(
+        active:
+            !_expired && !_done && (_solved.isNotEmpty || _missed.isNotEmpty),
+        message: 'Tes paires seront perdues et aucun score ne sera enregistré.',
+        child: _board(q));
+  }
+
+  Widget _board(_Pair? q) {
     return Scaffold(
         backgroundColor: const Color(0xfff8f8fd),
         appBar: AppBar(title: const Text('Les duos')),
@@ -181,11 +198,20 @@ class _PairGameState extends State<_PairGame> {
                                 '${_solved.length} / ${_deck.length} paires retrouvées',
                                 style: _h),
                             _space,
-                            LinearProgressIndicator(
-                                value: _solved.length / _deck.length,
-                                color: _green,
-                                minHeight: 8,
-                                borderRadius: BorderRadius.circular(8)),
+                            TweenAnimationBuilder<double>(
+                                tween: Tween(
+                                    begin: 0,
+                                    end: _solved.length / _deck.length),
+                                duration: Duration(
+                                    milliseconds:
+                                        MediaQuery.disableAnimationsOf(context)
+                                            ? 0
+                                            : 350),
+                                builder: (_, v, __) => LinearProgressIndicator(
+                                    value: v,
+                                    color: _green,
+                                    minHeight: 8,
+                                    borderRadius: BorderRadius.circular(8))),
                             _space,
                             if (_done) ...[
                               Text('$_score / ${_deck.length} du premier coup',
@@ -219,7 +245,10 @@ class _PairGameState extends State<_PairGame> {
                               for (final card in _deck) _pair(card)
                             ] else if (q == null || _solved.contains(q)) ...[
                               if (q != null)
-                                Semantics(liveRegion: true, child: _pair(q)),
+                                Semantics(
+                                    liveRegion: true,
+                                    child: _Enter(
+                                        key: ValueKey(q), child: _pair(q))),
                               _space,
                               const Text('Choisis une question', style: _h),
                               for (final card in _deck)

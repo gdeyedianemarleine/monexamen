@@ -4,6 +4,10 @@ import 'workshops.dart' show Workshops;
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'account.dart' show account;
+import 'answers.dart';
+import 'design.dart' show Reveal;
+import 'leave_guard.dart';
+import 'practice.dart' show PracticeQuestion;
 import 'api_config.dart' show endpoint;
 import 'catalog.dart' show titles;
 import 'curriculum.dart' show statuses;
