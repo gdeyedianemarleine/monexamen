@@ -1,0 +1,2666 @@
+{
+ "schema": 1,
+ "level": "BAC",
+ "subject": "Éducation musicale",
+ "title": "Éducation musicale · Terminale",
+ "chapters": [
+  {
+   "id": "bac-mus-rythmes-68",
+   "title": "Rythmes de croches et mesure à 6/8",
+   "theme": "Lire la musique",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "G1",
+    "G2",
+    "GC2"
+   ],
+   "refs": [
+    "D06-P09-01",
+    "D06-P10-01"
+   ],
+   "lessons": [
+    "Pulsation composée à 6/8",
+    "Du tempo à la mesure composée",
+    "Révision · Compter un motif à six croches"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Lire",
+     "contenu": "croche et deux doubles croches, deux doubles croches et croche"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "la mesure à 6/8"
+    },
+    {
+     "verbe": "Comparer",
+     "contenu": "mesure simple et mesure composée"
+    },
+    {
+     "verbe": "Calculer",
+     "contenu": "la durée d’un passage"
+    }
+   ],
+   "situation": "Au club de percussions du lycée d’Agboville, Mariam frappe six croches en les groupant par deux. Son voisin groupe les mêmes six croches par trois. Le nombre de notes est identique, pourtant les danseurs ne font pas les mêmes pas. Qu’est-ce qui a changé ?",
+   "sections": [
+    {
+     "title": "Croche et doubles croches",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Dans une mesure simple comme 2/4, 3/4 ou 4/4, la noire vaut un temps. La croche en vaut la moitié et la double croche le quart."
+      },
+      {
+       "type": "tableau",
+       "title": "Deux rythmes en miroir",
+       "rows": [
+        [
+         "Rythme",
+         "Calcul",
+         "Appui sonore"
+        ],
+        [
+         "croche, deux doubles croches",
+         "1/2 + 1/4 + 1/4 = 1",
+         "long, court, court"
+        ],
+        [
+         "deux doubles croches, croche",
+         "1/4 + 1/4 + 1/2 = 1",
+         "court, court, long"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Ne plus les confondre",
+       "items": [
+        "Divise le temps en quatre parts égales : 1, 2, 3, 4.",
+        "Croche et deux doubles : frappe sur 1, 3 et 4.",
+        "Deux doubles et croche : frappe sur 1, 2 et 3.",
+        "Garde la même pulsation pour les deux rythmes.",
+        "Alterne-les huit fois sans accélérer."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Repérer les attaques",
+       "text": "Un temps est partagé en quatre parts. On entend des sons sur les parts 1, 2 et 3. Quel est le rythme ?",
+       "items": [
+        "Le premier son dure une part : double croche.",
+        "Le deuxième dure une part : double croche.",
+        "Le troisième dure les parts 3 et 4 : croche.",
+        "C’est deux doubles croches et une croche."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Les deux rythmes ont trois sons et la même durée totale. Seule la place du son long change."
+      }
+     ]
+    },
+    {
+     "title": "La mesure à 6/8",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Mesure à 6/8",
+       "text": "Mesure qui contient l’équivalent de six croches, réparties en deux temps. Chaque temps vaut une noire pointée, soit trois croches."
+      },
+      {
+       "type": "formule",
+       "title": "Lire 6/8",
+       "text": "6 = nombre de croches ; 8 = la croche est l’unité",
+       "items": [
+        "6 ÷ 3 = 2 temps de noire pointée."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Durées à 6/8, en temps de noire pointée",
+       "rows": [
+        [
+         "Figure",
+         "En croches",
+         "En temps"
+        ],
+        [
+         "blanche pointée",
+         "6",
+         "2 temps"
+        ],
+        [
+         "noire pointée",
+         "3",
+         "1 temps"
+        ],
+        [
+         "noire",
+         "2",
+         "2/3 de temps"
+        ],
+        [
+         "croche",
+         "1",
+         "1/3 de temps"
+        ],
+        [
+         "double croche",
+         "1/2",
+         "1/6 de temps"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Compléter un temps à 6/8",
+       "text": "Un temps commence par une croche et deux doubles croches. Que faut-il ajouter ?",
+       "items": [
+        "Compte en croches : 1 + 1/2 + 1/2 = 2 croches.",
+        "Un temps vaut 3 croches.",
+        "Il manque 1 croche."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "On ne bat pas forcément six temps. À un tempo allant, 6/8 se bat à deux temps, avec un appui sur la première et la quatrième croche : UN-deux-trois, QUATRE-cinq-six."
+      }
+     ]
+    },
+    {
+     "title": "Simple ou composée ?",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "3/4 et 6/8 : même contenu, autre organisation",
+       "rows": [
+        [
+         "Critère",
+         "3/4",
+         "6/8"
+        ],
+        [
+         "total",
+         "6 croches",
+         "6 croches"
+        ],
+        [
+         "nombre de temps",
+         "3",
+         "2"
+        ],
+        [
+         "unité de temps",
+         "noire",
+         "noire pointée"
+        ],
+        [
+         "groupement des croches",
+         "2 + 2 + 2",
+         "3 + 3"
+        ],
+        [
+         "type",
+         "simple, binaire",
+         "composée, ternaire"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Mesure simple, mesure composée",
+       "text": "Dans une mesure simple, le temps se divise naturellement en deux. Dans une mesure composée, il se divise naturellement en trois."
+      },
+      {
+       "type": "formule",
+       "title": "Durée d’un passage",
+       "text": "durée en secondes = nombre de temps × 60 ÷ tempo",
+       "items": [
+        "Le tempo est donné en temps par minute. À 6/8, on lit souvent « noire pointée = … »."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Calculer une durée",
+       "text": "Un chant à 6/8 dure 30 mesures à 90 noires pointées par minute. Combien de secondes ?",
+       "items": [
+        "30 mesures × 2 temps = 60 temps.",
+        "60 × 60 ÷ 90 = 40 secondes."
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Reconnaître à l’oreille",
+       "items": [
+        "Marche sur la pulsation la plus naturelle.",
+        "Entre deux pas, compte les petites notes égales.",
+        "Si tu en entends deux, le temps est binaire. Si tu en entends trois, il est ternaire."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un tempo rapide ne prouve pas que la mesure est composée. C’est la division du temps qui compte."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Croche et deux doubles croches valent une noire, tout comme deux doubles croches et croche.",
+    "La mesure à 6/8 a deux temps de noire pointée.",
+    "Un temps à 6/8 contient trois croches.",
+    "3/4 groupe les croches par deux, 6/8 les groupe par trois.",
+    "Le tempo donne la vitesse, la mesure donne l’organisation."
+   ],
+   "glossaire": [
+    {
+     "mot": "Binaire",
+     "sens": "Se dit d’un temps divisé en deux."
+    },
+    {
+     "mot": "Ternaire",
+     "sens": "Se dit d’un temps divisé en trois."
+    },
+    {
+     "mot": "Unité de temps",
+     "sens": "Figure qui vaut un temps."
+    },
+    {
+     "mot": "Attaque",
+     "sens": "Début d’un son."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "bac-mus-rythmes-68-1",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Dans une mesure à 6/8, combien de croches contient un temps de noire pointée ?",
+     "points": 1,
+     "answer": "3",
+     "feedback": "La noire vaut 2 croches et le point ajoute 1 croche."
+    },
+    {
+     "id": "bac-mus-rythmes-68-2",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quelle figure vaut un temps à 6/8, quand on bat la mesure à deux temps ?",
+     "points": 1,
+     "options": [
+      "la noire pointée",
+      "la noire",
+      "la croche",
+      "la blanche"
+     ],
+     "answer": 0,
+     "feedback": "Les six croches forment deux groupes de trois. Trois croches égalent une noire pointée."
+    },
+    {
+     "id": "bac-mus-rythmes-68-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Une croche et deux doubles croches durent ensemble autant qu’une noire.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "1/2 + 1/4 + 1/4 = 1 noire."
+    },
+    {
+     "id": "bac-mus-rythmes-68-4",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel rythme donne « court, court, long » ?",
+     "points": 1,
+     "options": [
+      "croche, deux doubles croches",
+      "quatre doubles croches",
+      "deux doubles croches, croche"
+     ],
+     "answer": 2,
+     "feedback": "Les deux doubles croches sont brèves, la croche dure autant que les deux réunies."
+    },
+    {
+     "id": "bac-mus-rythmes-68-5",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Une mesure à 6/8 contient déjà une noire pointée et une croche. Combien de croches faut-il pour la compléter ?",
+     "points": 1,
+     "answer": "2",
+     "feedback": "3 + 1 = 4 croches. 6 − 4 = 2 croches."
+    },
+    {
+     "id": "bac-mus-rythmes-68-6",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quelle différence y a-t-il entre 3/4 et 6/8 ?",
+     "points": 1,
+     "options": [
+      "6/8 contient deux fois plus de croches que 3/4",
+      "3/4 a trois temps binaires, 6/8 a deux temps ternaires",
+      "3/4 est toujours joué plus lentement que 6/8"
+     ],
+     "answer": 1,
+     "feedback": "Les deux mesures contiennent l’équivalent de six croches. C’est le groupement qui change."
+    },
+    {
+     "id": "bac-mus-rythmes-68-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Une mesure à 6/8 est une mesure simple.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "Son temps se divise en trois croches : c’est une mesure composée."
+    },
+    {
+     "id": "bac-mus-rythmes-68-8",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Une mesure à 2/4 contient une croche et deux doubles croches, puis deux doubles croches. Combien de doubles croches faut-il pour la compléter ?",
+     "points": 1,
+     "answer": "2",
+     "feedback": "1 + 1/4 + 1/4 = 1,5 temps. Il manque 0,5 temps, soit 2 doubles croches."
+    },
+    {
+     "id": "bac-mus-rythmes-68-9",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Une pièce à 6/8 compte 45 mesures, à 60 noires pointées par minute. Combien de secondes dure-t-elle ?",
+     "points": 2,
+     "answer": "90",
+     "feedback": "45 × 2 = 90 temps. À 60 temps par minute, chaque temps dure 1 seconde, soit 90 secondes.",
+     "indice": "Il y a deux temps par mesure."
+    },
+    {
+     "id": "bac-mus-rythmes-68-10",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Quelle suite remplit exactement une mesure à 6/8 ?",
+     "points": 2,
+     "options": [
+      "noire, noire, deux doubles croches",
+      "noire pointée, croche, deux doubles croches",
+      "blanche, noire, deux doubles croches",
+      "noire pointée, croche, deux doubles croches, croche"
+     ],
+     "answer": 3,
+     "feedback": "3 + 1 + 1 + 1 = 6 croches. Les autres suites valent 5, 5 et 7 croches."
+    },
+    {
+     "id": "bac-mus-rythmes-68-11",
+     "niveau": 3,
+     "kind": "open",
+     "text": "On te donne six croches. Écris comment les grouper à 3/4 puis à 6/8, et décris l’effet pour un danseur.",
+     "points": 4,
+     "solution": [
+      "À 3/4 : 2 + 2 + 2, trois appuis réguliers par mesure.",
+      "À 6/8 : 3 + 3, deux appuis par mesure.",
+      "Le premier groupement invite à trois pas, le second à un balancement en deux temps."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 40,
+    "contexte": "Une troupe de Sassandra danse sur un air à 6/8 de 24 mesures, au tempo de 80 noires pointées par minute. Le motif de la flûte est : noire pointée, puis croche, deux doubles croches, croche.",
+    "questions": [
+     {
+      "text": "Vérifie que le motif remplit une mesure, en comptant en croches.",
+      "points": 5,
+      "solution": [
+       "Noire pointée : 3 croches (1 point).",
+       "Croche 1, deux doubles 1, croche 1 : total 3 (2 points).",
+       "3 + 3 = 6 croches : la mesure est complète (2 points)."
+      ]
+     },
+     {
+      "text": "Calcule la durée de l’air en secondes.",
+      "points": 5,
+      "solution": [
+       "24 × 2 = 48 temps (2 points).",
+       "48 × 60 ÷ 80 = 36 secondes (3 points)."
+      ]
+     },
+     {
+      "text": "Un danseur compte trois temps par mesure. Explique son erreur.",
+      "points": 5,
+      "solution": [
+       "Il groupe les croches par deux, comme à 3/4 (2 points).",
+       "À 6/8, elles se groupent par trois, donc il y a deux temps (3 points)."
+      ]
+     },
+     {
+      "text": "Écris un motif différent qui remplit une mesure à 6/8 et vérifie ton calcul.",
+      "points": 5,
+      "solution": [
+       "Exemple : noire, croche, noire pointée (3 points).",
+       "2 + 1 + 3 = 6 croches (2 points)."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bac-mus-tonalites-choeur",
+   "title": "La mineur, ré mineur et le chœur à quatre voix",
+   "theme": "Lire la musique",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "G1",
+    "G2",
+    "GC2"
+   ],
+   "refs": [
+    "D06-P09-01"
+   ],
+   "lessons": [],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Construire",
+     "contenu": "les gammes de la mineur et de ré mineur"
+    },
+    {
+     "verbe": "Former",
+     "contenu": "les accords principaux"
+    },
+    {
+     "verbe": "Nommer",
+     "contenu": "les quatre voix d’un chœur mixte"
+    },
+    {
+     "verbe": "Préparer",
+     "contenu": "l’Abidjanaise à quatre voix"
+    }
+   ],
+   "situation": "Pour la fête de l’indépendance, la chorale du lycée de Grand-Lahou veut chanter l’Abidjanaise à quatre voix. Avant de l’aborder, le chef fait chanter des accords en la mineur puis en ré mineur. Les basses demandent : « Quelle note est à nous ? » Comment lire et construire ces accords ?",
+   "sections": [
+    {
+     "title": "Deux tonalités mineures",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Tonalité",
+       "text": "Organisation des notes autour d’une note principale, la tonique, selon un mode majeur ou mineur."
+      },
+      {
+       "type": "tableau",
+       "title": "Trois formes de la gamme mineure",
+       "rows": [
+        [
+         "Forme",
+         "La mineur, en montant",
+         "Ré mineur, en montant"
+        ],
+        [
+         "naturelle",
+         "la si do ré mi fa sol la",
+         "ré mi fa sol la si♭ do ré"
+        ],
+        [
+         "harmonique",
+         "la si do ré mi fa sol♯ la",
+         "ré mi fa sol la si♭ do♯ ré"
+        ],
+        [
+         "mélodique",
+         "la si do ré mi fa♯ sol♯ la",
+         "ré mi fa sol la si do♯ ré"
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Armure et relative",
+       "text": "La mineur n’a aucune altération à la clé, comme do majeur. Ré mineur a si♭ à la clé, comme fa majeur."
+      },
+      {
+       "type": "methode",
+       "title": "Déterminer la tonalité d’un extrait",
+       "items": [
+        "Lis l’armure : elle donne deux tonalités possibles.",
+        "Cherche la sensible haussée : sol♯ pour la mineur, do♯ pour ré mineur.",
+        "Regarde la dernière note de la basse.",
+        "Conclus avec au moins deux indices."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Choisir entre deux relatives",
+       "text": "Un extrait n’a rien à la clé, contient des sol♯ et sa basse finit sur la. Quelle est la tonalité ?",
+       "items": [
+        "Rien à la clé : do majeur ou la mineur.",
+        "Sol♯ est la sensible de la.",
+        "La basse finit sur la : c’est la mineur."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "La gamme mineure mélodique se descend habituellement comme la gamme naturelle. En la mineur : la, sol, fa, mi, ré, do, si, la."
+      }
+     ]
+    },
+    {
+     "title": "Construire les accords",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Accord parfait",
+       "text": "Accord de trois sons superposés par tierces : la fondamentale, la tierce et la quinte."
+      },
+      {
+       "type": "tableau",
+       "title": "Mineur ou majeur ?",
+       "rows": [
+        [
+         "Accord",
+         "Fondamentale → tierce",
+         "Tierce → quinte"
+        ],
+        [
+         "mineur",
+         "3 demi-tons",
+         "4 demi-tons"
+        ],
+        [
+         "majeur",
+         "4 demi-tons",
+         "3 demi-tons"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Les accords principaux",
+       "rows": [
+        [
+         "Degré",
+         "La mineur",
+         "Ré mineur"
+        ],
+        [
+         "I, tonique",
+         "la – do – mi",
+         "ré – fa – la"
+        ],
+        [
+         "IV, sous-dominante",
+         "ré – fa – la",
+         "sol – si♭ – ré"
+        ],
+        [
+         "V, dominante",
+         "mi – sol♯ – si",
+         "la – do♯ – mi"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Vérifier un accord",
+       "text": "L’accord mi – sol♯ – si est-il majeur ou mineur ?",
+       "items": [
+        "De mi à sol♯ : fa, fa♯, sol, sol♯, soit 4 demi-tons.",
+        "De sol♯ à si : la, la♯, si, soit 3 demi-tons.",
+        "L’accord est majeur. C’est la dominante de la mineur harmonique."
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Tension et repos",
+       "text": "La dominante contient la sensible : elle crée une attente. La tonique donne le repos. L’enchaînement V – I conclut souvent une phrase : c’est la cadence parfaite."
+      },
+      {
+       "type": "attention",
+       "text": "Dans la mineur harmonique, l’accord de dominante contient sol♯. Avec sol naturel, l’accord devient mineur et l’appel vers la tonique s’affaiblit."
+      }
+     ]
+    },
+    {
+     "title": "L’Abidjanaise à quatre voix",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les voix du chœur mixte",
+       "rows": [
+        [
+         "Voix",
+         "Interprètes habituels",
+         "Hauteur"
+        ],
+        [
+         "soprano",
+         "femmes, enfants",
+         "la plus aiguë"
+        ],
+        [
+         "alto",
+         "femmes, enfants",
+         "plus grave que le soprano"
+        ],
+        [
+         "ténor",
+         "hommes",
+         "voix d’homme aiguë"
+        ],
+        [
+         "basse",
+         "hommes",
+         "la plus grave"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "L’Abidjanaise, hymne national adopté en 1960, a pour auteurs des paroles Mathieu Ekra, Joachim Bony et Pierre-Marie Coty, et pour compositeurs Pierre-Marie Coty et Pierre-Michel Pango. À quatre voix, la mélodie connue est souvent confiée aux sopranos. Les autres voix complètent les accords."
+      },
+      {
+       "type": "methode",
+       "title": "Répéter un chœur à quatre voix",
+       "items": [
+        "Donne la note de départ à chaque pupitre.",
+        "Travaille chaque voix seule, puis par deux : soprano et basse d’abord.",
+        "Ajoute les voix intermédiaires.",
+        "Tiens les accords de fin de phrase pour vérifier la justesse.",
+        "Articule les consonnes ensemble et respire aux mêmes endroits."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Répartir un accord",
+       "text": "Le chœur chante la – do – mi. La basse chante la, l’alto chante la aussi à l’octave. Quelles notes donner aux deux autres voix ?",
+       "items": [
+        "L’accord a trois notes : la, do, mi.",
+        "La est déjà doublé.",
+        "Le ténor peut chanter mi et le soprano do, ou l’inverse."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Quatre voix ne signifie pas quatre notes différentes. Un accord parfait n’a que trois notes : l’une est doublée."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "La mineur a sol♯ pour sensible, ré mineur a do♯.",
+    "Un accord mineur superpose 3 puis 4 demi-tons.",
+    "La dominante contient la sensible et appelle la tonique.",
+    "Soprano, alto, ténor, basse : de l’aigu au grave.",
+    "À quatre voix, une note de l’accord parfait est doublée."
+   ],
+   "glossaire": [
+    {
+     "mot": "Pupitre",
+     "sens": "Groupe de chanteurs qui interprètent la même voix."
+    },
+    {
+     "mot": "Cadence",
+     "sens": "Formule qui ponctue la fin d’une phrase musicale."
+    },
+    {
+     "mot": "Fondamentale",
+     "sens": "Note qui donne son nom à l’accord."
+    },
+    {
+     "mot": "Homorythmie",
+     "sens": "Même rythme chanté par toutes les voix."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "bac-mus-tonalites-choeur-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel est l’ordre des voix du chœur mixte, de l’aigu au grave ?",
+     "points": 1,
+     "options": [
+      "alto, soprano, basse, ténor",
+      "soprano, ténor, alto, basse",
+      "soprano, alto, ténor, basse"
+     ],
+     "answer": 2,
+     "feedback": "L’alto est la voix grave des femmes. Le ténor est la voix aiguë des hommes, la basse la plus grave."
+    },
+    {
+     "id": "bac-mus-tonalites-choeur-2",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel est l’accord de tonique de la mineur ?",
+     "points": 1,
+     "options": [
+      "la – do♯ – mi",
+      "la – do – mi",
+      "la – ré – mi"
+     ],
+     "answer": 1,
+     "feedback": "La tonique se construit sur la, par tierces : la, do, mi. Avec do♯, l’accord serait majeur."
+    },
+    {
+     "id": "bac-mus-tonalites-choeur-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Ré mineur a un si♭ à la clé.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "Il partage cette armure avec fa majeur, sa relative."
+    },
+    {
+     "id": "bac-mus-tonalites-choeur-4",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Quelle est la tonalité majeure relative de ré mineur ? Écris seulement le nom de la note.",
+     "points": 1,
+     "answer": "fa",
+     "feedback": "Fa majeur et ré mineur ont tous deux si♭ à la clé."
+    },
+    {
+     "id": "bac-mus-tonalites-choeur-5",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Combien de demi-tons y a-t-il entre la fondamentale et la tierce d’un accord parfait mineur ?",
+     "points": 1,
+     "answer": "3",
+     "feedback": "Par exemple, de la à do : la♯, si, do, soit 3 demi-tons."
+    },
+    {
+     "id": "bac-mus-tonalites-choeur-6",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel est l’accord de dominante de ré mineur harmonique ?",
+     "points": 1,
+     "options": [
+      "la – do – mi",
+      "sol – si♭ – ré",
+      "la – do♯ – mi",
+      "ré – fa – la"
+     ],
+     "answer": 2,
+     "feedback": "Le cinquième degré est la. La sensible do♯ rend l’accord majeur."
+    },
+    {
+     "id": "bac-mus-tonalites-choeur-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Pour chanter un accord parfait à quatre voix, il faut quatre notes de noms différents.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "L’accord a trois sons. On double l’un d’eux, souvent la fondamentale."
+    },
+    {
+     "id": "bac-mus-tonalites-choeur-8",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Un extrait a un bémol à la clé, contient des do♯, et sa basse finit sur ré. Quelle est la tonalité ?",
+     "points": 1,
+     "options": [
+      "fa majeur",
+      "la mineur",
+      "ré majeur",
+      "ré mineur"
+     ],
+     "answer": 3,
+     "feedback": "L’armure laisse le choix entre fa majeur et ré mineur. Do♯ et la fin sur ré désignent ré mineur."
+    },
+    {
+     "id": "bac-mus-tonalites-choeur-9",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Une chorale de 36 élèves compte 12 sopranos, 9 altos et 7 ténors. Combien reste-t-il de basses ?",
+     "points": 2,
+     "answer": "8",
+     "feedback": "12 + 9 + 7 = 28, puis 36 − 28 = 8 basses."
+    },
+    {
+     "id": "bac-mus-tonalites-choeur-10",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "La mélodie de la mineur monte par fa♯ et sol♯ jusqu’à la. Quelle forme de la gamme est utilisée ?",
+     "points": 2,
+     "options": [
+      "naturelle",
+      "mélodique ascendante",
+      "harmonique"
+     ],
+     "answer": 1,
+     "feedback": "La forme harmonique garde fa naturel. La forme mélodique ascendante hausse le sixième et le septième degré."
+    },
+    {
+     "id": "bac-mus-tonalites-choeur-11",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Construis les accords I, IV et V de la mineur harmonique et indique s’ils sont majeurs ou mineurs. Justifie pour l’un d’eux.",
+     "points": 5,
+     "solution": [
+      "I : la – do – mi, mineur.",
+      "IV : ré – fa – la, mineur.",
+      "V : mi – sol♯ – si, majeur.",
+      "De mi à sol♯, il y a 4 demi-tons, puis 3 de sol♯ à si : l’accord est majeur."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 50,
+    "contexte": "La chorale du lycée de Ferkessédougou prépare un accompagnement en ré mineur harmonique avec l’enchaînement I – IV – V – I, puis l’Abidjanaise à quatre voix.",
+    "questions": [
+     {
+      "text": "Écris la gamme de ré mineur harmonique et entoure par des mots sa sensible.",
+      "points": 4,
+      "solution": [
+       "Ré, mi, fa, sol, la, si♭, do♯, ré (3 points).",
+       "La sensible est do♯ (1 point)."
+      ]
+     },
+     {
+      "text": "Écris les accords I, IV et V.",
+      "points": 6,
+      "solution": [
+       "I : ré – fa – la (2 points).",
+       "IV : sol – si♭ – ré (2 points).",
+       "V : la – do♯ – mi (2 points)."
+      ]
+     },
+     {
+      "text": "Propose une répartition du premier accord entre basse, ténor, alto et soprano.",
+      "points": 4,
+      "solution": [
+       "Exemple : basse ré, ténor la, alto ré, soprano fa (4 points).",
+       "Les trois notes sont présentes et l’une est doublée."
+      ]
+     },
+     {
+      "text": "Donne trois consignes de travail pour chanter l’hymne à quatre voix et explique leur utilité.",
+      "points": 6,
+      "solution": [
+       "Travailler chaque pupitre seul pour fixer la ligne (2 points).",
+       "Assembler soprano et basse, puis les voix intermédiaires, pour entendre l’accord (2 points).",
+       "Tenir les fins de phrase pour contrôler la justesse (2 points)."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bac-mus-romantisme",
+   "title": "Lied et poème symphonique : Schubert et Berlioz",
+   "theme": "Écouter et comparer les musiques",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "G1",
+    "G2",
+    "GC2"
+   ],
+   "refs": [
+    "D06-P09-01"
+   ],
+   "lessons": [
+    "Le lied et le poème symphonique",
+    "Schubert et Berlioz • relier une œuvre à son genre"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Définir",
+     "contenu": "le lied et le poème symphonique"
+    },
+    {
+     "verbe": "Situer",
+     "contenu": "Schubert et Berlioz dans le romantisme"
+    },
+    {
+     "verbe": "Analyser",
+     "contenu": "le lien entre texte et musique"
+    },
+    {
+     "verbe": "Distinguer",
+     "contenu": "musique à programme et musique vocale"
+    }
+   ],
+   "situation": "À la radio, tu entends un homme chanter en allemand. Le piano répète des notes très rapides, comme un galop. Plus tard, un orchestre entier raconte un bal, sans une seule parole. Comment la musique peut-elle raconter une histoire, avec ou sans texte ?",
+   "sections": [
+    {
+     "title": "Le lied et Schubert",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Lied",
+       "text": "Mot allemand qui signifie « chant ». Au XIXe siècle, le lied est un poème en langue allemande mis en musique, le plus souvent pour une voix et un piano. Au pluriel : des lieder."
+      },
+      {
+       "type": "p",
+       "text": "Franz Schubert naît à Vienne en 1797 et y meurt en 1828. En une vie très courte, il compose plus de six cents lieder. Le piano n’y est pas un simple soutien : il crée le décor et l’émotion."
+      },
+      {
+       "type": "tableau",
+       "title": "Deux formes de lied",
+       "rows": [
+        [
+         "Forme",
+         "Principe"
+        ],
+        [
+         "strophique",
+         "la même musique revient à chaque strophe"
+        ],
+        [
+         "de composition continue",
+         "la musique change avec le texte"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "« Le Roi des aulnes » (1815)",
+       "text": "Dans ce lied sur un poème de Goethe, un père chevauche la nuit avec son enfant malade. Une seule personne chante le narrateur, le père, l’enfant et le roi des aulnes. Comment les distinguer ?",
+       "items": [
+        "Le chanteur change de hauteur, de nuance et de mode selon le personnage.",
+        "Le piano garde des notes répétées rapides qui évoquent le galop et l’angoisse.",
+        "Quand le galop s’arrête, l’auditeur comprend le drame."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Toutes les chansons ne sont pas des lieder. Le mot désigne ce répertoire précis de poèmes allemands chantés."
+      }
+     ]
+    },
+    {
+     "title": "Berlioz et la musique à programme",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Musique à programme",
+       "text": "Musique instrumentale qui suit un récit, un tableau ou une idée indiqués par le compositeur."
+      },
+      {
+       "type": "p",
+       "text": "Hector Berlioz naît en 1803 à La Côte-Saint-André, en France, et meurt à Paris en 1869. Sa Symphonie fantastique, créée à Paris en 1830, raconte en cinq mouvements les rêves d’un artiste amoureux."
+      },
+      {
+       "type": "tableau",
+       "title": "Les cinq mouvements",
+       "rows": [
+        [
+         "N°",
+         "Titre"
+        ],
+        [
+         "1",
+         "Rêveries – Passions"
+        ],
+        [
+         "2",
+         "Un bal"
+        ],
+        [
+         "3",
+         "Scène aux champs"
+        ],
+        [
+         "4",
+         "Marche au supplice"
+        ],
+        [
+         "5",
+         "Songe d’une nuit du sabbat"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Idée fixe",
+       "text": "Mélodie qui représente la femme aimée et revient, transformée, dans tous les mouvements de la Symphonie fantastique."
+      },
+      {
+       "type": "exemple",
+       "title": "Suivre une transformation",
+       "text": "La même mélodie est d’abord jouée doucement par des violons et une flûte, puis de façon grinçante par une petite clarinette. Que devient l’image de la femme aimée ?",
+       "items": [
+        "La mélodie reste reconnaissable : c’est le même personnage.",
+        "Le timbre et le rythme changent.",
+        "La femme rêvée devient une sorcière moqueuse."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "La Symphonie fantastique est une symphonie à programme en cinq mouvements. Elle prépare le poème symphonique, mais n’en est pas un au sens strict."
+      }
+     ]
+    },
+    {
+     "title": "Le poème symphonique",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Poème symphonique",
+       "text": "Œuvre pour orchestre, en général en un seul mouvement, inspirée par un poème, une légende, un paysage ou une idée. Franz Liszt a donné son nom au genre vers le milieu du XIXe siècle."
+      },
+      {
+       "type": "tableau",
+       "title": "Comparer les genres",
+       "rows": [
+        [
+         "Critère",
+         "Lied",
+         "Poème symphonique"
+        ],
+        [
+         "interprètes",
+         "voix et piano",
+         "orchestre"
+        ],
+        [
+         "texte",
+         "chanté",
+         "non chanté, parfois imprimé dans le programme"
+        ],
+        [
+         "durée fréquente",
+         "quelques minutes",
+         "plus longue, un seul mouvement"
+        ],
+        [
+         "exemples",
+         "« Le Roi des aulnes », Schubert",
+         "« Danse macabre », Saint-Saëns ; « La Moldau », Smetana"
+        ]
+       ]
+      },
+      {
+       "type": "figure",
+       "text": "Repères : 1815, Le Roi des aulnes ; 1830, Symphonie fantastique ; 1854, création des Préludes de Liszt ; 1874, Danse macabre de Saint-Saëns.",
+       "figure": {
+        "kind": "frise",
+        "items": [
+         {
+          "date": "1815",
+          "label": "Le Roi des aulnes, Schubert"
+         },
+         {
+          "date": "1830",
+          "label": "Symphonie fantastique, Berlioz"
+         },
+         {
+          "date": "1854",
+          "label": "Les Préludes, Liszt"
+         },
+         {
+          "date": "1874",
+          "label": "Danse macabre, Saint-Saëns"
+         }
+        ]
+       }
+      },
+      {
+       "type": "p",
+       "text": "Ces œuvres appartiennent au romantisme : l’artiste exprime ses émotions, la nature, le rêve, le fantastique. L’orchestre grandit et ses couleurs se diversifient."
+      },
+      {
+       "type": "methode",
+       "title": "Rédiger un commentaire d’écoute",
+       "items": [
+        "Présente l’œuvre : auteur, titre, date, genre.",
+        "Nomme les voix et les instruments.",
+        "Décris deux ou trois faits musicaux : mélodie, rythme, nuance, timbre.",
+        "Explique ce que chaque fait suggère.",
+        "Conclus sur le lien entre musique et récit."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "« C’est triste » n’est pas encore une analyse. Écris : « Le mode mineur, le tempo lent et la nuance piano donnent une impression de tristesse. »"
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Le lied unit un poème allemand, une voix et un piano.",
+    "Schubert (1797-1828) a composé plus de six cents lieder.",
+    "Berlioz (1803-1869) crée la Symphonie fantastique en 1830.",
+    "L’idée fixe revient dans les cinq mouvements en se transformant.",
+    "Le poème symphonique est une œuvre d’orchestre, en général en un mouvement, inspirée par un sujet."
+   ],
+   "glossaire": [
+    {
+     "mot": "Romantisme",
+     "sens": "Mouvement artistique du XIXe siècle qui privilégie l’émotion et l’imagination."
+    },
+    {
+     "mot": "Timbre",
+     "sens": "Couleur propre d’une voix ou d’un instrument."
+    },
+    {
+     "mot": "Mouvement",
+     "sens": "Partie d’une œuvre musicale assez longue."
+    },
+    {
+     "mot": "Leitmotiv ou motif récurrent",
+     "sens": "Idée musicale qui revient et porte un sens."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "bac-mus-romantisme-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Pour quels interprètes un lied est-il le plus souvent écrit ?",
+     "points": 1,
+     "options": [
+      "une voix et un piano",
+      "un orchestre seul",
+      "quatre tambours"
+     ],
+     "answer": 0,
+     "feedback": "Le lied romantique associe la voix, qui porte le poème, et le piano."
+    },
+    {
+     "id": "bac-mus-romantisme-2",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Quel compositeur né à Vienne en 1797 a écrit « Le Roi des aulnes » ? Donne son nom de famille.",
+     "points": 1,
+     "answer": "Schubert",
+     "feedback": "Franz Schubert compose ce lied en 1815, sur un poème de Goethe."
+    },
+    {
+     "id": "bac-mus-romantisme-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "La Symphonie fantastique de Berlioz est chantée du début à la fin.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "C’est une œuvre pour orchestre. Le récit est donné par un programme, pas par des paroles chantées."
+    },
+    {
+     "id": "bac-mus-romantisme-4",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Dans la Symphonie fantastique, que représente l’idée fixe ?",
+     "points": 1,
+     "options": [
+      "le tonnerre",
+      "un village autrichien",
+      "la femme aimée"
+     ],
+     "answer": 2,
+     "feedback": "Cette mélodie accompagne l’image de la femme aimée tout au long de l’œuvre."
+    },
+    {
+     "id": "bac-mus-romantisme-5",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Combien de mouvements compte la Symphonie fantastique ?",
+     "points": 1,
+     "answer": "5",
+     "feedback": "Rêveries – Passions, Un bal, Scène aux champs, Marche au supplice, Songe d’une nuit du sabbat."
+    },
+    {
+     "id": "bac-mus-romantisme-6",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Qu’est-ce qui distingue un poème symphonique d’un lied ?",
+     "points": 1,
+     "options": [
+      "il est toujours plus gai",
+      "il est joué par un orchestre, sans poème chanté",
+      "il est écrit pour deux voix d’enfants"
+     ],
+     "answer": 1,
+     "feedback": "Dans le poème symphonique, l’orchestre évoque le sujet. Dans le lied, la voix chante le texte."
+    },
+    {
+     "id": "bac-mus-romantisme-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Dans un lied strophique, la même musique revient à chaque strophe.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "Le texte change, la musique se répète. Dans la composition continue, la musique suit le texte."
+    },
+    {
+     "id": "bac-mus-romantisme-8",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Schubert est né en 1797 et mort en 1828. Combien d’années séparent ces deux dates ?",
+     "points": 1,
+     "answer": "31",
+     "feedback": "1828 − 1797 = 31 ans. Malgré cette vie brève, son œuvre est immense."
+    },
+    {
+     "id": "bac-mus-romantisme-9",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Un piano joue des notes répétées rapides pendant tout un lied sur une chevauchée nocturne. Quelle analyse convient ?",
+     "points": 2,
+     "options": [
+      "Le rythme répété évoque le galop et installe l’inquiétude",
+      "Le piano accompagne sans aucun rapport avec le texte",
+      "Les notes répétées prouvent que l’œuvre est africaine"
+     ],
+     "answer": 0,
+     "feedback": "On relie un fait musical précis au récit. Les deux autres phrases ignorent le texte ou affirment sans preuve."
+    },
+    {
+     "id": "bac-mus-romantisme-10",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Une œuvre pour orchestre en un seul mouvement décrit le cours d’un fleuve. À quel genre la rattacher ?",
+     "points": 2,
+     "options": [
+      "lied",
+      "hymne national",
+      "poème symphonique"
+     ],
+     "answer": 2,
+     "feedback": "Un seul mouvement, un orchestre et un sujet : ce sont les traits du poème symphonique. « La Moldau » de Smetana en est un exemple."
+    },
+    {
+     "id": "bac-mus-romantisme-11",
+     "niveau": 3,
+     "kind": "open",
+     "text": "En huit lignes, montre comment Schubert et Berlioz racontent chacun une histoire en musique.",
+     "points": 6,
+     "solution": [
+      "Schubert met en musique un poème : la voix donne les paroles des personnages.",
+      "Dans « Le Roi des aulnes », le piano évoque le galop.",
+      "Berlioz n’utilise pas de paroles chantées dans la Symphonie fantastique.",
+      "Il donne un programme et fait revenir l’idée fixe.",
+      "Les timbres de l’orchestre transforment cette mélodie.",
+      "Dans les deux cas, la musique suit un récit et exprime des émotions, ce qui est typique du romantisme."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 50,
+    "contexte": "Lors d’une écoute commentée, on te présente deux fiches. Fiche A : voix d’homme et piano, poème de Goethe, 1815. Fiche B : grand orchestre, programme distribué au public, cinq mouvements, 1830.",
+    "questions": [
+     {
+      "text": "Identifie une œuvre et un auteur possibles pour chaque fiche.",
+      "points": 6,
+      "solution": [
+       "A : « Le Roi des aulnes », Schubert (3 points).",
+       "B : Symphonie fantastique, Berlioz (3 points)."
+      ]
+     },
+     {
+      "text": "Donne le genre de l’œuvre A et trois caractéristiques.",
+      "points": 5,
+      "solution": [
+       "C’est un lied (2 points).",
+       "Poème en allemand, voix, piano (3 points)."
+      ]
+     },
+     {
+      "text": "Explique pourquoi l’œuvre B est une musique à programme sans être un poème symphonique au sens strict.",
+      "points": 5,
+      "solution": [
+       "Elle suit un récit donné au public (2 points).",
+       "Elle compte cinq mouvements, alors que le poème symphonique en a en général un seul (3 points)."
+      ]
+     },
+     {
+      "text": "Rédige deux phrases d’analyse qui relient un fait musical à un effet, une par œuvre.",
+      "points": 4,
+      "solution": [
+       "A : les notes répétées du piano suggèrent le galop (2 points).",
+       "B : le retour transformé de l’idée fixe montre que le rêve devient cauchemar (2 points)."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bac-mus-drummologie-messages",
+   "title": "Drummologie et chansons à message",
+   "theme": "Chanter et transmettre",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "G1",
+    "G2",
+    "GC2"
+   ],
+   "refs": [
+    "D06-P09-01"
+   ],
+   "lessons": [],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Définir",
+     "contenu": "la drummologie"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "comment un tambour peut transmettre un texte"
+    },
+    {
+     "verbe": "Vérifier",
+     "contenu": "les informations d’une chanson sur le VIH ou l’impôt"
+    },
+    {
+     "verbe": "Écrire",
+     "contenu": "une chanson de sensibilisation"
+    }
+   ],
+   "situation": "Chez son grand-père, à Agnibilékrou, Koffi entend deux grands tambours jouer sans danseur. « Ils ne font pas de la musique pour danser, ils parlent », dit le vieil homme. Le soir, la radio diffuse un chant sur le VIH. Deux façons de confier un message au son : comment fonctionnent-elles ?",
+   "sections": [
+    {
+     "title": "Les tambours parleurs",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Drummologie",
+       "text": "Étude des textes transmis par les tambours parleurs, utilisés comme source pour connaître l’histoire et la pensée d’une société. Le terme a été proposé par l’anthropologue ivoirien Georges Niangoran-Bouah."
+      },
+      {
+       "type": "p",
+       "text": "Dans beaucoup de langues akan, la hauteur de la voix change le sens des mots. Une paire de tambours, l’un plus aigu, l’autre plus grave, peut imiter ces hauteurs et le rythme des phrases. L’attoungblan est un exemple de paire de tambours parleurs."
+      },
+      {
+       "type": "tableau",
+       "title": "Ce que les tambours peuvent dire",
+       "rows": [
+        [
+         "Usage",
+         "Exemple de message"
+        ],
+        [
+         "appeler",
+         "convoquer les notables"
+        ],
+        [
+         "louer",
+         "réciter les noms et devises d’un souverain"
+        ],
+        [
+         "informer",
+         "annoncer un décès, un danger"
+        ],
+        [
+         "garder la mémoire",
+         "rappeler une origine, un proverbe"
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Un langage à apprendre",
+       "text": "Le tambour n’imite pas tous les sons de la parole. Des formules longues et connues évitent les confusions. L’auditeur doit connaître la langue et le code."
+      },
+      {
+       "type": "exemple",
+       "title": "Un tambour, deux fonctions",
+       "text": "Le même tambour accompagne une danse le matin, puis récite une devise royale le soir. Que change-t-on ?",
+       "items": [
+        "Le matin, le rythme règle les pas : fonction de danse.",
+        "Le soir, les hauteurs suivent une phrase : fonction de parole.",
+        "L’instrument est le même, la fonction diffère."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Le Djidji Ayôkwé, grand tambour parleur des Ébrié, a été saisi par l’administration coloniale française en 1916. Son histoire montre qu’un tambour peut être un bien politique et une mémoire collective."
+      },
+      {
+       "type": "attention",
+       "text": "Tous les tambours ne parlent pas, et tout le monde ne peut pas les jouer. Certains sont réservés à des personnes ou à des occasions précises."
+      }
+     ]
+    },
+    {
+     "title": "Chanter des faits exacts : le VIH",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "VIH et sida",
+       "text": "Le VIH est un virus qui affaiblit les défenses de l’organisme. Le sida est le stade avancé de l’infection sans traitement efficace."
+      },
+      {
+       "type": "tableau",
+       "title": "Ce que la chanson doit dire juste",
+       "rows": [
+        [
+         "Le VIH se transmet par",
+         "Le VIH ne se transmet pas par"
+        ],
+        [
+         "des rapports sexuels non protégés",
+         "une poignée de main"
+        ],
+        [
+         "le sang, par exemple une seringue partagée",
+         "un repas partagé"
+        ],
+        [
+         "la mère à l’enfant, sans prise en charge",
+         "une piqûre de moustique"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Le préservatif, le dépistage et les traitements protègent. Un traitement bien suivi permet de vivre longtemps. Il réduit aussi la transmission : quand la charge virale est durablement indétectable, la personne ne transmet pas le virus par voie sexuelle."
+      },
+      {
+       "type": "exemple",
+       "title": "Corriger une parole dangereuse",
+       "text": "Un couplet dit : « Fuis ceux qui portent le virus ». Quel est le problème ? Propose mieux.",
+       "items": [
+        "Il pousse à rejeter des personnes et sous-entend une transmission par simple contact.",
+        "On garde le conseil utile : protection et dépistage.",
+        "Proposition originale : « Tends-lui la main, partage ton pain, / Fais-toi tester, protège demain. »"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une chanson peut faire peur sans informer. Donne toujours un geste possible et respecte les personnes malades."
+      }
+     ]
+    },
+    {
+     "title": "L’impôt et la technique d’écriture",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "L’impôt est une contribution obligatoire qui finance les dépenses publiques : écoles, santé, routes, sécurité. Une chanson peut rappeler le devoir du contribuable et le droit du citoyen de savoir comment l’argent est utilisé."
+      },
+      {
+       "type": "tableau",
+       "title": "La structure d’une chanson",
+       "rows": [
+        [
+         "Partie",
+         "Rôle"
+        ],
+        [
+         "introduction",
+         "installer le tempo et la tonalité"
+        ],
+        [
+         "couplet",
+         "raconter, expliquer"
+        ],
+        [
+         "refrain",
+         "répéter l’idée centrale"
+        ],
+        [
+         "pont",
+         "créer une surprise avant la fin"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Écrire une chanson à message",
+       "items": [
+        "Formule l’idée en une phrase vraie, vérifiée auprès d’une source fiable.",
+        "Choisis un personnage ou une scène.",
+        "Écris le refrain en premier.",
+        "Donne aux vers d’un même couplet une longueur proche.",
+        "Choisis tempo, mode et instruments selon l’émotion voulue.",
+        "Teste : l’auditeur peut-il répéter le geste demandé ?"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Compter les syllabes chantées",
+       "text": "Compare « Payons l’impôt, bâtissons l’école » et « Payons l’impôt, bâtissons demain ».",
+       "items": [
+        "Pay-ons-l’im-pôt : 4. Bâ-tis-sons-l’é-cole : 5, le e final étant muet. Total : 9.",
+        "Pay-ons-l’im-pôt : 4. Bâ-tis-sons-de-main : 5. Total : 9.",
+        "Les deux vers ont la même longueur et se chantent sur la même mélodie."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un beau vers ne justifie pas une erreur. « L’impôt, c’est pour les riches seulement » est faux : selon les cas, tout le monde contribue, par exemple avec la TVA comprise dans certains prix."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "La drummologie étudie les textes des tambours parleurs.",
+    "Le tambour parleur imite les hauteurs et le rythme de la langue.",
+    "Son message suppose un code partagé.",
+    "Une chanson sur le VIH informe sans rejeter les personnes.",
+    "L’impôt est obligatoire et finance des dépenses publiques.",
+    "On écrit d’abord un refrain vrai, court et utile."
+   ],
+   "glossaire": [
+    {
+     "mot": "Langue à tons",
+     "sens": "Langue où la hauteur de la voix distingue des mots."
+    },
+    {
+     "mot": "Devise",
+     "sens": "Formule qui loue ou identifie une personne, une famille ou un groupe."
+    },
+    {
+     "mot": "Dépistage",
+     "sens": "Test qui permet de savoir si une personne est infectée."
+    },
+    {
+     "mot": "Contribuable",
+     "sens": "Personne qui paie des impôts."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "bac-mus-drummologie-messages-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Que désigne la drummologie ?",
+     "points": 1,
+     "options": [
+      "la fabrication des tambours et batteries",
+      "l’étude des textes des tambours parleurs",
+      "un style de jazz fondé sur la batterie"
+     ],
+     "answer": 1,
+     "feedback": "On étudie ces textes comme des sources pour l’histoire et la pensée d’une société."
+    },
+    {
+     "id": "bac-mus-drummologie-messages-2",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Le VIH se transmet en partageant un repas.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "Manger ensemble ne présente pas de risque. Les voies sont sexuelle, sanguine et de la mère à l’enfant."
+    },
+    {
+     "id": "bac-mus-drummologie-messages-3",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Que doit imiter une paire de tambours pour transmettre une phrase dans une langue à tons ?",
+     "points": 1,
+     "options": [
+      "les hauteurs et le rythme des mots",
+      "les accents du danseur seulement",
+      "la durée des gestes du public"
+     ],
+     "answer": 0,
+     "feedback": "Le tambour aigu et le tambour grave reproduisent la mélodie de la parole."
+    },
+    {
+     "id": "bac-mus-drummologie-messages-4",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Quel sigle de trois lettres désigne le virus responsable du sida ?",
+     "points": 1,
+     "answer": "VIH",
+     "feedback": "VIH signifie virus de l’immunodéficience humaine."
+    },
+    {
+     "id": "bac-mus-drummologie-messages-5",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Pourquoi les messages tambourinés emploient-ils souvent de longues formules connues ?",
+     "points": 1,
+     "options": [
+      "pour montrer la résistance du musicien",
+      "pour que personne ne comprenne le message",
+      "pour éviter de confondre des mots de même mélodie"
+     ],
+     "answer": 2,
+     "feedback": "Plusieurs mots peuvent avoir le même dessin de hauteurs. Une formule complète permet de reconnaître le bon."
+    },
+    {
+     "id": "bac-mus-drummologie-messages-6",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Un même tambour peut servir à la danse et à la transmission de messages selon l’occasion.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "C’est l’usage et le jeu qui changent. Certains tambours restent toutefois réservés à une seule fonction."
+    },
+    {
+     "id": "bac-mus-drummologie-messages-7",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quelle parole de chanson sur le VIH est exacte et utile ?",
+     "points": 1,
+     "options": [
+      "Un moustique t’a piqué, c’est fini",
+      "Fais le test, suis ton traitement",
+      "On devine la maladie au visage"
+     ],
+     "answer": 1,
+     "feedback": "Le dépistage et le traitement protègent. Le moustique ne transmet pas le VIH et l’apparence ne permet pas de savoir."
+    },
+    {
+     "id": "bac-mus-drummologie-messages-8",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Une chanson compte une introduction de 4 mesures, 3 couplets de 8 mesures et 3 refrains de 8 mesures. Combien de mesures y a-t-il en tout ?",
+     "points": 1,
+     "answer": "52",
+     "feedback": "4 + 3 × 8 + 3 × 8 = 52 mesures."
+    },
+    {
+     "id": "bac-mus-drummologie-messages-9",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Une chanson de 52 mesures à 4/4 est jouée à 104 noires par minute. Combien de secondes dure-t-elle ?",
+     "points": 2,
+     "answer": "120",
+     "feedback": "52 × 4 = 208 noires. 208 × 60 ÷ 104 = 120 secondes.",
+     "indice": "Calcule d’abord le nombre total de noires."
+    },
+    {
+     "id": "bac-mus-drummologie-messages-10",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Pour utiliser un texte tambouriné comme source d’histoire, que doit faire le chercheur ?",
+     "points": 2,
+     "options": [
+      "le faire traduire et le comparer à d’autres sources",
+      "le croire sans vérifier, car il est ancien",
+      "l’étudier sans consulter ceux qui le jouent"
+     ],
+     "answer": 0,
+     "feedback": "Comme toute source, le texte se situe, se traduit avec des connaisseurs et se confronte à d’autres témoignages."
+    },
+    {
+     "id": "bac-mus-drummologie-messages-11",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Écris un refrain original de quatre vers sur l’impôt, puis explique deux choix musicaux.",
+     "points": 6,
+     "solution": [
+      "Exemple : « Une pièce, puis une autre, / Et la route devient la nôtre, / Je contribue, je demande aussi / Des comptes clairs pour mon pays. »",
+      "Tempo modéré pour que les paroles soient comprises.",
+      "Appel du soliste et réponse du chœur pour montrer l’effort commun.",
+      "On évalue l’exactitude, la clarté du message et la cohérence des choix."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 50,
+    "contexte": "La radio de Tanda prépare une émission en deux parties : un enregistrement fictif de tambours qui convoquent les notables, puis une chanson sur le dépistage du VIH écrite par des élèves.",
+    "questions": [
+     {
+      "text": "Définis la drummologie et explique comment deux tambours peuvent transmettre une phrase.",
+      "points": 6,
+      "solution": [
+       "C’est l’étude des textes des tambours parleurs (3 points).",
+       "Le tambour aigu et le tambour grave imitent les tons et le rythme de la langue (3 points)."
+      ]
+     },
+     {
+      "text": "Cite deux précautions à prendre avant de diffuser l’enregistrement.",
+      "points": 4,
+      "solution": [
+       "Demander l’accord des responsables et des musiciens (2 points).",
+       "Faire vérifier la traduction et présenter le contexte (2 points)."
+      ]
+     },
+     {
+      "text": "Un couplet affirme : « Ne lui serre pas la main ». Explique l’erreur et rappelle deux voies réelles de transmission.",
+      "points": 5,
+      "solution": [
+       "Une poignée de main ne transmet pas le VIH et cette phrase exclut des personnes (3 points).",
+       "Rapports non protégés, sang, ou de la mère à l’enfant (2 points)."
+      ]
+     },
+     {
+      "text": "Remplace ce couplet par deux vers originaux et propose un tempo.",
+      "points": 5,
+      "solution": [
+       "Exemple : « Serre-lui la main, reste son ami, / Un test, un soin, protègent la vie » (4 points).",
+       "Tempo modéré pour comprendre les paroles (1 point)."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bac-mus-jazz-electronique",
+   "title": "Le jazz et la musique électronique",
+   "theme": "Écouter et comparer les musiques",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "G1",
+    "G2",
+    "GC2"
+   ],
+   "refs": [
+    "D06-P10-01"
+   ],
+   "lessons": [
+    "Écouter le jazz et décrire une improvisation",
+    "Musique électronique • transformer un échantillon",
+    "Révision · Comparer rythme et timbre à l’écoute"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Situer",
+     "contenu": "la naissance du jazz"
+    },
+    {
+     "verbe": "Reconnaître",
+     "contenu": "swing, improvisation et grille de blues"
+    },
+    {
+     "verbe": "Décrire",
+     "contenu": "la production électronique du son"
+    },
+    {
+     "verbe": "Comparer",
+     "contenu": "timbre et rythme de deux versions"
+    }
+   ],
+   "situation": "Au studio de la maison des jeunes, un saxophoniste joue un thème, puis invente une suite sans partition. Un producteur enregistre trois secondes de ce solo, les découpe et les répète sous un rythme de boîte à rythmes. L’œuvre a-t-elle changé de rythme, de timbre ou de genre ?",
+   "sections": [
+    {
+     "title": "Le jazz",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Le jazz se développe au début du XXe siècle dans les communautés afro-américaines du sud des États-Unis, notamment à La Nouvelle-Orléans. Il réunit des héritages africains et européens : chants de travail, negro spirituals, blues, ragtime, fanfares."
+      },
+      {
+       "type": "definition",
+       "title": "Improvisation",
+       "text": "Création de la musique au moment où on la joue. En jazz, elle s’appuie en général sur un thème et une suite d’accords connus."
+      },
+      {
+       "type": "definition",
+       "title": "Swing",
+       "text": "Manière de jouer avec balancement : les croches sont inégales, la première plus longue que la seconde, et l’accent se porte volontiers sur les temps 2 et 4."
+      },
+      {
+       "type": "tableau",
+       "title": "L’orchestre de jazz",
+       "rows": [
+        [
+         "Rôle",
+         "Instruments fréquents"
+        ],
+        [
+         "section rythmique",
+         "batterie, contrebasse, piano ou guitare"
+        ],
+        [
+         "instruments mélodiques",
+         "trompette, saxophone, clarinette, trombone, voix"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Deux repères : Louis Armstrong (1901-1971), trompettiste et chanteur, et Duke Ellington (1899-1974), pianiste, compositeur et chef d’orchestre."
+      },
+      {
+       "type": "methode",
+       "title": "Suivre un morceau de jazz",
+       "items": [
+        "Repère le thème, joué au début.",
+        "Compte les mesures de la grille.",
+        "Écoute les solos : la grille continue sous l’improvisation.",
+        "Note les échanges entre musiciens.",
+        "Repère le retour du thème."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Improviser ne veut pas dire jouer au hasard. Le musicien connaît la grille, écoute les autres et construit son discours."
+      }
+     ]
+    },
+    {
+     "title": "La grille de blues",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Grille",
+       "text": "Suite d’accords qui se répète pendant tout le morceau."
+      },
+      {
+       "type": "tableau",
+       "title": "Blues de 12 mesures en do",
+       "rows": [
+        [
+         "Mesures",
+         "Accords"
+        ],
+        [
+         "1 à 4",
+         "do – do – do – do"
+        ],
+        [
+         "5 à 8",
+         "fa – fa – do – do"
+        ],
+        [
+         "9 à 12",
+         "sol – fa – do – do"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Do est l’accord du premier degré, fa celui du quatrième et sol celui du cinquième. Il existe de nombreuses variantes."
+      },
+      {
+       "type": "exemple",
+       "title": "Se repérer dans la grille",
+       "text": "Un solo commence à la première mesure de la grille et dure 36 mesures à 4/4. Combien de grilles et combien de temps cela fait-il ?",
+       "items": [
+        "36 ÷ 12 = 3 grilles.",
+        "36 × 4 = 144 temps."
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Blue note",
+       "text": "Note légèrement abaissée, ou jouée entre deux hauteurs, qui donne sa couleur au blues. On l’entend souvent sur le troisième, le cinquième et le septième degré."
+      },
+      {
+       "type": "attention",
+       "text": "Blues et jazz ne sont pas synonymes. Le blues est un genre et une forme qui ont nourri le jazz."
+      }
+     ]
+    },
+    {
+     "title": "La musique électronique",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Musique électronique",
+       "text": "Musique dont les sons sont produits, enregistrés ou transformés par des moyens électroniques."
+      },
+      {
+       "type": "figure",
+       "text": "Repères : 1948, premières études de musique concrète de Pierre Schaeffer ; années 1960, synthétiseurs de Robert Moog ; 1983, diffusion de la norme MIDI.",
+       "figure": {
+        "kind": "frise",
+        "items": [
+         {
+          "date": "1948",
+          "label": "Musique concrète, Pierre Schaeffer"
+         },
+         {
+          "date": "Années 1960",
+          "label": "Synthétiseurs Moog"
+         },
+         {
+          "date": "1983",
+          "label": "Norme MIDI"
+         }
+        ]
+       }
+      },
+      {
+       "type": "tableau",
+       "title": "Les outils",
+       "rows": [
+        [
+         "Outil",
+         "Fonction"
+        ],
+        [
+         "synthétiseur",
+         "crée un son à partir de signaux électriques ou de calculs"
+        ],
+        [
+         "échantillonneur",
+         "enregistre un court extrait et le rejoue"
+        ],
+        [
+         "séquenceur",
+         "range des notes et des sons dans le temps"
+        ],
+        [
+         "effets : filtre, écho, réverbération",
+         "modifient le son"
+        ]
+       ]
+      },
+      {
+       "type": "figure",
+       "text": "Chaîne de travail : enregistrer un son, le découper, le transformer, le répéter en boucle, mixer.",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Enregistrer"
+         },
+         {
+          "label": "Découper"
+         },
+         {
+          "label": "Transformer"
+         },
+         {
+          "label": "Mettre en boucle"
+         },
+         {
+          "label": "Mixer"
+         }
+        ],
+        "cycle": false
+       }
+      },
+      {
+       "type": "exemple",
+       "title": "Rythme ou timbre ?",
+       "text": "Un motif deux doubles croches – croche est joué par une trompette, puis par un synthétiseur, au même tempo. Qu’est-ce qui change ?",
+       "items": [
+        "Les durées restent 1/4 + 1/4 + 1/2 : le rythme est le même.",
+        "La source du son change.",
+        "C’est le timbre qui change."
+       ]
+      },
+      {
+       "type": "formule",
+       "title": "Durée d’une boucle",
+       "text": "durée en secondes = nombre de temps × 60 ÷ tempo",
+       "items": [
+        "Le tempo se note souvent en BPM : battements par minute."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Échantillonner l’œuvre d’un autre demande une autorisation. Un extrait court n’est pas automatiquement libre de droits."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Le jazz naît au début du XXe siècle dans les communautés afro-américaines.",
+    "Le swing et l’improvisation sont deux de ses traits importants.",
+    "Une grille de blues courante compte 12 mesures et trois accords.",
+    "La musique électronique crée ou transforme les sons par des moyens électroniques.",
+    "Changer le timbre ne change pas forcément le rythme."
+   ],
+   "glossaire": [
+    {
+     "mot": "Standard",
+     "sens": "Thème de jazz connu et souvent repris."
+    },
+    {
+     "mot": "Échantillon",
+     "sens": "Court extrait sonore enregistré, réutilisé dans une musique."
+    },
+    {
+     "mot": "Boucle",
+     "sens": "Passage qui se répète."
+    },
+    {
+     "mot": "BPM",
+     "sens": "Battements par minute, mesure du tempo."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "bac-mus-jazz-electronique-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Dans quelle ville du sud des États-Unis le jazz s’est-il notamment développé au début du XXe siècle ?",
+     "points": 1,
+     "options": [
+      "Vienne",
+      "Tokyo",
+      "La Nouvelle-Orléans"
+     ],
+     "answer": 2,
+     "feedback": "La Nouvelle-Orléans réunissait fanfares, blues, ragtime et musiques de danse."
+    },
+    {
+     "id": "bac-mus-jazz-electronique-2",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Un musicien de jazz qui improvise joue sans aucun repère.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "Il s’appuie sur un thème, une grille et l’écoute des autres musiciens."
+    },
+    {
+     "id": "bac-mus-jazz-electronique-3",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Combien de mesures compte la forme la plus courante de la grille de blues ?",
+     "points": 1,
+     "answer": "12",
+     "feedback": "Elle se partage souvent en trois phrases de quatre mesures."
+    },
+    {
+     "id": "bac-mus-jazz-electronique-4",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel appareil enregistre un court extrait sonore pour le rejouer ?",
+     "points": 1,
+     "options": [
+      "le métronome",
+      "l’échantillonneur",
+      "le diapason"
+     ],
+     "answer": 1,
+     "feedback": "Le métronome donne le tempo et le diapason une hauteur de référence. L’échantillonneur capture un son."
+    },
+    {
+     "id": "bac-mus-jazz-electronique-5",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Le même rythme est joué par un piano, puis par un synthétiseur. Que modifie-t-on surtout ?",
+     "points": 1,
+     "options": [
+      "le timbre",
+      "la mesure",
+      "le nombre de temps"
+     ],
+     "answer": 0,
+     "feedback": "La source sonore change, les durées restent identiques."
+    },
+    {
+     "id": "bac-mus-jazz-electronique-6",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Un solo de jazz dure 4 grilles de blues de 12 mesures. Combien de mesures compte-t-il ?",
+     "points": 1,
+     "answer": "48",
+     "feedback": "4 × 12 = 48 mesures."
+    },
+    {
+     "id": "bac-mus-jazz-electronique-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Dans le swing, les deux croches d’un temps sont en général jouées inégales.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "La première est plus longue que la seconde, ce qui crée un balancement."
+    },
+    {
+     "id": "bac-mus-jazz-electronique-8",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "En do, quels sont les trois accords de base d’une grille de blues ?",
+     "points": 1,
+     "options": [
+      "do, ré, mi",
+      "do, la, si",
+      "do, fa, sol"
+     ],
+     "answer": 2,
+     "feedback": "Ce sont les accords du premier, du quatrième et du cinquième degré."
+    },
+    {
+     "id": "bac-mus-jazz-electronique-9",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Une boucle électronique de 4 mesures à 4/4 est jouée à 120 battements par minute. Combien de secondes dure-t-elle ?",
+     "points": 2,
+     "answer": "8",
+     "feedback": "4 × 4 = 16 temps. 16 × 60 ÷ 120 = 8 secondes."
+    },
+    {
+     "id": "bac-mus-jazz-electronique-10",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Un producteur ralentit un échantillon, ajoute de l’écho et garde la même mélodie. Quelle description est exacte ?",
+     "points": 2,
+     "options": [
+      "seule la mélodie change, le tempo reste le même",
+      "le tempo et le son changent, la mélodie reste reconnaissable",
+      "le timbre et le tempo restent exactement les mêmes"
+     ],
+     "answer": 1,
+     "feedback": "Ralentir agit sur la vitesse, l’écho agit sur le son. L’ordre des notes demeure."
+    },
+    {
+     "id": "bac-mus-jazz-electronique-11",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Compare en huit lignes un solo de saxophone et une boucle d’échantillon de ce solo.",
+     "points": 5,
+     "solution": [
+      "Le solo est créé en direct ; il évolue et répond aux autres musiciens.",
+      "La boucle répète exactement un fragment choisi.",
+      "Le timbre d’origine est celui du saxophone ; des effets peuvent le transformer.",
+      "Le solo suit la grille, la boucle impose son propre cycle.",
+      "Les deux demandent des choix de rythme, de durée et de place dans l’ensemble."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 50,
+    "contexte": "Pour un concert à Abobo, un groupe mêle jazz et musique électronique. Le thème suit une grille de blues de 12 mesures à 4/4, au tempo de 96 noires par minute. Un producteur prélève 2 mesures du solo de trompette et les met en boucle.",
+    "questions": [
+     {
+      "text": "Calcule la durée d’une grille et celle de la boucle.",
+      "points": 6,
+      "solution": [
+       "Grille : 12 × 4 = 48 temps, 48 × 60 ÷ 96 = 30 s (3 points).",
+       "Boucle : 2 × 4 = 8 temps, 8 × 60 ÷ 96 = 5 s (3 points)."
+      ]
+     },
+     {
+      "text": "Écris les accords de la grille en do.",
+      "points": 4,
+      "solution": [
+       "Do do do do, fa fa do do, sol fa do do (4 points).",
+       "Une variante courante correctement expliquée est acceptée."
+      ]
+     },
+     {
+      "text": "Cite trois traits du jazz que le public pourra entendre.",
+      "points": 5,
+      "solution": [
+       "Par exemple : swing, improvisation, échanges entre musiciens (5 points pour trois traits exacts)."
+      ]
+     },
+     {
+      "text": "Le producteur filtre la boucle sans changer ses durées. Dis ce qui change et ce qui ne change pas, puis cite une précaution à prendre.",
+      "points": 5,
+      "solution": [
+       "Le timbre change, le rythme ne change pas (3 points).",
+       "Il faut l’accord du trompettiste et des ayants droit pour utiliser l’extrait (2 points)."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bac-mus-chine-japon",
+   "title": "Musiques de Chine et du Japon",
+   "theme": "Écouter et comparer les musiques",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "G1",
+    "G2",
+    "GC2"
+   ],
+   "refs": [
+    "D06-P10-01"
+   ],
+   "lessons": [],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Nommer",
+     "contenu": "des instruments chinois et japonais"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "une échelle pentatonique"
+    },
+    {
+     "verbe": "Situer",
+     "contenu": "des genres : opéra de Pékin, gagaku, nô, kabuki"
+    },
+    {
+     "verbe": "Comparer",
+     "contenu": "deux traditions sans les confondre"
+    }
+   ],
+   "situation": "Pendant une semaine culturelle au lycée de Yopougon, deux extraits sont diffusés. Dans l’un, une vièle glisse d’une note à l’autre comme une voix. Dans l’autre, une flûte de bambou laisse entendre le souffle, puis un long silence. Un élève dit : « C’est la même musique asiatique. » Que lui répondre ?",
+   "sections": [
+    {
+     "title": "L’échelle pentatonique",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Échelle pentatonique",
+       "text": "Échelle de cinq sons différents dans l’octave."
+      },
+      {
+       "type": "formule",
+       "title": "Un exemple très répandu",
+       "text": "do – ré – mi – sol – la",
+       "items": [
+        "Écarts en montant : 1 ton, 1 ton, 1 ton ½, 1 ton, puis 1 ton ½ jusqu’au do suivant."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Cette échelle sans demi-ton est très présente dans la musique chinoise traditionnelle. On la trouve aussi en Afrique, en Europe et ailleurs. Au Japon, elle existe, mais d’autres échelles de cinq sons contiennent des demi-tons, par exemple ré – mi♭ – sol – la – si♭."
+      },
+      {
+       "type": "exemple",
+       "title": "Tester une échelle",
+       "text": "L’échelle ré – mi♭ – sol – la – si♭ contient-elle des demi-tons ?",
+       "items": [
+        "De ré à mi♭ : un demi-ton.",
+        "De la à si♭ : un demi-ton.",
+        "Oui, elle en contient deux. Sa couleur est donc différente de do – ré – mi – sol – la."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Entendre cinq sons ne suffit pas pour dire « musique chinoise ». Il faut aussi observer les instruments, la langue, le jeu et la source."
+      }
+     ]
+    },
+    {
+     "title": "Les instruments",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Chine",
+       "rows": [
+        [
+         "Instrument",
+         "Famille",
+         "Description"
+        ],
+        [
+         "erhu",
+         "cordes frottées",
+         "vièle à deux cordes"
+        ],
+        [
+         "pipa",
+         "cordes pincées",
+         "luth à quatre cordes"
+        ],
+        [
+         "guzheng",
+         "cordes pincées",
+         "grande cithare à chevalets mobiles"
+        ],
+        [
+         "dizi",
+         "vent",
+         "flûte traversière en bambou"
+        ],
+        [
+         "sheng",
+         "vent",
+         "orgue à bouche à plusieurs tuyaux"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Japon",
+       "rows": [
+        [
+         "Instrument",
+         "Famille",
+         "Description"
+        ],
+        [
+         "koto",
+         "cordes pincées",
+         "cithare à treize cordes, le plus souvent"
+        ],
+        [
+         "shamisen",
+         "cordes pincées",
+         "luth à trois cordes, joué avec un grand plectre"
+        ],
+        [
+         "shakuhachi",
+         "vent",
+         "flûte droite en bambou"
+        ],
+        [
+         "taiko",
+         "percussion",
+         "tambour, de tailles variées"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Identifier un instrument à l’écoute",
+       "items": [
+        "Cherche l’origine du son : corde, air, peau.",
+        "Pour une corde, demande-toi si elle est frottée (son tenu) ou pincée (son qui s’éteint).",
+        "Repère les glissements, le souffle, les attaques.",
+        "Propose un nom et donne ton indice.",
+        "Vérifie avec la fiche de l’enregistrement."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Frotté ou pincé ?",
+       "text": "Un instrument à cordes tient une note longtemps et glisse vers la suivante. Est-ce plutôt un erhu ou un koto ?",
+       "items": [
+        "Un son tenu demande un archet.",
+        "Le koto est pincé : son son diminue vite.",
+        "L’erhu, joué à l’archet, convient mieux."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Pipa et shamisen sont tous deux des luths, mais ils n’ont ni le même nombre de cordes ni la même origine."
+      }
+     ]
+    },
+    {
+     "title": "Genres et contextes",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Quatre genres",
+       "rows": [
+        [
+         "Genre",
+         "Pays",
+         "Traits"
+        ],
+        [
+         "opéra de Pékin",
+         "Chine",
+         "chant, parole, gestes codés, acrobaties, percussions"
+        ],
+        [
+         "gagaku",
+         "Japon",
+         "musique ancienne de cour, tempo très lent, vents, cordes et percussions"
+        ],
+        [
+         "nô",
+         "Japon",
+         "théâtre lent, acteurs parfois masqués, flûte et tambours"
+        ],
+        [
+         "kabuki",
+         "Japon",
+         "théâtre spectaculaire, maquillage, shamisen"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Dans plusieurs traditions japonaises, le silence entre deux sons a une valeur expressive. Dans l’opéra de Pékin, gongs, cymbales et claquettes ponctuent les gestes et annoncent les entrées."
+      },
+      {
+       "type": "definition",
+       "title": "Hétérophonie",
+       "text": "Manière de jouer où plusieurs musiciens interprètent la même mélodie avec des ornements différents, en même temps."
+      },
+      {
+       "type": "p",
+       "text": "Ces deux pays ont aussi des musiques actuelles : pop, rock, musiques de film, électronique. La tradition n’est qu’une partie de leur vie musicale."
+      },
+      {
+       "type": "methode",
+       "title": "Comparer deux extraits",
+       "items": [
+        "Donne pour chacun l’instrument, l’échelle, le tempo et le contexte connu.",
+        "Cherche un point commun audible.",
+        "Cherche deux différences audibles.",
+        "Écris « dans cet extrait », et non « en Asie, toujours »."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Le masque du nô et les masques ivoiriens n’ont pas la même fonction. On peut comparer leur lien avec la musique, pas les confondre."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Une échelle pentatonique a cinq sons différents.",
+    "Do – ré – mi – sol – la ne contient pas de demi-ton.",
+    "Erhu, pipa, guzheng, dizi et sheng sont des instruments chinois.",
+    "Koto, shamisen, shakuhachi et taiko sont des instruments japonais.",
+    "L’opéra de Pékin est chinois ; gagaku, nô et kabuki sont japonais.",
+    "On compare des extraits précis, pas deux pays entiers."
+   ],
+   "glossaire": [
+    {
+     "mot": "Vièle",
+     "sens": "Instrument à cordes frottées avec un archet."
+    },
+    {
+     "mot": "Cithare",
+     "sens": "Instrument dont les cordes sont tendues le long de la caisse, sans manche."
+    },
+    {
+     "mot": "Plectre",
+     "sens": "Petite pièce qui sert à pincer ou à frapper les cordes."
+    },
+    {
+     "mot": "Ornement",
+     "sens": "Notes rapides ou glissées qui décorent une mélodie."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "bac-mus-chine-japon-1",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Combien de sons différents une échelle pentatonique contient-elle dans l’octave ?",
+     "points": 1,
+     "answer": "5",
+     "feedback": "Le préfixe « penta » signifie cinq."
+    },
+    {
+     "id": "bac-mus-chine-japon-2",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel instrument est une vièle chinoise à deux cordes ?",
+     "points": 1,
+     "options": [
+      "l’erhu",
+      "le koto",
+      "le taiko"
+     ],
+     "answer": 0,
+     "feedback": "L’erhu se joue avec un archet. Le koto est une cithare et le taiko un tambour, tous deux japonais."
+    },
+    {
+     "id": "bac-mus-chine-japon-3",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Dans quel pays le kabuki est-il né ?",
+     "points": 1,
+     "options": [
+      "en Chine",
+      "en Corée",
+      "au Japon"
+     ],
+     "answer": 2,
+     "feedback": "Le kabuki est un théâtre japonais avec musique, danse et maquillage."
+    },
+    {
+     "id": "bac-mus-chine-japon-4",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Le shakuhachi est une flûte de bambou.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "C’est une flûte droite japonaise dont on entend souvent le souffle."
+    },
+    {
+     "id": "bac-mus-chine-japon-5",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Combien de demi-tons y a-t-il entre mi et sol dans l’échelle do – ré – mi – sol – la ?",
+     "points": 1,
+     "answer": "3",
+     "feedback": "Mi – fa : 1 demi-ton, fa – sol : 2 demi-tons. Total : 3."
+    },
+    {
+     "id": "bac-mus-chine-japon-6",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Un extrait fait entendre des cordes pincées dont le son s’éteint vite. Quel instrument peut convenir ?",
+     "points": 1,
+     "options": [
+      "l’erhu",
+      "le koto",
+      "le sheng"
+     ],
+     "answer": 1,
+     "feedback": "Le koto est pincé. L’erhu tient le son avec un archet et le sheng est un instrument à vent."
+    },
+    {
+     "id": "bac-mus-chine-japon-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "L’échelle do – ré – mi – sol – la n’existe qu’en Chine.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "On trouve des échelles de ce type dans de nombreuses régions du monde, y compris en Afrique."
+    },
+    {
+     "id": "bac-mus-chine-japon-8",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quelle série réunit seulement des genres japonais ?",
+     "points": 1,
+     "options": [
+      "gagaku, nô, kabuki",
+      "opéra de Pékin, nô, kabuki",
+      "gagaku, lied, jazz"
+     ],
+     "answer": 0,
+     "feedback": "L’opéra de Pékin est chinois, le lied est germanique et le jazz est né aux États-Unis."
+    },
+    {
+     "id": "bac-mus-chine-japon-9",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Quelle échelle de cinq sons contient un demi-ton ?",
+     "points": 2,
+     "options": [
+      "do – ré – mi – sol – la",
+      "sol – la – si – ré – mi",
+      "ré – mi♭ – sol – la – si♭"
+     ],
+     "answer": 2,
+     "feedback": "Il y a un demi-ton de ré à mi♭ et un autre de la à si♭. Dans les deux autres, les écarts sont d’un ton ou d’un ton et demi."
+    },
+    {
+     "id": "bac-mus-chine-japon-10",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Quelle conclusion d’écoute est la plus prudente ?",
+     "points": 2,
+     "options": [
+      "On entend cinq notes, donc la musique est chinoise",
+      "La vièle et l’échelle évoquent la Chine, à vérifier avec la source",
+      "C’est une musique d’Asie, elles se ressemblent toutes"
+     ],
+     "answer": 1,
+     "feedback": "Elle cite des indices, reste limitée à l’extrait et prévoit une vérification."
+    },
+    {
+     "id": "bac-mus-chine-japon-11",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Compare en huit lignes un extrait joué à l’erhu et un extrait joué au shakuhachi : famille, son, expression.",
+     "points": 5,
+     "solution": [
+      "L’erhu est une vièle : une corde frottée vibre.",
+      "Le shakuhachi est une flûte : l’air vibre.",
+      "L’erhu tient et relie les sons par glissements, comme une voix.",
+      "Le shakuhachi laisse entendre le souffle et utilise des silences.",
+      "Les deux instruments peuvent donc être expressifs et souples, avec des moyens différents.",
+      "L’un est chinois, l’autre japonais."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 45,
+    "contexte": "Le club musique du lycée de Korhogo présente deux fiches fictives. Extrait 1 : erhu et pipa, échelle do – ré – mi – sol – la, tempo animé. Extrait 2 : shakuhachi seul, tempo très lent, longs silences.",
+    "questions": [
+     {
+      "text": "Classe les trois instruments par famille et donne leur pays.",
+      "points": 6,
+      "solution": [
+       "Erhu : cordes frottées, Chine (2 points).",
+       "Pipa : cordes pincées, Chine (2 points).",
+       "Shakuhachi : vent, Japon (2 points)."
+      ]
+     },
+     {
+      "text": "Écris les écarts entre les notes de l’échelle de l’extrait 1, jusqu’au do suivant, en demi-tons.",
+      "points": 5,
+      "solution": [
+       "Do-ré 2, ré-mi 2, mi-sol 3, sol-la 2, la-do 3 (4 points).",
+       "Le total vaut 12 demi-tons, une octave (1 point)."
+      ]
+     },
+     {
+      "text": "Donne deux différences audibles entre les extraits.",
+      "points": 4,
+      "solution": [
+       "Le tempo : animé dans l’un, très lent dans l’autre (2 points).",
+       "L’effectif et le timbre : deux instruments à cordes, puis une flûte seule (2 points)."
+      ]
+     },
+     {
+      "text": "Un visiteur conclut : « La musique japonaise est toujours lente. » Corrige-le en trois phrases.",
+      "points": 5,
+      "solution": [
+       "Un seul extrait ne représente pas tout un pays (2 points).",
+       "Il existe au Japon des musiques rapides, par exemple des ensembles de taiko ou des chansons actuelles (2 points).",
+       "On peut dire : « Cet extrait est lent » (1 point)."
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
