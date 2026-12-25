@@ -3737,7 +3737,7 @@
       "Le bus coûte peu, mais il est lent."
      ],
      "answer": 0,
-     "feedback": "Il garde la concession puis les deux arguments. La dernière option inverse l’insistance et oublie la pollution."
+     "feedback": "Il garde la concession puis les deux arguments. « Il coûte peu, mais il est lent » inverserait l’insistance et oublierait la pollution."
     },
     {
      "id": "fr-resume-12",
@@ -3794,7 +3794,7 @@
       "points": 8,
       "solution": [
        "Longueur visée : 95 ÷ 3 ≈ 32 mots.",
-       "Exemple : « Se moquer des erreurs nuit à toute la classe. L’élève moqué se tait et reste sans aide, alors que l’erreur révèle ce qu’il faut revoir. On progresse en osant, pas dans la peur. » Ce résumé compte 36 mots.",
+       "Exemple : « Se moquer des erreurs nuit à toute la classe. L’élève moqué se tait et reste sans aide, alors que l’erreur révèle ce qu’il faut revoir. On progresse sans peur. » Ce résumé compte 32 mots.",
        "Thèse et arguments (4 points), fidélité et ordre (2 points), longueur et langue (2 points)."
       ]
      },
