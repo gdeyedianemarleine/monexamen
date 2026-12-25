@@ -956,6 +956,28 @@ void main() {
           await t.pageBack();
           await t.pumpAndSettle();
         }
+        expect(find.text('Il faut au moins deux fiches.'), findsOneWidget);
+        Map<String, dynamic> fiche(String q, String a) => {
+              'id': q,
+              'content': {
+                'title': q,
+                'subject': svt,
+                'skill': q,
+                'level': 'BEPC',
+                'blocks': [
+                  {
+                    'type': 'card',
+                    'data': {'text': q, 'answer': a}
+                  }
+                ]
+              }
+            };
+        await show(
+            t,
+            GamesHub(rows: [
+              fiche('Que transporte l’aorte ?', 'Du sang riche en dioxygène'),
+              fiche('Où se fait l’échange gazeux ?', 'Dans les alvéoles')
+            ], subject: svt, random: Random(1)));
         await tap(t, find.text('Les duos'));
         await t.pumpAndSettle();
         expect(find.text('Choisis une question'), findsOneWidget);
