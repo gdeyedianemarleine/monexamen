@@ -127,6 +127,15 @@ void main() {
     expect(t.takeException(), isNull);
   }
 
+  // Les options sont mélangées à chaque épreuve : lire leur numéro à l’écran.
+  String rank(WidgetTester t, String option) => t
+      .widget<Text>(find.textContaining('Écris le numéro'))
+      .data!
+      .split('\n')
+      .singleWhere((line) => line.endsWith('. $option'))
+      .split('.')
+      .first;
+
   testWidgets(
       '30 écrans actifs sur mobile étroit, sans appel externe automatique',
       (t) async {
@@ -177,7 +186,7 @@ void main() {
       await press(t, 'Consignes');
       await press(t, 'J’ai lu le règlement.');
       await press(t, 'Démarrer le chronomètre');
-      await t.enterText(find.byType(TextField).first, '1');
+      await t.enterText(find.byType(TextField).first, rank(t, 'will'));
       await press(t, 'Remise de copie');
       await press(t, 'Je confirme la remise définitive.');
       await press(t, 'Remettre ma copie');
@@ -207,9 +216,10 @@ void main() {
       await press(t, 'Consignes');
       await press(t, 'J’ai lu le règlement.');
       await press(t, 'Démarrer le chronomètre');
-      await press(t, '2');
+      final wrong = rank(t, 'was');
+      await press(t, wrong);
       expect(t.widget<TextField>(find.byType(TextField).first).controller!.text,
-          '2');
+          wrong);
       await press(t, 'Remise de copie');
       await press(t, 'Je confirme la remise définitive.');
       await press(t, 'Remettre ma copie');
@@ -229,6 +239,7 @@ void main() {
       expect(find.text('Choisis le futur.'), findsOneWidget);
       await t.pageBack();
       await t.pumpAndSettle();
+      await press(t, 'Quitter sans terminer');
       await press(t, 'Voir mes copies');
       expect(find.text('Mes notes enregistrées · BEPC'), findsOneWidget);
       expect(sent, hasLength(1));

@@ -5,6 +5,18 @@ class _Question {
   final String key, prompt, answer, feedback;
   final List<String> options;
   final int points;
+
+  /// Même règle de mélange que les séries d’entraînement.
+  _Question shuffled() => _Question(
+      row,
+      key,
+      prompt,
+      answer,
+      feedback,
+      PracticeQuestion('', prompt, options, answer, feedback, '', points)
+          .shuffled()
+          .options,
+      points);
   const _Question(this.row, this.key, this.prompt, this.answer, this.feedback,
       this.options, this.points);
   String get level => options.isEmpty
@@ -60,7 +72,7 @@ extension _Drills on _LearningState {
   String get attempts => '${scope}attempts';
   void start(Iterable<_Question> items) {
     update(() {
-      round = items.toList();
+      round = [for (final q in items) q.shuffled()];
       position = 0;
       answer = null;
       hint = id == 36;
@@ -80,6 +92,8 @@ extension _Drills on _LearningState {
   }
 
   Future<void> finish() async {
+    // Un double appui ne doit pas publier deux fois le même score.
+    if (busy || report != null || round.isEmpty) return;
     final names = round.map((q) => _subject(q.row)).toSet();
     final score = round.fold<int>(
         0, (n, q) => n + (outcomes[q.key] == true ? q.points : 0));
@@ -143,16 +157,23 @@ extension _Drills on _LearningState {
       update(() {
         answer = value.trim();
         outcomes[q.key] = q.options.isEmpty
-            ? answer!.toLowerCase() == q.answer.toLowerCase()
+            ? acceptsAnswer(answer, q.answer, subject: _subject(q.row))
             : answer == q.answer;
       }, top: false);
     }
 
     return [
-      heading(_title(q.row),
-          '${_subject(q.row)} · Question ${position + 1} / ${round.length} · ${q.points} pt'),
-      LinearProgressIndicator(
-          value: (position + (checked ? 1 : 0)) / round.length),
+      LeaveGuard(
+          active: true,
+          message: 'Tes réponses à cette série seront perdues.',
+          child: heading(_title(q.row),
+              '${_subject(q.row)} · Question ${position + 1} / ${round.length} · ${q.points} pt')),
+      TweenAnimationBuilder<double>(
+          tween: Tween(
+              begin: 0, end: (position + (checked ? 1 : 0)) / round.length),
+          duration: Duration(
+              milliseconds: MediaQuery.disableAnimationsOf(context) ? 0 : 350),
+          builder: (_, v, __) => LinearProgressIndicator(value: v)),
       Row(children: [
         Expanded(
             child:
@@ -179,16 +200,23 @@ extension _Drills on _LearningState {
       ] else ...[
         Semantics(
             liveRegion: true,
-            child: Card(
-                child: Padding(
-                    padding: const EdgeInsets.all(16),
-                    child: Text([
-                      correct ? 'Bonne réponse !' : 'À revoir',
-                      if (!correct) 'Ta réponse · $answer',
-                      'Réponse attendue · ${q.answer}',
-                      if (q.feedback.isNotEmpty) q.feedback,
-                      if (!correct) _extract(q.row, 'remedy')
-                    ].join('\n\n'))))),
+            child: Reveal(
+                child: Card(
+                    child: Padding(
+                        padding: const EdgeInsets.all(16),
+                        child: Text([
+                          correct ? 'Bonne réponse !' : 'À revoir',
+                          if (!correct) 'Ta réponse · $answer',
+                          'Réponse attendue · ${q.answer}',
+                          if (q.options.isEmpty &&
+                              checkAnswer(answer, q.answer) ==
+                                  AnswerCheck.accent)
+                            correct
+                                ? 'Réponse acceptée, mais attention aux accents.'
+                                : 'Tu y es presque : attention aux accents, ils comptent dans cette matière.',
+                          if (q.feedback.isNotEmpty) q.feedback,
+                          if (!correct) _extract(q.row, 'remedy')
+                        ].join('\n\n')))))),
         if (position + 1 == round.length)
           action('Voir mon résultat', finish, primary: true)
         else
@@ -288,7 +316,7 @@ extension _Drills on _LearningState {
               'La dernière réponse enregistrée à chaque question détermine les erreurs à revoir.',
             39 => 'Ajoute une étoile pour retrouver un exercice ici.',
             35 =>
-              'Saisis la réponse attendue. La casse et les espaces aux extrémités sont ignorés.',
+              'Saisis la réponse attendue. Majuscules et espaces superflus sont ignorés ; les accents comptent en langues.',
             37 =>
               'Déplie une question pour retrouver sa réponse et son explication.',
             _ => 'Questions issues des leçons de ton parcours.',
@@ -309,7 +337,7 @@ extension _Drills on _LearningState {
       if (items.isNotEmpty && id != 37)
         action(
             'Lancer une série · ${items.take(10).length} question${items.length > 1 ? 's' : ''}',
-            () => start(items.take(10)),
+            () => start((List.of(items)..shuffle()).take(10)),
             primary: true,
             icon: Icons.play_arrow_rounded),
       ...paginate(items, (q) {

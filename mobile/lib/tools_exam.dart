@@ -60,12 +60,13 @@ class _Exam {
     flags = List.filled(items.length, false);
   }
 
-  bool correct(int i) {
-    final expected = items[i].$2;
-    if (_number(expected) != null)
-      return _number(answers[i]) == _number(expected);
-    return answers[i].trim().toLowerCase() == expected.trim().toLowerCase();
-  }
+  /// Le nom d’une épreuve commence toujours par sa matière.
+  String get discipline =>
+      subject.isNotEmpty ? subject : paper.split(' • ').first;
+  bool correct(int i) =>
+      acceptsAnswer(answers[i], items[i].$2, subject: discipline);
+  bool accentSlip(int i) =>
+      checkAnswer(answers[i], items[i].$2) == AnswerCheck.accent;
 
   int current = 0;
   DateTime? deadline;
@@ -106,22 +107,42 @@ class _Exam {
     if (loaded) return;
     final raw = (await SharedPreferences.getInstance()).getString(key);
     if (raw != null) {
+      // Tout lire avant d’appliquer : une copie abîmée ne doit rien mélanger.
+      // L’historique des notes reste lisible à part.
       final data = jsonDecode(raw);
-      paper = data['paper'];
-      items = [
+      records
+        ..clear()
+        ..addAll(List<_Doc>.from(data['records']));
+      final savedItems = [
         for (final q in data['items'])
           (q[0] as String, q[1] as String, q[2] as String)
       ];
-      records.clear();
-      records.addAll(List<_Doc>.from(data['records']));
-      plan = DateTime.tryParse(data['plan'] ?? '');
-      deadline = DateTime.tryParse(data['deadline'] ?? '');
-      enrolled = data['enrolled'];
-      receipt = data['receipt'];
-      current = data['current'];
-      answers = List<String>.from(data['answers']);
-      flags = List<bool>.from(data['flags']);
-      ticket = data['ticket'];
+      final savedAnswers = List<String>.from(data['answers']);
+      final savedFlags = List<bool>.from(data['flags']);
+      final position = data['current'] as int;
+      final name = data['paper'] as String;
+      final signed = data['enrolled'] as bool;
+      final proof = data['receipt'] as String,
+          request = data['ticket'] as String;
+      final slot = DateTime.tryParse(data['plan'] ?? '');
+      final end = DateTime.tryParse(data['deadline'] ?? '');
+      if (savedItems.isEmpty ||
+          savedAnswers.length != savedItems.length ||
+          savedFlags.length != savedItems.length ||
+          position < 0 ||
+          position >= savedItems.length) {
+        throw const FormatException('Copie illisible.');
+      }
+      paper = name;
+      items = savedItems;
+      plan = slot;
+      deadline = end;
+      enrolled = signed;
+      receipt = proof;
+      current = position;
+      answers = savedAnswers;
+      flags = savedFlags;
+      ticket = request;
     }
     loaded = true;
   }
@@ -170,7 +191,7 @@ extension _ExamPages on _Panel {
       await exam.load();
     } catch (_) {
       exam.loaded = true;
-      notice = 'Stockage indisponible. Copie en mémoire seule.';
+      notice = 'Copie précédente inaccessible. Une nouvelle copie est prête.';
     }
     if (!mounted) return;
     if (exam.active && exam.left == 0) {
@@ -181,6 +202,7 @@ extension _ExamPages on _Panel {
       timer = Timer.periodic(const Duration(seconds: 1), (t) {
         if (!exam.active) {
           t.cancel();
+          update();
           return;
         }
         if (exam.left == 0) {
@@ -401,7 +423,9 @@ extension _ExamPages on _Panel {
             .where((b) => b['subject'] == subject && b['level'] == level);
         final pool = PracticeQuestion.read(docs.toList());
         if (connected) pool.shuffle();
-        final selected = connected ? pool.take(15).toList() : pool;
+        final selected = [
+          for (final q in connected ? pool.take(15) : pool) q.shuffled()
+        ];
         final paper = <(String, String, String)>[
           for (final q in selected)
             if (q.options.isEmpty)
@@ -733,6 +757,10 @@ extension _ExamPages on _Panel {
                   'Question ${j + 1} · ${e.correct(j) ? "Correct" : "À revoir"}'),
               text(e.items[j].$1),
               text('Ta réponse • ${e.answers[j].isEmpty ? "—" : e.answers[j]}'),
+              if (e.accentSlip(j))
+                text(e.correct(j)
+                    ? 'Réponse acceptée, mais attention aux accents.'
+                    : 'Tu y es presque : attention aux accents, ils comptent dans cette matière.'),
               text(
                   'Réponse attendue • ${e.items[j].$2}. ${e.items[j].$3} · Barème de ${_format(20 / e.items.length)} points.'),
               button(

@@ -154,10 +154,15 @@ extension _ChallengePages on _Panel {
               input('challenge', 'Résultat'),
               row([
                 button('Valider', () {
+                  // Une case vide, ou un second appui, n’est pas une erreur.
+                  if (!c.expired && getValue('challenge').trim().isEmpty) {
+                    report('Écris ton résultat avant de valider.');
+                    return;
+                  }
                   if (c.expired) {
                     c.finish('Expiré');
                     report('Temps écoulé. Aucun point attribué.');
-                  } else if (_number(getValue('challenge')) != q.$2) {
+                  } else if (!acceptsAnswer(getValue('challenge'), '${q.$2}')) {
                     c.finish('Échec');
                     report('La réponse était ${q.$2}. Réessaie !');
                   } else if (++c.step == 3) {
