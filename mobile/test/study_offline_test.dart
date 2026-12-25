@@ -25,6 +25,13 @@ void main() {
     expect(study.label, 'BAC C');
   }, skip: !offline);
 
+  test('Un bilan enregistré pendant un chargement est conservé', () async {
+    await study.select('BAC', 'C');
+    await Future.wait(
+        [study.record('quiz', 'Mathématiques', 3, 4), study.load()]);
+    expect(study.results, hasLength(1));
+  }, skip: !offline);
+
   test('Un parcours refusé ne bloque pas les enregistrements suivants',
       () async {
     await expectLater(study.select('BAC', 'Z'), throwsFormatException);
