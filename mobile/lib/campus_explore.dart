@@ -37,20 +37,23 @@ class _ExploreState extends State<_Explore> {
     super.dispose();
   }
 
-  String plain(String value) => value
-      .toLowerCase()
-      .replaceAll(RegExp('[éèêë]'), 'e')
-      .replaceAll(RegExp('[àâ]'), 'a')
-      .replaceAll('ô', 'o')
-      .replaceAll('ç', 'c')
-      .replaceAll(RegExp('[ïî]'), 'i');
+  String plain(String value) => stripAccents(value)
+      .replaceAll(RegExp('[’‘ʼ`´]'), "'")
+      .replaceAll(RegExp('[−–—‑-]'), ' ')
+      .replaceAll(RegExp(r'[\s\u00a0\u202f]+'), ' ')
+      .trim();
+
+  /// Chaque mot saisi doit figurer dans la fiche, quel que soit l’ordre.
+  bool matches(String text) => query.split(' ').every(text.contains);
   @override
   Widget build(BuildContext context) {
     final categories = widget.rows
         .map((r) => r['content']['subject'] as String)
+        // La matière choisie reste proposée même si le catalogue se renouvelle.
+        .followedBy([if (subject.isNotEmpty) subject])
         .toSet()
         .toList()
-      ..sort();
+      ..sort((a, b) => plain(a).compareTo(plain(b)));
     final index = _kinds.indexOf(widget.kind);
     final lesson = index == 0;
     final list = widget.rows.where((r) {
@@ -64,9 +67,12 @@ class _ExploreState extends State<_Explore> {
         return false;
       if (order == 'Récents' && !widget.recent.contains(r['id'].toString()))
         return false;
-      return plain([c['title'], c['subject'], c['skill'], r['ref']?['topic']]
-              .join(' '))
-          .contains(query);
+      return matches(plain([
+        c['title'],
+        c['subject'],
+        c['skill'],
+        r['ref']?['topic']
+      ].whereType<String>().join(' ')));
     }).toList();
     if (order == 'A – Z')
       list.sort((a, b) =>
@@ -98,6 +104,8 @@ class _ExploreState extends State<_Explore> {
                           icon: const Icon(Icons.refresh))
                     ]),
                     const SizedBox(height: 12),
+                    if (widget.kind == 'Jeux')
+                      _GamesBanner(onTap: () => widget.onStart(list, label)),
                     TextField(
                         controller: search,
                         decoration: InputDecoration(
@@ -112,8 +120,7 @@ class _ExploreState extends State<_Explore> {
                                       search.clear();
                                       setState(() => query = '');
                                     })),
-                        onChanged: (v) =>
-                            setState(() => query = plain(v.trim()))),
+                        onChanged: (v) => setState(() => query = plain(v))),
                     const SizedBox(height: 12),
                     Wrap(spacing: 7, runSpacing: 2, children: [
                       for (var i = 0; i < _kinds.length; i++)
@@ -182,7 +189,11 @@ class _ExploreState extends State<_Explore> {
                       Expanded(
                           child: Text(
                               list.length.toString() +
-                                  (lesson ? ' cours' : ' thèmes'),
+                                  (lesson
+                                      ? ' cours'
+                                      : list.length < 2
+                                          ? ' thème'
+                                          : ' thèmes'),
                               style: const TextStyle(
                                   fontWeight: FontWeight.w800))),
                       Flexible(
@@ -279,4 +290,44 @@ class _ExploreState extends State<_Explore> {
           }),
     ]);
   }
+}
+
+class _GamesBanner extends StatelessWidget {
+  const _GamesBanner({required this.onTap});
+  final VoidCallback onTap;
+  @override
+  Widget build(BuildContext context) => Padding(
+      padding: const EdgeInsets.only(bottom: 14),
+      child: Semantics(
+          button: true,
+          child: Material(
+              color: ink,
+              borderRadius: BorderRadius.circular(22),
+              clipBehavior: Clip.antiAlias,
+              child: InkWell(
+                  onTap: onTap,
+                  child: const Padding(
+                      padding: EdgeInsets.all(16),
+                      child: Row(children: [
+                        Icon(Icons.sports_esports_rounded,
+                            color: sun, size: 36),
+                        SizedBox(width: 14),
+                        Expanded(
+                            child: Column(
+                                crossAxisAlignment: CrossAxisAlignment.start,
+                                children: [
+                              Text('Entrer dans la salle de jeux',
+                                  style: TextStyle(
+                                      color: Colors.white,
+                                      fontSize: 17,
+                                      fontWeight: FontWeight.w800)),
+                              SizedBox(height: 3),
+                              Text(
+                                  'Mémo, mot mystère, calcul éclair, balance : huit façons de réviser en jouant.',
+                                  style: TextStyle(
+                                      color: Color(0xffdedaf0), height: 1.35))
+                            ])),
+                        SizedBox(width: 8),
+                        Icon(Icons.arrow_forward_rounded, color: Colors.white)
+                      ]))))));
 }
