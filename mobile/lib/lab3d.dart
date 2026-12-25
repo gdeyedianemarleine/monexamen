@@ -278,7 +278,7 @@ class _LabState extends State<Lab3D> with SingleTickerProviderStateMixin {
                     child: Stack(fit: StackFit.expand, children: [
                       Semantics(
                           label:
-                              'Vue 3D • ${p.scene.title}. Glissez pour tourner, pincez pour zoomer.',
+                              'Vue 3D • ${p.scene.title}. Glisse pour tourner, pince pour zoomer.',
                           child: GestureDetector(
                               onScaleStart: (_) => scaleStart = zoom,
                               onScaleUpdate: (e) => setState(() {

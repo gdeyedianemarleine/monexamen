@@ -33,7 +33,7 @@ class Study extends ChangeNotifier {
 
   String get _key => '$endpoint/offline/study';
   Future<void> _local(Map<String, dynamic> body) async {
-    final generation = ++_generation;
+    final generation = _generation;
     final action = body['action'];
     try {
       final prefs = await SharedPreferences.getInstance();
@@ -68,18 +68,29 @@ class Study extends ChangeNotifier {
           selected == 'BAC' && bacSeries.contains(track))) {
         throw const FormatException('Parcours invalide.');
       }
-      if (action != 'get' &&
-          !await prefs.setString(
-              _key,
-              jsonEncode(
-                  {'exam': selected, 'series': track, 'results': records}))) {
-        throw StateError('Enregistrement impossible.');
-      }
-      if (generation != _generation) return;
+      // L'état change avant l'écriture : un second bilan simultané s'y ajoute.
+      final before = (exam, series, results);
+      final after = List<Map<String, dynamic>>.unmodifiable(records);
       exam = selected;
       series = track;
-      results = List.unmodifiable(records);
-      notifyListeners();
+      results = after;
+      if (action != 'get') {
+        var saved = false;
+        try {
+          saved = await prefs.setString(
+              _key,
+              jsonEncode(
+                  {'exam': selected, 'series': track, 'results': records}));
+        } finally {
+          if (!saved && identical(results, after)) {
+            exam = before.$1;
+            series = before.$2;
+            results = before.$3;
+          }
+        }
+        if (!saved) throw StateError('Enregistrement impossible.');
+      }
+      if (generation == _generation) notifyListeners();
     } catch (_) {
       if (action != 'get') rethrow;
       if (generation == _generation) clear();

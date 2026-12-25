@@ -403,7 +403,7 @@ class _StudyChoiceState extends State<StudyChoice> {
           TextButton(
               onPressed: busy ? null : () => Navigator.maybePop(context),
               child: const Text('Annuler'))
-        else if (!busy)
+        else if (!busy && !offline)
           _exit(),
       ]);
 }

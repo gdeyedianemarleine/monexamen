@@ -32,6 +32,18 @@ class Checks:
             with self.assertRaises(accounts.AccountError):
                 request(action='configure',revision=1,policy=dict(meta, weights={'Maths D': -4}))
 
+    def test_report_with_orders_is_serializable(self):
+        with closing(self.connect()) as db:
+            billing._init(db)
+            for n, amount in enumerate((500, 1500)):
+                db.execute("""INSERT INTO billing_orders(ref,learner,site,plan,amount,created)
+                    VALUES(?,?,?,?,?,?)""", (f'MB{n}', 'x', 'site', '7 jours', amount, n))
+            db.commit()
+            with db:
+                report = operations.handle(db, {'action': 'get'})
+            self.assertEqual(json.loads(json.dumps(report))['orders'],
+                             [{'status': 'PENDING', 'n': 2, 'amount': 2000}])
+
     def test_coupon_uses_server_offer(self):
         with closing(self.connect()) as db:
             token="Bearer "+accounts.authenticate(db,dict(action="register",alias="QA_Test",secret="a-long-local-test"),"","local")['token']

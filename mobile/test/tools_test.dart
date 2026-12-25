@@ -207,6 +207,23 @@ void main() {
     await t.enterText(find.byType(TextField).last, '20');
     await press(t, 'Calculer');
     expect(find.text('0,3'), findsOneWidget);
+    for (final (a, op, b, shown) in [
+      ('270', 'cos', '', '0'),
+      ('1', '÷', '300000', '3,33333 × 10^-6'),
+      ('1000000000000000', '×', '1000000000000000', '1 × 10^30'),
+      ('0,1', '+', '0,2', '0,3'),
+    ]) {
+      await press(t, op);
+      await t.enterText(find.byType(TextField).first, a);
+      if (b.isNotEmpty) await t.enterText(find.byType(TextField).last, b);
+      await press(t, 'Calculer');
+      expect(
+          find.descendant(
+              of: find.byWidgetPredicate((w) => w is Semantics || w is Card),
+              matching: find.text(shown)),
+          findsWidgets,
+          reason: '$a $op $b');
+    }
   });
   testWidgets('Promotion et reçu fictif sans numéro réel', (t) async {
     await openTool(t, 97);

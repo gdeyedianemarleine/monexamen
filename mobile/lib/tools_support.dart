@@ -484,7 +484,7 @@ class _LocalPracticeState extends State<_LocalPractice> {
                     p.title(
                         'Joueur 1 · ${points[0]}   Joueur 2 · ${points[1]}'),
                     p.text(
-                        'À tour de rôle, répondez à voix haute sur le même appareil. Le partenaire vérifie la correction et attribue le point. Scores temporaires, sans classement.'),
+                        'À tour de rôle, réponds à voix haute sur le même appareil. Le partenaire vérifie la correction et attribue le point. Scores temporaires, sans classement.'),
                     p.title('Au tour du joueur ${position % 2 + 1}'),
                   ] else
                     p.text('Essaie de répondre sans regarder la correction.'),

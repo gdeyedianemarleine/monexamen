@@ -339,6 +339,8 @@ void main() {
       expect(find.textContaining('60 %'), findsOneWidget);
       await press(t, 'Accès');
       await press(t, 'Retirer le lien');
+      expect(find.textContaining('L’objectif partagé'), findsOneWidget);
+      expect(find.textContaining('copies des élèves'), findsNothing);
       await press(t, 'Confirmer');
       expect(linked, isFalse);
       expect(find.textContaining('aminata'), findsNothing);
@@ -405,6 +407,8 @@ void main() {
       expect(find.text('Page 2'), findsOneWidget);
       expect(find.text('fam'), findsOneWidget);
       await press(t, 'Révoquer le lien');
+      expect(find.textContaining('L’objectif partagé'), findsOneWidget);
+      expect(find.textContaining('copies des élèves'), findsNothing);
       expect(linked, isTrue);
       await press(t, 'Confirmer');
       expect(linked, isFalse);

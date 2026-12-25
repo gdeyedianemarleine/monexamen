@@ -471,8 +471,12 @@ class _IntroState extends State<_Intro> {
                                     padding: const EdgeInsets.symmetric(
                                         horizontal: 5, vertical: 15),
                                     child: AnimatedContainer(
-                                        duration:
-                                            const Duration(milliseconds: 220),
+                                        duration: Duration(
+                                            milliseconds:
+                                                MediaQuery.disableAnimationsOf(
+                                                        context)
+                                                    ? 0
+                                                    : 220),
                                         width: i == step ? 34 : 9,
                                         height: 8,
                                         decoration: BoxDecoration(

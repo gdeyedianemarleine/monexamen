@@ -154,7 +154,7 @@ extension _PassPages on _Panel {
             text(order.ref),
             text('${order.amount} FCFA · ${order.plan}'),
             if (order.status == 'En attente') ...[
-              text('Choisissez un événement fictif du prestataire.'),
+              text('Choisis un événement fictif du prestataire.'),
               row([
                 for (final status in ['Confirmé', 'Échoué', 'Expiré'])
                   button(status, () {
@@ -311,14 +311,14 @@ extension _PassPages on _Panel {
       if (!mounted || stamp != p.request || s.owner != account.id) return;
       p.failure = switch (error) {
         BillingFailure(status: 401 || 403) =>
-          'Session expirée. Reconnectez-vous.',
+          'Session expirée. Reconnecte-toi.',
         BillingFailure(status: 503) =>
           'Vérification momentanément indisponible.',
         _ => 'Impossible de confirmer le statut auprès du serveur.',
       };
       if (plan != null || verify != null) {
         p.failure =
-            '${p.failure} Consultez vos transactions avant toute nouvelle tentative.';
+            '${p.failure} Consulte tes transactions avant toute nouvelle tentative.';
       }
       update();
     }
@@ -329,8 +329,8 @@ extension _PassPages on _Panel {
     if (account.id == null) {
       return [
         card([
-          title('Retrouvez votre pass'),
-          text('Connectez-vous pour consulter vos droits et vos transactions.'),
+          title('Retrouve ton pass'),
+          text('Connecte-toi pour consulter tes droits et tes transactions.'),
           link(3, 'Se connecter'),
           link(151, 'Cours gratuits'),
         ])
@@ -484,7 +484,7 @@ extension _PassPages on _Panel {
                 'Accès aux cours réservés publiés dans la bibliothèque pour $plan, sans reconduction automatique. Règlement sur GeniusPay. Aucun numéro ni code secret à saisir dans MISSION. Le pass dépend de la confirmation du serveur.'),
             if (pending != null) ...[
               text(
-                  'Une demande existe pour cette offre. Si vous avez déjà payé, vérifiez son statut avant de continuer pour éviter un double paiement.'),
+                  'Une demande existe pour cette offre. Si tu as déjà payé, vérifie son statut avant de continuer pour éviter un double paiement.'),
               button('Consulter la demande', () {
                 p.current = pending.ref;
                 go(94);
@@ -501,14 +501,14 @@ extension _PassPages on _Panel {
             ...details,
             if (order?.status == 'PENDING') ...[
               text(
-                  'Un retour de paiement ne confirme pas la transaction. Actualisez son statut après le règlement.'),
+                  'Un retour de paiement ne confirme pas la transaction. Actualise son statut après le règlement.'),
               if (canBuy && p.checkout?.checkoutRef == order!.ref)
                 button('Payer sur GeniusPay · ${order.amount} FCFA', () {
                   try {
                     p.checkout!.openCheckout();
                   } catch (_) {
                     report(
-                        'Ouverture impossible. Vérifiez les paramètres du navigateur.');
+                        'Ouverture impossible. Vérifie les paramètres du navigateur.');
                   }
                 }, primary: true),
               if (state.enabled)
