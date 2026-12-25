@@ -576,7 +576,8 @@
     "D16-P05-02"
    ],
    "lessons": [
-    "Révision · Calculer une longueur avec Thalès"
+    "Révision · Calculer une longueur avec Thalès",
+    "Démontrer le parallélisme avec les rapports de Thalès"
    ],
    "ateliers": [
     "dd7d99fa67c44456c55d81093c28a0dc"
@@ -745,17 +746,31 @@
      "id": "thales-3",
      "niveau": 1,
      "kind": "gap",
-     "text": "(MN) est parallèle à (BC), AM = 2 cm, AB = 4 cm et BC = 9 cm. Combien vaut MN en cm ?",
+     "text": "Dans le triangle ABC, M est sur [AB] et N est sur [AC]. (MN) est parallèle à (BC), AM = 2 cm, AB = 4 cm et BC = 9 cm. Combien vaut MN en cm ?",
      "points": 1,
      "answer": "4,5",
      "feedback": "MN = 9 × 2 ÷ 4 = 4,5 cm.",
      "indice": "Compare d’abord AM et AB."
     },
     {
+     "id": "thales-10",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Dans le triangle ABC, M est sur [AB] et N est sur [AC]. On sait que AM/AB = AN/AC. Quel énoncé permet de prouver que (MN) et (BC) sont parallèles ?",
+     "options": [
+      "Le théorème de Pythagore",
+      "Le théorème de Thalès",
+      "La réciproque du théorème de Thalès"
+     ],
+     "answer": 2,
+     "feedback": "On part de rapports égaux pour conclure à des parallèles : c’est la réciproque.",
+     "points": 1
+    },
+    {
      "id": "thales-4",
      "niveau": 2,
      "kind": "gap",
-     "text": "(MN) est parallèle à (BC), AN = 6 cm, AC = 15 cm et AB = 10 cm. Combien vaut AM en cm ?",
+     "text": "Dans le triangle ABC, M est sur [AB] et N est sur [AC]. (MN) est parallèle à (BC), AN = 6 cm, AC = 15 cm et AB = 10 cm. Combien vaut AM en cm ?",
      "points": 1,
      "answer": "4",
      "feedback": "AM/AB = AN/AC, donc AM = 10 × 6 ÷ 15 = 4 cm."
@@ -764,7 +779,7 @@
      "id": "thales-5",
      "niveau": 2,
      "kind": "gap",
-     "text": "(MN) est parallèle à (BC), AM = 3 cm, MB = 2 cm et BC = 20 cm. Combien vaut MN en cm ?",
+     "text": "Dans le triangle ABC, M est sur [AB] et N est sur [AC]. (MN) est parallèle à (BC), AM = 3 cm, MB = 2 cm et BC = 20 cm. Combien vaut MN en cm ?",
      "points": 2,
      "answer": "12",
      "feedback": "AB = 3 + 2 = 5 cm, donc MN = 20 × 3 ÷ 5 = 12 cm.",
@@ -774,7 +789,7 @@
      "id": "thales-6",
      "niveau": 2,
      "kind": "choice",
-     "text": "AM = 2 cm, AB = 5 cm, AN = 3 cm et AC = 8 cm. Que peut-on conclure ?",
+     "text": "Dans le triangle ABC, M est sur [AB] et N est sur [AC]. AM = 2 cm, AB = 5 cm, AN = 3 cm et AC = 8 cm. Que peut-on conclure ?",
      "points": 1,
      "options": [
       "(MN) et (BC) sont parallèles",
@@ -798,7 +813,7 @@
      "id": "thales-8",
      "niveau": 3,
      "kind": "gap",
-     "text": "(MN) est parallèle à (BC), AM = 6 cm, MN = 4 cm et BC = 10 cm. Combien vaut MB en cm ?",
+     "text": "Dans le triangle ABC, M est sur [AB] et N est sur [AC]. (MN) est parallèle à (BC), AM = 6 cm, MN = 4 cm et BC = 10 cm. Combien vaut MB en cm ?",
      "points": 2,
      "answer": "9",
      "feedback": "AB = 6 × 10 ÷ 4 = 15 cm, puis MB = 15 − 6 = 9 cm."
