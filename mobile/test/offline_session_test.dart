@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mission_reader/api_config.dart';
+import 'package:mission_reader/lesson_view.dart' show lessonFullPage;
 import 'package:mission_reader/main.dart' as app;
 import 'package:mission_reader/offline_catalog.dart';
 import 'package:mission_reader/student.dart';
@@ -62,5 +63,46 @@ void main() {
     expect(find.text('Résultat enregistré'), findsOneWidget);
     final data = jsonDecode(prefs.getString('student.v2.guest')!);
     expect(data['results'].single['points'], 4);
+  }, skip: !offline);
+
+  testWidgets('Réponses, étapes vues et page complète reprises après relance',
+      (t) async {
+    SharedPreferences.setMockInitialValues({
+      'student.v2.guest': '{"flags":["rememberGuest"]}',
+    });
+    await restartStudentSession();
+    final prefs = await SharedPreferences.getInstance();
+    final rows = await t.runAsync(offlineRows);
+    final row = rows!
+        .firstWhere((r) => r['content']['title'] == 'Équations et balance');
+    Future<void> launch() async {
+      lessonFullPage = false;
+      await t.pumpWidget(const SizedBox.shrink());
+      await t.pumpWidget(MaterialApp(home: app.Lesson(row: row, store: prefs)));
+      await t.pumpAndSettle();
+    }
+
+    await launch();
+    await t.tap(find.text('Page complète'));
+    await t.pumpAndSettle();
+    await t.ensureVisible(find.text('5x = 28'));
+    await t.pumpAndSettle();
+    await t.tap(find.text('5x = 28'));
+    await t.pumpAndSettle();
+    await launch();
+    expect(find.textContaining('Page complète · 0 / 4 pts'), findsOneWidget);
+    expect(find.text('Ton choix'), findsOneWidget);
+    final top = t.getTopLeft(find.text('Ton choix')).dy;
+    expect(top, inInclusiveRange(0, 600));
+    final key = prefs.getKeys().singleWhere((k) => k.endsWith('/attempt'));
+    // Une sauvegarde antérieure, sans les nouveaux champs, reste lisible.
+    await prefs.setString(key, '{"checks":{"choice":true},"saved":false}');
+    await prefs.setString(key.replaceFirst('/attempt', ''), 'choice');
+    await launch();
+    expect(find.textContaining('Étape 11 / 15 · 2 / 4 pts'), findsOneWidget);
+    expect(find.text('Bravo !'), findsOneWidget);
+    await prefs.setString(key, '{abîmé');
+    await launch();
+    expect(find.textContaining('Étape 11 / 15 · 0 / 4 pts'), findsOneWidget);
   }, skip: !offline);
 }

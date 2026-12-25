@@ -65,7 +65,7 @@ with tempfile.TemporaryDirectory() as folder, sync_playwright() as playwright:
     click("#opt1")
     page.wait_for_selector(".correct")
     click("#next")
-    page.fill("#response", "10")
+    page.fill("#response", " 10,0 ")
     click("#check")
     assert "3 / 3 pts" in page.inner_text("#preview")
     assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")

@@ -205,6 +205,41 @@ void main() {
       await close(t);
     }
   });
+  testWidgets('Un double appui ne publie le score qu’une fois', (t) async {
+    try {
+      await show(t, 29);
+      await tap(t, 'Calcul de surface');
+      await tap(t, 'Quatre');
+      await tap(t, 'Question suivante');
+      await t.enterText(find.byType(TextField), '9,0');
+      await tap(t, 'Vérifier');
+      final end = find.text('Voir mon résultat');
+      await t.ensureVisible(end);
+      await t.pumpAndSettle();
+      await t.tap(end);
+      await t.tap(end);
+      await t.pumpAndSettle();
+      expect(posts.map((p) => p['score']), [5]);
+      expect(find.textContaining('non enregistré'), findsNothing);
+      await show(t, 30);
+      expect(find.textContaining('5 / 5 pts'), findsOneWidget);
+    } finally {
+      await close(t);
+    }
+  });
+  testWidgets('Quitter un quiz commencé demande confirmation', (t) async {
+    try {
+      await show(t, 29);
+      await tap(t, 'Calcul de surface');
+      expect(await t.binding.handlePopRoute(), isTrue);
+      await t.pumpAndSettle();
+      expect(find.text('Quitter cette série ?'), findsOneWidget);
+      await tap(t, 'Continuer la série');
+      expect(find.text('Quatre'), findsOneWidget);
+    } finally {
+      await close(t);
+    }
+  });
   testWidgets('Diagnostic local et annotations cloisonnées par session',
       (t) async {
     try {

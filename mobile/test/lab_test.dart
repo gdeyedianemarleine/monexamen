@@ -72,4 +72,59 @@ void main() {
       expect(tester.takeException(), isNull);
     });
   }
+  test('Les valeurs négatives portent un vrai signe moins', () {
+    final fall = LabFrame('projectile', 20, 30, 1);
+    expect(fall.values.join(' '), contains('vᵧ = −10,00 m/s'));
+    expect(LabFrame('derivative', 4, 4, 0).cursor, '−2,00');
+    expect(LabFrame('derivative', 4, 4, .5).cursor, '0,00');
+  });
+  testWidgets('Dix pas suffisent pour finir, puis la lecture recommence',
+      (t) async {
+    await t.binding.setSurfaceSize(const Size(375, 1200));
+    addTearDown(() => t.binding.setSurfaceSize(null));
+    await t.pumpWidget(const MaterialApp(
+        home: MediaQuery(
+            data: MediaQueryData(disableAnimations: true),
+            child: Scaffold(
+                body: SingleChildScrollView(
+                    child: ScienceLab(model: 'foodweb'))))));
+    double value() => t.widget<Slider>(find.byType(Slider).last).value;
+    for (int i = 1; i <= 10; i++) {
+      await t.tap(find.text('Pas à pas'));
+      await t.pump();
+      expect(value(), closeTo(i / 10, 1e-9));
+    }
+    expect(value(), 1);
+    await t.tap(find.text('Pas à pas'));
+    await t.pump();
+    expect(value(), 0);
+  });
+  testWidgets('Un laboratoire masqué ou en mouvement réduit s’arrête',
+      (t) async {
+    await t.binding.setSurfaceSize(const Size(375, 1200));
+    addTearDown(() => t.binding.setSurfaceSize(null));
+    Widget page(int index, bool still) => MaterialApp(
+        home: MediaQuery(
+            data: MediaQueryData(disableAnimations: still),
+            child: Scaffold(
+                body: IndexedStack(index: index, children: const [
+              SingleChildScrollView(child: ScienceLab(model: 'ohm')),
+              Text('Autre onglet')
+            ]))));
+    double value() =>
+        t.widget<Slider>(find.byType(Slider, skipOffstage: false).last).value;
+    for (final (index, still) in [(1, false), (0, true)]) {
+      await t.pumpWidget(page(0, false));
+      await t.pump();
+      await t.tap(find.text('Animer'));
+      await t.pump();
+      await t.pump(const Duration(milliseconds: 700));
+      expect(value(), greaterThan(0));
+      await t.pumpWidget(page(index, still));
+      await t.pump();
+      final held = value();
+      await t.pump(const Duration(seconds: 1));
+      expect(value(), held);
+    }
+  });
 }

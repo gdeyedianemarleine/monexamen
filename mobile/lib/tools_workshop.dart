@@ -224,6 +224,17 @@ extension _WorkshopPages on _Panel {
     }
   }
 
+  /// Hors de cette plage, cinq décimales afficheraient 0, -0 ou un exposant
+  /// tronqué. Les résidus de sin et cos sont inférieurs à 1e-12.
+  String _shown(num value) {
+    final size = value.abs();
+    if (size < 1e-12) return '0';
+    if (size >= 1e-3 && size < 1e15) return _format(value);
+    final parts = value.toStringAsExponential(5).split('e');
+    final power = int.parse(parts[1]);
+    return '${_format(double.parse(parts[0]))} × 10^$power';
+  }
+
   void calculate() {
     final op = getValue('op', '+');
     final a = _number(getValue('a'));
@@ -258,8 +269,8 @@ extension _WorkshopPages on _Panel {
       return;
     }
     final formula =
-        unary ? '$op(${_format(a)})' : '${_format(a)} $op ${_format(b!)}';
-    desk.result = _format(answer);
+        unary ? '$op(${_shown(a)})' : '${_shown(a)} $op ${_shown(b!)}';
+    desk.result = _shown(answer);
     desk.history.insert(0, (formula, desk.result));
     notice = '';
     update();

@@ -20,6 +20,7 @@ import 'audit_labels.dart' show auditLabels;
 import 'offline_catalog.dart' show offlineDocuments;
 import 'speech_field.dart';
 import 'account.dart' show account;
+import 'answers.dart';
 import 'practice.dart';
 import 'study.dart' show study;
 import 'catalog.dart' as catalog;
@@ -204,12 +205,17 @@ void clearWorkspace(String? owner) {
 
 String _date(DateTime d) =>
     '${d.day.toString().padLeft(2, "0")}/${d.month.toString().padLeft(2, "0")}/${d.year}';
-String _format(num n) => n
-    .toStringAsFixed(5)
-    .replaceFirst(RegExp(r'\.?0+$'), '')
-    .replaceAll('.', ',');
+String _format(num n) {
+  final fixed = n.toStringAsFixed(5);
+  // Au-delà de 10^21, l’exposant ne doit pas perdre ses zéros.
+  final text =
+      fixed.contains('e') ? fixed : fixed.replaceFirst(RegExp(r'\.?0+$'), '');
+  return text == '-0' ? '0' : text.replaceAll('.', ',');
+}
+
 double? _number(String input) {
-  final n = double.tryParse(input.trim().replaceAll(',', '.'));
+  final n = readNumber(input)?.toDouble() ??
+      double.tryParse(input.trim().replaceAll(',', '.'));
   return n != null && n.isFinite ? n : null;
 }
 
@@ -379,7 +385,7 @@ class _Panel extends State<_Workspace> {
       await Clipboard.setData(ClipboardData(text: value));
       report('Copié dans le presse-papiers.');
     } catch (_) {
-      report('Copie indisponible. Sélectionnez le texte manuellement.');
+      report('Copie indisponible. Sélectionne le texte manuellement.');
     }
   }
 

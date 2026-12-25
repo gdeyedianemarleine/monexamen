@@ -78,7 +78,8 @@ const _models = {
 String _n(double v, [int digits = 2]) =>
     (v.abs() < 0.5 * math.pow(10, -digits) ? 0.0 : v)
         .toStringAsFixed(digits)
-        .replaceAll('.', ',');
+        .replaceAll('.', ',')
+        .replaceAll('-', '−');
 
 /// Measurements in SI units. Phase is normalized to the displayed interval.
 class LabFrame {
@@ -207,6 +208,17 @@ class _ExperimentState extends State<_ExperimentView>
   String feedback = '';
 
   @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    // Une page masquée ou un mouvement réduit arrêtent la lecture en cours.
+    if (MediaQuery.disableAnimationsOf(context) ||
+        !TickerMode.of(context) ||
+        !Visibility.of(context)) {
+      clock.stop();
+    }
+  }
+
+  @override
   void dispose() {
     clock.dispose();
     super.dispose();
@@ -216,7 +228,9 @@ class _ExperimentState extends State<_ExperimentView>
     setState(() {
       if (MediaQuery.disableAnimationsOf(context)) {
         clock.stop();
-        clock.value = clock.value >= 1 ? 0 : math.min(1, clock.value + .1);
+        // Dixièmes entiers, sinon le dernier pas s’arrête juste avant 100 %.
+        clock.value =
+            clock.value >= 1 ? 0 : ((clock.value * 10 + 1e-6).floor() + 1) / 10;
       } else if (clock.isAnimating) {
         clock.stop();
       } else {
@@ -275,9 +289,14 @@ class _ExperimentState extends State<_ExperimentView>
                 children: [
                   ClipRRect(
                       borderRadius: BorderRadius.circular(14),
-                      child: AspectRatio(
-                          aspectRatio: 360 / 210,
-                          child: CustomPaint(painter: _Diagram(sample)))),
+                      child: RepaintBoundary(
+                          child: AspectRatio(
+                              aspectRatio: 360 / 210,
+                              child: Semantics(
+                                  image: true,
+                                  label: 'Schéma · ${config.title}',
+                                  child: CustomPaint(
+                                      painter: _Diagram(sample)))))),
                   Container(
                       decoration: BoxDecoration(
                           color: const Color(0xffedf3ff),
@@ -562,12 +581,12 @@ class _Diagram extends CustomPainter {
       for (int i = -2; i <= 2; i++) {
         final x = px(i.toDouble());
         line(x, 14, x, 196, i == 0 ? dim : grid, 1);
-        if (i != 0) text('$i', x, 123);
+        if (i != 0) text(_n(i.toDouble(), 0), x, 123);
       }
       for (int i = -8; i <= 8; i += 2) {
         final y = py(i.toDouble());
         line(28, y, 332, y, i == 0 ? dim : grid, 1);
-        if (i != 0) text('$i', 14, y + 4);
+        if (i != 0) text(_n(i.toDouble(), 0), 14, y + 4);
       }
       text('x', 346, 109);
       text('y', 194, 13);

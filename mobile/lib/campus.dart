@@ -6,6 +6,7 @@ import 'package:http/http.dart' as http;
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'account.dart';
+import 'answers.dart' show stripAccents;
 import 'api_config.dart';
 import 'offline_catalog.dart';
 import 'tools.dart' show courseWorkspace;
@@ -14,6 +15,7 @@ import 'campus_feed.dart';
 import 'workshops.dart';
 import 'community_live.dart';
 import 'design.dart';
+import 'games.dart' show GamesHub;
 import 'directory.dart' show liveRoute, screenFor, Laboratory;
 import 'lab3d.dart';
 import 'main.dart' show Lesson, decodeLibrary, remembersLessons;
@@ -328,7 +330,9 @@ class _CampusState extends State<Campus> {
   }
 
   void start(List<_Row> items, String name) {
-    push(Practice(rows: items, kind: kind, subject: name));
+    push(kind == 'Jeux'
+        ? GamesHub(rows: items, subject: name)
+        : Practice(rows: items, kind: kind, subject: name));
   }
 
   @override
@@ -475,7 +479,12 @@ class _CampusState extends State<Campus> {
                                       child: const Text('Actualiser'))),
                             Expanded(
                                 child: AnimatedSwitcher(
-                                    duration: const Duration(milliseconds: 240),
+                                    duration: Duration(
+                                        milliseconds:
+                                            MediaQuery.disableAnimationsOf(
+                                                    context)
+                                                ? 0
+                                                : 240),
                                     child: body))
                           ]))))
             ])),

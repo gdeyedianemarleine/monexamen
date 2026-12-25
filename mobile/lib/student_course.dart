@@ -46,6 +46,8 @@ const _subjects = [
   'EPS'
 ];
 
+final _quizAnswers = Expando<Map<String, Map<int, Object>>>();
+
 extension _Course on _StudentState {
   Future<void> loadCourses() async {
     if (!offline && _courses.isNotEmpty) return;
@@ -89,40 +91,34 @@ extension _Course on _StudentState {
     refresh();
   }
 
-  Widget interaction(_Doc block, String lesson) {
-    final key = '$lesson:${block['id']}';
-    switch (block['type']) {
-      case 'lab':
-        return ScienceLab(
-            key: ValueKey(key), model: block['settings']['model']);
-      case 'card':
-        final visible = draft[key] == 'show';
-        return Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              if (visible)
-                _Feedback(true, 'Réponse\n${block['data']['answer']}'),
-              action(visible ? 'Masquer la réponse' : 'Retourner la carte', () {
-                draft[key] = visible ? 'hide' : 'show';
-                refresh();
-              }, secondary: true),
-            ]);
-      case 'scale':
-        final value = int.parse(draft[key] ?? '3');
-        final int factor = block['settings']['factor'];
-        return panel('Proportionnalité', '$value × $factor = ${value * factor}',
-            child: Slider(
-                value: value.toDouble(),
-                min: 1,
-                max: 10,
-                divisions: 9,
-                label: '$value',
-                onChanged: (v) {
-                  draft[key] = '${v.round()}';
-                  refresh();
-                }));
-      default:
-        return const SizedBox.shrink();
+  /// Réponses du quiz en cours, gardées en mémoire vive seulement.
+  Map<int, Object> givenIn(String code) =>
+      (_quizAnswers[s] ??= {}).putIfAbsent(code, () => {});
+
+  void submitQuiz(String code, List<_Doc> q, _Doc doc, Object response) {
+    final quiz = s.quizzes[code]!;
+    final i = quiz.length, d = q[i]['data'];
+    final ok = d['options'] != null
+        ? response == d['answer']
+        : acceptsAnswer(response as String, d['answer'],
+            subject: doc['subject']);
+    if (i == 0) givenIn(code).clear();
+    givenIn(code)[i] = response;
+    quiz.add(ok ? q[i]['settings']['points'] as int : 0);
+    selected = null;
+    if (quiz.length == q.length) {
+      s.results.add(_QuizScore(
+          doc['title'],
+          s.subject,
+          s.exam,
+          quiz.fold<int>(0, (a, b) => a + b),
+          q.fold<int>(0, (sum, b) => sum + (b['settings']['points'] as int)),
+          DateTime.now(),
+          series: offline ? study.series : null));
+      go(30);
+    } else {
+      scroll.jumpTo(0);
+      refresh();
     }
   }
 
@@ -184,7 +180,6 @@ extension _Course on _StudentState {
       refresh();
     }
 
-    final content = body[page]['data']['text'] as String;
     final quiz = s.quizzes.putIfAbsent(code, () => []);
     if (quiz.length > q.length) quiz.clear();
     final total =
@@ -207,22 +202,30 @@ extension _Course on _StudentState {
         return [
           _StudyBanner(title, doc['skill'],
               eyebrow: '${s.profile}  ·  ${s.subject}'),
-          _Prompt('Bloc ${page + 1} / ${body.length}', content,
-              position: page + 1, total: body.length, lesson: true),
-          if (['card', 'lab', 'scale'].contains(body[page]['type']))
-            interaction(body[page], title),
-          if (body[page]['alt'] != '')
-            fold('Alternative textuelle', body[page]['alt']),
+          Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text('Bloc ${page + 1} / ${body.length}'),
+            const SizedBox(height: 8),
+            LinearProgressIndicator(
+                value: (page + 1) / body.length,
+                semanticsLabel: 'Progression dans la leçon'),
+          ]),
+          LessonBlockCard(
+              block: body[page],
+              doc: doc,
+              activity: LessonActivity.types.contains(body[page]['type'])
+                  ? LessonActivity(
+                      key: ValueKey('$code:${body[page]['id']}'),
+                      block: body[page],
+                      subject: s.subject)
+                  : null),
           ExpansionTile(title: const Text('Sommaire'), children: [
             for (final entry in body.asMap().entries)
               ListTile(
+                  leading: Icon(blockStyle(entry.value['type']).icon),
                   title: Text(
-                      '${entry.key + 1}. ${entry.value['data']['text']}',
-                      maxLines: 2,
-                      overflow: TextOverflow.ellipsis),
-                  trailing: entry.value['type'] == 'lab'
-                      ? const Icon(Icons.science_outlined)
-                      : null,
+                      '${entry.key + 1}. ${blockStyle(entry.value['type']).label}'),
+                  subtitle: Text('${entry.value['data']['text']}',
+                      maxLines: 2, overflow: TextOverflow.ellipsis),
                   selected: entry.key == page,
                   onTap: () {
                     selectPage(entry.key);
@@ -256,8 +259,9 @@ extension _Course on _StudentState {
           panel(id == 24 ? 'Storyboard de la leçon' : 'Transcription minutée',
               'Simulation sans flux vidéo ni piste sonore. Les commandes pilotent les paragraphes du cours local.',
               icon: id == 24 ? Icons.movie_outlined : Icons.headphones),
-          panel(
-              '${position.floor()} s / 60 s', body[paragraph]['data']['text']),
+          _Prompt(
+              '${position.floor()} s / 60 s', body[paragraph]['data']['text'],
+              position: position.floor(), total: 60, lesson: true),
           Slider(min: 0, max: 60, value: position, onChanged: seek),
           choices('speed', ['1', '1.5', '2'], label: 'Vitesse de défilement'),
           action(playing ? 'Pause' : 'Lire les paragraphes', play),
@@ -347,48 +351,44 @@ extension _Course on _StudentState {
         final d = q[i]['data'];
         final List? options = d['options'];
         return [
+          if (i > 0)
+            fold('Correction de la question précédente',
+                q[i - 1]['data']['text'],
+                open: true,
+                child: Padding(
+                    padding: const EdgeInsets.only(top: 12),
+                    child: AnswerReview(
+                        data: q[i - 1]['data'],
+                        subject: s.subject,
+                        correct: quiz.last > 0,
+                        given: givenIn(code)[i - 1]))),
           _Prompt('Question ${i + 1} sur ${q.length}', d['text'],
               total: q.length,
               position: i + 1,
               detail: '${q[i]['settings']['points']} pt'),
-          if (options != null)
+          if (options != null) ...[
             for (final choice in options.asMap().entries)
               _Answer(choice.key, choice.value, selected == choice.key, () {
                 selected = choice.key;
                 refresh();
-              })
-          else
-            field('response$i', 'Ta réponse', local: true),
+              }),
+            _Continue('Valider', () {
+              if (quiz.length != i) return;
+              if (selected == null) return notice('Choisis une réponse.');
+              submitQuiz(code, q, doc, selected!);
+            }),
+          ] else
+            AnswerField(
+                key: ValueKey('$code:$i'),
+                label: 'Valider',
+                onSubmit: (text) {
+                  if (quiz.length == i) submitQuiz(code, q, doc, text);
+                }),
           fold('Indice', doc['skill']),
-          _Continue('Valider', () {
-            if (quiz.length != i) return;
-            final response = options != null
-                ? selected
-                : draft['response$i']?.trim().toLowerCase();
-            if (response == null || response == '')
-              return notice('Propose une réponse.');
-            final ok = options != null
-                ? response == d['answer']
-                : response == d['answer'].trim().toLowerCase();
-            quiz.add(ok ? q[i]['settings']['points'] as int : 0);
-            selected = null;
-            if (quiz.length == q.length) {
-              s.results.add(_QuizScore(title, s.subject, s.exam,
-                  quiz.fold<int>(0, (a, b) => a + b), total, DateTime.now(),
-                  series: offline ? study.series : null));
-              go(30);
-            } else {
-              scroll.jumpTo(0);
-              refresh();
-            }
-          }),
-          if (i > 0)
-            _Feedback(quiz.last > 0,
-                '${quiz.last > 0 ? "Bonne réponse !" : "À revoir"} · ${q[i - 1]['data']['feedback']}'),
         ];
       default:
         final points = quiz.fold<int>(0, (a, b) => a + b);
-        final complete = quiz.length == q.length;
+        final complete = q.isNotEmpty && quiz.length == q.length;
         return [
           _StudyBanner(
               title, complete ? '$points / $total points' : 'Quiz en attente',
@@ -401,11 +401,20 @@ extension _Course on _StudentState {
                     ? 'Toutes les réponses sont justes !'
                     : 'Reprends les corrections avant ton prochain essai.'),
           for (final entry in quiz.asMap().entries)
-            fold('${entry.key + 1}. ${entry.value} point(s)',
-                q[entry.key]['data']['feedback'],
-                open: entry.value == 0),
+            fold(
+                'Question ${entry.key + 1} · ${entry.value > 0 ? 'Réussie' : 'À revoir'}',
+                q[entry.key]['data']['text'],
+                open: entry.value == 0,
+                child: Padding(
+                    padding: const EdgeInsets.only(top: 12),
+                    child: AnswerReview(
+                        data: q[entry.key]['data'],
+                        subject: s.subject,
+                        correct: entry.value > 0,
+                        given: givenIn(code)[entry.key]))),
           action('Refaire le quiz', () {
             quiz.clear();
+            givenIn(code).clear();
             go(29);
           }),
           link(31),

@@ -92,7 +92,7 @@ def handle(db, body):
         pending=one("SELECT count(*) FROM versions WHERE state='pending'"),
         lessons=len(docs),subjects=subjects,
         series=many("SELECT exam,series,count(*) AS n FROM study_profiles GROUP BY exam,series ORDER BY exam,series"),
-        orders=many("SELECT status,count(*) AS n,sum(amount) AS amount FROM billing_orders GROUP BY status"),
+        orders=many("SELECT status,count(*) AS n,CAST(sum(amount) AS BIGINT) AS amount FROM billing_orders GROUP BY status"),
         ledger=many("SELECT ref,amount,status,created FROM billing_orders ORDER BY created DESC LIMIT 50"),
         campaigns=[{k:v for k,v in item.items() if k!='code'} for item in billing.campaigns().values()],
         tickets=one("SELECT count(*) FROM support_tickets WHERE status='open'"),
