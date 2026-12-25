@@ -2686,7 +2686,7 @@
      "niveau": 1,
      "kind": "gap",
      "points": 1,
-     "text": "Complete with one preposition: I prefer the village ___ the town.",
+     "text": "Complete with a two-letter preposition: I prefer the village ___ the town.",
      "answer": "to",
      "feedback": "Prefer se construit avec to devant le deuxième élément."
     },
@@ -3180,7 +3180,7 @@
      "niveau": 2,
      "kind": "gap",
      "points": 1,
-     "text": "Complete with one word: We are ___ to use the computers after class. (permission)",
+     "text": "Complete with one word: We are ___ to use the computers after class. (permission, mot qui commence par a)",
      "answer": "allowed",
      "feedback": "To be allowed to exprime la permission reçue."
     },
