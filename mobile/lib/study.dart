@@ -32,7 +32,16 @@ class Study extends ChangeNotifier {
       });
 
   String get _key => '$endpoint/offline/study';
-  Future<void> _local(Map<String, dynamic> body) async {
+  Future<void> _queue = Future.value();
+
+  /// Chaque écriture repart de l'état laissé par la précédente.
+  Future<void> _local(Map<String, dynamic> body) {
+    final run = _queue.then((_) => _apply(body));
+    _queue = run.then((_) {}, onError: (_) {});
+    return run;
+  }
+
+  Future<void> _apply(Map<String, dynamic> body) async {
     final generation = ++_generation;
     final action = body['action'];
     try {

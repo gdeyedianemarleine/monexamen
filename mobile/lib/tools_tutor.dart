@@ -43,7 +43,7 @@ extension _TutorPages on _Panel {
 
   void forward(String value) {
     if (value.trim().isEmpty) {
-      report('Ajoutez un texte avant de confirmer.');
+      report('Ajoute un texte avant de confirmer.');
       return;
     }
     put('prompt', value.trim());

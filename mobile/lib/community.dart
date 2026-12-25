@@ -4,6 +4,7 @@ import 'audit_labels.dart' show auditLabels;
 import 'review_labels.dart' show reviewLabels;
 import 'offline_catalog.dart' show offlineRows;
 import 'series.dart' show bacSeries, matchesSeries;
+import 'answers.dart' show acceptsAnswer;
 import 'design.dart';
 import 'api_config.dart' show offline;
 import 'study.dart' show study;
@@ -882,7 +883,9 @@ class _CommunityState extends State<_Community> {
               field('attempt', 'Votre réponse'),
               action(
                   'Vérifier',
-                  () => result(get('attempt') == get('solution', '800')
+                  () => result(acceptsAnswer(
+                          get('attempt'), get('solution', '800'),
+                          subject: get('subject/$course', _subjects.first))
                       ? 'Exact !'
                       : 'Réessayez.'))
             ],

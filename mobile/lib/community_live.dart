@@ -578,7 +578,7 @@ class _SpaceState extends State<_Space> with WidgetsBindingObserver {
               'Retirer le lien',
               () => confirm(
                   'Retirer le lien avec ${item['alias']} ?',
-                  'Le parent perdra son accès au bilan. Vos activités, copies et corrections associées seront supprimées, y compris les copies des élèves sur vos activités. Une nouvelle invitation sera nécessaire pour rétablir le lien.',
+                  'Le parent perdra son accès au bilan. L’objectif partagé, s’il existe, sera supprimé. Une nouvelle invitation sera nécessaire pour rétablir le lien.',
                   'unlink',
                   args: {'id': item['id']},
                   done: 'Lien supprimé.',
@@ -997,7 +997,7 @@ class _SpaceState extends State<_Space> with WidgetsBindingObserver {
               'Révoquer le lien',
               () => confirm(
                   'Révoquer ce lien familial ?',
-                  '${link['id']}\nLe parent ne pourra plus consulter ce bilan. Vos activités, copies et corrections associées seront supprimées, y compris les copies des élèves sur vos activités. Une nouvelle invitation sera nécessaire.',
+                  '${link['id']}\nLe parent ne pourra plus consulter ce bilan. L’objectif partagé, s’il existe, sera supprimé. Une nouvelle invitation sera nécessaire.',
                   'adminRevoke',
                   args: {'id': link['id']},
                   remove: true,
