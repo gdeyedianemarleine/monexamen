@@ -1,0 +1,5061 @@
+{
+ "schema": 1,
+ "level": "BEPC",
+ "subject": "Histoire-Géographie",
+ "title": "Histoire-Géographie · Troisième",
+ "chapters": [
+  {
+   "id": "bepc-hg-colonisation",
+   "title": "Impérialisme et colonisation de la Côte d’Ivoire",
+   "theme": "Histoire · Les évolutions politiques africaines",
+   "series": [],
+   "refs": [
+    "D15-P08-01"
+   ],
+   "lessons": [
+    "Colonisation et résistances",
+    "Révision · Repérer une rupture historique"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Définir",
+     "contenu": "impérialisme, colonisation et résistance"
+    },
+    {
+     "verbe": "Situer",
+     "contenu": "les étapes de la conquête de 1843 à 1915"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "les motifs des puissances européennes"
+    },
+    {
+     "verbe": "Apprécier",
+     "contenu": "les effets de la domination coloniale"
+    }
+   ],
+   "situation": "Au musée du costume de Grand-Bassam, des élèves de 3e observent des photographies du quartier colonial. L’un d’eux affirme : « En 1893, tout le pays était déjà soumis. » La guide lui répond que des peuples ont résisté bien après cette date. Qui a raison, et comment le prouver ?",
+   "sections": [
+    {
+     "title": "Pourquoi les Européens veulent-ils des colonies ?",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Impérialisme",
+       "text": "Politique d’un État qui cherche à dominer d’autres territoires, par la force, l’économie ou la culture."
+      },
+      {
+       "type": "definition",
+       "title": "Colonisation",
+       "text": "Prise de contrôle d’un territoire par un État étranger, qui l’administre et l’exploite à son profit."
+      },
+      {
+       "type": "tableau",
+       "title": "Les motifs de l’expansion au XIXe siècle",
+       "rows": [
+        [
+         "Domaine",
+         "Ce que recherchent les puissances"
+        ],
+        [
+         "Économique",
+         "matières premières pour les usines et débouchés pour les produits"
+        ],
+        [
+         "Politique",
+         "prestige et rivalité entre États"
+        ],
+        [
+         "Stratégique",
+         "ports et points d’appui sur les routes maritimes"
+        ],
+        [
+         "Culturel et religieux",
+         "diffusion de leur langue et de leur religion, au nom d’une prétendue « mission civilisatrice »"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "De novembre 1884 à février 1885, des puissances européennes se réunissent à Berlin. Aucun État africain n’y est représenté. L’acte final fixe des règles pour l’occupation des côtes et le commerce sur le Congo et le Niger. Les partages continuent ensuite par des traités entre Européens."
+      },
+      {
+       "type": "attention",
+       "text": "La conférence de Berlin n’a pas tracé toutes les frontières de l’Afrique. Elle a surtout fixé des règles et accéléré la course aux territoires."
+      },
+      {
+       "type": "exemple",
+       "title": "Classer un motif",
+       "text": "Un industriel de 1890 réclame du caoutchouc et de l’huile de palme à bas prix. Quel motif exprime-t-il ?",
+       "items": [
+        "Le caoutchouc et l’huile sont des matières premières.",
+        "Il les veut pour son usine.",
+        "Le motif est économique."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "La conquête et les résistances",
+     "blocks": [
+      {
+       "type": "figure",
+       "text": "Frise de la conquête : 1843 postes français à Grand-Bassam et Assinie ; 1887-1889 voyage de Binger ; 1893 création de la colonie ; 1898 capture de Samori Touré ; 1910 révolte des Abbey.",
+       "figure": {
+        "kind": "frise",
+        "items": [
+         {
+          "date": "1843",
+          "label": "Postes français à Grand-Bassam et Assinie"
+         },
+         {
+          "date": "1887-1889",
+          "label": "Voyage de Binger jusqu’à Kong"
+         },
+         {
+          "date": "1893",
+          "label": "Création de la colonie"
+         },
+         {
+          "date": "1898",
+          "label": "Capture de Samori Touré"
+         },
+         {
+          "date": "1910",
+          "label": "Révolte des Abbey"
+         }
+        ]
+       }
+      },
+      {
+       "type": "p",
+       "text": "En 1843, la France installe des postes à Grand-Bassam et à Assinie après des traités avec des chefs locaux. Des explorateurs, comme Louis-Gustave Binger et Marcel Treich-Laplène, signent ensuite d’autres traités vers l’intérieur."
+      },
+      {
+       "type": "p",
+       "text": "Le décret du 10 mars 1893 crée la colonie de Côte d’Ivoire. Binger en devient le premier gouverneur. Mais la création juridique ne signifie pas que tout le territoire est contrôlé."
+      },
+      {
+       "type": "tableau",
+       "title": "Des résistances nombreuses",
+       "rows": [
+        [
+         "Résistance",
+         "Repère"
+        ],
+        [
+         "Samori Touré",
+         "affronte les Français jusqu’à sa capture le 29 septembre 1898 à Guélémou"
+        ],
+        [
+         "Peuples baoulé",
+         "soulèvements répétés à la fin du XIXe siècle et au début du XXe"
+        ],
+        [
+         "Abbey",
+         "révolte de janvier 1910 et attaque de la voie ferrée"
+        ],
+        [
+         "Peuples de l’Ouest forestier",
+         "résistance de village en village"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "De 1908 à 1915, le gouverneur Gabriel Angoulvant mène une conquête militaire très dure : destruction de campements, désarmement, amendes, déplacement de villages."
+      },
+      {
+       "type": "exemple",
+       "title": "Répondre à l’élève du musée",
+       "text": "« En 1893, tout le pays était soumis. » Prouve que cette phrase est fausse.",
+       "items": [
+        "1893 est la date du décret, c’est-à-dire de la création administrative.",
+        "Samori Touré n’est capturé qu’en 1898 et les Abbey se soulèvent en 1910.",
+        "Donc le contrôle effectif s’est établi après 1893, au terme de plusieurs années de guerre."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un traité signé avec un chef n’avait pas toujours le même sens pour les deux parties. Certains y voyaient une amitié ou un commerce, non un abandon de souveraineté."
+      }
+     ]
+    },
+    {
+     "title": "Le système colonial et ses effets",
+     "blocks": [
+      {
+       "type": "liste",
+       "title": "L’organisation",
+       "items": [
+        "Un gouverneur dirige la colonie, rattachée à l’Afrique-Occidentale française (AOF).",
+        "Des commandants administrent les cercles.",
+        "Des chefs de canton, nommés ou reconnus par l’administration, transmettent ses ordres."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Les moyens de la domination",
+       "rows": [
+        [
+         "Moyen",
+         "Effet sur les populations"
+        ],
+        [
+         "Impôt de capitation",
+         "oblige chaque adulte à trouver de l’argent"
+        ],
+        [
+         "Travail forcé",
+         "main-d’œuvre imposée sur les chantiers et les plantations"
+        ],
+        [
+         "Régime de l’indigénat",
+         "sanctions décidées par l’administrateur, sans procès ordinaire"
+        ],
+        [
+         "Cultures d’exportation",
+         "café et cacao destinés à la métropole"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Trois villes ont été successivement capitales de la colonie : Grand-Bassam, puis Bingerville à partir de 1900, enfin Abidjan à partir de 1934. Le chemin de fer part d’Abidjan vers le nord à partir de 1904."
+      },
+      {
+       "type": "exemple",
+       "title": "Lire un équipement avec esprit critique",
+       "text": "Le chemin de fer a-t-il été construit pour les populations ?",
+       "items": [
+        "Il transporte des produits de l’intérieur vers la côte : son but est d’abord économique.",
+        "Des travailleurs forcés participent au chantier.",
+        "Il a aussi modifié durablement les villes et les échanges. Il faut donc distinguer l’intention, le coût humain et les usages ultérieurs."
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Analyser un document colonial",
+       "items": [
+        "Identifie l’auteur, la date et la nature.",
+        "Demande-toi à qui il s’adresse et dans quel but.",
+        "Relève les mots qui portent un jugement.",
+        "Confronte-le à une autre source, par exemple un témoignage africain."
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "L’impérialisme a des motifs économiques, politiques, stratégiques et culturels.",
+    "La conférence de Berlin (1884-1885) fixe des règles entre Européens, sans les Africains.",
+    "La colonie de Côte d’Ivoire est créée le 10 mars 1893.",
+    "Des résistances se poursuivent après 1893 : Samori jusqu’en 1898, les Abbey en 1910.",
+    "La domination repose sur l’impôt, le travail forcé et l’indigénat."
+   ],
+   "glossaire": [
+    {
+     "mot": "Colonie",
+     "sens": "Territoire dominé et administré par un État étranger."
+    },
+    {
+     "mot": "Métropole",
+     "sens": "État qui possède des colonies."
+    },
+    {
+     "mot": "Indigénat",
+     "sens": "Régime de sanctions appliqué aux populations colonisées, hors de la justice ordinaire."
+    },
+    {
+     "mot": "Capitation",
+     "sens": "Impôt fixe payé par personne."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "hg-colonisation-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Que signifie le mot « impérialisme » ?",
+     "points": 1,
+     "options": [
+      "Le commerce libre entre pays égaux",
+      "La politique d’un État qui veut en dominer d’autres",
+      "La résistance d’un peuple à un envahisseur"
+     ],
+     "answer": 1,
+     "feedback": "L’impérialisme est une politique de domination, militaire, économique ou culturelle."
+    },
+    {
+     "id": "hg-colonisation-2",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "En quelle année un décret crée-t-il la colonie de Côte d’Ivoire ?",
+     "points": 1,
+     "answer": "1893",
+     "feedback": "Le décret est daté du 10 mars 1893."
+    },
+    {
+     "id": "hg-colonisation-3",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Qui est le premier gouverneur de la colonie de Côte d’Ivoire ?",
+     "points": 1,
+     "options": [
+      "Gabriel Angoulvant",
+      "Louis-Gustave Binger",
+      "Samori Touré",
+      "Marcel Treich-Laplène"
+     ],
+     "answer": 1,
+     "feedback": "Binger, connu pour son voyage jusqu’à Kong, est nommé en 1893. Angoulvant gouverne à partir de 1908."
+    },
+    {
+     "id": "hg-colonisation-4",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Des représentants des royaumes africains ont voté à la conférence de Berlin de 1884-1885.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "Aucun État africain n’y était représenté. Les décisions ont été prises entre puissances étrangères au continent."
+    },
+    {
+     "id": "hg-colonisation-5",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Une usine européenne cherche du coton et des clients pour ses tissus. Quel motif de colonisation cela illustre-t-il ?",
+     "points": 1,
+     "options": [
+      "Un motif religieux",
+      "Un motif scientifique",
+      "Un motif économique"
+     ],
+     "answer": 2,
+     "feedback": "Le coton est une matière première, les clients forment un débouché."
+    },
+    {
+     "id": "hg-colonisation-6",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Dans quel ordre ces villes ont-elles été capitales de la colonie de Côte d’Ivoire ?",
+     "points": 1,
+     "options": [
+      "Grand-Bassam, Bingerville, Abidjan",
+      "Bingerville, Grand-Bassam, Abidjan",
+      "Abidjan, Bingerville, Grand-Bassam"
+     ],
+     "answer": 0,
+     "feedback": "La capitale quitte Grand-Bassam pour Bingerville vers 1900, puis est fixée à Abidjan en 1934."
+    },
+    {
+     "id": "hg-colonisation-7",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Combien d’années séparent la création de la colonie de Côte d’Ivoire (1893) de la capture de Samori Touré (1898) ?",
+     "points": 1,
+     "answer": "5",
+     "feedback": "1898 − 1893 = 5 ans. La création juridique précède donc la fin de cette résistance."
+    },
+    {
+     "id": "hg-colonisation-8",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel système permettait à l’administrateur colonial de punir sans procès ordinaire ?",
+     "points": 1,
+     "options": [
+      "La capitation",
+      "La métropole",
+      "L’indigénat",
+      "Le canton"
+     ],
+     "answer": 2,
+     "feedback": "L’indigénat donnait à l’administrateur le pouvoir de sanctionner. La capitation est un impôt."
+    },
+    {
+     "id": "hg-colonisation-9",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "La révolte des Abbey de 1910 prouve que la création de la colonie en 1893 n’a pas mis fin aux résistances.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "Elle a lieu dix-sept ans après le décret, dans une région traversée par la voie ferrée."
+    },
+    {
+     "id": "hg-colonisation-10",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Un rapport d’administrateur de 1909 affirme : « Les villages acceptent l’impôt avec joie. » Que fait l’historien ?",
+     "points": 1,
+     "options": [
+      "Il le croit, car il est daté",
+      "Il compare ce rapport avec d’autres témoignages",
+      "Il le jette, car il est ancien"
+     ],
+     "answer": 1,
+     "feedback": "L’auteur a intérêt à montrer que sa mission réussit. Seule la confrontation des sources permet de juger."
+    },
+    {
+     "id": "hg-colonisation-11",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Quel fait montre le mieux l’écart entre un traité et le contrôle réel d’un territoire ?",
+     "points": 1,
+     "options": [
+      "Des combats ont lieu après la signature des traités",
+      "Les traités portent une date",
+      "Les traités sont écrits en français"
+     ],
+     "answer": 0,
+     "feedback": "Si la résistance continue, l’autorité affirmée sur le papier n’est pas acceptée ni appliquée partout."
+    },
+    {
+     "id": "hg-colonisation-12",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Explique en huit lignes pourquoi le travail forcé et l’impôt de capitation ont nourri le mécontentement.",
+     "points": 4,
+     "solution": [
+      "L’impôt oblige à se procurer de l’argent, donc à vendre des récoltes ou à s’employer.",
+      "Le travail forcé enlève des bras aux champs familiaux et impose des conditions pénibles.",
+      "Ces charges sont décidées sans l’accord des populations et appliquées avec des sanctions.",
+      "Elles alimentent fuites et révoltes, puis la demande d’abolition obtenue en 1946."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 45,
+    "contexte": "Document fictif rédigé pour cet exercice, à la manière d’un récit familial : « Mon grand-père racontait que les gardes venaient chercher les hommes pour la route. Ceux qui refusaient étaient punis sur place. On payait aussi l’impôt, même quand la récolte était mauvaise. »",
+    "questions": [
+     {
+      "text": "Quels sont les deux moyens de domination cités ? Relève les mots qui le montrent.",
+      "points": 4,
+      "solution": [
+       "Le travail forcé : « chercher les hommes pour la route ».",
+       "L’impôt : « On payait aussi l’impôt »."
+      ]
+     },
+     {
+      "text": "À quel régime renvoie l’expression « punis sur place » ? Explique.",
+      "points": 4,
+      "solution": [
+       "À l’indigénat.",
+       "L’administration sanctionne elle-même, sans procès ordinaire."
+      ]
+     },
+     {
+      "text": "Place sur une frise : 1910, 1893, 1843, 1898, avec l’événement correspondant.",
+      "points": 6,
+      "solution": [
+       "1843 : postes français à Grand-Bassam et Assinie.",
+       "1893 : création de la colonie.",
+       "1898 : capture de Samori Touré.",
+       "1910 : révolte des Abbey. Compte 1 point par événement et 2 points pour l’ordre."
+      ]
+     },
+     {
+      "text": "Ce récit suffit-il pour connaître toute la période ? Réponds en cinq lignes.",
+      "points": 6,
+      "solution": [
+       "Non : c’est un souvenir transmis par une seule famille.",
+       "Il renseigne sur le vécu des populations, souvent absent des rapports.",
+       "Il faut le comparer à des archives, à des photographies et à d’autres témoignages.",
+       "Réponse organisée et langue correcte (2 points)."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-hg-independance",
+   "title": "L’accession de la Côte d’Ivoire à l’indépendance",
+   "theme": "Histoire · Les évolutions politiques africaines",
+   "series": [],
+   "refs": [
+    "D15-P08-01"
+   ],
+   "lessons": [
+    "Une chronologie de l’indépendance",
+    "La marche vers l’indépendance",
+    "Distinguer réformes coloniales et indépendance ivoirienne",
+    "Révision · Repérer une rupture historique"
+   ],
+   "ateliers": [
+    "2e92b25f1d3c67ac8a5e807d2cc2811a"
+   ],
+   "capsule": "frise",
+   "habiletes": [
+    {
+     "verbe": "Citer",
+     "contenu": "les acteurs et les organisations de l’émancipation"
+    },
+    {
+     "verbe": "Ordonner",
+     "contenu": "les étapes de 1944 à 1960"
+    },
+    {
+     "verbe": "Distinguer",
+     "contenu": "réforme, autonomie et indépendance"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "les facteurs intérieurs et extérieurs"
+    }
+   ],
+   "situation": "Pour la fête du 7 août, le comité de quartier prépare une exposition. Sur un panneau, 1946, 1958 et 1960 portent la même légende : « indépendance ». Un ancien demande de corriger. Que s’est-il vraiment passé à chacune de ces dates ?",
+   "sections": [
+    {
+     "title": "Les facteurs de l’émancipation",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Facteurs intérieurs et extérieurs",
+       "rows": [
+        [
+         "Intérieurs",
+         "Extérieurs"
+        ],
+        [
+         "travail forcé et impôts rejetés",
+         "affaiblissement des puissances européennes après 1945"
+        ],
+        [
+         "planteurs africains organisés",
+         "Charte des Nations Unies et droit des peuples"
+        ],
+        [
+         "syndicats, partis et presse",
+         "indépendances en Asie, comme l’Inde en 1947"
+        ],
+        [
+         "rôle des femmes dans les mobilisations",
+         "indépendance du Ghana en 1957"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Pendant la Seconde Guerre mondiale, des soldats africains combattent pour libérer l’Europe. Beaucoup demandent ensuite l’égalité des droits. En janvier et février 1944, la conférence de Brazzaville annonce des réformes, mais écarte l’idée d’indépendance."
+      },
+      {
+       "type": "definition",
+       "title": "Émancipation",
+       "text": "Processus par lequel un peuple se libère d’une domination et obtient le droit de décider pour lui-même."
+      },
+      {
+       "type": "attention",
+       "text": "La conférence de Brazzaville n’a pas promis l’indépendance. Elle prévoyait des réformes à l’intérieur de l’Empire français."
+      }
+     ]
+    },
+    {
+     "title": "Les étapes, de 1944 à 1960",
+     "blocks": [
+      {
+       "type": "figure",
+       "text": "Frise des étapes : 1944 Syndicat agricole africain ; 1946 abolition du travail forcé, PDCI et RDA ; 1956 loi-cadre ; 1958 République autonome ; 1960 indépendance.",
+       "figure": {
+        "kind": "frise",
+        "items": [
+         {
+          "date": "1944",
+          "label": "Syndicat agricole africain"
+         },
+         {
+          "date": "1946",
+          "label": "Abolition du travail forcé, PDCI, RDA"
+         },
+         {
+          "date": "1956",
+          "label": "Loi-cadre"
+         },
+         {
+          "date": "1958",
+          "label": "République autonome"
+         },
+         {
+          "date": "1960",
+          "label": "Indépendance"
+         }
+        ]
+       }
+      },
+      {
+       "type": "p",
+       "text": "En 1944, des planteurs africains créent le Syndicat agricole africain (SAA), présidé par Félix Houphouët-Boigny. Élu député en 1945, il défend à Paris la loi du 11 avril 1946 qui abolit le travail forcé."
+      },
+      {
+       "type": "p",
+       "text": "En avril 1946 naît le Parti démocratique de Côte d’Ivoire (PDCI). En octobre, le Rassemblement démocratique africain (RDA) est fondé à Bamako. Il réunit des partis de plusieurs territoires."
+      },
+      {
+       "type": "p",
+       "text": "De 1949 à 1951, la tension est forte entre l’administration et le PDCI-RDA. Des dirigeants sont emprisonnés. Le 24 décembre 1949, des femmes marchent sur la prison de Grand-Bassam pour réclamer leur libération."
+      },
+      {
+       "type": "tableau",
+       "title": "De la réforme à la souveraineté",
+       "rows": [
+        [
+         "Date",
+         "Événement",
+         "Ce qui change"
+        ],
+        [
+         "23 juin 1956",
+         "Loi-cadre Defferre",
+         "suffrage universel et conseils de gouvernement dans les territoires"
+        ],
+        [
+         "28 septembre 1958",
+         "Référendum",
+         "la Côte d’Ivoire choisit la Communauté française"
+        ],
+        [
+         "4 décembre 1958",
+         "Proclamation de la République",
+         "autonomie : l’État gère ses affaires intérieures"
+        ],
+        [
+         "7 août 1960",
+         "Indépendance",
+         "souveraineté complète"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Corriger le panneau",
+       "text": "Donne une légende exacte à 1946, 1958 et 1960.",
+       "items": [
+        "1946 : une loi supprime le travail forcé. C’est une réforme sociale dans le cadre colonial.",
+        "1958 : la République est proclamée. Elle est autonome au sein de la Communauté.",
+        "1960 : l’indépendance est proclamée. L’État devient souverain."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Réforme, autonomie, indépendance",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Qui décide ?",
+       "rows": [
+        [
+         "Statut",
+         "Affaires intérieures",
+         "Défense et diplomatie"
+        ],
+        [
+         "Colonie",
+         "la métropole",
+         "la métropole"
+        ],
+        [
+         "République autonome (1958)",
+         "la Côte d’Ivoire",
+         "la Communauté, dominée par la France"
+        ],
+        [
+         "État indépendant (1960)",
+         "la Côte d’Ivoire",
+         "la Côte d’Ivoire"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Souveraineté",
+       "text": "Pouvoir d’un État de décider seul de ses lois, de sa défense et de ses relations avec les autres."
+      },
+      {
+       "type": "exemple",
+       "title": "Reconnaître un statut",
+       "text": "Un territoire vote ses lois scolaires, mais sa diplomatie dépend d’un autre État. Est-il indépendant ?",
+       "items": [
+        "Il gère une affaire intérieure : l’école.",
+        "Il ne maîtrise pas sa politique extérieure.",
+        "Il est autonome, pas indépendant."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Félix Houphouët-Boigny devient le premier président de la République. La Côte d’Ivoire entre à l’ONU le 20 septembre 1960."
+      },
+      {
+       "type": "methode",
+       "title": "Rédiger une réponse d’histoire",
+       "items": [
+        "Reprends les mots de la question.",
+        "Donne une date et un fait exact.",
+        "Explique le changement produit.",
+        "Termine par une phrase de bilan."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "L’indépendance politique ne règle pas tout. Le jeune État doit encore former des cadres, développer son économie et construire l’unité nationale."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "En 1946, le travail forcé est aboli : c’est une réforme, pas l’indépendance.",
+    "Le PDCI est créé en avril 1946 et le RDA en octobre 1946.",
+    "La loi-cadre de 1956 élargit le suffrage et prépare l’autonomie.",
+    "La République, proclamée le 4 décembre 1958, est autonome.",
+    "La Côte d’Ivoire est indépendante le 7 août 1960."
+   ],
+   "glossaire": [
+    {
+     "mot": "Autonomie",
+     "sens": "Droit de gérer ses affaires intérieures sans être souverain."
+    },
+    {
+     "mot": "Souveraineté",
+     "sens": "Pouvoir de décider seul, à l’intérieur comme à l’extérieur."
+    },
+    {
+     "mot": "Référendum",
+     "sens": "Vote par lequel les électeurs répondent oui ou non à une question."
+    },
+    {
+     "mot": "Loi-cadre",
+     "sens": "Loi qui fixe les grandes lignes d’une réforme."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "hg-independance-1",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "En quelle année la Côte d’Ivoire devient-elle indépendante ?",
+     "points": 1,
+     "answer": "1960",
+     "feedback": "L’indépendance est proclamée le 7 août 1960."
+    },
+    {
+     "id": "hg-independance-2",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Que change la loi du 11 avril 1946 défendue par Félix Houphouët-Boigny ?",
+     "points": 1,
+     "options": [
+      "Elle abolit le travail forcé",
+      "Elle proclame la République",
+      "Elle crée l’ONU",
+      "Elle fixe la capitale à Abidjan"
+     ],
+     "answer": 0,
+     "feedback": "C’est une réforme sociale votée à Paris. Le territoire reste alors une colonie."
+    },
+    {
+     "id": "hg-independance-3",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quelle organisation de planteurs est créée en 1944 en Côte d’Ivoire ?",
+     "points": 1,
+     "options": [
+      "Le RDA",
+      "La Communauté française",
+      "L’OUA",
+      "Le Syndicat agricole africain"
+     ],
+     "answer": 3,
+     "feedback": "Le SAA réunit des planteurs africains. Le RDA est un rassemblement de partis fondé en 1946."
+    },
+    {
+     "id": "hg-independance-4",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Le Rassemblement démocratique africain est fondé à Bamako en 1946.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "Son congrès fondateur se tient en octobre 1946 et réunit des délégués de plusieurs territoires."
+    },
+    {
+     "id": "hg-independance-5",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel est le statut de la Côte d’Ivoire en décembre 1958 ?",
+     "points": 1,
+     "options": [
+      "Un État souverain",
+      "Un protectorat britannique",
+      "Une République autonome",
+      "Une colonie sans institutions"
+     ],
+     "answer": 2,
+     "feedback": "Elle gère ses affaires intérieures, mais la défense et la diplomatie relèvent de la Communauté."
+    },
+    {
+     "id": "hg-independance-6",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Combien d’années séparent l’abolition du travail forcé (1946) de l’indépendance ivoirienne (1960) ?",
+     "points": 1,
+     "answer": "14",
+     "feedback": "1960 − 1946 = 14 ans. Les deux événements ne se confondent pas."
+    },
+    {
+     "id": "hg-independance-7",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel facteur de la décolonisation vient de l’extérieur de la Côte d’Ivoire ?",
+     "points": 1,
+     "options": [
+      "La création du Syndicat agricole africain",
+      "La marche des femmes sur Grand-Bassam",
+      "L’indépendance de l’Inde en 1947"
+     ],
+     "answer": 2,
+     "feedback": "L’exemple indien encourage d’autres peuples. Les deux autres faits se passent en Côte d’Ivoire."
+    },
+    {
+     "id": "hg-independance-8",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "La conférence de Brazzaville de 1944 a accordé l’indépendance aux colonies françaises d’Afrique.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "Elle annonce des réformes, mais rejette l’idée d’une indépendance."
+    },
+    {
+     "id": "hg-independance-9",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Range ces événements du plus ancien au plus récent.",
+     "points": 1,
+     "options": [
+      "République autonome, loi-cadre, indépendance",
+      "Loi-cadre, République autonome, indépendance",
+      "Indépendance, loi-cadre, République autonome"
+     ],
+     "answer": 1,
+     "feedback": "Ils datent de 1956, 1958 et 1960."
+    },
+    {
+     "id": "hg-independance-10",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "En décembre de quelle année des femmes marchent-elles sur la prison de Grand-Bassam ?",
+     "points": 1,
+     "answer": "1949",
+     "feedback": "Elles réclament, le 24 décembre 1949, la libération de dirigeants emprisonnés."
+    },
+    {
+     "id": "hg-independance-11",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Pourquoi dit-on que 1960 est une rupture politique ?",
+     "points": 1,
+     "options": [
+      "Le pays change de climat",
+      "Le travail forcé est aboli cette année-là",
+      "Les plantations disparaissent",
+      "L’État peut désormais décider seul de sa diplomatie"
+     ],
+     "answer": 3,
+     "feedback": "L’indépendance transfère la souveraineté. L’abolition du travail forcé date de 1946."
+    },
+    {
+     "id": "hg-independance-12",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Un État élit son parlement et gère ses écoles, mais un autre État dirige son armée et ses ambassades. Comment qualifier sa situation ?",
+     "points": 1,
+     "options": [
+      "Souveraineté",
+      "Indépendance",
+      "Autonomie"
+     ],
+     "answer": 2,
+     "feedback": "Il gère l’intérieur, pas la défense ni la diplomatie : c’est l’autonomie."
+    },
+    {
+     "id": "hg-independance-13",
+     "niveau": 3,
+     "kind": "open",
+     "text": "En dix lignes, montre que l’indépendance ivoirienne est un processus et non l’œuvre d’un seul jour.",
+     "points": 5,
+     "solution": [
+      "Introduction : le 7 août 1960 est l’aboutissement d’une évolution.",
+      "Étape sociale : SAA en 1944, abolition du travail forcé en 1946.",
+      "Étape politique : partis en 1946, mobilisations de 1949-1950, loi-cadre de 1956.",
+      "Étape institutionnelle : République autonome en 1958, souveraineté en 1960.",
+      "Bilan : acteurs variés, dont planteurs, élus et femmes."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 50,
+    "contexte": "Tu écris le texte d’un panneau pour la fête du 7 août. Tu disposes des dates suivantes : 1944, 1946, 1956, 1958, 1960.",
+    "questions": [
+     {
+      "text": "Associe à chaque date un événement exact.",
+      "points": 5,
+      "solution": [
+       "1944 : création du SAA.",
+       "1946 : abolition du travail forcé, création du PDCI et du RDA.",
+       "1956 : loi-cadre.",
+       "1958 : proclamation de la République autonome.",
+       "1960 : indépendance."
+      ]
+     },
+     {
+      "text": "Donne deux facteurs intérieurs et deux facteurs extérieurs de l’émancipation.",
+      "points": 4,
+      "solution": [
+       "Intérieurs : rejet du travail forcé ; organisation des planteurs et des partis.",
+       "Extérieurs : affaiblissement de l’Europe après la guerre ; indépendances en Asie."
+      ]
+     },
+     {
+      "text": "Explique la différence entre autonomie et indépendance.",
+      "points": 4,
+      "solution": [
+       "Autonomie : l’État gère ses affaires intérieures.",
+       "Indépendance : il dirige aussi sa défense et sa diplomatie.",
+       "Exemple : 1958 et 1960 en Côte d’Ivoire."
+      ]
+     },
+     {
+      "text": "Rédige le texte du panneau en dix lignes, dans l’ordre chronologique.",
+      "points": 7,
+      "solution": [
+       "Dates exactes et ordonnées (3 points).",
+       "Changements expliqués, pas seulement cités (3 points).",
+       "Phrases correctes et ton neutre (1 point)."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-hg-crises",
+   "title": "Les crises sociopolitiques de l’Afrique indépendante",
+   "theme": "Histoire · Les évolutions politiques africaines",
+   "series": [],
+   "refs": [
+    "D15-P08-01"
+   ],
+   "lessons": [
+    "Comprendre une crise politique"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Définir",
+     "contenu": "crise sociopolitique, coup d’État et guerre civile"
+    },
+    {
+     "verbe": "Distinguer",
+     "contenu": "cause profonde et élément déclencheur"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "les conséquences humaines, économiques et politiques"
+    },
+    {
+     "verbe": "Proposer",
+     "contenu": "des moyens pacifiques de prévention"
+    }
+   ],
+   "situation": "Au club d’histoire de Daloa, un débat s’engage. Pour Lassina, « les crises éclatent toujours à cause des élections ». Pour Grâce, « les causes sont plus anciennes ». Comment analyser une crise sans accuser un camp et sans tout ramener à un seul jour ?",
+   "sections": [
+    {
+     "title": "Reconnaître une crise",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Crise sociopolitique",
+       "text": "Période de tension grave où des groupes s’opposent sur le pouvoir ou sur les conditions de vie, ce qui bloque la vie normale du pays."
+      },
+      {
+       "type": "tableau",
+       "title": "Des formes différentes",
+       "rows": [
+        [
+         "Forme",
+         "Définition",
+         "Exemple"
+        ],
+        [
+         "Coup d’État",
+         "prise du pouvoir par la force ou hors des règles prévues",
+         "Togo, janvier 1963"
+        ],
+        [
+         "Guerre civile",
+         "combats entre groupes d’un même pays",
+         "Liberia, de 1989 à 1997 puis de 1999 à 2003"
+        ],
+        [
+         "Sécession",
+         "une région veut se séparer de l’État",
+         "Biafra, au Nigeria, de 1967 à 1970"
+        ],
+        [
+         "Crise postélectorale",
+         "refus du résultat d’un scrutin",
+         "Côte d’Ivoire, 2010-2011"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "En Côte d’Ivoire, une rébellion armée éclate le 19 septembre 2002 et le pays se trouve divisé. Des négociations mènent à plusieurs accords, dont celui de Linas-Marcoussis en janvier 2003 et l’Accord politique de Ouagadougou en mars 2007. La crise qui suit la présidentielle de 2010 fait environ 3 000 morts selon les Nations Unies."
+      },
+      {
+       "type": "attention",
+       "text": "Une crise n’est pas propre à l’Afrique ni à une ethnie. Méfie-toi de toute explication qui accuse un peuple entier."
+      }
+     ]
+    },
+    {
+     "title": "Analyser les causes",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Trois niveaux de causes",
+       "rows": [
+        [
+         "Niveau",
+         "Exemples"
+        ],
+        [
+         "Causes profondes",
+         "frontières héritées de la colonisation, inégalités régionales, pauvreté, institutions fragiles"
+        ],
+        [
+         "Causes aggravantes",
+         "chômage, propagande, circulation d’armes, rivalités pour les ressources, interventions extérieures"
+        ],
+        [
+         "Élément déclencheur",
+         "un scrutin contesté, une arrestation, une hausse brutale des prix"
+        ]
+       ]
+      },
+      {
+       "type": "figure",
+       "text": "Enchaînement possible d’une crise : des causes profondes, puis un déclencheur, puis la violence, puis ses conséquences.",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Causes profondes"
+         },
+         {
+          "label": "Élément déclencheur"
+         },
+         {
+          "label": "Violences"
+         },
+         {
+          "label": "Conséquences"
+         }
+        ],
+        "cycle": false
+       }
+      },
+      {
+       "type": "exemple",
+       "title": "Classer des causes",
+       "text": "Cas fictif : dans un pays, une région manque d’écoles depuis vingt ans. En mars, l’arrestation d’un opposant provoque des émeutes. Classe les deux faits.",
+       "items": [
+        "Le manque d’écoles dure vingt ans : c’est une cause profonde.",
+        "L’arrestation est un événement précis suivi des émeutes : c’est le déclencheur.",
+        "Sans la première, la seconde n’aurait peut-être pas eu le même effet."
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Expliquer sans accuser",
+       "items": [
+        "Date les faits.",
+        "Sépare le temps long du jour de l’événement.",
+        "Compare au moins deux sources d’origines différentes.",
+        "Attribue les jugements à ceux qui les expriment."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "« Après » ne veut pas dire « à cause de ». Deux faits qui se suivent ne sont pas forcément liés."
+      }
+     ]
+    },
+    {
+     "title": "Conséquences et solutions",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Des effets sur toute la société",
+       "rows": [
+        [
+         "Domaine",
+         "Conséquences"
+        ],
+        [
+         "Humain",
+         "morts, blessés, réfugiés, déplacés"
+        ],
+        [
+         "Social",
+         "écoles fermées, familles séparées, méfiance"
+        ],
+        [
+         "Économique",
+         "routes coupées, usines fermées, investissements reportés"
+        ],
+        [
+         "Politique",
+         "institutions affaiblies, dépendance envers des médiateurs"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Réfugié et déplacé interne",
+       "text": "Le réfugié a franchi une frontière pour se protéger. Le déplacé interne a fui sa maison, mais reste dans son pays."
+      },
+      {
+       "type": "liste",
+       "title": "Prévenir et sortir d’une crise",
+       "items": [
+        "Dialogue et médiation, par exemple avec la CEDEAO, l’Union africaine ou l’ONU.",
+        "Élections transparentes et recours devant la justice.",
+        "Justice pour les victimes et réconciliation.",
+        "Réduction des inégalités et éducation à la paix."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Choisir le mot juste",
+       "text": "Une famille quitte sa ville pour un autre département du même pays, à cause des combats. Est-elle réfugiée ?",
+       "items": [
+        "Elle fuit un danger, mais ne franchit pas de frontière.",
+        "C’est une famille de déplacés internes."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "La paix n’est pas seulement l’absence de tirs. Elle demande aussi la justice, la sécurité et la confiance."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Une crise a des causes profondes et un élément déclencheur.",
+    "Coup d’État, guerre civile, sécession et crise postélectorale sont des formes différentes.",
+    "Les conséquences sont humaines, sociales, économiques et politiques.",
+    "Un réfugié a franchi une frontière, un déplacé interne non.",
+    "Le dialogue, la justice et des institutions solides préviennent les crises."
+   ],
+   "glossaire": [
+    {
+     "mot": "Médiation",
+     "sens": "Intervention d’un tiers pour aider des adversaires à s’accorder."
+    },
+    {
+     "mot": "Sécession",
+     "sens": "Séparation d’une région qui veut former un État."
+    },
+    {
+     "mot": "Déclencheur",
+     "sens": "Événement qui fait éclater une crise déjà préparée."
+    },
+    {
+     "mot": "Réconciliation",
+     "sens": "Processus qui rétablit des relations de confiance."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "hg-crises-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Comment nomme-t-on une prise du pouvoir par la force, hors des règles prévues ?",
+     "points": 1,
+     "options": [
+      "Un coup d’État",
+      "Une élection",
+      "Une médiation",
+      "Un référendum"
+     ],
+     "answer": 0,
+     "feedback": "Le coup d’État écarte les règles légales. La médiation cherche au contraire un accord."
+    },
+    {
+     "id": "hg-crises-2",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quelle guerre est liée à une tentative de sécession au Nigeria ?",
+     "points": 1,
+     "options": [
+      "La guerre du Biafra",
+      "La guerre du Liberia",
+      "La Seconde Guerre mondiale"
+     ],
+     "answer": 0,
+     "feedback": "De 1967 à 1970, le Biafra tente de se séparer du Nigeria."
+    },
+    {
+     "id": "hg-crises-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Un déplacé interne a franchi la frontière de son pays.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "Il a fui sa maison en restant dans son pays. Celui qui franchit la frontière pour se protéger est un réfugié."
+    },
+    {
+     "id": "hg-crises-4",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "En quelle année éclate la rébellion armée qui divise la Côte d’Ivoire à partir du 19 septembre ?",
+     "points": 1,
+     "answer": "2002",
+     "feedback": "Elle commence le 19 septembre 2002 et ouvre plusieurs années de négociations."
+    },
+    {
+     "id": "hg-crises-5",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Cas fictif : « Depuis quinze ans, le nord d’un pays n’a ni route ni hôpital. En juin, le prix du pain double et des émeutes éclatent. » Quel est le déclencheur ?",
+     "points": 1,
+     "options": [
+      "Le doublement du prix du pain",
+      "Le manque de routes",
+      "L’absence d’hôpital"
+     ],
+     "answer": 0,
+     "feedback": "C’est l’événement récent qui précède directement les émeutes. Les manques durent depuis quinze ans."
+    },
+    {
+     "id": "hg-crises-6",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quelle conséquence d’une guerre civile est économique ?",
+     "points": 1,
+     "options": [
+      "La séparation des familles",
+      "La méfiance entre voisins",
+      "La fermeture d’usines"
+     ],
+     "answer": 2,
+     "feedback": "Elle réduit la production et l’emploi. Les deux autres effets sont sociaux."
+    },
+    {
+     "id": "hg-crises-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Les inégalités durables entre régions sont une cause profonde de crise.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "Elles agissent sur le temps long et nourrissent un sentiment d’injustice."
+    },
+    {
+     "id": "hg-crises-8",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "La guerre du Biafra commence en 1967 et finit en 1970. Combien d’années séparent ces deux dates ?",
+     "points": 1,
+     "answer": "3",
+     "feedback": "1970 − 1967 = 3 ans."
+    },
+    {
+     "id": "hg-crises-9",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quelle action relève de la médiation ?",
+     "points": 1,
+     "options": [
+      "Livrer des armes à un camp",
+      "Réunir les deux camps avec un tiers neutre",
+      "Publier une rumeur sur un chef"
+     ],
+     "answer": 1,
+     "feedback": "Le médiateur aide les adversaires à trouver eux-mêmes un accord."
+    },
+    {
+     "id": "hg-crises-10",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Deux journaux racontent différemment la même émeute. Quelle démarche convient ?",
+     "points": 1,
+     "options": [
+      "Garder celui qui a le plus gros titre",
+      "Comparer leurs sources et séparer faits et jugements",
+      "Choisir celui que lit ta famille",
+      "Additionner leurs chiffres"
+     ],
+     "answer": 1,
+     "feedback": "La taille du titre ou l’habitude ne prouvent rien. Additionner compterait deux fois les mêmes victimes."
+    },
+    {
+     "id": "hg-crises-11",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Pourquoi des élections transparentes ne suffisent-elles pas toujours à éviter une crise ?",
+     "points": 1,
+     "options": [
+      "Des inégalités anciennes peuvent rester sans réponse",
+      "Les élections sont toujours inutiles",
+      "Les citoyens ne votent jamais"
+     ],
+     "answer": 0,
+     "feedback": "Le scrutin règle le choix des dirigeants. Il ne supprime pas à lui seul les causes profondes."
+    },
+    {
+     "id": "hg-crises-12",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Un camarade écrit : « Les crises viennent de la haine entre ethnies. » Réponds-lui en huit lignes, avec des causes variées et un ton respectueux.",
+     "points": 5,
+     "solution": [
+      "Une même région a souvent connu de longues périodes d’entente et d’alliances.",
+      "Les causes sont aussi politiques, économiques et historiques : pouvoir, chômage, inégalités, frontières.",
+      "Des dirigeants peuvent utiliser l’appartenance ethnique pour mobiliser.",
+      "Bilan : accuser un peuple entier simplifie les faits et entretient le conflit."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 45,
+    "contexte": "Récit fictif : dans le pays imaginaire de Kélia, les mines sont au sud et les routes manquent au nord depuis trente ans. En 2015, le résultat d’un scrutin est contesté. Des combats font fuir 40 000 personnes, dont 15 000 vers un pays voisin. En 2017, un accord est signé grâce à une organisation régionale.",
+    "questions": [
+     {
+      "text": "Trouve une cause profonde et le déclencheur. Justifie.",
+      "points": 5,
+      "solution": [
+       "Cause profonde : l’inégalité entre le nord et le sud, qui dure depuis trente ans.",
+       "Déclencheur : le résultat contesté de 2015, suivi des combats."
+      ]
+     },
+     {
+      "text": "Combien y a-t-il de réfugiés ? Combien de déplacés internes ?",
+      "points": 4,
+      "solution": [
+       "Réfugiés : 15 000, car ils ont franchi une frontière.",
+       "Déplacés internes : 40 000 − 15 000 = 25 000."
+      ]
+     },
+     {
+      "text": "Quel moyen a permis de sortir du conflit ? Donne un exemple réel d’organisation régionale africaine.",
+      "points": 3,
+      "solution": [
+       "La médiation d’une organisation régionale, qui a abouti à un accord.",
+       "Exemple : la CEDEAO en Afrique de l’Ouest."
+      ]
+     },
+     {
+      "text": "Propose en dix lignes trois actions pour que la paix dure à Kélia.",
+      "points": 8,
+      "solution": [
+       "Action économique : construire des routes et des écoles au nord.",
+       "Action politique : règles électorales acceptées et recours en justice.",
+       "Action sociale : aide aux victimes, retour des déplacés, dialogue.",
+       "2 points par action expliquée, 2 points pour l’organisation et la langue."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-hg-rwanda",
+   "title": "La crise rwandaise et le génocide des Tutsi",
+   "theme": "Histoire · Les évolutions politiques africaines",
+   "series": [],
+   "refs": [
+    "D15-P08-01"
+   ],
+   "lessons": [
+    "Rwanda de 1990 à 1994"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Situer",
+     "contenu": "le Rwanda et les étapes de la crise"
+    },
+    {
+     "verbe": "Différencier",
+     "contenu": "guerre civile et génocide"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "la préparation et le déroulement du génocide"
+    },
+    {
+     "verbe": "Montrer",
+     "contenu": "le rôle de la justice et de la mémoire"
+    }
+   ],
+   "situation": "Le 7 avril, la radio annonce la Journée internationale de réflexion sur le génocide des Tutsi au Rwanda. Une élève demande : « C’était une guerre comme les autres ? » Pour lui répondre avec exactitude et respect, il faut connaître les faits et les mots.",
+   "sections": [
+    {
+     "title": "Le Rwanda avant 1990",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Le Rwanda est un petit État d’Afrique des Grands Lacs, sans accès à la mer. Sa capitale est Kigali. Hutu, Tutsi et Twa y partagent la même langue, le kinyarwanda, et vivent sur les mêmes collines."
+      },
+      {
+       "type": "p",
+       "text": "Colonie allemande, puis territoire administré par la Belgique après la Première Guerre mondiale, le pays voit ses catégories sociales figées par l’administration. Dans les années 1930, l’appartenance « hutu », « tutsi » ou « twa » est inscrite sur les papiers d’identité."
+      },
+      {
+       "type": "p",
+       "text": "À partir de 1959, des violences visent des Tutsi. Beaucoup fuient vers les pays voisins. Le Rwanda devient indépendant le 1er juillet 1962. Des discriminations et de nouvelles violences suivent."
+      },
+      {
+       "type": "attention",
+       "text": "Les Hutu et les Tutsi ne sont pas deux peuples de langues et de pays différents. Présenter le génocide comme une « haine ancestrale » efface le rôle des choix politiques."
+      }
+     ]
+    },
+    {
+     "title": "De la guerre au génocide",
+     "blocks": [
+      {
+       "type": "figure",
+       "text": "Frise : 1er octobre 1990 début de la guerre ; 4 août 1993 accords d’Arusha ; 6 avril 1994 attentat contre l’avion présidentiel ; avril à juillet 1994 génocide des Tutsi ; 8 novembre 1994 création du tribunal international.",
+       "figure": {
+        "kind": "frise",
+        "items": [
+         {
+          "date": "1er oct. 1990",
+          "label": "Début de la guerre"
+         },
+         {
+          "date": "4 août 1993",
+          "label": "Accords d’Arusha"
+         },
+         {
+          "date": "6 avril 1994",
+          "label": "Attentat contre l’avion présidentiel"
+         },
+         {
+          "date": "Avril-juillet 1994",
+          "label": "Génocide des Tutsi"
+         },
+         {
+          "date": "8 nov. 1994",
+          "label": "Création du tribunal international"
+         }
+        ]
+       }
+      },
+      {
+       "type": "p",
+       "text": "Le 1er octobre 1990, le Front patriotique rwandais (FPR), formé surtout de réfugiés tutsi, attaque depuis l’Ouganda. La guerre l’oppose à l’armée gouvernementale. Les accords d’Arusha, signés le 4 août 1993, prévoient un partage du pouvoir et le retour des réfugiés."
+      },
+      {
+       "type": "p",
+       "text": "Dans le même temps, des extrémistes préparent les massacres : milices entraînées, listes de personnes, armes, appels à la haine dans des journaux et à la radio RTLM."
+      },
+      {
+       "type": "p",
+       "text": "Le 6 avril 1994, l’avion du président Juvénal Habyarimana est abattu. Dès le lendemain, les massacres se généralisent. Des Tutsi sont tués partout parce qu’ils sont tutsi : hommes, femmes, enfants. Des Hutu opposés aux massacres sont aussi assassinés. Le génocide dure environ cent jours, jusqu’à la victoire militaire du FPR en juillet."
+      },
+      {
+       "type": "p",
+       "text": "Les estimations les plus citées vont de 800 000 à un million de morts."
+      },
+      {
+       "type": "definition",
+       "title": "Génocide",
+       "text": "Actes commis dans l’intention de détruire, en tout ou en partie, un groupe national, ethnique, racial ou religieux, selon la Convention des Nations Unies du 9 décembre 1948."
+      },
+      {
+       "type": "exemple",
+       "title": "Guerre ou génocide ?",
+       "text": "Une armée affronte une autre armée. Ailleurs, des civils désarmés sont recherchés maison par maison à cause de leur appartenance. Quel mot convient à chaque situation ?",
+       "items": [
+        "Dans le premier cas, deux forces armées se combattent : c’est une guerre.",
+        "Dans le second, un groupe est visé pour ce qu’il est, avec l’intention de le détruire : c’est un génocide.",
+        "Au Rwanda, les deux ont eu lieu, mais ils ne se confondent pas."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "L’attentat du 6 avril est l’événement déclencheur, pas la cause unique. Les massacres avaient été préparés."
+      }
+     ]
+    },
+    {
+     "title": "Conséquences, justice et mémoire",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les conséquences",
+       "rows": [
+        [
+         "Domaine",
+         "Faits"
+        ],
+        [
+         "Humain",
+         "un très grand nombre de morts, d’orphelins et de survivants blessés"
+        ],
+        [
+         "Régional",
+         "plus d’un million de réfugiés vers les pays voisins, dont le Zaïre"
+        ],
+        [
+         "International",
+         "critique de l’inaction : l’ONU avait réduit sa mission, la MINUAR, en avril 1994"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Le Conseil de sécurité crée le Tribunal pénal international pour le Rwanda (TPIR) le 8 novembre 1994. Il siège à Arusha, en Tanzanie. En 1998, il prononce la première condamnation pour génocide par un tribunal international. Au Rwanda, des tribunaux communautaires, les gacaca, jugent aussi de très nombreux dossiers."
+      },
+      {
+       "type": "methode",
+       "title": "Parler d’un génocide avec respect",
+       "items": [
+        "Emploie les mots exacts : génocide des Tutsi, victimes, rescapés, auteurs.",
+        "Cite des faits datés et des sources sérieuses.",
+        "N’accuse pas un groupe entier : la responsabilité pénale est personnelle.",
+        "Évite les images et les détails choquants."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Repérer un discours de haine",
+       "text": "Une émission compare un groupe de personnes à des animaux nuisibles. Pourquoi est-ce dangereux ?",
+       "items": [
+        "Elle retire aux personnes leur dignité humaine.",
+        "Elle présente la violence contre elles comme utile.",
+        "Il faut refuser de la relayer et la signaler à un adulte responsable."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Nier un génocide ou le minimiser blesse les rescapés et empêche d’en tirer les leçons."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "La guerre commence en 1990 ; le génocide des Tutsi a lieu d’avril à juillet 1994.",
+    "Un génocide se définit par l’intention de détruire un groupe.",
+    "Le génocide a été préparé par des milices, des listes et des appels à la haine.",
+    "Des Hutu opposés aux massacres ont aussi été tués.",
+    "Le TPIR, créé en novembre 1994, a jugé des responsables."
+   ],
+   "glossaire": [
+    {
+     "mot": "Rescapé",
+     "sens": "Personne qui a survécu à un massacre ou à un génocide."
+    },
+    {
+     "mot": "Milice",
+     "sens": "Groupe armé qui n’appartient pas à l’armée régulière."
+    },
+    {
+     "mot": "Propagande",
+     "sens": "Diffusion organisée d’idées pour influencer une population."
+    },
+    {
+     "mot": "Gacaca",
+     "sens": "Tribunaux communautaires utilisés au Rwanda après le génocide."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "hg-rwanda-1",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "En quelle année a lieu le génocide des Tutsi au Rwanda ?",
+     "points": 1,
+     "answer": "1994",
+     "feedback": "Il se déroule d’avril à juillet 1994, pendant environ cent jours."
+    },
+    {
+     "id": "hg-rwanda-2",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quelle est la capitale du Rwanda ?",
+     "points": 1,
+     "options": [
+      "Arusha",
+      "Bujumbura",
+      "Kigali",
+      "Kampala"
+     ],
+     "answer": 2,
+     "feedback": "Arusha est en Tanzanie, Bujumbura au Burundi et Kampala en Ouganda."
+    },
+    {
+     "id": "hg-rwanda-3",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel élément est essentiel dans la définition juridique du génocide ?",
+     "points": 1,
+     "options": [
+      "La durée des combats",
+      "Le nombre d’armées engagées",
+      "Le changement de frontière",
+      "L’intention de détruire un groupe"
+     ],
+     "answer": 3,
+     "feedback": "La Convention de 1948 vise des actes commis dans l’intention de détruire un groupe national, ethnique, racial ou religieux."
+    },
+    {
+     "id": "hg-rwanda-4",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Hutu, Tutsi et Twa partagent la même langue, le kinyarwanda.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "Ils vivent aussi sur le même territoire. L’idée de peuples totalement étrangers est fausse."
+    },
+    {
+     "id": "hg-rwanda-5",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Que prévoyaient les accords d’Arusha du 4 août 1993 ?",
+     "points": 1,
+     "options": [
+      "La création de l’ONU",
+      "L’annexion du Rwanda par l’Ouganda",
+      "Un partage du pouvoir et le retour des réfugiés"
+     ],
+     "answer": 2,
+     "feedback": "Ils cherchaient à mettre fin à la guerre civile commencée en 1990. Ils n’ont pas été appliqués durablement."
+    },
+    {
+     "id": "hg-rwanda-6",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "La guerre civile rwandaise commence en 1990. Combien d’années avant le génocide de 1994 ?",
+     "points": 1,
+     "answer": "4",
+     "feedback": "1994 − 1990 = 4 ans. La guerre et le génocide sont deux faits distincts."
+    },
+    {
+     "id": "hg-rwanda-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "L’attentat du 6 avril 1994 suffit à expliquer le génocide des Tutsi.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "Il sert de déclencheur. Les milices, les listes et la propagande montrent une préparation antérieure."
+    },
+    {
+     "id": "hg-rwanda-8",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel rôle la radio RTLM a-t-elle joué au Rwanda ?",
+     "points": 1,
+     "options": [
+      "Elle a dirigé les accords de paix",
+      "Elle a diffusé des appels à la haine",
+      "Elle a jugé les responsables"
+     ],
+     "answer": 1,
+     "feedback": "Ses émissions ont encouragé les massacres. Des responsables de médias ont été jugés plus tard."
+    },
+    {
+     "id": "hg-rwanda-9",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Où siégeait le Tribunal pénal international pour le Rwanda ?",
+     "points": 1,
+     "options": [
+      "À La Haye, aux Pays-Bas",
+      "À Arusha, en Tanzanie",
+      "À Durban, en Afrique du Sud",
+      "À Genève, en Suisse"
+     ],
+     "answer": 1,
+     "feedback": "Le Conseil de sécurité crée ce tribunal en novembre 1994. Son siège est fixé à Arusha."
+    },
+    {
+     "id": "hg-rwanda-10",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Pourquoi la justice juge-t-elle des personnes et non un groupe entier ?",
+     "points": 1,
+     "options": [
+      "La responsabilité pénale est personnelle",
+      "Les groupes n’ont pas d’histoire",
+      "Un procès doit être rapide"
+     ],
+     "answer": 0,
+     "feedback": "Chacun répond de ses propres actes. Accuser un groupe entier reproduirait la logique de haine."
+    },
+    {
+     "id": "hg-rwanda-11",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Un élève écrit : « Au Rwanda, deux camps se sont entretués. » Quelle correction est la plus exacte ?",
+     "points": 1,
+     "options": [
+      "Il n’y a eu aucune guerre",
+      "Seuls des soldats ont été tués",
+      "Une guerre a eu lieu et des civils tutsi ont été exterminés"
+     ],
+     "answer": 2,
+     "feedback": "La phrase de l’élève efface le génocide. Il faut distinguer les combats et l’extermination de civils visés pour leur appartenance."
+    },
+    {
+     "id": "hg-rwanda-12",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Explique en dix lignes comment la propagande peut préparer des violences de masse. Donne un exemple rwandais et un moyen de prévention.",
+     "points": 5,
+     "solution": [
+      "La propagande répète des mensonges et retire à un groupe sa dignité.",
+      "Exemple : des journaux et la radio RTLM ont diffusé des appels à la haine contre les Tutsi.",
+      "Prévention : éducation, vérification des informations, lois contre l’incitation à la haine, signalement.",
+      "Bilan : la violence commence souvent par des mots."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 50,
+    "contexte": "Pour la journée du 7 avril, ta classe prépare un exposé de mémoire sur le génocide des Tutsi au Rwanda.",
+    "questions": [
+     {
+      "text": "Place dans l’ordre : création du TPIR, accords d’Arusha, début de la guerre, début du génocide. Ajoute les années.",
+      "points": 4,
+      "solution": [
+       "Début de la guerre : 1990.",
+       "Accords d’Arusha : 1993.",
+       "Début du génocide : avril 1994.",
+       "Création du TPIR : novembre 1994."
+      ]
+     },
+     {
+      "text": "Définis « génocide » et montre que le mot convient ici.",
+      "points": 6,
+      "solution": [
+       "Actes commis dans l’intention de détruire, en tout ou en partie, un groupe national, ethnique, racial ou religieux.",
+       "Les Tutsi ont été recherchés et tués pour leur appartenance, y compris les enfants.",
+       "Listes, milices et propagande montrent l’intention et l’organisation."
+      ]
+     },
+     {
+      "text": "Cite deux conséquences et deux réponses de la justice.",
+      "points": 4,
+      "solution": [
+       "Conséquences : très nombreux morts et orphelins ; exil de plus d’un million de personnes.",
+       "Justice : TPIR à Arusha ; tribunaux gacaca au Rwanda."
+      ]
+     },
+     {
+      "text": "Rédige la conclusion de l’exposé en huit lignes : pourquoi se souvenir ?",
+      "points": 6,
+      "solution": [
+       "Se souvenir des victimes et respecter les rescapés.",
+       "Comprendre comment la haine s’organise pour la combattre tôt.",
+       "Refuser les discours qui déshumanisent.",
+       "Ton respectueux, sans accuser un groupe entier (2 points)."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-hg-guerre",
+   "title": "La Seconde Guerre mondiale",
+   "theme": "Histoire · Les relations internationales",
+   "series": [],
+   "refs": [
+    "D15-P08-02"
+   ],
+   "lessons": [
+    "Une guerre mondiale et totale"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Expliquer",
+     "contenu": "les causes du conflit"
+    },
+    {
+     "verbe": "Ordonner",
+     "contenu": "les grandes phases de 1939 à 1945"
+    },
+    {
+     "verbe": "Caractériser",
+     "contenu": "une guerre mondiale et totale"
+    },
+    {
+     "verbe": "Montrer",
+     "contenu": "la participation et le rôle de l’Afrique"
+    }
+   ],
+   "situation": "Dans une famille de Korhogo, on conserve la médaille d’un arrière-grand-père, ancien tirailleur débarqué en Provence en août 1944. Pourquoi un jeune homme d’Afrique de l’Ouest combattait-il si loin de chez lui, et pour quel enjeu ?",
+   "sections": [
+    {
+     "title": "Les causes de la guerre",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Causes lointaines et immédiates",
+       "rows": [
+        [
+         "Cause",
+         "Explication"
+        ],
+        [
+         "Traité de Versailles (1919)",
+         "vécu en Allemagne comme une humiliation"
+        ],
+        [
+         "Crise économique de 1929",
+         "chômage massif, montée des partis extrémistes"
+        ],
+        [
+         "Régimes totalitaires",
+         "fascisme en Italie, nazisme en Allemagne à partir de 1933"
+        ],
+        [
+         "Politique d’expansion",
+         "Japon en Mandchourie (1931), Italie en Éthiopie (1935), Allemagne en Autriche (1938)"
+        ],
+        [
+         "Faiblesse de la SDN",
+         "sanctions peu efficaces contre les agresseurs"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Régime totalitaire",
+       "text": "Régime qui veut contrôler toute la société : parti unique, propagande, police politique, culte du chef."
+      },
+      {
+       "type": "p",
+       "text": "Le 1er septembre 1939, l’Allemagne envahit la Pologne. Le 3 septembre, le Royaume-Uni et la France lui déclarent la guerre."
+      },
+      {
+       "type": "exemple",
+       "title": "Distinguer cause et déclencheur",
+       "text": "L’invasion de la Pologne est-elle la seule cause de la guerre ?",
+       "items": [
+        "Non : elle est l’événement déclencheur.",
+        "L’expansion allemande, le nazisme et la faiblesse de la SDN l’ont précédée.",
+        "Il faut donc combiner causes profondes et cause immédiate."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "La SDN existait avant la guerre. L’ONU naît après, en 1945."
+      }
+     ]
+    },
+    {
+     "title": "Les grandes phases",
+     "blocks": [
+      {
+       "type": "figure",
+       "text": "Frise de la guerre : 1939 invasion de la Pologne ; 1941 entrée en guerre de l’URSS et des États-Unis ; 1943 victoire soviétique à Stalingrad ; 1944 débarquements de Normandie et de Provence ; 1945 capitulations.",
+       "figure": {
+        "kind": "frise",
+        "items": [
+         {
+          "date": "1er sept. 1939",
+          "label": "Invasion de la Pologne"
+         },
+         {
+          "date": "1941",
+          "label": "L’URSS et les États-Unis entrent en guerre"
+         },
+         {
+          "date": "Février 1943",
+          "label": "Victoire soviétique à Stalingrad"
+         },
+         {
+          "date": "1944",
+          "label": "Débarquements de Normandie et de Provence"
+         },
+         {
+          "date": "1945",
+          "label": "Capitulations"
+         }
+        ]
+       }
+      },
+      {
+       "type": "tableau",
+       "title": "Les deux camps",
+       "rows": [
+        [
+         "Axe",
+         "Alliés"
+        ],
+        [
+         "Allemagne, Italie, Japon",
+         "Royaume-Uni, URSS (à partir de 1941), États-Unis (à partir de 1941), France libre, Chine"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "De 1939 à 1942, l’Axe domine. L’Allemagne occupe une grande partie de l’Europe ; elle attaque l’URSS le 22 juin 1941. Le Japon attaque Pearl Harbor le 7 décembre 1941 et les États-Unis entrent en guerre."
+      },
+      {
+       "type": "p",
+       "text": "À partir de la fin de 1942, les Alliés prennent l’avantage : El-Alamein en Égypte, puis Stalingrad. Ils débarquent en Normandie le 6 juin 1944 et en Provence le 15 août 1944. L’Allemagne capitule : la victoire est fêtée le 8 mai 1945."
+      },
+      {
+       "type": "p",
+       "text": "Les 6 et 9 août 1945, les États-Unis lancent deux bombes atomiques sur Hiroshima et Nagasaki. Le Japon signe sa capitulation le 2 septembre 1945."
+      },
+      {
+       "type": "attention",
+       "text": "Le 8 mai 1945 marque la fin de la guerre en Europe, pas dans le monde. Elle continue en Asie jusqu’en septembre."
+      }
+     ]
+    },
+    {
+     "title": "Une guerre mondiale et totale, et le rôle de l’Afrique",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Guerre totale",
+       "text": "Guerre qui mobilise toutes les ressources d’un pays : soldats, usines, science, propagande, et qui frappe aussi les civils."
+      },
+      {
+       "type": "tableau",
+       "title": "Prouver les deux caractères",
+       "rows": [
+        [
+         "Caractère",
+         "Preuves"
+        ],
+        [
+         "Mondiale",
+         "combats en Europe, en Afrique, en Asie, dans l’Atlantique et le Pacifique"
+        ],
+        [
+         "Totale",
+         "usines d’armement, rationnement, travail des femmes, bombardement des villes"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Le régime nazi organise l’extermination des Juifs d’Europe : environ six millions de personnes sont assassinées. C’est un génocide, appelé Shoah. Des Roms et d’autres groupes sont aussi persécutés et tués."
+      },
+      {
+       "type": "tableau",
+       "title": "L’Afrique dans la guerre",
+       "rows": [
+        [
+         "Rôle",
+         "Exemple"
+        ],
+        [
+         "Champ de bataille",
+         "Libye, Égypte, Tunisie"
+        ],
+        [
+         "Soldats",
+         "tirailleurs africains en France en 1940 et en Provence en 1944"
+        ],
+        [
+         "Ressources",
+         "caoutchouc, café, minerais, travail imposé"
+        ],
+        [
+         "Base politique",
+         "ralliement du Tchad de Félix Éboué à la France libre en août 1940"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Relier la guerre à la décolonisation",
+       "text": "Pourquoi la guerre a-t-elle renforcé les revendications en Afrique ?",
+       "items": [
+        "Des soldats africains ont combattu pour la liberté de l’Europe.",
+        "Les puissances coloniales sortent affaiblies du conflit.",
+        "La Charte des Nations Unies affirme le droit des peuples à disposer d’eux-mêmes."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Les conséquences",
+       "rows": [
+        [
+         "Domaine",
+         "Bilan"
+        ],
+        [
+         "Humain",
+         "plus de cinquante millions de morts, dont une majorité de civils"
+        ],
+        [
+         "Matériel",
+         "villes, ports et usines détruits"
+        ],
+        [
+         "Politique",
+         "création de l’ONU, puissance des États-Unis et de l’URSS"
+        ],
+        [
+         "Judiciaire",
+         "procès de Nuremberg (1945-1946) contre des dirigeants nazis"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Ne confonds pas camp de concentration et centre de mise à mort. Le second était conçu pour assassiner rapidement."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Le nazisme, l’expansion de l’Axe et la faiblesse de la SDN préparent la guerre.",
+    "La guerre commence en Europe le 1er septembre 1939 et s’achève le 2 septembre 1945.",
+    "Elle est mondiale par ses fronts et totale par la mobilisation des sociétés.",
+    "La Shoah est le génocide d’environ six millions de Juifs.",
+    "L’Afrique a fourni des soldats, des ressources et des champs de bataille."
+   ],
+   "glossaire": [
+    {
+     "mot": "Axe",
+     "sens": "Alliance de l’Allemagne, de l’Italie et du Japon."
+    },
+    {
+     "mot": "Capitulation",
+     "sens": "Acte par lequel une armée cesse le combat et se rend."
+    },
+    {
+     "mot": "Tirailleur",
+     "sens": "Soldat d’infanterie des troupes coloniales françaises."
+    },
+    {
+     "mot": "Shoah",
+     "sens": "Génocide des Juifs d’Europe par les nazis."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "hg-guerre-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel événement déclenche la guerre en Europe en 1939 ?",
+     "points": 1,
+     "options": [
+      "L’invasion de la Pologne",
+      "L’attaque de Pearl Harbor",
+      "La bataille de Stalingrad",
+      "La création de l’ONU"
+     ],
+     "answer": 0,
+     "feedback": "L’Allemagne envahit la Pologne le 1er septembre 1939. Pearl Harbor date de 1941."
+    },
+    {
+     "id": "hg-guerre-2",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quels États forment l’Axe pendant la Seconde Guerre mondiale ?",
+     "points": 1,
+     "options": [
+      "Allemagne, URSS, Chine",
+      "Allemagne, Italie, Japon",
+      "France, Royaume-Uni, États-Unis"
+     ],
+     "answer": 1,
+     "feedback": "Ces trois puissances mènent une politique d’expansion. Les autres listes contiennent des Alliés."
+    },
+    {
+     "id": "hg-guerre-3",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "En quelle année la Seconde Guerre mondiale se termine-t-elle ?",
+     "points": 1,
+     "answer": "1945",
+     "feedback": "L’Allemagne capitule en mai 1945 et le Japon en septembre 1945."
+    },
+    {
+     "id": "hg-guerre-4",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Des soldats africains ont participé au débarquement de Provence en août 1944.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "De nombreux tirailleurs et soldats venus d’Afrique servaient dans l’armée française débarquée le 15 août 1944."
+    },
+    {
+     "id": "hg-guerre-5",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Une usine de voitures fabrique désormais des chars et engage des femmes. Quel caractère de la guerre cela montre-t-il ?",
+     "points": 1,
+     "options": [
+      "Une guerre civile",
+      "Une guerre courte",
+      "Une guerre totale"
+     ],
+     "answer": 2,
+     "feedback": "Toute l’économie et toute la société sont mobilisées, pas seulement les soldats."
+    },
+    {
+     "id": "hg-guerre-6",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Range ces faits du plus ancien au plus récent.",
+     "points": 1,
+     "options": [
+      "Stalingrad, Pearl Harbor, Hiroshima",
+      "Pearl Harbor, Stalingrad, Hiroshima",
+      "Hiroshima, Stalingrad, Pearl Harbor"
+     ],
+     "answer": 1,
+     "feedback": "Ils ont lieu en décembre 1941, en 1942-1943 et en août 1945."
+    },
+    {
+     "id": "hg-guerre-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Le 8 mai 1945 marque la fin des combats dans le monde entier.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "Cette date concerne l’Europe. Le Japon signe sa capitulation le 2 septembre 1945."
+    },
+    {
+     "id": "hg-guerre-8",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Comment appelle-t-on le génocide des Juifs d’Europe par les nazis ?",
+     "points": 1,
+     "options": [
+      "L’Anschluss",
+      "La capitulation",
+      "La Shoah",
+      "La Blitzkrieg"
+     ],
+     "answer": 2,
+     "feedback": "Environ six millions de Juifs ont été assassinés. L’Anschluss est l’annexion de l’Autriche en 1938."
+    },
+    {
+     "id": "hg-guerre-9",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "L’URSS est attaquée en 1941 et la guerre a commencé en 1939 en Europe. Combien d’années séparent ces deux dates ?",
+     "points": 1,
+     "answer": "2",
+     "feedback": "1941 − 1939 = 2 ans."
+    },
+    {
+     "id": "hg-guerre-10",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel gouverneur rallie le Tchad à la France libre en août 1940 ?",
+     "points": 1,
+     "options": [
+      "Félix Éboué",
+      "Louis-Gustave Binger",
+      "Félix Houphouët-Boigny"
+     ],
+     "answer": 0,
+     "feedback": "Ce ralliement donne à la France libre un point d’appui en Afrique."
+    },
+    {
+     "id": "hg-guerre-11",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Quelle affirmation relie correctement la guerre et la décolonisation ?",
+     "points": 1,
+     "options": [
+      "La guerre a donné l’indépendance à toute l’Afrique en 1945.",
+      "La guerre n’a eu aucun effet en Afrique.",
+      "L’affaiblissement de l’Europe a renforcé les revendications."
+     ],
+     "answer": 2,
+     "feedback": "Les indépendances n’ont pas été immédiates, mais la guerre a changé le rapport de force et les attentes."
+    },
+    {
+     "id": "hg-guerre-12",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Une affiche de 1942 montre un ouvrier et un soldat avec la légende « Même combat ». Que cherche-t-elle surtout à faire ?",
+     "points": 1,
+     "options": [
+      "Mobiliser les travailleurs pour l’effort de guerre",
+      "Annoncer la paix",
+      "Critiquer les usines"
+     ],
+     "answer": 0,
+     "feedback": "Elle met l’usine et le front au même niveau. C’est de la propagande de guerre totale."
+    },
+    {
+     "id": "hg-guerre-13",
+     "niveau": 3,
+     "kind": "open",
+     "text": "En dix lignes, prouve que la Seconde Guerre mondiale est à la fois mondiale et totale.",
+     "points": 5,
+     "solution": [
+      "Mondiale : fronts d’Europe, d’Afrique du Nord, d’Asie et du Pacifique ; États de plusieurs continents.",
+      "Exemples : El-Alamein, Stalingrad, Pearl Harbor.",
+      "Totale : usines, femmes, science et propagande mobilisées ; civils bombardés.",
+      "Bilan : plus de cinquante millions de morts, dont une majorité de civils."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 50,
+    "contexte": "Notes d’une exposition au collège : « 1er septembre 1939 — 22 juin 1941 — 7 décembre 1941 — 6 juin 1944 — 15 août 1944 — 8 mai 1945 — 2 septembre 1945. »",
+    "questions": [
+     {
+      "text": "Associe un événement à cinq de ces dates.",
+      "points": 5,
+      "solution": [
+       "1er septembre 1939 : invasion de la Pologne.",
+       "22 juin 1941 : attaque de l’URSS.",
+       "7 décembre 1941 : attaque de Pearl Harbor.",
+       "6 juin et 15 août 1944 : débarquements de Normandie et de Provence.",
+       "8 mai et 2 septembre 1945 : fin de la guerre en Europe, puis capitulation du Japon signée."
+      ]
+     },
+     {
+      "text": "Donne deux causes profondes et la cause immédiate.",
+      "points": 4,
+      "solution": [
+       "Causes profondes, deux au choix : crise de 1929, nazisme, expansion de l’Axe, faiblesse de la SDN.",
+       "Cause immédiate : l’invasion de la Pologne."
+      ]
+     },
+     {
+      "text": "Montre en trois exemples le rôle de l’Afrique.",
+      "points": 5,
+      "solution": [
+       "Champ de bataille : El-Alamein en Égypte.",
+       "Soldats : tirailleurs en Provence.",
+       "Ressources ou appui politique : caoutchouc, ralliement du Tchad."
+      ]
+     },
+     {
+      "text": "Rédige une conclusion de huit lignes sur les conséquences de la guerre.",
+      "points": 6,
+      "solution": [
+       "Bilan humain et matériel (2 points).",
+       "ONU et nouvelles puissances (2 points).",
+       "Effet sur les peuples colonisés (1 point), langue (1 point)."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-hg-onu",
+   "title": "L’Organisation des Nations Unies",
+   "theme": "Histoire · Les relations internationales",
+   "series": [],
+   "refs": [
+    "D15-P08-02"
+   ],
+   "lessons": [
+    "Agir pour la paix",
+    "ONU • retrouver l’organe dans un compte rendu",
+    "Révision · Construire une frise de la coopération internationale"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Situer",
+     "contenu": "la création de l’ONU et ses buts"
+    },
+    {
+     "verbe": "Identifier",
+     "contenu": "les principaux organes et leur rôle"
+    },
+    {
+     "verbe": "Appliquer",
+     "contenu": "la règle de vote du Conseil de sécurité"
+    },
+    {
+     "verbe": "Apprécier",
+     "contenu": "les réussites et les limites de l’organisation"
+    }
+   ],
+   "situation": "Pendant plusieurs années, des Casques bleus ont patrouillé en Côte d’Ivoire. Au marché, certains les croyaient envoyés par un seul pays. Qui décide d’une telle mission, et que peut vraiment faire l’ONU ?",
+   "sections": [
+    {
+     "title": "Naissance et buts",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "La Société des Nations, créée après la Première Guerre mondiale, n’a pas empêché la Seconde. Les Alliés préparent donc une nouvelle organisation."
+      },
+      {
+       "type": "figure",
+       "text": "Frise : 26 juin 1945 signature de la Charte à San Francisco ; 24 octobre 1945 entrée en vigueur ; 10 décembre 1948 Déclaration universelle des droits de l’homme ; 20 septembre 1960 admission de la Côte d’Ivoire.",
+       "figure": {
+        "kind": "frise",
+        "items": [
+         {
+          "date": "26 juin 1945",
+          "label": "Charte signée à San Francisco"
+         },
+         {
+          "date": "24 oct. 1945",
+          "label": "Entrée en vigueur"
+         },
+         {
+          "date": "10 déc. 1948",
+          "label": "Déclaration universelle des droits de l’homme"
+         },
+         {
+          "date": "20 sept. 1960",
+          "label": "Admission de la Côte d’Ivoire"
+         }
+        ]
+       }
+      },
+      {
+       "type": "liste",
+       "title": "Les buts de la Charte",
+       "items": [
+        "Maintenir la paix et la sécurité internationales.",
+        "Développer des relations amicales entre les nations.",
+        "Coopérer pour résoudre les problèmes économiques, sociaux, culturels et humanitaires.",
+        "Encourager le respect des droits de l’homme."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "L’ONU compte 51 États fondateurs et 193 États membres depuis 2011. Son siège est à New York."
+      },
+      {
+       "type": "attention",
+       "text": "L’ONU n’est pas un gouvernement mondial. Ses membres restent des États souverains."
+      }
+     ]
+    },
+    {
+     "title": "Les organes et leurs décisions",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les principaux organes",
+       "rows": [
+        [
+         "Organe",
+         "Composition",
+         "Rôle"
+        ],
+        [
+         "Assemblée générale",
+         "tous les États membres, une voix chacun",
+         "débat, budget, recommandations"
+        ],
+        [
+         "Conseil de sécurité",
+         "15 membres, dont 5 permanents",
+         "paix et sécurité, décisions obligatoires"
+        ],
+        [
+         "Secrétariat",
+         "le Secrétaire général et le personnel",
+         "administration, médiation"
+        ],
+        [
+         "Conseil économique et social",
+         "54 membres élus",
+         "développement et questions sociales"
+        ],
+        [
+         "Cour internationale de justice",
+         "15 juges, à La Haye",
+         "litiges entre États"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Un sixième organe, le Conseil de tutelle, a suspendu son activité en 1994, après l’indépendance du dernier territoire sous tutelle."
+      },
+      {
+       "type": "propriete",
+       "title": "Vote au Conseil de sécurité",
+       "text": "Une décision de fond demande au moins 9 voix pour sur 15 et aucun vote contre d’un membre permanent. Les permanents sont la Chine, les États-Unis, la France, le Royaume-Uni et la Russie."
+      },
+      {
+       "type": "definition",
+       "title": "Droit de veto",
+       "text": "Pouvoir d’un membre permanent de bloquer une décision de fond en votant contre."
+      },
+      {
+       "type": "exemple",
+       "title": "Appliquer la règle",
+       "text": "Une résolution obtient 11 voix pour, 3 abstentions et 1 vote contre d’un membre permanent. Est-elle adoptée ?",
+       "items": [
+        "Le seuil de 9 voix est atteint, car 11 est supérieur à 9.",
+        "Mais un membre permanent vote contre : c’est un veto.",
+        "La résolution est rejetée."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "L’abstention d’un membre permanent n’est pas un veto. Seul son vote négatif bloque la décision."
+      }
+     ]
+    },
+    {
+     "title": "Des actions et des limites",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Quelques institutions spécialisées et programmes",
+       "rows": [
+        [
+         "Sigle",
+         "Domaine"
+        ],
+        [
+         "UNESCO",
+         "éducation, science, culture"
+        ],
+        [
+         "OMS",
+         "santé"
+        ],
+        [
+         "FAO",
+         "alimentation et agriculture"
+        ],
+        [
+         "UNICEF",
+         "enfance"
+        ],
+        [
+         "HCR",
+         "réfugiés"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Les Casques bleus sont des soldats et des policiers fournis par des États membres. L’Opération des Nations Unies en Côte d’Ivoire (ONUCI) a été déployée de 2004 à 2017 sur décision du Conseil de sécurité."
+      },
+      {
+       "type": "tableau",
+       "title": "Bilan",
+       "rows": [
+        [
+         "Réussites",
+         "Limites"
+        ],
+        [
+         "aide aux réfugiés, vaccination",
+         "dépendance envers les contributions des États"
+        ],
+        [
+         "accompagnement de la décolonisation",
+         "blocages dus au veto"
+        ],
+        [
+         "médiation et maintien de la paix",
+         "échecs graves, comme au Rwanda en 1994"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Choisir l’organe ou l’agence",
+       "text": "Une épidémie touche plusieurs pays. Quel sigle cherches-tu en premier ?",
+       "items": [
+        "Le problème concerne la santé.",
+        "L’OMS est l’Organisation mondiale de la santé.",
+        "L’UNICEF peut aussi aider, mais pour les enfants en particulier."
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Évaluer une action de l’ONU",
+       "items": [
+        "Dis quel organe a décidé.",
+        "Rappelle le but fixé.",
+        "Compare le résultat au but.",
+        "Explique une limite sans exagérer."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "L’ONU n’a pas d’armée permanente. Elle dépend des troupes que les États acceptent de fournir."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "La Charte est signée le 26 juin 1945 et entre en vigueur le 24 octobre 1945.",
+    "À l’Assemblée générale, chaque État a une voix.",
+    "Au Conseil de sécurité, il faut 9 voix sur 15 et aucun veto pour une décision de fond.",
+    "Des institutions comme l’OMS et l’UNESCO agissent dans un domaine précis.",
+    "L’action de l’ONU dépend de la volonté et des moyens des États."
+   ],
+   "glossaire": [
+    {
+     "mot": "Charte",
+     "sens": "Texte fondateur d’une organisation."
+    },
+    {
+     "mot": "Veto",
+     "sens": "Vote contraire d’un membre permanent, qui bloque une décision."
+    },
+    {
+     "mot": "Résolution",
+     "sens": "Décision ou recommandation votée par un organe de l’ONU."
+    },
+    {
+     "mot": "Casque bleu",
+     "sens": "Militaire ou policier d’une mission de l’ONU."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "hg-onu-1",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "En quelle année la Charte des Nations Unies entre-t-elle en vigueur ?",
+     "points": 1,
+     "answer": "1945",
+     "feedback": "Elle entre en vigueur le 24 octobre 1945."
+    },
+    {
+     "id": "hg-onu-2",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel organe de l’ONU réunit tous les États membres ?",
+     "points": 1,
+     "options": [
+      "L’Assemblée générale",
+      "Le Conseil de sécurité",
+      "La Cour internationale de justice",
+      "Le Secrétariat"
+     ],
+     "answer": 0,
+     "feedback": "Chaque État y dispose d’une voix. Le Conseil de sécurité ne compte que 15 membres."
+    },
+    {
+     "id": "hg-onu-3",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Où se trouve le siège de l’ONU ?",
+     "points": 1,
+     "options": [
+      "À La Haye",
+      "À Addis-Abeba",
+      "À San Francisco",
+      "À New York"
+     ],
+     "answer": 3,
+     "feedback": "La Charte a été signée à San Francisco, mais le siège est à New York. La Haye accueille la Cour internationale de justice."
+    },
+    {
+     "id": "hg-onu-4",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "La Société des Nations a été créée avant l’ONU.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "La SDN naît après la Première Guerre mondiale. L’ONU la remplace après la Seconde."
+    },
+    {
+     "id": "hg-onu-5",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Combien de membres du Conseil de sécurité ne sont pas permanents, sachant qu’il compte 15 membres dont 5 permanents ?",
+     "points": 1,
+     "answer": "10",
+     "feedback": "15 − 5 = 10 membres sont élus pour deux ans."
+    },
+    {
+     "id": "hg-onu-6",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Au Conseil de sécurité, une décision de fond obtient 9 voix pour et 6 abstentions, sans vote contre. Quel est le résultat ?",
+     "points": 1,
+     "options": [
+      "Elle est rejetée, car il faut 10 voix",
+      "Elle est adoptée",
+      "Elle est bloquée par un veto"
+     ],
+     "answer": 1,
+     "feedback": "Le minimum de 9 voix est atteint et aucun membre permanent n’a voté contre."
+    },
+    {
+     "id": "hg-onu-7",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quelle institution de l’ONU s’occupe surtout de l’éducation, de la science et de la culture ?",
+     "points": 1,
+     "options": [
+      "L’OMS",
+      "L’UNESCO",
+      "La FAO",
+      "Le HCR"
+     ],
+     "answer": 1,
+     "feedback": "L’OMS s’occupe de la santé, la FAO de l’alimentation et le HCR des réfugiés."
+    },
+    {
+     "id": "hg-onu-8",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "L’abstention d’un membre permanent du Conseil de sécurité équivaut à un veto.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "Le veto est un vote contre. L’abstention n’empêche pas l’adoption si 9 voix sont favorables."
+    },
+    {
+     "id": "hg-onu-9",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Deux États s’opposent sur le tracé d’une frontière et acceptent un jugement. Quel organe de l’ONU peut trancher ?",
+     "points": 1,
+     "options": [
+      "L’UNICEF",
+      "La Cour internationale de justice",
+      "Le Conseil économique et social",
+      "L’Assemblée nationale"
+     ],
+     "answer": 1,
+     "feedback": "Elle juge les litiges entre États qui ont accepté sa compétence."
+    },
+    {
+     "id": "hg-onu-10",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Une résolution obtient 14 voix pour et le vote contre d’un membre permanent. Pourquoi échoue-t-elle ?",
+     "points": 1,
+     "options": [
+      "Il faut toujours l’unanimité",
+      "14 voix ne suffisent pas",
+      "Un membre permanent a mis son veto"
+     ],
+     "answer": 2,
+     "feedback": "Le seuil de 9 voix est largement atteint, mais un seul vote contre d’un permanent bloque une décision de fond."
+    },
+    {
+     "id": "hg-onu-11",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Quel argument montre une limite de l’ONU sans nier son utilité ?",
+     "points": 1,
+     "options": [
+      "Elle dépend des troupes et de l’argent des États",
+      "Elle n’a jamais aidé personne",
+      "Elle dirige tous les gouvernements"
+     ],
+     "answer": 0,
+     "feedback": "C’est un fait qui explique certains retards. Les autres affirmations sont fausses et générales."
+    },
+    {
+     "id": "hg-onu-12",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "L’ONU avait 51 membres fondateurs et en compte 193. Combien d’États l’ont rejointe après sa fondation, si l’on compare simplement ces deux nombres ?",
+     "points": 1,
+     "answer": "142",
+     "feedback": "193 − 51 = 142. Beaucoup sont devenus indépendants après 1945."
+    },
+    {
+     "id": "hg-onu-13",
+     "niveau": 3,
+     "kind": "open",
+     "text": "« L’ONU ne sert à rien. » Réponds en dix lignes avec deux actions utiles, une limite et une conclusion nuancée.",
+     "points": 5,
+     "solution": [
+      "Action 1 : aide aux réfugiés par le HCR.",
+      "Action 2 : santé et vaccination avec l’OMS et l’UNICEF.",
+      "Limite : le veto ou le manque de moyens peut bloquer une intervention.",
+      "Conclusion : l’ONU ne règle pas tout, mais elle offre un cadre d’action que les États doivent soutenir."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 45,
+    "contexte": "Compte rendu fictif : « Le Conseil de sécurité a examiné la situation d’un pays en crise. Premier vote : 12 voix pour, 2 abstentions, 1 voix contre, celle d’un membre permanent. Après négociation, second vote : 10 voix pour, 5 abstentions. »",
+    "questions": [
+     {
+      "text": "Quel est le résultat du premier vote ? Justifie.",
+      "points": 4,
+      "solution": [
+       "La résolution est rejetée.",
+       "Le seuil de 9 voix est atteint, mais un membre permanent a voté contre : c’est un veto."
+      ]
+     },
+     {
+      "text": "Quel est le résultat du second vote ? Justifie.",
+      "points": 4,
+      "solution": [
+       "La résolution est adoptée.",
+       "10 est supérieur à 9 et il n’y a aucun vote contre."
+      ]
+     },
+     {
+      "text": "Cite trois autres organes de l’ONU et donne le rôle de chacun.",
+      "points": 6,
+      "solution": [
+       "Assemblée générale : débat et recommandations de tous les États.",
+       "Secrétariat : administration et médiation.",
+       "Cour internationale de justice : litiges entre États. Compte 2 points par organe."
+      ]
+     },
+     {
+      "text": "Explique en six lignes ce qu’une mission de Casques bleus peut faire et ce qui peut la limiter.",
+      "points": 6,
+      "solution": [
+       "Elle peut surveiller un cessez-le-feu, protéger des civils et accompagner des élections, selon son mandat.",
+       "Elle dépend du mandat voté, des soldats fournis et de l’accord des acteurs.",
+       "Exemple possible : l’ONUCI en Côte d’Ivoire, de 2004 à 2017."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-hg-ua",
+   "title": "De l’OUA à l’Union africaine",
+   "theme": "Histoire · Les relations internationales",
+   "series": [],
+   "refs": [
+    "D15-P08-02"
+   ],
+   "lessons": [
+    "De l’OUA à l’UA",
+    "De l’OUA à l’Union africaine",
+    "Révision · Construire une frise de la coopération internationale"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Situer",
+     "contenu": "la création de l’OUA et de l’UA"
+    },
+    {
+     "verbe": "Comparer",
+     "contenu": "les objectifs des deux organisations"
+    },
+    {
+     "verbe": "Identifier",
+     "contenu": "les principaux organes de l’UA"
+    },
+    {
+     "verbe": "Apprécier",
+     "contenu": "les réalisations et les difficultés"
+    }
+   ],
+   "situation": "Le 25 mai, le collège de Man célèbre la Journée de l’Afrique. Sur la banderole, on a écrit : « 25 mai 1963, naissance de l’Union africaine ». Le professeur d’histoire sourit et demande une correction. Laquelle ?",
+   "sections": [
+    {
+     "title": "L’OUA, une première union",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Le 25 mai 1963, des chefs d’État et de gouvernement africains créent à Addis-Abeba, en Éthiopie, l’Organisation de l’unité africaine (OUA). Beaucoup de pays viennent d’obtenir leur indépendance."
+      },
+      {
+       "type": "liste",
+       "title": "Les buts de l’OUA",
+       "items": [
+        "Renforcer l’unité et la solidarité des États africains.",
+        "Défendre leur souveraineté et leur territoire.",
+        "Éliminer le colonialisme en Afrique."
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Deux principes",
+       "text": "L’OUA défend la non-ingérence dans les affaires intérieures et le respect des frontières héritées de la colonisation."
+      },
+      {
+       "type": "tableau",
+       "title": "Bilan de l’OUA",
+       "rows": [
+        [
+         "Réussites",
+         "Difficultés"
+        ],
+        [
+         "soutien aux mouvements de libération",
+         "conflits internes peu réglés"
+        ],
+        [
+         "lutte contre l’apartheid",
+         "moyens financiers faibles"
+        ],
+        [
+         "cadre de dialogue entre États",
+         "non-ingérence devenue un obstacle"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Non-ingérence",
+       "text": "Principe selon lequel un État n’intervient pas dans les affaires intérieures d’un autre."
+      }
+     ]
+    },
+    {
+     "title": "La naissance de l’Union africaine",
+     "blocks": [
+      {
+       "type": "figure",
+       "text": "Frise : 25 mai 1963 création de l’OUA ; 9 septembre 1999 déclaration de Syrte ; 11 juillet 2000 Acte constitutif adopté à Lomé ; 9 juillet 2002 lancement de l’UA à Durban.",
+       "figure": {
+        "kind": "frise",
+        "items": [
+         {
+          "date": "25 mai 1963",
+          "label": "Création de l’OUA"
+         },
+         {
+          "date": "9 sept. 1999",
+          "label": "Déclaration de Syrte"
+         },
+         {
+          "date": "11 juil. 2000",
+          "label": "Acte constitutif signé à Lomé"
+         },
+         {
+          "date": "9 juil. 2002",
+          "label": "Lancement de l’UA à Durban"
+         }
+        ]
+       }
+      },
+      {
+       "type": "p",
+       "text": "En 1999, à Syrte en Libye, les chefs d’État décident de créer une union plus forte. L’Acte constitutif est adopté à Lomé en 2000. L’Union africaine est lancée à Durban, en Afrique du Sud, le 9 juillet 2002."
+      },
+      {
+       "type": "exemple",
+       "title": "Corriger la banderole",
+       "text": "« 25 mai 1963, naissance de l’Union africaine. » Que faut-il écrire ?",
+       "items": [
+        "Le 25 mai 1963 est la date de création de l’OUA.",
+        "L’UA est lancée en 2002, soit 39 ans plus tard.",
+        "Correction : « 25 mai 1963, naissance de l’OUA, à laquelle l’UA a succédé en 2002 »."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Ce qui change",
+       "rows": [
+        [
+         "Point",
+         "OUA",
+         "UA"
+        ],
+        [
+         "Priorité",
+         "décolonisation et souveraineté",
+         "intégration, paix et développement"
+        ],
+        [
+         "Intervention",
+         "non-ingérence stricte",
+         "possible en cas de crimes de guerre, génocide et crimes contre l’humanité"
+        ],
+        [
+         "Changement de pouvoir contraire à la Constitution",
+         "peu sanctionné",
+         "suspension possible de l’État"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "L’UA n’a pas supprimé la souveraineté des États. Ses décisions demandent leur accord et leur action."
+      }
+     ]
+    },
+    {
+     "title": "Fonctionnement et défis de l’UA",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les principaux organes",
+       "rows": [
+        [
+         "Organe",
+         "Rôle"
+        ],
+        [
+         "Conférence",
+         "chefs d’État et de gouvernement, décisions majeures"
+        ],
+        [
+         "Conseil exécutif",
+         "ministres, préparation et suivi"
+        ],
+        [
+         "Commission",
+         "administration permanente, à Addis-Abeba"
+        ],
+        [
+         "Conseil de paix et de sécurité",
+         "prévention et règlement des conflits"
+        ],
+        [
+         "Parlement panafricain",
+         "débat et avis, à Midrand en Afrique du Sud"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "L’UA réunit 55 États. L’Agenda 2063 fixe des objectifs de développement à long terme. La Zone de libre-échange continentale africaine (ZLECAf), créée par un accord signé à Kigali en mars 2018, veut faciliter le commerce entre pays africains. Son secrétariat est à Accra."
+      },
+      {
+       "type": "liste",
+       "title": "Des difficultés",
+       "items": [
+        "Contributions des États versées en retard ou dépendance envers des partenaires extérieurs.",
+        "Conflits et changements de pouvoir par la force.",
+        "Réseaux de transport insuffisants entre pays.",
+        "Décisions inégalement appliquées."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Trouver l’organe compétent",
+       "text": "Des combats menacent d’éclater entre deux groupes armés. Quel organe de l’UA suit la crise ?",
+       "items": [
+        "Il s’agit de prévenir un conflit.",
+        "C’est la mission du Conseil de paix et de sécurité.",
+        "Il peut proposer une médiation ou une mission."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "UA et CEDEAO ne désignent pas la même chose. L’UA est continentale ; la CEDEAO, créée en 1975, concerne l’Afrique de l’Ouest."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "L’OUA naît le 25 mai 1963 à Addis-Abeba.",
+    "L’UA est lancée le 9 juillet 2002 à Durban.",
+    "L’OUA privilégiait la décolonisation et la non-ingérence ; l’UA ajoute l’intégration et la paix.",
+    "La Commission siège à Addis-Abeba.",
+    "Les moyens et l’application des décisions restent des défis."
+   ],
+   "glossaire": [
+    {
+     "mot": "Intégration",
+     "sens": "Rapprochement d’États qui adoptent des règles et des projets communs."
+    },
+    {
+     "mot": "Panafricanisme",
+     "sens": "Mouvement qui défend l’unité et la solidarité des Africains et de leurs descendants."
+    },
+    {
+     "mot": "Acte constitutif",
+     "sens": "Texte fondateur de l’Union africaine."
+    },
+    {
+     "mot": "ZLECAf",
+     "sens": "Zone de libre-échange continentale africaine."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "hg-ua-1",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "En quelle année l’OUA est-elle créée ?",
+     "points": 1,
+     "answer": "1963",
+     "feedback": "Elle est créée le 25 mai 1963 à Addis-Abeba."
+    },
+    {
+     "id": "hg-ua-2",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Dans quelle ville l’Union africaine est-elle lancée en juillet 2002 ?",
+     "points": 1,
+     "options": [
+      "Lomé",
+      "Syrte",
+      "Kigali",
+      "Durban"
+     ],
+     "answer": 3,
+     "feedback": "Syrte accueille la déclaration de 1999 et Lomé l’Acte constitutif de 2000. Le lancement a lieu à Durban."
+    },
+    {
+     "id": "hg-ua-3",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Dans quelle ville siège la Commission de l’Union africaine ?",
+     "points": 1,
+     "options": [
+      "Addis-Abeba",
+      "Accra",
+      "Abuja",
+      "New York"
+     ],
+     "answer": 0,
+     "feedback": "La capitale éthiopienne accueillait déjà l’OUA. Accra abrite le secrétariat de la ZLECAf."
+    },
+    {
+     "id": "hg-ua-4",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "L’OUA avait parmi ses buts l’élimination du colonialisme en Afrique.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "Elle a soutenu les mouvements de libération et la lutte contre l’apartheid."
+    },
+    {
+     "id": "hg-ua-5",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Combien d’années séparent la création de l’OUA (1963) du lancement de l’UA (2002) ?",
+     "points": 1,
+     "answer": "39",
+     "feedback": "2002 − 1963 = 39 ans."
+    },
+    {
+     "id": "hg-ua-6",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Que signifie le principe de non-ingérence ?",
+     "points": 1,
+     "options": [
+      "Un État refuse tout commerce",
+      "Un État n’intervient pas dans les affaires d’un autre",
+      "Un État ferme ses frontières"
+     ],
+     "answer": 1,
+     "feedback": "Ce principe protège la souveraineté, mais il a parfois limité l’action de l’OUA."
+    },
+    {
+     "id": "hg-ua-7",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Dans quel cas l’Acte constitutif permet-il à l’UA d’intervenir dans un État membre ?",
+     "points": 1,
+     "options": [
+      "En cas de défaite sportive",
+      "En cas de mauvaise récolte",
+      "En cas de génocide",
+      "En cas de changement de monnaie"
+     ],
+     "answer": 2,
+     "feedback": "Le texte cite les crimes de guerre, le génocide et les crimes contre l’humanité."
+    },
+    {
+     "id": "hg-ua-8",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel organe de l’UA suit surtout la prévention des conflits ?",
+     "points": 1,
+     "options": [
+      "Le Conseil de paix et de sécurité",
+      "Le Parlement panafricain",
+      "Le secrétariat de la ZLECAf"
+     ],
+     "answer": 0,
+     "feedback": "Son nom indique sa mission. Le Parlement débat et donne des avis."
+    },
+    {
+     "id": "hg-ua-9",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "L’UA et la CEDEAO sont deux noms de la même organisation.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "L’UA couvre le continent. La CEDEAO est une organisation régionale d’Afrique de l’Ouest."
+    },
+    {
+     "id": "hg-ua-10",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Un article de 1978 parle de « l’organisation continentale africaine ». De laquelle s’agit-il ?",
+     "points": 1,
+     "options": [
+      "De l’UA",
+      "De la ZLECAf",
+      "De l’OUA"
+     ],
+     "answer": 2,
+     "feedback": "En 1978, l’UA et la ZLECAf n’existent pas encore."
+    },
+    {
+     "id": "hg-ua-11",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Pourquoi la ZLECAf peut-elle aider les entreprises africaines ?",
+     "points": 1,
+     "options": [
+      "Elle supprime tous les impôts",
+      "Elle réduit des obstacles au commerce entre pays",
+      "Elle interdit d’exporter hors d’Afrique"
+     ],
+     "answer": 1,
+     "feedback": "Une zone de libre-échange facilite la vente dans les pays voisins. Elle ne supprime pas les impôts intérieurs."
+    },
+    {
+     "id": "hg-ua-12",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "L’UA décide une mission de paix, mais les contributions n’arrivent pas. Quelle difficulté cela montre-t-il ?",
+     "points": 1,
+     "options": [
+      "L’absence de siège",
+      "Le manque de membres",
+      "La dépendance financière"
+     ],
+     "answer": 2,
+     "feedback": "Sans ressources propres régulières, une décision peut rester sans effet."
+    },
+    {
+     "id": "hg-ua-13",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Compare l’OUA et l’UA en dix lignes : une ressemblance, deux différences, un défi commun.",
+     "points": 5,
+     "solution": [
+      "Ressemblance : toutes deux réunissent les États du continent et ont leur siège à Addis-Abeba.",
+      "Différence 1 : l’OUA visait surtout la décolonisation, l’UA l’intégration.",
+      "Différence 2 : l’UA peut intervenir en cas de crimes très graves.",
+      "Défi commun : financer les actions et faire appliquer les décisions."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 45,
+    "contexte": "Pour la Journée de l’Afrique, tu prépares une affiche avec une frise et un texte sur l’unité du continent.",
+    "questions": [
+     {
+      "text": "Place sur une frise 1963, 1999, 2000 et 2002, avec le lieu et l’événement.",
+      "points": 8,
+      "solution": [
+       "1963, Addis-Abeba : création de l’OUA.",
+       "1999, Syrte : décision de créer une union.",
+       "2000, Lomé : Acte constitutif.",
+       "2002, Durban : lancement de l’UA. Compte 2 points par date complète."
+      ]
+     },
+     {
+      "text": "Donne deux buts de l’OUA et deux buts de l’UA.",
+      "points": 4,
+      "solution": [
+       "OUA : unité des États, fin du colonialisme.",
+       "UA : intégration économique, paix et sécurité."
+      ]
+     },
+     {
+      "text": "Présente deux organes de l’UA.",
+      "points": 3,
+      "solution": [
+       "Commission : administration permanente.",
+       "Conseil de paix et de sécurité : prévention des conflits.",
+       "1,5 point par organe expliqué."
+      ]
+     },
+     {
+      "text": "Écris le texte de l’affiche : une réussite, une difficulté, une action possible des jeunes.",
+      "points": 5,
+      "solution": [
+       "Réussite : soutien à la lutte contre l’apartheid, ou création de la ZLECAf.",
+       "Difficulté : financement ou conflits.",
+       "Action : échanges scolaires, apprentissage des langues, refus des préjugés.",
+       "Ton neutre et langue correcte."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-hg-atouts-ci",
+   "title": "Atouts et secteurs de l’économie ivoirienne",
+   "theme": "Géographie · Économies ivoirienne et africaine",
+   "series": [],
+   "refs": [
+    "D15-P09-01"
+   ],
+   "lessons": [
+    "Du verger au port • les atouts du territoire ivoirien",
+    "Des ressources aux activités",
+    "Du cacao au chocolat",
+    "Suivre le cacao dans les trois secteurs économiques",
+    "Révision · Un diagramme pour lire une économie"
+   ],
+   "ateliers": [
+    "6177554a45a89edf8a0090459c1f7ff1"
+   ],
+   "habiletes": [
+    {
+     "verbe": "Localiser",
+     "contenu": "la Côte d’Ivoire et ses grands ensembles"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "les atouts naturels et humains"
+    },
+    {
+     "verbe": "Classer",
+     "contenu": "les activités dans les trois secteurs"
+    },
+    {
+     "verbe": "Lire",
+     "contenu": "un tableau et un diagramme économiques"
+    }
+   ],
+   "situation": "À San Pedro, des camions déchargent des sacs de cacao devant le port. Une usine voisine broie une partie des fèves, le reste part par bateau. Combien d’atouts et de métiers différents se cachent derrière un seul sac ?",
+   "sections": [
+    {
+     "title": "Les atouts naturels et humains",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "La Côte d’Ivoire s’étend sur 322 462 km² en Afrique de l’Ouest. Elle touche cinq États : le Liberia, la Guinée, le Mali, le Burkina Faso et le Ghana. Au sud, elle s’ouvre sur le golfe de Guinée."
+      },
+      {
+       "type": "tableau",
+       "title": "Les atouts naturels",
+       "rows": [
+        [
+         "Atout",
+         "Effet sur l’économie"
+        ],
+        [
+         "Climat humide et forêts du sud",
+         "cacao, café, hévéa, palmier à huile, banane"
+        ],
+        [
+         "Savanes du nord",
+         "coton, anacarde, céréales, élevage"
+        ],
+        [
+         "Fleuves Cavally, Sassandra, Bandama et Comoé",
+         "irrigation, pêche, barrages sur certains cours d’eau"
+        ],
+        [
+         "Sous-sol",
+         "or, manganèse, diamant, pétrole et gaz en mer"
+        ],
+        [
+         "Littoral et lagunes",
+         "ports, pêche, tourisme"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Les atouts humains et techniques",
+       "rows": [
+        [
+         "Atout",
+         "Exemple"
+        ],
+        [
+         "Population jeune et diverse",
+         "29 389 150 habitants au recensement de 2021"
+        ],
+        [
+         "Ports",
+         "Abidjan et San Pedro"
+        ],
+        [
+         "Énergie",
+         "barrages de Kossou, Taabo, Buyo et Soubré, centrales à gaz"
+        ],
+        [
+         "Transports",
+         "voie ferrée d’Abidjan vers le Burkina Faso, routes, aéroports"
+        ],
+        [
+         "Savoir-faire",
+         "planteurs, artisans, ingénieurs, commerçants"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Classer deux atouts",
+       "text": "Le port de San Pedro et la pluie du Sud-Ouest favorisent le cacao. Sont-ils de même nature ?",
+       "items": [
+        "La pluie vient du climat : c’est un atout naturel.",
+        "Le port a été construit : c’est un aménagement humain.",
+        "Les deux sont complémentaires : l’un permet de produire, l’autre d’exporter."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une ressource n’est pas une richesse automatique. Il faut des compétences, de l’énergie, des routes et des clients."
+      }
+     ]
+    },
+    {
+     "title": "Les trois secteurs d’activité",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Classer une activité",
+       "rows": [
+        [
+         "Secteur",
+         "Ce qu’il fait",
+         "Exemples ivoiriens"
+        ],
+        [
+         "Primaire",
+         "tire ses produits de la nature",
+         "agriculture, élevage, pêche, sylviculture"
+        ],
+        [
+         "Secondaire",
+         "transforme et construit",
+         "broyage du cacao, raffinage, textile, bâtiment"
+        ],
+        [
+         "Tertiaire",
+         "rend des services",
+         "transport, commerce, banque, école, télécommunications"
+        ]
+       ]
+      },
+      {
+       "type": "figure",
+       "text": "Filière du cacao : récolte, transport, transformation, vente.",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Récolte des cabosses"
+         },
+         {
+          "label": "Transport des fèves"
+         },
+         {
+          "label": "Broyage et fabrication"
+         },
+         {
+          "label": "Vente du chocolat"
+         }
+        ],
+        "cycle": false
+       }
+      },
+      {
+       "type": "exemple",
+       "title": "Suivre un sac de cacao",
+       "text": "À quel secteur appartiennent la planteuse, le chauffeur et l’ouvrier de l’usine de chocolat ?",
+       "items": [
+        "La planteuse produit une matière agricole : primaire.",
+        "Le chauffeur rend un service : tertiaire.",
+        "L’ouvrier transforme la fève : secondaire."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "La Côte d’Ivoire est le premier producteur mondial de cacao et l’un des tout premiers de noix de cajou. Une part croissante est transformée dans le pays, mais une grande quantité part encore brute."
+      },
+      {
+       "type": "attention",
+       "text": "L’extraction de l’or est parfois classée dans le primaire et parfois avec l’industrie. Regarde la définition donnée par le document avant de répondre."
+      }
+     ]
+    },
+    {
+     "title": "Lire un document économique",
+     "blocks": [
+      {
+       "type": "figure",
+       "text": "Diagramme en barres de données fictives. Sur 100 travailleurs d’une commune : 45 dans le primaire, 15 dans le secondaire, 40 dans le tertiaire.",
+       "figure": {
+        "kind": "barres",
+        "unit": "travailleurs",
+        "items": [
+         {
+          "label": "Primaire",
+          "value": 45
+         },
+         {
+          "label": "Secondaire",
+          "value": 15
+         },
+         {
+          "label": "Tertiaire",
+          "value": 40
+         }
+        ]
+       }
+      },
+      {
+       "type": "formule",
+       "title": "Part en pourcentage",
+       "text": "part = valeur ÷ total × 100",
+       "items": [
+        "Les deux valeurs doivent avoir la même unité.",
+        "La somme des parts fait 100 %, aux arrondis près."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Calculer une part",
+       "text": "Données fictives : 30 emplois sur 120 sont dans l’industrie. Quelle est la part de ce secteur ?",
+       "items": [
+        "30 ÷ 120 = 0,25.",
+        "0,25 × 100 = 25.",
+        "L’industrie représente 25 % des emplois."
+       ]
+      },
+      {
+       "type": "formule",
+       "title": "Densité de population",
+       "text": "densité = population ÷ superficie",
+       "items": [
+        "Population en habitants, superficie en km².",
+        "Résultat en habitants par km²."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Calculer la densité en 2021",
+       "text": "29 389 150 habitants vivent sur 322 462 km². Quelle est la densité ?",
+       "items": [
+        "29 389 150 ÷ 322 462 ≈ 91,1.",
+        "La densité est d’environ 91 habitants par km².",
+        "C’est une moyenne : Abidjan est bien plus peuplée que le Nord-Est."
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Présenter un document",
+       "items": [
+        "Nature : tableau, carte, diagramme, texte.",
+        "Titre, source et date.",
+        "Unités et total.",
+        "Information principale, puis une exception."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une pyramide des âges décrit la population à une date donnée. Celle du recensement de 2014 ne décrit pas la population d’aujourd’hui."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Le climat, les sols, les fleuves, le sous-sol et le littoral sont des atouts naturels.",
+    "Les ports, les barrages, les routes et les compétences sont des atouts humains.",
+    "Le primaire produit, le secondaire transforme, le tertiaire rend des services.",
+    "Une part se calcule par valeur ÷ total × 100.",
+    "Lis toujours la date, la source et l’unité d’un document."
+   ],
+   "glossaire": [
+    {
+     "mot": "Filière",
+     "sens": "Ensemble des activités qui mènent d’un produit brut à sa vente."
+    },
+    {
+     "mot": "Anacarde",
+     "sens": "Autre nom de la noix de cajou, fruit de l’anacardier."
+    },
+    {
+     "mot": "Hévéa",
+     "sens": "Arbre qui fournit le latex, matière du caoutchouc naturel."
+    },
+    {
+     "mot": "Densité",
+     "sens": "Nombre moyen d’habitants par km²."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "hg-atouts-ci-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Une banque appartient à quel secteur d’activité ?",
+     "points": 1,
+     "options": [
+      "Tertiaire",
+      "Primaire",
+      "Secondaire"
+     ],
+     "answer": 0,
+     "feedback": "Elle rend un service. Elle ne cultive ni ne transforme un produit matériel."
+    },
+    {
+     "id": "hg-atouts-ci-2",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Lequel est un atout naturel de la Côte d’Ivoire ?",
+     "points": 1,
+     "options": [
+      "Le climat humide du sud",
+      "Le port d’Abidjan",
+      "Le barrage de Soubré",
+      "La voie ferrée"
+     ],
+     "answer": 0,
+     "feedback": "Le climat ne dépend pas d’un aménagement. Les trois autres ont été construits."
+    },
+    {
+     "id": "hg-atouts-ci-3",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Combien d’États ont une frontière terrestre avec la Côte d’Ivoire ?",
+     "points": 1,
+     "answer": "5",
+     "feedback": "Ce sont le Liberia, la Guinée, le Mali, le Burkina Faso et le Ghana."
+    },
+    {
+     "id": "hg-atouts-ci-4",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Transformer des fèves de cacao en chocolat relève du secteur secondaire.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "L’usine change une matière agricole en produit fabriqué."
+    },
+    {
+     "id": "hg-atouts-ci-5",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quelles cultures sont typiques des savanes du nord de la Côte d’Ivoire ?",
+     "points": 1,
+     "options": [
+      "Hévéa et palmier à huile",
+      "Coton et anacarde",
+      "Cacao et banane d’exportation"
+     ],
+     "answer": 1,
+     "feedback": "Le nord connaît une saison sèche longue. L’hévéa, le palmier et le cacao demandent plus d’humidité."
+    },
+    {
+     "id": "hg-atouts-ci-6",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Données fictives : 18 emplois sur 60 sont dans le commerce. Quelle est la part du commerce, en pourcentage ? Écris le nombre seul.",
+     "points": 1,
+     "answer": "30",
+     "feedback": "18 ÷ 60 = 0,3 et 0,3 × 100 = 30."
+    },
+    {
+     "id": "hg-atouts-ci-7",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Une pêcheuse vend son poisson à une conserverie, puis un livreur transporte les boîtes. Dans quel ordre passe-t-on par les secteurs ?",
+     "points": 1,
+     "options": [
+      "Secondaire, primaire, tertiaire",
+      "Tertiaire, primaire, secondaire",
+      "Primaire, secondaire, tertiaire"
+     ],
+     "answer": 2,
+     "feedback": "La pêche est primaire, la conserverie transforme, la livraison est un service."
+    },
+    {
+     "id": "hg-atouts-ci-8",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Données fictives : une région de 2 000 km² compte 90 000 habitants. Quelle est sa densité en habitants par km² ?",
+     "points": 1,
+     "answer": "45",
+     "feedback": "90 000 ÷ 2 000 = 45 habitants par km²."
+    },
+    {
+     "id": "hg-atouts-ci-9",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Un document de 2014 suffit pour décrire la population ivoirienne actuelle.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "Il décrit la population de 2014. Il faut chercher une donnée plus récente et la dater."
+    },
+    {
+     "id": "hg-atouts-ci-10",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "À quoi sert un barrage hydroélectrique comme celui de Soubré ?",
+     "points": 1,
+     "options": [
+      "À extraire du pétrole",
+      "À produire de l’électricité",
+      "À raffiner le cacao"
+     ],
+     "answer": 1,
+     "feedback": "L’eau retenue fait tourner des turbines. Le barrage de Soubré se trouve sur le fleuve Sassandra."
+    },
+    {
+     "id": "hg-atouts-ci-11",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Données fictives : une tonne de fèves est vendue 100 unités, et le chocolat tiré de cette tonne 260 unités. Que montre cet écart ?",
+     "points": 1,
+     "options": [
+      "La transformation ajoute de la valeur",
+      "Le chocolat ne coûte rien à produire",
+      "Le planteur gagne 260 unités"
+     ],
+     "answer": 0,
+     "feedback": "Le travail de l’usine augmente la valeur du produit. L’écart n’est pas un bénéfice net, car il y a des coûts."
+    },
+    {
+     "id": "hg-atouts-ci-12",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Une région produit beaucoup de mangues, mais les pertes sont élevées après la récolte. Quel aménagement répond le mieux au problème ?",
+     "points": 1,
+     "options": [
+      "Un entrepôt froid et une route praticable",
+      "Un nouveau champ de manguiers",
+      "Une plage aménagée"
+     ],
+     "answer": 0,
+     "feedback": "Le problème est la conservation et le transport. Produire davantage augmenterait les pertes."
+    },
+    {
+     "id": "hg-atouts-ci-13",
+     "niveau": 3,
+     "kind": "open",
+     "text": "En dix lignes, montre qu’un atout naturel a besoin d’atouts humains pour créer de la richesse. Prends l’exemple d’une filière.",
+     "points": 5,
+     "solution": [
+      "Exemple du cacao : le climat et les sols permettent la culture.",
+      "Il faut des planteurs formés, des pistes, des magasins et un port.",
+      "L’usine transforme et ajoute de la valeur.",
+      "Bilan : sans aménagement ni compétences, la ressource reste peu utilisée."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 50,
+    "contexte": "Données fictives d’une commune du Sud-Ouest. Emplois : primaire 480, secondaire 120, tertiaire 200. La commune possède une plantation d’hévéas, une rivière, une piste vers le port et un lycée professionnel.",
+    "questions": [
+     {
+      "text": "Calcule le total des emplois et la part de chaque secteur.",
+      "points": 6,
+      "solution": [
+       "Total : 480 + 120 + 200 = 800.",
+       "Primaire : 480 ÷ 800 = 60 %. Secondaire : 120 ÷ 800 = 15 %. Tertiaire : 200 ÷ 800 = 25 %.",
+       "Vérification : 60 + 15 + 25 = 100 %."
+      ]
+     },
+     {
+      "text": "Classe les quatre éléments cités en atouts naturels et humains.",
+      "points": 4,
+      "solution": [
+       "Naturel : la rivière.",
+       "Humains : la plantation, la piste, le lycée professionnel."
+      ]
+     },
+     {
+      "text": "Donne pour chaque secteur un métier lié à l’hévéa.",
+      "points": 3,
+      "solution": [
+       "Primaire : saigneur d’hévéa, qui récolte le latex.",
+       "Secondaire : ouvrier d’une usine de caoutchouc.",
+       "Tertiaire : transporteur ou commerçant."
+      ]
+     },
+     {
+      "text": "Rédige un paragraphe de dix lignes : comment créer plus d’emplois dans cette commune ?",
+      "points": 7,
+      "solution": [
+       "Constat : le secondaire est faible, avec 15 % des emplois.",
+       "Proposition : une unité de transformation du latex.",
+       "Conditions : piste entretenue, énergie, jeunes formés au lycée.",
+       "Limite : protéger la rivière contre les rejets. Langue et organisation (2 points)."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-hg-developpement-ci",
+   "title": "Les difficultés du développement ivoirien et les solutions",
+   "theme": "Géographie · Économies ivoirienne et africaine",
+   "series": [],
+   "refs": [
+    "D15-P09-01"
+   ],
+   "lessons": [
+    "Réduire la dépendance économique",
+    "Révision · Un diagramme pour lire une économie"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Identifier",
+     "contenu": "les obstacles naturels, économiques et sociaux"
+    },
+    {
+     "verbe": "Calculer",
+     "contenu": "un taux de variation et une recette"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "la dépendance envers les produits bruts"
+    },
+    {
+     "verbe": "Proposer",
+     "contenu": "des solutions durables et réalistes"
+    }
+   ],
+   "situation": "Koffi, planteur près de Daloa, a récolté autant de cacao que l’an dernier. Pourtant, il a gagné moins. Le prix a baissé, la piste était coupée et une maladie a touché ses arbres. Quels problèmes relèvent de lui, et lesquels du pays entier ?",
+   "sections": [
+    {
+     "title": "Les obstacles",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Trois familles de difficultés",
+       "rows": [
+        [
+         "Domaine",
+         "Difficultés"
+        ],
+        [
+         "Naturel",
+         "irrégularité des pluies, sols appauvris, maladies des plantes, érosion côtière"
+        ],
+        [
+         "Économique",
+         "dépendance envers quelques produits, coût de l’énergie, crédit difficile, faible transformation"
+        ],
+        [
+         "Social",
+         "inégalités entre régions, formation inadaptée à certains emplois, poids du secteur informel"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Secteur informel",
+       "text": "Ensemble des activités peu ou pas déclarées, sans protection sociale ni comptabilité régulière : petits commerces, ateliers, transports."
+      },
+      {
+       "type": "definition",
+       "title": "Déforestation",
+       "text": "Disparition de la forêt au profit d’autres usages, comme les cultures, le bois ou les villes. La Côte d’Ivoire a perdu une grande partie de sa forêt depuis l’indépendance."
+      },
+      {
+       "type": "exemple",
+       "title": "Trier les problèmes de Koffi",
+       "text": "Baisse du prix, piste coupée, maladie des arbres : à quel domaine appartient chaque problème ?",
+       "items": [
+        "La baisse du prix sur le marché est un problème économique.",
+        "La piste coupée relève des infrastructures, donc de l’économie et de l’aménagement.",
+        "La maladie des cacaoyers est un problème naturel, aggravé si le verger est mal entretenu."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Le secteur informel n’est pas seulement un problème. Il fait vivre de nombreuses familles, mais protège mal les travailleurs."
+      }
+     ]
+    },
+    {
+     "title": "La dépendance envers les produits bruts",
+     "blocks": [
+      {
+       "type": "formule",
+       "title": "Recette",
+       "text": "recette = quantité vendue × prix unitaire",
+       "items": [
+        "La quantité et le prix doivent employer la même unité, par exemple le kilogramme."
+       ]
+      },
+      {
+       "type": "formule",
+       "title": "Taux de variation",
+       "text": "taux = (valeur finale − valeur initiale) ÷ valeur initiale × 100",
+       "items": [
+        "Résultat négatif : baisse. Résultat positif : hausse."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Mesurer l’effet d’une baisse de prix",
+       "text": "Données fictives : 500 kg vendus 1 000 F le kg, puis 500 kg vendus 800 F le kg. Calcule la variation de la recette.",
+       "items": [
+        "Première recette : 500 × 1 000 = 500 000 F.",
+        "Seconde recette : 500 × 800 = 400 000 F.",
+        "(400 000 − 500 000) ÷ 500 000 × 100 = −20.",
+        "La recette baisse de 20 %, alors que la quantité n’a pas changé."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Quand un pays vend surtout des matières premières, son budget et les revenus des producteurs dépendent de prix fixés sur des marchés qu’il ne contrôle pas entièrement."
+      },
+      {
+       "type": "attention",
+       "text": "Une baisse de 20 % suivie d’une hausse de 20 % ne ramène pas au départ : 1 000 → 800 → 960."
+      }
+     ]
+    },
+    {
+     "title": "Des solutions",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "À chaque problème, une réponse",
+       "rows": [
+        [
+         "Problème",
+         "Solution possible",
+         "Condition"
+        ],
+        [
+         "Prix instables",
+         "diversifier les cultures",
+         "formation et débouchés"
+        ],
+        [
+         "Faible valeur ajoutée",
+         "transformer sur place",
+         "énergie, machines, clients"
+        ],
+        [
+         "Forêt dégradée",
+         "agroforesterie et reboisement",
+         "suivi des plants"
+        ],
+        [
+         "Inégalités régionales",
+         "routes, écoles, centres de santé",
+         "entretien et budget"
+        ],
+        [
+         "Chômage des jeunes",
+         "formation technique et entrepreneuriat",
+         "stages, crédit adapté"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Développement durable",
+       "text": "Développement qui répond aux besoins d’aujourd’hui sans empêcher les générations futures de répondre aux leurs."
+      },
+      {
+       "type": "figure",
+       "text": "Cercle favorable : former, produire mieux, transformer, gagner davantage, investir de nouveau.",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Former"
+         },
+         {
+          "label": "Produire mieux"
+         },
+         {
+          "label": "Transformer"
+         },
+         {
+          "label": "Gagner davantage"
+         },
+         {
+          "label": "Investir"
+         }
+        ],
+        "cycle": true
+       }
+      },
+      {
+       "type": "methode",
+       "title": "Proposer une solution crédible",
+       "items": [
+        "Nomme le problème précis.",
+        "Dis qui agit : État, commune, entreprise, coopérative, citoyen.",
+        "Explique l’effet attendu.",
+        "Prévois une limite ou une condition."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Améliorer une proposition trop vague",
+       "text": "« Il faut développer le pays. » Rends cette phrase utile.",
+       "items": [
+        "Problème : les fruits pourrissent avant la vente.",
+        "Acteur : une coopérative de productrices.",
+        "Action et effet : installer un séchoir pour vendre toute l’année.",
+        "Condition : former deux personnes à son entretien."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une solution peut créer un autre problème. Agrandir les plantations sans protéger la forêt augmente la déforestation."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Les difficultés sont naturelles, économiques et sociales, et souvent liées.",
+    "À quantité constante, une baisse du prix réduit la recette dans la même proportion.",
+    "La diversification et la transformation locale réduisent la dépendance.",
+    "Une solution crédible précise l’acteur, l’action, l’effet et la condition.",
+    "Le développement durable protège aussi les ressources de demain."
+   ],
+   "glossaire": [
+    {
+     "mot": "Matière première",
+     "sens": "Produit brut, avant transformation."
+    },
+    {
+     "mot": "Diversification",
+     "sens": "Fait de varier les productions pour limiter les risques."
+    },
+    {
+     "mot": "Agroforesterie",
+     "sens": "Association d’arbres et de cultures sur une même parcelle."
+    },
+    {
+     "mot": "Valeur ajoutée",
+     "sens": "Richesse créée par le travail de transformation."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "hg-developpement-ci-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Lequel est un obstacle naturel au développement agricole ?",
+     "points": 1,
+     "options": [
+      "Le prix du crédit",
+      "Le manque d’écoles techniques",
+      "L’irrégularité des pluies"
+     ],
+     "answer": 2,
+     "feedback": "La pluie dépend du climat. Les deux autres obstacles sont économique et social."
+    },
+    {
+     "id": "hg-developpement-ci-2",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Comment appelle-t-on les activités peu ou pas déclarées ?",
+     "points": 1,
+     "options": [
+      "Le secteur public",
+      "Le secteur informel",
+      "Le commerce extérieur"
+     ],
+     "answer": 1,
+     "feedback": "Ces activités font vivre des familles, mais elles offrent peu de protection sociale."
+    },
+    {
+     "id": "hg-developpement-ci-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Transformer le cacao sur place peut créer de la valeur ajoutée dans le pays.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "La transformation fait travailler des usines locales et augmente la valeur du produit vendu."
+    },
+    {
+     "id": "hg-developpement-ci-4",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Données fictives : une coopérative vend 200 kg de cajou à 400 F le kg. Quelle est la recette en francs CFA ?",
+     "points": 1,
+     "answer": "80000",
+     "feedback": "200 × 400 = 80 000 F CFA."
+    },
+    {
+     "id": "hg-developpement-ci-5",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Un prix passe de 500 F à 400 F. Quel est le pourcentage de baisse ? Écris le nombre seul, sans signe.",
+     "points": 1,
+     "answer": "20",
+     "feedback": "(500 − 400) ÷ 500 = 0,2, soit une baisse de 20 %."
+    },
+    {
+     "id": "hg-developpement-ci-6",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Une planteuse ajoute du maïs et des ruches à son champ de cacao. Quel risque réduit-elle surtout ?",
+     "points": 1,
+     "options": [
+      "Le besoin de travailler",
+      "La dépendance envers un seul prix",
+      "La concurrence du coton"
+     ],
+     "answer": 1,
+     "feedback": "Si le cacao se vend mal, elle garde d’autres revenus : c’est la diversification."
+    },
+    {
+     "id": "hg-developpement-ci-7",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quelle action lutte à la fois contre la déforestation et la baisse des rendements ?",
+     "points": 1,
+     "options": [
+      "Brûler une nouvelle parcelle de forêt",
+      "Vendre le bois des ombrages",
+      "Planter des arbres parmi les cultures"
+     ],
+     "answer": 2,
+     "feedback": "L’agroforesterie protège le sol et maintient un couvert d’arbres."
+    },
+    {
+     "id": "hg-developpement-ci-8",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Si le prix baisse de 10 % et que la quantité vendue ne change pas, la recette baisse de 10 %.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "La recette est le produit du prix par la quantité. Avec une quantité fixe, elle varie comme le prix."
+    },
+    {
+     "id": "hg-developpement-ci-9",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Données fictives : une production passe de 80 t à 100 t. Quel est le taux de hausse en pourcentage ? Écris le nombre seul.",
+     "points": 1,
+     "answer": "25",
+     "feedback": "(100 − 80) ÷ 80 = 0,25, soit 25 %."
+    },
+    {
+     "id": "hg-developpement-ci-10",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Un prix de 1 000 F baisse de 20 %, puis augmente de 20 %. Quel est le prix final ?",
+     "points": 1,
+     "options": [
+      "1 000 F",
+      "960 F",
+      "1 040 F",
+      "800 F"
+     ],
+     "answer": 1,
+     "feedback": "1 000 × 0,8 = 800, puis 800 × 1,2 = 960. La hausse porte sur une base plus petite."
+    },
+    {
+     "id": "hg-developpement-ci-11",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Quelle proposition est la plus complète pour réduire les pertes de tomates ?",
+     "points": 1,
+     "options": [
+      "Il faut arrêter les pertes",
+      "Le pays doit être plus riche",
+      "Une coopérative installe un séchoir et forme ses membres",
+      "Les tomates devraient être solides"
+     ],
+     "answer": 2,
+     "feedback": "Elle indique un acteur, une action et une condition. Les autres sont vagues ou irréalistes."
+    },
+    {
+     "id": "hg-developpement-ci-12",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Une usine crée 200 emplois, mais rejette ses eaux sales dans une rivière. Quel principe n’est pas respecté ?",
+     "points": 1,
+     "options": [
+      "Le développement durable",
+      "La diversification",
+      "La division du travail"
+     ],
+     "answer": 0,
+     "feedback": "L’avantage immédiat dégrade une ressource dont dépendront d’autres habitants et les générations futures."
+    },
+    {
+     "id": "hg-developpement-ci-13",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Choisis une difficulté du développement ivoirien. En dix lignes, explique sa cause, son effet et deux solutions avec leurs conditions.",
+     "points": 5,
+     "solution": [
+      "Exemple : la vente de noix de cajou brutes.",
+      "Cause : trop peu d’usines et de machines. Effet : la valeur ajoutée est créée ailleurs.",
+      "Solution 1 : unités locales, si l’énergie et le crédit sont disponibles.",
+      "Solution 2 : formation des jeunes, si des stages existent.",
+      "Les liens de cause et d’effet sont exprimés."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 50,
+    "contexte": "Données fictives. La coopérative « Espoir » vend du café. Année 1 : 2 000 kg à 900 F le kg. Année 2 : 2 200 kg à 720 F le kg. Ses pistes sont mauvaises et une partie de la forêt voisine a été défrichée.",
+    "questions": [
+     {
+      "text": "Calcule la recette de chaque année.",
+      "points": 4,
+      "solution": [
+       "Année 1 : 2 000 × 900 = 1 800 000 F.",
+       "Année 2 : 2 200 × 720 = 1 584 000 F."
+      ]
+     },
+     {
+      "text": "Calcule le taux de variation du prix, puis celui de la recette.",
+      "points": 5,
+      "solution": [
+       "Prix : (720 − 900) ÷ 900 = −0,2, soit une baisse de 20 %.",
+       "Recette : (1 584 000 − 1 800 000) ÷ 1 800 000 = −0,12, soit une baisse de 12 %."
+      ]
+     },
+     {
+      "text": "Pourquoi la recette baisse-t-elle moins que le prix ?",
+      "points": 3,
+      "solution": [
+       "La quantité vendue a augmenté de 10 % : de 2 000 à 2 200 kg.",
+       "Cette hausse compense une partie de la baisse du prix."
+      ]
+     },
+     {
+      "text": "Propose trois solutions à la coopérative, avec un acteur, un effet et une limite pour chacune.",
+      "points": 8,
+      "solution": [
+       "Torréfier une partie du café : la coopérative gagne en valeur ajoutée, mais doit payer une machine.",
+       "Réparer la piste avec la commune : moins de pertes, mais entretien nécessaire.",
+       "Planter des arbres d’ombrage : sol protégé, mais effet lent.",
+       "2 points par solution complète, 2 points pour la rédaction."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-hg-economie-afrique",
+   "title": "L’économie de l’Afrique",
+   "theme": "Géographie · Économies ivoirienne et africaine",
+   "series": [],
+   "refs": [
+    "D15-P09-01"
+   ],
+   "lessons": [
+    "Comparer deux économies africaines"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Décrire",
+     "contenu": "les atouts et les contrastes du continent"
+    },
+    {
+     "verbe": "Comparer",
+     "contenu": "deux économies avec des indicateurs adaptés"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "les obstacles au développement"
+    },
+    {
+     "verbe": "Citer",
+     "contenu": "des organisations d’intégration régionale"
+    }
+   ],
+   "situation": "Un magazine titre : « L’Afrique, continent pauvre ». Un autre affirme : « L’Afrique, géant de demain ». Les deux articles parlent de 54 États comme d’un seul pays. Comment décrire l’économie africaine sans tomber dans ces raccourcis ?",
+   "sections": [
+    {
+     "title": "Des atouts, mais répartis inégalement",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "L’Afrique couvre environ 30 millions de km². Elle compte 54 États membres de l’ONU. Sa population est la plus jeune du monde et augmente vite."
+      },
+      {
+       "type": "tableau",
+       "title": "Des ressources importantes",
+       "rows": [
+        [
+         "Ressource",
+         "Exemples de pays producteurs"
+        ],
+        [
+         "Pétrole et gaz",
+         "Nigeria, Angola, Algérie, Libye"
+        ],
+        [
+         "Métaux",
+         "cobalt et cuivre en République démocratique du Congo, platine en Afrique du Sud"
+        ],
+        [
+         "Or",
+         "Ghana, Afrique du Sud, Mali"
+        ],
+        [
+         "Cultures d’exportation",
+         "cacao en Côte d’Ivoire et au Ghana, café en Éthiopie, thé au Kenya"
+        ],
+        [
+         "Énergies renouvelables",
+         "soleil du Sahara, grands fleuves comme le Congo et le Nil"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Des économies diverses",
+       "rows": [
+        [
+         "Type",
+         "Exemple"
+        ],
+        [
+         "Économie diversifiée avec industrie",
+         "Afrique du Sud, Égypte, Maroc"
+        ],
+        [
+         "Économie dépendante des hydrocarbures",
+         "Algérie, Angola"
+        ],
+        [
+         "Économie surtout agricole",
+         "Éthiopie, Malawi"
+        ],
+        [
+         "Place importante des services et du tourisme",
+         "Kenya, Maurice"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "L’Afrique est un continent, pas un pays. Précise toujours l’État, la région et la date dont tu parles."
+      }
+     ]
+    },
+    {
+     "title": "Comparer avec de bons indicateurs",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Produit intérieur brut (PIB)",
+       "text": "Valeur des biens et des services produits dans un pays pendant une année."
+      },
+      {
+       "type": "formule",
+       "title": "PIB par habitant",
+       "text": "PIB par habitant = PIB ÷ population",
+       "items": [
+        "C’est une moyenne : elle ne montre pas les inégalités."
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Indice de développement humain (IDH)",
+       "text": "Nombre compris entre 0 et 1 qui tient compte de la santé, de l’instruction et du revenu."
+      },
+      {
+       "type": "exemple",
+       "title": "Comparer deux pays fictifs",
+       "text": "A : PIB de 60 milliards, 20 millions d’habitants. B : PIB de 40 milliards, 8 millions d’habitants. Lequel a le PIB par habitant le plus élevé ?",
+       "items": [
+        "A : 60 000 millions ÷ 20 millions = 3 000 par habitant.",
+        "B : 40 000 millions ÷ 8 millions = 5 000 par habitant.",
+        "B a un PIB plus petit, mais un PIB par habitant plus élevé."
+       ]
+      },
+      {
+       "type": "figure",
+       "text": "Diagramme en barres du PIB par habitant de deux pays fictifs : A 3 000, B 5 000.",
+       "figure": {
+        "kind": "barres",
+        "unit": "unités par habitant",
+        "items": [
+         {
+          "label": "Pays A",
+          "value": 3000
+         },
+         {
+          "label": "Pays B",
+          "value": 5000
+         }
+        ]
+       }
+      },
+      {
+       "type": "attention",
+       "text": "Un PIB élevé ne prouve pas que tous vivent bien. Regarde aussi la santé, l’école et les écarts de revenus."
+      }
+     ]
+    },
+    {
+     "title": "Obstacles et intégration",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Des obstacles liés entre eux",
+       "rows": [
+        [
+         "Obstacle",
+         "Conséquence"
+        ],
+        [
+         "Exportation de produits bruts",
+         "revenus sensibles aux prix mondiaux"
+        ],
+        [
+         "Transports insuffisants",
+         "commerce coûteux entre voisins"
+        ],
+        [
+         "Accès inégal à l’électricité",
+         "usines freinées"
+        ],
+        [
+         "Conflits dans certaines régions",
+         "investissements reportés, populations déplacées"
+        ],
+        [
+         "Dette",
+         "une part du budget sert à rembourser"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Des organisations régionales",
+       "rows": [
+        [
+         "Sigle",
+         "Zone"
+        ],
+        [
+         "CEDEAO",
+         "Afrique de l’Ouest"
+        ],
+        [
+         "UEMOA",
+         "États d’Afrique de l’Ouest qui partagent le franc CFA (UEMOA)"
+        ],
+        [
+         "CEMAC",
+         "Afrique centrale"
+        ],
+        [
+         "SADC",
+         "Afrique australe"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "L’intégration régionale réduit des taxes, harmonise des règles et finance des projets communs. Elle élargit le marché des entreprises."
+      },
+      {
+       "type": "exemple",
+       "title": "Comprendre l’intérêt d’un marché commun",
+       "text": "Une usine fictive de savons vend dans un pays de 5 millions d’habitants. Trois voisins de 10 millions d’habitants chacun ouvrent leur marché. Combien de clients possibles compte-t-elle ?",
+       "items": [
+        "On additionne les populations : 5 + 3 × 10 = 35 millions.",
+        "Le marché est multiplié par 35 ÷ 5 = 7.",
+        "L’usine peut produire davantage si les transports suivent."
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Rédiger une comparaison",
+       "items": [
+        "Annonce le critère comparé.",
+        "Donne les deux valeurs avec la même unité et la même année.",
+        "Écris une phrase avec « alors que » ou « tandis que ».",
+        "Explique l’écart et signale une limite."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "La composition des organisations régionales peut changer. Vérifie la liste des membres à la date du document."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "L’Afrique est diverse : 54 États, des ressources et des économies différentes.",
+    "Le PIB mesure la production ; le PIB par habitant est une moyenne.",
+    "L’IDH ajoute la santé et l’instruction au revenu.",
+    "La dépendance envers les produits bruts et le manque de transports freinent le développement.",
+    "L’intégration régionale élargit les marchés."
+   ],
+   "glossaire": [
+    {
+     "mot": "PIB",
+     "sens": "Produit intérieur brut : valeur de la production d’un pays en un an."
+    },
+    {
+     "mot": "IDH",
+     "sens": "Indice de développement humain, compris entre 0 et 1."
+    },
+    {
+     "mot": "Hydrocarbures",
+     "sens": "Pétrole et gaz naturel."
+    },
+    {
+     "mot": "Intégration régionale",
+     "sens": "Coopération économique étroite entre États voisins."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "hg-economie-afrique-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Que mesure le PIB d’un pays ?",
+     "points": 1,
+     "options": [
+      "Le nombre d’habitants",
+      "La superficie cultivée",
+      "La dette de l’État",
+      "La valeur produite en une année"
+     ],
+     "answer": 3,
+     "feedback": "Le PIB additionne la valeur des biens et services produits sur le territoire pendant un an."
+    },
+    {
+     "id": "hg-economie-afrique-2",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel pays africain est connu pour ses réserves et sa production de cobalt ?",
+     "points": 1,
+     "options": [
+      "Le Sénégal",
+      "La Tunisie",
+      "Le Malawi",
+      "La République démocratique du Congo"
+     ],
+     "answer": 3,
+     "feedback": "Le cobalt, extrait notamment avec le cuivre dans le sud-est du pays, sert à fabriquer des batteries."
+    },
+    {
+     "id": "hg-economie-afrique-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "L’Afrique est un seul pays doté d’une seule économie.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "C’est un continent de 54 États membres de l’ONU, aux économies très différentes."
+    },
+    {
+     "id": "hg-economie-afrique-4",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Quel sigle désigne l’indice compris entre 0 et 1 qui prend en compte la santé, l’instruction et le revenu ?",
+     "points": 1,
+     "answer": "IDH",
+     "feedback": "L’indice de développement humain complète l’information donnée par le PIB."
+    },
+    {
+     "id": "hg-economie-afrique-5",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Pays fictif : PIB de 24 milliards d’unités et 6 millions d’habitants. Quel est le PIB par habitant, en unités ?",
+     "points": 1,
+     "answer": "4000",
+     "feedback": "24 milliards = 24 000 millions ; 24 000 ÷ 6 = 4 000 unités par habitant."
+    },
+    {
+     "id": "hg-economie-afrique-6",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Le pays fictif A a un PIB de 90 pour 30 habitants, B un PIB de 50 pour 10 habitants. Quelle conclusion est juste ?",
+     "points": 1,
+     "options": [
+      "A a le PIB par habitant le plus élevé",
+      "Les deux sont égaux",
+      "B a le PIB par habitant le plus élevé"
+     ],
+     "answer": 2,
+     "feedback": "A : 90 ÷ 30 = 3. B : 50 ÷ 10 = 5."
+    },
+    {
+     "id": "hg-economie-afrique-7",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Un pays tire 90 % de ses exportations du pétrole. Quel danger court-il si le prix baisse ?",
+     "points": 1,
+     "options": [
+      "Une forte chute de ses recettes",
+      "Une hausse automatique de ses ventes de cacao",
+      "La disparition de son sous-sol"
+     ],
+     "answer": 0,
+     "feedback": "Presque toutes ses exportations dépendent d’un seul prix."
+    },
+    {
+     "id": "hg-economie-afrique-8",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Le PIB par habitant montre comment les revenus sont répartis entre les riches et les pauvres.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "C’est une moyenne. Deux pays peuvent avoir la même moyenne et des inégalités très différentes."
+    },
+    {
+     "id": "hg-economie-afrique-9",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel obstacle rend le commerce entre pays africains voisins plus coûteux ?",
+     "points": 1,
+     "options": [
+      "La jeunesse de la population",
+      "Le manque de routes et de voies ferrées",
+      "La diversité des cultures agricoles"
+     ],
+     "answer": 1,
+     "feedback": "Un transport lent ou difficile augmente le prix des produits échangés."
+    },
+    {
+     "id": "hg-economie-afrique-10",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Pays fictif : l’agriculture représente 15 milliards sur un PIB de 60 milliards. Quelle est sa part en pourcentage ? Écris le nombre seul.",
+     "points": 1,
+     "answer": "25",
+     "feedback": "15 ÷ 60 = 0,25, soit 25 %."
+    },
+    {
+     "id": "hg-economie-afrique-11",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Un journal compare le PIB d’un pays en 2010 à celui d’un autre en 2020. Quel est le défaut de cette comparaison ?",
+     "points": 1,
+     "options": [
+      "Le PIB n’a pas d’unité",
+      "Les années sont différentes",
+      "Un PIB ne se compare jamais"
+     ],
+     "answer": 1,
+     "feedback": "Dix ans d’écart changent la production et les prix. Il faut la même année et la même unité."
+    },
+    {
+     "id": "hg-economie-afrique-12",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Un pays construit une usine de batteries près de ses mines. Quel objectif poursuit-il ?",
+     "points": 1,
+     "options": [
+      "Garder plus de valeur ajoutée sur place",
+      "Exporter davantage de minerai brut",
+      "Réduire le nombre d’emplois"
+     ],
+     "answer": 0,
+     "feedback": "Le minerai est transformé avant la vente. La richesse du travail industriel reste davantage dans le pays."
+    },
+    {
+     "id": "hg-economie-afrique-13",
+     "niveau": 3,
+     "kind": "open",
+     "text": "« L’Afrique est pauvre. » En dix lignes, discute cette phrase avec un atout, un obstacle, une différence entre pays et une conclusion nuancée.",
+     "points": 5,
+     "solution": [
+      "Atout : ressources minières et agricoles, population jeune.",
+      "Obstacle : produits bruts, transports ou conflits selon les régions.",
+      "Différence : une économie diversifiée comme celle du Maroc et une économie dépendante des hydrocarbures.",
+      "Conclusion : des populations connaissent la pauvreté, mais le continent ne se résume pas à elle."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 50,
+    "contexte": "Données fictives pour l’année 2020. Pays Alpha : PIB de 80 milliards, 16 millions d’habitants, agriculture 16 milliards. Pays Bêta : PIB de 45 milliards, 5 millions d’habitants, agriculture 18 milliards.",
+    "questions": [
+     {
+      "text": "Calcule le PIB par habitant de chaque pays.",
+      "points": 4,
+      "solution": [
+       "Alpha : 80 000 millions ÷ 16 millions = 5 000 unités.",
+       "Bêta : 45 000 millions ÷ 5 millions = 9 000 unités."
+      ]
+     },
+     {
+      "text": "Calcule la part de l’agriculture dans chaque PIB.",
+      "points": 4,
+      "solution": [
+       "Alpha : 16 ÷ 80 = 20 %.",
+       "Bêta : 18 ÷ 45 = 40 %."
+      ]
+     },
+     {
+      "text": "Rédige deux phrases de comparaison avec « alors que » ou « tandis que ».",
+      "points": 4,
+      "solution": [
+       "Le PIB d’Alpha dépasse celui de Bêta, alors que son PIB par habitant est plus faible.",
+       "L’agriculture fait 40 % du PIB de Bêta, tandis qu’elle en fait 20 % à Alpha."
+      ]
+     },
+     {
+      "text": "Quelle économie semble la plus exposée à une mauvaise récolte ? Réponds, puis propose deux solutions.",
+      "points": 8,
+      "solution": [
+       "Bêta, car l’agriculture y pèse 40 % du PIB.",
+       "Solution 1 : diversifier avec l’industrie et les services.",
+       "Solution 2 : irriguer et stocker les récoltes.",
+       "Limite : ces calculs ne disent rien des inégalités ni de la météo.",
+       "Justification (3 points), solutions (4 points), langue (1 point)."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-hg-mondialisation",
+   "title": "L’Afrique dans la mondialisation",
+   "theme": "Géographie · Économies ivoirienne et africaine",
+   "series": [],
+   "refs": [
+    "D15-P09-01"
+   ],
+   "lessons": [
+    "L’Afrique et les échanges mondiaux",
+    "Suivre une filière africaine dans la mondialisation"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Définir",
+     "contenu": "la mondialisation et ses flux"
+    },
+    {
+     "verbe": "Localiser",
+     "contenu": "des points d’appui africains"
+    },
+    {
+     "verbe": "Calculer",
+     "contenu": "une balance commerciale"
+    },
+    {
+     "verbe": "Apprécier",
+     "contenu": "les avantages et les risques pour l’Afrique"
+    }
+   ],
+   "situation": "Le téléphone de Mireille contient des métaux extraits en Afrique centrale. Il a été assemblé en Asie, transporté par conteneur jusqu’au port d’Abidjan et vendu à Adjamé. Que gagne l’Afrique dans ce voyage, et que perd-elle ?",
+   "sections": [
+    {
+     "title": "Comprendre la mondialisation",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Mondialisation",
+       "text": "Multiplication des échanges et des liens entre les territoires du monde."
+      },
+      {
+       "type": "tableau",
+       "title": "Quatre types de flux",
+       "rows": [
+        [
+         "Flux",
+         "Exemple"
+        ],
+        [
+         "Marchandises",
+         "cacao, pétrole, téléphones, riz"
+        ],
+        [
+         "Capitaux",
+         "investissement d’une entreprise, argent envoyé par un parent à l’étranger"
+        ],
+        [
+         "Personnes",
+         "travailleurs, étudiants, touristes, réfugiés"
+        ],
+        [
+         "Informations",
+         "appels, images, données sur internet"
+        ]
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Les acteurs",
+       "items": [
+        "Firmes multinationales, présentes dans plusieurs pays.",
+        "États et organisations comme l’Organisation mondiale du commerce (OMC).",
+        "Diasporas, associations et consommateurs."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Reconnaître deux flux opposés",
+       "text": "Un exportateur envoie des mangues en Europe et reçoit un virement. Quels flux observes-tu ?",
+       "items": [
+        "Les mangues quittent la Côte d’Ivoire : flux de marchandises.",
+        "Le paiement arrive de l’étranger : flux financier.",
+        "Ils circulent en sens inverse."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "La mondialisation ne se réduit pas au commerce. Les migrations, les images et les idées circulent aussi."
+      }
+     ]
+    },
+    {
+     "title": "La place de l’Afrique",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Des points d’appui",
+       "rows": [
+        [
+         "Lieu",
+         "Rôle"
+        ],
+        [
+         "Canal de Suez (Égypte)",
+         "passage entre Méditerranée et mer Rouge"
+        ],
+        [
+         "Détroit de Gibraltar, au nord du Maroc",
+         "entrée de la Méditerranée"
+        ],
+        [
+         "Ports d’Abidjan, de Lomé, de Durban, de Tanger Med",
+         "entrée et sortie des marchandises"
+        ],
+        [
+         "Le Caire, Lagos, Johannesburg, Nairobi",
+         "affaires, médias, services numériques"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "L’Afrique vend surtout des matières premières et des produits agricoles. Elle achète beaucoup de produits fabriqués. Sa part dans le commerce mondial de marchandises reste faible, autour de 3 % ces dernières années."
+      },
+      {
+       "type": "formule",
+       "title": "Balance commerciale",
+       "text": "balance = exportations − importations",
+       "items": [
+        "Résultat positif : excédent. Résultat négatif : déficit."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Calculer une balance",
+       "text": "Données fictives : un pays exporte pour 900 millions et importe pour 1 150 millions. Calcule sa balance.",
+       "items": [
+        "900 − 1 150 = −250.",
+        "Le résultat est négatif.",
+        "Le pays a un déficit commercial de 250 millions."
+       ]
+      },
+      {
+       "type": "figure",
+       "text": "Diagramme en barres de données fictives, en millions : exportations 900, importations 1 150.",
+       "figure": {
+        "kind": "barres",
+        "unit": "millions",
+        "items": [
+         {
+          "label": "Exportations",
+          "value": 900
+         },
+         {
+          "label": "Importations",
+          "value": 1150
+         }
+        ]
+       }
+      },
+      {
+       "type": "attention",
+       "text": "Un client achète tes produits : ce sont tes exportations. Un fournisseur te vend les siens : ce sont tes importations."
+      }
+     ]
+    },
+    {
+     "title": "Avantages, risques et réponses",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Un bilan contrasté",
+       "rows": [
+        [
+         "Avantages possibles",
+         "Risques"
+        ],
+        [
+         "nouveaux clients et emplois",
+         "concurrence des produits importés"
+        ],
+        [
+         "accès aux techniques et à l’information",
+         "dépendance envers les prix mondiaux"
+        ],
+        [
+         "investissements",
+         "bénéfices qui repartent à l’étranger"
+        ],
+        [
+         "envois d’argent des diasporas",
+         "départ de personnes formées"
+        ],
+        [
+         "échanges culturels",
+         "pollution, déchets, uniformisation"
+        ]
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Mieux s’insérer",
+       "items": [
+        "Transformer davantage avant d’exporter.",
+        "Commercer entre pays africains, notamment avec la ZLECAf.",
+        "Améliorer ports, routes, énergie et réseaux numériques.",
+        "Former les jeunes et protéger les travailleurs et l’environnement."
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Analyser un tableau de clients ou de fournisseurs",
+       "items": [
+        "Lis le titre, la date, la source et l’unité.",
+        "Classe les pays du plus grand au plus petit.",
+        "Regroupe-les par continent.",
+        "Calcule une part, puis propose une explication."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Exploiter un tableau fictif",
+       "text": "Ventes d’un pays fictif : Europe 50, Asie 30, Afrique 20, en millions. Que représente l’Afrique ?",
+       "items": [
+        "Total : 50 + 30 + 20 = 100 millions.",
+        "Part de l’Afrique : 20 ÷ 100 = 20 %.",
+        "Le commerce avec les voisins existe, mais il reste inférieur aux ventes vers l’Europe."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un tableau d’un seul mois ne décrit pas toute l’année. Précise toujours la période observée."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "La mondialisation multiplie les flux de marchandises, de capitaux, de personnes et d’informations.",
+    "L’Afrique exporte surtout des produits bruts et importe des produits fabriqués.",
+    "Balance commerciale = exportations − importations.",
+    "La mondialisation offre des clients et des techniques, mais expose à la concurrence et aux variations de prix.",
+    "Transformer sur place et commercer entre voisins améliorent l’insertion."
+   ],
+   "glossaire": [
+    {
+     "mot": "Flux",
+     "sens": "Circulation de biens, d’argent, de personnes ou d’informations."
+    },
+    {
+     "mot": "Firme multinationale",
+     "sens": "Entreprise implantée dans plusieurs pays."
+    },
+    {
+     "mot": "Diaspora",
+     "sens": "Population installée hors de son pays d’origine, qui garde des liens avec lui."
+    },
+    {
+     "mot": "Déficit commercial",
+     "sens": "Situation d’un pays qui importe plus qu’il n’exporte."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "hg-mondialisation-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Un parent installé au Canada envoie de l’argent à Gagnoa. Quel type de flux est-ce ?",
+     "points": 1,
+     "options": [
+      "Un flux de marchandises",
+      "Un flux de personnes",
+      "Un flux financier"
+     ],
+     "answer": 2,
+     "feedback": "C’est de l’argent qui circule. Le parent a migré auparavant, mais ici on observe un transfert."
+    },
+    {
+     "id": "hg-mondialisation-2",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel canal égyptien relie la Méditerranée à la mer Rouge ?",
+     "points": 1,
+     "options": [
+      "Le canal de Suez",
+      "Le canal de Panama",
+      "Le canal de Vridi"
+     ],
+     "answer": 0,
+     "feedback": "Il évite aux navires de contourner l’Afrique. Le canal de Vridi ouvre le port d’Abidjan sur la mer."
+    },
+    {
+     "id": "hg-mondialisation-3",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Données fictives, en millions : exportations 700, importations 450. Quel est l’excédent commercial, en millions ?",
+     "points": 1,
+     "answer": "250",
+     "feedback": "700 − 450 = 250. Le résultat positif est un excédent."
+    },
+    {
+     "id": "hg-mondialisation-4",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Un pays qui importe plus qu’il n’exporte a un déficit commercial.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "Sa balance, exportations moins importations, est négative."
+    },
+    {
+     "id": "hg-mondialisation-5",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "La Côte d’Ivoire vend du cacao à une usine étrangère. Que représente cette usine pour la Côte d’Ivoire ?",
+     "points": 1,
+     "options": [
+      "Un fournisseur",
+      "Un concurrent",
+      "Un client"
+     ],
+     "answer": 2,
+     "feedback": "Elle achète un produit ivoirien : c’est une exportation pour la Côte d’Ivoire."
+    },
+    {
+     "id": "hg-mondialisation-6",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Ventes fictives d’un pays : 30 millions vers l’Afrique, sur un total de 120 millions. Quelle est la part de l’Afrique en pourcentage ? Écris le nombre seul.",
+     "points": 1,
+     "answer": "25",
+     "feedback": "30 ÷ 120 = 0,25, soit 25 %."
+    },
+    {
+     "id": "hg-mondialisation-7",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel échange correspond le mieux à la situation de nombreux pays africains ?",
+     "points": 1,
+     "options": [
+      "Vendre des avions et acheter du cacao",
+      "Vendre du minerai et acheter des machines",
+      "Vendre des machines et acheter du pétrole brut"
+     ],
+     "answer": 1,
+     "feedback": "Beaucoup exportent des produits bruts et importent des biens fabriqués."
+    },
+    {
+     "id": "hg-mondialisation-8",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "La circulation d’images et de messages sur internet fait partie de la mondialisation.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "C’est un flux d’informations, qui relie des personnes et des entreprises de pays différents."
+    },
+    {
+     "id": "hg-mondialisation-9",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Une friperie importée fait fermer un atelier de couture. Quel risque de la mondialisation est illustré ?",
+     "points": 1,
+     "options": [
+      "La fuite des capitaux",
+      "La concurrence des produits importés",
+      "Le manque de touristes"
+     ],
+     "answer": 1,
+     "feedback": "L’atelier perd ses clients au profit de vêtements venus de l’étranger."
+    },
+    {
+     "id": "hg-mondialisation-10",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Un tableau de janvier montre qu’un pays est le premier client d’un autre. Que peut-on écrire ?",
+     "points": 1,
+     "options": [
+      "En janvier, il a été son premier client.",
+      "Il est toujours son premier client.",
+      "Il est aussi son premier fournisseur."
+     ],
+     "answer": 0,
+     "feedback": "La donnée ne concerne qu’un mois et ne parle que d’achats."
+    },
+    {
+     "id": "hg-mondialisation-11",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Quelle mesure augmente les gains tirés du coton sans produire plus de coton ?",
+     "points": 1,
+     "options": [
+      "Exporter la fibre plus vite",
+      "Baisser le prix de la fibre",
+      "Fabriquer du tissu dans le pays"
+     ],
+     "answer": 2,
+     "feedback": "La filature et le tissage ajoutent de la valeur à la même quantité de fibre."
+    },
+    {
+     "id": "hg-mondialisation-12",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Un pays fictif exporte pour 640 millions. Son déficit commercial est de 160 millions. Combien importe-t-il, en millions ?",
+     "points": 1,
+     "answer": "800",
+     "feedback": "Importations = exportations + déficit = 640 + 160 = 800."
+    },
+    {
+     "id": "hg-mondialisation-13",
+     "niveau": 3,
+     "kind": "open",
+     "text": "La mondialisation est-elle une chance pour l’Afrique ? Réponds en une dizaine de lignes avec un avantage, un risque et une condition.",
+     "points": 5,
+     "solution": [
+      "Avantage : des clients plus nombreux et un accès aux techniques.",
+      "Risque : dépendance envers les prix et concurrence.",
+      "Condition : transformer sur place, former les jeunes, améliorer les transports.",
+      "Conclusion nuancée : l’effet dépend des choix et des moyens de chaque pays."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 50,
+    "contexte": "Données fictives d’un pays africain pour un an, en millions. Exportations : cacao 300, or 200, produits transformés 100. Importations : riz 150, machines 350, carburant 250.",
+    "questions": [
+     {
+      "text": "Calcule le total des exportations, celui des importations et la balance.",
+      "points": 5,
+      "solution": [
+       "Exportations : 300 + 200 + 100 = 600.",
+       "Importations : 150 + 350 + 250 = 750.",
+       "Balance : 600 − 750 = −150, soit un déficit de 150 millions."
+      ]
+     },
+     {
+      "text": "Calcule la part des produits transformés dans les exportations, à l’unité près.",
+      "points": 3,
+      "solution": [
+       "100 ÷ 600 ≈ 0,167.",
+       "Environ 17 %."
+      ]
+     },
+     {
+      "text": "Décris la place de ce pays dans les échanges mondiaux.",
+      "points": 5,
+      "solution": [
+       "Il vend surtout du cacao et de l’or, donc des produits peu transformés.",
+       "Il achète des machines, du carburant et du riz.",
+       "Il dépend des prix mondiaux et de fournisseurs extérieurs."
+      ]
+     },
+     {
+      "text": "Propose en dix lignes deux moyens de réduire ce déficit, avec une limite pour chacun.",
+      "points": 7,
+      "solution": [
+       "Transformer le cacao : plus de valeur ajoutée, mais il faut de l’énergie et des clients.",
+       "Produire plus de riz local : moins d’importations, mais il faut irriguer et stocker.",
+       "3 points par moyen complet, 1 point pour la langue."
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
