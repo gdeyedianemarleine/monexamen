@@ -1,5 +1,6 @@
 import 'dart:async' show unawaited;
 import 'bank_sync.dart' show startBankSync;
+import 'capsules.dart' show capsuleForLesson;
 import 'lab3d.dart';
 import 'practice.dart';
 import 'welcome.dart';
@@ -23,6 +24,7 @@ typedef Json = Map<String, dynamic>;
 const pilot = bool.fromEnvironment('MISSION_PILOT');
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
+  lessonIllustration = capsuleForLesson;
   if (offline) unawaited(startBankSync());
   runApp(MaterialApp(
     title: 'MISSION BEPC & BAC',
