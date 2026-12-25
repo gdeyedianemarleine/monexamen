@@ -28,6 +28,12 @@ List<_Pair> _collectPairs(List<Map<String, dynamic>> rows, String subject) {
       .toList();
 }
 
+/// Les duos en accès direct, ou null sans assez de fiches.
+Widget? pairGame(List<Map<String, dynamic>> rows, String subject) {
+  final cards = _collectPairs(rows, subject);
+  return cards.length < 2 ? null : _PairGame(cards: cards, subject: subject);
+}
+
 extension _PairEntry on _PracticeState {
   Widget _pairEntry() => _box([
         const Row(children: [

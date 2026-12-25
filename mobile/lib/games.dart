@@ -8,7 +8,7 @@ import 'account.dart' show account;
 import 'answers.dart' show stripAccents;
 import 'api_config.dart' show offline;
 import 'design.dart';
-import 'practice.dart' show Practice, PracticeQuestion;
+import 'practice.dart' show Practice, PracticeQuestion, pairGame;
 import 'study.dart' show study;
 
 part 'games_data.dart';
@@ -529,20 +529,7 @@ class _GamesHubState extends State<GamesHub> with _Session<GamesHub> {
   List<_Entry> _course() {
     final rows = widget.rows, subject = widget.subject, random = widget.random;
     Widget quiz() => Practice(rows: rows, kind: 'Jeux', subject: subject);
-    // Mêmes règles que « Les duos » : une question, une seule réponse.
-    final byQuestion = <String, Set<String>>{},
-        byAnswer = <String, Set<String>>{};
-    for (final (block, name, _) in _blocks(rows)) {
-      if (block['type'] != 'card' || !everything && name != subject) continue;
-      final q = _string(block['data']['text']);
-      final a = _string(block['data']['answer']);
-      if (q.isEmpty || a.isEmpty) continue;
-      (byQuestion[q] ??= {}).add(a);
-      (byAnswer[a] ??= {}).add(q);
-    }
-    final pairs = byQuestion.values
-        .where((a) => a.length == 1 && byAnswer[a.first]!.length == 1)
-        .length;
+    final duos = pairGame(rows, subject);
     return [
       (
         art: _Art.memory,
@@ -583,9 +570,9 @@ class _GamesHubState extends State<GamesHub> with _Session<GamesHub> {
       (
         art: _Art.pairs,
         name: 'Les duos',
-        goal: 'Associe les questions de tes fiches, en haut de Cap sur Orion.',
-        missing: pairs < 2 ? 'Il faut au moins deux fiches.' : null,
-        open: quiz
+        goal: 'Associe les questions de tes fiches aux bonnes réponses.',
+        missing: duos == null ? 'Il faut au moins deux fiches.' : null,
+        open: () => duos!
       ),
     ];
   }

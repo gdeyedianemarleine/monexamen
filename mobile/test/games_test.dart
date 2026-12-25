@@ -956,6 +956,9 @@ void main() {
           await t.pageBack();
           await t.pumpAndSettle();
         }
+        await tap(t, find.text('Les duos'));
+        await t.pumpAndSettle();
+        expect(find.text('Choisis une question'), findsOneWidget);
       } finally {
         await close(t);
       }

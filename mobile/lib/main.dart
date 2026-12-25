@@ -687,7 +687,7 @@ class _LessonState extends State<Lesson> {
     return [
       '$count sur ${blocks.length} ${count > 1 ? 'étapes vues' : 'étape vue'}',
       if (all > 0)
-        '$right sur $all ${right > 1 ? 'questions réussies' : 'question réussie'}',
+        '$right sur $all ${all > 1 ? 'questions réussies' : 'question réussie'}',
     ].join(' · ');
   }
 
