@@ -1,0 +1,3885 @@
+{
+ "schema": 1,
+ "level": "BAC",
+ "subject": "Anglais",
+ "title": "Anglais · Terminale",
+ "chapters": [
+  {
+   "id": "bac-anglais-lifestyles",
+   "title": "Lifestyles: décrire l’évolution des modes de vie",
+   "theme": "Comprendre et produire à l’oral et à l’écrit",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "C",
+    "D"
+   ],
+   "refs": [
+    "D03-P07-01",
+    "D03-P09-01"
+   ],
+   "lessons": [],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Comparer",
+     "contenu": "des modes de vie d’hier et d’aujourd’hui"
+    },
+    {
+     "verbe": "Employer",
+     "contenu": "used to, be used to et les formes du present perfect"
+    },
+    {
+     "verbe": "Dégager",
+     "contenu": "l’idée principale et les détails d’un texte"
+    },
+    {
+     "verbe": "Rédiger",
+     "contenu": "un paragraphe organisé sur un changement de société"
+    }
+   ],
+   "situation": "Le club d’anglais du lycée classique de Bouaké enquête sur les repas de famille : que mangeait-on à la génération des grands-parents, que mange-t-on aujourd’hui et pourquoi ? Pour rendre compte, il faut opposer le passé révolu à une évolution encore en cours.",
+   "sections": [
+    {
+     "title": "Lire un texte : The table has changed",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "The table has changed",
+       "text": "When Mr Konan was a boy, the whole family used to eat from the same dish at noon. Nobody watched television and nobody ate alone. « We used to talk about the harvest, » he recalls. His grandchildren live in Abidjan and their routine is different. Their parents have been working longer hours since they moved to the city, so the children often buy fried snacks on their way home. Mr Konan does not blame them. « I am not used to eating so late, but I understand, » he says. Recently, the family has made a decision: they have been cooking together every Sunday for two months. The food is healthier and, above all, the conversation has come back."
+      },
+      {
+       "type": "p",
+       "text": "L’idée principale : l’urbanisation a modifié les repas, mais la famille cherche un nouvel équilibre. Les détails (fried snacks, longer hours, every Sunday) appuient cette idée. Ne les confonds pas avec elle."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique des modes de vie",
+       "rows": [
+        [
+         "Anglais",
+         "Français",
+         "Dans une phrase"
+        ],
+        [
+         "a lifestyle",
+         "un mode de vie",
+         "They have a healthy lifestyle."
+        ],
+        [
+         "a habit",
+         "une habitude",
+         "Smoking is a bad habit."
+        ],
+        [
+         "to blame someone for",
+         "reprocher à quelqu’un de",
+         "Don’t blame him for the delay."
+        ],
+        [
+         "sedentary",
+         "sédentaire",
+         "Office work is often sedentary."
+        ],
+        [
+         "to give up",
+         "abandonner, arrêter",
+         "She gave up smoking."
+        ],
+        [
+         "a balanced diet",
+         "une alimentation équilibrée",
+         "Eat a balanced diet."
+        ],
+        [
+         "to keep in touch",
+         "garder le contact",
+         "We keep in touch online."
+        ],
+        [
+         "household chores",
+         "les tâches ménagères",
+         "Share the household chores."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une généralisation comme « all young people eat badly » se conteste. Préfère many, some, tend to : Many teenagers tend to skip breakfast."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : used to et le present perfect",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Used to + base verbale",
+       "text": "Habitude ou situation passée qui n’existe plus : We used to eat together. Négation : We didn’t use to eat alone."
+      },
+      {
+       "type": "definition",
+       "title": "Be used to + nom ou -ing",
+       "text": "Être habitué à : I am used to noise. I am not used to eating late. Ici, to est une préposition, d’où la forme en -ing."
+      },
+      {
+       "type": "tableau",
+       "title": "Present perfect simple ou continu ?",
+       "rows": [
+        [
+         "Forme",
+         "Accent mis sur",
+         "Exemple"
+        ],
+        [
+         "have / has + participe passé",
+         "le résultat, le nombre, un état",
+         "They have cooked eight meals."
+        ],
+        [
+         "have / has been + -ing",
+         "l’activité et sa durée",
+         "They have been cooking for two hours."
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Traduire « depuis »",
+       "items": [
+        "Vérifie que l’action continue ou vient de cesser avec un effet actuel.",
+        "Choisis since devant un point de départ, for devant une durée.",
+        "Avec un verbe d’action qui dure, choisis have been + -ing.",
+        "Avec un verbe d’état (know, be, have, like), garde la forme simple : I have known him for years."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Choisir la forme",
+       "text": "Complete: She (know) Awa since 2019 and they (run) together for six months.",
+       "items": [
+        "Know est un verbe d’état : has known.",
+        "Run est une activité qui dure : have been running.",
+        "Réponse : She has known Awa since 2019 and they have been running together for six months."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "« I used to eating » et « I am used to eat » sont deux erreurs inverses. Used to seul + base verbale ; be used to + -ing."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : commenter un changement",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "En anglais"
+        ],
+        [
+         "Situer un changement",
+         "Over the past twenty years, … / Nowadays, …"
+        ],
+        [
+         "Exprimer la cause",
+         "This is due to… / because of…"
+        ],
+        [
+         "Exprimer la conséquence",
+         "As a result, … / Therefore, …"
+        ],
+        [
+         "Nuancer",
+         "To some extent, … / People tend to…"
+        ],
+        [
+         "Réagir à une idée",
+         "I see your point, but…"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Deux élèves commentent une photo de repas devant un écran",
+       "text": "Student A describes, student B reacts.",
+       "items": [
+        "A: The picture shows a family having dinner. Everybody is looking at a phone.",
+        "B: It seems that nobody is talking. In the past, people used to share stories.",
+        "A: To some extent, yes. But phones also help us keep in touch with relatives abroad.",
+        "B: I see your point, but dinner should be a moment without screens."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Because introduit une proposition (because they work late) ; because of introduit un groupe nominal (because of their work)."
+      }
+     ]
+    },
+    {
+     "title": "Écrire : un paragraphe sur un changement",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Construire un paragraphe argumenté",
+       "items": [
+        "Écris une phrase d’idée (topic sentence) qui annonce le changement.",
+        "Décris la situation passée avec used to.",
+        "Décris l’évolution avec le present perfect et donne sa cause.",
+        "Donne un exemple précis.",
+        "Conclus par une nuance ou une proposition."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un paragraphe modèle",
+       "text": "How has communication changed in your family?",
+       "items": [
+        "Communication in my family has changed a lot. (topic sentence)",
+        "My grandparents used to send letters, which took weeks to arrive.",
+        "Since we bought smartphones, we have been calling each other almost every day.",
+        "For instance, my aunt in Man follows my school results online.",
+        "However, we sometimes spend more time on our screens than with our neighbours."
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Used to + base verbale : habitude passée disparue.",
+    "Be used to + -ing ou nom : être habitué à.",
+    "Have been + -ing insiste sur la durée d’une activité ; la forme simple, sur le résultat ou l’état.",
+    "Because + proposition ; because of + groupe nominal.",
+    "Une idée principale résume le texte ; un détail l’illustre."
+   ],
+   "glossaire": [
+    {
+     "mot": "Topic sentence",
+     "sens": "Phrase qui annonce l’idée d’un paragraphe."
+    },
+    {
+     "mot": "Verbe d’état",
+     "sens": "Verbe qui exprime un état et non une action : know, belong, want."
+    },
+    {
+     "mot": "Sedentary",
+     "sens": "Se dit d’une vie où l’on bouge peu."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "anglais-lifestyles-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Choose the correct sentence about a past habit that has stopped.",
+     "options": [
+      "My father used to walk to school.",
+      "My father is used to walk to school.",
+      "My father used to walking to school."
+     ],
+     "feedback": "Used to + base verbale décrit une habitude passée. Be used to signifie être habitué à et demande -ing.",
+     "answer": 0
+    },
+    {
+     "id": "anglais-lifestyles-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complete with one word: They have been living in Bouaké ___ 2015.",
+     "answer": "since",
+     "feedback": "2015 est un point de départ : since. For introduirait une durée."
+    },
+    {
+     "id": "anglais-lifestyles-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« I have been knowing her for years » est correct.",
+     "answer": 1,
+     "feedback": "Know est un verbe d’état : on emploie la forme simple, I have known her for years."
+    },
+    {
+     "id": "anglais-lifestyles-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Complete: « She stayed at home ___ the rain. »",
+     "options": [
+      "because",
+      "because of",
+      "so"
+     ],
+     "feedback": "The rain est un groupe nominal : because of. Because introduirait un verbe conjugué : because it was raining.",
+     "answer": 1
+    },
+    {
+     "id": "anglais-lifestyles-5",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Put the verb into the correct form, in one word: I am not used to (sleep) ___ in a noisy room.",
+     "answer": "sleeping",
+     "feedback": "Dans be used to, to est une préposition ; le verbe qui suit prend -ing."
+    },
+    {
+     "id": "anglais-lifestyles-6",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "« They have been cooking for two hours » insists on…",
+     "options": [
+      "the number of dishes",
+      "a finished moment in the past",
+      "the activity and its duration"
+     ],
+     "feedback": "Le present perfect continu met l’accent sur l’activité et sa durée jusqu’à maintenant.",
+     "answer": 2
+    },
+    {
+     "id": "anglais-lifestyles-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« People tend to eat late in big cities » est plus nuancé que « All people eat late in big cities ».",
+     "answer": 0,
+     "feedback": "Tend to décrit une tendance ; all affirme une vérité sans exception, difficile à prouver."
+    },
+    {
+     "id": "anglais-lifestyles-8",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complete with one word: My brother gave ___ smoking last year. (arrêter)",
+     "answer": "up",
+     "feedback": "Give up signifie abandonner, arrêter. Il est suivi d’un nom ou d’un verbe en -ing."
+    },
+    {
+     "id": "anglais-lifestyles-9",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Read: « Parents work longer hours, so children often buy snacks. » What is the cause?",
+     "options": [
+      "Parents work longer hours.",
+      "Children buy snacks.",
+      "Snacks are cheap."
+     ],
+     "feedback": "So introduit la conséquence. Ce qui précède so est la cause.",
+     "answer": 0
+    },
+    {
+     "id": "anglais-lifestyles-10",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Rewrite « He no longer plays chess » with one missing word: He ___ to play chess.",
+     "answer": "used",
+     "feedback": "No longer indique que l’habitude a cessé : he used to play chess."
+    },
+    {
+     "id": "anglais-lifestyles-11",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Choose the best main idea for: « Many families moved to town. Meals became shorter. Now some of them cook together on Sundays to stay close. »",
+     "options": [
+      "Sunday is the best day to cook.",
+      "City life has changed family meals, and families are adapting.",
+      "Many families moved to town."
+     ],
+     "feedback": "L’idée principale couvre tout le passage. Les deux autres propositions reprennent un seul détail ou l’exagèrent.",
+     "answer": 1
+    },
+    {
+     "id": "anglais-lifestyles-12",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Which sentence is correct?",
+     "options": [
+      "I know him since ten years.",
+      "I have known him since ten years.",
+      "I have known him for ten years."
+     ],
+     "feedback": "La situation dure encore : present perfect. Ten years est une durée : for.",
+     "answer": 2
+    },
+    {
+     "id": "anglais-lifestyles-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "In about 120 words, explain how leisure has changed between your grandparents’ generation and yours. Use « used to », one present perfect form and two linking words.",
+     "solution": [
+      "Topic sentence : Leisure has changed a lot in two generations.",
+      "Passé : My grandparents used to listen to stories in the evening and they used to dance at village feasts.",
+      "Évolution : Since electricity and smartphones arrived, young people have been spending more time in front of screens.",
+      "Cause et conséquence : This is due to cheaper phones. As a result, some of us exercise less.",
+      "Nuance : However, we have kept some habits: my cousins and I still play football every Saturday.",
+      "Vérifie : used to + base verbale, have / has bien accordé, connecteurs variés."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 60,
+    "contexte": "Read the text. The people are fictional. « Ten years ago, Clémence used to sit in an office all day. She drove to work, ate in front of her computer and slept five hours a night. In 2021, her doctor told her that her blood pressure was too high. Since then, she has changed her lifestyle. She has been walking to work for four years and she has given up sugary drinks. “It wasn’t easy,” she admits. “I wasn’t used to getting up early.” Her colleagues first laughed at her; now three of them join her every morning. She does not believe in miracles, but she believes in small steps. »",
+    "questions": [
+     {
+      "text": "Choose a title and justify it: a) A miracle diet b) Small steps to better health c) The danger of offices.",
+      "points": 3,
+      "solution": [
+       "b) Small steps to better health.",
+       "The text describes gradual changes, and the last sentence says that she believes in small steps, not in miracles."
+      ]
+     },
+     {
+      "text": "Answer in your own words: a) What made Clémence change? b) What are the two changes mentioned? c) How has the attitude of her colleagues evolved?",
+      "points": 5,
+      "solution": [
+       "a) Her doctor warned her about her high blood pressure.",
+       "b) She walks to work and no longer has sugary drinks.",
+       "c) At first they made fun of her, but now three of them walk with her.",
+       "Barème : 1 point pour a, 2 pour b, 2 pour c."
+      ]
+     },
+     {
+      "text": "Rewrite without changing the meaning: a) She doesn’t drive to work any more. (used to) b) She started walking four years ago and she still walks. (has been) c) Getting up early was new for her. (wasn’t used to) d) She changed because she was ill. (because of)",
+      "points": 4,
+      "solution": [
+       "a) She used to drive to work.",
+       "b) She has been walking for four years.",
+       "c) She wasn’t used to getting up early.",
+       "d) She changed because of her illness."
+      ]
+     },
+     {
+      "text": "Write about 150 words: « Is modern life bad for our health? » Give your opinion, two arguments and one example.",
+      "points": 8,
+      "solution": [
+       "Plan : introduction et opinion ; argument 1 ; argument 2 ; nuance et conclusion.",
+       "Exemple : Modern life is often accused of making us ill. In my opinion, it brings both dangers and solutions. On the one hand, many jobs have become sedentary. People used to walk to the fields; now they sit for hours. Fast food is also easy to find and it contains a lot of fat and salt. As a result, some people gain weight and feel tired. On the other hand, medicine has made great progress. My grandmother, for instance, has been taking a treatment for ten years and she still works in her garden. Vaccines protect our little brothers and sisters. Therefore, the real question is how we use modern life. We should walk more, cook at home and sleep enough. Technology is not our enemy if we keep good habits.",
+       "Barème : organisation et connecteurs 3, idées 2, grammaire et vocabulaire 3."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bac-anglais-civil-rights",
+   "title": "Freedom and civil rights: défendre un droit avec précision",
+   "theme": "Comprendre et produire à l’oral et à l’écrit",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "C",
+    "D"
+   ],
+   "refs": [
+    "D03-P07-01",
+    "D03-P09-01"
+   ],
+   "lessons": [
+    "Freedom and civil rights • défendre un point de vue",
+    "Révision · Public services and equal access"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Définir",
+     "contenu": "les libertés et les droits civiques"
+    },
+    {
+     "verbe": "Employer",
+     "contenu": "les modaux d’obligation, de conseil et de regret"
+    },
+    {
+     "verbe": "Transformer",
+     "contenu": "une phrase à la voix passive"
+    },
+    {
+     "verbe": "Défendre",
+     "contenu": "un point de vue avec des arguments"
+    }
+   ],
+   "situation": "À Korhogo, un débat oppose deux équipes de terminale : « Voting should be compulsory. » Chaque orateur doit définir les termes, énoncer un droit et reconnaître une limite. Quels modaux et quelles tournures rendent un propos ferme sans être excessif ?",
+   "sections": [
+    {
+     "title": "Lire un texte : The queue at the town hall",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "The queue at the town hall",
+       "text": "At eight o’clock, a long queue had already formed in front of the town hall. Mrs Ouattara, who uses a wheelchair, was waiting at the bottom of the steps. There was no ramp. « I am a citizen like everybody else, » she told the young clerk. « My documents must be processed inside, but I can’t get in. » The clerk brought the form outside. It was a kind gesture, yet Mrs Ouattara was not satisfied. « I don’t need a favour, » she said. « Equal access is a right. A ramp should have been built years ago. » A student filmed the scene, asked for her permission and published it. A month later, a ramp was built. Rights are written on paper; they are made real by citizens."
+      },
+      {
+       "type": "p",
+       "text": "Distingue une faveur, qui dépend de la bonne volonté, d’un droit, qui s’impose à tous. C’est l’argument central de Mrs Ouattara."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique des droits civiques",
+       "rows": [
+        [
+         "Anglais",
+         "Français",
+         "Dans une phrase"
+        ],
+        [
+         "a citizen",
+         "un citoyen, une citoyenne",
+         "Every citizen has duties."
+        ],
+        [
+         "freedom of speech",
+         "la liberté d’expression",
+         "Freedom of speech has limits."
+        ],
+        [
+         "to vote, a ballot",
+         "voter, un bulletin de vote",
+         "The ballot is secret."
+        ],
+        [
+         "the law",
+         "la loi",
+         "Nobody is above the law."
+        ],
+        [
+         "to be entitled to",
+         "avoir droit à",
+         "You are entitled to a lawyer."
+        ],
+        [
+         "discrimination against",
+         "la discrimination envers",
+         "We fight discrimination against women."
+        ],
+        [
+         "to enforce a law",
+         "faire appliquer une loi",
+         "The police enforce the law."
+        ],
+        [
+         "compulsory",
+         "obligatoire",
+         "School is compulsory."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "The law désigne le droit ou la loi ; a right désigne un droit reconnu à une personne. « The right of work » est incorrect : on dit the right to work."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : modaux et voix passive",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Le sens des modaux",
+       "rows": [
+        [
+         "Modal",
+         "Valeur",
+         "Exemple"
+        ],
+        [
+         "must",
+         "obligation forte",
+         "The law must be respected."
+        ],
+        [
+         "should / ought to",
+         "conseil, devoir moral",
+         "You should vote."
+        ],
+        [
+         "may / might",
+         "possibilité, permission formelle",
+         "You may appeal."
+        ],
+        [
+         "should have + participe passé",
+         "reproche, regret",
+         "They should have built a ramp."
+        ],
+        [
+         "can’t have + participe passé",
+         "impossibilité logique au passé",
+         "He can’t have voted: he was abroad."
+        ]
+       ]
+      },
+      {
+       "type": "formule",
+       "title": "Voix passive",
+       "text": "be (au temps voulu) + participe passé + (by + agent)",
+       "items": [
+        "Présent : The law is enforced by judges.",
+        "Prétérit : A ramp was built.",
+        "Modal : The documents must be processed.",
+        "Present perfect : The law has been changed."
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Passer de l’actif au passif",
+       "items": [
+        "Repère le complément d’objet : il devient le sujet.",
+        "Mets be au même temps que le verbe actif.",
+        "Ajoute le participe passé du verbe.",
+        "N’ajoute by + agent que si l’agent apporte une information utile."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Transformer une phrase",
+       "text": "Put into the passive: « Someone should inform the voters. »",
+       "items": [
+        "Le complément the voters devient sujet.",
+        "Le verbe contient un modal : should be + participe passé.",
+        "Someone n’apporte rien : on supprime l’agent.",
+        "Réponse : The voters should be informed."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Au passif, le verbe s’accorde avec le nouveau sujet : A law was voted, mais Two laws were voted."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : débattre avec respect",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "En anglais"
+        ],
+        [
+         "Définir",
+         "By « freedom », I mean…"
+        ],
+        [
+         "Affirmer",
+         "I firmly believe that…"
+        ],
+        [
+         "Concéder",
+         "It is true that…, but…"
+        ],
+        [
+         "Contredire poliment",
+         "I’m afraid I have to disagree."
+        ],
+        [
+         "Conclure",
+         "To sum up, … / All things considered, …"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un échange de débat",
+       "text": "Motion: « Voting should be compulsory. »",
+       "items": [
+        "Speaker 1: I firmly believe that voting is a duty. If everybody votes, leaders represent everyone.",
+        "Speaker 2: It is true that voting matters, but freedom also means the right to abstain.",
+        "Speaker 1: Shouldn’t citizens take part in public life?",
+        "Speaker 2: They should. However, they ought to be convinced, not forced."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Repère historique utile : la Déclaration universelle des droits de l’homme a été adoptée le 10 décembre 1948 par l’Assemblée générale des Nations unies. Son article 1 affirme que tous les êtres humains naissent libres et égaux en dignité et en droits."
+      },
+      {
+       "type": "attention",
+       "text": "Attaquer une personne n’est pas réfuter son argument. Écris This argument ignores…, pas « You are stupid »."
+      }
+     ]
+    },
+    {
+     "title": "Écrire : une prise de position",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Rédiger un essai d’opinion",
+       "items": [
+        "Introduis le sujet et définis un mot clé.",
+        "Présente ta thèse en une phrase.",
+        "Développe deux arguments, chacun avec un exemple.",
+        "Traite une objection avec It is true that… but…",
+        "Conclus en reformulant ta position, sans idée nouvelle."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Une introduction modèle",
+       "text": "Topic: « Should students take part in school decisions? »",
+       "items": [
+        "A school is a small society with rules for everyone. (sujet)",
+        "By « taking part », I mean expressing an opinion before a decision is made. (définition)",
+        "I believe that students should be consulted, although adults must keep the final responsibility. (thèse)"
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Must impose, should conseille, may ouvre une possibilité.",
+    "Should have + participe passé exprime un reproche sur le passé.",
+    "Passif : be au bon temps + participe passé.",
+    "Après un modal, le passif prend be : must be respected.",
+    "Un débatteur concède une limite puis renforce sa thèse."
+   ],
+   "glossaire": [
+    {
+     "mot": "Ballot",
+     "sens": "Bulletin de vote, ou scrutin."
+    },
+    {
+     "mot": "Ought to",
+     "sens": "Devrait ; proche de should, avec to."
+    },
+    {
+     "mot": "To abstain",
+     "sens": "S’abstenir, choisir de ne pas voter."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "anglais-civil-rights-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Complete: « The law must ___ by everybody. »",
+     "options": [
+      "be respected",
+      "respect",
+      "been respected"
+     ],
+     "feedback": "Modal + be + participe passé forme le passif. Everybody est l’agent introduit par by.",
+     "answer": 0
+    },
+    {
+     "id": "anglais-civil-rights-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complete with one word: Everyone has the right ___ work.",
+     "answer": "to",
+     "feedback": "Right se construit avec to + verbe ou nom."
+    },
+    {
+     "id": "anglais-civil-rights-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« Compulsory » signifie « obligatoire ».",
+     "answer": 0,
+     "feedback": "Compulsory education désigne la scolarité obligatoire. Son contraire est optional."
+    },
+    {
+     "id": "anglais-civil-rights-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "« You should have voted. » What does the speaker express?",
+     "options": [
+      "a future obligation",
+      "regret or reproach about the past",
+      "a permission"
+     ],
+     "feedback": "Should have + participe passé juge une action passée : tu aurais dû voter, mais tu ne l’as pas fait.",
+     "answer": 1
+    },
+    {
+     "id": "anglais-civil-rights-5",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Put into the passive with one word: « They built two ramps in May » → « Two ramps ___ built in May. »",
+     "answer": "were",
+     "feedback": "Built est ici au prétérit et two ramps est pluriel : were built."
+    },
+    {
+     "id": "anglais-civil-rights-6",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Choose the passive form of « The council has changed the rule. »",
+     "options": [
+      "The rule was been changed by the council.",
+      "The rule has changed the council.",
+      "The rule has been changed by the council."
+     ],
+     "feedback": "Le present perfect passif est has / have been + participe passé.",
+     "answer": 2
+    },
+    {
+     "id": "anglais-civil-rights-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« You mustn’t vote » signifie qu’il n’est pas obligatoire de voter.",
+     "answer": 1,
+     "feedback": "Mustn’t interdit. L’absence d’obligation se dit you don’t have to vote."
+    },
+    {
+     "id": "anglais-civil-rights-8",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complete with one word: It is true that the project is expensive, ___ it will help disabled citizens. (opposition)",
+     "answer": "but",
+     "feedback": "La structure It is true that…, but… concède un point avant de le dépasser."
+    },
+    {
+     "id": "anglais-civil-rights-9",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Which sentence is the most polite way to disagree?",
+     "options": [
+      "I’m afraid I can’t agree with that point.",
+      "You are wrong and you know it.",
+      "That is a stupid idea."
+     ],
+     "feedback": "I’m afraid atténue le désaccord et la phrase vise l’argument, non la personne.",
+     "answer": 0
+    },
+    {
+     "id": "anglais-civil-rights-10",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Rewrite with one missing word: « It was wrong not to inform the voters. » → The voters should have ___ informed.",
+     "answer": "been",
+     "feedback": "Le reproche au passif se forme avec should have been + participe passé."
+    },
+    {
+     "id": "anglais-civil-rights-11",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Paul was in Ghana on election day. No one could vote from abroad. What can we conclude?",
+     "options": [
+      "He must have voted.",
+      "He can’t have voted.",
+      "He should be voting."
+     ],
+     "feedback": "Can’t have + participe passé exprime une impossibilité logique dans le passé.",
+     "answer": 1
+    },
+    {
+     "id": "anglais-civil-rights-12",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "In « I don’t need a favour. Equal access is a right », what is the speaker’s argument?",
+     "options": [
+      "The clerk was rude.",
+      "Favours are illegal.",
+      "Access must not depend on someone’s kindness."
+     ],
+     "feedback": "Le locuteur oppose la faveur, qui dépend d’une personne, au droit, qui vaut pour tous.",
+     "answer": 2
+    },
+    {
+     "id": "anglais-civil-rights-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Write a short speech (about 120 words) to defend freedom of speech in your school magazine. Include one definition, one passive form, one limit and one conclusion.",
+     "solution": [
+      "Dear classmates, by freedom of speech, I mean the right to express an opinion without fear.",
+      "Our magazine should be written by students for students.",
+      "Problems must be discussed openly, because silence never repairs a broken window or an unfair rule.",
+      "It is true that this freedom has limits: nobody may insult others or spread lies.",
+      "That is why every article should be checked before it is published.",
+      "To sum up, a free magazine is a responsible magazine.",
+      "Vérifie : passifs must be discussed, should be written, should be checked."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 60,
+    "contexte": "Read the text. The town and the people are fictional. « In Kolou, the only public library was closed in 2022 because the roof was damaged. For two years, students had to study under street lamps. In 2024, a group of young people wrote to the mayor. They did not only complain; they counted the readers, asked three builders for prices and offered to paint the walls themselves. The mayor was surprised by their seriousness. The roof was repaired and the library was reopened within six months. “We were not given a present,” says Abiba, 18. “Knowledge must be accessible to all. We simply reminded our leaders of a right.” Some residents, however, think that a new market should have been built first. »",
+    "questions": [
+     {
+      "text": "Answer in full sentences: a) Why was the library closed? b) How did the young people show that they were serious? c) What do some residents regret?",
+      "points": 5,
+      "solution": [
+       "a) It was closed because its roof was damaged.",
+       "b) They counted the readers, asked builders for prices and offered to paint the walls.",
+       "c) They regret that a new market was not built first.",
+       "Barème : 1 point pour a, 2 pour b, 2 pour c."
+      ]
+     },
+     {
+      "text": "Explain Abiba’s sentence: « We were not given a present. »",
+      "points": 3,
+      "solution": [
+       "She means that the library is not a favour from the mayor.",
+       "Access to knowledge is a right, so the authorities did their duty."
+      ]
+     },
+     {
+      "text": "Put into the passive: a) A storm damaged the roof. b) They have repainted the walls. c) The town must protect the books. d) Someone should have consulted the traders.",
+      "points": 4,
+      "solution": [
+       "a) The roof was damaged by a storm.",
+       "b) The walls have been repainted.",
+       "c) The books must be protected by the town.",
+       "d) The traders should have been consulted."
+      ]
+     },
+     {
+      "text": "Essay (about 150 words): « Citizens have rights, but they also have duties. » Discuss.",
+      "points": 8,
+      "solution": [
+       "Plan : définition ; droits et exemple ; devoirs et exemple ; lien entre les deux ; conclusion.",
+       "Exemple : Citizens often claim their rights and sometimes forget their duties. By rights, I mean what every person is entitled to, such as education, health care or freedom of speech. These rights must be protected by the law. For example, a sick child should be treated even if the parents are poor. However, rights cannot exist without duties. If nobody pays taxes, schools and hospitals cannot be built. If people throw rubbish in the street, everyone’s health is threatened. It is true that some citizens feel abandoned by their leaders, but destroying public property only hurts other citizens. All things considered, rights and duties are two sides of the same coin. Young people should learn both at school. Then they will be able to ask for justice and to act with justice.",
+       "Barème : organisation et connecteurs 3, idées 2, grammaire et vocabulaire 3."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bac-anglais-development",
+   "title": "Development issues: expliquer causes et conséquences",
+   "theme": "Comprendre et produire à l’oral et à l’écrit",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "C",
+    "D"
+   ],
+   "refs": [
+    "D03-P07-01",
+    "D03-P09-01"
+   ],
+   "lessons": [
+    "Development issues • interpreting a change in access"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Expliquer",
+     "contenu": "une cause et une conséquence"
+    },
+    {
+     "verbe": "Interpréter",
+     "contenu": "une variation chiffrée sans exagérer"
+    },
+    {
+     "verbe": "Construire",
+     "contenu": "les comparatifs progressifs et parallèles"
+    },
+    {
+     "verbe": "Rédiger",
+     "contenu": "un compte rendu à partir de données"
+    }
+   ],
+   "situation": "Un groupe de terminale présente à des visiteurs anglophones les résultats d’une enquête fictive sur l’accès à l’eau dans deux quartiers. Les chiffres montrent une hausse. Comment décrire cette hausse et ses causes sans affirmer plus que les données ?",
+   "sections": [
+    {
+     "title": "Lire un texte : More than a pump",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "More than a pump",
+       "text": "In Tiéba, a fictional village in the north, women used to walk two hours a day to fetch water. In 2020, an engineer installed a pump. Everyone celebrated, but the pump broke down after eight months because nobody knew how to repair it. The project leaders then changed their method. They trained six villagers, four of whom were women, and each family began to pay a small monthly contribution. Consequently, the pump has worked without interruption since 2021. Girls arrive at school on time and the health worker reports fewer cases of diarrhoea. « Development is not a machine, » says Naminata, one of the technicians. « The more people take part, the longer a project lasts. »"
+      },
+      {
+       "type": "p",
+       "text": "Le texte oppose deux démarches : fournir un équipement, puis former et associer les habitants. La phrase finale en donne la leçon."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique du développement",
+       "rows": [
+        [
+         "Anglais",
+         "Français",
+         "Dans une phrase"
+        ],
+        [
+         "growth",
+         "la croissance",
+         "Economic growth is not enough."
+        ],
+        [
+         "poverty",
+         "la pauvreté",
+         "They fight poverty."
+        ],
+        [
+         "to improve",
+         "améliorer, s’améliorer",
+         "Living conditions have improved."
+        ],
+        [
+         "infrastructure (indénombrable)",
+         "les infrastructures",
+         "Good infrastructure attracts investors."
+        ],
+        [
+         "sustainable",
+         "durable",
+         "We need sustainable projects."
+        ],
+        [
+         "to raise awareness",
+         "sensibiliser",
+         "The campaign raises awareness."
+        ],
+        [
+         "literacy",
+         "l’alphabétisation",
+         "Literacy helps adults find work."
+        ],
+        [
+         "a rural area",
+         "une zone rurale",
+         "Rural areas need roads."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Economic concerne l’économie (economic growth) ; economical signifie « qui permet d’économiser » (an economical car)."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : cause, conséquence, progression",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Relier cause et conséquence",
+       "rows": [
+        [
+         "Rôle",
+         "Connecteur",
+         "Construction"
+        ],
+        [
+         "Cause",
+         "because, since, as",
+         "+ sujet + verbe"
+        ],
+        [
+         "Cause",
+         "because of, due to, thanks to",
+         "+ groupe nominal"
+        ],
+        [
+         "Conséquence",
+         "so, therefore, consequently",
+         "+ phrase"
+        ],
+        [
+         "Verbe causal",
+         "to lead to, to result in",
+         "+ groupe nominal ou -ing"
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Comparatifs dynamiques",
+       "text": "Progression : more and more expensive, cheaper and cheaper. Variation parallèle : The more people take part, the longer a project lasts."
+      },
+      {
+       "type": "methode",
+       "title": "Construire « plus…, plus… »",
+       "items": [
+        "Écris the + comparatif, puis sujet et verbe.",
+        "Mets une virgule.",
+        "Écris de nouveau the + comparatif, puis sujet et verbe.",
+        "Respecte la forme de l’adjectif : the harder, the more difficult."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Relier deux idées",
+       "text": "Combine: « Roads are good. Farmers earn more money. » Use « the …, the … ».",
+       "items": [
+        "Good devient better.",
+        "More money est déjà un comparatif.",
+        "Réponse : The better the roads are, the more money farmers earn."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Thanks to introduit une cause heureuse ; because of convient à une cause négative ou neutre. « Thanks to the accident » surprendrait ton lecteur."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : commenter des données",
+     "blocks": [
+      {
+       "type": "figure",
+       "text": "Données fictives d’enquête : part des familles ayant un point d’eau à moins de 500 m. Quartier Nord : 40 % en 2020 et 60 % en 2024. Quartier Sud : 50 % en 2020 et 55 % en 2024.",
+       "figure": {
+        "kind": "barres",
+        "unit": "%",
+        "items": [
+         {
+          "label": "North 2020",
+          "value": 40
+         },
+         {
+          "label": "North 2024",
+          "value": 60
+         },
+         {
+          "label": "South 2020",
+          "value": 50
+         },
+         {
+          "label": "South 2024",
+          "value": 55
+         }
+        ]
+       }
+      },
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "En anglais"
+        ],
+        [
+         "Décrire une hausse",
+         "Access rose from 40% to 60%."
+        ],
+        [
+         "Décrire une baisse",
+         "The number of cases fell by half."
+        ],
+        [
+         "Mesurer l’écart",
+         "It increased by 20 percentage points."
+        ],
+        [
+         "Comparer",
+         "Progress was faster in the North than in the South."
+        ],
+        [
+         "Rester prudent",
+         "The figures suggest that… They do not prove that…"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Lire les deux séries",
+       "text": "Describe the change in the North district, using the chart above.",
+       "items": [
+        "Départ : 40% in 2020. Arrivée : 60% in 2024.",
+        "Écart : 60 − 40 = 20 percentage points.",
+        "In the North district, access rose from 40% to 60% between 2020 and 2024.",
+        "That is an increase of 20 percentage points."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Passer de 40 % à 60 %, c’est gagner 20 points de pourcentage, et non « 20 % de plus ». L’augmentation relative est de 50 %, car 20 ÷ 40 = 0,5."
+      }
+     ]
+    },
+    {
+     "title": "Écrire : un compte rendu prudent",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Rédiger un compte rendu",
+       "items": [
+        "Présente la source, le lieu et la période.",
+        "Donne la tendance générale en une phrase.",
+        "Cite deux chiffres exacts et compare-les.",
+        "Propose une cause possible avec may be due to.",
+        "Termine par une limite ou une recommandation."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Report on the figures of the South district.",
+       "items": [
+        "According to this fictional survey, access to water improved slightly in the South district between 2020 and 2024.",
+        "It rose from 50% to 55%, an increase of 5 percentage points.",
+        "The slow progress may be due to the lack of technicians.",
+        "However, the survey does not explain the causes. Further interviews are needed."
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Because, since et as introduisent une proposition ; due to et because of, un groupe nominal.",
+    "Therefore et consequently annoncent une conséquence.",
+    "The + comparatif…, the + comparatif… exprime une variation parallèle.",
+    "Rise from … to … donne les bornes ; increase by … donne l’écart.",
+    "Une évolution constatée ne prouve pas sa cause : écris may be due to."
+   ],
+   "glossaire": [
+    {
+     "mot": "Sustainable",
+     "sens": "Durable, qui répond aux besoins actuels sans compromettre l’avenir."
+    },
+    {
+     "mot": "Percentage point",
+     "sens": "Point de pourcentage, unité de l’écart entre deux pourcentages."
+    },
+    {
+     "mot": "Literacy",
+     "sens": "Capacité de lire et d’écrire."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "anglais-development-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Which linking word introduces a consequence?",
+     "options": [
+      "therefore",
+      "because",
+      "since"
+     ],
+     "feedback": "Therefore signifie « par conséquent ». Because et since introduisent une cause.",
+     "answer": 0
+    },
+    {
+     "id": "anglais-development-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complete with one preposition: Access to water rose from 40% ___ 60%.",
+     "answer": "to",
+     "feedback": "Rise from … to … donne le point de départ et le point d’arrivée."
+    },
+    {
+     "id": "anglais-development-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« Sustainable development » se traduit par « développement durable ».",
+     "answer": 0,
+     "feedback": "Sustainable qualifie ce qui peut durer sans épuiser les ressources."
+    },
+    {
+     "id": "anglais-development-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Complete: « The project failed ___ nobody maintained the pump. »",
+     "options": [
+      "because of",
+      "because",
+      "due to"
+     ],
+     "feedback": "Nobody maintained est une proposition avec un verbe conjugué : because.",
+     "answer": 1
+    },
+    {
+     "id": "anglais-development-5",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complete with one word: The ___ people take part, the longer the project lasts. (plus)",
+     "answer": "more",
+     "feedback": "Dans la structure the…, the…, on emploie un comparatif : the more people."
+    },
+    {
+     "id": "anglais-development-6",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Choose the correct sentence.",
+     "options": [
+      "Food is becoming more expensive and expensive.",
+      "Food is becoming the more expensive.",
+      "Food is becoming more and more expensive."
+     ],
+     "feedback": "La progression d’un adjectif long se dit more and more + adjectif.",
+     "answer": 2
+    },
+    {
+     "id": "anglais-development-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« Thanks to the drought, the harvest was lost » convient pour exprimer une cause négative.",
+     "answer": 1,
+     "feedback": "Thanks to introduit une cause heureuse. Pour une cause négative, dis because of the drought."
+    },
+    {
+     "id": "anglais-development-8",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Unemployment fell from 12% to 9%. By how many percentage points did it fall? Write the number in digits.",
+     "answer": "3",
+     "feedback": "12 − 9 = 3 percentage points. By introduit l’écart."
+    },
+    {
+     "id": "anglais-development-9",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Complete: « The lack of roads often leads ___ higher prices. »",
+     "options": [
+      "to",
+      "at",
+      "for"
+     ],
+     "feedback": "To lead to signifie entraîner, conduire à. Il est suivi d’un groupe nominal ou d’une forme en -ing.",
+     "answer": 0
+    },
+    {
+     "id": "anglais-development-10",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "A village had 200 pupils. The number increased by 25%. How many pupils are there now? Write the number in digits.",
+     "answer": "250",
+     "feedback": "25 % de 200 = 50, puis 200 + 50 = 250. Increase by 25% ne signifie pas passer à 25 %."
+    },
+    {
+     "id": "anglais-development-11",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "A survey shows that marks improved after a library opened. Which conclusion is the most careful?",
+     "options": [
+      "The library is the only cause of the progress.",
+      "The library may have helped students.",
+      "Every library improves marks everywhere."
+     ],
+     "feedback": "Deux faits qui se suivent ne prouvent pas une cause unique. May have + participe passé garde la prudence nécessaire.",
+     "answer": 1
+    },
+    {
+     "id": "anglais-development-12",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Which adjective describes a car that uses little petrol?",
+     "options": [
+      "economic",
+      "economy",
+      "economical"
+     ],
+     "feedback": "Economical signifie « qui permet des économies ». Economic se rapporte à l’économie d’un pays.",
+     "answer": 2
+    },
+    {
+     "id": "anglais-development-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Fictional survey: in Zané, 30 adults out of 100 could read in 2018 and 54 out of 100 in 2024. Write a report of about 100 words with a trend, the exact difference, a possible cause and a limit.",
+     "solution": [
+      "Trend: According to this fictional survey, adult literacy improved in Zané between 2018 and 2024.",
+      "Difference: It rose from 30% to 54%, an increase of 24 percentage points.",
+      "Cause: This change may be due to evening classes, which allow farmers to learn after work.",
+      "Consequence: As a result, more adults can read medical instructions.",
+      "Limit: However, only one hundred adults were interviewed at each date, so the result cannot be extended to the whole country.",
+      "Vérifie : 54 − 30 = 24."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 60,
+    "contexte": "Read the text. The village and the figures are fictional. « In 2019, Gbéro had no road. During the rainy season, lorries could not reach the village, so tomatoes rotted in the fields. In 2021, a road was opened. Since then, the number of traders who visit the market each week has risen from 10 to 25, and farmers earn more. Yet not everybody is satisfied. Cars drive too fast and rents have become higher and higher. “A road brings customers, but it also brings problems,” explains Mrs Bah, who sells vegetables. “We need speed bumps and we need to be consulted.” »",
+    "questions": [
+     {
+      "text": "Answer: a) Why did tomatoes rot before 2021? b) By how many has the number of weekly traders increased? c) Give two negative effects of the road.",
+      "points": 5,
+      "solution": [
+       "a) Lorries could not reach the village during the rainy season.",
+       "b) It has increased by 15 (from 10 to 25).",
+       "c) Cars drive too fast and rents are higher.",
+       "Barème : 2 points pour a, 1 pour b, 2 pour c."
+      ]
+     },
+     {
+      "text": "Is Mrs Bah against the road? Justify.",
+      "points": 2,
+      "solution": [
+       "No, she is not. She recognises that it brings customers, but she wants safety measures and consultation."
+      ]
+     },
+     {
+      "text": "Rewrite: a) The road was bad. The lorries didn’t come. (because) b) It rained a lot. The harvest was lost. (because of) c) The village grows. The rents are high. (the more…, the higher…) d) Prices are increasing every month. (higher and higher) e) Cars go fast. Accidents happen. (lead to)",
+      "points": 5,
+      "solution": [
+       "a) The lorries didn’t come because the road was bad.",
+       "b) The harvest was lost because of the heavy rain.",
+       "c) The more the village grows, the higher the rents are.",
+       "d) Prices are getting higher and higher.",
+       "e) Fast cars lead to accidents."
+      ]
+     },
+     {
+      "text": "Essay (about 150 words): « Is building infrastructure enough to develop a rural area? »",
+      "points": 8,
+      "solution": [
+       "Plan : thèse ; ce que les infrastructures permettent ; ce qui manque ; conclusion.",
+       "Exemple : Roads, schools and hospitals are essential, but in my opinion they are not enough to develop a rural area. First, infrastructure makes life easier. Thanks to a good road, farmers can sell their products before they rot, and sick people reach the hospital more quickly. Electricity also allows students to work in the evening. However, a building does not teach and a pump does not repair itself. If teachers are not trained and if nobody maintains the equipment, money is wasted. That is why training is as important as concrete. Moreover, villagers must be consulted, because they know their own needs. The more people take part, the longer a project lasts. To conclude, infrastructure is the beginning of development, not its end. A successful project should combine good equipment, trained people and a sense of common responsibility.",
+       "Barème : organisation et connecteurs 3, idées 2, grammaire et vocabulaire 3."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bac-anglais-future",
+   "title": "What the future holds: prévoir et nuancer",
+   "theme": "Comprendre et produire à l’oral et à l’écrit",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "C",
+    "D"
+   ],
+   "refs": [
+    "D03-P07-01",
+    "D03-P09-01"
+   ],
+   "lessons": [
+    "What the future holds • présenter une prévision"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Formuler",
+     "contenu": "une prévision certaine, probable ou possible"
+    },
+    {
+     "verbe": "Employer",
+     "contenu": "le futur continu et le futur antérieur anglais"
+    },
+    {
+     "verbe": "Discuter",
+     "contenu": "les avantages et les risques d’une technologie"
+    },
+    {
+     "verbe": "Rédiger",
+     "contenu": "un article sur l’avenir"
+    }
+   ],
+   "situation": "Le journal d’un lycée d’Abidjan prépare un numéro intitulé « Côte d’Ivoire 2050 ». Les rédacteurs ne connaissent pas l’avenir : ils doivent doser la certitude de chaque prévision. Quels mots anglais distinguent le certain, le probable et le possible ?",
+   "sections": [
+    {
+     "title": "Lire un texte : A letter to 2050",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "A letter to 2050",
+       "text": "Dear Inès of 2050, I am writing to you from my school desk. By the time you read this, you will have finished your studies long ago. What will you be doing? Perhaps you will be working with robots; you may be living in a floating house. I doubt that machines will have replaced teachers, because children will always need someone who believes in them. Some experts say that the sea is likely to rise. If so, our coastal towns might have to change. I am not afraid, but I am careful: the future is not written, it is prepared. So I have made one promise. By the end of this year, I will have planted ten trees. Have they grown? Yours, Inès, aged 17"
+      },
+      {
+       "type": "p",
+       "text": "Inès emploie toute une échelle : will always (certitude), is likely to (probabilité), may, might, perhaps (possibilité), I doubt that (doute)."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique du futur et des techniques",
+       "rows": [
+        [
+         "Anglais",
+         "Français",
+         "Dans une phrase"
+        ],
+        [
+         "artificial intelligence",
+         "l’intelligence artificielle",
+         "Artificial intelligence is developing fast."
+        ],
+        [
+         "a device",
+         "un appareil",
+         "This device saves energy."
+        ],
+        [
+         "to replace",
+         "remplacer",
+         "Robots may replace some workers."
+        ],
+        [
+         "to be likely to",
+         "être susceptible de",
+         "It is likely to rain."
+        ],
+        [
+         "a threat",
+         "une menace",
+         "It is a threat to privacy."
+        ],
+        [
+         "an improvement",
+         "une amélioration",
+         "It is a real improvement."
+        ],
+        [
+         "in the long run",
+         "à long terme",
+         "In the long run, it will save money."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Actually signifie « en réalité », pas « actuellement ». Pour « actuellement », dis currently ou at the moment."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : l’échelle du futur",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Du certain au douteux",
+       "rows": [
+        [
+         "Degré",
+         "Forme",
+         "Exemple"
+        ],
+        [
+         "Certain",
+         "will (certainly)",
+         "The sun will rise at six."
+        ],
+        [
+         "Probable",
+         "will probably, be likely to",
+         "Prices are likely to increase."
+        ],
+        [
+         "Possible",
+         "may, might, could",
+         "We might live longer."
+        ],
+        [
+         "Improbable",
+         "be unlikely to, probably won’t",
+         "It is unlikely to snow here."
+        ]
+       ]
+      },
+      {
+       "type": "formule",
+       "title": "Futur continu",
+       "text": "will be + verbe en -ing",
+       "items": [
+        "Action en cours à un moment futur : At 8 tomorrow, I will be sitting my exam."
+       ]
+      },
+      {
+       "type": "formule",
+       "title": "Futur antérieur",
+       "text": "will have + participe passé",
+       "items": [
+        "Action achevée avant un moment futur : By June, we will have finished the programme."
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Choisir la forme future",
+       "items": [
+        "Cherche le repère : at 8 tomorrow, this time next year → action en cours → will be + -ing.",
+        "By 2050, by the end of the month → action achevée avant → will have + participe passé.",
+        "Sans repère particulier, emploie will pour une prévision.",
+        "Ajoute un degré de certitude : certainly, probably, perhaps."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "By ou at ?",
+       "text": "Complete: a) By Friday, I (read) the book. b) At ten on Friday, I (travel) to Man.",
+       "items": [
+        "a) By Friday signifie « au plus tard vendredi » : action achevée, will have read.",
+        "b) At ten on Friday : action en cours à ce moment, will be travelling."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Après when, as soon as, before, until et by the time, pas de will : By the time you arrive, I will have cooked dinner."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : prévoir et réagir",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "En anglais"
+        ],
+        [
+         "Prévoir",
+         "In thirty years’ time, people will probably…"
+        ],
+        [
+         "Exprimer l’espoir",
+         "Hopefully, … / I hope that…"
+        ],
+        [
+         "Exprimer la crainte",
+         "I’m worried that…"
+        ],
+        [
+         "Exprimer le doute",
+         "I doubt that… / I’m not sure whether…"
+        ],
+        [
+         "Interroger",
+         "What do you think will happen if…?"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Une interview sur les robots",
+       "text": "A reporter interviews a student.",
+       "items": [
+        "Reporter: Will robots replace nurses by 2050?",
+        "Student: They will probably help nurses, but they are unlikely to replace them.",
+        "Reporter: Why?",
+        "Student: Because a sick person needs kindness as well as medicine.",
+        "Reporter: What are you worried about?",
+        "Student: I’m worried that the poorest hospitals might not have these machines."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un futur possible n’est pas un fait. Écris Robots may…, pas « Robots will certainly… », si tu n’as pas de preuve."
+      }
+     ]
+    },
+    {
+     "title": "Écrire : un article prospectif",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Écrire sur l’avenir",
+       "items": [
+        "Accroche le lecteur par une scène future ou une question.",
+        "Annonce ton domaine : transport, école, santé, ville.",
+        "Présente deux prévisions avec des degrés de certitude différents.",
+        "Montre un avantage et un risque.",
+        "Conclus par une action possible dès aujourd’hui."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Write a short article: « Schools in 2050 ».",
+       "items": [
+        "It is Monday, 2050. Thirty students are talking to a class in Accra through a screen.",
+        "Schools will probably use more digital lessons, and pupils may choose their own timetable.",
+        "In the long run, distance learning could help villages which have no science teacher.",
+        "However, some families might not be able to pay for the devices.",
+        "That is why we should prepare shared libraries today."
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Will probably et be likely to : probable ; may, might, could : possible.",
+    "Will be + -ing : action en cours dans le futur.",
+    "Will have + participe passé : action achevée avant un moment futur, souvent avec by.",
+    "Pas de will après when, as soon as, before, until, by the time.",
+    "Actually signifie « en réalité » : méfie-toi des faux amis."
+   ],
+   "glossaire": [
+    {
+     "mot": "Prediction",
+     "sens": "Prévision, énoncé sur l’avenir qui n’est pas encore un fait."
+    },
+    {
+     "mot": "Unlikely",
+     "sens": "Peu probable."
+    },
+    {
+     "mot": "Faux ami",
+     "sens": "Mot qui ressemble à un mot français mais dont le sens est différent."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "anglais-future-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Which sentence expresses the lowest certainty?",
+     "options": [
+      "It might rain tonight.",
+      "It will certainly rain tonight.",
+      "It will probably rain tonight."
+     ],
+     "feedback": "Might indique une simple possibilité. Certainly et probably marquent des degrés plus élevés.",
+     "answer": 0
+    },
+    {
+     "id": "anglais-future-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complete with one word: Next year at this time, I will be ___ at university. (study)",
+     "answer": "studying",
+     "feedback": "Will be + -ing décrit une action en cours à un moment futur."
+    },
+    {
+     "id": "anglais-future-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« Actually » signifie « actuellement ».",
+     "answer": 1,
+     "feedback": "Actually veut dire « en réalité ». Actuellement se dit currently."
+    },
+    {
+     "id": "anglais-future-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Complete: « By June, we ___ all the chapters. »",
+     "options": [
+      "will be finish",
+      "will have finished",
+      "have finish"
+     ],
+     "feedback": "By June annonce une action achevée avant juin : will have + participe passé.",
+     "answer": 1
+    },
+    {
+     "id": "anglais-future-5",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complete with one word: The sea level is ___ to rise, according to many scientists. (probable)",
+     "answer": "likely",
+     "feedback": "Be likely to + base verbale exprime une probabilité."
+    },
+    {
+     "id": "anglais-future-6",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Choose the correct sentence about a future phone call.",
+     "options": [
+      "I will call you as soon as I will arrive.",
+      "I call you as soon as I will arrive.",
+      "I will call you as soon as I arrive."
+     ],
+     "feedback": "Après as soon as, on emploie le présent pour parler du futur ; will reste dans l’autre proposition.",
+     "answer": 2
+    },
+    {
+     "id": "anglais-future-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« It is unlikely to snow in Abidjan » signifie qu’il y a peu de chances qu’il neige à Abidjan.",
+     "answer": 0,
+     "feedback": "Unlikely est le contraire de likely : peu probable."
+    },
+    {
+     "id": "anglais-future-8",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Put the verb into the correct form, in one word: By 2030, they will have (build) ___ a new bridge.",
+     "answer": "built",
+     "feedback": "Le futur antérieur demande le participe passé. Build est irrégulier : built."
+    },
+    {
+     "id": "anglais-future-9",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "At 8 a.m. tomorrow the exam starts; it lasts four hours. What will candidates be doing at 9 a.m.?",
+     "options": [
+      "They will be writing their exam.",
+      "They will have finished their exam.",
+      "They will be arriving at the start."
+     ],
+     "feedback": "À 9 h, l’épreuve est commencée depuis une heure et n’est pas finie : l’action est en cours.",
+     "answer": 0
+    },
+    {
+     "id": "anglais-future-10",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "A tree planted today grows 2 metres a year. It is 1 metre high now. How high will it be in five years, in metres? Write the number in digits.",
+     "answer": "11",
+     "feedback": "1 + 5 × 2 = 11 mètres. In five years signifie « dans cinq ans »."
+    },
+    {
+     "id": "anglais-future-11",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "« I doubt that machines will replace teachers. » What does the speaker think?",
+     "options": [
+      "It will certainly happen.",
+      "It probably won’t happen.",
+      "It has already happened."
+     ],
+     "feedback": "Doubt exprime une faible confiance dans la réalisation de l’événement.",
+     "answer": 1
+    },
+    {
+     "id": "anglais-future-12",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Complete with one word: By the time you ___ this letter, I will have left the school. (read)",
+     "answer": "read",
+     "feedback": "Après by the time, on emploie le présent simple : you read. Le futur est porté par will have left."
+    },
+    {
+     "id": "anglais-future-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Write an article of about 120 words: « Transport in Côte d’Ivoire in 2050 ». Use « be likely to », « may » or « might », one future perfect and one risk.",
+     "solution": [
+      "Hook: Imagine a morning in 2050: a silent electric bus leaves Bouaké.",
+      "Probable: Towns are likely to grow, so public transport will become more important.",
+      "Possible: Passengers might travel in buses without drivers.",
+      "Future perfect: By 2050, engineers will have improved batteries.",
+      "Risk: However, drivers might lose their jobs. They should be trained for new activities.",
+      "Conclusion: The future of transport depends on the choices we make today.",
+      "Vérifie : base verbale après might et be likely to ; will have + participe passé."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 60,
+    "contexte": "Read the text. The person and the project are fictional. « Moussa Diarra, 24, repairs phones in Bouaké. He is developing an application that reads medical instructions aloud in several local languages. “By December, we will have tested it in three health centres,” he says. Moussa hopes that elderly people will use it easily. Nurses are more careful. They think the application may help patients, but it could also make mistakes. “A phone will never replace a conversation with a nurse,” says one of them. Moussa agrees: his team will be working with doctors throughout the year. »",
+    "questions": [
+     {
+      "text": "Answer: a) What will the application do? b) What will the team have done by December? c) Why are the nurses careful?",
+      "points": 6,
+      "solution": [
+       "a) It will read medical instructions aloud in several local languages.",
+       "b) It will have tested the application in three health centres.",
+       "c) They think that it could make mistakes."
+      ]
+     },
+     {
+      "text": "Find in the text: a) a word that expresses possibility b) a phrase that means « tout au long de l’année ».",
+      "points": 2,
+      "solution": [
+       "a) may (ou could)",
+       "b) throughout the year"
+      ]
+     },
+     {
+      "text": "Complete: a) This time tomorrow, we (fly) to Dakar. b) By 2040, scientists (find) new treatments. c) When he (finish) school, he will study medicine. d) It (probably / not / rain) tomorrow.",
+      "points": 4,
+      "solution": [
+       "a) will be flying",
+       "b) will have found",
+       "c) finishes",
+       "d) probably won’t rain"
+      ]
+     },
+     {
+      "text": "Essay (about 150 words): « Will technology make us happier? » Give nuanced predictions.",
+      "points": 8,
+      "solution": [
+       "Plan : question ; ce que la technologie apportera ; les risques ; réponse nuancée.",
+       "Exemple : Every new invention promises a better life. Will technology really make us happier? It will certainly make some tasks easier. In the future, patients in remote villages will probably talk to doctors on a screen. Students may learn languages with virtual partners, and new devices could help disabled people to move freely. These are real improvements. However, technology is unlikely to solve every problem. If we spend our lives online, we might lose contact with our neighbours. Some workers may lose their jobs, and our personal data could be stolen. By 2050, many of us will have forgotten what silence means. In my opinion, happiness depends on people rather than machines. Technology will make us happier only if everyone has access to it and if we learn to switch it off. We should prepare rules today, before machines decide for us.",
+       "Barème : organisation et connecteurs 3, idées et nuance 2, grammaire et vocabulaire 3."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bac-anglais-resources",
+   "title": "Managing resources: émettre des hypothèses et proposer",
+   "theme": "Comprendre et produire à l’oral et à l’écrit",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "C",
+    "D"
+   ],
+   "refs": [
+    "D03-P07-01",
+    "D03-P09-01"
+   ],
+   "lessons": [
+    "Managing resources • prévoir une économie d’eau",
+    "Révision · Comparing energy use across two terms"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Formuler",
+     "contenu": "une hypothèse réelle, irréelle ou passée"
+    },
+    {
+     "verbe": "Interpréter",
+     "contenu": "des données de consommation"
+    },
+    {
+     "verbe": "Proposer",
+     "contenu": "des mesures pour économiser l’eau et l’énergie"
+    },
+    {
+     "verbe": "Rédiger",
+     "contenu": "une lettre formelle de proposition"
+    }
+   ],
+   "situation": "La facture d’eau d’un internat de Yamoussoukro a doublé. Les élèves cherchent une fuite, comparent les relevés et veulent écrire à la direction. Que se passera-t-il s’ils agissent ? Que serait-il arrivé s’ils avaient agi plus tôt ?",
+   "sections": [
+    {
+     "title": "Lire un texte : The dripping tap",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "The dripping tap",
+       "text": "Nobody noticed the tap behind the kitchen. It dripped day and night. In November, Rachelle, a science student, put a bucket under it: in one hour, she collected two litres. « If it drips like this all day, we will lose forty-eight litres, » she told her classmates. They checked the other taps and found four more leaks. If they had looked earlier, the school would have saved thousands of litres. The students wrote to the bursar: « If every dormitory had one person in charge, leaks would be reported at once. » The bursar accepted. In December, the plumber came. Water is not free, even when it seems to fall from nowhere."
+      },
+      {
+       "type": "p",
+       "text": "Vérifie le calcul de Rachelle : 2 litres par heure pendant 24 heures donnent 2 × 24 = 48 litres par jour. Le texte emploie ensuite trois hypothèses différentes."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique des ressources",
+       "rows": [
+        [
+         "Anglais",
+         "Français",
+         "Dans une phrase"
+        ],
+        [
+         "a leak",
+         "une fuite",
+         "There is a leak in the pipe."
+        ],
+        [
+         "to waste",
+         "gaspiller",
+         "Don’t waste water."
+        ],
+        [
+         "to save",
+         "économiser, sauver",
+         "We must save energy."
+        ],
+        [
+         "a tap",
+         "un robinet",
+         "Turn off the tap."
+        ],
+        [
+         "scarce",
+         "rare, insuffisant",
+         "Water is scarce here."
+        ],
+        [
+         "renewable energy",
+         "l’énergie renouvelable",
+         "Solar power is a renewable energy."
+        ],
+        [
+         "deforestation",
+         "la déforestation",
+         "Deforestation destroys habitats."
+        ],
+        [
+         "a drought",
+         "une sécheresse",
+         "The drought lasted two years."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Save a deux traductions : save water (économiser) et save a life (sauver). Waste est à la fois un verbe (gaspiller) et un nom (déchets, gaspillage)."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : les trois hypothèses",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases conditionnelles",
+       "rows": [
+        [
+         "Type",
+         "Après if",
+         "Proposition principale",
+         "Sens"
+        ],
+        [
+         "1. Réelle",
+         "présent simple",
+         "will + base verbale",
+         "c’est possible"
+        ],
+        [
+         "2. Irréelle",
+         "prétérit",
+         "would + base verbale",
+         "c’est imaginaire ou peu probable aujourd’hui"
+        ],
+        [
+         "3. Passée",
+         "had + participe passé",
+         "would have + participe passé",
+         "c’est trop tard"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Choisir le type d’hypothèse",
+       "items": [
+        "Demande-toi si le fait est encore possible : type 1.",
+        "S’il contredit la situation présente ou paraît imaginaire : type 2.",
+        "S’il concerne un passé qui ne changera plus : type 3.",
+        "Écris d’abord la partie avec if, sans will ni would.",
+        "Vérifie que la proposition principale correspond au même type."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un regret sur le passé",
+       "text": "Facts: They didn’t check the taps. The school lost water. Write a sentence with « if ».",
+       "items": [
+        "Les faits sont passés : type 3.",
+        "La condition inverse le premier fait : If they had checked the taps,",
+        "La conséquence inverse le second : the school would not have lost water."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "« If I would have money » est faux. Écris If I had money, I would buy a solar lamp."
+      },
+      {
+       "type": "propriete",
+       "title": "Were à toutes les personnes",
+       "text": "Au type 2, l’anglais soigné emploie were avec tous les sujets : If I were you, I would call the plumber."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : suggérer une mesure",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "En anglais"
+        ],
+        [
+         "Suggérer",
+         "We could install solar panels. / How about collecting rainwater?"
+        ],
+        [
+         "Conseiller",
+         "If I were you, I would check the pipes."
+        ],
+        [
+         "Souhaiter autre chose",
+         "I wish we had more trees."
+        ],
+        [
+         "Quantifier",
+         "We use twice as much water as last term."
+        ],
+        [
+         "Avertir",
+         "Unless we act, the well will run dry."
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Une réunion du club environnement",
+       "text": "The students discuss energy.",
+       "items": [
+        "Chair: We used 900 units last term and 720 this term. What does it mean?",
+        "Rachelle: We used 180 units less. That is a 20% decrease.",
+        "Koffi: If we turned off the lights at noon, we would save even more.",
+        "Chair: Good idea. How about putting a notice in each classroom?"
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Contrôle du calcul : 900 − 720 = 180, puis 180 ÷ 900 = 0,2, soit 20 %."
+      },
+      {
+       "type": "attention",
+       "text": "How about et what about sont suivis d’un nom ou d’un verbe en -ing : How about planting trees?"
+      }
+     ]
+    },
+    {
+     "title": "Écrire : une lettre formelle",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Structurer une lettre de proposition",
+       "items": [
+        "Commence par Dear Sir or Madam si tu ne connais pas le nom.",
+        "Dis pourquoi tu écris : I am writing to suggest…",
+        "Expose le problème avec un fait mesuré.",
+        "Propose une solution et sa conséquence avec if.",
+        "Termine par I look forward to hearing from you, puis Yours faithfully."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Write to the town council about street lights.",
+       "items": [
+        "Dear Sir or Madam,",
+        "I am writing to draw your attention to the street lights near our school, which stay on all day.",
+        "If they were turned off at sunrise, the town would save energy.",
+        "We could help you to identify the damaged lamps.",
+        "I look forward to hearing from you.",
+        "Yours faithfully, Rachelle Yao"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "I look forward to est suivi de -ing : to hearing, et non « to hear ». Yours faithfully suit Dear Sir or Madam ; Yours sincerely suit un nom : Dear Mr Bamba."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Type 1 : if + présent, will. Type 2 : if + prétérit, would. Type 3 : if + had + participe passé, would have.",
+    "Ni will ni would juste après if dans ces hypothèses.",
+    "If I were you, I would… donne un conseil.",
+    "I wish + prétérit exprime le regret d’une situation présente.",
+    "Une proposition convaincante s’appuie sur un fait mesuré."
+   ],
+   "glossaire": [
+    {
+     "mot": "Leak",
+     "sens": "Fuite d’eau ou de gaz."
+    },
+    {
+     "mot": "Renewable",
+     "sens": "Renouvelable, qui se reconstitue naturellement."
+    },
+    {
+     "mot": "Bursar",
+     "sens": "Intendant ou économe d’un établissement."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "anglais-resources-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Complete: « If we save water, the bill ___ lower. »",
+     "options": [
+      "would have been",
+      "was",
+      "will be"
+     ],
+     "feedback": "If + présent simple appelle will dans la principale : hypothèse réelle.",
+     "answer": 2
+    },
+    {
+     "id": "anglais-resources-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complete with one word: If I ___ you, I would fix the tap.",
+     "answer": "were",
+     "feedback": "If I were you sert à conseiller. Were s’emploie ici avec tous les sujets."
+    },
+    {
+     "id": "anglais-resources-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« If it would rain, we would stay at home » est une phrase correcte.",
+     "answer": 1,
+     "feedback": "Pas de would juste après if. On dit If it rained, we would stay at home."
+    },
+    {
+     "id": "anglais-resources-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Choose the right meaning of « to waste energy ».",
+     "options": [
+      "gaspiller de l’énergie",
+      "produire de l’énergie",
+      "mesurer l’énergie"
+     ],
+     "feedback": "Waste s’oppose à save, économiser.",
+     "answer": 0
+    },
+    {
+     "id": "anglais-resources-5",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Put the verb into the correct form, in one word: If they had (know) ___ about the leak, they would have repaired it.",
+     "answer": "known",
+     "feedback": "Type 3 : had + participe passé. Know, knew, known."
+    },
+    {
+     "id": "anglais-resources-6",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "« If I had a solar panel, I would study at night. » What is the present situation?",
+     "options": [
+      "The speaker had a solar panel last year.",
+      "The speaker has no solar panel.",
+      "The speaker has just bought a solar panel."
+     ],
+     "feedback": "Le type 2 décrit une situation contraire à la réalité présente.",
+     "answer": 1
+    },
+    {
+     "id": "anglais-resources-7",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "A tap loses 3 litres an hour. How many litres does it lose in 24 hours? Write the number in digits.",
+     "answer": "72",
+     "feedback": "3 × 24 = 72 litres."
+    },
+    {
+     "id": "anglais-resources-8",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Complete: « How about ___ rainwater? »",
+     "options": [
+      "collect",
+      "to collect",
+      "collecting"
+     ],
+     "feedback": "About est une préposition : le verbe qui suit prend -ing.",
+     "answer": 2
+    },
+    {
+     "id": "anglais-resources-9",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« Unless we act, the forest will disappear » signifie « If we don’t act, the forest will disappear ».",
+     "answer": 0,
+     "feedback": "Unless contient l’idée de négation et équivaut à if … not."
+    },
+    {
+     "id": "anglais-resources-10",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Facts: « The village cut its trees. The soil disappeared. » Choose the correct regret.",
+     "options": [
+      "If the village had not cut its trees, the soil would not have disappeared.",
+      "If the village did not cut its trees, the soil will not disappear.",
+      "If the village had not cut its trees, the soil will not disappear."
+     ],
+     "feedback": "Les faits sont passés et irréversibles : had not + participe passé, would not have + participe passé.",
+     "answer": 0
+    },
+    {
+     "id": "anglais-resources-11",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "A school used 500 units of energy last term and 400 this term. By what percentage did its use decrease? Write only the number.",
+     "answer": "20",
+     "feedback": "500 − 400 = 100 et 100 ÷ 500 = 0,2, soit 20 %. On divise par la valeur de départ."
+    },
+    {
+     "id": "anglais-resources-12",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Complete the formal ending with one word: I look forward to ___ from you. (hear)",
+     "answer": "hearing",
+     "feedback": "To est ici une préposition : look forward to + -ing."
+    },
+    {
+     "id": "anglais-resources-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Write a formal letter (about 120 words) to your headmaster to suggest two measures against waste. Use one type 1 and one type 2 conditional.",
+     "solution": [
+      "Dear Sir or Madam, I am writing on behalf of the environment club about the waste of water and paper in our school.",
+      "Last week, we counted six taps that did not close properly.",
+      "If they are repaired soon, the school will save water.",
+      "We could also collect used paper. If each class had a box, we would be able to recycle it.",
+      "Our members are ready to make the boxes and to put up notices.",
+      "I look forward to hearing from you. Yours faithfully,",
+      "Vérifie : if + présent / will ; if + prétérit / would ; formule finale adaptée à Dear Sir or Madam."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 60,
+    "contexte": "Read the text. The school and the figures are fictional. « Last year, the Blue Hill boarding school burned 80 bags of charcoal per term in its kitchen. The smoke hurt the cooks’ eyes and the hill behind the school lost its trees. In January, the school bought two improved stoves. Now it burns 48 bags per term. “If we had known about these stoves before, we would have bought them years ago,” says the head cook. The students have also planted 200 young trees. If the rains are good, most of them will survive. The headmistress would like to go further: if she had enough money, she would install solar panels. »",
+    "questions": [
+     {
+      "text": "Answer: a) Give two problems caused by the old system. b) What does the head cook regret? c) Why hasn’t the headmistress installed solar panels?",
+      "points": 5,
+      "solution": [
+       "a) The smoke hurt the cooks’ eyes and the hill lost its trees.",
+       "b) She or he regrets that they did not know about the stoves earlier.",
+       "c) She doesn’t have enough money."
+      ]
+     },
+     {
+      "text": "Calculate the decrease in the number of bags, then express it as a percentage. Write one sentence in English.",
+      "points": 3,
+      "solution": [
+       "80 − 48 = 32 bags.",
+       "32 ÷ 80 = 0,4, soit 40 %.",
+       "Charcoal use fell by 32 bags per term, which is a 40% decrease."
+      ]
+     },
+     {
+      "text": "Complete: a) If the students water the trees, they (grow). b) If the school (be) richer, it would buy panels. c) If the stoves had cost more, the school (not / buy) them. d) If I were you, I (plant) more trees.",
+      "points": 4,
+      "solution": [
+       "a) will grow",
+       "b) were (was se rencontre à l’oral)",
+       "c) would not have bought",
+       "d) would plant"
+      ]
+     },
+     {
+      "text": "Essay (about 150 words): « Is saving natural resources the responsibility of governments or of individuals? »",
+      "points": 8,
+      "solution": [
+       "Plan : le problème ; rôle de l’État ; rôle de chacun ; conclusion équilibrée.",
+       "Exemple : Water, forests and energy are becoming scarce in many places. Who should protect them? First, governments have the main tools. They can pass laws, protect forests and invest in renewable energy. If factories were not controlled, some of them would pollute rivers. Only public authorities can enforce rules for everyone. However, individuals also have an important role. If each family turned off unused lights and repaired leaks, a lot of energy and water would be saved. In my school, for instance, students report broken taps. This small habit costs nothing. Laws are useless unless people respect them, and good habits are not enough unless public services work. In conclusion, the responsibility must be shared. Governments should lead, but citizens must act. If we wait for others, it will soon be too late.",
+       "Barème : organisation et connecteurs 3, idées 2, grammaire et vocabulaire 3."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bac-anglais-africa",
+   "title": "Contemporary Africa: présenter une innovation et une réalité plurielle",
+   "theme": "Comprendre et produire à l’oral et à l’écrit",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "C",
+    "D"
+   ],
+   "refs": [
+    "D03-P07-01",
+    "D03-P10-01"
+   ],
+   "lessons": [
+    "Contemporary Africa • comprendre une interview",
+    "Révision · Reporting an innovation in contemporary Africa"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Présenter",
+     "contenu": "une initiative africaine contemporaine"
+    },
+    {
+     "verbe": "Employer",
+     "contenu": "les propositions relatives"
+    },
+    {
+     "verbe": "Comprendre",
+     "contenu": "une interview et l’intention de celui qui parle"
+    },
+    {
+     "verbe": "Critiquer",
+     "contenu": "un cliché avec des exemples"
+    }
+   ],
+   "situation": "Un correspondant étranger écrit : « Africa is a poor country. » La classe de terminale d’un lycée de Man veut lui répondre par un dossier d’exemples précis. Comment décrire un continent de plus de cinquante pays sans le réduire à une image ?",
+   "sections": [
+    {
+     "title": "Lire un texte : Africa is not a country",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "Africa is not a country",
+       "text": "Journalist: Ms Sarr, you are an engineer whose company makes solar lamps. How did you start? Sarr: In a village where the nights were very long. Students who wanted to study used kerosene lamps, which are dangerous and expensive. Journalist: Were you helped by a foreign organisation? Sarr: That is the question everybody asks! No. The first people who trusted us were market women. They lent us the money that we needed. Journalist: What do you say to those who describe Africa as a continent in need? Sarr: I invite them to look again. Difficulties exist, and I don’t hide them. But Africa is a continent of more than fifty countries, not one story. Our lamp is one answer among thousands."
+      },
+      {
+       "type": "p",
+       "text": "Mme Sarr est un personnage inventé. Son intention n’est pas de nier les difficultés, mais de refuser une image unique. Elle concède puis corrige : « Difficulties exist… But… »"
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique de l’Afrique contemporaine",
+       "rows": [
+        [
+         "Anglais",
+         "Français",
+         "Dans une phrase"
+        ],
+        [
+         "an entrepreneur",
+         "un entrepreneur, une entrepreneuse",
+         "She is a young entrepreneur."
+        ],
+        [
+         "a stereotype",
+         "un stéréotype, un cliché",
+         "This film repeats a stereotype."
+        ],
+        [
+         "to overcome, overcame, overcome",
+         "surmonter",
+         "They overcame many obstacles."
+        ],
+        [
+         "the youth",
+         "la jeunesse",
+         "The youth want jobs."
+        ],
+        [
+         "trade",
+         "le commerce",
+         "Regional trade is growing."
+        ],
+        [
+         "a challenge",
+         "un défi",
+         "It is a great challenge."
+        ],
+        [
+         "the brain drain",
+         "la fuite des cerveaux",
+         "The brain drain affects hospitals."
+        ],
+        [
+         "heritage",
+         "le patrimoine",
+         "We protect our heritage."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Africa est un continent, pas un pays. African n’est pas une langue : précise Baoulé, Dioula, Swahili, Hausa…"
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : les propositions relatives",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Choisir le pronom relatif",
+       "rows": [
+        [
+         "Pronom",
+         "Antécédent et rôle",
+         "Exemple"
+        ],
+        [
+         "who",
+         "personne, sujet ou complément",
+         "the women who trusted us"
+        ],
+        [
+         "which",
+         "chose, sujet ou complément",
+         "lamps, which are dangerous"
+        ],
+        [
+         "that",
+         "personne ou chose, relative sans virgule",
+         "the money that we needed"
+        ],
+        [
+         "whose",
+         "possession",
+         "an engineer whose company makes lamps"
+        ],
+        [
+         "where",
+         "lieu",
+         "a village where nights are long"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Relier deux phrases",
+       "items": [
+        "Repère le mot répété : c’est l’antécédent.",
+        "Trouve ce que remplace le pronom : une personne, une chose, un possesseur, un lieu.",
+        "Place la relative juste après l’antécédent.",
+        "Supprime le mot repris : pas de he, it ou them en trop."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Employer whose",
+       "text": "Join: « I met a farmer. Her app gives market prices. »",
+       "items": [
+        "Her marque la possession : l’application est celle de la fermière.",
+        "On remplace her par whose, suivi directement du nom.",
+        "Réponse : I met a farmer whose app gives market prices."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "That ne s’emploie pas après une virgule. On écrit My lamp, which is solar, works all night."
+      },
+      {
+       "type": "propriete",
+       "title": "Omission du pronom",
+       "text": "Quand le pronom est complément, on peut le supprimer : the money (that) we needed. Quand il est sujet, il est obligatoire : the women who trusted us."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : présenter et corriger une image",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "En anglais"
+        ],
+        [
+         "Corriger poliment",
+         "That’s a common belief, but in fact…"
+        ],
+        [
+         "Donner un exemple",
+         "Take the case of… / such as…"
+        ],
+        [
+         "Souligner",
+         "What strikes me is that…"
+        ],
+        [
+         "Présenter un invité",
+         "I’d like to introduce…, who…"
+        ],
+        [
+         "Relancer",
+         "Could you tell us more about…?"
+        ]
+       ]
+      },
+      {
+       "type": "figure",
+       "text": "Trois repères de l’histoire africaine récente, utiles dans un exposé.",
+       "figure": {
+        "kind": "frise",
+        "items": [
+         {
+          "date": "2002",
+          "label": "Launch of the African Union"
+         },
+         {
+          "date": "2004",
+          "label": "Wangari Maathai (Kenya) receives the Nobel Peace Prize"
+         },
+         {
+          "date": "2018",
+          "label": "Agreement on the African Continental Free Trade Area signed in Kigali"
+         }
+        ]
+       }
+      },
+      {
+       "type": "exemple",
+       "title": "Présenter une personnalité",
+       "text": "Introduce Wangari Maathai in three sentences.",
+       "items": [
+        "Wangari Maathai was a Kenyan scientist and activist who founded the Green Belt Movement in 1977.",
+        "This movement encouraged women to plant trees.",
+        "In 2004, she became the first African woman to receive the Nobel Peace Prize."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un exposé convaincant cite un pays, une date et une action. « Africans invent many things » reste trop vague."
+      }
+     ]
+    },
+    {
+     "title": "Écrire : répondre à un cliché",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Réfuter un stéréotype par écrit",
+       "items": [
+        "Cite le cliché avec distance : It is often said that…",
+        "Concède ce qui est vrai, sans l’exagérer.",
+        "Oppose deux exemples précis avec le nom d’un pays.",
+        "Explique le danger de la généralisation.",
+        "Conclus par une invitation à découvrir."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Answer the sentence « Africa is a poor country ».",
+       "items": [
+        "Dear Tom, Africa is not a country but a continent with more than fifty countries.",
+        "It is true that some regions face poverty. However, situations are very different from one place to another.",
+        "In Kenya, for example, millions of people pay with their mobile phones.",
+        "A single image hides this diversity. You should read African newspapers, which show both problems and solutions."
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Who : personne ; which : chose ; whose : possession ; where : lieu.",
+    "That remplace who ou which dans une relative sans virgule.",
+    "Le pronom relatif complément peut être omis, le pronom sujet jamais.",
+    "Africa est un continent aux réalités diverses : nomme le pays dont tu parles.",
+    "Pour corriger un cliché, concède puis oppose des exemples précis."
+   ],
+   "glossaire": [
+    {
+     "mot": "Antécédent",
+     "sens": "Mot que reprend le pronom relatif."
+    },
+    {
+     "mot": "Stereotype",
+     "sens": "Image simplifiée et répétée d’un groupe ou d’un lieu."
+    },
+    {
+     "mot": "Brain drain",
+     "sens": "Départ de personnes qualifiées vers l’étranger."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "anglais-africa-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Complete: « The woman ___ founded this company is an engineer. »",
+     "options": [
+      "which",
+      "who",
+      "whose"
+     ],
+     "feedback": "L’antécédent est une personne et le pronom est sujet de founded : who.",
+     "answer": 1
+    },
+    {
+     "id": "anglais-africa-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complete with one relative pronoun: I know a student ___ mother is a pilot.",
+     "answer": "whose",
+     "feedback": "Le pronom exprime la possession (la mère de l’élève) : whose + nom."
+    },
+    {
+     "id": "anglais-africa-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« Africa is a country » est une affirmation exacte.",
+     "answer": 1,
+     "feedback": "L’Afrique est un continent qui compte plus de cinquante pays."
+    },
+    {
+     "id": "anglais-africa-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Complete: « This is the village ___ I was born. »",
+     "options": [
+      "which",
+      "who",
+      "where"
+     ],
+     "feedback": "Le pronom remplace un lieu où se passe l’action : I was born there.",
+     "answer": 2
+    },
+    {
+     "id": "anglais-africa-5",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complete with one relative pronoun: My lamp, ___ is solar, works all night.",
+     "answer": "which",
+     "feedback": "L’antécédent est une chose et la relative est entre virgules : which, jamais that."
+    },
+    {
+     "id": "anglais-africa-6",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "In which sentence can the relative pronoun be omitted?",
+     "options": [
+      "The book that I bought is interesting.",
+      "The girl who won the prize is my cousin.",
+      "The road that leads to Man is new."
+     ],
+     "feedback": "Dans la première phrase, that est complément de bought. Dans les autres, le pronom est sujet et reste obligatoire.",
+     "answer": 0
+    },
+    {
+     "id": "anglais-africa-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« Brain drain » désigne le départ de personnes qualifiées vers l’étranger.",
+     "answer": 0,
+     "feedback": "Brain signifie cerveau ; drain évoque un écoulement, d’où « fuite des cerveaux »."
+    },
+    {
+     "id": "anglais-africa-8",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Join: « I read an article. It describes a new school. »",
+     "options": [
+      "I read an article which it describes a new school.",
+      "I read an article which describes a new school.",
+      "I read an article who describes a new school."
+     ],
+     "feedback": "Which remplace it. Garder les deux répète le sujet, et who s’emploie pour une personne.",
+     "answer": 1
+    },
+    {
+     "id": "anglais-africa-9",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Write the past simple of « overcome » in one word: They ___ many obstacles last year.",
+     "answer": "overcame",
+     "feedback": "Overcome suit le modèle de come : came, donc overcame."
+    },
+    {
+     "id": "anglais-africa-10",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "An engineer says: « Difficulties exist, and I don’t hide them. But Africa is not one story. » What is her intention?",
+     "options": [
+      "To deny every difficulty.",
+      "To complain about foreign journalists.",
+      "To give a balanced view of the continent."
+     ],
+     "feedback": "Elle concède les difficultés, puis refuse une image unique : son propos est équilibré.",
+     "answer": 2
+    },
+    {
+     "id": "anglais-africa-11",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "In which year did Wangari Maathai receive the Nobel Peace Prize? Write the year in digits.",
+     "answer": "2004",
+     "feedback": "La militante kényane, fondatrice du Green Belt Movement en 1977, a reçu ce prix en 2004."
+    },
+    {
+     "id": "anglais-africa-12",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Which statement about a survey of 40 students in one Ghanaian school is acceptable?",
+     "options": [
+      "Most of the students interviewed own a phone.",
+      "Most Africans own a phone, according to this survey.",
+      "All Ghanaians own a phone, according to this survey."
+     ],
+     "feedback": "L’enquête ne porte que sur les élèves interrogés. L’étendre à un pays ou à un continent est une généralisation abusive.",
+     "answer": 0
+    },
+    {
+     "id": "anglais-africa-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Present an innovation or an initiative from your region (real or imagined) in about 120 words. Use « who », « which » and « whose » at least once each. Say clearly if it is imagined.",
+     "solution": [
+      "This initiative is imagined.",
+      "Take the case of Aïcha, a student from Odienné whose grandmother could not read.",
+      "With two friends, she created a small radio programme which explains health advice in Malinké.",
+      "The people who listen to it can also send voice messages with their questions.",
+      "What strikes me is that the project needs only a phone and good organisation.",
+      "Of course, difficulties exist: the team lacks batteries. But the programme shows that young people can find useful answers.",
+      "Vérifie : whose + nom, which pour une chose, who pour une personne."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 60,
+    "contexte": "Read the interview. The characters are fictional. « Reporter: Mr Mensah, you studied in Canada. Why did you come back to Ghana? Mensah: Many of my friends, who are excellent doctors, have stayed abroad. I don’t judge them. But the clinic where I was born had no doctor. Reporter: Was it easy? Mensah: Not at all. I earned five times less, and we had no electricity in the evening. Then the traders whose children we had treated bought a generator for the clinic. Reporter: Do you want all doctors to return? Mensah: I want them to have a real choice. If hospitals were better equipped, more doctors would stay. »",
+    "questions": [
+     {
+      "text": "Answer: a) Why did Mr Mensah come back? b) What two difficulties did he meet? c) Who helped the clinic, and why?",
+      "points": 6,
+      "solution": [
+       "a) Because the clinic where he was born had no doctor.",
+       "b) He earned much less money and there was no electricity in the evening.",
+       "c) Traders bought a generator because the clinic had treated their children."
+      ]
+     },
+     {
+      "text": "Does Mr Mensah criticise the doctors who stay abroad? Justify with a quotation.",
+      "points": 2,
+      "solution": [
+       "No, he doesn’t: « I don’t judge them. » He wants them to have a real choice."
+      ]
+     },
+     {
+      "text": "Join with a relative pronoun: a) The clinic is small. I was born there. b) I know a nurse. Her brother lives in Canada. c) They bought a generator. It works well. d) The doctor is young. He runs the clinic.",
+      "points": 4,
+      "solution": [
+       "a) The clinic where I was born is small.",
+       "b) I know a nurse whose brother lives in Canada.",
+       "c) They bought a generator which (that) works well.",
+       "d) The doctor who runs the clinic is young."
+      ]
+     },
+     {
+      "text": "Essay (about 150 words): « Should young Africans study abroad and come back home? » Discuss.",
+      "points": 8,
+      "solution": [
+       "Plan : intérêt des études à l’étranger ; raisons de revenir ; liberté de choix ; conclusion.",
+       "Exemple : Many young Africans dream of studying abroad. This experience has clear advantages. Students who live in another country discover new methods, improve their languages and become more independent. Some subjects also require equipment which is not available everywhere. However, when qualified people never return, hospitals and universities suffer. A doctor whose studies were paid for by the community has a moral duty towards it. It is true that coming back is not always easy, because salaries are lower and materials are sometimes missing. In my opinion, nobody should be forced to return. Governments ought to create good working conditions, so that young people want to come home. Besides, those who stay abroad can still help: they can teach online or invest in local companies. What matters is not only where we live, but what we share.",
+       "Barème : organisation et connecteurs 3, idées 2, grammaire et vocabulaire 3."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bac-anglais-international-population",
+   "title": "International issues and population: rapporter des propos et des chiffres (séries A)",
+   "theme": "Débattre et présenter en anglais",
+   "series": [
+    "A",
+    "A1",
+    "A2"
+   ],
+   "refs": [
+    "D03-P08-01"
+   ],
+   "lessons": [
+    "Révision · Making a fair claim from a survey"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Rapporter",
+     "contenu": "des paroles au discours indirect"
+    },
+    {
+     "verbe": "Présenter",
+     "contenu": "des données démographiques à l’oral"
+    },
+    {
+     "verbe": "Discuter",
+     "contenu": "des migrations et de la coopération internationale"
+    },
+    {
+     "verbe": "Limiter",
+     "contenu": "une conclusion à la population étudiée"
+    }
+   ],
+   "situation": "Au concours d’éloquence de Bouaké, une candidate doit résumer en anglais l’entretien d’un responsable d’association sur les migrations, puis commenter une petite enquête. Elle ne doit ni déformer ses paroles, ni faire dire aux chiffres plus qu’ils ne disent.",
+   "sections": [
+    {
+     "title": "Lire un texte : Leaving, staying, returning",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "Leaving, staying, returning",
+       "text": "Last week, our school magazine interviewed Mr Traoré, who runs a small association in Daloa. He told us that people had always moved, for work, for studies or for safety. He explained that most of the young people he met did not want to leave for ever; they wanted a job. When we asked him whether borders should be closed, he answered that a wall had never fed anyone. He also admitted that some journeys were extremely dangerous and that smugglers lied to families. He advised us to check every promise and not to trust strangers who offered easy money. Finally, he asked us what we could do in our own town. Nobody spoke for a while. It was the best question of the day."
+      },
+      {
+       "type": "p",
+       "text": "Mr Traoré est un personnage inventé. L’article rapporte ses propos : les verbes introducteurs (told, explained, answered, admitted, advised, asked) précisent son intention."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique international et démographique",
+       "rows": [
+        [
+         "Anglais",
+         "Français",
+         "Dans une phrase"
+        ],
+        [
+         "a migrant",
+         "un migrant, une migrante",
+         "The migrants were rescued."
+        ],
+        [
+         "a refugee",
+         "un réfugié, une réfugiée",
+         "Refugees flee war."
+        ],
+        [
+         "the birth rate",
+         "le taux de natalité",
+         "The birth rate is falling."
+        ],
+        [
+         "life expectancy",
+         "l’espérance de vie",
+         "Life expectancy has increased."
+        ],
+        [
+         "population growth",
+         "la croissance démographique",
+         "Population growth creates needs."
+        ],
+        [
+         "peacekeeping",
+         "le maintien de la paix",
+         "Peacekeeping missions protect civilians."
+        ],
+        [
+         "overcrowded",
+         "surpeuplé",
+         "The buses are overcrowded."
+        ],
+        [
+         "to flee, fled, fled",
+         "fuir",
+         "They fled the fighting."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un refugee fuit un danger et bénéficie d’une protection particulière ; migrant est un terme plus large. Ne les emploie pas comme synonymes."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : le discours indirect",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Le recul des temps quand le verbe introducteur est au passé",
+       "rows": [
+        [
+         "Paroles directes",
+         "Discours indirect"
+        ],
+        [
+         "présent simple : « I need help. »",
+         "prétérit : She said that she needed help."
+        ],
+        [
+         "present perfect : « We have won. »",
+         "past perfect : They said that they had won."
+        ],
+        [
+         "prétérit : « I left early. »",
+         "past perfect : He said that he had left early."
+        ],
+        [
+         "will : « I will come. »",
+         "would : She said that she would come."
+        ],
+        [
+         "can : « I can swim. »",
+         "could : He said that he could swim."
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Les repères changent aussi",
+       "rows": [
+        [
+         "Direct",
+         "Indirect"
+        ],
+        [
+         "today",
+         "that day"
+        ],
+        [
+         "yesterday",
+         "the day before"
+        ],
+        [
+         "tomorrow",
+         "the next day, the following day"
+        ],
+        [
+         "here",
+         "there"
+        ],
+        [
+         "now",
+         "then"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Rapporter une question ou un ordre",
+       "items": [
+        "Question fermée : asked if ou whether + sujet + verbe.",
+        "Question ouverte : garde le mot interrogatif, puis sujet + verbe, sans do ni inversion.",
+        "Ordre ou conseil : told / asked / advised + personne + (not) to + verbe.",
+        "Adapte les pronoms, les temps et les repères."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Rapporter une question",
+       "text": "Report: Mr Traoré asked us: « What do you want? »",
+       "items": [
+        "What reste.",
+        "Do disparaît et l’ordre devient sujet + verbe.",
+        "You devient we ; want recule au prétérit.",
+        "Réponse : Mr Traoré asked us what we wanted."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Tell demande une personne : he told us that… Say n’en demande pas : he said that… « He said us » est incorrect."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : présenter des chiffres",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Dire les nombres et les proportions",
+       "rows": [
+        [
+         "Écrit",
+         "À l’oral"
+        ],
+        [
+         "1,250",
+         "one thousand two hundred and fifty"
+        ],
+        [
+         "3.5 million",
+         "three point five million"
+        ],
+        [
+         "1/3",
+         "a third, one third"
+        ],
+        [
+         "3/4",
+         "three quarters"
+        ],
+        [
+         "6 out of 10",
+         "six out of ten"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Limiter une affirmation",
+       "items": [
+        "Nomme le groupe interrogé : among the 40 students surveyed.",
+        "Choisis le bon mot : a few, about half, most (plus de la moitié), all.",
+        "Emploie le verbe adapté : suggest plutôt que prove.",
+        "Dis ce que l’enquête ne montre pas."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Une affirmation juste",
+       "text": "In a class survey, 26 students out of 40 would like to work abroad for a few years. Present the result.",
+       "items": [
+        "26 est supérieur à la moitié de 40, qui vaut 20 : most convient.",
+        "26 ÷ 40 = 0,65, soit 65%.",
+        "Among the 40 students surveyed, 26, or 65%, would like to work abroad for a few years.",
+        "This class survey does not tell us what other young Ivorians think."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "En anglais, le point marque la décimale (3.5) et la virgule sépare les milliers (1,250). C’est l’inverse de l’usage français pour la décimale."
+      }
+     ]
+    },
+    {
+     "title": "Écrire : le compte rendu d’un entretien",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Rendre compte fidèlement",
+       "items": [
+        "Présente la personne, le lieu et l’occasion.",
+        "Rapporte deux ou trois idées avec des verbes variés.",
+        "Garde une courte citation entre guillemets si elle est marquante.",
+        "Sépare les propos de ton commentaire : In my view, …"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Report the words of a nurse: « Young couples come here for advice. I will open a new office tomorrow. »",
+       "items": [
+        "The nurse said that young couples went there for advice.",
+        "She added that she would open a new office the next day.",
+        "In my view, this service is useful, because parents can plan their children’s future."
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Verbe introducteur au passé : les temps reculent, will devient would.",
+    "Question indirecte : mot interrogatif ou if / whether, puis sujet + verbe.",
+    "Tell + personne ; say sans complément de personne direct.",
+    "Ordre rapporté : told someone (not) to do something.",
+    "Une enquête ne parle que des personnes interrogées."
+   ],
+   "glossaire": [
+    {
+     "mot": "Discours indirect",
+     "sens": "Manière de rapporter des paroles sans les citer mot à mot."
+    },
+    {
+     "mot": "Life expectancy",
+     "sens": "Espérance de vie, durée moyenne de vie attendue."
+    },
+    {
+     "mot": "Refugee",
+     "sens": "Personne qui a fui son pays à cause d’un danger grave et reconnu."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "anglais-international-population-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Complete: « He ___ us that the road was dangerous. »",
+     "options": [
+      "said",
+      "told",
+      "explained"
+     ],
+     "feedback": "Tell est suivi directement de la personne. On dirait said that… ou explained to us that…",
+     "answer": 1
+    },
+    {
+     "id": "anglais-international-population-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Report with one missing word: « I will help you. » → She said that she ___ help me.",
+     "answer": "would",
+     "feedback": "Avec un verbe introducteur au passé, will devient would."
+    },
+    {
+     "id": "anglais-international-population-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« He asked where did I live » est une question indirecte correcte.",
+     "answer": 1,
+     "feedback": "Au discours indirect, on supprime did et l’inversion : He asked where I lived."
+    },
+    {
+     "id": "anglais-international-population-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Report: « Are you tired? » → He asked me…",
+     "options": [
+      "if was I tired.",
+      "that I was tired.",
+      "if I was tired."
+     ],
+     "feedback": "Une question fermée est introduite par if ou whether, puis sujet + verbe.",
+     "answer": 2
+    },
+    {
+     "id": "anglais-international-population-5",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Report with one missing word: « Don’t sign this paper. » → He told us ___ to sign that paper.",
+     "answer": "not",
+     "feedback": "Un ordre négatif se rapporte avec told + personne + not to + verbe."
+    },
+    {
+     "id": "anglais-international-population-6",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Report: « We have found a solution. »",
+     "options": [
+      "They said that they had found a solution.",
+      "They said that they have find a solution.",
+      "They said that we had found a solution."
+     ],
+     "feedback": "Have found recule en had found et we devient they, car le locuteur change.",
+     "answer": 0
+    },
+    {
+     "id": "anglais-international-population-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "Dans une enquête où 26 élèves sur 40 répondent oui, on peut écrire « most of the students surveyed ».",
+     "answer": 0,
+     "feedback": "26 dépasse 20, la moitié de 40. Most signifie plus de la moitié."
+    },
+    {
+     "id": "anglais-international-population-8",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "In reported speech, « tomorrow » usually becomes…",
+     "options": [
+      "the day before",
+      "the next day",
+      "that day"
+     ],
+     "feedback": "The next day ou the following day situe le lendemain par rapport au moment des paroles.",
+     "answer": 1
+    },
+    {
+     "id": "anglais-international-population-9",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "In a survey, 30 people out of 120 are under 18. What percentage is this? Write only the number.",
+     "answer": "25",
+     "feedback": "30 ÷ 120 = 0,25, soit 25 %, a quarter of the people surveyed."
+    },
+    {
+     "id": "anglais-international-population-10",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Which sentence is the most accurate report of a survey of 50 students in Daloa?",
+     "options": [
+      "Ivorians want better buses.",
+      "All students in Daloa want better buses.",
+      "Forty of the 50 students surveyed in Daloa want better buses."
+     ],
+     "feedback": "Seule la première phrase indique le groupe interrogé et un nombre exact.",
+     "answer": 2
+    },
+    {
+     "id": "anglais-international-population-11",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Report with one missing word: « I arrived yesterday. » → He said that he had arrived the day ___.",
+     "answer": "before",
+     "feedback": "Yesterday devient the day before quand les paroles sont rapportées plus tard."
+    },
+    {
+     "id": "anglais-international-population-12",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Which reporting verb shows that the speaker recognises an unpleasant truth?",
+     "options": [
+      "He admitted that the journey was dangerous.",
+      "He promised that the journey was dangerous.",
+      "He asked whether the journey was dangerous."
+     ],
+     "feedback": "Admit signifie reconnaître. Promise engage pour l’avenir et ask introduit une question.",
+     "answer": 0
+    },
+    {
+     "id": "anglais-international-population-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Report this conversation in one paragraph. Reporter: « Why did you leave your village? » Awa: « I wanted to learn a trade. I can’t find a job now, but I will not give up. » Reporter: « Call us if you need help. »",
+     "solution": [
+      "The reporter asked Awa why she had left her village.",
+      "She answered that she had wanted to learn a trade.",
+      "She explained that she couldn’t find a job then, but that she would not give up.",
+      "The reporter told her to call them if she needed help.",
+      "Vérifie : pas de did dans la question rapportée, can → could, will → would, told + to."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 60,
+    "contexte": "Read the text. The survey and the town are fictional. « The youth club of Sakré asked 80 people aged 16 to 25 about their plans. Forty-eight said that they would like to stay in the town if they found a decent job. Twenty wanted to move to a bigger city in Côte d’Ivoire. Only twelve wished to live abroad. The mayor said that he was surprised. “I thought most of them dreamed of leaving,” he admitted. He promised that a training centre would open the following year. The club leader reminded him that a similar promise had been made before. »",
+    "questions": [
+     {
+      "text": "Answer: a) What percentage of the young people would like to stay? b) Why was the mayor surprised? c) What did the club leader suggest by her or his remark?",
+      "points": 5,
+      "solution": [
+       "a) 48 ÷ 80 = 0,6: 60% of them would like to stay.",
+       "b) He thought that most of them dreamed of leaving.",
+       "c) She or he suggested that promises are not always kept.",
+       "Barème : 1 point pour a, 2 pour b, 2 pour c."
+      ]
+     },
+     {
+      "text": "Can we write: « Most young Ivorians want to stay in their town »? Explain.",
+      "points": 2,
+      "solution": [
+       "No, we can’t. The survey only concerns 80 young people in one town."
+      ]
+     },
+     {
+      "text": "Report: a) « I am proud of you, » the mayor said to them. b) « Will you open the centre soon? » the leader asked him. c) « Where do you want to work? » he asked Ali. d) « We have written to you twice, » they said. e) « Don’t lose hope, » she told us.",
+      "points": 5,
+      "solution": [
+       "a) The mayor told them that he was proud of them.",
+       "b) The leader asked him if (whether) he would open the centre soon.",
+       "c) He asked Ali where he wanted to work.",
+       "d) They said that they had written to him twice.",
+       "e) She told us not to lose hope."
+      ]
+     },
+     {
+      "text": "Essay (about 150 words): « A growing young population is an opportunity for a country. » Discuss.",
+      "points": 8,
+      "solution": [
+       "Plan : définition ; l’atout ; les conditions ; conclusion.",
+       "Exemple : In many African countries, a large part of the population is young. Is this an opportunity or a burden? On the one hand, young people bring energy and new ideas. They learn to use new tools quickly, they create companies and they will pay for public services in the future. A country without young people finds it difficult to replace its workers. On the other hand, population growth creates urgent needs. More classrooms, hospitals and jobs must be provided. If these needs are ignored, schools become overcrowded and young adults lose hope. Therefore, youth is an opportunity only if a country invests in it. Training, health care and family planning allow parents and children to choose their lives. To sum up, numbers alone do not make a nation strong. What matters is the chance given to each young person.",
+       "Barème : organisation et connecteurs 3, idées 2, grammaire et vocabulaire 3."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bac-anglais-cultures-justice",
+   "title": "Cultural differences and justice: comparer sans juger, rapporter sans condamner (séries A)",
+   "theme": "Débattre et présenter en anglais",
+   "series": [
+    "A",
+    "A1",
+    "A2"
+   ],
+   "refs": [
+    "D03-P08-01"
+   ],
+   "lessons": [
+    "Cultural habits · Nuancer un compte rendu",
+    "Justice • reporting an allegation fairly"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Opposer",
+     "contenu": "deux pratiques avec whereas, although et despite"
+    },
+    {
+     "verbe": "Rapporter",
+     "contenu": "une accusation avec prudence"
+    },
+    {
+     "verbe": "Employer",
+     "contenu": "le vocabulaire de la justice"
+    },
+    {
+     "verbe": "Animer",
+     "contenu": "un débat contradictoire"
+    }
+   ],
+   "situation": "Un site d’information étudiant reçoit deux articles : l’un affirme que « les étrangers ne saluent jamais », l’autre traite de voleur un homme qui n’a pas encore été jugé. Le comité de lecture de Yopougon doit réécrire ces deux textes. Comment rester exact et juste ?",
+   "sections": [
+    {
+     "title": "Lire un texte : Two misunderstandings",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "Two misunderstandings",
+       "text": "When Emma, an exchange student, arrived in Abengourou, she walked straight into the shop and asked for bread. The shopkeeper looked offended. In her town, people often go straight to the point, whereas here you greet before you ask. Although Emma knew the word for « good morning », she had not understood its importance. The next day, she greeted everybody and was welcomed with a smile. The same week, a phone disappeared from the school office. Some students said that Emma was the thief because she had been seen there. Their teacher stopped them. « She is suspected by some of you, but nothing has been proved, » he said. « Despite your doubts, she must be presumed innocent. » On Friday, the phone was found under a pile of papers."
+      },
+      {
+       "type": "p",
+       "text": "Les deux histoires ont la même leçon : ne pas transformer une impression en vérité. Une différence n’est pas une faute, et un soupçon n’est pas une preuve."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique des cultures et de la justice",
+       "rows": [
+        [
+         "Anglais",
+         "Français",
+         "Dans une phrase"
+        ],
+        [
+         "a custom",
+         "une coutume",
+         "It is a local custom."
+        ],
+        [
+         "to greet",
+         "saluer",
+         "They greet their elders."
+        ],
+        [
+         "a misunderstanding",
+         "un malentendu",
+         "It was a simple misunderstanding."
+        ],
+        [
+         "a trial",
+         "un procès",
+         "The trial begins on Monday."
+        ],
+        [
+         "a witness",
+         "un témoin",
+         "The witness saw a red car."
+        ],
+        [
+         "guilty / innocent",
+         "coupable / innocent",
+         "The court found him innocent."
+        ],
+        [
+         "to be accused of",
+         "être accusé de",
+         "He is accused of theft."
+        ],
+        [
+         "evidence (indénombrable)",
+         "des preuves",
+         "There is no evidence."
+        ],
+        [
+         "a sentence",
+         "une peine ; une phrase",
+         "He received a light sentence."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Evidence est indénombrable : there is no evidence, a piece of evidence. Dis accused of, suivi d’un nom ou de -ing : accused of stealing."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : contraste et passif de prudence",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Exprimer un contraste",
+       "rows": [
+        [
+         "Mot",
+         "Construction",
+         "Exemple"
+        ],
+        [
+         "whereas, while",
+         "+ proposition",
+         "Some shake hands, whereas others bow."
+        ],
+        [
+         "although",
+         "+ proposition",
+         "Although he was tired, he helped."
+        ],
+        [
+         "despite, in spite of",
+         "+ nom ou -ing",
+         "Despite the rain, they came."
+        ],
+        [
+         "however",
+         "phrase séparée",
+         "He is young. However, he is wise."
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Rapporter une accusation",
+       "text": "It is said that he stole the car = He is said to have stolen the car. Avec allege : He is alleged to have stolen the car. Ces tournures attribuent l’information sans la garantir."
+      },
+      {
+       "type": "methode",
+       "title": "Transformer « People say that… »",
+       "items": [
+        "Commence par la personne dont on parle.",
+        "Ajoute is said, is believed, is thought ou is alleged.",
+        "Pour un fait présent, écris to + base verbale : He is said to be rich.",
+        "Pour un fait passé, écris to have + participe passé : He is said to have left."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Réécrire une accusation",
+       "text": "Rewrite carefully: « This man stole the money. » No court has judged him.",
+       "items": [
+        "L’accusation n’est pas jugée : on ne l’affirme pas.",
+        "Le fait serait passé : to have + participe passé.",
+        "Réponse : This man is alleged to have stolen the money.",
+        "On peut ajouter : He denies the accusation. The investigation is continuing."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Despite et although ne sont pas interchangeables : « despite he was ill » est faux. Dis despite his illness ou although he was ill."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : comparer et animer un débat",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "En anglais"
+        ],
+        [
+         "Comparer sans juger",
+         "In some families, … whereas in others, …"
+        ],
+        [
+         "Éviter le cliché",
+         "It depends on the person."
+        ],
+        [
+         "Donner la parole",
+         "Let’s hear what Ama has to say."
+        ],
+        [
+         "Recentrer",
+         "Let’s get back to the point."
+        ],
+        [
+         "Rappeler un principe",
+         "Everyone is presumed innocent until proved guilty."
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un débat animé avec méthode",
+       "text": "The class discusses: « Should journalists publish the name of a suspect? »",
+       "items": [
+        "Chair: Our question is about suspects, not about people who have been judged. Who wants to start?",
+        "Aïssata: I think the public has a right to know.",
+        "Hervé: I see your point. However, a suspect’s life may be destroyed even if he is innocent.",
+        "Chair: So how could we protect both rights?",
+        "Aïssata: The newspaper could wait for the judgment."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une moyenne ou une habitude observée ne décrit pas chaque personne. Écris among the people we interviewed, et non « foreigners always… »."
+      }
+     ]
+    },
+    {
+     "title": "Écrire : corriger un article injuste",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Réécrire avec équité",
+       "items": [
+        "Souligne les mots absolus : always, never, all, thief.",
+        "Remplace-les par des faits limités : two of the visitors, a suspect.",
+        "Attribue chaque accusation : according to the police, he is alleged to…",
+        "Donne la parole aux deux parties.",
+        "Indique ce qui reste inconnu."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un article corrigé",
+       "text": "Original: « Foreigners never greet. The thief of the market is a foreigner. »",
+       "items": [
+        "Two visitors interviewed at the market said that greetings were shorter in their towns.",
+        "A man has been arrested. According to the police, he is suspected of stealing a bag.",
+        "He denies the accusation, and no judgment has been given."
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Whereas et although introduisent une proposition ; despite, un nom ou une forme en -ing.",
+    "Be said to / be alleged to rapporte une information sans la garantir.",
+    "Fait passé rapporté : is said to have + participe passé.",
+    "Un suspect est présumé innocent jusqu’au jugement.",
+    "Compare des pratiques précises, jamais des peuples entiers."
+   ],
+   "glossaire": [
+    {
+     "mot": "Alleged",
+     "sens": "Prétendu, présumé ; l’accusation n’est pas prouvée."
+    },
+    {
+     "mot": "Evidence",
+     "sens": "Preuves ou indices ; ce nom est indénombrable."
+    },
+    {
+     "mot": "Trial",
+     "sens": "Procès devant un tribunal."
+    },
+    {
+     "mot": "Bias",
+     "sens": "Parti pris qui déforme un jugement."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "anglais-cultures-justice-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Complete: « ___ the rain, the ceremony took place. »",
+     "options": [
+      "Although",
+      "Despite",
+      "Whereas"
+     ],
+     "feedback": "The rain est un groupe nominal : despite. Although et whereas demandent un verbe conjugué.",
+     "answer": 1
+    },
+    {
+     "id": "anglais-cultures-justice-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complete with one word: He is accused ___ stealing a phone.",
+     "answer": "of",
+     "feedback": "Accuse someone of + nom ou -ing."
+    },
+    {
+     "id": "anglais-cultures-justice-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "Un « witness » est une personne qui a vu ou entendu quelque chose d’utile à une enquête.",
+     "answer": 0,
+     "feedback": "Witness signifie témoin ; il peut être entendu lors d’un procès."
+    },
+    {
+     "id": "anglais-cultures-justice-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Choose the correct sentence about a lack of proof.",
+     "options": [
+      "There are no evidences against him.",
+      "There is not an evidence against him.",
+      "There is no evidence against him."
+     ],
+     "feedback": "Evidence est indénombrable : ni -s, ni an.",
+     "answer": 2
+    },
+    {
+     "id": "anglais-cultures-justice-5",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complete with one word: Some people shake hands, ___ others bow. (alors que)",
+     "answer": "whereas",
+     "feedback": "Whereas oppose deux pratiques dans une même phrase.",
+     "indice": "Ce mot de sept lettres commence par w."
+    },
+    {
+     "id": "anglais-cultures-justice-6",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "A man has been arrested but not judged. Which headline is fair?",
+     "options": [
+      "Suspect arrested after market theft",
+      "Market thief finally arrested",
+      "Dangerous criminal behind bars"
+     ],
+     "feedback": "Avant un jugement, suspect est exact. Thief et criminal affirment la culpabilité.",
+     "answer": 0
+    },
+    {
+     "id": "anglais-cultures-justice-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« Although his illness, he came » est une phrase correcte.",
+     "answer": 1,
+     "feedback": "His illness est un groupe nominal : Despite his illness, he came, ou Although he was ill, he came."
+    },
+    {
+     "id": "anglais-cultures-justice-8",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Rewrite with one missing word: « People say that she is generous. » → She is ___ to be generous.",
+     "answer": "said",
+     "feedback": "La tournure be said to + verbe rapporte une opinion répandue."
+    },
+    {
+     "id": "anglais-cultures-justice-9",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Six students out of ten in one class wave to greet. Which sentence is accurate?",
+     "options": [
+      "All students wave to greet.",
+      "Most students in this class wave to greet.",
+      "People in this country wave to greet."
+     ],
+     "feedback": "Six sur dix dépasse la moitié : most, mais seulement in this class.",
+     "answer": 1
+    },
+    {
+     "id": "anglais-cultures-justice-10",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Rewrite: « They believe that the man left the country. »",
+     "options": [
+      "The man is believed to leave the country.",
+      "The man believes to have left the country.",
+      "The man is believed to have left the country."
+     ],
+     "feedback": "Le départ est antérieur : to have + participe passé. Le sujet est cru, il ne croit pas : passif.",
+     "answer": 2
+    },
+    {
+     "id": "anglais-cultures-justice-11",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Complete with one word: Everyone is presumed ___ until proved guilty.",
+     "answer": "innocent",
+     "feedback": "La présomption d’innocence protège toute personne non jugée ou non déclarée coupable."
+    },
+    {
+     "id": "anglais-cultures-justice-12",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Emma walked into a shop and asked for bread without greeting. The shopkeeper was offended. What is the best explanation?",
+     "options": [
+      "A misunderstanding about the role of greetings.",
+      "Emma wanted to insult the shopkeeper.",
+      "Shopkeepers dislike foreign visitors."
+     ],
+     "feedback": "L’usage diffère d’un lieu à l’autre. Rien ne prouve une intention blessante ni une hostilité générale.",
+     "answer": 0
+    },
+    {
+     "id": "anglais-cultures-justice-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Rewrite this unfair article in five or six sentences: « The new pupil is strange because foreigners never eat with their hands. She also stole a pen yesterday. »",
+     "solution": [
+      "The new pupil said that she was not used to eating with her hands, whereas many of us eat this way at home.",
+      "It depends on families, and she would like to learn.",
+      "Yesterday, a pen disappeared from the classroom.",
+      "Two pupils think that she took it, but there is no evidence.",
+      "She denies the accusation, and the teacher is trying to understand what happened.",
+      "Vérifie : aucun mot absolu, accusation attribuée, point de vue de la personne accusée."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 60,
+    "contexte": "Read the text. The story is fictional. « A baker in Lomassé was accused of selling old bread. A customer had published a photo online, and within an hour hundreds of people had insulted him. Although the baker said that the bread was not his, nobody listened. Two days later, an inspector visited the shop. According to his report, the photo had been taken in another town. The customer apologised. The baker accepted, but he had lost half of his customers. “A lie runs fast,” he said, “whereas the truth walks.” »",
+    "questions": [
+     {
+      "text": "Answer: a) What was the baker accused of? b) What did the inspector discover? c) What was the consequence for the baker?",
+      "points": 5,
+      "solution": [
+       "a) He was accused of selling old bread.",
+       "b) He discovered that the photo had been taken in another town.",
+       "c) He lost half of his customers.",
+       "Barème : 1 point pour a, 2 pour b, 2 pour c."
+      ]
+     },
+     {
+      "text": "Explain in your own words: « A lie runs fast, whereas the truth walks. »",
+      "points": 3,
+      "solution": [
+       "False information spreads quickly, especially online, but it takes time to check facts and correct a lie."
+      ]
+     },
+     {
+      "text": "Rewrite: a) He was innocent, but people insulted him. (although) b) He continued although he had problems. (despite) c) People say that the customer regrets her message. (is said to) d) They believe that he closed the shop. (is believed to)",
+      "points": 4,
+      "solution": [
+       "a) Although he was innocent, people insulted him.",
+       "b) He continued despite his problems.",
+       "c) The customer is said to regret her message.",
+       "d) He is believed to have closed the shop."
+      ]
+     },
+     {
+      "text": "Essay (about 150 words): « Are social networks a good place for justice? »",
+      "points": 8,
+      "solution": [
+       "Plan : pourquoi on y dénonce ; dangers ; règles à respecter ; conclusion.",
+       "Exemple : Today, many people denounce injustice online before they go to the police. In some cases, this is useful. Social networks give a voice to victims who are not heard, and a video may help investigators to find a witness. However, justice requires evidence, time and the opportunity to defend oneself. On the internet, a person is often declared guilty within an hour. Although an apology may follow, the damage remains: friends disappear and jobs are lost. Besides, a photo can be old, cut or false. Despite its slowness, a trial is fairer than a storm of comments, because both sides are heard. In my opinion, social networks can alert people, but they must not judge them. Before sharing an accusation, we should check the source, hide the names and contact the authorities. Everyone is presumed innocent until proved guilty.",
+       "Barème : organisation et connecteurs 3, idées 2, grammaire et vocabulaire 3."
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
