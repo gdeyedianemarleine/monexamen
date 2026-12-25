@@ -263,7 +263,7 @@
    ],
    "exercices": [
     {
-     "id": "problematiser-1",
+     "id": "philo-problematiser-1",
      "niveau": 1,
      "kind": "choice",
      "text": "Dans le sujet « Suffit-il d’obéir aux lois pour être juste ? », quel mot fixe la question posée ?",
@@ -278,7 +278,7 @@
      "answer": 1
     },
     {
-     "id": "problematiser-2",
+     "id": "philo-problematiser-2",
      "niveau": 1,
      "kind": "boolean",
      "text": "En philosophie, le thème d’un sujet et le problème qu’il pose sont une seule et même chose.",
@@ -287,7 +287,7 @@
      "feedback": "Le thème est un domaine, comme la liberté. Le problème est une tension précise à l’intérieur de ce domaine."
     },
     {
-     "id": "problematiser-3",
+     "id": "philo-problematiser-3",
      "niveau": 1,
      "kind": "gap",
      "text": "Complète par un mot : la réponse que l’on affirme et que l’on défend par des arguments s’appelle la …",
@@ -296,7 +296,7 @@
      "feedback": "La thèse répond à la question du sujet. Le thème, lui, n’affirme rien."
     },
     {
-     "id": "problematiser-4",
+     "id": "philo-problematiser-4",
      "niveau": 1,
      "kind": "choice",
      "text": "Un policier immobilise un voleur qui se débat. Quelle notion décrit ce que subit le voleur ?",
@@ -310,7 +310,7 @@
      "answer": 1
     },
     {
-     "id": "problematiser-5",
+     "id": "philo-problematiser-5",
      "niveau": 2,
      "kind": "choice",
      "text": "Quelle phrase formule un véritable problème philosophique ?",
@@ -324,7 +324,7 @@
      "answer": 2
     },
     {
-     "id": "problematiser-6",
+     "id": "philo-problematiser-6",
      "niveau": 2,
      "kind": "choice",
      "text": "Quel est le présupposé de la question « Pourquoi le travail rend-il l’homme heureux ? »",
@@ -339,7 +339,7 @@
      "answer": 0
     },
     {
-     "id": "problematiser-7",
+     "id": "philo-problematiser-7",
      "niveau": 2,
      "kind": "boolean",
      "text": "Une action peut être légale sans être légitime.",
@@ -348,7 +348,7 @@
      "feedback": "Le légal suit la loi en vigueur. Si cette loi est injuste, l’action autorisée reste discutable au nom de la justice."
     },
     {
-     "id": "problematiser-8",
+     "id": "philo-problematiser-8",
      "niveau": 2,
      "kind": "gap",
      "text": "Complète par un adjectif : ce qui ne peut pas être autrement est nécessaire ; ce qui aurait pu ne pas être est …",
@@ -357,7 +357,7 @@
      "feedback": "Le contingent s’oppose au nécessaire : il existe, mais rien n’imposait qu’il existe."
     },
     {
-     "id": "problematiser-9",
+     "id": "philo-problematiser-9",
      "niveau": 3,
      "kind": "choice",
      "text": "Sujet : « Peut-on tout dire ? » Quelle analyse exploite le mieux le verbe « peut » ?",
@@ -371,7 +371,7 @@
      "answer": 1
     },
     {
-     "id": "problematiser-10",
+     "id": "philo-problematiser-10",
      "niveau": 3,
      "kind": "choice",
      "text": "Un élève écrit : « Nous montrerons que l’État est utile, puis nous montrerons que l’État est nécessaire. » Quel est le défaut de ce plan ?",
@@ -385,7 +385,7 @@
      "answer": 2
     },
     {
-     "id": "problematiser-11",
+     "id": "philo-problematiser-11",
      "niveau": 2,
      "kind": "open",
      "text": "Distingue en trois ou quatre phrases « croire » et « savoir », avec un exemple de ton choix.",
@@ -398,7 +398,7 @@
      ]
     },
     {
-     "id": "problematiser-12",
+     "id": "philo-problematiser-12",
      "niveau": 3,
      "kind": "open",
      "text": "Rédige l’introduction du sujet : « Suffit-il d’être sincère pour dire vrai ? »",
@@ -725,7 +725,7 @@
    ],
    "exercices": [
     {
-     "id": "dissertation-1",
+     "id": "philo-dissertation-1",
      "niveau": 1,
      "kind": "boolean",
      "text": "Un exemple favorable ne suffit pas à démontrer une affirmation générale.",
@@ -734,7 +734,7 @@
      "feedback": "Un exemple illustre un cas. D’autres cas peuvent contredire la règle générale."
     },
     {
-     "id": "dissertation-2",
+     "id": "philo-dissertation-2",
      "niveau": 1,
      "kind": "choice",
      "text": "Quelle phrase contient un argument et pas seulement une affirmation ?",
@@ -748,7 +748,7 @@
      "answer": 0
     },
     {
-     "id": "dissertation-3",
+     "id": "philo-dissertation-3",
      "niveau": 1,
      "kind": "gap",
      "text": "Complète par un mot composé : un cas qui contredit une affirmation générale s’appelle un …",
@@ -757,7 +757,7 @@
      "feedback": "Un seul contre-exemple montre que l’affirmation générale est fausse sous cette forme."
     },
     {
-     "id": "dissertation-4",
+     "id": "philo-dissertation-4",
      "niveau": 1,
      "kind": "choice",
      "text": "Quel est le rôle d’une transition entre deux parties d’une dissertation ?",
@@ -771,7 +771,7 @@
      "answer": 1
     },
     {
-     "id": "dissertation-5",
+     "id": "philo-dissertation-5",
      "niveau": 2,
      "kind": "choice",
      "text": "Quel cas réfute l’affirmation « Tout ce qui est légal est juste » ?",
@@ -786,7 +786,7 @@
      "answer": 2
     },
     {
-     "id": "dissertation-6",
+     "id": "philo-dissertation-6",
      "niveau": 2,
      "kind": "boolean",
      "text": "Avant de critiquer une thèse, il faut la présenter sous sa forme la plus solide.",
@@ -795,7 +795,7 @@
      "feedback": "Critiquer une version caricaturée ne prouve rien contre la vraie thèse."
     },
     {
-     "id": "dissertation-7",
+     "id": "philo-dissertation-7",
      "niveau": 2,
      "kind": "choice",
      "text": "Que faut-il faire après avoir cité un auteur ?",
@@ -809,7 +809,7 @@
      "answer": 0
     },
     {
-     "id": "dissertation-8",
+     "id": "philo-dissertation-8",
      "niveau": 2,
      "kind": "gap",
      "text": "Complète par un mot : « On pourrait cependant répondre que… » introduit une raison opposée à la thèse, c’est-à-dire une …",
@@ -818,7 +818,7 @@
      "feedback": "L’objection met la thèse à l’épreuve et oblige à la préciser."
     },
     {
-     "id": "dissertation-9",
+     "id": "philo-dissertation-9",
      "niveau": 3,
      "kind": "choice",
      "text": "Dans un plan dialectique, quelle troisième partie dépasse vraiment l’opposition ?",
@@ -832,7 +832,7 @@
      "answer": 1
     },
     {
-     "id": "dissertation-10",
+     "id": "philo-dissertation-10",
      "niveau": 3,
      "kind": "choice",
      "text": "On affirme : « Aucun homme n’agit sans intérêt. » On objecte le cas d’un inconnu qui se jette à l’eau pour sauver un enfant. Quelle réponse sauve le mieux la thèse sans tricher ?",
@@ -846,7 +846,7 @@
      "answer": 2
     },
     {
-     "id": "dissertation-11",
+     "id": "philo-dissertation-11",
      "niveau": 2,
      "kind": "open",
      "text": "Rédige un paragraphe complet pour soutenir : « Le travail peut former la personnalité. »",
@@ -860,7 +860,7 @@
      ]
     },
     {
-     "id": "dissertation-12",
+     "id": "philo-dissertation-12",
      "niveau": 3,
      "kind": "open",
      "text": "Propose un plan détaillé en trois parties, avec les transitions, pour le sujet : « Faut-il toujours dire la vérité ? »",
@@ -1175,7 +1175,7 @@
    ],
    "exercices": [
     {
-     "id": "commentaire-1",
+     "id": "philo-commentaire-1",
      "niveau": 1,
      "kind": "choice",
      "text": "Dans un commentaire philosophique, qu’appelle-t-on la thèse du texte ?",
@@ -1190,7 +1190,7 @@
      "answer": 0
     },
     {
-     "id": "commentaire-2",
+     "id": "philo-commentaire-2",
      "niveau": 1,
      "kind": "boolean",
      "text": "Commenter un texte de philosophie, c’est aussi dire pourquoi l’auteur emploie tel mot ou tel exemple.",
@@ -1199,7 +1199,7 @@
      "feedback": "Redire le texte avec d’autres mots serait une paraphrase. Il faut expliquer le rôle des mots, des étapes et des exemples."
     },
     {
-     "id": "commentaire-3",
+     "id": "philo-commentaire-3",
      "niveau": 1,
      "kind": "gap",
      "text": "Complète par un mot : une interprétation contraire à ce que dit un texte est un …",
@@ -1208,7 +1208,7 @@
      "feedback": "Le contresens attribue à l’auteur une idée qu’il ne soutient pas, parfois l’idée même qu’il rejette."
     },
     {
-     "id": "commentaire-4",
+     "id": "philo-commentaire-4",
      "niveau": 1,
      "kind": "choice",
      "text": "« On croit que le courageux n’a pas peur. Or il éprouve la peur et la surmonte. » Quel est le rôle de la première phrase ?",
@@ -1222,7 +1222,7 @@
      "answer": 0
     },
     {
-     "id": "commentaire-5",
+     "id": "philo-commentaire-5",
      "niveau": 2,
      "kind": "choice",
      "text": "« Le courageux n’est pas celui qui ignore la peur ; c’est celui qui la surmonte. » Quelle est la question à laquelle répond cette phrase ?",
@@ -1236,7 +1236,7 @@
      "answer": 1
     },
     {
-     "id": "commentaire-6",
+     "id": "philo-commentaire-6",
      "niveau": 2,
      "kind": "choice",
      "text": "Dans une argumentation, que signale le plus souvent le mot « donc » ?",
@@ -1250,7 +1250,7 @@
      "answer": 2
     },
     {
-     "id": "commentaire-7",
+     "id": "philo-commentaire-7",
      "niveau": 2,
      "kind": "boolean",
      "text": "Dans un commentaire, on peut discuter une thèse en la prolongeant ou en la précisant, pas seulement en la rejetant.",
@@ -1259,7 +1259,7 @@
      "feedback": "Discuter, c’est mesurer la valeur et la portée d’une thèse. Une nuance bien justifiée est une discussion."
     },
     {
-     "id": "commentaire-8",
+     "id": "philo-commentaire-8",
      "niveau": 2,
      "kind": "gap",
      "text": "« Certes la richesse facilite la vie, mais elle ne la rend pas bonne. » Quel mot de cette phrase introduit la concession ?",
@@ -1268,7 +1268,7 @@
      "feedback": "« Certes » accorde un point à l’adversaire ; « mais » introduit ensuite l’idée que l’auteur défend."
     },
     {
-     "id": "commentaire-9",
+     "id": "philo-commentaire-9",
      "niveau": 3,
      "kind": "choice",
      "text": "« Certes la richesse facilite la vie, mais elle ne la rend pas bonne. » Un élève écrit : « L’auteur veut montrer que la richesse facilite la vie. » Quelle est son erreur ?",
@@ -1282,7 +1282,7 @@
      "answer": 0
     },
     {
-     "id": "commentaire-10",
+     "id": "philo-commentaire-10",
      "niveau": 3,
      "kind": "choice",
      "text": "Un texte soutient : « Il faut douter de tout ce qu’on n’a pas examiné. » Quelle objection vise vraiment cette thèse ?",
@@ -1296,7 +1296,7 @@
      "answer": 1
     },
     {
-     "id": "commentaire-11",
+     "id": "philo-commentaire-11",
      "niveau": 2,
      "kind": "open",
      "text": "Lis ce texte original : « On dit que le temps guérit tout. Mais le temps ne fait rien : c’est nous qui, avec le temps, apprenons à regarder autrement ce qui nous a blessés. » Donne le thème, l’opinion rejetée et la thèse.",
@@ -1309,7 +1309,7 @@
      ]
     },
     {
-     "id": "commentaire-12",
+     "id": "philo-commentaire-12",
      "niveau": 3,
      "kind": "open",
      "text": "Discute en deux paragraphes la thèse : « C’est nous qui, avec le temps, apprenons à regarder autrement ce qui nous a blessés. »",
@@ -1595,16 +1595,16 @@
    ],
    "exercices": [
     {
-     "id": "conscience-1",
+     "id": "philo-conscience-1",
      "niveau": 1,
      "kind": "gap",
-     "text": "Quel philosophe français a écrit « Je pense, donc je suis » dans le Discours de la méthode ?",
+     "text": "Quel philosophe français a écrit « Je pense, donc je suis » dans le Discours de la méthode ? Réponds par le nom de famille seul.",
      "points": 1,
      "answer": "Descartes",
      "feedback": "La formule se trouve dans la quatrième partie du Discours de la méthode, publié en 1637."
     },
     {
-     "id": "conscience-2",
+     "id": "philo-conscience-2",
      "niveau": 1,
      "kind": "choice",
      "text": "Kouadio a honte d’avoir menti à sa mère. De quelle conscience s’agit-il ?",
@@ -1618,7 +1618,7 @@
      "answer": 0
     },
     {
-     "id": "conscience-3",
+     "id": "philo-conscience-3",
      "niveau": 1,
      "kind": "boolean",
      "text": "Selon Freud, un désir refoulé peut continuer d’agir sur une personne éveillée.",
@@ -1627,7 +1627,7 @@
      "feedback": "Pour Freud, l’inconscient n’est pas le sommeil : c’est un ensemble de désirs et de souvenirs refoulés, toujours actifs."
     },
     {
-     "id": "conscience-4",
+     "id": "philo-conscience-4",
      "niveau": 1,
      "kind": "choice",
      "text": "Chez Freud, quelle instance contient les interdits intériorisés venus de l’éducation ?",
@@ -1641,7 +1641,7 @@
      "answer": 1
     },
     {
-     "id": "conscience-5",
+     "id": "philo-conscience-5",
      "niveau": 2,
      "kind": "gap",
      "text": "Comment Freud nomme-t-il le processus qui maintient hors de la conscience un désir jugé inacceptable ?",
@@ -1650,7 +1650,7 @@
      "feedback": "Le refoulement n’efface pas le désir : il l’écarte de la conscience, mais le désir peut revenir sous une forme déguisée."
     },
     {
-     "id": "conscience-6",
+     "id": "philo-conscience-6",
      "niveau": 2,
      "kind": "choice",
      "text": "Selon Locke, sur quoi repose l’identité personnelle ?",
@@ -1664,7 +1664,7 @@
      "answer": 2
     },
     {
-     "id": "conscience-7",
+     "id": "philo-conscience-7",
      "niveau": 2,
      "kind": "choice",
      "text": "Quel reproche Sartre adresse-t-il à l’idée de refoulement ?",
@@ -1678,7 +1678,7 @@
      "answer": 0
     },
     {
-     "id": "conscience-8",
+     "id": "philo-conscience-8",
      "niveau": 2,
      "kind": "boolean",
      "text": "Le cogito de Descartes démontre que je connais parfaitement tous les traits de mon caractère.",
@@ -1687,7 +1687,7 @@
      "feedback": "Il démontre que j’existe comme être pensant. La connaissance de mon caractère est une autre question."
     },
     {
-     "id": "conscience-9",
+     "id": "philo-conscience-9",
      "niveau": 3,
      "kind": "choice",
      "text": "Un élève dit : « J’ai insulté mon ami, mais c’est mon inconscient, je n’y suis pour rien. » Quelle réponse s’inspire d’Alain ?",
@@ -1701,7 +1701,7 @@
      "answer": 1
     },
     {
-     "id": "conscience-10",
+     "id": "philo-conscience-10",
      "niveau": 3,
      "kind": "choice",
      "text": "Pourquoi Popper refuse-t-il à la psychanalyse le statut de science ?",
@@ -1715,7 +1715,7 @@
      "answer": 2
     },
     {
-     "id": "conscience-11",
+     "id": "philo-conscience-11",
      "niveau": 2,
      "kind": "open",
      "text": "Explique la différence entre conscience spontanée et conscience réfléchie à l’aide d’un exemple.",
@@ -1727,7 +1727,7 @@
      ]
     },
     {
-     "id": "conscience-12",
+     "id": "philo-conscience-12",
      "niveau": 3,
      "kind": "open",
      "text": "Rédige un paragraphe argumenté : « Autrui peut-il me connaître mieux que je ne me connais ? »",
@@ -2002,7 +2002,7 @@
    ],
    "exercices": [
     {
-     "id": "autrui-liberte-1",
+     "id": "philo-autrui-liberte-1",
      "niveau": 1,
      "kind": "choice",
      "text": "Qui est autrui pour moi, au sens philosophique ?",
@@ -2016,7 +2016,7 @@
      "answer": 2
     },
     {
-     "id": "autrui-liberte-2",
+     "id": "philo-autrui-liberte-2",
      "niveau": 1,
      "kind": "boolean",
      "text": "La langue maternelle que parle un enfant est un trait culturel.",
@@ -2025,16 +2025,16 @@
      "feedback": "La capacité de parler appartient à l’espèce, mais telle langue précise est transmise par l’entourage."
     },
     {
-     "id": "autrui-liberte-3",
+     "id": "philo-autrui-liberte-3",
      "niveau": 1,
      "kind": "gap",
-     "text": "Quel philosophe français a écrit la pièce Huis clos, où l’on trouve « L’enfer, c’est les autres » ?",
+     "text": "Quel philosophe français a écrit la pièce Huis clos, où l’on trouve « L’enfer, c’est les autres » ? Réponds par le nom de famille seul.",
      "points": 1,
      "answer": "Sartre",
      "feedback": "La phrase vise des rapports faussés, où l’on dépend entièrement du jugement d’autrui."
     },
     {
-     "id": "autrui-liberte-4",
+     "id": "philo-autrui-liberte-4",
      "niveau": 1,
      "kind": "choice",
      "text": "Selon Aristote, dans Les Politiques, l’homme est par nature…",
@@ -2048,7 +2048,7 @@
      "answer": 0
     },
     {
-     "id": "autrui-liberte-5",
+     "id": "philo-autrui-liberte-5",
      "niveau": 2,
      "kind": "gap",
      "text": "Comment appelle-t-on la doctrine selon laquelle tout événement est produit nécessairement par des causes ?",
@@ -2057,7 +2057,7 @@
      "feedback": "Le déterminisme n’est pas le fatalisme : il dit que les effets dépendent de causes, non qu’ils arriveront quoi que l’on fasse."
     },
     {
-     "id": "autrui-liberte-6",
+     "id": "philo-autrui-liberte-6",
      "niveau": 2,
      "kind": "choice",
      "text": "Que veut montrer Spinoza avec l’image d’une pierre lancée qui se croirait libre ?",
@@ -2071,7 +2071,7 @@
      "answer": 1
     },
     {
-     "id": "autrui-liberte-7",
+     "id": "philo-autrui-liberte-7",
      "niveau": 2,
      "kind": "choice",
      "text": "Que signifie « l’existence précède l’essence » chez Sartre ?",
@@ -2085,7 +2085,7 @@
      "answer": 2
     },
     {
-     "id": "autrui-liberte-8",
+     "id": "philo-autrui-liberte-8",
      "niveau": 2,
      "kind": "boolean",
      "text": "Expliquer les causes d’un acte violent revient à l’excuser.",
@@ -2094,7 +2094,7 @@
      "feedback": "Expliquer répond à la question « pourquoi est-ce arrivé ? ». Excuser porte un jugement sur la responsabilité. Ce sont deux démarches différentes."
     },
     {
-     "id": "autrui-liberte-9",
+     "id": "philo-autrui-liberte-9",
      "niveau": 3,
      "kind": "choice",
      "text": "« Je suis en retard, c’est dans mon caractère, on ne se refait pas. » Comment un lecteur de Sartre répondrait-il ?",
@@ -2108,7 +2108,7 @@
      "answer": 0
     },
     {
-     "id": "autrui-liberte-10",
+     "id": "philo-autrui-liberte-10",
      "niveau": 3,
      "kind": "choice",
      "text": "Quel énoncé concilie le mieux connaissance des causes et liberté ?",
@@ -2122,7 +2122,7 @@
      "answer": 1
     },
     {
-     "id": "autrui-liberte-11",
+     "id": "philo-autrui-liberte-11",
      "niveau": 2,
      "kind": "open",
      "text": "Explique avec un exemple comment le regard d’autrui peut m’aider à me connaître.",
@@ -2134,7 +2134,7 @@
      ]
     },
     {
-     "id": "autrui-liberte-12",
+     "id": "philo-autrui-liberte-12",
      "niveau": 3,
      "kind": "open",
      "text": "Rédige un plan détaillé en trois parties pour le sujet : « Faut-il combattre ses passions ? »",
@@ -2442,7 +2442,7 @@
    ],
    "exercices": [
     {
-     "id": "societe-1",
+     "id": "philo-societe-1",
      "niveau": 1,
      "kind": "choice",
      "text": "Comment appelle-t-on l’ensemble des lois en vigueur dans un pays ?",
@@ -2456,7 +2456,7 @@
      "answer": 1
     },
     {
-     "id": "societe-2",
+     "id": "philo-societe-2",
      "niveau": 1,
      "kind": "boolean",
      "text": "Chez les philosophes du contrat, l’état de nature est une hypothèse de raisonnement plutôt qu’une période datée.",
@@ -2465,16 +2465,16 @@
      "feedback": "On imagine les hommes sans État pour comprendre à quoi sert l’État. Les historiens ne datent pas cette situation."
     },
     {
-     "id": "societe-3",
+     "id": "philo-societe-3",
      "niveau": 1,
      "kind": "gap",
-     "text": "Quel philosophe a écrit : « L’homme est né libre, et partout il est dans les fers » ?",
+     "text": "Quel philosophe a écrit : « L’homme est né libre, et partout il est dans les fers » ? Réponds par le nom de famille seul.",
      "points": 1,
      "answer": "Rousseau",
      "feedback": "C’est l’ouverture du premier chapitre Du contrat social, publié en 1762."
     },
     {
-     "id": "societe-4",
+     "id": "philo-societe-4",
      "niveau": 1,
      "kind": "choice",
      "text": "Pour Hobbes, quel but pousse les hommes à créer un pouvoir commun ?",
@@ -2488,7 +2488,7 @@
      "answer": 2
     },
     {
-     "id": "societe-5",
+     "id": "philo-societe-5",
      "niveau": 2,
      "kind": "choice",
      "text": "Un correcteur accorde plus de temps à un candidat malvoyant. Quelle notion justifie ce choix ?",
@@ -2502,7 +2502,7 @@
      "answer": 0
     },
     {
-     "id": "societe-6",
+     "id": "philo-societe-6",
      "niveau": 2,
      "kind": "gap",
      "text": "Trois associées ont travaillé 5 h, 3 h et 2 h et se partagent 40 000 F en proportion des heures. Combien de francs reçoit celle qui a travaillé 3 h ?",
@@ -2511,7 +2511,7 @@
      "feedback": "Il y a 10 heures en tout, soit 4 000 F par heure. Pour 3 heures : 3 × 4 000 = 12 000 F."
     },
     {
-     "id": "societe-7",
+     "id": "philo-societe-7",
      "niveau": 2,
      "kind": "choice",
      "text": "Pourquoi Rousseau juge-t-il contradictoire l’expression « droit du plus fort » ?",
@@ -2525,7 +2525,7 @@
      "answer": 1
     },
     {
-     "id": "societe-8",
+     "id": "philo-societe-8",
      "niveau": 2,
      "kind": "boolean",
      "text": "Pour Max Weber, l’État moderne revendique le monopole de la violence physique légitime.",
@@ -2534,7 +2534,7 @@
      "feedback": "Cela signifie que nul autre ne peut utiliser légitimement la force sans son autorisation. Cela ne veut pas dire que tous ses actes sont justes."
     },
     {
-     "id": "societe-9",
+     "id": "philo-societe-9",
      "niveau": 3,
      "kind": "choice",
      "text": "Quelle conduite correspond à une désobéissance civile ?",
@@ -2548,7 +2548,7 @@
      "answer": 2
     },
     {
-     "id": "societe-10",
+     "id": "philo-societe-10",
      "niveau": 3,
      "kind": "choice",
      "text": "Quelle objection un disciple de Nozick ferait-il à Rawls ?",
@@ -2562,7 +2562,7 @@
      "answer": 0
     },
     {
-     "id": "societe-11",
+     "id": "philo-societe-11",
      "niveau": 2,
      "kind": "open",
      "text": "Explique avec un exemple pourquoi une loi peut être légale et illégitime.",
@@ -2574,7 +2574,7 @@
      ]
     },
     {
-     "id": "societe-12",
+     "id": "philo-societe-12",
      "niveau": 3,
      "kind": "open",
      "text": "« L’État est-il l’ennemi de la liberté ? » Rédige l’introduction et le plan détaillé.",
@@ -2736,7 +2736,7 @@
         ],
         [
          "Par la cause : Thomas d’Aquin, Somme théologique",
-         "Toute chose a une cause ; il faut une cause première",
+         "Dans le monde, rien n’est cause de soi-même ; il faut donc une cause première",
          "Pourquoi la chaîne des causes devrait-elle avoir un premier terme ?"
         ],
         [
@@ -2890,7 +2890,7 @@
    ],
    "exercices": [
     {
-     "id": "religion-1",
+     "id": "philo-religion-1",
      "niveau": 1,
      "kind": "choice",
      "text": "Quelle position soutient que l’on ne peut pas savoir si Dieu existe ?",
@@ -2904,7 +2904,7 @@
      "answer": 2
     },
     {
-     "id": "religion-2",
+     "id": "philo-religion-2",
      "niveau": 1,
      "kind": "boolean",
      "text": "Réfuter une preuve de l’existence de Dieu suffit à démontrer que Dieu n’existe pas.",
@@ -2913,16 +2913,16 @@
      "feedback": "Une preuve peut échouer alors que sa conclusion est vraie. Nier l’existence de Dieu demande ses propres arguments."
     },
     {
-     "id": "religion-3",
+     "id": "philo-religion-3",
      "niveau": 1,
      "kind": "gap",
-     "text": "Quel auteur de L’Avenir d’une illusion relie la religion au besoin infantile de protection ?",
+     "text": "Quel auteur de L’Avenir d’une illusion relie la religion au besoin infantile de protection ? Réponds par le nom de famille seul.",
      "points": 1,
      "answer": "Freud",
      "feedback": "Dans cet ouvrage de 1927, Freud voit dans les idées religieuses la réponse à un désir ancien d’être protégé."
     },
     {
-     "id": "religion-4",
+     "id": "philo-religion-4",
      "niveau": 1,
      "kind": "choice",
      "text": "Pour Durkheim, quelle opposition est au cœur de la religion ?",
@@ -2936,16 +2936,16 @@
      "answer": 0
     },
     {
-     "id": "religion-5",
+     "id": "philo-religion-5",
      "niveau": 2,
      "kind": "gap",
-     "text": "Complète par un nom propre : « Le cœur a ses raisons, que la raison ne connaît point » est une phrase des Pensées de …",
+     "text": "Complète par un nom propre : « Le cœur a ses raisons, que la raison ne connaît point » est une phrase des Pensées de … Réponds par le nom de famille seul.",
      "points": 1,
      "answer": "Pascal",
      "feedback": "Pascal distingue la connaissance par le cœur et le raisonnement, sans rejeter la raison."
     },
     {
-     "id": "religion-6",
+     "id": "philo-religion-6",
      "niveau": 2,
      "kind": "choice",
      "text": "Que répond Kant à l’argument ontologique ?",
@@ -2959,7 +2959,7 @@
      "answer": 1
     },
     {
-     "id": "religion-7",
+     "id": "philo-religion-7",
      "niveau": 2,
      "kind": "choice",
      "text": "« Cette croyance rend heureux, donc elle est vraie. » Quelle est l’erreur de ce raisonnement ?",
@@ -2973,7 +2973,7 @@
      "answer": 2
     },
     {
-     "id": "religion-8",
+     "id": "philo-religion-8",
      "niveau": 2,
      "kind": "boolean",
      "text": "On peut tolérer une croyance tout en la jugeant fausse.",
@@ -2982,7 +2982,7 @@
      "feedback": "Tolérer, c’est respecter la liberté de celui qui croit. On garde le droit de discuter l’idée."
     },
     {
-     "id": "religion-9",
+     "id": "philo-religion-9",
      "niveau": 3,
      "kind": "choice",
      "text": "Marx parle d’« opium du peuple ». Quelle interprétation est fidèle à son texte ?",
@@ -2996,7 +2996,7 @@
      "answer": 0
     },
     {
-     "id": "religion-10",
+     "id": "philo-religion-10",
      "niveau": 3,
      "kind": "choice",
      "text": "Quelle objection un croyant peut-il adresser logiquement à Freud ?",
@@ -3010,7 +3010,7 @@
      "answer": 1
     },
     {
-     "id": "religion-11",
+     "id": "philo-religion-11",
      "niveau": 2,
      "kind": "open",
      "text": "Distingue la foi et la superstition en quelques phrases.",
@@ -3023,7 +3023,7 @@
      ]
     },
     {
-     "id": "religion-12",
+     "id": "philo-religion-12",
      "niveau": 3,
      "kind": "open",
      "text": "Rédige deux paragraphes opposés, puis un bilan, sur la question : « La foi est-elle contraire à la raison ? »",
@@ -3365,7 +3365,7 @@
    ],
    "exercices": [
     {
-     "id": "histoire-1",
+     "id": "philo-histoire-1",
      "niveau": 1,
      "kind": "choice",
      "text": "Qu’est-ce qui distingue l’histoire comme connaissance de la simple mémoire ?",
@@ -3379,7 +3379,7 @@
      "answer": 1
     },
     {
-     "id": "histoire-2",
+     "id": "philo-histoire-2",
      "niveau": 1,
      "kind": "boolean",
      "text": "Une tradition orale peut servir de source à l’historien si elle est critiquée et comparée.",
@@ -3388,7 +3388,7 @@
      "feedback": "L’oral et l’écrit demandent la même prudence : situer l’auteur, comparer, distinguer le fait et l’interprétation."
     },
     {
-     "id": "histoire-3",
+     "id": "philo-histoire-3",
      "niveau": 1,
      "kind": "gap",
      "text": "Comment nomme-t-on l’erreur qui consiste à placer un téléphone portable dans un récit de 1850 ?",
@@ -3397,7 +3397,7 @@
      "feedback": "L’anachronisme mélange des époques différentes. Il peut aussi porter sur des idées ou des mots."
     },
     {
-     "id": "histoire-4",
+     "id": "philo-histoire-4",
      "niveau": 1,
      "kind": "choice",
      "text": "Pour Marx et Engels, qu’est-ce qui explique l’histoire des sociétés jusqu’à nos jours ?",
@@ -3411,7 +3411,7 @@
      "answer": 2
     },
     {
-     "id": "histoire-5",
+     "id": "philo-histoire-5",
      "niveau": 2,
      "kind": "choice",
      "text": "Que désigne Kant par l’« insociable sociabilité » des hommes ?",
@@ -3425,7 +3425,7 @@
      "answer": 0
     },
     {
-     "id": "histoire-6",
+     "id": "philo-histoire-6",
      "niveau": 2,
      "kind": "boolean",
      "text": "Puisque l’historien choisit ses questions, tous les récits du passé ont la même valeur.",
@@ -3434,16 +3434,16 @@
      "feedback": "Un choix peut être justifié et un récit peut être vérifié. Un récit contredit par des sources solides est moins valable."
     },
     {
-     "id": "histoire-7",
+     "id": "philo-histoire-7",
      "niveau": 2,
      "kind": "gap",
-     "text": "Quel historien burkinabè est l’auteur de l’Histoire de l’Afrique noire, publiée en 1972 ?",
+     "text": "Quel historien burkinabè est l’auteur de l’Histoire de l’Afrique noire, publiée en 1972 ? Réponds par le nom de famille seul.",
      "points": 1,
      "answer": "Ki-Zerbo",
      "feedback": "Joseph Ki-Zerbo y retrace l’histoire du continent en s’appuyant aussi sur les sources orales."
     },
     {
-     "id": "histoire-8",
+     "id": "philo-histoire-8",
      "niveau": 2,
      "kind": "choice",
      "text": "Deux témoins d’une même fête donnent des dates différentes. Que doit faire l’historien en premier ?",
@@ -3457,7 +3457,7 @@
      "answer": 1
     },
     {
-     "id": "histoire-9",
+     "id": "philo-histoire-9",
      "niveau": 3,
      "kind": "choice",
      "text": "Quelle idée Popper refuse-t-il dans Misère de l’historicisme ?",
@@ -3471,7 +3471,7 @@
      "answer": 2
     },
     {
-     "id": "histoire-10",
+     "id": "philo-histoire-10",
      "niveau": 3,
      "kind": "choice",
      "text": "« Ce peuple n’a pas d’archives écrites, donc il n’a pas d’histoire. » Quelle critique est la plus juste ?",
@@ -3485,7 +3485,7 @@
      "answer": 0
     },
     {
-     "id": "histoire-11",
+     "id": "philo-histoire-11",
      "niveau": 2,
      "kind": "open",
      "text": "Explique pourquoi un témoin sincère peut se tromper sur un événement qu’il a vécu.",
@@ -3497,7 +3497,7 @@
      ]
     },
     {
-     "id": "histoire-12",
+     "id": "philo-histoire-12",
      "niveau": 3,
      "kind": "open",
      "text": "Propose un plan détaillé pour le sujet : « Les hommes font-ils leur histoire ? »",
@@ -3804,7 +3804,7 @@
    ],
    "exercices": [
     {
-     "id": "valeur-1",
+     "id": "philo-valeur-1",
      "niveau": 1,
      "kind": "gap",
      "text": "Complète par un mot : d’après son origine grecque, « philosophie » signifie amour de la …",
@@ -3813,7 +3813,7 @@
      "feedback": "« Philo » renvoie à l’amour ou à l’amitié, « sophia » à la sagesse. Le philosophe la cherche, il ne prétend pas la posséder."
     },
     {
-     "id": "valeur-2",
+     "id": "philo-valeur-2",
      "niveau": 1,
      "kind": "choice",
      "text": "Quelle attitude affirme posséder la vérité et refuse la discussion ?",
@@ -3827,7 +3827,7 @@
      "answer": 1
     },
     {
-     "id": "valeur-3",
+     "id": "philo-valeur-3",
      "niveau": 1,
      "kind": "boolean",
      "text": "Dans l’allégorie de la caverne, les prisonniers savent que les ombres ne sont que des ombres.",
@@ -3836,7 +3836,7 @@
      "feedback": "Ils les prennent pour la réalité, car ils n’ont jamais rien vu d’autre. C’est une image de l’ignorance qui s’ignore."
     },
     {
-     "id": "valeur-4",
+     "id": "philo-valeur-4",
      "niveau": 1,
      "kind": "choice",
      "text": "Dans quelle œuvre Platon présente-t-il l’allégorie de la caverne ?",
@@ -3850,7 +3850,7 @@
      "answer": 2
     },
     {
-     "id": "valeur-5",
+     "id": "philo-valeur-5",
      "niveau": 2,
      "kind": "choice",
      "text": "Que fait Socrate quand il interroge ses concitoyens ?",
@@ -3864,16 +3864,16 @@
      "answer": 0
     },
     {
-     "id": "valeur-6",
+     "id": "philo-valeur-6",
      "niveau": 2,
      "kind": "gap",
-     "text": "Quel auteur a écrit « Se moquer de la philosophie, c’est vraiment philosopher » ?",
+     "text": "Quel auteur a écrit « Se moquer de la philosophie, c’est vraiment philosopher » ? Réponds par le nom de famille seul.",
      "points": 1,
      "answer": "Pascal",
      "feedback": "La phrase se trouve dans les Pensées. Critiquer la philosophie par des raisons, c’est déjà raisonner sur sa valeur."
     },
     {
-     "id": "valeur-7",
+     "id": "philo-valeur-7",
      "niveau": 2,
      "kind": "choice",
      "text": "À quelle question la science ne peut-elle pas répondre à elle seule ?",
@@ -3887,7 +3887,7 @@
      "answer": 1
     },
     {
-     "id": "valeur-8",
+     "id": "philo-valeur-8",
      "niveau": 2,
      "kind": "boolean",
      "text": "Le doute de Descartes sert à chercher une certitude.",
@@ -3896,7 +3896,7 @@
      "feedback": "C’est un doute méthodique : il écarte le douteux pour trouver ce qui résiste, le « je pense »."
     },
     {
-     "id": "valeur-9",
+     "id": "philo-valeur-9",
      "niveau": 3,
      "kind": "choice",
      "text": "Quel reproche Hountondji adresse-t-il à l’ethnophilosophie ?",
@@ -3910,7 +3910,7 @@
      "answer": 2
     },
     {
-     "id": "valeur-10",
+     "id": "philo-valeur-10",
      "niveau": 3,
      "kind": "choice",
      "text": "« La philosophie ne sert à rien, et je peux le démontrer. » Quelle difficulté contient cette phrase ?",
@@ -3924,7 +3924,7 @@
      "answer": 0
     },
     {
-     "id": "valeur-11",
+     "id": "philo-valeur-11",
      "niveau": 2,
      "kind": "open",
      "text": "Explique en quelques phrases le retour du prisonnier dans la caverne.",
@@ -3936,7 +3936,7 @@
      ]
     },
     {
-     "id": "valeur-12",
+     "id": "philo-valeur-12",
      "niveau": 3,
      "kind": "open",
      "text": "Rédige un développement en deux temps sur la question : « La philosophie nous éloigne-t-elle de la vie ? »",
@@ -4093,7 +4093,7 @@
       },
       {
        "type": "p",
-       "text": "Dans la première partie du Capital (1867), Marx distingue l’abeille et l’architecte : même la meilleure abeille construit sans plan, alors que l’architecte a d’abord l’ouvrage dans sa tête. Le travail humain est réfléchi."
+       "text": "Dans le livre I du Capital (1867), Marx distingue l’abeille et l’architecte : même la meilleure abeille construit sans plan, alors que l’architecte a d’abord l’ouvrage dans sa tête. Le travail humain est réfléchi."
       },
       {
        "type": "p",
@@ -4263,7 +4263,7 @@
    ],
    "exercices": [
     {
-     "id": "progres-1",
+     "id": "philo-progres-1",
      "niveau": 1,
      "kind": "choice",
      "text": "Quelle définition convient au bonheur, plutôt qu’au plaisir ?",
@@ -4277,7 +4277,7 @@
      "answer": 2
     },
     {
-     "id": "progres-2",
+     "id": "philo-progres-2",
      "niveau": 1,
      "kind": "boolean",
      "text": "Épicure conseille de satisfaire tous ses désirs sans exception.",
@@ -4286,7 +4286,7 @@
      "feedback": "Il distingue les désirs nécessaires et les désirs vains. Il conseille de se détourner de ceux qui n’ont pas de limite."
     },
     {
-     "id": "progres-3",
+     "id": "philo-progres-3",
      "niveau": 1,
      "kind": "gap",
      "text": "Complète par un mot : la technique donne des moyens, mais elle ne choisit pas les …",
@@ -4295,7 +4295,7 @@
      "feedback": "La fin est le but. Savoir comment agir ne dit pas pourquoi il faut agir."
     },
     {
-     "id": "progres-4",
+     "id": "philo-progres-4",
      "niveau": 1,
      "kind": "choice",
      "text": "Selon Épictète, de quoi faut-il se soucier pour garder la paix intérieure ?",
@@ -4309,7 +4309,7 @@
      "answer": 0
     },
     {
-     "id": "progres-5",
+     "id": "philo-progres-5",
      "niveau": 2,
      "kind": "choice",
      "text": "Selon la classification d’Épicure, à quel type appartient le désir d’une gloire sans limite ?",
@@ -4323,16 +4323,16 @@
      "answer": 1
     },
     {
-     "id": "progres-6",
+     "id": "philo-progres-6",
      "niveau": 2,
      "kind": "gap",
-     "text": "Quel philosophe a soutenu, dans le Discours sur les sciences et les arts, que ceux-ci n’avaient pas rendu les mœurs meilleures ?",
+     "text": "Quel philosophe a soutenu, dans le Discours sur les sciences et les arts, que ceux-ci n’avaient pas rendu les mœurs meilleures ? Réponds par le nom de famille seul.",
      "points": 1,
      "answer": "Rousseau",
      "feedback": "Ce discours de 1750 va contre la confiance de son époque dans le progrès des connaissances."
     },
     {
-     "id": "progres-7",
+     "id": "philo-progres-7",
      "niveau": 2,
      "kind": "choice",
      "text": "Chez Marx, que signifie l’aliénation du travailleur ?",
@@ -4346,7 +4346,7 @@
      "answer": 2
     },
     {
-     "id": "progres-8",
+     "id": "philo-progres-8",
      "niveau": 2,
      "kind": "boolean",
      "text": "Pour Kant, une action est morale parce qu’elle nous rend heureux.",
@@ -4355,7 +4355,7 @@
      "feedback": "Pour Kant, elle est morale quand elle est accomplie par devoir. Le bonheur est un idéal trop incertain pour fonder la morale."
     },
     {
-     "id": "progres-9",
+     "id": "philo-progres-9",
      "niveau": 3,
      "kind": "choice",
      "text": "Une usine produit deux fois plus en polluant la rivière du village. Quelle analyse est la plus rigoureuse ?",
@@ -4369,7 +4369,7 @@
      "answer": 0
     },
     {
-     "id": "progres-10",
+     "id": "philo-progres-10",
      "niveau": 3,
      "kind": "choice",
      "text": "Quel argument s’inspire de Hans Jonas ?",
@@ -4383,7 +4383,7 @@
      "answer": 1
     },
     {
-     "id": "progres-11",
+     "id": "philo-progres-11",
      "niveau": 2,
      "kind": "open",
      "text": "Explique la différence entre l’abeille et l’architecte dans l’exemple de Marx.",
@@ -4395,7 +4395,7 @@
      ]
     },
     {
-     "id": "progres-12",
+     "id": "philo-progres-12",
      "niveau": 3,
      "kind": "open",
      "text": "Discute en deux paragraphes : « Le bonheur ne dépend que de nous. »",
@@ -4725,7 +4725,7 @@
    ],
    "exercices": [
     {
-     "id": "langage-verite-1",
+     "id": "philo-langage-verite-1",
      "niveau": 1,
      "kind": "choice",
      "text": "Le français, le baoulé et le dioula sont des exemples de…",
@@ -4739,7 +4739,7 @@
      "answer": 0
     },
     {
-     "id": "langage-verite-2",
+     "id": "philo-langage-verite-2",
      "niveau": 1,
      "kind": "boolean",
      "text": "Une personne sincère dit toujours la vérité.",
@@ -4748,7 +4748,7 @@
      "feedback": "La sincérité est l’accord entre la parole et la pensée. Or ce que l’on pense peut être faux."
     },
     {
-     "id": "langage-verite-3",
+     "id": "philo-langage-verite-3",
      "niveau": 1,
      "kind": "gap",
      "text": "Complète par un mot : une affirmation fausse que l’on croit vraie, sans vouloir tromper, est une …",
@@ -4757,7 +4757,7 @@
      "feedback": "Le mensonge suppose l’intention de tromper. L’erreur est commise de bonne foi."
     },
     {
-     "id": "langage-verite-4",
+     "id": "philo-langage-verite-4",
      "niveau": 1,
      "kind": "choice",
      "text": "À quoi s’applique au sens strict l’adjectif « vrai » en philosophie ?",
@@ -4771,7 +4771,7 @@
      "answer": 1
     },
     {
-     "id": "langage-verite-5",
+     "id": "philo-langage-verite-5",
      "niveau": 2,
      "kind": "choice",
      "text": "« Tout le monde le dit, donc c’est vrai. » Quelle confusion contient ce raisonnement ?",
@@ -4785,7 +4785,7 @@
      "answer": 2
     },
     {
-     "id": "langage-verite-6",
+     "id": "philo-langage-verite-6",
      "niveau": 2,
      "kind": "choice",
      "text": "Que signifie « le signe linguistique est arbitraire » chez Saussure ?",
@@ -4799,7 +4799,7 @@
      "answer": 0
     },
     {
-     "id": "langage-verite-7",
+     "id": "philo-langage-verite-7",
      "niveau": 2,
      "kind": "gap",
      "text": "« Ce livre est léger » peut parler de son poids ou de son contenu. Comment nomme-t-on ce double sens non précisé ?",
@@ -4808,7 +4808,7 @@
      "feedback": "Une équivoque laisse coexister plusieurs sens. On la lève en précisant : léger à porter ou léger dans ses idées."
     },
     {
-     "id": "langage-verite-8",
+     "id": "philo-langage-verite-8",
      "niveau": 2,
      "kind": "boolean",
      "text": "Un récit parfaitement cohérent est nécessairement vrai.",
@@ -4817,7 +4817,7 @@
      "feedback": "Un roman peut être cohérent sans décrire la réalité. La cohérence est nécessaire au vrai, elle ne suffit pas pour un fait."
     },
     {
-     "id": "langage-verite-9",
+     "id": "philo-langage-verite-9",
      "niveau": 3,
      "kind": "choice",
      "text": "Quelle phrase accomplit ce qu’elle dit, au sens d’Austin ?",
@@ -4831,7 +4831,7 @@
      "answer": 1
     },
     {
-     "id": "langage-verite-10",
+     "id": "philo-langage-verite-10",
      "niveau": 3,
      "kind": "choice",
      "text": "Pourquoi Bergson pense-t-il que les mots trahissent nos émotions ?",
@@ -4845,7 +4845,7 @@
      "answer": 2
     },
     {
-     "id": "langage-verite-11",
+     "id": "philo-langage-verite-11",
      "niveau": 2,
      "kind": "open",
      "text": "Classe et justifie : « Un carré a quatre côtés égaux » ; « Il fait chaud à Korhogo aujourd’hui » ; « Il faut aider ses parents ».",
@@ -4857,7 +4857,7 @@
      ]
     },
     {
-     "id": "langage-verite-12",
+     "id": "philo-langage-verite-12",
      "niveau": 3,
      "kind": "open",
      "text": "Rédige un paragraphe et une objection sur la thèse : « On ne pense bien que ce que l’on sait dire. »",
@@ -5202,7 +5202,7 @@
    ],
    "exercices": [
     {
-     "id": "science-1",
+     "id": "philo-science-1",
      "niveau": 1,
      "kind": "choice",
      "text": "Selon Claude Bernard, que fait l’expérience dans la démarche scientifique ?",
@@ -5216,7 +5216,7 @@
      "answer": 1
     },
     {
-     "id": "science-2",
+     "id": "philo-science-2",
      "niveau": 1,
      "kind": "boolean",
      "text": "Dans une expérience contrôlée, on change plusieurs facteurs à la fois pour gagner du temps.",
@@ -5225,7 +5225,7 @@
      "feedback": "Si plusieurs facteurs changent, on ne sait pas lequel a produit l’effet. On en fait varier un seul."
     },
     {
-     "id": "science-3",
+     "id": "philo-science-3",
      "niveau": 1,
      "kind": "gap",
      "text": "Comment appelle-t-on une réponse provisoire à un problème, que l’on soumet à l’expérience ?",
@@ -5234,7 +5234,7 @@
      "feedback": "L’hypothèse guide l’expérience. Elle est ensuite renforcée, corrigée ou abandonnée."
     },
     {
-     "id": "science-4",
+     "id": "philo-science-4",
      "niveau": 1,
      "kind": "choice",
      "text": "Comment établit-on un théorème de mathématiques ?",
@@ -5248,7 +5248,7 @@
      "answer": 2
     },
     {
-     "id": "science-5",
+     "id": "philo-science-5",
      "niveau": 2,
      "kind": "choice",
      "text": "Laquelle de ces affirmations est réfutable au sens de Popper ?",
@@ -5262,16 +5262,16 @@
      "answer": 0
     },
     {
-     "id": "science-6",
+     "id": "philo-science-6",
      "niveau": 2,
      "kind": "gap",
-     "text": "Quel philosophe français parle d’obstacle épistémologique dans La Formation de l’esprit scientifique ?",
+     "text": "Quel philosophe français parle d’obstacle épistémologique dans La Formation de l’esprit scientifique ? Réponds par le nom de famille seul.",
      "points": 1,
      "answer": "Bachelard",
      "feedback": "L’ouvrage de 1938 montre que nos évidences premières peuvent empêcher de poser correctement un problème."
     },
     {
-     "id": "science-7",
+     "id": "philo-science-7",
      "niveau": 2,
      "kind": "choice",
      "text": "Les ventes de parapluies et les accidents de la route augmentent les mêmes jours. Quelle explication est la plus plausible ?",
@@ -5286,7 +5286,7 @@
      "answer": 1
     },
     {
-     "id": "science-8",
+     "id": "philo-science-8",
      "niveau": 2,
      "kind": "boolean",
      "text": "Une théorie scientifique peut être révisable et rester bien plus solide qu’une simple opinion.",
@@ -5295,7 +5295,7 @@
      "feedback": "Elle a été testée, elle explique et elle prédit. Pouvoir être corrigée est une force, car elle accepte le contrôle des faits."
     },
     {
-     "id": "science-9",
+     "id": "philo-science-9",
      "niveau": 3,
      "kind": "choice",
      "text": "On a observé 500 oiseaux d’une espèce, tous blancs. Que peut-on conclure rigoureusement ?",
@@ -5309,7 +5309,7 @@
      "answer": 2
     },
     {
-     "id": "science-10",
+     "id": "philo-science-10",
      "niveau": 3,
      "kind": "choice",
      "text": "Pourquoi Dilthey refuse-t-il d’étudier l’homme seulement comme la nature ?",
@@ -5323,7 +5323,7 @@
      "answer": 0
     },
     {
-     "id": "science-11",
+     "id": "philo-science-11",
      "niveau": 2,
      "kind": "open",
      "text": "Un élève boit un thé avant un devoir et réussit. Il conclut que ce thé rend intelligent. Critique son raisonnement et propose un test.",
@@ -5336,7 +5336,7 @@
      ]
     },
     {
-     "id": "science-12",
+     "id": "philo-science-12",
      "niveau": 3,
      "kind": "open",
      "text": "Construis un plan détaillé pour le sujet : « La science dit-elle toute la vérité ? »",
@@ -5601,7 +5601,7 @@
    ],
    "exercices": [
     {
-     "id": "art-1",
+     "id": "philo-art-1",
      "niveau": 1,
      "kind": "choice",
      "text": "Selon Kant, comment peut-on qualifier le plaisir que donne le beau ?",
@@ -5615,7 +5615,7 @@
      "answer": 0
     },
     {
-     "id": "art-2",
+     "id": "philo-art-2",
      "niveau": 1,
      "kind": "boolean",
      "text": "Dans La République, Platon présente l’art du peintre comme une voie sûre vers la vérité.",
@@ -5624,7 +5624,7 @@
      "feedback": "Au livre X, le peintre imite l’apparence d’un objet qui est lui-même une copie de l’idée. Il est donc éloigné du vrai."
     },
     {
-     "id": "art-3",
+     "id": "philo-art-3",
      "niveau": 1,
      "kind": "gap",
      "text": "Comment Aristote nomme-t-il la purification des émotions produite par la tragédie ?",
@@ -5633,7 +5633,7 @@
      "feedback": "Le spectateur éprouve de la pitié et de la crainte devant une action représentée, et cette épreuve l’apaise ou l’éclaire."
     },
     {
-     "id": "art-4",
+     "id": "philo-art-4",
      "niveau": 1,
      "kind": "choice",
      "text": "« J’adore la mangue bien mûre. » De quel jugement s’agit-il, si l’on suit Kant ?",
@@ -5647,16 +5647,16 @@
      "answer": 1
     },
     {
-     "id": "art-5",
+     "id": "philo-art-5",
      "niveau": 2,
      "kind": "gap",
-     "text": "Quel peintre a écrit : « L’art ne reproduit pas le visible ; il rend visible » ?",
+     "text": "Quel peintre a écrit : « L’art ne reproduit pas le visible ; il rend visible » ? Réponds par le nom de famille seul.",
      "points": 1,
      "answer": "Klee",
      "feedback": "Paul Klee affirme que l’art fait apparaître ce que la perception ordinaire laisse passer."
     },
     {
-     "id": "art-6",
+     "id": "philo-art-6",
      "niveau": 2,
      "kind": "choice",
      "text": "Quelle critique Hegel adresse-t-il à l’art qui copie simplement la nature ?",
@@ -5670,7 +5670,7 @@
      "answer": 2
     },
     {
-     "id": "art-7",
+     "id": "philo-art-7",
      "niveau": 2,
      "kind": "choice",
      "text": "Quel argument s’inspire de Bourdieu ?",
@@ -5684,7 +5684,7 @@
      "answer": 0
     },
     {
-     "id": "art-8",
+     "id": "philo-art-8",
      "niveau": 2,
      "kind": "boolean",
      "text": "Un objet utile ne peut jamais être une œuvre d’art.",
@@ -5693,7 +5693,7 @@
      "feedback": "Une porte sculptée, un pagne tissé ou un édifice peuvent servir et avoir une valeur esthétique propre."
     },
     {
-     "id": "art-9",
+     "id": "philo-art-9",
      "niveau": 3,
      "kind": "choice",
      "text": "« Ce roman raconte des faits inventés, donc il ment. » Quelle réponse est la plus juste ?",
@@ -5707,7 +5707,7 @@
      "answer": 1
     },
     {
-     "id": "art-10",
+     "id": "philo-art-10",
      "niveau": 3,
      "kind": "choice",
      "text": "Quel risque court une œuvre réduite à un message politique ?",
@@ -5721,7 +5721,7 @@
      "answer": 2
     },
     {
-     "id": "art-11",
+     "id": "philo-art-11",
      "niveau": 2,
      "kind": "open",
      "text": "Compare l’artisan et l’artiste, puis montre par un exemple que la limite peut être floue.",
@@ -5734,7 +5734,7 @@
      ]
     },
     {
-     "id": "art-12",
+     "id": "philo-art-12",
      "niveau": 3,
      "kind": "open",
      "text": "Propose un plan détaillé pour le sujet : « L’artiste doit-il être au service de la société ? »",
