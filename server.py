@@ -651,6 +651,7 @@ class Handler(BaseHTTPRequestHandler):
             "/lab.css": ("lab.css", "text/css"),
             "/": ("index.html", "text/html"),
             "/app.js": ("app.js", "text/javascript"),
+            "/answers.js": ("answers.js", "text/javascript"),
             "/style.css": ("style.css", "text/css"),
             "/catalog.json": ("catalog.json", "application/json"),
             "/example.json": ("example.json", "application/json"),

@@ -1,3 +1,4 @@
+import { acceptsAnswer } from "./answers.js";
 import { mountBank } from "./bank.js";
 import { mountLab } from "./lab.js";
 const experiments = {
@@ -564,8 +565,7 @@ function render() {
       btn("check", "Vérifier");
     on("check", () =>
       answer(
-        $("#response").value.trim().toLowerCase() ===
-          d.answer.trim().toLowerCase()
+        acceptsAnswer($("#response").value, d.answer, c.subject)
           ? d.answer
           : null,
       ),
