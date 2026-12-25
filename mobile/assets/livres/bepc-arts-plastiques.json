@@ -319,9 +319,9 @@
      "text": "Une affiche montre une goutte rouge, une croix rouge et le mot « Donner ». Quelle interprétation est la mieux justifiée ?",
      "points": 2,
      "options": [
-      "Le rouge signifie toujours la colère",
-      "Le rouge n’a aucun sens, c’est une décoration",
-      "Le rouge peut évoquer le sang, car il colore une goutte à côté du mot « Donner »"
+      "Le rouge signifie la colère, car c’est toujours son sens",
+      "Le rouge n’a pas de sens, car une couleur ne fait que décorer",
+      "Le rouge peut évoquer le sang, car il colore une goutte"
      ],
      "answer": 2,
      "feedback": "Une bonne interprétation s’appuie sur des indices visibles : ici la goutte, la croix et le mot."
@@ -1089,8 +1089,8 @@
      "points": 1,
      "options": [
       "vérifier l’ordre de lecture et la place des éléments",
-      "remplacer la recherche d’informations",
-      "choisir le prix de vente"
+      "éviter de faire relire le texte par quelqu’un",
+      "calculer le prix de vente du papier"
      ],
      "answer": 0,
      "feedback": "En pliant l’essai, on découvre les pages mal placées avant de réaliser la version finale."
@@ -1502,9 +1502,9 @@
      "text": "Quelle légende présente le mieux un masque dans une exposition ?",
      "points": 2,
      "options": [
-      "Objet primitif très étrange",
+      "Objet primitif très étrange, venu d’une tribu inconnue",
       "Masque en bois, région et usage indiqués par la notice",
-      "Masque africain, sans autre précision"
+      "Masque africain en bois, comme il y en a partout"
      ],
      "answer": 1,
      "feedback": "Une légende nomme la matière et donne une provenance et un usage vérifiés. Les autres jugent ou généralisent."
@@ -1848,8 +1848,8 @@
      "text": "Quel slogan demande un geste précis ?",
      "points": 1,
      "options": [
-      "L’eau, c’est la vie",
-      "Pensons à l’avenir",
+      "L’eau, c’est la vie de tous",
+      "Pensons à l’eau de demain",
       "Ferme le robinet après usage"
      ],
      "answer": 2,
@@ -1918,12 +1918,12 @@
      "text": "Comment savoir si une affiche sur les robinets a changé les habitudes ?",
      "points": 2,
      "options": [
-      "demander si l’affiche est jolie",
-      "mesurer la taille de l’affiche",
+      "demander aux élèves si l’affiche est jolie",
+      "compter les affiches collées dans l’établissement",
       "compter les robinets laissés ouverts avant et après"
      ],
      "answer": 2,
-     "feedback": "On vérifie le comportement visé. La beauté ou la taille ne prouvent pas un changement."
+     "feedback": "On vérifie le comportement visé. La beauté de l’affiche ou le nombre d’exemplaires ne prouvent pas un changement."
     },
     {
      "id": "bepc-ap-eau-equipements-11",
@@ -2270,8 +2270,8 @@
      "text": "Quelle phrase est la plus exacte ?",
      "points": 2,
      "options": [
-      "Des sculptures africaines ont fait partie des sources de Picasso, avec Cézanne et l’art ibérique",
-      "Le cubisme a été inventé par un seul masque",
+      "Des sculptures africaines ont compté parmi les sources de Picasso",
+      "Le cubisme vient d’un seul masque copié par Picasso",
       "Les arts africains n’ont eu aucun rapport avec l’art moderne"
      ],
      "answer": 0,

@@ -333,13 +333,13 @@
      "text": "Quelle suite remplit exactement une mesure à 2/4 ?",
      "points": 2,
      "options": [
-      "blanche, noire",
-      "noire, croche",
-      "deux noires, demi-soupir",
+      "blanche, soupir, demi-soupir, croche",
+      "noire, deux doubles croches, demi-soupir, croche",
+      "deux noires, demi-soupir, soupir",
       "quatre doubles croches, demi-soupir, croche"
      ],
      "answer": 3,
-     "feedback": "1 + 1/2 + 1/2 = 2 temps. Les autres suites valent 3 temps, 1,5 temps et 2,5 temps."
+     "feedback": "1 + 1/2 + 1/2 = 2 temps. Les autres suites valent 4 temps, 2,5 temps et 3,5 temps."
     },
     {
      "id": "bepc-mus-rythme-12",
@@ -1199,8 +1199,8 @@
      "text": "Dans un chant à deux voix, la seconde voix finit toujours par chanter la mélodie de la première. Quel travail est le plus utile ?",
      "points": 2,
      "options": [
-      "chanter plus vite et plus fort",
-      "supprimer la première voix",
+      "chanter tout de suite ensemble, plus vite et plus fort",
+      "demander aux deux groupes de chanter la première voix",
       "répéter chaque voix seule, puis les assembler lentement"
      ],
      "answer": 2,
@@ -1595,8 +1595,8 @@
      "points": 2,
      "options": [
       "demander l’accord des responsables et respecter leurs limites",
-      "filmer de loin sans rien dire",
-      "publier d’abord, demander ensuite"
+      "filmer de loin, sans rien dire, pour ne pas déranger",
+      "publier la vidéo d’abord et demander l’accord ensuite"
      ],
      "answer": 0,
      "feedback": "L’accord préalable protège les personnes et ce qui est réservé. Filmer en cachette ne supprime pas le problème."
@@ -1608,8 +1608,8 @@
      "text": "Dans une fiche d’écoute, quelle phrase est un fait vérifiable ?",
      "points": 2,
      "options": [
-      "Cette musique est bizarre",
-      "Le danseur est sûrement en colère",
+      "Cette musique est bizarre et trop longue",
+      "Le danseur est sûrement en colère contre le public",
       "Deux tambours et une flûte jouent pendant la danse"
      ],
      "answer": 2,
@@ -1897,9 +1897,9 @@
      "text": "Que finance l’impôt ?",
      "points": 1,
      "options": [
-      "seulement les fêtes privées",
+      "les fêtes privées de ceux qui le paient",
       "des services publics comme les écoles et les routes",
-      "uniquement les commerçants"
+      "les bénéfices des commerçants du quartier"
      ],
      "answer": 1,
      "feedback": "L’impôt alimente les ressources publiques, qui servent à des dépenses pour la collectivité."
@@ -1921,8 +1921,8 @@
      "points": 1,
      "options": [
       "je ne touche pas, je reviens sur mes pas et je préviens",
-      "je le déplace avec un bâton",
-      "je lance une pierre dessus"
+      "je le déplace avec un bâton pour dégager le chemin",
+      "je lance une pierre dessus, de loin, pour vérifier"
      ],
      "answer": 0,
      "feedback": "Un choc peut provoquer une explosion. S’éloigner par le même chemin et prévenir protège tout le monde."
@@ -1966,9 +1966,9 @@
      "text": "Pourquoi place-t-on souvent le message principal dans le refrain ?",
      "points": 1,
      "options": [
-      "il est toujours plus grave",
+      "il est toujours chanté plus grave que les couplets",
       "il revient plusieurs fois et se retient mieux",
-      "il ne contient pas de paroles"
+      "il ne contient pas de paroles, seulement une mélodie"
      ],
      "answer": 1,
      "feedback": "La répétition aide la mémoire."
@@ -1990,8 +1990,8 @@
      "points": 2,
      "options": [
       "changer son nom et son village, et obtenir l’accord nécessaire",
-      "donner son nom complet pour faire vrai",
-      "montrer son visage sur l’affiche"
+      "donner son nom complet pour que l’histoire paraisse vraie",
+      "montrer son visage sur l’affiche pour émouvoir le public"
      ],
      "answer": 0,
      "feedback": "On garde le sens du témoignage sans exposer l’enfant à un danger ou à une nouvelle souffrance."

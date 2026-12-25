@@ -321,9 +321,9 @@
      "text": "Avant un match de football, quelle fin d’échauffement est la plus adaptée ?",
      "points": 1,
      "options": [
-      "roulades sur un tapis",
+      "roulades et équilibres sur un tapis",
       "passes courtes et changements de direction",
-      "repos assis de dix minutes"
+      "repos assis de dix minutes à l’ombre"
      ],
      "answer": 1,
      "feedback": "La fin de l’échauffement reprend les gestes de l’activité. Une longue pause ferait perdre ses effets."
@@ -345,8 +345,8 @@
      "points": 1,
      "options": [
       "protéger la zone pour éviter un autre accident",
-      "le relever aussitôt",
-      "rentrer chez soi"
+      "le relever aussitôt et le faire marcher",
+      "courir chercher de l’eau sans prévenir"
      ],
      "answer": 0,
      "feedback": "Protéger vient avant alerter et secourir. Déplacer un blessé sans nécessité peut aggraver son état."
@@ -816,8 +816,8 @@
      "text": "Un sprinteur atteint 8 m/s à 40 m, puis passe la ligne à 6 m/s. Quel conseil est le plus juste ?",
      "points": 2,
      "options": [
-      "s’arrêter pile sur la ligne",
-      "viser un repère placé après la ligne et garder ses bras actifs",
+      "freiner pour s’arrêter sur la ligne",
+      "viser un repère placé après la ligne",
       "partir plus lentement"
      ],
      "answer": 1,
@@ -1219,8 +1219,8 @@
      "text": "Un élève maîtrise la roue une fois sur cinq. L’évaluation est demain. Quel choix est le plus sage ?",
      "points": 2,
      "options": [
-      "tenter la roue sans tapis",
-      "ajouter deux roues de plus",
+      "tenter la roue sans tapis ni pareur",
+      "ajouter deux roues pour impressionner",
       "présenter une roulade bien faite à sa place"
      ],
      "answer": 2,
@@ -1619,8 +1619,8 @@
      "points": 2,
      "options": [
       "Il est sorti trois fois de la zone",
-      "Il n’aime pas la lutte",
-      "Il est moins courageux"
+      "Il n’aime sûrement pas la lutte",
+      "Il est moins courageux que l’autre"
      ],
      "answer": 0,
      "feedback": "On peut compter les sorties. Les deux autres phrases jugent la personne."
@@ -1857,7 +1857,7 @@
        "title": "Essai non valable",
        "items": [
         "le pied dépasse la ligne d’appel",
-        "le sauteur revient en marchant dans le bac vers la ligne",
+        "le sauteur sort du bac plus près de la ligne d’appel que sa trace dans le sable",
         "au triple saut, l’ordre des appuis n’est pas respecté"
        ]
       },
@@ -2227,7 +2227,7 @@
         ],
         [
          "main",
-         "interdite volontairement aux joueurs de champ"
+         "un joueur de champ ne joue pas volontairement le ballon de la main ou du bras"
         ],
         [
          "carton jaune, carton rouge",
@@ -2364,8 +2364,8 @@
      "text": "Quand peut-on ramasser les poids ?",
      "points": 1,
      "options": [
-      "quand le professeur l’autorise, tous les lancers étant terminés",
-      "dès que son propre poids tombe",
+      "au signal du professeur, lancers terminés",
+      "dès que son propre poids a touché le sol",
       "entre deux lancers, en courant"
      ],
      "answer": 0,

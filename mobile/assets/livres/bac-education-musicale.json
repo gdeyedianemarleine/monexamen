@@ -345,9 +345,9 @@
      "text": "Quelle différence y a-t-il entre 3/4 et 6/8 ?",
      "points": 1,
      "options": [
-      "6/8 contient deux fois plus de croches",
+      "6/8 contient deux fois plus de croches que 3/4",
       "3/4 a trois temps binaires, 6/8 a deux temps ternaires",
-      "3/4 est toujours plus lent"
+      "3/4 est toujours joué plus lentement que 6/8"
      ],
      "answer": 1,
      "feedback": "Les deux mesures contiennent l’équivalent de six croches. C’est le groupement qui change."
@@ -387,9 +387,9 @@
      "text": "Quelle suite remplit exactement une mesure à 6/8 ?",
      "points": 2,
      "options": [
-      "noire, noire, croche",
-      "noire pointée, noire",
-      "blanche, noire, croche",
+      "noire, noire, deux doubles croches",
+      "noire pointée, croche, deux doubles croches",
+      "blanche, noire, deux doubles croches",
       "noire pointée, croche, deux doubles croches, croche"
      ],
      "answer": 3,
@@ -1594,9 +1594,9 @@
      "text": "Que désigne la drummologie ?",
      "points": 1,
      "options": [
-      "la fabrication des batteries",
+      "la fabrication des tambours et batteries",
       "l’étude des textes des tambours parleurs",
-      "un style de jazz"
+      "un style de jazz fondé sur la batterie"
      ],
      "answer": 1,
      "feedback": "On étudie ces textes comme des sources pour l’histoire et la pensée d’une société."
@@ -1618,8 +1618,8 @@
      "points": 1,
      "options": [
       "les hauteurs et le rythme des mots",
-      "la couleur des vêtements",
-      "le sens des couleurs"
+      "les accents du danseur seulement",
+      "la durée des gestes du public"
      ],
      "answer": 0,
      "feedback": "Le tambour aigu et le tambour grave reproduisent la mélodie de la parole."
@@ -1640,8 +1640,8 @@
      "text": "Pourquoi les messages tambourinés emploient-ils souvent de longues formules connues ?",
      "points": 1,
      "options": [
-      "pour fatiguer le musicien",
-      "pour cacher le rythme",
+      "pour montrer la résistance du musicien",
+      "pour que personne ne comprenne le message",
       "pour éviter de confondre des mots de même mélodie"
      ],
      "answer": 2,
@@ -1696,9 +1696,9 @@
      "text": "Pour utiliser un texte tambouriné comme source d’histoire, que doit faire le chercheur ?",
      "points": 2,
      "options": [
-      "le faire traduire, noter le contexte et le comparer à d’autres sources",
-      "le croire sans vérifier",
-      "ignorer les personnes qui le jouent"
+      "le faire traduire et le comparer à d’autres sources",
+      "le croire sans vérifier, car il est ancien",
+      "l’étudier sans consulter ceux qui le jouent"
      ],
      "answer": 0,
      "feedback": "Comme toute source, le texte se situe, se traduit avec des connaisseurs et se confronte à d’autres témoignages."
@@ -2155,9 +2155,9 @@
      "text": "Un producteur ralentit un échantillon, ajoute de l’écho et garde la même mélodie. Quelle description est exacte ?",
      "points": 2,
      "options": [
-      "la mélodie devient un silence",
-      "le tempo et la couleur sonore changent, la mélodie reste reconnaissable",
-      "seul le titre change"
+      "seule la mélodie change, le tempo reste le même",
+      "le tempo et le son changent, la mélodie reste reconnaissable",
+      "le timbre et le tempo restent exactement les mêmes"
      ],
      "answer": 1,
      "feedback": "Ralentir agit sur la vitesse, l’écho agit sur le son. L’ordre des notes demeure."
@@ -2598,9 +2598,9 @@
      "text": "Quelle conclusion d’écoute est la plus prudente ?",
      "points": 2,
      "options": [
-      "Cinq notes, donc c’est chinois",
-      "Dans cet extrait, la vièle et l’échelle rappellent une tradition chinoise, à vérifier avec la source",
-      "Toutes les musiques d’Asie se ressemblent"
+      "On entend cinq notes, donc la musique est chinoise",
+      "La vièle et l’échelle évoquent la Chine, à vérifier avec la source",
+      "C’est une musique d’Asie, elles se ressemblent toutes"
      ],
      "answer": 1,
      "feedback": "Elle cite des indices, reste limitée à l’extrait et prévoit une vérification."

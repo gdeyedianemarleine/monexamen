@@ -309,12 +309,12 @@
      "text": "Quelle propriété change surtout entre un rose pâle et un rouge pur ?",
      "points": 1,
      "options": [
-      "le format",
-      "le point de fuite",
+      "la teinte seule, qui devient bleue",
+      "le contraste chaud-froid",
       "la valeur et l’intensité"
      ],
      "answer": 2,
-     "feedback": "Le blanc éclaircit le rouge et diminue son intensité. Le format et le point de fuite concernent la composition."
+     "feedback": "Le blanc éclaircit le rouge et diminue son intensité. Les deux couleurs restent dans la famille du rouge."
     },
     {
      "id": "bac-ap-couleur-5",
@@ -803,9 +803,9 @@
      "text": "Dans une rue vue de face, les bords du trottoir se rejoignent plus haut que les toits des maisons, alors que l’observateur est debout sur le sol. Quelle correction convient ?",
      "points": 2,
      "options": [
-      "envoyer toutes ces fuyantes vers un même point de l’horizon, à hauteur d’œil",
-      "rendre les trottoirs parallèles sur la feuille",
-      "incliner les murs"
+      "envoyer ces fuyantes vers un même point, à hauteur d’œil",
+      "rendre les bords du trottoir parallèles sur la feuille",
+      "incliner les murs vers le milieu de la feuille"
      ],
      "answer": 0,
      "feedback": "Trottoirs et toits sont parallèles dans la réalité : ils ont le même point de fuite, placé à hauteur d’œil."
@@ -1612,9 +1612,9 @@
      "text": "Quelle accroche publicitaire s’appuie sur un avantage vérifiable ?",
      "points": 1,
      "options": [
-      "La lampe la plus aimée de l’univers",
-      "La lampe qui rend intelligent",
-      "Une lampe solaire qui éclaire 6 heures, durée mesurée en atelier"
+      "La lampe solaire la plus aimée de l’univers",
+      "La lampe solaire qui rend plus intelligent",
+      "Une lampe solaire testée : 6 heures d’éclairage"
      ],
      "answer": 2,
      "feedback": "Une durée mesurée peut se contrôler. Les deux autres phrases exagèrent."
@@ -2431,12 +2431,12 @@
      "text": "Dans la fonte à la cire perdue, que fait-on juste après avoir enrobé le modèle de cire avec de l’argile ?",
      "points": 1,
      "options": [
-      "on peint le métal",
+      "on peint le métal avant de le couler",
       "on chauffe pour faire sortir la cire",
-      "on polit la statue finie"
+      "on casse le moule pour sortir l’objet"
      ],
      "answer": 1,
-     "feedback": "La cire fond et laisse un vide. C’est dans ce vide que l’on verse le métal."
+     "feedback": "La cire fond et laisse un vide où l’on verse le métal. On casse le moule seulement à la fin."
     },
     {
      "id": "bac-ap-aires-culturelles-6",
