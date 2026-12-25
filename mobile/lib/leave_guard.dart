@@ -7,9 +7,13 @@ class LeaveGuard extends StatefulWidget {
       {super.key,
       required this.active,
       required this.message,
+      this.what = 'série',
       required this.child});
   final bool active;
   final String message;
+
+  /// Nom féminin de ce que l’élève quitte.
+  final String what;
   final Widget child;
   @override
   State<LeaveGuard> createState() => _LeaveGuardState();
@@ -55,7 +59,7 @@ class _LeaveGuardState extends State<LeaveGuard>
           _dialog = ctx;
           return AlertDialog(
               scrollable: true,
-              title: const Text('Quitter cette série ?'),
+              title: Text('Quitter cette ${widget.what} ?'),
               content: Text(widget.message),
               actions: [
                 TextButton(
@@ -68,7 +72,8 @@ class _LeaveGuardState extends State<LeaveGuard>
                         FilledButton.styleFrom(minimumSize: const Size(48, 48)),
                     autofocus: true,
                     onPressed: () => Navigator.pop(ctx, false),
-                    child: const Text('Continuer la série')),
+                    child: Text(
+                        'Continuer l${'aeéiou'.contains(widget.what[0]) ? '’' : 'a '}${widget.what}')),
               ]);
         });
     _asking = false;

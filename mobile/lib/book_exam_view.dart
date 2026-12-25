@@ -164,6 +164,7 @@ extension _BookExamView on _BookExamDeskState {
         },
         child: LeaveGuard(
             active: _active,
+            what: 'épreuve',
             message: _remember
                 ? 'Ta copie reste mémorisée sur ce téléphone, mais le chronomètre continue de tourner.'
                 : 'Ta copie n’est pas mémorisée : tes réponses seront perdues. Remets-la d’abord pour obtenir la correction.',

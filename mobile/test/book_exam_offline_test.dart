@@ -299,7 +299,7 @@ void main() {
     await t.tap(find.byType(BackButton));
     await t.pumpAndSettle();
     expect(find.textContaining('tes réponses seront perdues'), findsOneWidget);
-    await tap(t, 'Continuer la série');
+    await tap(t, 'Continuer l’épreuve');
     expect(find.textContaining('Question 1 sur'), findsOneWidget);
     await t.tap(find.byType(BackButton));
     await t.pumpAndSettle();
