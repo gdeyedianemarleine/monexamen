@@ -961,7 +961,7 @@
      "niveau": 3,
      "kind": "choice",
      "points": 2,
-     "text": "Welcher Satz ist richtig?",
+     "text": "Welcher Satz mit « gefallen » ist richtig?",
      "options": [
       "Die Häuser gefallen mir.",
       "Die Häuser gefällt mir.",
@@ -1427,7 +1427,7 @@
      "niveau": 2,
      "kind": "choice",
      "points": 1,
-     "text": "Welcher Satz ist richtig?",
+     "text": "Welcher Satz im Perfekt ist richtig?",
      "options": [
       "Wir sind zum Markt gegangen.",
       "Wir haben zum Markt gegangen.",
@@ -1485,7 +1485,7 @@
      "text": "Pourquoi dit-on « Er hat seine Oma besucht » et non « gebesucht » ?",
      "options": [
       "Parce que besuchen se conjugue avec sein.",
-      "Parce que besuchen finit par -ieren.",
+      "Parce que besuchen est un verbe terminé par -ieren.",
       "Parce que besuchen a un préfixe inséparable."
      ],
      "feedback": "Les verbes qui commencent par be-, ver-, er-, ent- ne prennent pas ge- au participe.",
@@ -1950,7 +1950,7 @@
      "niveau": 2,
      "kind": "choice",
      "points": 1,
-     "text": "Welcher Satz ist richtig?",
+     "text": "Welcher Satz mit « müssen » ist richtig?",
      "options": [
       "Du musst das Brot bezahlen.",
       "Du musst bezahlen das Brot.",
@@ -1977,7 +1977,7 @@
      "options": [
       "Das Handy war kaputt.",
       "Das Geld hat nicht gereicht.",
-      "Der Laden war geschlossen."
+      "Der Laden war schon geschlossen."
      ],
      "feedback": "Nicht genug Geld signifie « pas assez d’argent » ; reichen, suffire.",
      "answer": 1
@@ -2442,7 +2442,7 @@
      "niveau": 2,
      "kind": "choice",
      "points": 1,
-     "text": "Welcher Satz ist richtig?",
+     "text": "Welcher Satz mit « wenn » ist richtig?",
      "options": [
       "Wenn es regnet, wir bleiben hier.",
       "Wenn es regnet, bleiben wir hier.",
@@ -3488,7 +3488,7 @@
      "options": [
       "Leider kann ich nicht kommen.",
       "Ich komme bestimmt.",
-      "Ich habe keine Einladung."
+      "Ich habe keine Einladung bekommen."
      ],
      "feedback": "Leider exprime le regret, et la phrase indique que l’on ne peut pas venir.",
      "answer": 0
@@ -3498,7 +3498,7 @@
      "niveau": 3,
      "kind": "choice",
      "points": 2,
-     "text": "Welcher Satz ist richtig?",
+     "text": "Welcher Satz mit « stellen » ist richtig?",
      "options": [
       "Er stellt die Flasche auf dem Tisch.",
       "Er stellt die Flasche auf den Tisch.",
@@ -3897,7 +3897,7 @@
         ],
         [
          "Exprimer une préférence",
-         "Ich lese lieber, als fernzusehen."
+         "Ich gehe lieber zu Fuß als mit dem Bus."
         ],
         [
          "Dire ce qui était différent",
