@@ -12,6 +12,7 @@ import 'package:mission_reader/library.dart';
 import 'package:mission_reader/library_covers.dart';
 import 'package:mission_reader/library_progress.dart';
 import 'package:mission_reader/library_scope.dart' show seriesNames, seriesOf;
+import 'package:mission_reader/series.dart' show bacSeries;
 import 'package:mission_reader/library_search.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -141,6 +142,36 @@ void main() {
             'ne suivent pas forcément le programme de la série E'),
         findsOneWidget);
   });
+
+  testWidgets('Tous les livres : rayons et sommaires sans débordement',
+      (t) async {
+    final books = [
+      for (final f in Directory('assets/livres').listSync())
+        if (f.path.endsWith('.json')) read(f.path)
+    ];
+    for (final (size, scale) in [
+      (const Size(320, 568), 1.6),
+      (const Size(375, 812), 1.0),
+      (const Size(1280, 800), 1.0),
+    ]) {
+      for (final (exam, series) in [
+        ('BEPC', ''),
+        for (final s in bacSeries) ('BAC', s),
+      ]) {
+        final s = scope(exam, series).withBooks(books);
+        await show(t, page(s, books), size: size, scale: scale);
+        expect(t.takeException(), isNull, reason: '$exam $series $size');
+        await t.drag(find.byType(Scrollable).first, const Offset(0, -9000));
+        await t.pumpAndSettle();
+        expect(t.takeException(), isNull, reason: '$exam $series $size, bas');
+        for (final b in s.shelf) {
+          await show(t, BookPage(s, b), size: size, scale: scale);
+          expect(t.takeException(), isNull,
+              reason: '${b.subject} $exam $series $size');
+        }
+      }
+    }
+  }, timeout: const Timeout(Duration(minutes: 5)));
 
   testWidgets('Une lecture impossible des livres laisse les leçons', (t) async {
     var broken = true;
