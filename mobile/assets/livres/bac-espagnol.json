@@ -1168,6 +1168,14 @@
     {
      "verbe": "Raconter",
      "contenu": "une rencontre sans caricature"
+    },
+    {
+     "verbe": "Reconnaître",
+     "contenu": "des faits historiques, géographiques, socioculturels et politiques de l’Espagne, de l’Amérique hispanique et de la Guinée équatoriale"
+    },
+    {
+     "verbe": "Analyser",
+     "contenu": "et comparer ces réalités sans généraliser"
     }
    ],
    "situation": "Une exposition du lycée de Grand-Lahou s’intitule « Dos orillas ». Un panneau affirme que l’espagnol n’a aucun lien avec l’Afrique. Les élèves cherchent des faits : une langue officielle, des musiques, des échanges, des migrations. Comment les présenter ?",
@@ -1405,6 +1413,125 @@
      ]
     },
     {
+     "title": "Découvrir : l’Espagne",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Quelques dates",
+       "rows": [
+        [
+         "Fecha",
+         "Hecho"
+        ],
+        [
+         "1492",
+         "Cristóbal Colón llega a América; fin del reino musulmán de Granada"
+        ],
+        [
+         "1936-1939",
+         "Guerra Civil española"
+        ],
+        [
+         "1939-1975",
+         "dictadura del general Franco"
+        ],
+        [
+         "1978",
+         "Constitución democrática"
+        ],
+        [
+         "1986",
+         "entrada en la Comunidad Económica Europea"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "title": "Un Estado de autonomías",
+       "text": "España ocupa la mayor parte de la península ibérica, con las islas Baleares y las Canarias. En 2026 tiene unos cincuenta millones de habitantes. Es una monarquía parlamentaria: el rey es el jefe del Estado, pero el presidente del Gobierno dirige la política. El país tiene diecisiete comunidades autónomas y dos ciudades autónomas, Ceuta y Melilla, situadas en el norte de África. El turismo es muy importante para su economía. Junto al castellano, algunas comunidades reconocen también el catalán, el gallego o el euskera."
+      },
+      {
+       "type": "exemple",
+       "title": "Expliquer le mot « autonomía »",
+       "text": "Explica qué es una comunidad autónoma.",
+       "items": [
+        "Elle a son parlement et son gouvernement.",
+        "Elle gère des domaines comme l’école ou la santé, dans le cadre de la Constitution.",
+        "Réponse : Una comunidad autónoma tiene su parlamento y su gobierno, pero forma parte de España."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Découvrir : l’Amérique hispanique et la Guinée équatoriale",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Comparer deux espaces",
+       "rows": [
+        [
+         "Aspecto",
+         "América hispánica",
+         "Guinea Ecuatorial"
+        ],
+        [
+         "Historia",
+         "civilizaciones azteca, maya e inca; colonización española; independencias, sobre todo en el siglo XIX",
+         "colonia española; independencia el 12 de octubre de 1968"
+        ],
+        [
+         "Geografía",
+         "los Andes, la Amazonia, el Caribe, grandes ciudades",
+         "una parte continental, Río Muni, y varias islas, como Bioko y Annobón"
+        ],
+        [
+         "Sociedad",
+         "lenguas indígenas como el quechua o el guaraní, junto al español",
+         "pueblos fang, bubi, ndowé; español, lengua principal de la escuela"
+        ],
+        [
+         "Economía",
+         "minas, petróleo, café, soja, turismo",
+         "petróleo y gas"
+        ],
+        [
+         "Política",
+         "sobre todo repúblicas presidenciales",
+         "república presidencial"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "L’Amérique hispanique n’est pas un bloc. Le Mexique et l’Argentine sont des États fédéraux, la Bolivie et le Paraguay n’ont pas d’accès direct à la mer, et chaque pays a son histoire."
+      },
+      {
+       "type": "attention",
+       "text": "Un décret de janvier 2026 a fait de Ciudad de la Paz, sur le continent, la capitale de la Guinée équatoriale. Malabo, sur l’île de Bioko, l’était auparavant : date donc ton information."
+      },
+      {
+       "type": "methode",
+       "title": "Analyser une réalité",
+       "items": [
+        "Nomme le pays et l’aspect : histoire, géographie, société ou politique.",
+        "Donne un fait daté ou localisé.",
+        "Compare avec un autre pays : mientras que, en cambio, igual que.",
+        "Conclus sans généraliser : en este caso, en algunas regiones."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Comparer deux systèmes politiques",
+       "text": "Compara España y México.",
+       "items": [
+        "España : monarquía parlamentaria. México : república federal.",
+        "Mientras que oppose les deux.",
+        "Réponse : España es una monarquía parlamentaria, mientras que México es una república federal."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Écrire : raconter une rencontre",
      "blocks": [
       {
@@ -1438,7 +1565,9 @@
     "Tan + adjectif + como ; tanto, -a, -os, -as + nom + como.",
     "Cuyo s’accorde avec la chose possédée et refuse l’article.",
     "Après une préposition, quien représente une personne.",
-    "Décris un groupe précis, jamais un peuple entier."
+    "Décris un groupe précis, jamais un peuple entier.",
+    "Espagne : monarchie parlementaire, Constitution de 1978, 17 communautés autonomes.",
+    "Guinée équatoriale : indépendance le 12 octobre 1968."
    ],
    "glossaire": [
     {
@@ -1452,6 +1581,10 @@
     {
      "mot": "Orilla",
      "sens": "Rive d’un fleuve ou rivage de la mer."
+    },
+    {
+     "mot": "Comunidad autónoma",
+     "sens": "Région d’Espagne dotée d’un parlement et d’un gouvernement."
     }
    ],
    "exercices": [
@@ -1608,6 +1741,55 @@
       "Me gustaría hablar con un joven cubano para saber más.",
       "Vérifie : cuyo + puerto (masculin), tan + adjectif + como."
      ]
+    },
+    {
+     "id": "espagnol-mundo-africa-14",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "¿Cuál es el sistema político de España?",
+     "options": [
+      "una república presidencial",
+      "una monarquía absoluta",
+      "una confederación de repúblicas",
+      "una monarquía parlamentaria"
+     ],
+     "answer": 3,
+     "feedback": "Le roi est chef de l’État, mais le Parlement contrôle le gouvernement. La Constitution date de 1978."
+    },
+    {
+     "id": "espagnol-mundo-africa-15",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "¿Cuántas comunidades autónomas tiene España, sin contar Ceuta y Melilla? Escribe el número en cifras.",
+     "answer": "17",
+     "feedback": "L’Espagne compte 17 communautés autonomes et 2 villes autonomes."
+    },
+    {
+     "id": "espagnol-mundo-africa-16",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "Guinea Ecuatorial fue una colonia española hasta 1968.",
+     "answer": 0,
+     "feedback": "Son indépendance date du 12 octobre 1968."
+    },
+    {
+     "id": "espagnol-mundo-africa-17",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Compara en unas 100 palabras dos países hispánicos: elige dos aspectos (historia, geografía, sociedad o política) y emplea « mientras que » y « en cambio ».",
+     "solution": [
+      "España y México comparten una lengua, pero no la misma historia política.",
+      "España es una monarquía parlamentaria, mientras que México es una república federal.",
+      "España ocupa gran parte de la península ibérica; en cambio, México está en América y limita con Estados Unidos.",
+      "En México se hablan muchas lenguas indígenas, como el náhuatl.",
+      "En España, algunas comunidades reconocen también el catalán, el gallego o el euskera.",
+      "En los dos países, por lo tanto, el español convive con otras lenguas.",
+      "Vérifie : deux aspects, un fait exact pour chaque pays, une conclusion prudente."
+     ]
     }
    ],
    "evaluation": {
@@ -1697,6 +1879,10 @@
     {
      "verbe": "Employer",
      "contenu": "les verbes introducteurs avec nuance"
+    },
+    {
+     "verbe": "Rectifier, rappeler et résumer",
+     "contenu": "une information"
     }
    ],
    "situation": "Le journal du lycée d’Agnibilékrou publie l’interview d’une ancienne élève devenue vétérinaire. La place est limitée : il faut résumer ses réponses au discours indirect, sans trahir ses paroles. Que deviennent les temps, les pronoms et les repères ?",
@@ -1924,6 +2110,59 @@
      ]
     },
     {
+     "title": "Communiquer : rectifier, rappeler, résumer une information",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "En español"
+        ],
+        [
+         "Décrire",
+         "Se trata de… / Consiste en…"
+        ],
+        [
+         "Relater",
+         "Todo empezó cuando… / Al final…"
+        ],
+        [
+         "Rectifier",
+         "No fue el lunes, sino el martes. / Mejor dicho, …"
+        ],
+        [
+         "Rappeler",
+         "Le recuerdo que la reunión es a las tres. / Como ya he dicho, …"
+        ],
+        [
+         "Résumer",
+         "En pocas palabras, … / En resumen, …"
+        ],
+        [
+         "Faire répéter",
+         "¿Podría repetir la fecha, por favor?"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Corriger une information fausse",
+       "text": "« La visita es el jueves. » En réalité, elle a lieu le vendredi. Rectifica.",
+       "items": [
+        "On nie l’erreur, puis on donne le fait exact.",
+        "Sino introduit la correction après une négation.",
+        "Réponse : La visita no es el jueves, sino el viernes."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Recordar algo a alguien = rappeler quelque chose à quelqu’un. Acordarse de algo = se souvenir de quelque chose. Recordar peut aussi signifier se souvenir : Recuerdo aquel día."
+      }
+     ]
+    },
+    {
      "title": "Écrire : un article d’information",
      "blocks": [
       {
@@ -1957,7 +2196,8 @@
     "Futur → conditionnel ; indefinido et perfecto → pluscuamperfecto.",
     "Question fermée : preguntar si ; question ouverte : mot interrogatif accentué.",
     "Ordre rapporté : que + subjonctif.",
-    "Un article répond à qué, quién, cuándo, dónde, cómo, por qué."
+    "Un article répond à qué, quién, cuándo, dónde, cómo, por qué.",
+    "Rectifier : no… sino…"
    ],
    "glossaire": [
     {
@@ -2125,6 +2365,30 @@
       "El periodista le pidió que les contara su mejor recuerdo.",
       "Vérifie : si, había atendido, descansaría, contara et repères déplacés."
      ]
+    },
+    {
+     "id": "espagnol-estilo-indirecto-14",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Rectifica con una sola palabra: El tren no sale a las seis, ___ a las siete.",
+     "answer": "sino",
+     "feedback": "Après une négation, sino introduit l’information exacte."
+    },
+    {
+     "id": "espagnol-estilo-indirecto-15",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "¿Qué frase recuerda una información ya dada?",
+     "options": [
+      "¿A qué hora cierra la puerta esta tarde?",
+      "Quizás la puerta cierre un poco más tarde.",
+      "Le recuerdo que la puerta cierra a las ocho.",
+      "La puerta es muy grande y es de madera roja."
+     ],
+     "answer": 2,
+     "feedback": "Le recuerdo que… = je vous rappelle que…"
     }
    ],
    "evaluation": {
@@ -2213,6 +2477,14 @@
     {
      "verbe": "Rédiger",
      "contenu": "un essai argumenté"
+    },
+    {
+     "verbe": "Exprimer",
+     "contenu": "la capacité et l’incapacité, la certitude et l’incertitude"
+    },
+    {
+     "verbe": "Approuver ou désapprouver",
+     "contenu": "une conduite"
     }
    ],
    "situation": "Deux équipes du lycée de Tengrela débattent : « Las redes sociales nos separan. » L’une affirme, l’autre doute. En espagnol, passer de « creo que » à « no creo que » change le mode du verbe. Comment exprimer précisément ce degré de certitude ?",
@@ -2417,6 +2689,64 @@
      ]
     },
     {
+     "title": "Communiquer : capacité, certitude, approbation",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "En español"
+        ],
+        [
+         "Capacité",
+         "Soy capaz de hacerlo. / Sé nadar. / Puedo ayudar."
+        ],
+        [
+         "Incapacité",
+         "No soy capaz de hablar en público. / Me resulta imposible."
+        ],
+        [
+         "Certitude",
+         "Estoy seguro de que ganarán. / Sin duda, …"
+        ],
+        [
+         "Incertitude",
+         "No estoy seguro de que ganen. / Puede que ganen."
+        ],
+        [
+         "Approuver",
+         "Me parece muy bien. / Apruebo su decisión."
+        ],
+        [
+         "Désapprouver",
+         "Me parece mal que mientan. / Desapruebo esa conducta."
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Mode après seguro",
+       "text": "Estoy seguro de que + indicatif : le fait est certain. No estoy seguro de que + subjonctif : le fait est douteux. Puede que demande toujours le subjonctif."
+      },
+      {
+       "type": "attention",
+       "text": "Saber + infinitif exprime un savoir-faire appris : Sé conducir. Poder + infinitif exprime une possibilité du moment : Hoy no puedo conducir, estoy cansado."
+      },
+      {
+       "type": "exemple",
+       "title": "Passer de la certitude au doute",
+       "text": "Transforma: « Estoy seguro de que el jugador se cura pronto. »",
+       "items": [
+        "La négation supprime la certitude.",
+        "Se cura devient se cure, au présent du subjonctif.",
+        "Réponse : No estoy seguro de que el jugador se cure pronto."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Écrire : un essai argumenté",
      "blocks": [
       {
@@ -2449,7 +2779,8 @@
     "Dudar que et es importante que demandent le subjonctif.",
     "Pero nuance ; sino corrige une négation.",
     "Une concession précède souvent une objection : es verdad que…, pero…",
-    "Estoy convencido de que, mais pienso que."
+    "Estoy convencido de que, mais pienso que.",
+    "Estoy seguro de que + indicatif ; no estoy seguro de que + subjonctif."
    ],
    "glossaire": [
     {
@@ -2619,6 +2950,30 @@
       "En definitiva, no falta interés, sino acceso.",
       "Vérifie : sea et propongan au subjonctif, compran à l’indicatif, sino que devant un verbe conjugué."
      ]
+    },
+    {
+     "id": "espagnol-opinion-14",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Aprendiste a nadar de niño. ¿Qué dices?",
+     "options": [
+      "Conozco nadar.",
+      "Sé nadar.",
+      "Soy nadar.",
+      "Hay que nadar."
+     ],
+     "answer": 1,
+     "feedback": "Saber + infinitif : savoir faire quelque chose. Conocer ne se construit pas avec un infinitif."
+    },
+    {
+     "id": "espagnol-opinion-15",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Conjugue au mode qui convient, en un mot : Puede que el equipo (ganar) ___ mañana.",
+     "answer": "gane",
+     "feedback": "Puede que est toujours suivi du subjonctif."
     }
    ],
    "evaluation": {
@@ -2709,6 +3064,14 @@
     {
      "verbe": "Prendre",
      "contenu": "la parole pour encourager un groupe"
+    },
+    {
+     "verbe": "Exprimer et justifier",
+     "contenu": "la peur, la pitié, la reconnaissance, l’intention, la surprise, l’admiration et le mécontentement"
+    },
+    {
+     "verbe": "Employer",
+     "contenu": "la condition irréelle avec si + imparfait du subjonctif"
     }
    ],
    "situation": "À la fin de l’année, une élève de Béoumi doit parler au nom de sa classe. Un camarade gravement malade a manqué plusieurs mois. Elle veut dire la peine de tous, puis l’espoir, sans grands mots vides. Quels verbes portent ces sentiments ?",
@@ -2933,6 +3296,87 @@
      ]
     },
     {
+     "title": "Communiquer : nommer tous ses états d’âme",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les états d’âme",
+       "rows": [
+        [
+         "État",
+         "En español"
+        ],
+        [
+         "Peur",
+         "Tengo miedo de perder. / Temo que llueva."
+        ],
+        [
+         "Pitié, compassion",
+         "Me da lástima. / Comparto su dolor."
+        ],
+        [
+         "Goût, préférence",
+         "Me encanta esta casa. / Prefiero la más pequeña."
+        ],
+        [
+         "Reconnaissance",
+         "Le agradezco su ayuda. / Estoy muy agradecida."
+        ],
+        [
+         "Intention",
+         "Tengo la intención de mudarme. / Pienso estudiar Derecho."
+        ],
+        [
+         "Surprise",
+         "¡Qué sorpresa! / Me extraña que no conteste."
+        ],
+        [
+         "Admiration",
+         "¡Qué casa tan bonita! / Admiro su valor."
+        ],
+        [
+         "Mécontentement",
+         "Estoy harto de esperar. / Me molesta que griten."
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Le subjonctif après une réaction",
+       "text": "Temo que, me extraña que, me molesta que demandent le subjonctif, car le verbe exprime une réaction. Avec le même sujet, on emploie l’infinitif : Temo llegar tarde."
+      },
+      {
+       "type": "exemple",
+       "title": "Remercier et justifier",
+       "text": "Una familia recibe una casa nueva. Expresa agradecimiento y justifícalo.",
+       "items": [
+        "Agradecer se construit avec un nom, sans préposition : Les agradecemos esta casa.",
+        "La raison suit porque.",
+        "Réponse : Les agradecemos esta casa, porque ahora nuestros hijos tienen un lugar tranquilo para estudiar."
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "La condition irréelle",
+       "text": "Si + imparfait du subjonctif, conditionnel : Si tuviera dinero, compraría una casa. La personne n’a pas d’argent : c’est un rêve."
+      },
+      {
+       "type": "exemple",
+       "title": "Construire une condition irréelle",
+       "text": "« No tengo tiempo. No viajo. » Une las frases con « si ».",
+       "items": [
+        "Tener à l’imparfait du subjonctif : tuviera.",
+        "Viajar au conditionnel : viajaría.",
+        "Réponse : Si tuviera tiempo, viajaría."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Jamais de conditionnel juste après si dans une hypothèse : « si tendría » est une faute."
+      }
+     ]
+    },
+    {
      "title": "Écrire : une allocution courte",
      "blocks": [
       {
@@ -2970,7 +3414,8 @@
     "Ojalá + présent : souhait possible ; + imparfait : souhait irréel ; + hubiera + participe : regret.",
     "Même sujet → infinitif : Espero aprobar.",
     "Imparfait du subjonctif : ellos à l’indefinido, -ron remplacé par -ra.",
-    "¡Que + subjonctif! formule un vœu direct."
+    "¡Que + subjonctif! formule un vœu direct.",
+    "Si tuviera tiempo, viajaría : condition irréelle."
    ],
    "glossaire": [
     {
@@ -2984,6 +3429,10 @@
     {
      "mot": "Suspender",
      "sens": "Échouer à un examen ; aprobar signifie le réussir."
+    },
+    {
+     "mot": "Agradecer",
+     "sens": "Remercier, être reconnaissant de."
     }
    ],
    "exercices": [
@@ -3140,6 +3589,39 @@
       "Escríbeme cuando llegues. ¡Que te vaya muy bien!",
       "Vérifie : vayas, encuentres, guste, pudiéramos, llegues au subjonctif."
      ]
+    },
+    {
+     "id": "espagnol-deseos-esperanza-14",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "¿Qué expresa « Le agradezco su ayuda »?",
+     "options": [
+      "la reconnaissance",
+      "la peur",
+      "le mécontentement",
+      "la surprise"
+     ],
+     "answer": 0,
+     "feedback": "Agradecer = remercier : la phrase dit la reconnaissance."
+    },
+    {
+     "id": "espagnol-deseos-esperanza-15",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Conjugue au présent du subjonctif, en un mot : Me molesta que los vecinos (gritar) ___ de noche.",
+     "answer": "griten",
+     "feedback": "Me molesta que exprime une réaction et demande le subjonctif."
+    },
+    {
+     "id": "espagnol-deseos-esperanza-16",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Conjugue à l’imparfait du subjonctif, forme en -ra, en un mot : Si yo (tener) ___ alas, volaría.",
+     "answer": "tuviera",
+     "feedback": "Ellos tuvieron → tuvie- + ra = tuviera. Le conditionnel volaría suit la condition irréelle."
     }
    ],
    "evaluation": {
@@ -3231,6 +3713,14 @@
     {
      "verbe": "Placer",
      "contenu": "les pronoms compléments"
+    },
+    {
+     "verbe": "Solliciter, interpeller et prévenir",
+     "contenu": "une personne"
+    },
+    {
+     "verbe": "Persuader ou dissuader",
+     "contenu": "en justifiant l’ordre ou le conseil"
     }
    ],
    "situation": "Un hôpital reçoit des bénévoles hispanophones. Les élèves du lycée de Daoukro traduisent les consignes d’accueil : on dit « tú » à un volontaire de son âge, « usted » à un visiteur, et l’on ne donne pas un conseil comme un ordre. Comment choisir ?",
@@ -3440,6 +3930,67 @@
      ]
     },
     {
+     "title": "Communiquer : solliciter, prévenir, persuader, dissuader",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "En español"
+        ],
+        [
+         "Interpeller",
+         "¡Oiga, por favor! / ¡Oye, Marta!"
+        ],
+        [
+         "Donner une consigne",
+         "Lávense las manos con jabón."
+        ],
+        [
+         "Solliciter",
+         "¿Podría ayudarme? / Le ruego que me escuche."
+        ],
+        [
+         "Prévenir",
+         "¡Cuidado! / Le advierto que el suelo está mojado."
+        ],
+        [
+         "Persuader",
+         "Hazlo: vas a ganar tiempo. / Vale la pena."
+        ],
+        [
+         "Dissuader",
+         "No vale la pena. / Te desaconsejo que salgas."
+        ],
+        [
+         "Justifier",
+         "…porque así proteges a tu familia."
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "title": "Un cartel contra el ébola",
+       "text": "El ébola se transmite por contacto directo con la sangre u otros líquidos de una persona enferma o fallecida. Lávese las manos con agua y jabón. No toque a una persona que tenga síntomas. Si tiene fiebre después de un contacto de riesgo, avise rápidamente a un centro de salud. No crea los rumores: pregunte a un profesional."
+      },
+      {
+       "type": "attention",
+       "text": "Advertir que + indicatif signale un danger : Te advierto que hay hielo. Rogar que et pedir que demandent le subjonctif : Le ruego que espere."
+      },
+      {
+       "type": "exemple",
+       "title": "Persuader puis dissuader",
+       "text": "Un amigo quiere viajar de noche en moto. Disuádelo y proponle otra solución.",
+       "items": [
+        "Dissuader : Te desaconsejo que viajes de noche, porque la carretera no tiene luz.",
+        "Persuader : Sal mañana temprano: vas a llegar descansado."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Écrire : une réponse au courrier des lecteurs",
      "blocks": [
       {
@@ -3473,7 +4024,8 @@
     "Usted et ustedes empruntent toujours leurs formes au subjonctif.",
     "Pronoms collés après l’affirmatif, placés avant le verbe au négatif.",
     "Aconsejar que, recomendar que + subjonctif.",
-    "Deberías et yo que tú + conditionnel adoucissent le conseil."
+    "Deberías et yo que tú + conditionnel adoucissent le conseil.",
+    "Rogar que, desaconsejar que + subjonctif ; advertir que + indicatif pour un danger."
    ],
    "glossaire": [
     {
@@ -3487,6 +4039,10 @@
     {
      "mot": "Yo que tú",
      "sens": "À ta place ; suivi du conditionnel."
+    },
+    {
+     "mot": "Advertir",
+     "sens": "Prévenir d’un danger, avertir."
     }
    ],
    "exercices": [
@@ -3641,6 +4197,30 @@
       "Avec vosotros : Entrad, leed, lavaos, no comáis, no toquéis, no corráis, os aconsejamos que llevéis, es mejor que trabajéis.",
       "Vérifie : garde la même personne du début à la fin."
      ]
+    },
+    {
+     "id": "espagnol-orden-consejo-14",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "¿Qué frase sirve para disuadir?",
+     "options": [
+      "Te aconsejo que salgas ahora mismo.",
+      "¿Podrías salir conmigo ahora mismo?",
+      "Vale la pena salir de casa ahora.",
+      "Te desaconsejo que salgas ahora."
+     ],
+     "answer": 3,
+     "feedback": "Desaconsejar = déconseiller. Vale la pena encourage au contraire."
+    },
+    {
+     "id": "espagnol-orden-consejo-15",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Conjugue au présent du subjonctif, en un mot : Señora, le ruego que (esperar) ___ un momento.",
+     "answer": "espere",
+     "feedback": "Rogar que demande le subjonctif ; avec usted : espere."
     }
    ],
    "evaluation": {
@@ -3727,6 +4307,14 @@
     {
      "verbe": "Réviser",
      "contenu": "ses fautes les plus fréquentes"
+    },
+    {
+     "verbe": "Choisir",
+     "contenu": "entre converser, interviewer, exposer et faire une requête"
+    },
+    {
+     "verbe": "Rédiger",
+     "contenu": "une requête formelle"
     }
    ],
    "situation": "Au lycée de Bongouanou, un élève connaît bien les verbes, mais son exposé est une lecture monotone et son essai n’a pas de plan. Le jury d’entraînement lui donne dix minutes de préparation. Quelle méthode transforme des idées dispersées en parole claire ?",
@@ -3942,6 +4530,69 @@
      ]
     },
     {
+     "title": "Choisir sa technique : converser, interviewer, exposer, demander",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Quatre techniques",
+       "rows": [
+        [
+         "Técnica",
+         "Objetivo",
+         "Marca"
+        ],
+        [
+         "conversar",
+         "échanger librement",
+         "turnos cortos, reacciones: ¿De verdad?"
+        ],
+        [
+         "entrevistar",
+         "obtenir des informations",
+         "preguntas preparadas y abiertas"
+        ],
+        [
+         "exponer",
+         "expliquer un sujet à un public",
+         "plan, ejemplos, conclusión"
+        ],
+        [
+         "hacer una petición",
+         "obtenir une aide ou un service",
+         "tono formal, motivo, agradecimiento"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Rédiger une requête",
+       "items": [
+        "Salue la personne : Estimado señor director:",
+        "Présente-toi en une phrase.",
+        "Formule ta demande : Le solicito… / Le ruego que…",
+        "Donne un motif précis et une date.",
+        "Remercie et signe : Agradeciéndole su atención, le saluda atentamente…"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Une requête modèle",
+       "text": "Pide una sala para una charla de prevención. Los nombres son inventados.",
+       "items": [
+        "Estimado señor director:",
+        "Somos los alumnos del Club de Español del instituto.",
+        "Le solicitamos una sala el viernes 6 de marzo de 2026, a las diez, para una charla sobre la prevención del VIH.",
+        "Una enfermera del centro de salud contestará a las preguntas de los alumnos.",
+        "Agradeciéndole su atención, le saluda atentamente, Paul Koné, presidente del club"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Le message doit informer sans juger : le VIH se transmet par le sang, par des rapports sexuels non protégés et de la mère à l’enfant, pas par une poignée de main."
+      }
+     ]
+    },
+    {
      "title": "Écrire et se relire",
      "blocks": [
       {
@@ -4004,7 +4655,8 @@
     "Un résumé est fidèle, court, reformulé et sans opinion personnelle.",
     "À l’oral, note des mots-clés et annonce ton plan.",
     "Propone que, comme quiere que, demande le subjonctif.",
-    "Relis cinq fois, avec un seul objectif à chaque passage."
+    "Relis cinq fois, avec un seul objectif à chaque passage.",
+    "Requête : salutation, demande, motif, remerciement."
    ],
    "glossaire": [
     {
@@ -4022,6 +4674,10 @@
     {
      "mot": "Ensayar",
      "sens": "S’entraîner, répéter avant une présentation."
+    },
+    {
+     "mot": "Petición",
+     "sens": "Requête, demande."
     }
    ],
    "exercices": [
@@ -4178,6 +4834,36 @@
       "Para terminar, creo que la amistad necesita tiempo y respeto. ¿Tenéis alguna pregunta?",
       "Vérifie : plan annoncé, mots-clés réutilisés, aunque + subjonctif pour une éventualité."
      ]
+    },
+    {
+     "id": "espagnol-tecnicas-expresion-14",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Quieres obtener informaciones de una enfermera para un artículo. ¿Qué técnica eliges?",
+     "options": [
+      "la petición",
+      "la exposición",
+      "la entrevista",
+      "la descripción"
+     ],
+     "answer": 2,
+     "feedback": "Une interview obtient des informations par des questions préparées."
+    },
+    {
+     "id": "espagnol-tecnicas-expresion-15",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "¿Qué frase conviene en una petición formal?",
+     "options": [
+      "Dame una cita para el lunes, porfa.",
+      "Le solicito una cita para el lunes.",
+      "Oye, quiero verte el lunes sin falta.",
+      "Nos vemos el lunes, ¿vale, amigo mío?"
+     ],
+     "answer": 1,
+     "feedback": "Solicitar et le marquent le registre formel."
     }
    ],
    "evaluation": {
