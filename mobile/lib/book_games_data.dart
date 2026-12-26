@@ -36,7 +36,7 @@ class Recipe {
 }
 
 const askLevels = ['Fixation', 'Renforcement', 'Approfondissement'];
-const sprintLeast = 8, termLeast = 5, recipeLeast = 3, duelLeast = 8;
+const sprintLeast = 8, termLeast = 4, recipeLeast = 2, duelLeast = 8;
 const quizLength = 15;
 
 /// Deux questions de réserve, pour le joker et une interruption.
@@ -69,6 +69,29 @@ List<int> stepRanks(List<String> steps) {
             : ranks.last + 1);
   }
   return ranks;
+}
+
+final _logical = RegExp(
+    r"^(donc|d'ou|ainsi|alors|or|d'apres|par consequent|on obtient|on en deduit|"
+    r"on conclut|finalement|ensuite|puis|enfin|il reste)(?![a-z])");
+
+/// Un exemple n’a un ordre certain que si chaque étape s’appuie sur la
+/// précédente : mot de liaison, ou nombre nouveau aussitôt réutilisé.
+/// Trois constats indépendants (cos, sin, tan) ne se rangent pas.
+bool isChain(String goal, List<String> steps) {
+  Set<String> numbers(String s) => {
+        for (final m in RegExp(r'\d+(?: \d{3})*(?:,\d+)?').allMatches(s))
+          // Un chiffre seul ou un 100 de pourcentage se répète par hasard.
+          if (m[0]!.length > 1 && m[0] != '100') m[0]!
+      };
+  final known = numbers(goal);
+  for (int i = 1; i < steps.length; i++) {
+    final fresh = numbers(steps[i - 1]).difference(known);
+    known.addAll(fresh);
+    if (!_logical.hasMatch(_fold(steps[i])) &&
+        numbers(steps[i]).intersection(fresh).isEmpty) return false;
+  }
+  return true;
 }
 
 /// Tout ce qu’une sélection (un chapitre ou le livre entier) offre aux jeux.
@@ -114,6 +137,7 @@ class BookPack {
         final n = b.items.length;
         if (n < 3 || n > 7 || b.items.toSet().length != n) continue;
         if (stepRanks(b.items).last < 2) continue;
+        if (b.type == 'exemple' && !isChain(b.text, b.items)) continue;
         recipes.add(Recipe(
             b.title.isNotEmpty
                 ? b.title

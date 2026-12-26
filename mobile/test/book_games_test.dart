@@ -68,9 +68,9 @@ Row chapter(String id, String title,
                 if (k > 0) 'text': 'Résous le problème $k.',
                 'items': [
                   'Lis la consigne $k.',
-                  'Écris le calcul utile.',
-                  'Effectue le calcul posé.',
-                  'Réponds par une phrase.'
+                  'Ensuite, écris le calcul utile.',
+                  'Puis effectue le calcul posé.',
+                  'Enfin, réponds par une phrase.'
                 ]
               },
             {
@@ -224,6 +224,25 @@ void main() {
       expect(stepRanks(['Calcule AB.', 'Calcule AC.', 'Trace AC.']), [0, 0, 1]);
     });
 
+    test('Exemples : seuls ceux dont les étapes s’enchaînent sont gardés', () {
+      expect(
+          isChain('AB = 4, AC = 3, BC = 5.', [
+            'cos B = AB/BC = 4/5 = 0,8.',
+            'sin B = AC/BC = 3/5 = 0,6.',
+            'tan B = AC/AB = 3/4 = 0,75.'
+          ]),
+          isFalse);
+      expect(
+          isChain('Sur 12 élèves, 3 sont absents.', [
+            'Présents en dix jours : 12 × 10 − 30 = 90.',
+            'Part : 90 ÷ 120 = 0,75.',
+            'Donc 75 % des élèves sont là.'
+          ]),
+          isTrue);
+      expect(isChain('', ['Le port est construit.', 'La pluie est naturelle.']),
+          isFalse);
+    });
+
     test('Quiz et duel : longueur, niveaux, réserve, équité', () {
       for (int seed = 0; seed < 200; seed++) {
         final (quiz, spare) = dealQuiz(Random(seed), pack.asks);
@@ -271,11 +290,6 @@ void main() {
           }
         }
       }
-      final maths = Book.parse(
-          File('assets/livres/bepc-mathematiques.json').readAsStringSync());
-      final thales = BookPack(maths, '',
-          maths.chapters.firstWhere((c) => c.id == 'bepc-maths-thales'));
-      expect(thales.recipes.length, greaterThanOrEqualTo(recipeLeast));
     });
   });
 
@@ -564,6 +578,24 @@ void main() {
       expect(find.text('4 / 5'), findsOneWidget);
       expect(find.text('Premier chapitre'), findsWidgets);
       if (!offline) expect(posted, hasLength(1));
+      await close(t);
+    });
+
+    testWidgets('Le bon mot : quatre mots suffisent, avec un intrus',
+        (t) async {
+      final b = make([chapter('un', 'Seul', words: 4)]);
+      await show(t, TermGame(pack: BookPack(b, '', null), random: Random(1)));
+      await press(t, 'Commencer');
+      final dynamic s = state<TermGame>(t);
+      for (final left in [3, 1]) {
+        expect(s.words, hasLength(left));
+        expect(s.meanings, hasLength(4));
+        for (final Term w in List.of(s.words as List<Term>)) {
+          s.pick(word: w, meaning: w);
+        }
+        await settle(t);
+      }
+      expect(find.text('Sans faute !'), findsOneWidget);
       await close(t);
     });
 

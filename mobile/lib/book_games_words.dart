@@ -57,8 +57,10 @@ class _TermState extends _BookState<TermGame> {
   }
 
   void _lay() {
-    words = queue.take(width).toList();
-    queue = queue.skip(width).toList();
+    // Un petit glossaire garde un mot de côté : ce sera l’intrus.
+    final n = math.min(width, pack.terms.length - 1);
+    words = queue.take(n).toList();
+    queue = queue.skip(n).toList();
     final others = [
       for (final t in pack.terms)
         if (!words.contains(t)) t
