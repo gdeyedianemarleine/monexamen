@@ -1,0 +1,2349 @@
+{
+ "schema": 1,
+ "level": "BEPC",
+ "subject": "Arts plastiques",
+ "title": "Arts plastiques · Troisième",
+ "chapters": [
+  {
+   "id": "bepc-ap-couleurs",
+   "title": "La couleur et ses symboles",
+   "theme": "Communiquer par l’image",
+   "series": [],
+   "refs": [
+    "D04-P11-01"
+   ],
+   "lessons": [
+    "Valeurs et contraste"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Identifier",
+     "contenu": "les couleurs primaires, secondaires et complémentaires"
+    },
+    {
+     "verbe": "Distinguer",
+     "contenu": "couleurs chaudes, couleurs froides et valeurs"
+    },
+    {
+     "verbe": "Interpréter",
+     "contenu": "une couleur selon son contexte"
+    },
+    {
+     "verbe": "Choisir",
+     "contenu": "des couleurs au service d’un message"
+    }
+   ],
+   "situation": "Le club santé de ton collège, à Daloa, prépare une affiche sur le lavage des mains. Trois élèves veulent du rouge, deux veulent du bleu, un autre veut toutes les couleurs. Comment choisir des couleurs que le public comprendra et qui se verront de loin ?",
+   "sections": [
+    {
+     "title": "Organiser les couleurs",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "En peinture scolaire, on part de trois couleurs que l’on n’obtient pas par mélange : le rouge, le jaune et le bleu. En les mélangeant deux à deux, on fabrique les autres."
+      },
+      {
+       "type": "definition",
+       "title": "Couleurs primaires et secondaires",
+       "text": "Les couleurs primaires de la palette scolaire sont le rouge, le jaune et le bleu. Une couleur secondaire vient du mélange de deux primaires."
+      },
+      {
+       "type": "tableau",
+       "title": "Le cercle chromatique scolaire",
+       "rows": [
+        [
+         "Mélange",
+         "Couleur secondaire",
+         "Sa complémentaire"
+        ],
+        [
+         "jaune + rouge",
+         "orange",
+         "bleu"
+        ],
+        [
+         "jaune + bleu",
+         "vert",
+         "rouge"
+        ],
+        [
+         "rouge + bleu",
+         "violet",
+         "jaune"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Couleurs complémentaires",
+       "text": "Deux couleurs opposées sur le cercle chromatique. La complémentaire d’une primaire est la secondaire faite avec les deux autres primaires."
+      },
+      {
+       "type": "exemple",
+       "title": "Trouver une complémentaire",
+       "text": "Quelle est la complémentaire du bleu ?",
+       "items": [
+        "Les deux autres primaires sont le rouge et le jaune.",
+        "Rouge + jaune donne l’orange.",
+        "La complémentaire du bleu est donc l’orange. Côte à côte, ces deux couleurs se renforcent."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Les imprimeurs utilisent d’autres primaires : cyan, magenta et jaune. Dans ta copie, précise que tu parles de la palette scolaire."
+      }
+     ]
+    },
+    {
+     "title": "Chaud, froid, clair, foncé",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Les couleurs proches du rouge, de l’orangé et du jaune sont dites chaudes. Celles qui sont proches du bleu et du vert bleuté sont dites froides. Ce classement décrit une impression, pas une température."
+      },
+      {
+       "type": "definition",
+       "title": "Valeur",
+       "text": "Degré de clarté d’une couleur. On éclaircit avec du blanc, on assombrit avec du noir."
+      },
+      {
+       "type": "definition",
+       "title": "Contraste",
+       "text": "Différence nette entre deux éléments voisins : clair et foncé, chaud et froid, ou deux complémentaires."
+      },
+      {
+       "type": "methode",
+       "title": "Rendre un titre lisible de loin",
+       "items": [
+        "Choisis un fond uni, très clair ou très foncé.",
+        "Écris le titre dans une valeur opposée à celle du fond.",
+        "Recule de quelques mètres et plisse les yeux.",
+        "Si le texte se confond avec le fond, augmente l’écart de valeur, pas seulement la différence de teinte."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Rouge et vert sont complémentaires, mais ils peuvent avoir la même valeur. Un texte rouge sur fond vert se lit alors très mal, surtout pour une personne daltonienne."
+      }
+     ]
+    },
+    {
+     "title": "Lire et choisir une couleur symbolique",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Une couleur prend un sens dans une culture, un lieu et une image. La même couleur peut donc avoir plusieurs significations."
+      },
+      {
+       "type": "tableau",
+       "title": "Le même rouge, plusieurs messages",
+       "rows": [
+        [
+         "Contexte",
+         "Sens possible",
+         "Indice qui le confirme"
+        ],
+        [
+         "feu de circulation",
+         "arrêt",
+         "la position et le code de la route"
+        ],
+        [
+         "affiche sur les brûlures",
+         "danger",
+         "le dessin d’une flamme"
+        ],
+        [
+         "carte de vœux",
+         "amour",
+         "le dessin d’un cœur"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Dans le drapeau ivoirien, on associe l’orange à la terre et à la savane, le blanc à la paix, le vert à l’espérance et à la forêt. Ce sens vient du contexte national. Une bande verte sur un emballage n’a pas forcément ce sens."
+      },
+      {
+       "type": "methode",
+       "title": "Interpréter une couleur",
+       "items": [
+        "Nomme la couleur et l’endroit où elle apparaît.",
+        "Relève un indice de contexte : objet, texte, lieu, public.",
+        "Propose un sens avec « peut évoquer ».",
+        "Justifie avec l’indice relevé."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Interpréter le blanc",
+       "text": "Une affiche montre une colombe blanche au-dessus de deux mains serrées. Que peut évoquer le blanc ?",
+       "items": [
+        "Le blanc est la couleur de la colombe, placée au-dessus des mains.",
+        "La colombe et la poignée de main parlent d’accord entre des personnes.",
+        "Ici, le blanc peut évoquer la paix."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "N’écris pas « le noir signifie toujours la mort ». Écris « sur cette affiche, le noir peut évoquer… car… »."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Rouge, jaune et bleu sont les primaires de la palette scolaire.",
+    "Orange, vert et violet sont les secondaires.",
+    "La complémentaire d’une primaire est le mélange des deux autres.",
+    "Un texte se lit bien quand sa valeur s’oppose à celle du fond.",
+    "Le sens d’une couleur dépend du contexte : il se justifie par un indice."
+   ],
+   "glossaire": [
+    {
+     "mot": "Teinte",
+     "sens": "Nom de la couleur : rouge, vert, bleu."
+    },
+    {
+     "mot": "Valeur",
+     "sens": "Clarté ou obscurité d’une couleur."
+    },
+    {
+     "mot": "Complémentaires",
+     "sens": "Couleurs opposées sur le cercle chromatique."
+    },
+    {
+     "mot": "Symbole",
+     "sens": "Signe qui évoque une idée pour un groupe."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "bepc-ap-couleurs-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Avec la palette scolaire, quel mélange donne du vert ?",
+     "points": 1,
+     "options": [
+      "jaune et bleu",
+      "jaune et rouge",
+      "rouge et bleu"
+     ],
+     "answer": 0,
+     "feedback": "Le vert est une secondaire faite de jaune et de bleu. Jaune et rouge donnent l’orange, rouge et bleu le violet."
+    },
+    {
+     "id": "bepc-ap-couleurs-2",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Sur le cercle chromatique scolaire, quelle couleur est la complémentaire du jaune ?",
+     "points": 1,
+     "answer": "violet",
+     "feedback": "Les deux autres primaires sont le rouge et le bleu. Leur mélange donne le violet.",
+     "indice": "Mélange les deux primaires qui restent."
+    },
+    {
+     "id": "bepc-ap-couleurs-3",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quelle couleur classe-t-on parmi les couleurs froides ?",
+     "points": 1,
+     "options": [
+      "l’orangé",
+      "le bleu",
+      "le rouge",
+      "le jaune"
+     ],
+     "answer": 1,
+     "feedback": "Le bleu donne une impression de fraîcheur. Les trois autres appartiennent à la gamme chaude."
+    },
+    {
+     "id": "bepc-ap-couleurs-4",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Ajouter du blanc à une couleur l’éclaircit.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "Le blanc augmente la clarté : il modifie la valeur de la couleur."
+    },
+    {
+     "id": "bepc-ap-couleurs-5",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Dans la palette scolaire, quelle couleur primaire n’entre pas dans la fabrication de l’orange ?",
+     "points": 1,
+     "answer": "bleu",
+     "feedback": "L’orange se fait avec du rouge et du jaune. Le bleu en est absent, c’est sa complémentaire."
+    },
+    {
+     "id": "bepc-ap-couleurs-6",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel choix rend un titre le plus lisible de loin ?",
+     "points": 1,
+     "options": [
+      "jaune pâle sur fond blanc",
+      "bleu très foncé sur fond jaune pâle",
+      "rouge moyen sur fond vert moyen"
+     ],
+     "answer": 1,
+     "feedback": "Le foncé sur le clair crée un fort contraste de valeur. Le jaune pâle se perd dans le blanc, et rouge et vert moyens ont des valeurs proches."
+    },
+    {
+     "id": "bepc-ap-couleurs-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Le rouge a la même signification dans toutes les images et toutes les cultures.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "Le rouge peut évoquer l’arrêt, le danger ou l’amour. C’est le contexte qui permet de choisir."
+    },
+    {
+     "id": "bepc-ap-couleurs-8",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Un élève mélange du noir à son rouge. Que modifie-t-il surtout ?",
+     "points": 1,
+     "options": [
+      "la valeur, qui devient plus foncée",
+      "la complémentaire, qui devient orange",
+      "le format, qui devient plus petit"
+     ],
+     "answer": 0,
+     "feedback": "Le noir assombrit la couleur. Le format désigne la taille et la forme du support."
+    },
+    {
+     "id": "bepc-ap-couleurs-9",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Une affiche montre une goutte rouge, une croix rouge et le mot « Donner ». Quelle interprétation est la mieux justifiée ?",
+     "points": 2,
+     "options": [
+      "Le rouge signifie la colère, car c’est toujours son sens",
+      "Le rouge n’a pas de sens, car une couleur ne fait que décorer",
+      "Le rouge peut évoquer le sang, car il colore une goutte"
+     ],
+     "answer": 2,
+     "feedback": "Une bonne interprétation s’appuie sur des indices visibles : ici la goutte, la croix et le mot."
+    },
+    {
+     "id": "bepc-ap-couleurs-10",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Tu disposes seulement de rouge, de jaune et de bleu. Combien de couleurs secondaires différentes peux-tu obtenir en mélangeant ces primaires deux à deux ?",
+     "points": 2,
+     "answer": "3",
+     "feedback": "Les paires possibles sont rouge-jaune, rouge-bleu et jaune-bleu : orange, violet et vert."
+    },
+    {
+     "id": "bepc-ap-couleurs-11",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Choisis deux couleurs pour une affiche qui invite à se laver les mains avant de manger. Justifie chaque choix en quatre lignes environ.",
+     "points": 4,
+     "solution": [
+      "Exemple de réponse : je choisis un fond bleu foncé, car il peut évoquer l’eau.",
+      "J’écris le titre en blanc : ce mot peut faire penser à la propreté et sa valeur claire s’oppose au bleu foncé.",
+      "Le contraste de valeur rend la consigne lisible de loin.",
+      "Autres couleurs acceptées si le sens et la lisibilité sont justifiés."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 35,
+    "contexte": "La mairie de Man organise une journée de plantation d’arbres. Elle demande aux élèves de troisième une affiche avec un arbre, une main et le titre « Un élève, un arbre ».",
+    "questions": [
+     {
+      "text": "Nomme la couleur secondaire qui convient au feuillage et donne son mélange.",
+      "points": 4,
+      "solution": [
+       "C’est le vert (2 points).",
+       "Il vient du mélange du jaune et du bleu (2 points)."
+      ]
+     },
+     {
+      "text": "Donne la complémentaire de cette couleur, puis explique l’effet produit si on les place côte à côte.",
+      "points": 5,
+      "solution": [
+       "La complémentaire du vert est le rouge (2 points).",
+       "Côte à côte, les deux couleurs se renforcent et attirent l’œil (3 points)."
+      ]
+     },
+     {
+      "text": "Le titre est prévu en vert moyen sur un fond brun moyen. Critique ce choix et propose une correction.",
+      "points": 5,
+      "solution": [
+       "Les deux valeurs sont proches, le titre se lit mal de loin (3 points).",
+       "On peut écrire en blanc ou en jaune très clair sur le brun foncé (2 points)."
+      ]
+     },
+     {
+      "text": "Explique en trois phrases ce que le vert peut évoquer ici, en citant deux indices de l’affiche.",
+      "points": 6,
+      "solution": [
+       "Le vert peut évoquer la nature et l’espérance (2 points).",
+       "L’arbre et la main qui plante sont des indices visibles (2 points).",
+       "Le titre confirme l’idée d’un geste pour l’avenir (2 points)."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-ap-bande-dessinee",
+   "title": "La bande dessinée : faire parler images et textes",
+   "theme": "Communiquer par l’image",
+   "series": [],
+   "refs": [
+    "D04-P11-01"
+   ],
+   "lessons": [
+    "Une histoire en quatre cases",
+    "Cadrage et point de vue",
+    "Une photographie, deux lectures",
+    "Révision · Du dessin à la légende"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Nommer",
+     "contenu": "les éléments d’une planche de bande dessinée"
+    },
+    {
+     "verbe": "Choisir",
+     "contenu": "un plan et un angle de vue"
+    },
+    {
+     "verbe": "Distinguer",
+     "contenu": "texte d’ancrage et texte de relais"
+    },
+    {
+     "verbe": "Réaliser",
+     "contenu": "une courte bande dessinée"
+    }
+   ],
+   "situation": "Le journal du collège de Bondoukou réserve une demi-page à une histoire sans paroles inutiles : un élève trouve un téléphone dans la cour et le rend. Tu disposes de quatre cases. Que montrer, que dire et que laisser deviner ?",
+   "sections": [
+    {
+     "title": "Le vocabulaire de la planche",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Bande dessinée",
+       "text": "Récit raconté par une suite d’images fixes, souvent accompagnées de textes."
+      },
+      {
+       "type": "tableau",
+       "title": "Les éléments à connaître",
+       "rows": [
+        [
+         "Élément",
+         "Rôle"
+        ],
+        [
+         "planche",
+         "page entière de bande dessinée"
+        ],
+        [
+         "bande",
+         "rangée horizontale de cases"
+        ],
+        [
+         "case ou vignette",
+         "une image délimitée, un moment du récit"
+        ],
+        [
+         "bulle ou phylactère",
+         "paroles ou pensées d’un personnage"
+        ],
+        [
+         "cartouche ou récitatif",
+         "texte du narrateur, souvent en haut de la case"
+        ],
+        [
+         "onomatopée",
+         "mot qui imite un bruit : « VROUM », « TOC »"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "L’espace blanc entre deux cases s’appelle la gouttière. Le lecteur y imagine ce qui n’est pas dessiné : c’est l’ellipse."
+      },
+      {
+       "type": "p",
+       "text": "En français, la planche se lit de gauche à droite et de haut en bas. Dans une case, place donc en haut à gauche la bulle qui doit être lue en premier."
+      },
+      {
+       "type": "attention",
+       "text": "La queue de la bulle doit pointer vers la bouche de celui qui parle. Une suite de petits ronds indique une pensée."
+      }
+     ]
+    },
+    {
+     "title": "Plans et angles de vue",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Choisir un plan",
+       "rows": [
+        [
+         "Plan",
+         "Ce que l’on voit",
+         "Intérêt"
+        ],
+        [
+         "plan général",
+         "le décor entier",
+         "situer le lieu"
+        ],
+        [
+         "plan moyen",
+         "un personnage en pied",
+         "montrer une action"
+        ],
+        [
+         "plan rapproché",
+         "le personnage à partir de la poitrine",
+         "suivre un dialogue"
+        ],
+        [
+         "gros plan",
+         "le visage ou un objet",
+         "montrer une émotion, un indice"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Plongée et contre-plongée",
+       "text": "En plongée, on regarde le sujet d’en haut : il paraît plus petit. En contre-plongée, on le regarde d’en bas : il paraît plus grand."
+      },
+      {
+       "type": "exemple",
+       "title": "Choisir le bon plan",
+       "text": "Dans une case, le lecteur doit reconnaître le nom écrit sur un téléphone trouvé au sol. Quel plan choisir ?",
+       "items": [
+        "L’information importante est un détail.",
+        "Un plan général rendrait le nom illisible.",
+        "Le gros plan sur l’objet est le meilleur choix."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Le plan dépend de la taille du sujet dans le cadre. L’angle dépend de la position de l’œil. Ce sont deux choix différents."
+      }
+     ]
+    },
+    {
+     "title": "Le rapport texte-image",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Texte d’ancrage",
+       "text": "Il précise ou oriente le sens de ce que l’image montre déjà."
+      },
+      {
+       "type": "definition",
+       "title": "Texte de relais",
+       "text": "Il apporte une information que l’image ne montre pas : une parole, une date, un lieu, une cause."
+      },
+      {
+       "type": "exemple",
+       "title": "Reconnaître la fonction du texte",
+       "text": "Une image montre une salle remplie de livres. Légende A : « La bibliothèque du quartier ». Légende B : « Elle rouvrira lundi à 8 h ». Quelle est la fonction de chaque légende ?",
+       "items": [
+        "A nomme le lieu que l’on voit : c’est un ancrage.",
+        "B donne un moment que l’image ne montre pas : c’est un relais."
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Construire quatre cases",
+       "items": [
+        "Écris l’histoire en une phrase : qui, où, quel problème, quelle fin.",
+        "Répartis-la : situation, problème, action, résultat.",
+        "Choisis un plan pour chaque case et varie-les.",
+        "Dessine d’abord les bulles, puis les personnages, pour que le texte tienne.",
+        "Supprime tout texte qui répète l’image."
+       ]
+      },
+      {
+       "type": "figure",
+       "text": "Quatre cases reliées par des flèches : situation de départ, problème, action, résultat.",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Situation"
+         },
+         {
+          "label": "Problème"
+         },
+         {
+          "label": "Action"
+         },
+         {
+          "label": "Résultat"
+         }
+        ],
+        "cycle": false
+       }
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Une planche contient des bandes, une bande contient des cases.",
+    "La bulle fait parler un personnage, le cartouche fait parler le narrateur.",
+    "Le gros plan montre un détail, le plan général situe le décor.",
+    "La plongée regarde d’en haut, la contre-plongée d’en bas.",
+    "L’ancrage précise l’image, le relais ajoute une information."
+   ],
+   "glossaire": [
+    {
+     "mot": "Phylactère",
+     "sens": "Autre nom de la bulle."
+    },
+    {
+     "mot": "Ellipse",
+     "sens": "Moment non dessiné que le lecteur devine entre deux cases."
+    },
+    {
+     "mot": "Cadrage",
+     "sens": "Choix de ce qui entre dans l’image."
+    },
+    {
+     "mot": "Onomatopée",
+     "sens": "Mot qui imite un son."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "bepc-ap-bande-dessinee-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Dans une bande dessinée, où écrit-on les paroles d’un personnage ?",
+     "points": 1,
+     "options": [
+      "dans la gouttière",
+      "dans une bulle",
+      "dans le cartouche"
+     ],
+     "answer": 1,
+     "feedback": "La bulle est reliée au personnage par une queue. Le cartouche est réservé au narrateur."
+    },
+    {
+     "id": "bepc-ap-bande-dessinee-2",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Quel mot désigne une page entière de bande dessinée ?",
+     "points": 1,
+     "answer": "planche",
+     "feedback": "La planche est la page. Elle est formée de bandes, elles-mêmes formées de cases."
+    },
+    {
+     "id": "bepc-ap-bande-dessinee-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "En plongée, l’œil regarde le sujet d’en bas.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "En plongée, l’œil est placé en haut et regarde vers le bas. Vue d’en bas, c’est la contre-plongée."
+    },
+    {
+     "id": "bepc-ap-bande-dessinee-4",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel plan convient pour montrer les larmes d’un personnage ?",
+     "points": 1,
+     "options": [
+      "le gros plan",
+      "le plan général",
+      "le plan moyen"
+     ],
+     "answer": 0,
+     "feedback": "Le gros plan remplit la case avec le visage : le détail devient visible."
+    },
+    {
+     "id": "bepc-ap-bande-dessinee-5",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Une image montre un taxi arrêté. Le texte dit : « Il attend depuis deux heures. » Quelle est la fonction de ce texte ?",
+     "points": 1,
+     "options": [
+      "ancrage, car il nomme le taxi",
+      "onomatopée, car il imite un bruit",
+      "relais, car la durée ne se voit pas"
+     ],
+     "answer": 2,
+     "feedback": "L’image fixe ne peut pas montrer deux heures d’attente. Le texte ajoute donc une information."
+    },
+    {
+     "id": "bepc-ap-bande-dessinee-6",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Une planche compte 3 bandes de 3 cases, plus une bande formée d’une seule grande case. Combien de cases contient-elle ?",
+     "points": 1,
+     "answer": "10",
+     "feedback": "3 × 3 = 9 cases, puis 9 + 1 = 10 cases."
+    },
+    {
+     "id": "bepc-ap-bande-dessinee-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Un cartouche peut indiquer « Le lendemain matin… ».",
+     "points": 1,
+     "answer": 0,
+     "feedback": "C’est une parole du narrateur : elle situe le moment du récit."
+    },
+    {
+     "id": "bepc-ap-bande-dessinee-8",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Une petite fille face à un chien paraît minuscule et fragile. Quel angle renforce cet effet ?",
+     "points": 1,
+     "options": [
+      "une contre-plongée sur la petite fille",
+      "une plongée sur la petite fille",
+      "un angle à hauteur de ses yeux"
+     ],
+     "answer": 1,
+     "feedback": "Vu d’en haut, un sujet paraît plus petit. La contre-plongée le grandirait."
+    },
+    {
+     "id": "bepc-ap-bande-dessinee-9",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Case 1 : un garçon court vers un bus. Case 2 : il regarde le bus s’éloigner. Que s’est-il passé entre les deux cases ?",
+     "points": 2,
+     "options": [
+      "Le bus est parti avant son arrivée : c’est une ellipse",
+      "Rien, les deux cases montrent le même instant",
+      "Le garçon a conduit le bus"
+     ],
+     "answer": 0,
+     "feedback": "Le départ du bus n’est pas dessiné. Le lecteur le reconstitue dans la gouttière."
+    },
+    {
+     "id": "bepc-ap-bande-dessinee-10",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Dans une planche, 12 cases comptent chacune une bulle, sauf 3 cases muettes. Deux des cases parlantes ont une seconde bulle. Combien y a-t-il de bulles en tout ?",
+     "points": 2,
+     "answer": "11",
+     "feedback": "12 − 3 = 9 cases parlantes, donc 9 bulles, puis 9 + 2 = 11 bulles."
+    },
+    {
+     "id": "bepc-ap-bande-dessinee-11",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Écris le découpage en quatre cases d’une histoire où une élève aide un camarade perdu dans son nouveau collège. Donne pour chaque case le plan et le contenu.",
+     "points": 5,
+     "solution": [
+      "Case 1, plan général : un élève seul dans une grande cour.",
+      "Case 2, gros plan : son visage inquiet devant un emploi du temps.",
+      "Case 3, plan moyen : une élève lui montre un bâtiment. Bulle : « Suis-moi, c’est par là. »",
+      "Case 4, plan rapproché : les deux élèves assis en classe, souriants.",
+      "Tout découpage est accepté si les plans varient et si l’histoire a un début, un problème, une action et une fin."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 45,
+    "contexte": "Une association de Yopougon veut une courte bande dessinée pour rappeler aux piétons d’emprunter la passerelle. Voici son projet : case 1, une avenue très fréquentée ; case 2, un enfant prêt à courir entre les voitures ; case 3, une main sur son épaule ; case 4, deux personnes sur la passerelle.",
+    "questions": [
+     {
+      "text": "Propose un plan pour la case 1 et un plan pour la case 3. Justifie.",
+      "points": 6,
+      "solution": [
+       "Case 1 : plan général, pour situer l’avenue et la circulation (3 points).",
+       "Case 3 : gros plan, pour attirer l’attention sur le geste (3 points)."
+      ]
+     },
+     {
+      "text": "Rédige un texte d’ancrage pour la case 4 et un texte de relais pour la case 1.",
+      "points": 6,
+      "solution": [
+       "Ancrage : « La passerelle des piétons » (3 points).",
+       "Relais : « 18 h, à la sortie des classes » (3 points)."
+      ]
+     },
+     {
+      "text": "Écris la bulle de la case 3 en moins de dix mots.",
+      "points": 3,
+      "solution": [
+       "Exemple : « Attends ! Prenons la passerelle. »",
+       "La phrase est courte, adressée à l’enfant et indique l’action."
+      ]
+     },
+     {
+      "text": "Explique ce que le lecteur doit imaginer entre les cases 3 et 4, puis nomme ce procédé.",
+      "points": 5,
+      "solution": [
+       "L’enfant renonce à courir et monte sur la passerelle avec la personne (3 points).",
+       "Ce moment non dessiné est une ellipse (2 points)."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-ap-depliant",
+   "title": "Concevoir un dépliant",
+   "theme": "Communiquer par l’image",
+   "series": [],
+   "refs": [
+    "D04-P11-01"
+   ],
+   "lessons": [
+    "Organiser un dépliant de sensibilisation"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Décrire",
+     "contenu": "un dépliant et ses volets"
+    },
+    {
+     "verbe": "Calculer",
+     "contenu": "la largeur d’un volet"
+    },
+    {
+     "verbe": "Organiser",
+     "contenu": "textes et images sur les pages"
+    },
+    {
+     "verbe": "Vérifier",
+     "contenu": "la lisibilité et l’ordre de lecture"
+    }
+   ],
+   "situation": "À San-Pédro, l’infirmerie de ton collège veut distribuer un document qui tient dans la poche et explique comment éviter le paludisme. Une seule feuille A4, imprimée des deux côtés, doit suffire. Comment la plier et où placer chaque information ?",
+   "sections": [
+    {
+     "title": "Plis, volets et pages",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Dépliant",
+       "text": "Document imprimé sur une seule feuille, pliée une ou plusieurs fois."
+      },
+      {
+       "type": "definition",
+       "title": "Volet",
+       "text": "Partie de la feuille limitée par un bord et un pli, ou par deux plis. Chaque volet a deux faces, donc deux pages."
+      },
+      {
+       "type": "formule",
+       "title": "Compter les volets et les pages",
+       "text": "nombre de volets = nombre de plis + 1 ; nombre de pages = 2 × nombre de volets",
+       "items": [
+        "Valable quand tous les plis sont parallèles."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Plier une feuille en plis parallèles",
+       "rows": [
+        [
+         "Plis",
+         "Volets",
+         "Pages"
+        ],
+        [
+         "1",
+         "2",
+         "4"
+        ],
+        [
+         "2",
+         "3",
+         "6"
+        ],
+        [
+         "3",
+         "4",
+         "8"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Largeur d’un volet",
+       "text": "Une feuille A4 mesure 29,7 cm sur 21 cm. On la pose en largeur et on la plie en trois volets égaux. Combien mesure un volet ?",
+       "items": [
+        "La longueur de 29,7 cm est partagée en trois.",
+        "29,7 ÷ 3 = 9,9 cm.",
+        "Chaque volet fermé mesure 9,9 cm de large et 21 cm de haut."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Deux plis donnent trois volets et six pages, pas trois pages. N’oublie pas le verso."
+      }
+     ]
+    },
+    {
+     "title": "Organiser le message",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Que placer où ?",
+       "rows": [
+        [
+         "Emplacement",
+         "Contenu"
+        ],
+        [
+         "page de couverture",
+         "titre court, image forte, nom de l’organisateur"
+        ],
+        [
+         "pages intérieures",
+         "explications, dessins, étapes numérotées"
+        ],
+        [
+         "dernière page",
+         "contact, lieu, date, crédits"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Préparer le contenu",
+       "items": [
+        "Écris le message en une phrase : qui doit faire quoi ?",
+        "Garde trois ou quatre informations utiles.",
+        "Regroupe celles qui vont ensemble sur un même volet.",
+        "Donne à chaque volet un titre, un dessin et un texte bref.",
+        "Laisse des marges et des espaces vides."
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Maquette",
+       "text": "Essai grandeur nature, plié, qui montre la place des titres, images et textes avant la réalisation finale."
+      },
+      {
+       "type": "exemple",
+       "title": "Couper un texte trop long",
+       "text": "Texte de départ : « Il est vraiment très important que chaque personne pense à dormir toutes les nuits sous une moustiquaire. » Réécris-le pour un volet.",
+       "items": [
+        "On garde l’action et le moment.",
+        "Résultat : « Chaque nuit, dors sous une moustiquaire. »"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une image qui n’aide pas à comprendre prend la place d’une information. Demande-toi ce que le lecteur perdrait si tu l’enlevais."
+      }
+     ]
+    },
+    {
+     "title": "Contrôler avant de distribuer",
+     "blocks": [
+      {
+       "type": "liste",
+       "title": "Les contrôles",
+       "items": [
+        "Plie la maquette : la couverture se présente-t-elle en premier ?",
+        "Lis à bout de bras : les textes sont-ils lisibles ?",
+        "Fais lire quelqu’un d’autre : peut-il redire le message ?",
+        "Vérifie les faits, l’orthographe, les dates et les contacts.",
+        "Demande l’accord des personnes photographiées et cite l’auteur des images."
+       ]
+      },
+      {
+       "type": "figure",
+       "text": "Suite des étapes : message, contenu, maquette pliée, test auprès d’un lecteur, version finale.",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Message"
+         },
+         {
+          "label": "Contenu"
+         },
+         {
+          "label": "Maquette"
+         },
+         {
+          "label": "Test"
+         },
+         {
+          "label": "Version finale"
+         }
+        ],
+        "cycle": false
+       }
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Un dépliant est fait d’une seule feuille pliée.",
+    "Volets = plis + 1, et chaque volet a deux pages.",
+    "Une feuille A4 en trois volets donne des volets de 9,9 cm.",
+    "Un volet porte une idée, un titre et une image utile.",
+    "On teste toujours une maquette pliée."
+   ],
+   "glossaire": [
+    {
+     "mot": "Recto verso",
+     "sens": "Imprimé sur les deux faces."
+    },
+    {
+     "mot": "Maquette",
+     "sens": "Modèle d’essai avant la version finale."
+    },
+    {
+     "mot": "Public cible",
+     "sens": "Personnes à qui le message s’adresse."
+    },
+    {
+     "mot": "Crédit",
+     "sens": "Mention de l’auteur d’une image ou d’un texte."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "bepc-ap-depliant-1",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Une feuille est pliée par deux plis parallèles. Combien de volets obtient-on ?",
+     "points": 1,
+     "answer": "3",
+     "feedback": "Chaque pli ajoute un volet : 2 + 1 = 3."
+    },
+    {
+     "id": "bepc-ap-depliant-2",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Que doit contenir en priorité la couverture d’un dépliant ?",
+     "points": 1,
+     "options": [
+      "tous les détails du texte",
+      "la liste des sources uniquement",
+      "un titre court et une image forte"
+     ],
+     "answer": 2,
+     "feedback": "La couverture doit donner envie d’ouvrir. Les détails vont à l’intérieur."
+    },
+    {
+     "id": "bepc-ap-depliant-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Un dépliant est composé de plusieurs feuilles agrafées.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "Un dépliant utilise une seule feuille pliée. Avec des feuilles agrafées, on parle plutôt de brochure."
+    },
+    {
+     "id": "bepc-ap-depliant-4",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Un dépliant compte 4 volets. Combien de pages offre-t-il, recto et verso ?",
+     "points": 1,
+     "answer": "8",
+     "feedback": "Chaque volet a deux faces : 4 × 2 = 8 pages."
+    },
+    {
+     "id": "bepc-ap-depliant-5",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Une feuille de 29,7 cm est partagée en trois volets égaux. Quelle est la largeur d’un volet en cm ?",
+     "points": 1,
+     "answer": "9,9",
+     "feedback": "29,7 ÷ 3 = 9,9 cm."
+    },
+    {
+     "id": "bepc-ap-depliant-6",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quelle phrase convient le mieux à un volet sur la prévention du paludisme ?",
+     "points": 1,
+     "options": [
+      "Il conviendrait que l’on songe éventuellement aux eaux.",
+      "Vide l’eau stagnante autour de la maison.",
+      "Le moustique est un insecte connu de tous."
+     ],
+     "answer": 1,
+     "feedback": "La bonne phrase dit une action précise. La deuxième est vague, la troisième ne demande rien."
+    },
+    {
+     "id": "bepc-ap-depliant-7",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Un volet mesure 10 cm de large. On laisse 1 cm de marge de chaque côté. Quelle largeur reste-t-il pour le texte, en cm ?",
+     "points": 1,
+     "answer": "8",
+     "feedback": "On enlève les deux marges : 10 − 1 − 1 = 8 cm.",
+     "indice": "Il y a une marge à gauche et une à droite."
+    },
+    {
+     "id": "bepc-ap-depliant-8",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "À quoi sert surtout une maquette pliée ?",
+     "points": 1,
+     "options": [
+      "vérifier l’ordre de lecture et la place des éléments",
+      "éviter de faire relire le texte par quelqu’un",
+      "calculer le prix de vente du papier"
+     ],
+     "answer": 0,
+     "feedback": "En pliant l’essai, on découvre les pages mal placées avant de réaliser la version finale."
+    },
+    {
+     "id": "bepc-ap-depliant-9",
+     "niveau": 3,
+     "kind": "boolean",
+     "text": "Une photographie trouvée sur Internet peut toujours être reproduite dans un dépliant sans autorisation.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "Une photographie a un auteur. Il faut vérifier les conditions d’utilisation, demander l’accord nécessaire et citer la source."
+    },
+    {
+     "id": "bepc-ap-depliant-10",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Un groupe veut distribuer 120 dépliants, chacun fait dans une feuille A4. Il prévoit 10 % de feuilles en plus pour les essais. Combien de feuilles faut-il ?",
+     "points": 2,
+     "answer": "132",
+     "feedback": "10 % de 120 font 12, puis 120 + 12 = 132 feuilles."
+    },
+    {
+     "id": "bepc-ap-depliant-11",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Donne le plan d’un dépliant à trois volets qui présente la bibliothèque de ton collège à un nouvel élève. Précise le contenu des six pages.",
+     "points": 5,
+     "solution": [
+      "Page 1, couverture : titre « Entre, lis, découvre » et dessin de la porte.",
+      "Page 2 : horaires. Page 3 : règles d’emprunt en trois étapes. Page 4 : plan des rayons.",
+      "Page 5 : idées de lectures. Page 6 : contact et noms des auteurs du dépliant.",
+      "Tout plan est accepté si les six pages ont un rôle distinct et utile."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 40,
+    "contexte": "Le comité de salubrité de Gagnoa veut un dépliant sur le tri des déchets. Il dispose d’une feuille de 30 cm sur 21 cm, posée en largeur, et de quatre messages : pourquoi trier, comment trier, où déposer, qui contacter.",
+    "questions": [
+     {
+      "text": "On plie la feuille en trois volets égaux. Donne le nombre de plis, la largeur d’un volet et le nombre de pages.",
+      "points": 6,
+      "solution": [
+       "Il faut 2 plis (2 points).",
+       "30 ÷ 3 = 10 cm (2 points).",
+       "3 volets × 2 faces = 6 pages (2 points)."
+      ]
+     },
+     {
+      "text": "Répartis les quatre messages et la couverture sur les pages. Il peut rester une page pour une image.",
+      "points": 6,
+      "solution": [
+       "Exemple : page 1 couverture, page 2 pourquoi trier, page 3 comment trier, page 4 où déposer, page 5 grande image des bacs, page 6 qui contacter (5 points).",
+       "La répartition va de la raison à l’action puis au contact (1 point)."
+      ]
+     },
+     {
+      "text": "Rédige un titre de couverture et une consigne de tri, chacun en moins de huit mots.",
+      "points": 4,
+      "solution": [
+       "Titre : « Gagnoa trie, Gagnoa brille » (2 points).",
+       "Consigne : « Mets les bouteilles vides ensemble » (2 points)."
+      ]
+     },
+     {
+      "text": "Cite deux contrôles à faire sur la maquette et explique leur utilité.",
+      "points": 4,
+      "solution": [
+       "La plier pour vérifier que la couverture arrive devant (2 points).",
+       "La faire lire à une autre personne pour savoir si le message est compris (2 points)."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-ap-corps-artisanat",
+   "title": "Beauté corporelle, scarification et métiers d’art",
+   "theme": "Intervenir sur son environnement",
+   "series": [],
+   "refs": [
+    "D04-P12-01"
+   ],
+   "lessons": [
+    "Promouvoir un métier d’art par une image"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Décrire",
+     "contenu": "des pratiques de beauté corporelle"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "les fonctions traditionnelles des scarifications"
+    },
+    {
+     "verbe": "Identifier",
+     "contenu": "des métiers d’artisanat ivoiriens"
+    },
+    {
+     "verbe": "Montrer",
+     "contenu": "le lien entre artisanat et emploi"
+    }
+   ],
+   "situation": "Au musée, Affoué observe une statuette de bois. Son visage porte de petits reliefs réguliers et sa coiffure est finement gravée. « Est-ce un simple décor ? » demande un camarade. À côté, un sculpteur explique qu’il vit de son métier. Que raconte le corps orné, et comment l’art peut-il faire vivre un artisan ?",
+   "sections": [
+    {
+     "title": "Orner le corps",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Partout dans le monde, on orne le corps pour plaire, pour marquer une fête ou pour montrer à quel groupe on appartient. Les critères de beauté changent selon les lieux et les époques."
+      },
+      {
+       "type": "tableau",
+       "title": "Des pratiques variées",
+       "rows": [
+        [
+         "Pratique",
+         "Support ou matière",
+         "Durée"
+        ],
+        [
+         "coiffure tressée",
+         "cheveux, perles, fils",
+         "temporaire"
+        ],
+        [
+         "peinture corporelle",
+         "kaolin, pigments",
+         "temporaire"
+        ],
+        [
+         "parure",
+         "perles, métal, cuir, tissu",
+         "amovible"
+        ],
+        [
+         "scarification",
+         "cicatrices sur la peau",
+         "durable"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Scarification",
+       "text": "Marque durable obtenue par des incisions de la peau, dont la cicatrisation dessine un motif."
+      },
+      {
+       "type": "p",
+       "text": "Dans plusieurs sociétés de Côte d’Ivoire, les scarifications ont pu indiquer l’appartenance à un groupe ou à une famille, marquer une étape de la vie, embellir ou protéger. On en voit aussi sur des sculptures, par exemple des statuettes baoulé."
+      },
+      {
+       "type": "attention",
+       "text": "On ne devine pas l’origine d’une personne d’après une marque. Un motif a pu changer de sens ou être porté pour une autre raison."
+      }
+     ]
+    },
+    {
+     "title": "Respecter la culture et la santé",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Aujourd’hui, cette pratique recule beaucoup. Étudier les scarifications ne veut pas dire les reproduire sur soi."
+      },
+      {
+       "type": "propriete",
+       "title": "Un risque réel",
+       "text": "Une lame non stérile ou partagée peut transmettre le tétanos, l’hépatite B ou le VIH et provoquer une infection."
+      },
+      {
+       "type": "liste",
+       "title": "Reprendre un motif sans se blesser",
+       "items": [
+        "le dessiner au crayon ou à l’encre sur papier",
+        "le graver dans l’argile ou le savon",
+        "l’imprimer sur un tissu avec un tampon",
+        "le modeler en relief sur un masque en papier mâché"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Rédiger une note respectueuse",
+       "text": "Une statuette porte trois lignes en relief sur chaque joue. Rédige deux phrases d’observation prudentes.",
+       "items": [
+        "Je décris : « Trois lignes parallèles en relief ornent chaque joue. »",
+        "J’interprète avec prudence : « Elles peuvent représenter des scarifications, à vérifier avec la notice du musée. »"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Les mots « primitif » ou « sauvage » jugent au lieu de décrire. Écris le nom de l’objet, sa matière, sa provenance et sa fonction."
+      }
+     ]
+    },
+    {
+     "title": "Artisanat et emploi",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Artisan",
+       "text": "Professionnel qui fabrique ou transforme des objets grâce à un savoir-faire, le plus souvent à la main et en petite série."
+      },
+      {
+       "type": "tableau",
+       "title": "Des savoir-faire ivoiriens",
+       "rows": [
+        [
+         "Métier",
+         "Exemple",
+         "Matière"
+        ],
+        [
+         "potière",
+         "poteries de Katiola",
+         "argile"
+        ],
+        [
+         "tisserand",
+         "pagnes tissés de Waraniéné, près de Korhogo",
+         "coton"
+        ],
+        [
+         "peintre sur toile",
+         "toiles de Fakaha, dites de Korhogo",
+         "coton et teintures naturelles"
+        ],
+        [
+         "fondeur",
+         "poids akan à peser l’or",
+         "laiton"
+        ],
+        [
+         "sculpteur",
+         "masques et statuettes",
+         "bois"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "L’artisanat crée des emplois directs, comme le potier, et indirects : extraction de l’argile, transport, vente, tourisme. Il transmet aussi un patrimoine. Pour en vivre, l’artisan calcule ses coûts."
+      },
+      {
+       "type": "formule",
+       "title": "Bénéfice",
+       "text": "bénéfice = prix de vente − coût de revient",
+       "items": [
+        "Le coût de revient réunit la matière, les outils, le transport et le travail payé."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Gagner sa vie avec un objet",
+       "text": "Exemple fictif : un sac revient à 3 500 F et se vend 5 000 F. Quel bénéfice donnent 12 sacs vendus ?",
+       "items": [
+        "Bénéfice par sac : 5 000 − 3 500 = 1 500 F.",
+        "Pour 12 sacs : 12 × 1 500 = 18 000 F."
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Promouvoir un métier d’art par une image",
+       "items": [
+        "Montre les mains, l’outil et la matière en même temps.",
+        "Choisis un cadrage serré qui explique le geste.",
+        "Ajoute le nom du métier, du lieu et de l’artisan, avec son accord.",
+        "Évite les fausses promesses."
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Les pratiques de beauté corporelle varient selon les cultures et les époques.",
+    "La scarification est une marque durable qui a pu identifier, embellir ou signaler une étape de vie.",
+    "Une lame partagée ou non stérile est dangereuse : on reprend les motifs sur papier, tissu ou argile.",
+    "L’artisan possède un savoir-faire et crée des objets, du revenu et du patrimoine.",
+    "On décrit une culture sans la juger et sans généraliser."
+   ],
+   "glossaire": [
+    {
+     "mot": "Parure",
+     "sens": "Ensemble des ornements portés sur le corps."
+    },
+    {
+     "mot": "Kaolin",
+     "sens": "Argile blanche utilisée notamment pour des peintures corporelles."
+    },
+    {
+     "mot": "Patrimoine",
+     "sens": "Biens et savoirs reçus du passé que l’on transmet."
+    },
+    {
+     "mot": "Coût de revient",
+     "sens": "Total des dépenses pour fabriquer un objet."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "bepc-ap-corps-artisanat-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Parmi ces ornements du corps, lequel est durable ?",
+     "points": 1,
+     "options": [
+      "la peinture au kaolin",
+      "le collier de perles",
+      "la scarification"
+     ],
+     "answer": 2,
+     "feedback": "La cicatrice reste sur la peau. La peinture s’efface et le collier se retire."
+    },
+    {
+     "id": "bepc-ap-corps-artisanat-2",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Une lame partagée pour des incisions peut transmettre le VIH.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "Du sang peut rester sur la lame. C’est pourquoi on ne partage jamais un objet tranchant."
+    },
+    {
+     "id": "bepc-ap-corps-artisanat-3",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quelle ville ivoirienne est connue pour ses poteries ?",
+     "points": 1,
+     "options": [
+      "San-Pédro",
+      "Katiola",
+      "Soubré"
+     ],
+     "answer": 1,
+     "feedback": "Les potières de Katiola, au centre-nord, travaillent l’argile à la main."
+    },
+    {
+     "id": "bepc-ap-corps-artisanat-4",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Avec quelle matière travaille principalement une potière ?",
+     "points": 1,
+     "answer": "argile",
+     "feedback": "L’argile est modelée humide, séchée, puis cuite.",
+     "indice": "C’est une terre qui devient dure à la cuisson."
+    },
+    {
+     "id": "bepc-ap-corps-artisanat-5",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Voir des reliefs sur une statuette suffit pour connaître avec certitude son origine.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "Il faut aussi la notice, la provenance et l’avis de spécialistes. Un motif peut se retrouver dans plusieurs régions."
+    },
+    {
+     "id": "bepc-ap-corps-artisanat-6",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Exemple fictif : un panier coûte 2 200 F à fabriquer et se vend 3 000 F. Quel est le bénéfice en francs ?",
+     "points": 1,
+     "answer": "800",
+     "feedback": "Bénéfice = 3 000 − 2 200 = 800 F."
+    },
+    {
+     "id": "bepc-ap-corps-artisanat-7",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quelle activité permet d’étudier un motif de scarification sans danger ?",
+     "points": 1,
+     "options": [
+      "l’imprimer sur un tissu avec un tampon",
+      "le tracer sur la peau avec une lame",
+      "le tatouer entre camarades"
+     ],
+     "answer": 0,
+     "feedback": "Le tampon encré reprend la forme sans blesser. Les deux autres gestes exposent à des infections."
+    },
+    {
+     "id": "bepc-ap-corps-artisanat-8",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel emploi est créé indirectement par l’atelier d’une potière ?",
+     "points": 1,
+     "options": [
+      "potière",
+      "apprentie potière",
+      "transporteur de pots"
+     ],
+     "answer": 2,
+     "feedback": "Le transporteur ne fabrique pas l’objet, mais son activité dépend de l’atelier."
+    },
+    {
+     "id": "bepc-ap-corps-artisanat-9",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Exemple fictif : un tisserand vend 15 pagnes à 8 000 F. Le coût total des 15 pagnes est de 75 000 F. Quel est son bénéfice total en francs ?",
+     "points": 2,
+     "answer": "45000",
+     "feedback": "Recette : 15 × 8 000 = 120 000 F. Bénéfice : 120 000 − 75 000 = 45 000 F."
+    },
+    {
+     "id": "bepc-ap-corps-artisanat-10",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Quelle légende présente le mieux un masque dans une exposition ?",
+     "points": 2,
+     "options": [
+      "Objet primitif très étrange, venu d’une tribu inconnue",
+      "Masque en bois, région et usage indiqués par la notice",
+      "Masque africain en bois, comme il y en a partout"
+     ],
+     "answer": 1,
+     "feedback": "Une légende nomme la matière et donne une provenance et un usage vérifiés. Les autres jugent ou généralisent."
+    },
+    {
+     "id": "bepc-ap-corps-artisanat-11",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Explique en cinq lignes environ comment une image peut aider un artisan à vivre de son métier.",
+     "points": 4,
+     "solution": [
+      "L’image montre le geste, l’outil et la qualité de l’objet.",
+      "Elle fait connaître l’artisan et peut attirer des clients.",
+      "Des ventes régulières permettent de payer la matière, d’employer un apprenti et de transmettre le savoir-faire.",
+      "L’image doit rester honnête et être faite avec l’accord de l’artisan."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 45,
+    "contexte": "À Grand-Bassam, un groupe d’élèves prépare un panneau sur un atelier de batik. L’artisane accepte d’être photographiée. Données fictives : un batik revient à 4 000 F et se vend 6 500 F. L’atelier en vend 20 par mois.",
+    "questions": [
+     {
+      "text": "Calcule le bénéfice pour un batik, puis pour un mois.",
+      "points": 5,
+      "solution": [
+       "6 500 − 4 000 = 2 500 F par batik (2 points).",
+       "20 × 2 500 = 50 000 F par mois (3 points)."
+      ]
+     },
+     {
+      "text": "Cite un emploi direct et un emploi indirect liés à cet atelier.",
+      "points": 4,
+      "solution": [
+       "Emploi direct : l’artisane ou son apprenti (2 points).",
+       "Emploi indirect : le vendeur de tissu ou le transporteur (2 points)."
+      ]
+     },
+     {
+      "text": "Décris la photographie que tu prendrais : cadrage, geste, matière.",
+      "points": 5,
+      "solution": [
+       "Gros plan ou plan rapproché sur les mains (2 points).",
+       "On voit le geste d’appliquer la cire ou de teindre le tissu (2 points).",
+       "Le motif du tissu est visible (1 point)."
+      ]
+     },
+     {
+      "text": "Un élève veut se faire inciser le motif du batik sur le bras. Réponds-lui en donnant un risque et une autre solution.",
+      "points": 6,
+      "solution": [
+       "Une lame peut provoquer une infection ou transmettre le tétanos, l’hépatite B ou le VIH (3 points).",
+       "Il peut dessiner le motif sur papier ou l’imprimer sur un tee-shirt (3 points)."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-ap-eau-equipements",
+   "title": "Équipements socioculturels et protection de l’eau",
+   "theme": "Intervenir sur son environnement",
+   "series": [],
+   "refs": [
+    "D04-P12-01"
+   ],
+   "lessons": [
+    "Révision · Une affiche au service de l’eau"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Citer",
+     "contenu": "des équipements socioculturels et leur fonction"
+    },
+    {
+     "verbe": "Lire",
+     "contenu": "un plan simple à l’échelle"
+    },
+    {
+     "verbe": "Identifier",
+     "contenu": "des causes de pollution et de gaspillage de l’eau"
+    },
+    {
+     "verbe": "Concevoir",
+     "contenu": "une affiche de sensibilisation"
+    }
+   ],
+   "situation": "La maison des jeunes d’Aboisso vient d’être repeinte. Près de la cour, un robinet goutte toute la journée et des sachets bouchent le caniveau. Le responsable te propose un mur pour une affiche. Où la placer et que dessiner pour que les gestes changent vraiment ?",
+   "sections": [
+    {
+     "title": "Les équipements socioculturels",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Équipement socioculturel",
+       "text": "Lieu aménagé où un public pratique, crée, apprend ou se rencontre : bibliothèque, musée, maison des jeunes, salle de spectacle, terrain de sport."
+      },
+      {
+       "type": "tableau",
+       "title": "À chaque lieu ses besoins",
+       "rows": [
+        [
+         "Équipement",
+         "Activité principale",
+         "Besoin d’aménagement"
+        ],
+        [
+         "bibliothèque",
+         "lire",
+         "calme et bonne lumière"
+        ],
+        [
+         "salle de spectacle",
+         "voir et écouter",
+         "scène visible, sorties dégagées"
+        ],
+        [
+         "musée",
+         "observer des œuvres",
+         "cartels lisibles, œuvres protégées"
+        ],
+        [
+         "aire de jeux",
+         "jouer",
+         "sol souple, zone visible"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Analyser un équipement",
+       "items": [
+        "Nomme les usagers : enfants, familles, personnes à mobilité réduite.",
+        "Liste leurs activités.",
+        "Observe les circulations, la lumière, l’eau et la sécurité.",
+        "Propose une amélioration qui répond à un besoin observé."
+       ]
+      },
+      {
+       "type": "formule",
+       "title": "Échelle d’un plan",
+       "text": "distance réelle = distance sur le plan × dénominateur de l’échelle",
+       "items": [
+        "À l’échelle 1/100, 1 cm sur le plan représente 100 cm, donc 1 m."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Lire un plan",
+       "text": "Sur un plan au 1/100, une salle mesure 8 cm de long. Quelle est sa longueur réelle ?",
+       "items": [
+        "8 × 100 = 800 cm.",
+        "800 cm = 8 m.",
+        "La salle mesure 8 m de long."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un bel équipement mal entretenu ou inaccessible ne remplit pas son rôle. La beauté ne remplace pas l’usage."
+      }
+     ]
+    },
+    {
+     "title": "Protéger l’eau",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "L’eau douce sert à boire, cuisiner, se laver, cultiver. Elle peut manquer en quantité ou devenir impropre à cause des pollutions."
+      },
+      {
+       "type": "tableau",
+       "title": "Du problème au geste",
+       "rows": [
+        [
+         "Problème",
+         "Conséquence",
+         "Geste"
+        ],
+        [
+         "robinet qui goutte",
+         "eau perdue",
+         "fermer et signaler la fuite"
+        ],
+        [
+         "ordures dans le caniveau",
+         "écoulement bouché, inondation, moustiques",
+         "utiliser une poubelle"
+        ],
+        [
+         "huile de vidange versée au sol",
+         "sol et eau souillés",
+         "la remettre à un garage qui la collecte"
+        ],
+        [
+         "lessive dans la rivière",
+         "eau polluée",
+         "laver loin de la berge"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Mesurer une fuite",
+       "text": "Exemple : un robinet perd 2 L par heure. Quelle quantité est perdue en une journée ?",
+       "items": [
+        "Une journée compte 24 heures.",
+        "2 × 24 = 48 L.",
+        "Cette fuite gaspille 48 L par jour."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une eau transparente n’est pas forcément potable. Des microbes invisibles peuvent s’y trouver."
+      }
+     ]
+    },
+    {
+     "title": "Créer l’affiche",
+     "blocks": [
+      {
+       "type": "propriete",
+       "title": "Une bonne affiche",
+       "text": "Elle vise un public, un seul comportement et un lieu précis. On la comprend en quelques secondes."
+      },
+      {
+       "type": "methode",
+       "title": "Du message à l’affiche",
+       "items": [
+        "Écris le geste attendu avec un verbe : « Ferme », « Signale », « Jette ».",
+        "Choisis une image simple qui montre ce geste ou son effet.",
+        "Place le titre en grand, avec un fort contraste de valeur.",
+        "Installe l’affiche là où le geste se fait.",
+        "Vérifie le résultat : compte les robinets laissés ouverts avant et après."
+       ]
+      },
+      {
+       "type": "figure",
+       "text": "Cinq étapes reliées : problème observé, public, geste demandé, affiche, vérification.",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Problème observé"
+         },
+         {
+          "label": "Public"
+         },
+         {
+          "label": "Geste demandé"
+         },
+         {
+          "label": "Affiche"
+         },
+         {
+          "label": "Vérification"
+         }
+        ],
+        "cycle": false
+       }
+      },
+      {
+       "type": "exemple",
+       "title": "Améliorer un slogan",
+       "text": "Slogan de départ : « L’eau est importante. » Transforme-le en consigne.",
+       "items": [
+        "L’idée est vraie mais ne dit pas quoi faire.",
+        "Nouveau slogan : « Ferme le robinet, garde l’eau. »",
+        "Le verbe indique un geste que l’on peut observer."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une affiche contre les déchets, collée n’importe où puis arrachée, devient un déchet. Demande l’autorisation et retire-la après la campagne."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Un équipement socioculturel accueille un public pour créer, apprendre ou se rencontrer.",
+    "Un bon aménagement part des besoins des usagers.",
+    "À l’échelle 1/100, 1 cm représente 1 m.",
+    "On protège l’eau en évitant le gaspillage et la pollution.",
+    "Une affiche demande un seul geste, au bon endroit, avec un titre lisible."
+   ],
+   "glossaire": [
+    {
+     "mot": "Usager",
+     "sens": "Personne qui utilise un lieu ou un service."
+    },
+    {
+     "mot": "Eau potable",
+     "sens": "Eau que l’on peut boire sans danger pour la santé."
+    },
+    {
+     "mot": "Slogan",
+     "sens": "Phrase courte et facile à retenir."
+    },
+    {
+     "mot": "Échelle",
+     "sens": "Rapport entre une distance sur le plan et la distance réelle."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "bepc-ap-eau-equipements-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Lequel de ces lieux est un équipement socioculturel ?",
+     "points": 1,
+     "options": [
+      "une maison des jeunes",
+      "une station-service",
+      "un entrepôt"
+     ],
+     "answer": 0,
+     "feedback": "La maison des jeunes accueille des activités de rencontre et de création."
+    },
+    {
+     "id": "bepc-ap-eau-equipements-2",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Sur un plan à l’échelle 1/100, un mur mesure 5 cm. Quelle est sa longueur réelle en mètres ?",
+     "points": 1,
+     "answer": "5",
+     "feedback": "5 × 100 = 500 cm, soit 5 m."
+    },
+    {
+     "id": "bepc-ap-eau-equipements-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Une eau transparente est toujours potable.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "Des microbes ou des produits invisibles peuvent rendre malade. Seuls un traitement ou une analyse permettent d’être sûr."
+    },
+    {
+     "id": "bepc-ap-eau-equipements-4",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel slogan demande un geste précis ?",
+     "points": 1,
+     "options": [
+      "L’eau, c’est la vie de tous",
+      "Pensons à l’eau de demain",
+      "Ferme le robinet après usage"
+     ],
+     "answer": 2,
+     "feedback": "Le premier commence par un verbe d’action observable. Les autres expriment une idée générale."
+    },
+    {
+     "id": "bepc-ap-eau-equipements-5",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Un robinet qui fuit perd 3 L par heure. Combien de litres perd-il en 24 heures ?",
+     "points": 1,
+     "answer": "72",
+     "feedback": "3 × 24 = 72 L."
+    },
+    {
+     "id": "bepc-ap-eau-equipements-6",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Où placer une affiche qui demande de fermer le robinet ?",
+     "points": 1,
+     "options": [
+      "à l’entrée du parking",
+      "juste au-dessus du lavabo",
+      "dans le bureau du directeur"
+     ],
+     "answer": 1,
+     "feedback": "Le message agit mieux à l’endroit et au moment où le geste se fait."
+    },
+    {
+     "id": "bepc-ap-eau-equipements-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Jeter des sachets dans un caniveau peut favoriser les inondations.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "Les sachets bouchent l’écoulement. L’eau de pluie déborde et stagne."
+    },
+    {
+     "id": "bepc-ap-eau-equipements-8",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Dans une bibliothèque, quel aménagement répond le mieux à l’activité principale ?",
+     "points": 1,
+     "options": [
+      "des tables près des fenêtres, loin du bruit",
+      "une scène au centre de la salle",
+      "des lampes très faibles"
+     ],
+     "answer": 0,
+     "feedback": "Lire demande de la lumière et du calme."
+    },
+    {
+     "id": "bepc-ap-eau-equipements-9",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Sur un plan à l’échelle 1/200, une cour rectangulaire mesure 10 cm sur 6 cm. Quelle est son aire réelle en m² ?",
+     "points": 2,
+     "answer": "240",
+     "feedback": "1 cm représente 2 m. La cour mesure 20 m sur 12 m, donc 20 × 12 = 240 m².",
+     "indice": "Calcule d’abord les deux longueurs réelles en mètres."
+    },
+    {
+     "id": "bepc-ap-eau-equipements-10",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Comment savoir si une affiche sur les robinets a changé les habitudes ?",
+     "points": 2,
+     "options": [
+      "demander aux élèves si l’affiche est jolie",
+      "compter les affiches collées dans l’établissement",
+      "compter les robinets laissés ouverts avant et après"
+     ],
+     "answer": 2,
+     "feedback": "On vérifie le comportement visé. La beauté de l’affiche ou le nombre d’exemplaires ne prouvent pas un changement."
+    },
+    {
+     "id": "bepc-ap-eau-equipements-11",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Une fontaine publique est entourée de boue et de sachets. Propose un message, une image et un emplacement pour une affiche, puis un aménagement utile.",
+     "points": 5,
+     "solution": [
+      "Message : « Un sachet, une poubelle ».",
+      "Image : une main qui dépose un sachet dans une poubelle, sur fond clair.",
+      "Emplacement : près de la file d’attente, à hauteur des yeux.",
+      "Aménagement : poser une poubelle et une dalle avec une rigole pour évacuer l’eau."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 45,
+    "contexte": "À Toumodi, un foyer de jeunes possède une salle de lecture, une scène et une cour avec deux robinets. Chaque robinet perd 1,5 L par heure. Le plan est au 1/100 et la scène y mesure 6 cm sur 4 cm.",
+    "questions": [
+     {
+      "text": "Calcule les dimensions réelles et l’aire de la scène.",
+      "points": 5,
+      "solution": [
+       "6 cm représentent 6 m et 4 cm représentent 4 m (3 points).",
+       "Aire : 6 × 4 = 24 m² (2 points)."
+      ]
+     },
+     {
+      "text": "Calcule la quantité d’eau perdue par les deux robinets en 24 heures.",
+      "points": 5,
+      "solution": [
+       "2 × 1,5 = 3 L par heure (2 points).",
+       "3 × 24 = 72 L en 24 heures (3 points)."
+      ]
+     },
+     {
+      "text": "Propose un slogan de moins de huit mots et décris l’image de l’affiche.",
+      "points": 6,
+      "solution": [
+       "Slogan : « Un tour de main, zéro goutte » (3 points).",
+       "Image : une main ferme un robinet, une seule goutte bleue sur fond clair (3 points)."
+      ]
+     },
+     {
+      "text": "Propose deux améliorations du foyer, l’une pour les lecteurs, l’autre pour une personne en fauteuil roulant.",
+      "points": 4,
+      "solution": [
+       "Lecteurs : séparer la salle de lecture du bruit de la scène ou améliorer la lumière (2 points).",
+       "Fauteuil roulant : une rampe d’accès et un passage dégagé (2 points)."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-ap-cubisme-abstraction",
+   "title": "Arts africains, cubisme et abstraction",
+   "theme": "Situer les formes dans l’histoire de l’art",
+   "series": [],
+   "refs": [
+    "D04-P13-01"
+   ],
+   "lessons": [
+    "Révision · Décomposer une forme ou s’en détacher",
+    "Peindre le rythme du marché par l’abstraction"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Décrire",
+     "contenu": "les formes d’une sculpture africaine"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "la rencontre entre arts africains et cubisme"
+    },
+    {
+     "verbe": "Distinguer",
+     "contenu": "cubisme et abstraction"
+    },
+    {
+     "verbe": "Situer",
+     "contenu": "les œuvres repères du début du XXe siècle"
+    }
+   ],
+   "situation": "Dans un livre, Yao compare un masque de bois et un portrait peint à Paris vers 1910. Dans les deux, le visage est fait de plans simples et de volumes nets. « Le peintre a copié le masque », dit-il. Est-ce si simple ? Que doit-on vérifier avant d’affirmer une influence ?",
+   "sections": [
+    {
+     "title": "Des sculptures pensées pour un usage",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Les sculpteurs africains ne cherchent pas tous à imiter exactement un visage. Beaucoup simplifient, allongent ou creusent les formes pour exprimer une idée ou servir une fonction : cérémonie, enseignement, mémoire, prestige."
+      },
+      {
+       "type": "liste",
+       "title": "Ce que l’on peut observer",
+       "items": [
+        "des volumes simples : cylindre, cône, ovale",
+        "des plans nets qui se rencontrent en arêtes",
+        "des proportions choisies selon l’importance des parties",
+        "des pleins et des vides",
+        "des motifs gravés ou peints"
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Stylisation",
+       "text": "Simplification volontaire des formes d’un modèle, qui reste reconnaissable."
+      },
+      {
+       "type": "attention",
+       "text": "On ne dit pas « l’art africain » comme s’il n’y en avait qu’un. Un masque dan, un masque gouro et une statuette baoulé ont des formes et des usages différents."
+      }
+     ]
+    },
+    {
+     "title": "Le cubisme",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Au début du XXe siècle, des artistes installés à Paris découvrent des sculptures d’Afrique dans des musées, des boutiques et des collections. Beaucoup de ces objets étaient arrivés en Europe pendant la période coloniale. Pablo Picasso en possédait. Il étudiait aussi la peinture de Paul Cézanne et la sculpture ibérique."
+      },
+      {
+       "type": "definition",
+       "title": "Cubisme",
+       "text": "Mouvement né à Paris vers 1907 avec Pablo Picasso et Georges Braque. Les formes sont décomposées en facettes et plusieurs points de vue sont réunis dans la même image."
+      },
+      {
+       "type": "figure",
+       "text": "Quatre repères : 1907, Les Demoiselles d’Avignon de Picasso ; vers 1910, premières œuvres abstraites en Europe ; 1912, premiers papiers collés cubistes ; 1915, Carré noir de Malevitch.",
+       "figure": {
+        "kind": "frise",
+        "items": [
+         {
+          "date": "1907",
+          "label": "Les Demoiselles d’Avignon, Picasso"
+         },
+         {
+          "date": "Vers 1910",
+          "label": "Débuts de l’abstraction"
+         },
+         {
+          "date": "1912",
+          "label": "Papiers collés cubistes"
+         },
+         {
+          "date": "1915",
+          "label": "Carré noir, Malevitch"
+         }
+        ]
+       }
+      },
+      {
+       "type": "exemple",
+       "title": "Repérer un procédé cubiste",
+       "text": "Un dessin montre une tasse dont l’anse est vue de côté et l’ouverture vue de dessus. Pourquoi ce procédé est-il proche du cubisme ?",
+       "items": [
+        "L’anse visible demande un point de vue de côté.",
+        "L’ouverture ronde demande un point de vue de dessus.",
+        "Deux points de vue sont réunis dans une seule image : c’est un procédé cubiste."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une ressemblance ne prouve pas une copie. Pour parler d’influence, il faut savoir quelle œuvre l’artiste a pu voir et à quelle date."
+      }
+     ]
+    },
+    {
+     "title": "L’abstraction",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Art abstrait",
+       "text": "Art qui ne représente pas d’objet reconnaissable. Il compose avec des lignes, des formes, des couleurs et des matières."
+      },
+      {
+       "type": "tableau",
+       "title": "Comparer deux démarches",
+       "rows": [
+        [
+         "Question",
+         "Cubisme",
+         "Abstraction"
+        ],
+        [
+         "sujet",
+         "objet décomposé, encore repérable",
+         "pas de sujet reconnaissable nécessaire"
+        ],
+        [
+         "procédé",
+         "facettes, points de vue multiples",
+         "rapports de formes et de couleurs"
+        ],
+        [
+         "artistes repères",
+         "Picasso, Braque",
+         "Kandinsky, Mondrian, Malevitch"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Peindre un rythme sans représenter la scène",
+       "items": [
+        "Choisis une expérience : la foule d’un marché, la pluie, un tam-tam.",
+        "Traduis-la en éléments : beaucoup ou peu, court ou long, serré ou espacé.",
+        "Choisis trois couleurs et deux formes.",
+        "Répète, alterne, puis casse une fois la répétition pour attirer l’œil.",
+        "Donne un titre qui aide le regard."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "« Abstrait » ne veut pas dire « fait au hasard ». L’artiste choisit chaque rapport de forme et de couleur."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Styliser, c’est simplifier un modèle sans le perdre.",
+    "Le cubisme naît à Paris vers 1907 avec Picasso et Braque.",
+    "Il décompose les formes et réunit plusieurs points de vue.",
+    "Les sculptures africaines ont compté parmi les sources des cubistes, avec Cézanne notamment.",
+    "L’art abstrait ne représente pas d’objet reconnaissable."
+   ],
+   "glossaire": [
+    {
+     "mot": "Facette",
+     "sens": "Petite surface plane d’une forme."
+    },
+    {
+     "mot": "Point de vue",
+     "sens": "Endroit d’où l’on regarde un sujet."
+    },
+    {
+     "mot": "Papier collé",
+     "sens": "Technique qui introduit du papier découpé dans une œuvre."
+    },
+    {
+     "mot": "Influence",
+     "sens": "Action d’une œuvre sur une autre, à prouver par des faits."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "bepc-ap-cubisme-abstraction-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quels artistes sont à l’origine du cubisme ?",
+     "points": 1,
+     "options": [
+      "Kandinsky et Mondrian",
+      "Picasso et Braque",
+      "Cézanne et Malevitch"
+     ],
+     "answer": 1,
+     "feedback": "Picasso et Braque travaillent côte à côte à partir de 1907-1908. Kandinsky, Mondrian et Malevitch sont liés à l’abstraction."
+    },
+    {
+     "id": "bepc-ap-cubisme-abstraction-2",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Un tableau abstrait doit toujours laisser reconnaître un objet.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "L’art abstrait peut se passer de tout objet reconnaissable. Il s’appuie sur les formes, les couleurs et les matières."
+    },
+    {
+     "id": "bepc-ap-cubisme-abstraction-3",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "En quelle année Picasso peint-il « Les Demoiselles d’Avignon » ?",
+     "points": 1,
+     "answer": "1907",
+     "feedback": "Ce grand tableau de 1907 est souvent présenté comme une étape décisive vers le cubisme."
+    },
+    {
+     "id": "bepc-ap-cubisme-abstraction-4",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Que signifie styliser une forme ?",
+     "points": 1,
+     "options": [
+      "la simplifier en la gardant reconnaissable",
+      "la copier dans tous ses détails",
+      "l’effacer complètement"
+     ],
+     "answer": 0,
+     "feedback": "La stylisation garde l’essentiel du modèle et supprime le reste."
+    },
+    {
+     "id": "bepc-ap-cubisme-abstraction-5",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Un portrait montre un nez de profil sur un visage de face. Quel procédé reconnaît-on ?",
+     "points": 1,
+     "options": [
+      "le dégradé de couleur",
+      "la perspective à un point de fuite",
+      "la réunion de plusieurs points de vue"
+     ],
+     "answer": 2,
+     "feedback": "Face et profil ne peuvent pas être vus en même temps d’un seul endroit : c’est un procédé cubiste."
+    },
+    {
+     "id": "bepc-ap-cubisme-abstraction-6",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Une ressemblance entre un masque et un tableau suffit à prouver que le peintre a copié ce masque.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "Il faut des faits : œuvre vue par l’artiste, date, témoignage. La ressemblance n’est qu’un point de départ."
+    },
+    {
+     "id": "bepc-ap-cubisme-abstraction-7",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Combien d’années séparent « Les Demoiselles d’Avignon » (1907) du « Carré noir » de Malevitch (1915) ?",
+     "points": 1,
+     "answer": "8",
+     "feedback": "1915 − 1907 = 8 ans. Les deux recherches appartiennent donc à la même période."
+    },
+    {
+     "id": "bepc-ap-cubisme-abstraction-8",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quelle œuvre est la plus proche de l’abstraction ?",
+     "points": 1,
+     "options": [
+      "une guitare découpée en facettes",
+      "une toile de bandes et de carrés sans objet",
+      "un paysage de lagune au lever du jour"
+     ],
+     "answer": 1,
+     "feedback": "Les bandes et les carrés ne représentent rien de précis. La guitare et la lagune restent des sujets identifiables."
+    },
+    {
+     "id": "bepc-ap-cubisme-abstraction-9",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Quelle phrase est la plus exacte ?",
+     "points": 2,
+     "options": [
+      "Des sculptures africaines ont compté parmi les sources de Picasso",
+      "Le cubisme vient d’un seul masque copié par Picasso",
+      "Les arts africains n’ont eu aucun rapport avec l’art moderne"
+     ],
+     "answer": 0,
+     "feedback": "Les historiens retiennent plusieurs sources. Réduire le cubisme à une seule, ou nier la rencontre, serait faux."
+    },
+    {
+     "id": "bepc-ap-cubisme-abstraction-10",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Pour traduire un marché très animé dans une peinture abstraite, quel choix convient ?",
+     "points": 2,
+     "options": [
+      "un seul carré gris au centre",
+      "un étal dessiné avec tous ses fruits",
+      "beaucoup de petites touches vives et serrées"
+     ],
+     "answer": 2,
+     "feedback": "La densité et les couleurs vives expriment l’animation. L’étal détaillé serait figuratif."
+    },
+    {
+     "id": "bepc-ap-cubisme-abstraction-11",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Compare en six lignes environ une image cubiste et une image abstraite. Utilise les mots « sujet », « point de vue » et « forme ».",
+     "points": 5,
+     "solution": [
+      "Dans une image cubiste, le sujet reste souvent repérable, par exemple une guitare.",
+      "Sa forme est découpée en facettes et montrée sous plusieurs points de vue.",
+      "Dans une image abstraite, il n’y a pas forcément de sujet reconnaissable.",
+      "Ce sont les rapports entre les formes et les couleurs qui créent un rythme ou une émotion."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 50,
+    "contexte": "Pour une exposition au collège d’Abengourou, tu présentes trois images : A, un masque gouro aux volumes allongés ; B, une cruche peinte en facettes, dont on voit à la fois le côté et l’ouverture ; C, une toile de lignes noires et de rectangles colorés sans objet.",
+    "questions": [
+     {
+      "text": "Associe B et C à un mouvement artistique et justifie par un indice visible.",
+      "points": 6,
+      "solution": [
+       "B : cubisme, car la cruche est en facettes et vue sous deux angles (3 points).",
+       "C : abstraction, car aucun objet n’est représenté (3 points)."
+      ]
+     },
+     {
+      "text": "Décris le masque A en deux phrases, sans juger et sans inventer sa signification.",
+      "points": 5,
+      "solution": [
+       "Les volumes du visage sont allongés et simplifiés (3 points).",
+       "Son usage est à vérifier dans la notice ou auprès de personnes qui le connaissent (2 points)."
+      ]
+     },
+     {
+      "text": "Cite deux artistes cubistes et la date des « Demoiselles d’Avignon ».",
+      "points": 4,
+      "solution": [
+       "Picasso et Braque (2 points).",
+       "1907 (2 points)."
+      ]
+     },
+     {
+      "text": "Un visiteur dit : « B est la copie de A. » Rédige une réponse argumentée.",
+      "points": 5,
+      "solution": [
+       "Une ressemblance de formes ne prouve pas une copie (2 points).",
+       "Il faudrait savoir si l’artiste a vu ce masque et quand (2 points).",
+       "On peut dire que des artistes cubistes ont étudié des sculptures africaines (1 point)."
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,4980 @@
+{
+ "schema": 1,
+ "level": "BEPC",
+ "subject": "Sciences de la Vie et de la Terre",
+ "title": "SVT · Troisième",
+ "chapters": [
+  {
+   "id": "bepc-svt-aliments",
+   "title": "Les aliments et nos besoins",
+   "theme": "Nutrition humaine",
+   "series": [],
+   "refs": [
+    "D19-P05-01"
+   ],
+   "lessons": [
+    "Distinguer aliments et nutriments"
+   ],
+   "ateliers": [
+    "01e51ca40a0851d4309527ed7180b3f2"
+   ],
+   "habiletes": [
+    {
+     "verbe": "Identifier",
+     "contenu": "les aliments simples contenus dans un aliment composé"
+    },
+    {
+     "verbe": "Classer",
+     "contenu": "les aliments selon leur rôle dans l’organisme"
+    },
+    {
+     "verbe": "Calculer",
+     "contenu": "l’apport énergétique d’un repas"
+    },
+    {
+     "verbe": "Relier",
+     "contenu": "une carence à une maladie nutritionnelle"
+    }
+   ],
+   "situation": "À la cantine d’un collège d’Agboville, Prince prend chaque jour du riz blanc avec un peu d’huile, sans légumes, sans poisson et sans fruits. Il n’a jamais faim, et pourtant il se sent souvent fatigué. Peut-on manger assez et être quand même mal nourri ?",
+   "sections": [
+    {
+     "title": "De quoi nos aliments sont-ils faits ?",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Aliment simple",
+       "text": "Un aliment simple est une substance chimique contenue dans nos aliments. Il existe six familles : eau, sels minéraux, vitamines, glucides, lipides et protides."
+      },
+      {
+       "type": "definition",
+       "title": "Aliment composé",
+       "text": "Un aliment composé contient plusieurs aliments simples. Le lait, le pain ou l’arachide sont des aliments composés."
+      },
+      {
+       "type": "tableau",
+       "title": "Reconnaître un aliment simple",
+       "rows": [
+        [
+         "Aliment simple",
+         "Réactif ou test",
+         "Résultat positif"
+        ],
+        [
+         "Amidon (glucide)",
+         "Eau iodée",
+         "Coloration bleu-violet"
+        ],
+        [
+         "Glucose (glucide)",
+         "Liqueur de Fehling, à chaud",
+         "Précipité rouge brique"
+        ],
+        [
+         "Protides",
+         "Réaction du biuret (soude puis sulfate de cuivre)",
+         "Coloration violette"
+        ],
+        [
+         "Lipides",
+         "Frottement sur du papier",
+         "Tache translucide qui ne disparaît pas en séchant"
+        ],
+        [
+         "Eau",
+         "Chauffage dans un tube",
+         "Buée sur la paroi froide"
+        ],
+        [
+         "Chlorures (sels minéraux)",
+         "Nitrate d’argent",
+         "Précipité blanc qui noircit à la lumière"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Interpréter un test",
+       "items": [
+        "Nomme l’aliment testé et le réactif utilisé.",
+        "Note le résultat observé, sans l’expliquer.",
+        "Compare avec le résultat positif attendu.",
+        "Conclus : l’aliment contient, ou ne contient pas de façon visible, la substance cherchée."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Tester le manioc",
+       "text": "On dépose de l’eau iodée sur un morceau de manioc. Il devient bleu-violet. Que peut-on conclure ?",
+       "items": [
+        "Observation : coloration bleu-violet.",
+        "L’eau iodée donne cette couleur avec l’amidon.",
+        "Conclusion : le manioc contient de l’amidon."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une observation n’est pas une conclusion. « Il devient bleu » est une observation. « Il contient de l’amidon » est une conclusion."
+      }
+     ]
+    },
+    {
+     "title": "À quoi servent les aliments ?",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Trois rôles principaux",
+       "rows": [
+        [
+         "Rôle",
+         "Substances",
+         "Exemples"
+        ],
+        [
+         "Énergétique : fournir de l’énergie",
+         "Glucides et lipides",
+         "Riz, igname, attiéké, huile, beurre de karité"
+        ],
+        [
+         "Bâtisseur : construire et réparer",
+         "Protides, calcium",
+         "Poisson, œufs, haricots, viande, lait"
+        ],
+        [
+         "Protecteur : aider au bon fonctionnement",
+         "Vitamines, sels minéraux",
+         "Mangue, orange, feuilles de patate, tomate"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "L’eau est indispensable. Elle transporte les substances et règle la température du corps. Les fibres des légumes facilitent le transit dans l’intestin."
+      },
+      {
+       "type": "p",
+       "text": "Un aliment peut avoir plusieurs rôles. Les haricots apportent à la fois des protides, des glucides et des fibres."
+      },
+      {
+       "type": "attention",
+       "text": "Aliment et nutriment ne sont pas synonymes. Le pain est un aliment. Le glucose qui passe dans le sang est un nutriment."
+      }
+     ]
+    },
+    {
+     "title": "Calculer un apport énergétique",
+     "blocks": [
+      {
+       "type": "formule",
+       "title": "Énergie fournie par gramme (valeurs approchées)",
+       "text": "E = 4 × glucides + 9 × lipides + 4 × protides",
+       "items": [
+        "Masses en grammes",
+        "E en kilocalories (kcal)",
+        "1 kcal = 4,18 kJ",
+        "L’eau, les sels minéraux et les vitamines ne fournissent pas d’énergie"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un petit déjeuner",
+       "text": "Un petit déjeuner apporte 60 g de glucides, 10 g de lipides et 12 g de protides. Calcule son apport énergétique.",
+       "items": [
+        "Glucides : 60 × 4 = 240 kcal.",
+        "Lipides : 10 × 9 = 90 kcal.",
+        "Protides : 12 × 4 = 48 kcal.",
+        "Total : 240 + 90 + 48 = 378 kcal."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Les besoins dépendent de l’âge, du sexe, de l’activité physique, de la température et de l’état de la personne. Un adolescent qui grandit a besoin de beaucoup de protides et de calcium. Une femme enceinte a des besoins plus élevés."
+      },
+      {
+       "type": "attention",
+       "text": "Fournir assez d’énergie ne suffit pas. Un repas doit aussi contenir des bâtisseurs et des protecteurs."
+      }
+     ]
+    },
+    {
+     "title": "Équilibrer ses repas et éviter les carences",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Ration alimentaire",
+       "text": "C’est la quantité et la qualité des aliments consommés en 24 heures. Elle est équilibrée si elle couvre tous les besoins sans excès."
+      },
+      {
+       "type": "tableau",
+       "title": "Quelques maladies nutritionnelles",
+       "rows": [
+        [
+         "Cause principale",
+         "Maladie",
+         "Signes"
+        ],
+        [
+         "Manque de protides",
+         "Kwashiorkor",
+         "Œdèmes, ventre gonflé, croissance ralentie"
+        ],
+        [
+         "Manque d’énergie et de protides",
+         "Marasme",
+         "Maigreur extrême"
+        ],
+        [
+         "Manque de vitamine C",
+         "Scorbut",
+         "Gencives qui saignent"
+        ],
+        [
+         "Manque de vitamine D ou de calcium",
+         "Rachitisme",
+         "Os déformés"
+        ],
+        [
+         "Manque de vitamine A",
+         "Xérophtalmie",
+         "Mauvaise vision la nuit, puis atteinte de l’œil"
+        ],
+        [
+         "Manque d’iode",
+         "Goitre",
+         "Gonflement à la base du cou"
+        ],
+        [
+         "Manque de fer",
+         "Anémie",
+         "Fatigue, pâleur"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "L’excès est aussi un danger. Trop de sucre, de sel ou de graisse favorise l’obésité, le diabète de type 2 et l’hypertension."
+      },
+      {
+       "type": "methode",
+       "title": "Composer un repas équilibré",
+       "items": [
+        "Choisis une source d’énergie, par exemple de l’attiéké.",
+        "Ajoute un bâtisseur, par exemple du poisson ou des haricots.",
+        "Ajoute des protecteurs : légumes et fruit.",
+        "Bois de l’eau potable et limite le sel, le sucre et l’huile."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un gros ventre chez un petit enfant n’est pas un signe de bonne santé. Avec des œdèmes, il peut indiquer un kwashiorkor. L’enfant doit être conduit dans un centre de santé."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Il existe six familles d’aliments simples : eau, sels minéraux, vitamines, glucides, lipides, protides.",
+    "L’eau iodée révèle l’amidon. La liqueur de Fehling à chaud révèle le glucose.",
+    "Les aliments sont énergétiques, bâtisseurs ou protecteurs.",
+    "1 g de glucides ou de protides fournit environ 4 kcal, 1 g de lipides environ 9 kcal.",
+    "Une carence est le manque d’une substance nécessaire et peut provoquer une maladie."
+   ],
+   "glossaire": [
+    {
+     "mot": "Carence",
+     "sens": "Manque d’une substance nécessaire à l’organisme."
+    },
+    {
+     "mot": "Nutriment",
+     "sens": "Substance que l’organisme peut absorber et utiliser."
+    },
+    {
+     "mot": "Réactif",
+     "sens": "Produit qui révèle la présence d’une substance."
+    },
+    {
+     "mot": "Œdème",
+     "sens": "Gonflement dû à une accumulation de liquide sous la peau."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "svt-aliments-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel réactif révèle la présence d’amidon ?",
+     "options": [
+      "L’eau iodée",
+      "La liqueur de Fehling",
+      "Le nitrate d’argent",
+      "L’eau de chaux"
+     ],
+     "feedback": "L’eau iodée devient bleu-violet au contact de l’amidon. La liqueur de Fehling révèle le glucose.",
+     "points": 1,
+     "answer": 0
+    },
+    {
+     "id": "svt-aliments-2",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel est le rôle principal des protides ?",
+     "options": [
+      "Construire et réparer le corps",
+      "Remplacer l’eau",
+      "Colorer les aliments"
+     ],
+     "feedback": "Les protides sont des bâtisseurs. Ils servent à former et à renouveler les muscles et les autres tissus.",
+     "points": 1,
+     "answer": 0
+    },
+    {
+     "id": "svt-aliments-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Les vitamines fournissent beaucoup d’énergie à l’organisme.",
+     "answer": 1,
+     "feedback": "Les vitamines ne fournissent pas d’énergie. Elles sont nécessaires en petite quantité au bon fonctionnement du corps.",
+     "points": 1
+    },
+    {
+     "id": "svt-aliments-4",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Avec 9 kcal par gramme de lipides, quel est l’apport énergétique de 5 g de lipides, en kcal ?",
+     "answer": "45",
+     "feedback": "5 × 9 = 45 kcal.",
+     "points": 1
+    },
+    {
+     "id": "svt-aliments-5",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Combien existe-t-il de familles d’aliments simples ? Écris le nombre.",
+     "answer": "6",
+     "feedback": "Ce sont l’eau, les sels minéraux, les vitamines, les glucides, les lipides et les protides.",
+     "points": 1
+    },
+    {
+     "id": "svt-aliments-6",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Un enfant a des œdèmes et un ventre gonflé après un long manque de protides. De quelle maladie s’agit-il probablement ?",
+     "options": [
+      "Le scorbut",
+      "Le kwashiorkor",
+      "Le goitre",
+      "Le rachitisme"
+     ],
+     "feedback": "Le kwashiorkor est lié à une alimentation très pauvre en protides. Le scorbut vient d’un manque de vitamine C.",
+     "points": 1,
+     "answer": 1
+    },
+    {
+     "id": "svt-aliments-7",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Un biscuit contient 20 g de glucides, 5 g de lipides et 3 g de protides. Avec 4, 9 et 4 kcal par gramme, quel est son apport en kcal ?",
+     "answer": "137",
+     "feedback": "20 × 4 = 80, 5 × 9 = 45 et 3 × 4 = 12. La somme est 80 + 45 + 12 = 137 kcal.",
+     "points": 2
+    },
+    {
+     "id": "svt-aliments-8",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Un aliment frotté sur du papier laisse une tache translucide qui persiste après séchage. Que contient-il ?",
+     "options": [
+      "De l’amidon",
+      "Du glucose",
+      "Des lipides",
+      "Seulement de l’eau"
+     ],
+     "feedback": "Une tache d’eau disparaît en séchant. La tache translucide qui reste est due aux matières grasses.",
+     "points": 1,
+     "answer": 2
+    },
+    {
+     "id": "svt-aliments-9",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel repas est le plus équilibré ?",
+     "options": [
+      "Riz, pain et igname",
+      "Attiéké, poisson, légumes et une orange",
+      "Alloco, frites et boisson sucrée"
+     ],
+     "feedback": "Il réunit un aliment énergétique, un bâtisseur et des protecteurs. Les deux autres repas manquent surtout de bâtisseurs et de protecteurs.",
+     "points": 1,
+     "answer": 1
+    },
+    {
+     "id": "svt-aliments-10",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Un aliment ne change pas la couleur de l’eau iodée, mais il donne un précipité rouge brique avec la liqueur de Fehling à chaud. Que peut-on conclure ?",
+     "options": [
+      "Il contient de l’amidon et des protides",
+      "Il ne contient aucun glucide",
+      "Il contient un sucre comme le glucose, sans amidon visible"
+     ],
+     "feedback": "Le test à l’eau iodée est négatif pour l’amidon. Le précipité rouge brique indique un sucre comme le glucose.",
+     "points": 2,
+     "answer": 2
+    },
+    {
+     "id": "svt-aliments-11",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Un repas fournit 800 kcal, dont 180 kcal viennent des lipides. Avec 9 kcal par gramme, quelle masse de lipides contient-il, en grammes ?",
+     "answer": "20",
+     "feedback": "180 ÷ 9 = 20 g. Les 800 kcal ne servent pas à ce calcul.",
+     "points": 2
+    },
+    {
+     "id": "svt-aliments-12",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Une personne mange surtout du riz et de l’huile. Explique pourquoi elle peut être mal nourrie même si elle n’a pas faim, puis propose deux ajouts locaux.",
+     "solution": [
+      "Le riz et l’huile apportent surtout des glucides et des lipides, donc de l’énergie.",
+      "Ils apportent trop peu de protides, de vitamines et de sels minéraux.",
+      "Elle risque des carences.",
+      "Elle peut ajouter du poisson ou des haricots, ainsi que des feuilles vertes et un fruit comme la mangue."
+     ],
+     "points": 4
+    }
+   ],
+   "evaluation": {
+    "minutes": 35,
+    "contexte": "À la cantine d’Agboville, on analyse le repas de Prince. Il contient 100 g de glucides, 20 g de lipides et 10 g de protides. Un échantillon de riz devient bleu-violet avec l’eau iodée. Le repas ne contient ni légume ni fruit. Les besoins de Prince pour ce repas sont estimés, dans cet exercice, à 900 kcal et 30 g de protides.",
+    "questions": [
+     {
+      "text": "Que révèle le test à l’eau iodée ? Sépare l’observation et la conclusion.",
+      "points": 3,
+      "solution": [
+       "Observation : le riz devient bleu-violet.",
+       "Conclusion : il contient de l’amidon."
+      ]
+     },
+     {
+      "text": "Calcule l’apport énergétique du repas avec 4, 9 et 4 kcal par gramme.",
+      "points": 5,
+      "solution": [
+       "Glucides : 100 × 4 = 400 kcal. Lipides : 20 × 9 = 180 kcal. Protides : 10 × 4 = 40 kcal.",
+       "Total : 400 + 180 + 40 = 620 kcal."
+      ]
+     },
+     {
+      "text": "Compare les apports du repas aux besoins donnés.",
+      "points": 4,
+      "solution": [
+       "Il manque 900 − 620 = 280 kcal.",
+       "Il manque 30 − 10 = 20 g de protides."
+      ]
+     },
+     {
+      "text": "Quelles familles d’aliments sont insuffisantes et quels sont les risques ?",
+      "points": 4,
+      "solution": [
+       "Les bâtisseurs et les protecteurs sont insuffisants.",
+       "Prince risque des carences : croissance ralentie, fatigue, anémie par exemple."
+      ]
+     },
+     {
+      "text": "Propose un repas équilibré avec des produits locaux et justifie.",
+      "points": 4,
+      "solution": [
+       "Par exemple : riz, poisson, sauce aux feuilles de patate et une orange.",
+       "Le riz apporte l’énergie, le poisson les protides, les feuilles et l’orange des vitamines et des sels minéraux."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-svt-digestion",
+   "title": "La digestion des aliments",
+   "theme": "Nutrition humaine",
+   "series": [],
+   "refs": [
+    "D19-P05-01"
+   ],
+   "lessons": [
+    "Le trajet des nutriments",
+    "Révision · Du repas aux organes"
+   ],
+   "ateliers": [
+    "0d4d4ce4578ec07b568aaa5b437da7cb"
+   ],
+   "habiletes": [
+    {
+     "verbe": "Décrire",
+     "contenu": "le trajet des aliments dans le tube digestif"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "l’action des enzymes digestives"
+    },
+    {
+     "verbe": "Interpréter",
+     "contenu": "une expérience de digestion in vitro"
+    },
+    {
+     "verbe": "Décrire",
+     "contenu": "l’absorption des nutriments"
+    }
+   ],
+   "situation": "Au petit déjeuner, Mariam mâche longuement un morceau de pain sans sucre. Peu à peu, elle lui trouve un goût sucré. Deux heures plus tard, le pain n’est plus dans son estomac et ses muscles reçoivent du glucose. Que s’est-il passé entre la bouche et le sang ?",
+   "sections": [
+    {
+     "title": "L’appareil digestif",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Digestion",
+       "text": "La digestion est la transformation des aliments en nutriments assez petits pour passer dans le sang ou la lymphe."
+      },
+      {
+       "type": "p",
+       "text": "L’appareil digestif comprend le tube digestif et des glandes qui y versent leurs sucs : les glandes salivaires, le foie et le pancréas. La paroi de l’estomac et celle de l’intestin contiennent aussi des glandes."
+      },
+      {
+       "type": "figure",
+       "text": "Trajet des aliments dans le tube digestif, de la bouche à l’anus.",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Bouche"
+         },
+         {
+          "label": "Œsophage"
+         },
+         {
+          "label": "Estomac"
+         },
+         {
+          "label": "Intestin grêle"
+         },
+         {
+          "label": "Gros intestin"
+         },
+         {
+          "label": "Anus"
+         }
+        ],
+        "cycle": false
+       }
+      },
+      {
+       "type": "tableau",
+       "title": "Deux sortes de transformations",
+       "rows": [
+        [
+         "Transformation",
+         "Où ?",
+         "Effet"
+        ],
+        [
+         "Mécanique : mastication, brassage",
+         "Bouche, estomac, intestin",
+         "Les morceaux deviennent plus petits et se mélangent aux sucs"
+        ],
+        [
+         "Chimique : action des enzymes",
+         "Bouche, estomac, intestin grêle",
+         "Les grosses molécules sont coupées en molécules plus petites"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Le foie et le pancréas ne reçoivent pas les aliments. Ils envoient leurs sucs dans l’intestin grêle."
+      }
+     ]
+    },
+    {
+     "title": "Les enzymes digestives",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Enzyme",
+       "text": "Une enzyme est une substance produite par l’organisme qui accélère une réaction chimique précise. Elle agit en petite quantité et n’est pas détruite par la réaction."
+      },
+      {
+       "type": "tableau",
+       "title": "Une expérience à 37 °C",
+       "rows": [
+        [
+         "Tube",
+         "Contenu",
+         "Eau iodée après 30 min",
+         "Liqueur de Fehling après 30 min"
+        ],
+        [
+         "1",
+         "Empois d’amidon + eau",
+         "Bleu-violet",
+         "Négatif"
+        ],
+        [
+         "2",
+         "Empois d’amidon + salive",
+         "Pas de bleu",
+         "Précipité rouge brique"
+        ],
+        [
+         "3",
+         "Empois d’amidon + salive bouillie",
+         "Bleu-violet",
+         "Négatif"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Dans le tube 2, l’amidon a disparu et un sucre est apparu. La salive contient donc une substance qui transforme l’amidon : l’amylase salivaire. Le sucre formé est surtout du maltose."
+      },
+      {
+       "type": "p",
+       "text": "Dans le tube 3, l’ébullition a détruit l’enzyme. Le tube 1 est le témoin. Il montre que l’eau seule ne transforme pas l’amidon."
+      },
+      {
+       "type": "liste",
+       "title": "Propriétés des enzymes",
+       "items": [
+        "Elles sont spécifiques : l’amylase agit sur l’amidon, pas sur les protides.",
+        "Elles agissent bien vers 37 °C, la température du corps.",
+        "Une forte chaleur les détruit.",
+        "Chacune agit mieux à un certain pH. La pepsine de l’estomac a besoin d’un milieu acide."
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Interpréter une expérience avec témoin",
+       "items": [
+        "Repère ce qui change entre deux tubes : une seule condition à la fois.",
+        "Compare leurs résultats.",
+        "Attribue la différence à la condition qui a changé.",
+        "Rédige une conclusion courte."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Pourquoi le pain devient-il sucré ?",
+       "text": "Explique le goût sucré ressenti par Mariam quand elle mâche longtemps du pain.",
+       "items": [
+        "Le pain contient de l’amidon, qui n’a pas de goût sucré.",
+        "L’amylase de la salive transforme une partie de l’amidon en maltose.",
+        "Le maltose est un sucre, d’où le goût sucré."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "La simplification des aliments",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "De l’aliment au nutriment",
+       "rows": [
+        [
+         "Aliment simple",
+         "Lieux et sucs principaux",
+         "Nutriments obtenus"
+        ],
+        [
+         "Amidon",
+         "Bouche (salive), puis intestin grêle (sucs pancréatique et intestinal)",
+         "Glucose"
+        ],
+        [
+         "Protides",
+         "Estomac (suc gastrique), puis intestin grêle",
+         "Acides aminés"
+        ],
+        [
+         "Lipides",
+         "Intestin grêle (suc pancréatique, avec l’aide de la bile)",
+         "Acides gras et glycérol"
+        ],
+        [
+         "Eau, sels minéraux, vitamines",
+         "Pas de transformation nécessaire",
+         "Absorbés sans être digérés"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "La bile est fabriquée par le foie. Elle ne contient pas d’enzyme digestive. Elle disperse les graisses en fines gouttelettes, ce qui facilite le travail de la lipase."
+      },
+      {
+       "type": "attention",
+       "text": "L’estomac ne fait pas toute la digestion. Elle commence dans la bouche pour l’amidon et se termine dans l’intestin grêle."
+      },
+      {
+       "type": "p",
+       "text": "Les fibres végétales, comme la cellulose, ne sont pas digérées par nos enzymes. Elles passent dans le gros intestin et facilitent le transit."
+      }
+     ]
+    },
+    {
+     "title": "L’absorption intestinale",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Absorption",
+       "text": "L’absorption est le passage des nutriments à travers la paroi de l’intestin grêle vers le sang ou la lymphe."
+      },
+      {
+       "type": "p",
+       "text": "La paroi de l’intestin grêle porte des replis et des millions de villosités. Elles sont fines, très nombreuses et riches en capillaires. La surface d’échange est donc très grande."
+      },
+      {
+       "type": "tableau",
+       "title": "Deux voies",
+       "rows": [
+        [
+         "Voie",
+         "Nutriments transportés",
+         "Premier trajet"
+        ],
+        [
+         "Sanguine",
+         "Eau, sels minéraux, glucose, acides aminés, certaines vitamines",
+         "Vers le foie par la veine porte"
+        ],
+        [
+         "Lymphatique",
+         "Acides gras et glycérol pour l’essentiel, vitamines liées aux graisses",
+         "Dans la lymphe, qui rejoint ensuite le sang"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Dans le gros intestin, une partie de l’eau restante est absorbée. Les résidus forment les selles, rejetées par l’anus."
+      },
+      {
+       "type": "liste",
+       "title": "Hygiène de l’appareil digestif",
+       "items": [
+        "Se laver les mains au savon avant de manger et après les toilettes",
+        "Boire de l’eau potable, laver les fruits et bien cuire les aliments",
+        "Mâcher lentement et manger à des heures régulières",
+        "En cas de diarrhée, boire beaucoup, si possible une solution de réhydratation orale, et consulter rapidement pour un petit enfant"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Digestion et absorption sont deux étapes différentes. La première transforme, la seconde fait passer dans le sang ou la lymphe."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "La digestion transforme les aliments en nutriments.",
+    "Les enzymes digestives sont spécifiques, actives vers 37 °C et détruites par une forte chaleur.",
+    "L’amidon donne du glucose, les protides des acides aminés, les lipides des acides gras et du glycérol.",
+    "L’absorption se fait surtout dans l’intestin grêle, grâce aux villosités.",
+    "Les nutriments passent dans le sang ou dans la lymphe."
+   ],
+   "glossaire": [
+    {
+     "mot": "Villosité",
+     "sens": "Petit repli en forme de doigt sur la paroi de l’intestin grêle."
+    },
+    {
+     "mot": "In vitro",
+     "sens": "Réalisé en laboratoire, dans un tube, hors de l’organisme."
+    },
+    {
+     "mot": "Témoin",
+     "sens": "Tube ou situation de référence qui sert à comparer."
+    },
+    {
+     "mot": "Lymphe",
+     "sens": "Liquide clair qui circule dans des vaisseaux et rejoint le sang."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "svt-digestion-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Dans quel organe se fait l’essentiel de l’absorption des nutriments ?",
+     "options": [
+      "L’estomac",
+      "L’œsophage",
+      "La bouche",
+      "L’intestin grêle"
+     ],
+     "feedback": "Ses villosités offrent une très grande surface d’échange, riche en capillaires.",
+     "points": 1,
+     "answer": 3
+    },
+    {
+     "id": "svt-digestion-2",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Quel nutriment obtient-on à la fin de la digestion de l’amidon ?",
+     "answer": "glucose",
+     "feedback": "L’amidon est d’abord coupé en maltose, puis en glucose, assez petit pour être absorbé.",
+     "points": 1
+    },
+    {
+     "id": "svt-digestion-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "La bile est fabriquée par le foie.",
+     "answer": 0,
+     "feedback": "Le foie produit la bile, qui est versée dans l’intestin grêle et disperse les graisses.",
+     "points": 1
+    },
+    {
+     "id": "svt-digestion-4",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quelle enzyme de la salive agit sur l’amidon ?",
+     "options": [
+      "L’amylase",
+      "La pepsine",
+      "La lipase"
+     ],
+     "feedback": "L’amylase salivaire transforme l’amidon en maltose. La pepsine agit sur les protides et la lipase sur les lipides.",
+     "points": 1,
+     "answer": 0
+    },
+    {
+     "id": "svt-digestion-5",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Dans quel ordre les aliments traversent-ils le tube digestif ?",
+     "options": [
+      "Bouche, estomac, œsophage, gros intestin, intestin grêle",
+      "Bouche, œsophage, estomac, intestin grêle, gros intestin",
+      "Bouche, œsophage, foie, intestin grêle, gros intestin"
+     ],
+     "feedback": "L’œsophage relie la bouche à l’estomac. Le foie est une glande, les aliments n’y passent pas.",
+     "points": 1,
+     "answer": 1
+    },
+    {
+     "id": "svt-digestion-6",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "On mélange de l’amidon et de la salive bouillie à 37 °C. Après 30 minutes, l’eau iodée donne un bleu-violet. Pourquoi ?",
+     "options": [
+      "La salive ne contient jamais d’enzyme",
+      "L’amidon s’est transformé en glucose",
+      "L’ébullition a détruit l’enzyme de la salive"
+     ],
+     "feedback": "Le bleu-violet montre que l’amidon est toujours là. L’enzyme, détruite par la chaleur, n’a pas agi.",
+     "points": 1,
+     "answer": 2
+    },
+    {
+     "id": "svt-digestion-7",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quels nutriments proviennent de la digestion des protides ?",
+     "options": [
+      "Les acides aminés",
+      "Les acides gras",
+      "Le glucose",
+      "Le glycérol"
+     ],
+     "feedback": "Les protides sont coupés en acides aminés. Les acides gras et le glycérol proviennent des lipides.",
+     "points": 1,
+     "answer": 0
+    },
+    {
+     "id": "svt-digestion-8",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "L’eau et les sels minéraux doivent être digérés avant d’être absorbés.",
+     "answer": 1,
+     "feedback": "Leurs particules sont déjà assez petites. Elles traversent la paroi intestinale sans transformation.",
+     "points": 1
+    },
+    {
+     "id": "svt-digestion-9",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "À quoi servent les nombreuses villosités de l’intestin grêle ?",
+     "options": [
+      "À broyer les aliments",
+      "À augmenter la surface d’absorption",
+      "À fabriquer la bile",
+      "À stocker les selles"
+     ],
+     "feedback": "Plus la surface d’échange est grande, plus les nutriments passent vite dans le sang et la lymphe.",
+     "points": 1,
+     "answer": 1
+    },
+    {
+     "id": "svt-digestion-10",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Un tube contient du blanc d’œuf, de la pepsine et de l’eau, sans acide, à 37 °C. Un autre contient les mêmes produits avec un acide. Seul le second est digéré. Que montre l’expérience ?",
+     "options": [
+      "La pepsine agit sur l’amidon",
+      "L’acide suffit seul à la digestion",
+      "La pepsine agit en milieu acide",
+      "La pepsine est détruite par l’acide"
+     ],
+     "feedback": "Seule l’acidité change entre les deux tubes. Pour savoir si l’acide suffit seul, il faudrait un troisième tube sans pepsine.",
+     "points": 2,
+     "answer": 2
+    },
+    {
+     "id": "svt-digestion-11",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Un tube contient 2 g d’amidon et de la salive. Après 30 minutes à 37 °C, il reste 0,5 g d’amidon. Quel pourcentage de l’amidon a été transformé ? Écris le nombre sans le signe %.",
+     "answer": "75",
+     "feedback": "Il a disparu 2 − 0,5 = 1,5 g, et 1,5 ÷ 2 = 0,75, soit 75 %.",
+     "points": 2,
+     "indice": "Calcule d’abord la masse d’amidon transformée."
+    },
+    {
+     "id": "svt-digestion-12",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Une maladie détruit une grande partie des villosités d’un patient. Il mange normalement mais il maigrit. Explique pourquoi.",
+     "solution": [
+      "Les villosités augmentent la surface d’absorption de l’intestin grêle.",
+      "Si elles sont détruites, la surface d’échange diminue.",
+      "Les aliments peuvent être digérés, mais moins de nutriments passent dans le sang et la lymphe.",
+      "Les organes reçoivent moins d’énergie et de matériaux, donc le patient maigrit."
+     ],
+     "points": 4
+    }
+   ],
+   "evaluation": {
+    "minutes": 35,
+    "contexte": "Un groupe d’élèves de Sassandra prépare trois tubes avec la même quantité d’amidon. A reçoit de l’eau, B et C reçoivent de la salive fraîche. A et B sont placés à 37 °C et C dans de la glace, à 0 °C. Après 30 minutes, l’eau iodée colore A et C en bleu-violet, mais pas B.",
+    "questions": [
+     {
+      "text": "Donne le rôle du tube A et explique pourquoi les trois tubes contiennent la même quantité d’amidon.",
+      "points": 3,
+      "solution": [
+       "A est le témoin sans salive.",
+       "On ne change qu’une condition à la fois, pour savoir laquelle cause la différence."
+      ]
+     },
+     {
+      "text": "Compare A et B, puis conclus.",
+      "points": 4,
+      "solution": [
+       "Dans A, l’amidon est encore présent. Dans B, il a disparu.",
+       "La salive fraîche transforme l’amidon à 37 °C."
+      ]
+     },
+     {
+      "text": "Compare B et C, puis conclus.",
+      "points": 4,
+      "solution": [
+       "Les contenus sont les mêmes, seule la température change.",
+       "À 0 °C, l’enzyme n’agit presque pas. Elle a besoin d’une température proche de 37 °C."
+      ]
+     },
+     {
+      "text": "Nomme l’enzyme et le sucre formé dans B, puis propose un test pour ce sucre.",
+      "points": 4,
+      "solution": [
+       "L’enzyme est l’amylase salivaire. Le sucre est surtout du maltose.",
+       "La liqueur de Fehling, chauffée, donne un précipité rouge brique."
+      ]
+     },
+     {
+      "text": "Explique ce que devient l’amidon d’un repas de riz jusqu’au sang.",
+      "points": 5,
+      "solution": [
+       "L’amylase salivaire commence sa transformation en maltose dans la bouche.",
+       "Elle se termine dans l’intestin grêle, où l’on obtient du glucose.",
+       "Le glucose traverse la paroi des villosités et passe dans le sang."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-svt-sang",
+   "title": "Le sang et la coagulation",
+   "theme": "Nutrition humaine",
+   "series": [],
+   "refs": [
+    "D19-P05-01"
+   ],
+   "lessons": [],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Identifier",
+     "contenu": "les constituants du sang"
+    },
+    {
+     "verbe": "Relier",
+     "contenu": "chaque constituant à son rôle"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "la coagulation du sang"
+    },
+    {
+     "verbe": "Interpréter",
+     "contenu": "une analyse de sang"
+    }
+   ],
+   "situation": "En jouant au football à Dimbokro, Ismaël s’écorche le genou. Le sang coule, puis s’arrête en quelques minutes et une croûte se forme. Au centre de santé, on lui a aussi prélevé du sang dans un tube, mais là, il est resté liquide. Pourquoi le même sang durcit-il d’un côté et pas de l’autre ?",
+   "sections": [
+    {
+     "title": "La composition du sang",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "On laisse reposer du sang auquel on a ajouté un anticoagulant. Deux parties se séparent. En haut, un liquide jaunâtre, le plasma, occupe environ 55 % du volume. En bas, les cellules forment un dépôt rouge d’environ 45 %."
+      },
+      {
+       "type": "definition",
+       "title": "Sang",
+       "text": "Le sang est un tissu liquide formé de cellules et de plaquettes en suspension dans le plasma. Un adulte en possède environ 5 litres."
+      },
+      {
+       "type": "tableau",
+       "title": "Les éléments du sang",
+       "rows": [
+        [
+         "Élément",
+         "Description",
+         "Nombre habituel par mm³ chez l’adulte"
+        ],
+        [
+         "Hématies ou globules rouges",
+         "Disques creusés au centre, sans noyau",
+         "4 à 6 millions"
+        ],
+        [
+         "Leucocytes ou globules blancs",
+         "Cellules avec un noyau",
+         "4000 à 10 000"
+        ],
+        [
+         "Plaquettes",
+         "Fragments de cellules, sans noyau",
+         "150 000 à 400 000"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Le volume de plasma",
+       "text": "Une personne a 5 L de sang, dont 55 % de plasma. Quel est le volume de plasma ?",
+       "items": [
+        "V = 5 × 55 ÷ 100.",
+        "V = 2,75 L.",
+        "Le reste, 5 − 2,75 = 2,25 L, correspond surtout aux hématies."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Le plasma n’est pas de l’eau pure. Il contient environ 90 % d’eau, mais aussi des sels minéraux, du glucose, des protéines et des déchets."
+      }
+     ]
+    },
+    {
+     "title": "Les rôles du sang",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "À chacun son rôle",
+       "rows": [
+        [
+         "Constituant",
+         "Rôle"
+        ],
+        [
+         "Hématies",
+         "Transporter le dioxygène grâce à l’hémoglobine"
+        ],
+        [
+         "Leucocytes",
+         "Défendre l’organisme contre les microbes"
+        ],
+        [
+         "Plaquettes",
+         "Participer à l’arrêt des saignements"
+        ],
+        [
+         "Plasma",
+         "Transporter les nutriments, les déchets, la plus grande partie du dioxyde de carbone et la chaleur"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "L’hémoglobine est la protéine rouge des hématies. Elle contient du fer. Dans les poumons, elle fixe le dioxygène et le sang devient rouge vif. Dans les organes, elle le libère et le sang devient rouge sombre."
+      },
+      {
+       "type": "p",
+       "text": "Le monoxyde de carbone, produit par un feu mal aéré, prend la place du dioxygène sur l’hémoglobine. L’organisme manque alors de dioxygène. C’est une urgence."
+      },
+      {
+       "type": "attention",
+       "text": "Sur les schémas, on colorie en bleu le sang pauvre en dioxygène. C’est un code : il est en réalité rouge sombre, jamais bleu."
+      }
+     ]
+    },
+    {
+     "title": "La coagulation",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Coagulation",
+       "text": "C’est la transformation du sang liquide en un caillot solide."
+      },
+      {
+       "type": "figure",
+       "text": "Arrêt d’un saignement.",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Blessure du vaisseau"
+         },
+         {
+          "label": "Les plaquettes s’accumulent"
+         },
+         {
+          "label": "Le fibrinogène devient fibrine"
+         },
+         {
+          "label": "Les filaments retiennent les cellules"
+         },
+         {
+          "label": "Caillot"
+         }
+        ],
+        "cycle": false
+       }
+      },
+      {
+       "type": "p",
+       "text": "Le fibrinogène est une protéine dissoute dans le plasma. Lors d’une blessure, il se transforme en filaments de fibrine. Ces filaments forment un réseau qui emprisonne les cellules sanguines. Le caillot bouche la plaie. Le calcium du sang est nécessaire à cette transformation."
+      },
+      {
+       "type": "tableau",
+       "title": "Plasma et sérum",
+       "rows": [
+        [
+         "Liquide",
+         "Comment l’obtenir",
+         "Contient du fibrinogène ?"
+        ],
+        [
+         "Plasma",
+         "Sang avec anticoagulant, laissé au repos",
+         "Oui"
+        ],
+        [
+         "Sérum",
+         "Liquide autour du caillot après coagulation",
+         "Non, il a servi à former la fibrine"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Quatre tubes de sang",
+       "rows": [
+        [
+         "Tube",
+         "Traitement",
+         "Résultat"
+        ],
+        [
+         "1",
+         "Aucun",
+         "Coagulation"
+        ],
+        [
+         "2",
+         "Ajout d’un anticoagulant comme le citrate de sodium",
+         "Pas de coagulation"
+        ],
+        [
+         "3",
+         "Sang battu avec un balai, filaments de fibrine retirés",
+         "Pas de coagulation"
+        ],
+        [
+         "4",
+         "Sang du tube 2 avec ajout de calcium en quantité suffisante",
+         "Coagulation"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Le tube du laboratoire",
+       "text": "Pourquoi le sang d’Ismaël est-il resté liquide dans le tube ?",
+       "items": [
+        "Le tube contenait un anticoagulant.",
+        "Le citrate de sodium, par exemple, rend le calcium indisponible.",
+        "Le fibrinogène ne devient pas fibrine, donc aucun caillot ne se forme."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Le caillot n’est pas fait seulement de cellules. Sans fibrine, elles ne resteraient pas ensemble."
+      }
+     ]
+    },
+    {
+     "title": "Lire une analyse et réagir à un saignement",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Lire une numération sanguine",
+       "items": [
+        "Lis la valeur du patient et son unité.",
+        "Compare-la à l’intervalle habituel écrit sur la feuille.",
+        "Dis si elle est basse, normale ou élevée.",
+        "Relie-la au rôle du constituant. Le diagnostic revient au médecin."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Une analyse",
+       "text": "Une adulte a 3 millions d’hématies par mm³. L’intervalle indiqué est de 4 à 6 millions. Que peut-on dire ?",
+       "items": [
+        "3 est inférieur à 4 : la valeur est basse.",
+        "Moins d’hématies transportent moins de dioxygène.",
+        "Cela peut expliquer une fatigue et évoque une anémie, à confirmer par un médecin."
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Devant une blessure qui saigne",
+       "items": [
+        "Prévenir un adulte et protéger ses mains avec des gants ou un sachet propre",
+        "Laver une petite plaie à l’eau et au savon, puis la couvrir d’un tissu propre",
+        "Si le sang coule beaucoup, appuyer fortement sur la plaie avec un tissu propre, allonger la personne et appeler les secours"
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Une perte importante et rapide de sang s’appelle une hémorragie. Elle met la vie en danger, car les organes ne reçoivent plus assez de dioxygène. Certaines personnes, atteintes d’hémophilie, ont un sang qui coagule mal."
+      },
+      {
+       "type": "attention",
+       "text": "Ne touche jamais le sang d’une autre personne à mains nues. Il peut transmettre des infections comme l’hépatite B ou le VIH."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Le sang est formé de plasma, d’hématies, de leucocytes et de plaquettes.",
+    "Les hématies transportent le dioxygène grâce à l’hémoglobine.",
+    "Les leucocytes défendent l’organisme. Les plaquettes participent à l’arrêt du saignement.",
+    "Pendant la coagulation, le fibrinogène devient fibrine et forme un réseau.",
+    "Le sérum est un plasma qui ne contient plus de fibrinogène."
+   ],
+   "glossaire": [
+    {
+     "mot": "Hémoglobine",
+     "sens": "Protéine rouge des hématies qui fixe le dioxygène."
+    },
+    {
+     "mot": "Anticoagulant",
+     "sens": "Substance qui empêche le sang de coaguler."
+    },
+    {
+     "mot": "Anémie",
+     "sens": "Manque d’hémoglobine dans le sang, souvent accompagné de fatigue."
+    },
+    {
+     "mot": "Hémorragie",
+     "sens": "Écoulement important de sang hors des vaisseaux."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "svt-sang-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel constituant du sang transporte le dioxygène ?",
+     "options": [
+      "Les hématies",
+      "Les leucocytes",
+      "Les plaquettes"
+     ],
+     "feedback": "Les hématies contiennent l’hémoglobine, qui fixe le dioxygène.",
+     "points": 1,
+     "answer": 0
+    },
+    {
+     "id": "svt-sang-2",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel est le rôle principal des leucocytes ?",
+     "options": [
+      "Transporter le dioxygène",
+      "Former les filaments de fibrine",
+      "Digérer les aliments",
+      "Défendre l’organisme contre les microbes"
+     ],
+     "feedback": "Les globules blancs participent à la défense de l’organisme.",
+     "points": 1,
+     "answer": 3
+    },
+    {
+     "id": "svt-sang-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Les hématies humaines matures possèdent un noyau.",
+     "answer": 1,
+     "feedback": "Elles perdent leur noyau avant de circuler dans le sang. Les leucocytes, eux, en ont un.",
+     "points": 1
+    },
+    {
+     "id": "svt-sang-4",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Quel est le nom du liquide jaunâtre dans lequel baignent les cellules du sang ?",
+     "answer": "plasma",
+     "feedback": "Le plasma représente environ 55 % du volume du sang. On l’obtient en laissant reposer du sang avec un anticoagulant.",
+     "points": 1
+    },
+    {
+     "id": "svt-sang-5",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quelle protéine rouge des hématies fixe le dioxygène ?",
+     "options": [
+      "L’hémoglobine",
+      "Le fibrinogène",
+      "La fibrine",
+      "L’amylase"
+     ],
+     "feedback": "L’hémoglobine contient du fer et fixe le dioxygène dans les poumons.",
+     "points": 1,
+     "answer": 0
+    },
+    {
+     "id": "svt-sang-6",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "En quoi se transforme le fibrinogène pendant la coagulation ?",
+     "options": [
+      "En hémoglobine",
+      "En fibrine",
+      "En plaquettes",
+      "En glucose"
+     ],
+     "feedback": "La fibrine forme des filaments qui retiennent les cellules et constituent le caillot.",
+     "points": 1,
+     "answer": 1
+    },
+    {
+     "id": "svt-sang-7",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Une personne possède 5 L de sang, dont 45 % d’éléments cellulaires. Quel est le volume de ces éléments en litres ?",
+     "answer": "2,25",
+     "feedback": "5 × 45 ÷ 100 = 2,25 L.",
+     "points": 1
+    },
+    {
+     "id": "svt-sang-8",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Le sérum contient autant de fibrinogène que le plasma.",
+     "answer": 1,
+     "feedback": "Le sérum est le liquide qui reste après la coagulation. Le fibrinogène a servi à former la fibrine.",
+     "points": 1
+    },
+    {
+     "id": "svt-sang-9",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Une analyse indique 60 000 plaquettes par mm³ pour un intervalle habituel de 150 000 à 400 000. Quel risque peut-on craindre ?",
+     "options": [
+      "Un manque de dioxygène uniquement",
+      "Des saignements plus difficiles à arrêter",
+      "Une digestion plus lente"
+     ],
+     "feedback": "Les plaquettes participent à l’arrêt des saignements. Leur nombre est ici trop faible, un médecin doit être consulté.",
+     "points": 1,
+     "answer": 1
+    },
+    {
+     "id": "svt-sang-10",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "On retire les filaments de fibrine d’un sang frais en le battant. Que devient ensuite ce sang ?",
+     "options": [
+      "Il coagule plus vite",
+      "Il devient du plasma pur",
+      "Il ne coagule plus"
+     ],
+     "feedback": "Sans fibrine, aucun réseau ne peut retenir les cellules. Le sang reste liquide, avec ses cellules.",
+     "points": 2,
+     "answer": 2
+    },
+    {
+     "id": "svt-sang-11",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Un sang contient 5 millions d’hématies par mm³. Combien de millions d’hématies y a-t-il dans 4 mm³ de ce sang ?",
+     "answer": "20",
+     "feedback": "5 × 4 = 20 millions d’hématies.",
+     "points": 1
+    },
+    {
+     "id": "svt-sang-12",
+     "niveau": 3,
+     "kind": "open",
+     "text": "L’analyse de sang de M. Yéo indique 5 millions d’hématies, 18 000 leucocytes et 250 000 plaquettes par mm³. Les intervalles sont de 4 à 6 millions, 4000 à 10 000 et 150 000 à 400 000. Commente chaque valeur.",
+     "solution": [
+      "Hématies : 5 millions, dans l’intervalle.",
+      "Plaquettes : 250 000, dans l’intervalle.",
+      "Leucocytes : 18 000, au-dessus de l’intervalle.",
+      "Les leucocytes défendent l’organisme. Leur augmentation peut évoquer une infection, à confirmer par un médecin."
+     ],
+     "points": 4
+    }
+   ],
+   "evaluation": {
+    "minutes": 35,
+    "contexte": "Au laboratoire d’un hôpital, on répartit du sang frais dans trois tubes. A ne reçoit rien. B reçoit du citrate de sodium. C reçoit du citrate de sodium, puis une quantité suffisante de calcium. Quinze minutes plus tard, le sang des tubes A et C a coagulé, celui du tube B est liquide.",
+    "questions": [
+     {
+      "text": "Quel est le rôle du tube A ?",
+      "points": 3,
+      "solution": [
+       "A est le témoin.",
+       "Il montre que le sang frais coagule sans aucun traitement."
+      ]
+     },
+     {
+      "text": "Compare A et B, puis donne le rôle du citrate de sodium.",
+      "points": 4,
+      "solution": [
+       "A coagule, B reste liquide. Seul le citrate change.",
+       "Le citrate de sodium empêche la coagulation, c’est un anticoagulant."
+      ]
+     },
+     {
+      "text": "Que montre la comparaison des tubes B et C ?",
+      "points": 4,
+      "solution": [
+       "L’ajout de calcium permet de nouveau la coagulation.",
+       "Le calcium est nécessaire à la coagulation."
+      ]
+     },
+     {
+      "text": "Explique comment se forme le caillot dans le tube A.",
+      "points": 5,
+      "solution": [
+       "Le fibrinogène du plasma se transforme en fibrine.",
+       "Les filaments de fibrine forment un réseau.",
+       "Ce réseau retient les cellules du sang : c’est le caillot."
+      ]
+     },
+     {
+      "text": "Nomme le liquide qui entoure le caillot en A et celui qui surmonte les cellules en B après repos. Donne leur différence.",
+      "points": 4,
+      "solution": [
+       "A : le sérum. B : le plasma.",
+       "Le plasma contient du fibrinogène, le sérum n’en contient plus."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-svt-transfusion",
+   "title": "Groupes sanguins et transfusion",
+   "theme": "Nutrition humaine",
+   "series": [],
+   "refs": [
+    "D19-P05-01"
+   ],
+   "lessons": [
+    "Pourquoi vérifier la compatibilité sanguine ?"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Déterminer",
+     "contenu": "un groupe sanguin à partir d’un test"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "l’agglutination des hématies"
+    },
+    {
+     "verbe": "Choisir",
+     "contenu": "un donneur compatible dans le modèle ABO et Rhésus"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "l’importance du don de sang"
+    }
+   ],
+   "situation": "Après un accident sur la route de Tiassalé, un blessé a perdu beaucoup de sang. Trois proches veulent donner le leur sur-le-champ. L’infirmier les remercie, mais il commence par des analyses. Pourquoi ne peut-on pas transfuser n’importe quel sang à n’importe qui ?",
+   "sections": [
+    {
+     "title": "Les groupes du système ABO",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Antigène et anticorps",
+       "text": "Les antigènes A et B sont des marqueurs placés à la surface des hématies. Les anticorps sont des substances du plasma capables de se fixer sur un antigène précis."
+      },
+      {
+       "type": "tableau",
+       "title": "Les quatre groupes",
+       "rows": [
+        [
+         "Groupe",
+         "Antigènes sur les hématies",
+         "Anticorps dans le plasma"
+        ],
+        [
+         "A",
+         "A",
+         "Anti-B"
+        ],
+        [
+         "B",
+         "B",
+         "Anti-A"
+        ],
+        [
+         "AB",
+         "A et B",
+         "Aucun des deux"
+        ],
+        [
+         "O",
+         "Ni A ni B",
+         "Anti-A et anti-B"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Une personne n’a jamais, dans ce modèle, l’anticorps qui attaque ses propres hématies."
+      },
+      {
+       "type": "definition",
+       "title": "Agglutination",
+       "text": "Quand un anticorps rencontre son antigène, les hématies se collent en amas. C’est l’agglutination. Dans les vaisseaux, elle détruit des hématies et peut être mortelle."
+      },
+      {
+       "type": "attention",
+       "text": "L’agglutination n’est pas la coagulation. La première colle des hématies à cause d’anticorps. La seconde forme un caillot grâce à la fibrine."
+      }
+     ]
+    },
+    {
+     "title": "Déterminer un groupe sanguin",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "On dépose des gouttes de sang sur une plaque. On ajoute à chacune un sérum test différent, qui contient des anticorps connus. On mélange et on cherche les amas."
+      },
+      {
+       "type": "tableau",
+       "title": "Lire le test",
+       "rows": [
+        [
+         "Groupe",
+         "Avec anti-A",
+         "Avec anti-B"
+        ],
+        [
+         "A",
+         "Agglutination",
+         "Pas d’agglutination"
+        ],
+        [
+         "B",
+         "Pas d’agglutination",
+         "Agglutination"
+        ],
+        [
+         "AB",
+         "Agglutination",
+         "Agglutination"
+        ],
+        [
+         "O",
+         "Pas d’agglutination",
+         "Pas d’agglutination"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Lire une plaque de test",
+       "items": [
+        "Repère les gouttes où des amas sont visibles.",
+        "Agglutination avec anti-A : l’antigène A est présent.",
+        "Agglutination avec anti-B : l’antigène B est présent.",
+        "Nomme le groupe d’après les antigènes trouvés."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Le groupe d’Affoué",
+       "text": "Le sang d’Affoué forme des amas avec le sérum anti-B, mais pas avec le sérum anti-A. Quel est son groupe ?",
+       "items": [
+        "Amas avec anti-B : ses hématies portent l’antigène B.",
+        "Pas d’amas avec anti-A : elles ne portent pas l’antigène A.",
+        "Affoué est du groupe B."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Le sérum test apporte l’anticorps. Une réaction avec l’anti-A signifie que le sang testé porte l’antigène A, pas qu’il contient l’anti-A."
+      }
+     ]
+    },
+    {
+     "title": "Le système Rhésus",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Un autre antigène, appelé D, est présent sur les hématies de certaines personnes. Elles sont Rhésus positif, noté Rh+. Les autres sont Rhésus négatif, noté Rh−."
+      },
+      {
+       "type": "p",
+       "text": "Une personne Rh− n’a pas naturellement d’anticorps anti-D. Elle peut en fabriquer après un contact avec du sang Rh+. Une nouvelle transfusion de sang Rh+ serait alors dangereuse."
+      },
+      {
+       "type": "propriete",
+       "title": "Règle pour le Rhésus",
+       "text": "Une personne Rh− reçoit du sang Rh−. Une personne Rh+ peut recevoir du sang Rh+ ou Rh−."
+      },
+      {
+       "type": "attention",
+       "text": "Le signe + ou − n’indique pas un sang bon ou mauvais. Il dit seulement si l’antigène D est présent."
+      }
+     ]
+    },
+    {
+     "title": "Qui peut donner à qui ?",
+     "blocks": [
+      {
+       "type": "propriete",
+       "title": "Règle de compatibilité",
+       "text": "Lors d’une transfusion d’hématies, celles du donneur ne doivent porter aucun antigène attaqué par les anticorps du receveur."
+      },
+      {
+       "type": "tableau",
+       "title": "Compatibilité des hématies dans le système ABO",
+       "rows": [
+        [
+         "Receveur",
+         "Donneurs compatibles"
+        ],
+        [
+         "A",
+         "A et O"
+        ],
+        [
+         "B",
+         "B et O"
+        ],
+        [
+         "AB",
+         "A, B, AB et O"
+        ],
+        [
+         "O",
+         "O seulement"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Les hématies du groupe O Rh− ne portent ni A, ni B, ni D. On parle de donneur universel de globules rouges. Le groupe AB Rh+ est dit receveur universel. Ces règles sont inversées pour le plasma."
+      },
+      {
+       "type": "exemple",
+       "title": "Trouver un donneur",
+       "text": "Un blessé est du groupe A Rh−. Trois proches sont A Rh+, O Rh− et B Rh−. Qui peut donner ses hématies ?",
+       "items": [
+        "Le blessé a des anti-B : le donneur B est exclu.",
+        "Il est Rh− : le donneur A Rh+ est exclu.",
+        "Les hématies O Rh− ne portent ni A, ni B, ni D : ce donneur est compatible."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "En pratique, on préfère un sang de même groupe ABO et Rhésus. Avant chaque transfusion, les soignants vérifient les groupes et contrôlent la compatibilité au lit du malade."
+      },
+      {
+       "type": "attention",
+       "text": "Ce tableau sert à comprendre. Une vraie transfusion se décide seulement par des soignants, après des contrôles complets."
+      }
+     ]
+    },
+    {
+     "title": "Donner son sang",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Le sang ne se fabrique pas en usine. Les hôpitaux dépendent des dons, pour les accidentés, les femmes qui saignent à l’accouchement ou les malades atteints de formes graves de paludisme ou de drépanocytose."
+      },
+      {
+       "type": "liste",
+       "title": "Un don sûr",
+       "items": [
+        "Le donneur est volontaire, adulte et en bonne santé.",
+        "Un entretien médical vérifie qu’il peut donner sans danger.",
+        "Le matériel est stérile et à usage unique : on ne peut pas attraper une maladie en donnant.",
+        "Le sang est testé, notamment pour le VIH, les hépatites B et C et la syphilis."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Donner son sang ne rend pas faible pour toujours. L’organisme renouvelle le volume prélevé, puis les cellules."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Le groupe ABO dépend des antigènes présents sur les hématies.",
+    "Un anticorps qui rencontre son antigène provoque une agglutination.",
+    "Le donneur ne doit pas apporter d’antigène attaqué par les anticorps du receveur.",
+    "Une personne Rh− reçoit du sang Rh−.",
+    "Les hématies O Rh− conviennent, dans ce modèle, à tous les receveurs.",
+    "Une transfusion exige toujours des contrôles médicaux."
+   ],
+   "glossaire": [
+    {
+     "mot": "Donneur",
+     "sens": "Personne dont le sang est prélevé."
+    },
+    {
+     "mot": "Receveur",
+     "sens": "Personne qui reçoit le sang."
+    },
+    {
+     "mot": "Antigène",
+     "sens": "Marqueur reconnu par un anticorps."
+    },
+    {
+     "mot": "Compatible",
+     "sens": "Qui peut être transfusé sans provoquer d’agglutination."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "svt-transfusion-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel antigène portent les hématies d’une personne du groupe A ?",
+     "options": [
+      "L’antigène B",
+      "Les antigènes A et B",
+      "L’antigène A",
+      "Ni A ni B"
+     ],
+     "feedback": "Le nom du groupe indique l’antigène présent sur les hématies.",
+     "points": 1,
+     "answer": 2
+    },
+    {
+     "id": "svt-transfusion-2",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quels anticorps du système ABO contient le plasma d’une personne du groupe O ?",
+     "options": [
+      "Anti-A et anti-B",
+      "Anti-A seulement",
+      "Aucun"
+     ],
+     "feedback": "Ses hématies ne portent ni A ni B. Son plasma contient les deux anticorps.",
+     "points": 1,
+     "answer": 0
+    },
+    {
+     "id": "svt-transfusion-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "L’agglutination et la coagulation sont le même phénomène.",
+     "answer": 1,
+     "feedback": "L’agglutination colle des hématies à cause d’anticorps. La coagulation forme un caillot avec de la fibrine.",
+     "points": 1
+    },
+    {
+     "id": "svt-transfusion-4",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Un sang s’agglutine avec les sérums anti-A et anti-B. Quel est son groupe ?",
+     "options": [
+      "O",
+      "A",
+      "B",
+      "AB"
+     ],
+     "feedback": "Les deux réactions montrent que les antigènes A et B sont présents.",
+     "points": 1,
+     "answer": 3
+    },
+    {
+     "id": "svt-transfusion-5",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Quel est le groupe ABO d’une personne dont le sang ne s’agglutine ni avec l’anti-A ni avec l’anti-B ? Écris la lettre.",
+     "answer": "O",
+     "feedback": "L’absence de réaction montre que les hématies ne portent ni l’antigène A ni l’antigène B.",
+     "points": 1
+    },
+    {
+     "id": "svt-transfusion-6",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Un receveur est du groupe B. Quels donneurs d’hématies sont compatibles dans le système ABO ?",
+     "options": [
+      "B et O",
+      "A et B",
+      "AB et B",
+      "O seulement"
+     ],
+     "feedback": "Son plasma contient des anti-A. Les hématies reçues ne doivent donc pas porter l’antigène A.",
+     "points": 1,
+     "answer": 0
+    },
+    {
+     "id": "svt-transfusion-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Dans le modèle étudié, une personne Rh− peut recevoir sans risque du sang Rh+ à chaque transfusion.",
+     "answer": 1,
+     "feedback": "Elle peut fabriquer des anticorps anti-D après un premier contact. On lui donne donc du sang Rh−.",
+     "points": 1
+    },
+    {
+     "id": "svt-transfusion-8",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel donneur d’hématies est dit universel ?",
+     "options": [
+      "AB Rh+",
+      "O Rh−",
+      "O Rh+",
+      "A Rh−"
+     ],
+     "feedback": "Ses hématies ne portent ni A, ni B, ni D. Elles ne sont pas attaquées par les anticorps du receveur.",
+     "points": 1,
+     "answer": 1
+    },
+    {
+     "id": "svt-transfusion-9",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Combien de groupes de donneurs d’hématies sont compatibles avec un receveur AB dans le système ABO ?",
+     "answer": "4",
+     "feedback": "Son plasma ne contient ni anti-A ni anti-B. Il peut recevoir A, B, AB et O.",
+     "points": 1
+    },
+    {
+     "id": "svt-transfusion-10",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Le plasma d’une personne agglutine les hématies A, mais pas les hématies B. Quel est le groupe de cette personne ?",
+     "options": [
+      "A",
+      "AB",
+      "B",
+      "O"
+     ],
+     "feedback": "Son plasma contient l’anti-A mais pas l’anti-B. C’est le cas du groupe B.",
+     "points": 2,
+     "answer": 2
+    },
+    {
+     "id": "svt-transfusion-11",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Un patient O Rh+ a besoin d’hématies. Quel donneur est compatible ?",
+     "options": [
+      "A Rh+",
+      "AB Rh−",
+      "B Rh+",
+      "O Rh−"
+     ],
+     "feedback": "Il possède des anti-A et des anti-B, donc seules les hématies O conviennent. Rh+, il peut recevoir du Rh−.",
+     "points": 2,
+     "answer": 3
+    },
+    {
+     "id": "svt-transfusion-12",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Fanta est du groupe A Rh+ et Jules du groupe AB Rh+. Jules peut-il donner ses hématies à Fanta ? Fanta peut-elle donner les siennes à Jules ? Justifie.",
+     "solution": [
+      "Le plasma de Fanta contient des anti-B. Les hématies de Jules portent l’antigène B : agglutination.",
+      "Jules ne peut donc pas donner à Fanta.",
+      "Le plasma de Jules ne contient ni anti-A ni anti-B, et il est Rh+.",
+      "Fanta peut donner à Jules, sous réserve des contrôles médicaux."
+     ],
+     "points": 4
+    }
+   ],
+   "evaluation": {
+    "minutes": 35,
+    "contexte": "À l’hôpital, une patiente, Mme Kra, doit recevoir des hématies. Son sang forme des amas avec le sérum anti-A, mais pas avec le sérum anti-B. Le test montre aussi qu’elle est Rh+. Trois donneurs sont disponibles : Ali (B Rh+), Bintou (O Rh+) et Carl (AB Rh−).",
+    "questions": [
+     {
+      "text": "Détermine le groupe complet de Mme Kra et justifie.",
+      "points": 3,
+      "solution": [
+       "Agglutination avec anti-A seulement : elle porte l’antigène A.",
+       "Elle est du groupe A Rh+."
+      ]
+     },
+     {
+      "text": "Donne les antigènes ABO de ses hématies et les anticorps ABO de son plasma.",
+      "points": 4,
+      "solution": [
+       "Antigène A sur les hématies.",
+       "Anticorps anti-B dans le plasma."
+      ]
+     },
+     {
+      "text": "Étudie la compatibilité de chacun des trois donneurs d’hématies.",
+      "points": 6,
+      "solution": [
+       "Ali porte B, attaqué par les anti-B : incompatible.",
+       "Bintou ne porte ni A ni B : compatible, et Mme Kra est Rh+.",
+       "Carl porte A et B. L’antigène B est attaqué : incompatible."
+      ]
+     },
+     {
+      "text": "Décris ce qui se passerait si l’on se trompait de sang.",
+      "points": 4,
+      "solution": [
+       "Les anticorps de la patiente se fixeraient sur les antigènes B.",
+       "Les hématies reçues formeraient des amas et seraient détruites. L’accident peut être mortel."
+      ]
+     },
+     {
+      "text": "Cite deux précautions qui rendent une transfusion plus sûre.",
+      "points": 3,
+      "solution": [
+       "Vérifier les groupes et la compatibilité juste avant la transfusion.",
+       "Tester le sang donné pour certaines infections et utiliser du matériel stérile."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-svt-circulation",
+   "title": "La circulation sanguine",
+   "theme": "Nutrition humaine",
+   "series": [],
+   "refs": [
+    "D19-P05-01"
+   ],
+   "lessons": [
+    "Suivre le sang dans le cœur",
+    "Les échanges respiratoires"
+   ],
+   "ateliers": [
+    "a78a3c8617b40a7a1738169ca38df033"
+   ],
+   "capsule": "respiration",
+   "habiletes": [
+    {
+     "verbe": "Décrire",
+     "contenu": "le cœur et les vaisseaux sanguins"
+    },
+    {
+     "verbe": "Suivre",
+     "contenu": "le trajet du sang dans les deux circulations"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "la révolution cardiaque et les échanges avec les organes"
+    },
+    {
+     "verbe": "Proposer",
+     "contenu": "des règles d’hygiène du système circulatoire"
+    }
+   ],
+   "situation": "Avant une course à Bondoukou, le professeur demande à chaque élève de compter son pouls. Kady trouve 75 battements par minute au repos et 150 après l’effort. Pourquoi son cœur accélère-t-il, et que transporte-t-il si vite vers ses muscles ?",
+   "sections": [
+    {
+     "title": "Le cœur, une double pompe",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Cœur",
+       "text": "Le cœur est un muscle creux, le myocarde, séparé en deux moitiés par une cloison. Chaque moitié comprend une oreillette en haut et un ventricule en bas."
+      },
+      {
+       "type": "p",
+       "text": "Les deux moitiés ne communiquent pas entre elles. Le cœur droit contient du sang pauvre en dioxygène. Le cœur gauche contient du sang riche en dioxygène."
+      },
+      {
+       "type": "p",
+       "text": "Des valves empêchent le sang de reculer. Les unes sont placées entre l’oreillette et le ventricule, les autres à la sortie des ventricules. Le ventricule gauche a la paroi la plus épaisse, car il envoie le sang dans tout le corps."
+      },
+      {
+       "type": "tableau",
+       "title": "Les vaisseaux sanguins",
+       "rows": [
+        [
+         "Vaisseau",
+         "Paroi",
+         "Rôle"
+        ],
+        [
+         "Artère",
+         "Épaisse et élastique",
+         "Conduit le sang du cœur vers les organes"
+        ],
+        [
+         "Veine",
+         "Plus mince et plus souple",
+         "Ramène le sang des organes vers le cœur"
+        ],
+        [
+         "Capillaire",
+         "Très fine",
+         "Permet les échanges avec les organes"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une artère ne contient pas toujours du sang riche en dioxygène. L’artère pulmonaire transporte un sang pauvre en dioxygène. C’est le sens de circulation qui définit une artère. Sur un schéma, le cœur gauche est dessiné à droite, comme chez une personne qui te fait face."
+      }
+     ]
+    },
+    {
+     "title": "Le trajet du sang",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Deux circulations",
+       "rows": [
+        [
+         "Circulation",
+         "Départ",
+         "Trajet",
+         "Retour"
+        ],
+        [
+         "Pulmonaire ou petite",
+         "Ventricule droit",
+         "Artères pulmonaires, poumons, veines pulmonaires",
+         "Oreillette gauche"
+        ],
+        [
+         "Générale ou grande",
+         "Ventricule gauche",
+         "Aorte, organes, veines caves",
+         "Oreillette droite"
+        ]
+       ]
+      },
+      {
+       "type": "figure",
+       "text": "Le trajet complet du sang. Il traverse les poumons, revient au cœur, traverse les autres organes, puis revient au cœur.",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Ventricule droit"
+         },
+         {
+          "label": "Poumons"
+         },
+         {
+          "label": "Oreillette gauche"
+         },
+         {
+          "label": "Ventricule gauche"
+         },
+         {
+          "label": "Organes"
+         },
+         {
+          "label": "Oreillette droite"
+         }
+        ],
+        "cycle": true
+       }
+      },
+      {
+       "type": "methode",
+       "title": "Retrouver un trajet",
+       "items": [
+        "Repère la cavité de départ.",
+        "Un ventricule envoie le sang dans une artère.",
+        "Cherche l’organe traversé : poumons ou autres organes.",
+        "Une veine ramène le sang dans une oreillette."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "D’une veine du bras à un muscle de la jambe",
+       "text": "Une substance est injectée dans une veine du bras. Par où passe-t-elle avant d’atteindre un muscle de la jambe ?",
+       "items": [
+        "Elle rejoint l’oreillette droite par une veine cave, puis le ventricule droit.",
+        "Elle va aux poumons par une artère pulmonaire et revient dans l’oreillette gauche.",
+        "Elle passe dans le ventricule gauche, puis dans l’aorte.",
+        "Une artère de la jambe la conduit au muscle."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Les battements du cœur",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Révolution cardiaque",
+       "text": "C’est l’ensemble des phases d’un battement, qui se répètent toujours dans le même ordre."
+      },
+      {
+       "type": "tableau",
+       "title": "Un battement au repos, à 75 battements par minute",
+       "rows": [
+        [
+         "Phase",
+         "Durée",
+         "Ce qui se passe"
+        ],
+        [
+         "Systole auriculaire",
+         "0,1 s",
+         "Les oreillettes se contractent et remplissent les ventricules"
+        ],
+        [
+         "Systole ventriculaire",
+         "0,3 s",
+         "Les ventricules se contractent et chassent le sang dans les artères"
+        ],
+        [
+         "Diastole générale",
+         "0,4 s",
+         "Tout le cœur se relâche et se remplit"
+        ]
+       ]
+      },
+      {
+       "type": "formule",
+       "title": "Débit cardiaque",
+       "text": "Débit = volume par battement × fréquence cardiaque",
+       "items": [
+        "Volume envoyé par un ventricule à chaque battement, en mL",
+        "Fréquence en battements par minute",
+        "Débit en mL par minute"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Le débit de Kady",
+       "text": "Au repos, chaque ventricule de Kady envoie 70 mL par battement, à 75 battements par minute. Calcule le débit.",
+       "items": [
+        "Débit = 70 × 75.",
+        "Débit = 5250 mL par minute, soit 5,25 L par minute."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "De la durée à la fréquence",
+       "text": "Un battement dure 0,8 s. Quelle est la fréquence cardiaque ?",
+       "items": [
+        "Une minute compte 60 s.",
+        "60 ÷ 0,8 = 75 battements par minute."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Systole veut dire contraction et diastole relâchement. Ne les inverse pas."
+      }
+     ]
+    },
+    {
+     "title": "Les échanges au niveau des capillaires",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Dans les poumons, l’air arrive jusqu’aux alvéoles, de minuscules sacs entourés de capillaires. Le dioxygène passe de l’air vers le sang. Le dioxyde de carbone passe du sang vers l’air. Chaque gaz va du milieu où sa pression partielle est la plus forte vers celui où elle est la plus faible."
+      },
+      {
+       "type": "p",
+       "text": "Dans les autres organes, l’échange est inverse. Les cellules prennent au sang du dioxygène et des nutriments. Elles lui rendent du dioxyde de carbone et d’autres déchets, comme l’urée, éliminée ensuite par les reins."
+      },
+      {
+       "type": "tableau",
+       "title": "Dioxygène dans 100 mL de sang (valeurs simplifiées)",
+       "rows": [
+        [
+         "Lieu",
+         "Avant l’organe",
+         "Après l’organe"
+        ],
+        [
+         "Poumons",
+         "15 mL",
+         "20 mL"
+        ],
+        [
+         "Muscle au repos",
+         "20 mL",
+         "15 mL"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Les capillaires conviennent aux échanges : leur paroi est très fine, ils sont très nombreux et le sang y circule lentement. Pendant un effort, les muscles consomment plus de dioxygène. Le cœur et la respiration accélèrent."
+      },
+      {
+       "type": "exemple",
+       "title": "Le dioxygène laissé à un muscle",
+       "text": "Le sang entre dans un muscle avec 20 mL de dioxygène pour 100 mL et en sort avec 15 mL. Quelle quantité ce muscle reçoit-il de 2 L de sang ?",
+       "items": [
+        "Pour 100 mL : 20 − 15 = 5 mL.",
+        "2 L = 2000 mL, soit 2000 ÷ 100 = 20 fois 100 mL.",
+        "Le muscle reçoit 20 × 5 = 100 mL de dioxygène."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Les échanges ne se font pas à travers la paroi épaisse des artères, mais dans les capillaires."
+      }
+     ]
+    },
+    {
+     "title": "Protéger son cœur et ses vaisseaux",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Quelques troubles",
+       "rows": [
+        [
+         "Trouble",
+         "Description"
+        ],
+        [
+         "Hypertension artérielle",
+         "Pression trop forte et durable du sang dans les artères"
+        ],
+        [
+         "Athérosclérose",
+         "Dépôts de graisses qui rétrécissent les artères"
+        ],
+        [
+         "Infarctus du myocarde",
+         "Une partie du cœur est privée de sang et meurt"
+        ]
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Habitudes protectrices",
+       "items": [
+        "Bouger chaque jour et dormir suffisamment",
+        "Limiter le sel, les graisses et le sucre",
+        "Ne pas fumer et éviter l’alcool",
+        "Faire contrôler sa tension, surtout chez les adultes"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "L’hypertension peut n’avoir aucun signe pendant des années. Seule une mesure permet de la découvrir."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Le cœur a deux oreillettes et deux ventricules. Le cœur droit et le cœur gauche ne communiquent pas.",
+    "Une artère part du cœur, une veine y revient.",
+    "La circulation pulmonaire recharge le sang en dioxygène. La circulation générale alimente les organes.",
+    "Un battement comprend deux systoles et une diastole générale.",
+    "Les échanges avec les organes se font dans les capillaires."
+   ],
+   "glossaire": [
+    {
+     "mot": "Myocarde",
+     "sens": "Muscle du cœur."
+    },
+    {
+     "mot": "Aorte",
+     "sens": "Grosse artère qui part du ventricule gauche."
+    },
+    {
+     "mot": "Alvéole",
+     "sens": "Petit sac d’air du poumon où se font les échanges de gaz."
+    },
+    {
+     "mot": "Pouls",
+     "sens": "Battement ressenti sur une artère à chaque contraction du cœur."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "svt-circulation-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel vaisseau ramène le sang des organes vers le cœur ?",
+     "options": [
+      "Une veine",
+      "Une artère",
+      "Un capillaire",
+      "Une bronche"
+     ],
+     "feedback": "Les veines vont toujours vers le cœur. Les artères en partent.",
+     "points": 1,
+     "answer": 0
+    },
+    {
+     "id": "svt-circulation-2",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Combien de cavités possède le cœur humain ?",
+     "answer": "4",
+     "feedback": "Il possède deux oreillettes et deux ventricules.",
+     "points": 1
+    },
+    {
+     "id": "svt-circulation-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Le sang du cœur droit se mélange normalement à celui du cœur gauche à travers la cloison.",
+     "answer": 1,
+     "feedback": "La cloison sépare complètement les deux moitiés. Le sang doit passer par les poumons pour aller de droite à gauche.",
+     "points": 1
+    },
+    {
+     "id": "svt-circulation-4",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Dans quels vaisseaux se font les échanges entre le sang et les organes ?",
+     "options": [
+      "Les artères",
+      "Les capillaires",
+      "Les veines"
+     ],
+     "feedback": "Leur paroi très fine laisse passer les gaz et les nutriments.",
+     "points": 1,
+     "answer": 1
+    },
+    {
+     "id": "svt-circulation-5",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Dans les alvéoles pulmonaires, dans quel sens passe le dioxygène ?",
+     "options": [
+      "Du sang vers l’air",
+      "Il ne traverse pas la paroi",
+      "De l’air vers le sang"
+     ],
+     "feedback": "Le dioxygène est plus abondant dans l’air des alvéoles que dans le sang qui arrive.",
+     "points": 1,
+     "answer": 2
+    },
+    {
+     "id": "svt-circulation-6",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "D’où part le sang envoyé dans l’aorte ?",
+     "options": [
+      "Du ventricule droit",
+      "Du ventricule gauche",
+      "De l’oreillette gauche",
+      "De l’oreillette droite"
+     ],
+     "feedback": "L’aorte commence au ventricule gauche et distribue le sang riche en dioxygène à tous les organes.",
+     "points": 1,
+     "answer": 1
+    },
+    {
+     "id": "svt-circulation-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Les veines pulmonaires transportent un sang riche en dioxygène.",
+     "answer": 0,
+     "feedback": "Elles ramènent au cœur le sang qui vient de se charger en dioxygène dans les poumons.",
+     "points": 1
+    },
+    {
+     "id": "svt-circulation-8",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Un ventricule envoie 80 mL de sang par battement à 70 battements par minute. Quel est le débit en litres par minute ?",
+     "answer": "5,6",
+     "feedback": "80 × 70 = 5600 mL par minute, soit 5,6 L par minute.",
+     "points": 2,
+     "indice": "Pense à convertir les millilitres en litres."
+    },
+    {
+     "id": "svt-circulation-9",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "On compte 18 pulsations en 15 secondes. Quelle est la fréquence cardiaque en battements par minute ?",
+     "answer": "72",
+     "feedback": "Une minute contient 60 ÷ 15 = 4 fois 15 s, donc 18 × 4 = 72 battements par minute.",
+     "points": 1
+    },
+    {
+     "id": "svt-circulation-10",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Une substance est injectée dans une veine du bras. Quel est le premier organe, après le cœur, dont elle traverse les capillaires ?",
+     "options": [
+      "Le cerveau",
+      "Le foie",
+      "Les poumons",
+      "Le muscle du bras"
+     ],
+     "feedback": "Les veines la conduisent au cœur droit, qui envoie le sang vers les poumons.",
+     "points": 2,
+     "answer": 2
+    },
+    {
+     "id": "svt-circulation-11",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Pendant un effort, le cœur bat 150 fois par minute et chaque ventricule envoie 100 mL par battement. Par combien le débit de repos de 5 L par minute est-il multiplié ?",
+     "answer": "3",
+     "feedback": "100 × 150 = 15 000 mL, soit 15 L par minute. Puis 15 ÷ 5 = 3.",
+     "points": 2
+    },
+    {
+     "id": "svt-circulation-12",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Un bébé naît avec une ouverture dans la cloison entre les deux ventricules. Il se fatigue vite. Explique pourquoi cette ouverture gêne le fonctionnement de son organisme.",
+     "solution": [
+      "Normalement, le sang riche en dioxygène du cœur gauche reste séparé du sang pauvre du cœur droit.",
+      "L’ouverture laisse passer du sang d’un ventricule à l’autre.",
+      "Une partie du sang ne suit plus le bon trajet et le cœur doit travailler davantage.",
+      "Les organes peuvent être moins bien alimentés en dioxygène, d’où la fatigue. Une prise en charge médicale est nécessaire."
+     ],
+     "points": 4
+    }
+   ],
+   "evaluation": {
+    "minutes": 40,
+    "contexte": "Au cours d’une séance d’EPS, on relève chez Kady un volume de 70 mL par battement et une fréquence de 75 battements par minute au repos. Pendant l’effort, on trouve 90 mL et 150 battements par minute. Ces valeurs servent d’exemple.",
+    "questions": [
+     {
+      "text": "Calcule le débit cardiaque au repos et pendant l’effort, en litres par minute.",
+      "points": 4,
+      "solution": [
+       "Repos : 70 × 75 = 5250 mL, soit 5,25 L par minute.",
+       "Effort : 90 × 150 = 13 500 mL, soit 13,5 L par minute."
+      ]
+     },
+     {
+      "text": "Explique l’utilité de cette augmentation.",
+      "points": 3,
+      "solution": [
+       "Les muscles en activité consomment plus de dioxygène et de glucose.",
+       "Un débit plus grand leur en apporte davantage et évacue plus vite le dioxyde de carbone."
+      ]
+     },
+     {
+      "text": "Calcule la durée d’un battement pendant l’effort.",
+      "points": 3,
+      "solution": [
+       "60 ÷ 150 = 0,4 s."
+      ]
+     },
+     {
+      "text": "Décris le trajet d’une hématie depuis un muscle de la jambe jusqu’à son retour dans ce muscle.",
+      "points": 6,
+      "solution": [
+       "Elle rejoint l’oreillette droite par une veine cave, puis passe dans le ventricule droit.",
+       "Une artère pulmonaire la conduit aux poumons, où elle fixe du dioxygène.",
+       "Elle revient par une veine pulmonaire dans l’oreillette gauche, puis passe dans le ventricule gauche.",
+       "L’aorte et une artère de la jambe la ramènent au muscle."
+      ]
+     },
+     {
+      "text": "Cite deux caractéristiques des capillaires qui favorisent les échanges, puis deux habitudes qui protègent le cœur.",
+      "points": 4,
+      "solution": [
+       "Paroi très fine, grand nombre de capillaires ou circulation lente du sang.",
+       "Activité physique régulière et alimentation peu salée, sans tabac."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-svt-grossesses-precoces",
+   "title": "Prévenir les grossesses précoces",
+   "theme": "Santé reproductive",
+   "series": [],
+   "refs": [
+    "D19-P05-02"
+   ],
+   "lessons": [
+    "Révision · Prévention et information fiable"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Expliquer",
+     "contenu": "le cycle menstruel et la fécondation"
+    },
+    {
+     "verbe": "Décrire",
+     "contenu": "les conséquences d’une grossesse précoce"
+    },
+    {
+     "verbe": "Distinguer",
+     "contenu": "les principales méthodes contraceptives"
+    },
+    {
+     "verbe": "Identifier",
+     "contenu": "les personnes et les services capables d’aider"
+    }
+   ],
+   "situation": "Dans un collège de Katiola, une élève de 15 ans ne vient plus en classe. On apprend qu’elle est enceinte. Certains la jugent, d’autres répètent de fausses informations sur la contraception. Une infirmière vient répondre aux questions de tous, filles et garçons. Que faut-il savoir pour se protéger et pour soutenir une camarade ?",
+   "sections": [
+    {
+     "title": "Puberté, cycle et fécondation",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "À la puberté, le corps devient capable de se reproduire. Chez la fille, les ovaires libèrent des ovules et les règles apparaissent. Chez le garçon, les testicules produisent des spermatozoïdes. L’âge de ces changements varie beaucoup d’une personne à l’autre."
+      },
+      {
+       "type": "definition",
+       "title": "Cycle menstruel",
+       "text": "C’est la durée qui va du premier jour des règles à la veille des règles suivantes. Il dure souvent autour de 28 jours, mais 21 à 35 jours est habituel chez l’adulte. Il est souvent irrégulier à l’adolescence."
+      },
+      {
+       "type": "tableau",
+       "title": "Un cycle de 28 jours, pris comme exemple",
+       "rows": [
+        [
+         "Moment",
+         "Ce qui se passe"
+        ],
+        [
+         "Jours 1 à 5 environ",
+         "Règles : la couche superficielle de la muqueuse de l’utérus est éliminée"
+        ],
+        [
+         "Jusqu’au jour 14 environ",
+         "Un ovule mûrit et la muqueuse s’épaissit"
+        ],
+        [
+         "Vers le jour 14",
+         "Ovulation : un ovaire libère un ovule"
+        ],
+        [
+         "Jours 15 à 28",
+         "La muqueuse est prête. Sans grossesse, elle est éliminée aux règles suivantes"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Fécondation",
+       "text": "La fécondation est la fusion d’un spermatozoïde et d’un ovule. Elle forme une cellule-œuf. Elle a lieu le plus souvent dans une trompe. La grossesse débute quand l’embryon s’implante dans l’utérus."
+      },
+      {
+       "type": "p",
+       "text": "L’ovulation a lieu environ 14 jours avant les règles suivantes. Les spermatozoïdes peuvent survivre jusqu’à 5 jours environ dans l’appareil génital féminin. L’ovule vit environ 24 heures."
+      },
+      {
+       "type": "exemple",
+       "title": "Situer une ovulation",
+       "text": "Dans un cycle régulier de 30 jours, vers quel jour a lieu l’ovulation ?",
+       "items": [
+        "L’ovulation a lieu environ 14 jours avant les règles suivantes.",
+        "30 − 14 = 16.",
+        "Elle a lieu vers le jour 16. C’est une estimation, pas une certitude."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Compter les jours n’est pas une protection fiable, surtout à l’adolescence. Un cycle peut se décaler sans prévenir. Une grossesse est possible dès le premier rapport sexuel."
+      }
+     ]
+    },
+    {
+     "title": "Les conséquences d’une grossesse précoce",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Grossesse précoce",
+       "text": "On parle ici de grossesse précoce quand elle survient à l’adolescence, alors que le corps n’a pas fini de se développer."
+      },
+      {
+       "type": "tableau",
+       "title": "Des risques à plusieurs niveaux",
+       "rows": [
+        [
+         "Pour qui ?",
+         "Conséquences possibles"
+        ],
+        [
+         "La mère : santé",
+         "Anémie, hypertension grave, accouchement difficile, lésions comme la fistule obstétricale"
+        ],
+        [
+         "La mère : vie personnelle",
+         "Interruption des études, isolement, anxiété"
+        ],
+        [
+         "L’enfant",
+         "Naissance prématurée, faible poids, risque plus élevé de décès"
+        ],
+        [
+         "La famille",
+         "Dépenses imprévues, tensions"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Un suivi médical précoce réduit ces risques. Il comprend les consultations prénatales et l’accouchement dans une structure de santé. Avec du soutien, une jeune mère peut reprendre ses études."
+      },
+      {
+       "type": "p",
+       "text": "Le garçon est tout autant concerné. La prévention est une responsabilité partagée."
+      },
+      {
+       "type": "attention",
+       "text": "Un avortement pratiqué en cachette, avec des produits ou des objets dangereux, peut causer une hémorragie, une infection, la stérilité ou la mort. Devant une grossesse non prévue, il faut parler vite à un professionnel de santé."
+      }
+     ]
+    },
+    {
+     "title": "Les moyens de prévention",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Ne pas avoir de rapport sexuel évite avec certitude une grossesse. Chacun a le droit de dire non, d’attendre et de changer d’avis. Un cadeau, une promesse ou une relation amoureuse n’oblige à rien."
+      },
+      {
+       "type": "definition",
+       "title": "Contraception",
+       "text": "C’est l’ensemble des moyens temporaires qui évitent une grossesse."
+      },
+      {
+       "type": "tableau",
+       "title": "Quelques méthodes",
+       "rows": [
+        [
+         "Méthode",
+         "Principe",
+         "Protège aussi des IST ?"
+        ],
+        [
+         "Préservatif externe ou interne",
+         "Barrière qui empêche les spermatozoïdes d’atteindre l’ovule",
+         "Oui, il réduit fortement le risque"
+        ],
+        [
+         "Pilule prise chaque jour",
+         "Hormones qui bloquent surtout l’ovulation",
+         "Non"
+        ],
+        [
+         "Injection",
+         "Hormones dont l’effet dure plusieurs semaines",
+         "Non"
+        ],
+        [
+         "Implant sous la peau du bras",
+         "Hormones libérées pendant plusieurs années",
+         "Non"
+        ],
+        [
+         "Dispositif intra-utérin",
+         "Petit appareil placé dans l’utérus par un soignant",
+         "Non"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "La contraception d’urgence peut réduire le risque de grossesse après un rapport non protégé. Elle est plus efficace si elle est prise très tôt. Elle ne remplace pas une contraception régulière et ne protège pas des infections."
+      },
+      {
+       "type": "methode",
+       "title": "Choisir une source d’information fiable",
+       "items": [
+        "Demande qui parle : un professionnel de santé ou une rumeur ?",
+        "Vérifie l’information auprès d’une deuxième source sérieuse.",
+        "Méfie-toi des recettes et des produits vendus sans contrôle.",
+        "Pose ta question à une infirmière, une sage-femme ou un médecin. L’échange est confidentiel."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "La pilule, l’implant et l’injection n’empêchent pas une infection. Seul le préservatif protège à la fois d’une grossesse et de nombreuses IST. Un préservatif ne s’utilise qu’une fois."
+      }
+     ]
+    },
+    {
+     "title": "Les IST et l’aide à demander",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Infection sexuellement transmissible",
+       "text": "Une IST est une infection qui se transmet surtout lors de rapports sexuels non protégés. La syphilis, la gonococcie, l’hépatite B et l’infection au VIH en font partie."
+      },
+      {
+       "type": "liste",
+       "title": "Ce qu’il faut savoir sur les IST",
+       "items": [
+        "Des brûlures, un écoulement inhabituel ou une plaie doivent conduire à consulter.",
+        "Beaucoup d’IST ne donnent aucun signe. Seul un test permet de savoir.",
+        "Certaines guérissent avec un traitement adapté. Le ou la partenaire doit aussi consulter.",
+        "Des vaccins protègent contre l’hépatite B et contre les principaux papillomavirus."
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "À qui parler ?",
+       "items": [
+        "Un parent ou un adulte de confiance",
+        "L’infirmerie scolaire, un enseignant ou un éducateur",
+        "Un centre de santé, où l’on peut parler à une sage-femme, une infirmière ou un médecin"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Aider une camarade",
+       "text": "Une amie te confie qu’elle a trois semaines de retard de règles et qu’elle a peur. Que faire ?",
+       "items": [
+        "L’écouter sans la juger et ne pas répandre son secret.",
+        "Lui dire que seul un test de grossesse et un soignant peuvent répondre.",
+        "Lui proposer d’en parler à un adulte de confiance et l’accompagner au centre de santé."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un rapport imposé est une violence. La victime n’est jamais coupable. Il faut en parler le plus vite possible à un adulte de confiance et aller dans un centre de santé, si possible dans les 72 heures, car certains traitements préventifs doivent commencer tôt."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "L’ovulation a lieu environ 14 jours avant les règles suivantes, mais compter les jours n’est pas une protection fiable.",
+    "Une grossesse précoce fait courir des risques à la mère et à l’enfant.",
+    "La prévention concerne autant les garçons que les filles.",
+    "Le préservatif réduit à la fois le risque de grossesse et celui d’IST.",
+    "En cas de doute, on parle à un adulte de confiance et on va dans un centre de santé."
+   ],
+   "glossaire": [
+    {
+     "mot": "Ovulation",
+     "sens": "Libération d’un ovule par un ovaire."
+    },
+    {
+     "mot": "Contraception",
+     "sens": "Moyens temporaires d’éviter une grossesse."
+    },
+    {
+     "mot": "IST",
+     "sens": "Infection sexuellement transmissible."
+    },
+    {
+     "mot": "Muqueuse",
+     "sens": "Tissu qui tapisse l’intérieur d’un organe, par exemple l’utérus."
+    },
+    {
+     "mot": "Prématuré",
+     "sens": "Né avant la fin normale de la grossesse."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "svt-grossesses-precoces-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Qu’appelle-t-on ovulation ?",
+     "options": [
+      "Le premier jour des règles",
+      "La fusion d’un ovule et d’un spermatozoïde",
+      "L’implantation de l’embryon",
+      "La libération d’un ovule par un ovaire"
+     ],
+     "feedback": "La fusion de l’ovule et du spermatozoïde est la fécondation. Elle ne peut avoir lieu qu’après une ovulation.",
+     "points": 1,
+     "answer": 3
+    },
+    {
+     "id": "svt-grossesses-precoces-2",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Une grossesse est possible dès le premier rapport sexuel.",
+     "answer": 0,
+     "feedback": "Si un ovule est disponible, la fécondation peut avoir lieu, même la première fois.",
+     "points": 1
+    },
+    {
+     "id": "svt-grossesses-precoces-3",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel moyen réduit à la fois le risque de grossesse et le risque d’IST ?",
+     "options": [
+      "Le préservatif",
+      "La pilule",
+      "L’implant",
+      "L’injection"
+     ],
+     "feedback": "Le préservatif forme une barrière. Les méthodes hormonales n’arrêtent pas les microbes.",
+     "points": 1,
+     "answer": 0
+    },
+    {
+     "id": "svt-grossesses-precoces-4",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Une élève pense être enceinte. Quelle est la meilleure première démarche ?",
+     "options": [
+      "En parler à un adulte de confiance et aller au centre de santé",
+      "Attendre plusieurs mois en secret",
+      "Prendre un produit conseillé sur un réseau social"
+     ],
+     "feedback": "Un professionnel peut faire un test, écouter et organiser un suivi. Attendre ou prendre un produit inconnu augmente les risques.",
+     "points": 1,
+     "answer": 0
+    },
+    {
+     "id": "svt-grossesses-precoces-5",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "La prévention des grossesses précoces ne concerne que les filles.",
+     "answer": 1,
+     "feedback": "Une grossesse implique deux personnes. Les garçons partagent la même responsabilité.",
+     "points": 1
+    },
+    {
+     "id": "svt-grossesses-precoces-6",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Dans un cycle régulier de 32 jours, l’ovulation a lieu environ 14 jours avant les règles suivantes. Vers quel jour du cycle a-t-elle lieu ?",
+     "answer": "18",
+     "feedback": "32 − 14 = 18. C’est une estimation, qui ne permet pas de se protéger avec certitude.",
+     "points": 1
+    },
+    {
+     "id": "svt-grossesses-precoces-7",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Pourquoi le calcul des jours est-il peu fiable à l’adolescence ?",
+     "options": [
+      "L’ovulation n’existe pas avant 20 ans",
+      "Les cycles sont souvent irréguliers",
+      "Les règles durent toujours 14 jours"
+     ],
+     "feedback": "Un décalage de l’ovulation peut survenir sans signe visible. Le calcul devient alors faux.",
+     "points": 1,
+     "answer": 1
+    },
+    {
+     "id": "svt-grossesses-precoces-8",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Laquelle de ces conséquences peut toucher l’enfant d’une très jeune mère ?",
+     "options": [
+      "Un changement de groupe sanguin",
+      "Une allergie au lait dans tous les cas",
+      "Une naissance prématurée"
+     ],
+     "feedback": "Le risque de naissance prématurée et de faible poids est plus élevé. Un suivi médical précoce aide à le réduire.",
+     "points": 1,
+     "answer": 2
+    },
+    {
+     "id": "svt-grossesses-precoces-9",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Une personne peut avoir une IST sans ressentir aucun signe.",
+     "answer": 0,
+     "feedback": "Beaucoup d’IST restent silencieuses. Un test dans un centre de santé permet de savoir.",
+     "points": 1
+    },
+    {
+     "id": "svt-grossesses-precoces-10",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Un garçon affirme : « Si mon amie prend la pilule, nous n’avons aucun risque. » Quelle réponse est exacte ?",
+     "options": [
+      "La pilule réduit le risque de grossesse mais ne protège pas des IST",
+      "La pilule protège de tout",
+      "La pilule protège des IST mais pas d’une grossesse"
+     ],
+     "feedback": "La pilule agit surtout sur l’ovulation. Elle ne fait pas barrière aux microbes, contrairement au préservatif.",
+     "points": 2,
+     "answer": 0
+    },
+    {
+     "id": "svt-grossesses-precoces-11",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Quelqu’un promet un téléphone à une élève en échange d’un rapport sexuel. Que doit-elle savoir ?",
+     "options": [
+      "Un cadeau accepté l’oblige à dire oui",
+      "Elle a le droit de refuser et peut demander de l’aide à un adulte de confiance",
+      "Elle doit garder le secret pour ne pas avoir de problème"
+     ],
+     "feedback": "Personne ne peut acheter un consentement. Parler à un adulte de confiance permet d’être protégé.",
+     "points": 2,
+     "answer": 1
+    },
+    {
+     "id": "svt-grossesses-precoces-12",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Rédige trois conseils à afficher dans un collège pour prévenir les grossesses précoces. Chacun doit être exact et respectueux.",
+     "solution": [
+      "Tu as le droit de dire non et d’attendre. Personne ne peut t’obliger.",
+      "Garçons et filles : informez-vous auprès d’un professionnel de santé, pas des rumeurs.",
+      "Le préservatif réduit le risque de grossesse et d’IST. Un centre de santé peut expliquer toutes les méthodes.",
+      "Toute formulation exacte, sans menace ni jugement, est acceptée."
+     ],
+     "points": 4
+    }
+   ],
+   "evaluation": {
+    "minutes": 30,
+    "contexte": "Une infirmière anime une séance dans un collège de Katiola. Trois affirmations ont été glissées dans la boîte à questions. 1 : « On ne peut pas être enceinte la première fois. » 2 : « L’implant protège du VIH. » 3 : « Une fille enceinte doit abandonner l’école. »",
+    "questions": [
+     {
+      "text": "Corrige l’affirmation 1 en expliquant ce qu’est la fécondation.",
+      "points": 4,
+      "solution": [
+       "La fécondation est la fusion d’un ovule et d’un spermatozoïde.",
+       "Elle est possible dès le premier rapport si un ovule est disponible. L’affirmation est fausse."
+      ]
+     },
+     {
+      "text": "Corrige l’affirmation 2 et cite la méthode qui réduit aussi le risque d’IST.",
+      "points": 4,
+      "solution": [
+       "L’implant agit avec des hormones et n’arrête pas les virus. L’affirmation est fausse.",
+       "Le préservatif réduit le risque de grossesse et celui d’IST."
+      ]
+     },
+     {
+      "text": "Corrige l’affirmation 3 et propose une attitude de la classe.",
+      "points": 4,
+      "solution": [
+       "Avec un suivi médical et du soutien, elle peut poursuivre ou reprendre ses études.",
+       "La classe peut l’écouter, éviter les moqueries et lui transmettre les cours."
+      ]
+     },
+     {
+      "text": "Donne deux risques d’une grossesse précoce pour la mère et un risque pour l’enfant.",
+      "points": 4,
+      "solution": [
+       "Mère : anémie, accouchement difficile, hypertension grave ou interruption des études.",
+       "Enfant : naissance prématurée ou faible poids."
+      ]
+     },
+     {
+      "text": "À qui un élève peut-il s’adresser pour une question intime ? Cite deux interlocuteurs et justifie.",
+      "points": 4,
+      "solution": [
+       "Un parent ou un adulte de confiance, l’infirmerie, un centre de santé.",
+       "Ces personnes peuvent écouter et orienter. Un professionnel donne une information sûre et respecte la confidentialité."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-svt-vih",
+   "title": "L’infection au VIH",
+   "theme": "Santé reproductive",
+   "series": [],
+   "refs": [
+    "D19-P05-02"
+   ],
+   "lessons": [],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Expliquer",
+     "contenu": "l’action du VIH sur les défenses de l’organisme"
+    },
+    {
+     "verbe": "Identifier",
+     "contenu": "les voies de transmission"
+    },
+    {
+     "verbe": "Décrire",
+     "contenu": "l’évolution de l’infection, le dépistage et le traitement"
+    },
+    {
+     "verbe": "Adopter",
+     "contenu": "une attitude de prévention et de respect"
+    }
+   ],
+   "situation": "Dans une classe de Toumodi, une rumeur circule : un élève aurait le VIH et personne ne veut plus s’asseoir près de lui. Le professeur interrompt le cours. Il rappelle que l’état de santé de chacun est privé, puis il demande : « Que savez-vous vraiment de la façon dont ce virus se transmet ? »",
+   "sections": [
+    {
+     "title": "Le virus et les défenses du corps",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "VIH",
+       "text": "Le VIH est le virus de l’immunodéficience humaine. Il affaiblit les défenses de l’organisme, appelées système immunitaire."
+      },
+      {
+       "type": "definition",
+       "title": "Sida",
+       "text": "Le sida, ou syndrome d’immunodéficience acquise, est le stade avancé de l’infection, quand les défenses sont très affaiblies."
+      },
+      {
+       "type": "p",
+       "text": "Un virus ne peut pas se multiplier seul. Le VIH entre dans certains globules blancs, les lymphocytes T4. Il s’en sert pour fabriquer de nouveaux virus, puis ces cellules sont détruites. Or les lymphocytes T4 coordonnent la défense contre les microbes."
+      },
+      {
+       "type": "figure",
+       "text": "Multiplication du VIH.",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Le virus se fixe sur un lymphocyte T4"
+         },
+         {
+          "label": "Il y introduit son information génétique"
+         },
+         {
+          "label": "La cellule fabrique de nouveaux virus"
+         },
+         {
+          "label": "Les virus sortent et infectent d’autres cellules"
+         }
+        ],
+        "cycle": true
+       }
+      },
+      {
+       "type": "attention",
+       "text": "Vivre avec le VIH ne veut pas dire avoir le sida. Avec un traitement bien suivi, beaucoup de personnes n’atteignent jamais ce stade."
+      }
+     ]
+    },
+    {
+     "title": "Comment le VIH se transmet-il ?",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les trois voies de transmission",
+       "rows": [
+        [
+         "Voie",
+         "Situations à risque",
+         "Prévention"
+        ],
+        [
+         "Sexuelle",
+         "Rapport sexuel sans préservatif avec une personne dont le virus n’est pas contrôlé par un traitement",
+         "Ne pas avoir de rapport ou utiliser un préservatif, se faire dépister"
+        ],
+        [
+         "Sanguine",
+         "Partage d’aiguilles, de lames ou d’objets souillés de sang",
+         "Matériel stérile ou à usage unique, objets personnels"
+        ],
+        [
+         "De la mère à l’enfant",
+         "Grossesse, accouchement, allaitement, en l’absence de traitement",
+         "Dépistage pendant la grossesse, traitement de la mère et suivi de l’enfant"
+        ]
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Ce qui ne transmet pas le VIH",
+       "items": [
+        "Se serrer la main, s’embrasser sur la joue, s’asseoir côte à côte",
+        "Partager un repas, un verre ou des toilettes",
+        "Une piqûre de moustique",
+        "La toux, les larmes ou la sueur"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Analyser une situation",
+       "text": "Deux élèves partagent le même banc et le même stylo. L’un vit avec le VIH. Y a-t-il un risque ?",
+       "items": [
+        "Le virus se transmet par voie sexuelle, par le sang ou de la mère à l’enfant.",
+        "Aucune de ces voies n’est présente ici.",
+        "Il n’y a pas de risque. Éloigner cet élève serait injuste et inutile."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Le moustique transmet le paludisme, pas le VIH. Le virus ne se multiplie pas dans le moustique."
+      }
+     ]
+    },
+    {
+     "title": "L’évolution, le dépistage et le traitement",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Évolution sans traitement",
+       "rows": [
+        [
+         "Phase",
+         "Ce qui se passe"
+        ],
+        [
+         "Primo-infection, dans les premières semaines",
+         "Beaucoup de virus dans le sang. Parfois de la fièvre et de la fatigue, parfois aucun signe"
+        ],
+        [
+         "Phase sans signe, souvent plusieurs années",
+         "La personne se sent bien, mais les lymphocytes T4 diminuent. Elle peut transmettre le virus"
+        ],
+        [
+         "Sida",
+         "Les défenses sont très faibles. Des maladies dites opportunistes, comme la tuberculose, apparaissent"
+        ]
+       ]
+      },
+      {
+       "type": "figure",
+       "text": "Exemple simplifié de l’évolution des lymphocytes T4 sans traitement. Leur nombre passe de 1000 par mm³ au début à 500 après 4 ans, puis à 200 après 8 ans.",
+       "figure": {
+        "kind": "courbe",
+        "x": "Années",
+        "y": "T4 par mm³",
+        "curves": [
+         {
+          "label": "Sans traitement",
+          "points": [
+           [
+            0,
+            1000
+           ],
+           [
+            2,
+            700
+           ],
+           [
+            4,
+            500
+           ],
+           [
+            6,
+            350
+           ],
+           [
+            8,
+            200
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "type": "definition",
+       "title": "Personne séropositive",
+       "text": "C’est une personne dont le test de dépistage, confirmé, montre la présence de l’infection, en général grâce aux anticorps anti-VIH."
+      },
+      {
+       "type": "p",
+       "text": "On ne peut pas reconnaître une personne infectée à son apparence. Seul un test permet de savoir. Un test fait trop tôt après un risque peut être négatif à tort. Selon le test, on attend plusieurs semaines, jusqu’à trois mois, pour être sûr. Un soignant indique quand le refaire."
+      },
+      {
+       "type": "p",
+       "text": "Les médicaments antirétroviraux empêchent le virus de se multiplier. Ils ne l’éliminent pas du corps et se prennent chaque jour, à vie. Bien suivis, ils permettent de vivre longtemps, de travailler et de fonder une famille."
+      },
+      {
+       "type": "propriete",
+       "title": "Charge virale indétectable",
+       "text": "Quand le traitement rend durablement la quantité de virus indétectable dans le sang, la personne ne transmet plus le VIH à ses partenaires sexuels. Le suivi médical doit continuer."
+      },
+      {
+       "type": "attention",
+       "text": "Il n’existe pas, à ce jour, de vaccin contre le VIH ni de remède vendu au marché qui en guérisse. Arrêter son traitement est dangereux."
+      }
+     ]
+    },
+    {
+     "title": "Agir avec justesse",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Réagir après une situation à risque",
+       "items": [
+        "Ne reste pas seul et n’attends pas l’apparition de signes.",
+        "Parle tout de suite à un adulte de confiance.",
+        "Rends-toi le plus vite possible dans un centre de santé. Un traitement préventif d’urgence peut être proposé s’il commence dans les 72 heures.",
+        "Fais le test et reviens aux rendez-vous indiqués par le soignant."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Le dépistage repose sur l’accord de la personne et son résultat est confidentiel. Nul n’a le droit de révéler la séropositivité d’un autre."
+      },
+      {
+       "type": "liste",
+       "title": "Lutter contre la discrimination",
+       "items": [
+        "Refuser les rumeurs et les moqueries",
+        "Partager normalement les repas, les jeux et les travaux de groupe",
+        "Soutenir la personne dans la prise de son traitement si elle le demande"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "La peur éloigne du dépistage. Le respect aide chacun à se faire tester et soigner."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Le VIH attaque les lymphocytes T4, qui coordonnent les défenses du corps.",
+    "Il se transmet par voie sexuelle, par le sang et de la mère à l’enfant.",
+    "Il ne se transmet ni par les gestes de la vie courante ni par les moustiques.",
+    "Seul un test permet de savoir si l’on est infecté.",
+    "Les antirétroviraux bloquent la multiplication du virus sans l’éliminer.",
+    "Après un risque, on va dans un centre de santé dans les 72 heures."
+   ],
+   "glossaire": [
+    {
+     "mot": "Immunité",
+     "sens": "Capacité de l’organisme à se défendre contre les microbes."
+    },
+    {
+     "mot": "Séropositif",
+     "sens": "Dont le test montre l’infection par le VIH."
+    },
+    {
+     "mot": "Antirétroviral",
+     "sens": "Médicament qui empêche le VIH de se multiplier."
+    },
+    {
+     "mot": "Maladie opportuniste",
+     "sens": "Maladie qui profite de l’affaiblissement des défenses."
+    },
+    {
+     "mot": "Dépistage",
+     "sens": "Test qui recherche une infection, même sans signe."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "svt-vih-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quelles cellules le VIH détruit-il principalement ?",
+     "options": [
+      "Des hématies",
+      "Des lymphocytes T4",
+      "Des plaquettes",
+      "Des cellules de l’estomac"
+     ],
+     "feedback": "Les lymphocytes T4 sont des globules blancs qui coordonnent les défenses. Leur baisse affaiblit l’organisme.",
+     "points": 1,
+     "answer": 1
+    },
+    {
+     "id": "svt-vih-2",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Le VIH se transmet en partageant un repas.",
+     "answer": 1,
+     "feedback": "Il se transmet par voie sexuelle, par le sang et de la mère à l’enfant. Un repas partagé est sans risque.",
+     "points": 1
+    },
+    {
+     "id": "svt-vih-3",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Laquelle de ces situations peut transmettre le VIH ?",
+     "options": [
+      "Serrer la main d’une personne séropositive",
+      "Se faire piquer par un moustique",
+      "Utiliser une lame souillée par le sang d’une autre personne",
+      "S’asseoir sur le même banc"
+     ],
+     "feedback": "Le sang est une voie de transmission. Une lame doit être personnelle ou à usage unique.",
+     "points": 1,
+     "answer": 2
+    },
+    {
+     "id": "svt-vih-4",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel est le seul moyen de savoir si l’on est infecté par le VIH ?",
+     "options": [
+      "Observer son poids",
+      "Attendre d’avoir de la fièvre",
+      "Faire un test de dépistage"
+     ],
+     "feedback": "L’infection peut rester sans signe pendant des années. Seul un test donne la réponse.",
+     "points": 1,
+     "answer": 2
+    },
+    {
+     "id": "svt-vih-5",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Une personne séropositive a forcément le sida.",
+     "answer": 1,
+     "feedback": "Le sida est le stade avancé de l’infection. Un traitement bien suivi permet le plus souvent de l’éviter.",
+     "points": 1
+    },
+    {
+     "id": "svt-vih-6",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Que font les médicaments antirétroviraux ?",
+     "options": [
+      "Ils éliminent tout le virus du corps en une semaine",
+      "Ils servent de vaccin",
+      "Ils remplacent les globules rouges",
+      "Ils empêchent le virus de se multiplier"
+     ],
+     "feedback": "Le virus reste présent mais il ne se multiplie presque plus. Le traitement se prend donc chaque jour.",
+     "points": 1,
+     "answer": 3
+    },
+    {
+     "id": "svt-vih-7",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Un test est négatif trois jours après une situation à risque. Que faut-il en penser ?",
+     "options": [
+      "Il est trop tôt, il faudra refaire le test",
+      "L’infection est exclue de façon certaine",
+      "La personne est protégée pour toujours"
+     ],
+     "feedback": "L’organisme n’a pas encore produit de signes détectables. Un soignant fixe la date d’un nouveau test.",
+     "points": 1,
+     "answer": 0
+    },
+    {
+     "id": "svt-vih-8",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Le nombre de lymphocytes T4 d’une personne non traitée passe de 900 à 350 par mm³. De combien a-t-il diminué ?",
+     "answer": "550",
+     "feedback": "900 − 350 = 550 lymphocytes T4 par mm³. Les défenses sont affaiblies.",
+     "points": 1
+    },
+    {
+     "id": "svt-vih-9",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Un traitement suivi pendant la grossesse réduit fortement le risque de transmettre le VIH à l’enfant.",
+     "answer": 0,
+     "feedback": "Le traitement diminue la quantité de virus. C’est pourquoi le dépistage est proposé aux femmes enceintes.",
+     "points": 1
+    },
+    {
+     "id": "svt-vih-10",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Un traitement préventif d’urgence contre le VIH doit commencer dans les 72 heures. À combien de jours correspond ce délai ?",
+     "answer": "3",
+     "feedback": "72 ÷ 24 = 3 jours. Plus il commence tôt, plus il est efficace.",
+     "points": 1
+    },
+    {
+     "id": "svt-vih-11",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Un patient sans traitement attrape une tuberculose alors que ses lymphocytes T4 sont très bas. Comment l’expliquer ?",
+     "options": [
+      "Le VIH s’est transformé en bactérie",
+      "Ses défenses sont trop affaiblies",
+      "La tuberculose a créé le VIH"
+     ],
+     "feedback": "La tuberculose est due à une bactérie. Elle profite de la baisse des défenses causée par le VIH.",
+     "points": 2,
+     "answer": 1
+    },
+    {
+     "id": "svt-vih-12",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Un parent demande que l’on change de classe un élève séropositif. Rédige une réponse argumentée et respectueuse.",
+     "solution": [
+      "Le VIH se transmet par voie sexuelle, par le sang et de la mère à l’enfant.",
+      "Étudier, jouer ou manger ensemble ne présente pas de risque de transmission.",
+      "L’élève a droit à l’école et au secret sur son état de santé.",
+      "L’écarter serait une discrimination. Il a besoin du même respect que les autres."
+     ],
+     "points": 4
+    }
+   ],
+   "evaluation": {
+    "minutes": 35,
+    "contexte": "Un document d’exercice, fictif, présente deux personnes infectées par le VIH la même année. Au bout de 6 ans, M. A, sans traitement, a 250 lymphocytes T4 par mm³ et souffre d’infections répétées. Mme B, traitée tôt, en a 750 et sa charge virale est indétectable.",
+    "questions": [
+     {
+      "text": "Rappelle le rôle des lymphocytes T4 et l’effet du VIH sur eux.",
+      "points": 4,
+      "solution": [
+       "Ils coordonnent la défense de l’organisme contre les microbes.",
+       "Le VIH s’y multiplie et ils sont détruits."
+      ]
+     },
+     {
+      "text": "Compare les nombres de lymphocytes T4 des deux personnes et explique la différence.",
+      "points": 4,
+      "solution": [
+       "750 ÷ 250 = 3 : Mme B en a trois fois plus.",
+       "Son traitement empêche le virus de se multiplier. Ses défenses sont préservées."
+      ]
+     },
+     {
+      "text": "Pourquoi M. A souffre-t-il d’infections répétées ?",
+      "points": 3,
+      "solution": [
+       "Ses défenses sont affaiblies.",
+       "Des microbes en profitent : ce sont des maladies opportunistes."
+      ]
+     },
+     {
+      "text": "Mme B est-elle guérie ? Doit-elle arrêter son traitement ?",
+      "points": 4,
+      "solution": [
+       "Non, le virus reste dans son corps même s’il est indétectable dans le sang.",
+       "Elle doit continuer, sinon le virus se multipliera de nouveau."
+      ]
+     },
+     {
+      "text": "Écris un message de prévention avec trois conseils exacts et une phrase contre la discrimination.",
+      "points": 5,
+      "solution": [
+       "S’abstenir ou utiliser un préservatif. Ne pas partager de lame ni d’aiguille. Se faire dépister dans un centre de santé.",
+       "Exemple : « On peut étudier, jouer et manger avec une personne séropositive sans risque. »"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-svt-caracteristiques-sol",
+   "title": "Les caractéristiques d’un sol",
+   "theme": "Caractéristiques des sols",
+   "series": [],
+   "refs": [
+    "D19-P05-03"
+   ],
+   "lessons": [
+    "Comparer la perméabilité de deux sols",
+    "Révision · Sol et circulation de l’eau",
+    "Interpréter un tableau de rétention d’eau"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Identifier",
+     "contenu": "les constituants d’un sol"
+    },
+    {
+     "verbe": "Déterminer",
+     "contenu": "la texture d’un sol"
+    },
+    {
+     "verbe": "Calculer",
+     "contenu": "une perméabilité et une capacité de rétention en eau"
+    },
+    {
+     "verbe": "Mesurer",
+     "contenu": "le pH d’un sol"
+    }
+   ],
+   "situation": "Au jardin scolaire de Bouaflé, deux planches reçoivent la même quantité d’eau. Dans la première, l’eau disparaît en quelques secondes et la terre est vite sèche. Dans la seconde, une flaque reste une heure. Avant de choisir leurs semences, les élèves veulent comprendre ces deux sols. Que doivent-ils mesurer ?",
+   "sections": [
+    {
+     "title": "De quoi un sol est-il fait ?",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Sol",
+       "text": "Le sol est la couche superficielle et meuble de la croûte terrestre. Il provient de la dégradation des roches et de l’action des êtres vivants."
+      },
+      {
+       "type": "tableau",
+       "title": "Les constituants d’un sol",
+       "rows": [
+        [
+         "Constituant",
+         "Exemples",
+         "Comment le mettre en évidence"
+        ],
+        [
+         "Matière minérale",
+         "Graviers, sable, limon, argile, sels minéraux",
+         "Laisser décanter de la terre agitée dans l’eau"
+        ],
+        [
+         "Matière organique",
+         "Débris de plantes, humus",
+         "Brûler un peu de terre sèche : elle noircit et sa masse diminue"
+        ],
+        [
+         "Eau",
+         "Eau entre les grains et autour d’eux",
+         "Chauffer doucement la terre : de la buée apparaît"
+        ],
+        [
+         "Air",
+         "Air dans les pores",
+         "Verser de l’eau sur une motte : des bulles s’échappent"
+        ],
+        [
+         "Êtres vivants",
+         "Vers de terre, insectes, bactéries, champignons",
+         "Observer à la loupe ou au microscope"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Humus",
+       "text": "L’humus est une matière brune ou noire issue de la décomposition des débris de plantes et d’animaux par les êtres vivants du sol."
+      },
+      {
+       "type": "p",
+       "text": "Une tranchée montre des couches superposées, les horizons. Leur ensemble est le profil du sol. En haut, l’horizon est souvent sombre car il est riche en humus. Plus bas, on trouve moins de matière organique, puis la roche en décomposition et la roche mère."
+      },
+      {
+       "type": "attention",
+       "text": "Le sol n’est pas une matière morte. Des êtres vivants très nombreux y recyclent les déchets."
+      }
+     ]
+    },
+    {
+     "title": "La texture",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Texture",
+       "text": "La texture d’un sol dépend des proportions de sable, de limon et d’argile dans sa terre fine."
+      },
+      {
+       "type": "tableau",
+       "title": "Taille des particules (les limites varient un peu selon les classifications)",
+       "rows": [
+        [
+         "Particule",
+         "Diamètre"
+        ],
+        [
+         "Gravier et caillou",
+         "Plus de 2 mm"
+        ],
+        [
+         "Sable",
+         "De 0,05 mm à 2 mm"
+        ],
+        [
+         "Limon",
+         "De 0,002 mm à 0,05 mm"
+        ],
+        [
+         "Argile",
+         "Moins de 0,002 mm"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Reconnaître une texture au toucher",
+       "rows": [
+        [
+         "Sol",
+         "Terre humide entre les doigts",
+         "Comportement avec l’eau"
+        ],
+        [
+         "Sableux",
+         "Gratte, ne forme pas de boudin",
+         "L’eau passe vite, peu est retenue"
+        ],
+        [
+         "Argileux",
+         "Colle, forme un boudin que l’on peut courber",
+         "L’eau passe lentement, beaucoup est retenue"
+        ],
+        [
+         "Limoneux",
+         "Doux et poudreux au toucher une fois sec",
+         "Situation intermédiaire, une croûte peut se former en surface"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Calculer les pourcentages d’une texture",
+       "items": [
+        "Sèche et tamise la terre pour ôter les graviers.",
+        "Sépare et pèse le sable, le limon et l’argile.",
+        "Divise chaque masse par la masse totale de terre fine et multiplie par 100.",
+        "Vérifie que la somme fait 100 %, puis nomme la fraction dominante."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Une analyse de terre fine",
+       "text": "Une terre fine de 200 g contient 140 g de sable, 40 g de limon et 20 g d’argile. Donne sa texture.",
+       "items": [
+        "Sable : 140 ÷ 200 × 100 = 70 %.",
+        "Limon : 40 ÷ 200 × 100 = 20 %. Argile : 20 ÷ 200 × 100 = 10 %.",
+        "70 + 20 + 10 = 100. Le sable domine : le sol est sableux."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "La structure est la manière dont les particules sont assemblées. Dans une bonne structure grumeleuse, l’humus et l’argile lient les grains en petits agrégats. L’air, l’eau et les racines y circulent bien."
+      }
+     ]
+    },
+    {
+     "title": "Perméabilité et rétention d’eau",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Perméabilité",
+       "text": "C’est la facilité avec laquelle un sol se laisse traverser par l’eau."
+      },
+      {
+       "type": "definition",
+       "title": "Capacité de rétention",
+       "text": "C’est la quantité d’eau qu’un sol garde après que l’eau en excès s’est écoulée."
+      },
+      {
+       "type": "formule",
+       "title": "Perméabilité, mesurée par un débit",
+       "text": "P = V/t",
+       "items": [
+        "V : volume d’eau recueilli en mL",
+        "t : durée en minutes",
+        "P en mL/min, pour des colonnes de terre de même taille"
+       ]
+      },
+      {
+       "type": "formule",
+       "title": "Eau retenue",
+       "text": "V(retenu) = V(versé) − V(recueilli)",
+       "items": [
+        "Les pertes par évaporation sont négligées",
+        "Pour comparer deux sols, on prend la même masse de terre sèche"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Comparer deux sols",
+       "text": "On verse 100 mL d’eau sur 100 g de terre sèche. Après l’écoulement, on recueille 78 mL avec le sol A et 54 mL avec le sol B. Compare les rétentions.",
+       "items": [
+        "A retient 100 − 78 = 22 mL.",
+        "B retient 100 − 54 = 46 mL.",
+        "Pour la même masse de terre, B retient plus d’eau que A."
+       ]
+      },
+      {
+       "type": "figure",
+       "text": "Eau retenue par 100 g de deux sols dans une expérience scolaire : 22 mL pour A, 46 mL pour B.",
+       "figure": {
+        "kind": "barres",
+        "unit": "mL",
+        "items": [
+         {
+          "label": "Sol A",
+          "value": 22
+         },
+         {
+          "label": "Sol B",
+          "value": 46
+         }
+        ]
+       }
+      },
+      {
+       "type": "attention",
+       "text": "Un sol qui retient beaucoup d’eau n’est pas toujours le meilleur. S’il n’y reste plus d’air, les racines s’asphyxient. De plus, les racines ne peuvent pas utiliser toute l’eau retenue."
+      }
+     ]
+    },
+    {
+     "title": "Le pH du sol",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "On mélange un peu de terre avec de l’eau distillée, on laisse reposer, puis on teste le liquide avec du papier pH. Un sol est acide si son pH est inférieur à 7, neutre s’il est égal à 7 et basique s’il est supérieur."
+      },
+      {
+       "type": "p",
+       "text": "Dans les régions très pluvieuses, l’eau emporte une partie des sels minéraux. Les sols y sont souvent acides. Beaucoup de plantes cultivées préfèrent un sol faiblement acide à neutre."
+      },
+      {
+       "type": "exemple",
+       "title": "Lire un pH",
+       "text": "Un élève trouve un pH de 5,2 pour la terre du jardin. Comment la décrire ?",
+       "items": [
+        "5,2 est inférieur à 7.",
+        "Ce sol est acide."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "On utilise de l’eau distillée. L’eau du robinet peut modifier la mesure."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Un sol contient des matières minérales, de la matière organique, de l’eau, de l’air et des êtres vivants.",
+    "La texture dépend des proportions de sable, de limon et d’argile.",
+    "Un sol sableux est perméable et retient peu d’eau. Un sol argileux est peu perméable et en retient beaucoup.",
+    "L’eau retenue est la différence entre le volume versé et le volume recueilli.",
+    "Le pH indique si le sol est acide, neutre ou basique."
+   ],
+   "glossaire": [
+    {
+     "mot": "Humus",
+     "sens": "Matière sombre issue de la décomposition des débris d’êtres vivants."
+    },
+    {
+     "mot": "Horizon",
+     "sens": "Couche du sol, à peu près parallèle à la surface."
+    },
+    {
+     "mot": "Perméable",
+     "sens": "Qui laisse passer l’eau."
+    },
+    {
+     "mot": "Pore",
+     "sens": "Petit espace entre les particules du sol, rempli d’air ou d’eau."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "svt-caracteristiques-sol-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quelle particule est la plus fine ?",
+     "options": [
+      "L’argile",
+      "Le sable",
+      "Le limon",
+      "Le gravier"
+     ],
+     "feedback": "Les particules d’argile ont un diamètre inférieur à 0,002 mm.",
+     "points": 1,
+     "answer": 0
+    },
+    {
+     "id": "svt-caracteristiques-sol-2",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel sol laisse passer l’eau le plus vite ?",
+     "options": [
+      "Un sol argileux",
+      "Un sol argileux très tassé",
+      "Un sol sableux"
+     ],
+     "feedback": "Les espaces entre les grains de sable sont grands et l’eau s’y écoule facilement.",
+     "points": 1,
+     "answer": 2
+    },
+    {
+     "id": "svt-caracteristiques-sol-3",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Comment appelle-t-on la matière sombre issue de la décomposition des débris de plantes et d’animaux ? Écris le nom sans article.",
+     "answer": "humus",
+     "feedback": "L’humus se trouve surtout dans l’horizon supérieur du sol.",
+     "points": 1
+    },
+    {
+     "id": "svt-caracteristiques-sol-4",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Un sol de pH 5 est acide.",
+     "answer": 0,
+     "feedback": "5 est inférieur à 7, donc le sol est acide.",
+     "points": 1
+    },
+    {
+     "id": "svt-caracteristiques-sol-5",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "On verse 100 mL d’eau sur une terre sèche et on en recueille 65 mL. Quel volume d’eau la terre a-t-elle retenu, en mL ?",
+     "answer": "35",
+     "feedback": "100 − 65 = 35 mL, si l’on néglige l’évaporation.",
+     "points": 1
+    },
+    {
+     "id": "svt-caracteristiques-sol-6",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Une colonne de terre laisse passer 70 mL d’eau en 5 minutes. Quelle est sa perméabilité en mL/min ?",
+     "answer": "14",
+     "feedback": "P = V/t = 70 ÷ 5 = 14 mL/min.",
+     "points": 1
+    },
+    {
+     "id": "svt-caracteristiques-sol-7",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Une terre fine de 250 g contient 150 g d’argile. Quel est le pourcentage d’argile ? Écris le nombre sans le signe %.",
+     "answer": "60",
+     "feedback": "150 ÷ 250 × 100 = 60 %. L’argile domine.",
+     "points": 1
+    },
+    {
+     "id": "svt-caracteristiques-sol-8",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Une terre humide forme un boudin que l’on peut courber sans le casser. Quelle est sa texture probable ?",
+     "options": [
+      "Argileuse",
+      "Sableuse",
+      "Caillouteuse"
+     ],
+     "feedback": "L’argile humide est collante et se modèle. Le sable ne tient pas en boudin.",
+     "points": 1,
+     "answer": 0
+    },
+    {
+     "id": "svt-caracteristiques-sol-9",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quand on verse de l’eau sur une motte sèche, des bulles s’échappent. Que met-on en évidence ?",
+     "options": [
+      "L’humus du sol",
+      "L’air du sol",
+      "L’argile du sol",
+      "Le pH du sol"
+     ],
+     "feedback": "L’eau prend la place de l’air dans les pores. L’air s’échappe en bulles.",
+     "points": 1,
+     "answer": 1
+    },
+    {
+     "id": "svt-caracteristiques-sol-10",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Pour comparer la perméabilité de deux sols, quelle précaution est indispensable ?",
+     "options": [
+      "Prendre des tubes de tailles différentes",
+      "Utiliser la même masse de terre et le même volume d’eau",
+      "Verser plus d’eau sur le sol argileux"
+     ],
+     "feedback": "On ne change qu’une condition à la fois, ici la nature du sol. Sinon, on ne sait pas d’où vient la différence.",
+     "points": 2,
+     "answer": 1
+    },
+    {
+     "id": "svt-caracteristiques-sol-11",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Un sol A laisse passer 70 mL en 5 min et un sol B 25 mL en 5 min. Combien de mL par minute de plus le sol A laisse-t-il passer ?",
+     "answer": "9",
+     "feedback": "A : 70 ÷ 5 = 14 mL/min. B : 25 ÷ 5 = 5 mL/min. La différence est 14 − 5 = 9 mL/min.",
+     "points": 2
+    },
+    {
+     "id": "svt-caracteristiques-sol-12",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Un cultivateur veut un sol qui garde l’eau sans noyer les racines. Explique pourquoi un sol presque uniquement sableux ou presque uniquement argileux pose problème, puis dis ce qu’apporte l’humus.",
+     "solution": [
+      "Le sol sableux est très perméable. Il retient peu d’eau et les plantes manquent vite d’eau.",
+      "Le sol argileux retient beaucoup d’eau mais il est mal aéré. Les racines peuvent s’asphyxier.",
+      "L’humus retient de l’eau et aide à former des agrégats.",
+      "Il améliore la structure des deux sols, avec des pores pour l’air et pour l’eau."
+     ],
+     "points": 4
+    }
+   ],
+   "evaluation": {
+    "minutes": 35,
+    "contexte": "Les élèves de Bouaflé prélèvent 200 g de terre sèche sur chaque planche. Ils versent 150 mL d’eau sur chacune. Après 10 minutes, l’écoulement est terminé. Ils recueillent 120 mL avec le sol 1 et 60 mL avec le sol 2. Le sol 1 contient 80 % de sable, le sol 2 contient 55 % d’argile.",
+    "questions": [
+     {
+      "text": "Calcule le volume d’eau retenu par chaque sol.",
+      "points": 4,
+      "solution": [
+       "Sol 1 : 150 − 120 = 30 mL.",
+       "Sol 2 : 150 − 60 = 90 mL."
+      ]
+     },
+     {
+      "text": "Calcule le débit moyen d’écoulement à travers chaque sol en mL/min.",
+      "points": 4,
+      "solution": [
+       "Sol 1 : 120 ÷ 10 = 12 mL/min.",
+       "Sol 2 : 60 ÷ 10 = 6 mL/min."
+      ]
+     },
+     {
+      "text": "Donne la texture de chaque sol et relie-la aux résultats.",
+      "points": 4,
+      "solution": [
+       "Sol 1 : sableux. Ses grands pores laissent passer l’eau, il en retient peu.",
+       "Sol 2 : argileux. L’eau y passe lentement et il en retient beaucoup."
+      ]
+     },
+     {
+      "text": "Cite deux conditions gardées identiques dans l’expérience et explique leur intérêt.",
+      "points": 4,
+      "solution": [
+       "La masse de terre et le volume d’eau versé.",
+       "La différence observée vient alors de la nature du sol."
+      ]
+     },
+     {
+      "text": "Le papier pH indique 5 pour le sol 1 et 7 pour le sol 2. Interprète ces valeurs, puis décris la mesure.",
+      "points": 4,
+      "solution": [
+       "Le sol 1 est acide, le sol 2 est neutre.",
+       "On mélange la terre à de l’eau distillée, on laisse reposer et on trempe le papier dans un peu de liquide prélevé."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-svt-sols-plantes",
+   "title": "Les relations entre les sols et les plantes",
+   "theme": "Caractéristiques des sols",
+   "series": [],
+   "refs": [
+    "D19-P05-03"
+   ],
+   "lessons": [
+    "Sol et croissance des plantes"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Expliquer",
+     "contenu": "l’absorption de l’eau et des sels minéraux par les racines"
+    },
+    {
+     "verbe": "Relier",
+     "contenu": "la croissance d’une plante aux éléments minéraux du sol"
+    },
+    {
+     "verbe": "Choisir",
+     "contenu": "une culture adaptée à un sol"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "ce que les plantes apportent au sol"
+    }
+   ],
+   "situation": "Près de Man, deux cousins sèment le même maïs le même jour. Chez Zié, les plants sont hauts et verts. Chez Lamine, sur une parcelle cultivée sans repos depuis dix ans, ils sont petits et leurs feuilles jaunissent. Les pluies ont été les mêmes. Que manque-t-il au sol de Lamine ?",
+   "sections": [
+    {
+     "title": "Ce que la plante prend au sol",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Le sol soutient la plante et lui fournit de l’eau, des sels minéraux et l’air nécessaire à ses racines. Le dioxyde de carbone, lui, vient de l’air et entre par les feuilles."
+      },
+      {
+       "type": "definition",
+       "title": "Poils absorbants",
+       "text": "Ce sont des prolongements très fins de cellules, situés près de l’extrémité des jeunes racines. C’est par eux surtout qu’entrent l’eau et les sels minéraux dissous."
+      },
+      {
+       "type": "definition",
+       "title": "Sève brute",
+       "text": "C’est l’eau et les sels minéraux absorbés par les racines. Elle monte dans des vaisseaux jusqu’aux feuilles."
+      },
+      {
+       "type": "figure",
+       "text": "Trajet de l’eau du sol à l’air.",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Eau du sol"
+         },
+         {
+          "label": "Poils absorbants"
+         },
+         {
+          "label": "Vaisseaux de la racine et de la tige"
+         },
+         {
+          "label": "Feuilles"
+         },
+         {
+          "label": "Vapeur d’eau dans l’air"
+         }
+        ],
+        "cycle": false
+       }
+      },
+      {
+       "type": "p",
+       "text": "La perte d’eau sous forme de vapeur par les feuilles s’appelle la transpiration. Elle aide la sève brute à monter."
+      },
+      {
+       "type": "exemple",
+       "title": "Une expérience avec un jeune plant",
+       "text": "Un plant a toutes ses racines dans l’eau. Un autre n’a que la zone des poils absorbants dans l’eau. Un troisième a toutes ses racines dans l’eau, sauf cette zone. Seul le dernier fane. Conclus.",
+       "items": [
+        "La zone des poils absorbants suffit à garder le plant frais.",
+        "Sans elle, le plant fane, même si le reste de la racine est dans l’eau.",
+        "L’eau est absorbée surtout au niveau des poils absorbants."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Les racines n’absorbent pas de morceaux de terre. Elles absorbent de l’eau et des sels minéraux dissous."
+      }
+     ]
+    },
+    {
+     "title": "Les éléments minéraux utiles",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Trois éléments majeurs",
+       "rows": [
+        [
+         "Élément",
+         "Rôle principal",
+         "Signe fréquent de carence"
+        ],
+        [
+         "Azote (N)",
+         "Croissance des feuilles et des tiges",
+         "Feuilles âgées qui jaunissent, plante petite"
+        ],
+        [
+         "Phosphore (P)",
+         "Développement des racines, des fleurs et des fruits",
+         "Croissance lente, feuilles parfois violacées"
+        ],
+        [
+         "Potassium (K)",
+         "Qualité des fruits et des tubercules, résistance",
+         "Bords des feuilles qui brunissent"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "La plante a aussi besoin d’autres éléments, comme le calcium, le magnésium ou le fer. Certains sont utiles en très petite quantité : ce sont les oligoéléments."
+      },
+      {
+       "type": "propriete",
+       "title": "Facteur limitant",
+       "text": "La croissance est limitée par l’élément qui manque le plus par rapport aux besoins. Ajouter beaucoup d’un autre élément ne le remplace pas."
+      },
+      {
+       "type": "tableau",
+       "title": "Une culture de maïs en pots (résultats fictifs)",
+       "rows": [
+        [
+         "Solution reçue",
+         "Hauteur après 30 jours"
+        ],
+        [
+         "Complète",
+         "42 cm"
+        ],
+        [
+         "Sans azote",
+         "18 cm"
+        ],
+        [
+         "Sans phosphore",
+         "24 cm"
+        ],
+        [
+         "Eau distillée seule",
+         "12 cm"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Exploiter une expérience de carence",
+       "items": [
+        "Repère le lot témoin, ici la solution complète.",
+        "Repère l’élément absent dans chaque autre lot.",
+        "Calcule l’écart avec le témoin.",
+        "Conclus sur l’importance de l’élément absent."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "L’effet de l’azote",
+       "text": "Avec le tableau précédent, que montre le lot sans azote ?",
+       "items": [
+        "Témoin : 42 cm. Sans azote : 18 cm.",
+        "L’écart est 42 − 18 = 24 cm.",
+        "Seul l’azote manque. Il est donc nécessaire à une bonne croissance du maïs."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Plus d’engrais ne donne pas toujours plus de récolte. Un excès peut brûler les racines et polluer l’eau."
+      }
+     ]
+    },
+    {
+     "title": "Choisir une culture adaptée",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Quelques exemples",
+       "rows": [
+        [
+         "Sol",
+         "Atouts et limites",
+         "Cultures possibles"
+        ],
+        [
+         "Sableux, léger",
+         "Facile à travailler, sèche vite, pauvre",
+         "Arachide, manioc, cocotier près de la côte"
+        ],
+        [
+         "Argileux de bas-fond, humide",
+         "Garde l’eau, mal aéré",
+         "Riz"
+        ],
+        [
+         "Profond, frais et riche en humus",
+         "Bonne réserve d’eau et de sels",
+         "Cacaoyer, bananier, igname"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Le choix dépend aussi du climat, de la pente, du pH et des semences disponibles. Une analyse du sol et les conseils d’un technicien agricole évitent bien des erreurs."
+      },
+      {
+       "type": "exemple",
+       "title": "Où planter le riz ?",
+       "text": "Une famille dispose d’un bas-fond argileux souvent inondé et d’une colline sableuse. Où mettre le riz de bas-fond et l’arachide ?",
+       "items": [
+        "Le riz de bas-fond supporte un sol gorgé d’eau.",
+        "L’arachide préfère un sol léger, où l’eau ne stagne pas.",
+        "Le riz va dans le bas-fond, l’arachide sur la colline, si la pente est protégée."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une plante qui pousse bien chez le voisin ne pousse pas toujours chez toi. Compare d’abord les sols."
+      }
+     ]
+    },
+    {
+     "title": "Ce que les plantes apportent au sol",
+     "blocks": [
+      {
+       "type": "figure",
+       "text": "Le recyclage dans une forêt. Les feuilles mortes sont décomposées, l’humus libère des sels minéraux et les racines les absorbent.",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Feuilles mortes"
+         },
+         {
+          "label": "Décomposition"
+         },
+         {
+          "label": "Humus"
+         },
+         {
+          "label": "Sels minéraux"
+         },
+         {
+          "label": "Absorption par les racines"
+         }
+        ],
+        "cycle": true
+       }
+      },
+      {
+       "type": "liste",
+       "title": "Les services rendus par les plantes",
+       "items": [
+        "Leurs débris forment l’humus.",
+        "Leurs racines retiennent la terre et aèrent le sol.",
+        "Leur feuillage amortit la pluie et garde la fraîcheur."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Les légumineuses, comme l’arachide, le niébé ou le haricot, portent sur leurs racines de petites boules, les nodosités. Elles abritent des bactéries capables d’utiliser le diazote de l’air. Après la récolte, les restes de ces plantes enrichissent le sol en azote."
+      },
+      {
+       "type": "exemple",
+       "title": "Le sol de Lamine",
+       "text": "Pourquoi un champ de maïs cultivé dix ans sans repos s’appauvrit-il ?",
+       "items": [
+        "À chaque récolte, on emporte des sels minéraux contenus dans les plantes.",
+        "Si rien n’est rendu au sol, les réserves diminuent.",
+        "Lamine peut apporter du compost et alterner le maïs avec du niébé."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Les racines de l’arachide ne fixent pas l’azote toutes seules. Ce sont les bactéries des nodosités qui le font."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "L’eau et les sels minéraux entrent surtout par les poils absorbants.",
+    "L’azote, le phosphore et le potassium sont trois éléments majeurs.",
+    "L’élément qui manque le plus limite la croissance.",
+    "On choisit une culture selon la texture, l’eau, le pH et la profondeur du sol.",
+    "Les plantes nourrissent et protègent le sol. Les légumineuses l’enrichissent en azote."
+   ],
+   "glossaire": [
+    {
+     "mot": "Sève brute",
+     "sens": "Eau et sels minéraux qui montent des racines vers les feuilles."
+    },
+    {
+     "mot": "Nodosité",
+     "sens": "Petite boule sur la racine d’une légumineuse, qui abrite des bactéries."
+    },
+    {
+     "mot": "Légumineuse",
+     "sens": "Plante de la famille du haricot, de l’arachide et du niébé."
+    },
+    {
+     "mot": "Oligoélément",
+     "sens": "Élément minéral nécessaire en très petite quantité."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "svt-sols-plantes-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Par quelle partie de la racine entre surtout l’eau ?",
+     "options": [
+      "La coiffe",
+      "La base de la tige",
+      "Les poils absorbants",
+      "Les nodosités"
+     ],
+     "feedback": "Très fins et très nombreux, ils offrent une grande surface de contact avec le sol.",
+     "points": 1,
+     "answer": 2
+    },
+    {
+     "id": "svt-sols-plantes-2",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "De quoi la sève brute est-elle composée ?",
+     "options": [
+      "De sang végétal riche en fer",
+      "De sucres fabriqués par les racines",
+      "De dioxygène pur",
+      "D’eau et de sels minéraux"
+     ],
+     "feedback": "Elle est absorbée par les racines et monte vers les feuilles.",
+     "points": 1,
+     "answer": 3
+    },
+    {
+     "id": "svt-sols-plantes-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Le dioxyde de carbone utilisé par la plante entre surtout par les racines.",
+     "answer": 1,
+     "feedback": "Il vient de l’air et entre par les feuilles. Les racines apportent l’eau et les sels minéraux.",
+     "points": 1
+    },
+    {
+     "id": "svt-sols-plantes-4",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel élément favorise surtout la croissance des feuilles ?",
+     "options": [
+      "Le sodium",
+      "Le plomb",
+      "L’azote"
+     ],
+     "feedback": "Une plante privée d’azote reste petite et ses feuilles âgées jaunissent.",
+     "points": 1,
+     "answer": 2
+    },
+    {
+     "id": "svt-sols-plantes-5",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "L’arachide est une légumineuse.",
+     "answer": 0,
+     "feedback": "Comme le haricot et le niébé, elle porte sur ses racines des nodosités qui abritent des bactéries.",
+     "points": 1
+    },
+    {
+     "id": "svt-sols-plantes-6",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Dans un essai fictif, un maïs mesure 42 cm avec une solution complète et 24 cm sans phosphore. Quel est l’écart en cm ?",
+     "answer": "18",
+     "feedback": "42 − 24 = 18 cm. Seul le phosphore manque, il est donc nécessaire à une bonne croissance.",
+     "points": 1
+    },
+    {
+     "id": "svt-sols-plantes-7",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quelle culture convient le mieux à un bas-fond argileux souvent inondé ?",
+     "options": [
+      "Le riz",
+      "L’arachide",
+      "Le manioc"
+     ],
+     "feedback": "Le riz de bas-fond supporte un sol gorgé d’eau. Les deux autres souffrent quand l’eau stagne.",
+     "points": 1,
+     "answer": 0
+    },
+    {
+     "id": "svt-sols-plantes-8",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Un sol manque d’azote mais il est riche en potassium. On ajoute seulement du potassium. Que devient la récolte ?",
+     "options": [
+      "Elle double à coup sûr",
+      "Elle reste limitée par le manque d’azote",
+      "Le potassium se transforme en azote"
+     ],
+     "feedback": "L’élément qui manque le plus limite la croissance. Un autre élément ne le remplace pas.",
+     "points": 1,
+     "answer": 1
+    },
+    {
+     "id": "svt-sols-plantes-9",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Quel nom donne-t-on aux petites boules des racines du niébé qui abritent des bactéries ? Écris le mot au pluriel.",
+     "answer": "nodosités",
+     "feedback": "Les bactéries des nodosités utilisent le diazote de l’air au profit de la plante.",
+     "points": 1
+    },
+    {
+     "id": "svt-sols-plantes-10",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Pourquoi alterner le maïs et le niébé sur une parcelle ?",
+     "options": [
+      "Le niébé supprime tout besoin d’eau",
+      "Le maïs fixe l’azote de l’air pour le niébé",
+      "Les restes du niébé enrichissent le sol en azote"
+     ],
+     "feedback": "Grâce aux bactéries de ses nodosités, le niébé contient de l’azote venu de l’air. Ses restes profitent à la culture suivante.",
+     "points": 2,
+     "answer": 2
+    },
+    {
+     "id": "svt-sols-plantes-11",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Une récolte emporte 60 kg d’azote par hectare. Combien de kilogrammes d’azote emporte-t-elle sur une parcelle de 2,5 hectares ?",
+     "answer": "150",
+     "feedback": "60 × 2,5 = 150 kg. Cette perte doit être compensée pour garder le sol fertile.",
+     "points": 2
+    },
+    {
+     "id": "svt-sols-plantes-12",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Une forêt pousse pendant des siècles sans engrais, alors qu’un champ voisin s’épuise en quelques années. Explique la différence.",
+     "solution": [
+      "Dans la forêt, les feuilles mortes restent sur place et sont décomposées.",
+      "L’humus formé libère des sels minéraux que les racines absorbent de nouveau : c’est un cycle.",
+      "Dans le champ, la récolte emporte une partie des sels minéraux.",
+      "Le sol nu perd aussi de la terre et des sels avec la pluie. Sans apport, il s’appauvrit."
+     ],
+     "points": 4
+    }
+   ],
+   "evaluation": {
+    "minutes": 35,
+    "contexte": "Un club agricole de Man cultive du maïs dans quatre pots de sable lavé, à la même lumière. Chaque pot reçoit le même volume d’une solution différente. Après 30 jours, les hauteurs moyennes, données pour l’exercice, sont : solution complète 40 cm, sans azote 16 cm, sans potassium 28 cm, eau distillée 10 cm.",
+    "questions": [
+     {
+      "text": "Pourquoi utilise-t-on du sable lavé, et quel est le rôle du lot « solution complète » ?",
+      "points": 4,
+      "solution": [
+       "Le sable lavé ne contient presque pas de sels minéraux. Les sels viennent donc seulement des solutions.",
+       "La solution complète est le témoin auquel on compare les autres lots."
+      ]
+     },
+     {
+      "text": "Calcule l’écart entre le témoin et chacun des deux lots carencés.",
+      "points": 4,
+      "solution": [
+       "Sans azote : 40 − 16 = 24 cm.",
+       "Sans potassium : 40 − 28 = 12 cm."
+      ]
+     },
+     {
+      "text": "Que peut-on conclure sur l’azote et le potassium dans cette expérience ?",
+      "points": 4,
+      "solution": [
+       "Les deux éléments sont nécessaires à une bonne croissance.",
+       "Ici, l’absence d’azote réduit davantage la hauteur."
+      ]
+     },
+     {
+      "text": "Explique comment les sels minéraux passent de la solution aux feuilles.",
+      "points": 4,
+      "solution": [
+       "Les sels dissous entrent avec l’eau par les poils absorbants.",
+       "Ils forment la sève brute, qui monte dans les vaisseaux de la racine et de la tige jusqu’aux feuilles."
+      ]
+     },
+     {
+      "text": "Propose deux moyens d’enrichir en azote un champ épuisé et explique-les.",
+      "points": 4,
+      "solution": [
+       "Apporter du fumier ou du compost, dont la décomposition libère des sels minéraux.",
+       "Alterner avec une légumineuse. Les bactéries de ses nodosités utilisent le diazote de l’air."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-svt-degradation-protection-sols",
+   "title": "Dégradation, protection et amélioration des sols",
+   "theme": "Préservation des sols",
+   "series": [],
+   "refs": [
+    "D19-P05-04"
+   ],
+   "lessons": [
+    "Révision · Protéger un sol de l’érosion"
+   ],
+   "ateliers": [
+    "c07dcc39520db030101abe0b6826ed05"
+   ],
+   "habiletes": [
+    {
+     "verbe": "Identifier",
+     "contenu": "les causes et les conséquences de la dégradation des sols"
+    },
+    {
+     "verbe": "Interpréter",
+     "contenu": "une expérience d’érosion"
+    },
+    {
+     "verbe": "Choisir",
+     "contenu": "une technique de protection adaptée"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "comment améliorer la fertilité d’un sol"
+    }
+   ],
+   "situation": "Au nord de Korhogo, le champ de coton de la famille Soro est en pente. Après chaque gros orage, l’eau qui descend est rouge, des rigoles se creusent et la couche sombre du dessus s’amincit. Les récoltes baissent. Que perd exactement ce champ, et comment arrêter cette perte ?",
+   "sections": [
+    {
+     "title": "Comment un sol se dégrade",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Dégradation d’un sol",
+       "text": "C’est la perte d’une partie de sa terre, de sa fertilité ou de sa bonne structure."
+      },
+      {
+       "type": "tableau",
+       "title": "Principales formes de dégradation",
+       "rows": [
+        [
+         "Forme",
+         "Mécanisme",
+         "Causes humaines fréquentes"
+        ],
+        [
+         "Érosion par l’eau",
+         "La pluie détache les particules, le ruissellement les emporte",
+         "Déboisement, sol nu, labour dans le sens de la pente"
+        ],
+        [
+         "Érosion par le vent",
+         "Le vent soulève les particules fines d’un sol sec et nu",
+         "Suppression des arbres, surpâturage"
+        ],
+        [
+         "Lessivage",
+         "L’eau qui s’infiltre entraîne les sels minéraux en profondeur",
+         "Sol nu, manque d’humus"
+        ],
+        [
+         "Épuisement",
+         "Les récoltes emportent plus de sels qu’on n’en rend",
+         "Culture continue sans apport"
+        ],
+        [
+         "Pollution",
+         "Des produits toxiques s’accumulent",
+         "Excès de pesticides, déchets, orpaillage sans contrôle"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Dans les régions chaudes et humides, un sol déboisé peut aussi durcir. Il se forme alors une cuirasse riche en oxydes de fer, que les racines traversent mal."
+      },
+      {
+       "type": "p",
+       "text": "Le feu de brousse détruit la végétation qui protégeait le sol et les débris qui auraient formé de l’humus. Les cendres apportent des sels minéraux, mais la première pluie en emporte une grande partie."
+      },
+      {
+       "type": "attention",
+       "text": "Érosion et lessivage sont différents. L’érosion emporte des particules de terre en surface. Le lessivage entraîne des sels dissous vers le bas."
+      }
+     ]
+    },
+    {
+     "title": "Mesurer l’érosion et ses conséquences",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "On remplit deux bacs inclinés avec la même terre. Le bac A est nu, le bac B est couvert d’herbe. On verse la même quantité d’eau avec un arrosoir et on recueille l’eau qui ruisselle."
+      },
+      {
+       "type": "tableau",
+       "title": "Résultats d’une expérience scolaire (valeurs fictives)",
+       "rows": [
+        [
+         "Bac",
+         "Eau ruisselée",
+         "Terre emportée"
+        ],
+        [
+         "A : sol nu",
+         "700 mL",
+         "120 g"
+        ],
+        [
+         "B : sol couvert",
+         "300 mL",
+         "30 g"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Exploiter les résultats",
+       "text": "Compare la terre emportée dans les deux bacs et explique la différence.",
+       "items": [
+        "120 ÷ 30 = 4 : le sol nu perd quatre fois plus de terre.",
+        "Les feuilles amortissent le choc des gouttes.",
+        "Les tiges ralentissent l’eau et les racines retiennent les particules."
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Conséquences de l’érosion",
+       "items": [
+        "La couche riche en humus disparaît et les récoltes baissent.",
+        "Des ravines se creusent et gênent le travail.",
+        "La terre se dépose dans les rivières et les barrages.",
+        "Des familles défrichent ailleurs, ce qui aggrave le déboisement."
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Analyser une expérience à deux bacs",
+       "items": [
+        "Vérifie que la terre, la pente et la quantité d’eau sont identiques.",
+        "Repère la seule condition qui change.",
+        "Compare les mesures par une différence ou un quotient.",
+        "Conclus sur l’effet de cette condition."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une seule expérience ne suffit pas pour affirmer une loi générale. On la répète et on compare avec des observations sur le terrain."
+      }
+     ]
+    },
+    {
+     "title": "Protéger les sols",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Des techniques et leur action",
+       "rows": [
+        [
+         "Technique",
+         "Comment elle protège"
+        ],
+        [
+         "Reboisement et haies",
+         "Les racines retiennent la terre, le feuillage freine la pluie et le vent"
+        ],
+        [
+         "Paillage",
+         "Des herbes coupées couvrent le sol, limitent le choc des gouttes et l’évaporation"
+        ],
+        [
+         "Labour et buttes selon les courbes de niveau",
+         "Les sillons, perpendiculaires à la pente, retiennent l’eau"
+        ],
+        [
+         "Terrasses, cordons de pierres",
+         "Ils coupent la pente et ralentissent le ruissellement"
+        ],
+        [
+         "Plantes de couverture",
+         "Le sol n’est jamais nu entre deux cultures"
+        ],
+        [
+         "Pare-feu et contrôle des feux",
+         "La végétation et la matière organique sont préservées"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Courbe de niveau",
+       "text": "C’est une ligne qui relie des points situés à la même altitude."
+      },
+      {
+       "type": "exemple",
+       "title": "Conseiller la famille Soro",
+       "text": "Le champ est labouré du haut vers le bas. Quel changement proposer d’abord ?",
+       "items": [
+        "Les sillons dans le sens de la pente guident l’eau vers le bas et l’accélèrent.",
+        "Il faut labourer selon les courbes de niveau.",
+        "On peut ajouter des bandes d’herbe et un paillage entre les rangs."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Planter des arbres ne suffit pas si l’on brûle le sol chaque année. Les techniques se combinent."
+      }
+     ]
+    },
+    {
+     "title": "Améliorer la fertilité",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Amendement",
+       "text": "C’est un apport qui améliore surtout les propriétés du sol, comme sa structure ou son pH. La chaux corrige l’acidité et le compost apporte de l’humus."
+      },
+      {
+       "type": "definition",
+       "title": "Engrais",
+       "text": "C’est un apport qui fournit surtout des éléments minéraux aux plantes. Un engrais NPK contient de l’azote, du phosphore et du potassium."
+      },
+      {
+       "type": "tableau",
+       "title": "Des pratiques qui entretiennent le sol",
+       "rows": [
+        [
+         "Pratique",
+         "Principe",
+         "Intérêt"
+        ],
+        [
+         "Jachère",
+         "Laisser la parcelle au repos",
+         "La végétation revient et l’humus se reforme"
+        ],
+        [
+         "Rotation des cultures",
+         "Changer de culture chaque saison sur une même parcelle",
+         "Les besoins varient, les parasites sont freinés"
+        ],
+        [
+         "Association de cultures",
+         "Cultiver plusieurs plantes ensemble, comme maïs et niébé",
+         "Le sol est mieux couvert, la légumineuse apporte de l’azote"
+        ],
+        [
+         "Compost et fumier",
+         "Rendre au sol de la matière organique",
+         "Plus d’humus, meilleure structure et rétention d’eau"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Fabriquer du compost",
+       "items": [
+        "Creuse une fosse peu profonde, à l’ombre, ou délimite un tas.",
+        "Alterne des couches de déchets verts, de paille et de fumier. Écarte le plastique, le verre et les piles.",
+        "Arrose pour garder le tas humide, sans le noyer.",
+        "Retourne-le de temps en temps pour l’aérer.",
+        "Utilise-le quand il est brun, friable et sans mauvaise odeur."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Lire un sac d’engrais",
+       "text": "Un sac de 50 kg porte l’inscription « NPK 15-15-15 ». Quelle masse d’azote contient-il ?",
+       "items": [
+        "Le premier nombre donne le pourcentage d’azote.",
+        "50 × 15 ÷ 100 = 7,5.",
+        "Le sac contient 7,5 kg d’azote."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un engrais minéral ne remplace pas l’humus. Il nourrit la plante mais ne répare pas la structure du sol. Un excès pollue les puits et les rivières."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Un sol nu et en pente est fragile face à la pluie.",
+    "L’érosion emporte des particules. Le lessivage entraîne des sels dissous.",
+    "Une couverture végétale protège le sol du choc des gouttes et du ruissellement.",
+    "On travaille le sol selon les courbes de niveau, jamais dans le sens de la pente.",
+    "L’amendement améliore le sol, l’engrais nourrit surtout la plante.",
+    "Jachère, rotation et compost entretiennent la fertilité."
+   ],
+   "glossaire": [
+    {
+     "mot": "Ruissellement",
+     "sens": "Écoulement de l’eau à la surface du sol."
+    },
+    {
+     "mot": "Lessivage",
+     "sens": "Entraînement des sels minéraux dissous vers la profondeur."
+    },
+    {
+     "mot": "Jachère",
+     "sens": "Repos donné à une parcelle entre des périodes de culture."
+    },
+    {
+     "mot": "Compost",
+     "sens": "Matière riche en humus obtenue par décomposition de déchets organiques."
+    },
+    {
+     "mot": "Paillage",
+     "sens": "Couverture du sol par de la paille ou des herbes coupées."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "svt-degradation-protection-sols-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel sol est le plus exposé à l’érosion par la pluie ?",
+     "options": [
+      "Un sol nu sur une pente",
+      "Un sol couvert d’herbe",
+      "Un sol de forêt",
+      "Un sol plat et paillé"
+     ],
+     "feedback": "Rien n’amortit les gouttes ni ne ralentit l’eau, et la pente accélère le ruissellement.",
+     "points": 1,
+     "answer": 0
+    },
+    {
+     "id": "svt-degradation-protection-sols-2",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Le lessivage entraîne des sels minéraux dissous en profondeur.",
+     "answer": 0,
+     "feedback": "L’eau qui s’infiltre dissout des sels et les emporte hors de portée des racines.",
+     "points": 1
+    },
+    {
+     "id": "svt-degradation-protection-sols-3",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Qu’est-ce que la jachère ?",
+     "options": [
+      "Un engrais chimique",
+      "Le repos donné à une parcelle",
+      "Un labour profond",
+      "Un feu de brousse contrôlé"
+     ],
+     "feedback": "Pendant ce repos, la végétation revient et enrichit le sol en matière organique.",
+     "points": 1,
+     "answer": 1
+    },
+    {
+     "id": "svt-degradation-protection-sols-4",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel apport corrige l’acidité d’un sol ?",
+     "options": [
+      "La chaux",
+      "Le sable",
+      "Le plastique broyé"
+     ],
+     "feedback": "La chaux est basique. Elle fait monter le pH d’un sol acide. C’est un amendement.",
+     "points": 1,
+     "answer": 0
+    },
+    {
+     "id": "svt-degradation-protection-sols-5",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Dans un essai fictif, un bac nu perd 120 g de terre et un bac couvert d’herbe 30 g. Combien de grammes de terre en moins le bac couvert a-t-il perdus ?",
+     "answer": "90",
+     "feedback": "120 − 30 = 90 g. La végétation amortit la pluie et retient la terre.",
+     "points": 1
+    },
+    {
+     "id": "svt-degradation-protection-sols-6",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Dans quel sens faut-il labourer un champ en pente ?",
+     "options": [
+      "Du haut vers le bas de la pente",
+      "Selon les courbes de niveau",
+      "Du bas vers le haut, en ligne droite"
+     ],
+     "feedback": "Les sillons perpendiculaires à la pente arrêtent l’eau. Dans le sens de la pente, ils l’accélèrent.",
+     "points": 1,
+     "answer": 1
+    },
+    {
+     "id": "svt-degradation-protection-sols-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Un engrais minéral seul suffit à reconstituer l’humus d’un sol.",
+     "answer": 1,
+     "feedback": "Il apporte des éléments minéraux. L’humus vient de la décomposition de matière organique, comme le compost.",
+     "points": 1
+    },
+    {
+     "id": "svt-degradation-protection-sols-8",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Un sac de 50 kg d’engrais contient 20 % d’azote. Quelle masse d’azote contient-il en kg ?",
+     "answer": "10",
+     "feedback": "50 × 20 ÷ 100 = 10 kg.",
+     "points": 1
+    },
+    {
+     "id": "svt-degradation-protection-sols-9",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel est l’effet principal du paillage ?",
+     "options": [
+      "Il augmente la pente du champ",
+      "Il remplace les racines des cultures",
+      "Il couvre le sol et limite l’évaporation"
+     ],
+     "feedback": "La paille amortit la pluie et garde l’humidité. En se décomposant, elle nourrit aussi le sol.",
+     "points": 1,
+     "answer": 2
+    },
+    {
+     "id": "svt-degradation-protection-sols-10",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Une parcelle nue perd 12 tonnes de terre par hectare et par an dans un exemple fictif. Avec des haies, la perte est divisée par 4. Combien de tonnes de terre par hectare sont économisées chaque année ?",
+     "answer": "9",
+     "feedback": "La perte devient 12 ÷ 4 = 3 tonnes. L’économie est 12 − 3 = 9 tonnes.",
+     "points": 2,
+     "indice": "Calcule d’abord la nouvelle perte."
+    },
+    {
+     "id": "svt-degradation-protection-sols-11",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Un paysan brûle son champ chaque année et remarque une bonne récolte juste après, puis une baisse. Comment l’expliquer ?",
+     "options": [
+      "L’effet des cendres est court et l’humus manque",
+      "Le feu apporte de l’humus pour toujours",
+      "La pluie transforme les cendres en argile"
+     ],
+     "feedback": "L’effet des cendres est court. Le feu détruit la matière organique et laisse le sol nu.",
+     "points": 2,
+     "answer": 0
+    },
+    {
+     "id": "svt-degradation-protection-sols-12",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Un terrain de collège, nu et en pente, se creuse de rigoles à chaque pluie. Propose un plan d’action en trois mesures et justifie chacune.",
+     "solution": [
+      "Planter de l’herbe et des arbustes : les racines retiennent la terre et les feuilles amortissent la pluie.",
+      "Installer des cordons de pierres selon les courbes de niveau : ils ralentissent l’eau.",
+      "Pailler le sol en attendant la pousse des plantes : il n’est plus nu.",
+      "On suit le résultat en observant les rigoles après chaque pluie."
+     ],
+     "points": 4
+    }
+   ],
+   "evaluation": {
+    "minutes": 35,
+    "contexte": "La famille Soro compare deux parcelles de même surface et de même pente pendant une saison des pluies. La parcelle 1 est nue et labourée dans le sens de la pente. La parcelle 2 est paillée et labourée selon les courbes de niveau. Les pertes de terre, données pour l’exercice, sont de 900 kg pour la parcelle 1 et de 150 kg pour la parcelle 2.",
+    "questions": [
+     {
+      "text": "Nomme le phénomène observé et décris son mécanisme.",
+      "points": 4,
+      "solution": [
+       "C’est l’érosion par l’eau.",
+       "Les gouttes détachent les particules de terre et le ruissellement les emporte vers le bas."
+      ]
+     },
+     {
+      "text": "Compare les pertes des deux parcelles par un calcul.",
+      "points": 4,
+      "solution": [
+       "900 ÷ 150 = 6.",
+       "La parcelle 1 perd six fois plus de terre que la parcelle 2."
+      ]
+     },
+     {
+      "text": "Explique l’action des deux techniques utilisées sur la parcelle 2.",
+      "points": 4,
+      "solution": [
+       "Le paillage amortit le choc des gouttes et couvre le sol.",
+       "Les sillons selon les courbes de niveau retiennent l’eau et freinent le ruissellement."
+      ]
+     },
+     {
+      "text": "Peut-on savoir laquelle des deux techniques est la plus efficace ? Justifie.",
+      "points": 3,
+      "solution": [
+       "Non, car les deux conditions ont changé en même temps.",
+       "Il faudrait une parcelle seulement paillée et une autre seulement labourée selon les courbes de niveau."
+      ]
+     },
+     {
+      "text": "La terre de la parcelle 1 est devenue pauvre et acide. Propose un amendement et deux pratiques pour la rendre plus fertile, avec leur intérêt.",
+      "points": 5,
+      "solution": [
+       "La chaux corrige l’acidité, à la dose conseillée par un technicien.",
+       "Le compost apporte de l’humus, qui améliore la structure et la rétention d’eau.",
+       "La rotation avec une légumineuse enrichit le sol en azote."
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

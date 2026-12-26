@@ -1,0 +1,2553 @@
+{
+ "schema": 1,
+ "level": "BAC",
+ "subject": "Arts plastiques",
+ "title": "Arts plastiques · Terminale",
+ "chapters": [
+  {
+   "id": "bac-ap-couleur",
+   "title": "Le lexique de la couleur",
+   "theme": "Maîtriser le langage plastique",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "G1",
+    "G2",
+    "GC2"
+   ],
+   "refs": [
+    "D04-P20-01"
+   ],
+   "lessons": [
+    "Composer un camaïeu de bleus",
+    "Révision · La couleur et la profondeur d’une séquence"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Définir",
+     "contenu": "teinte, valeur et saturation"
+    },
+    {
+     "verbe": "Distinguer",
+     "contenu": "ton rabattu, ton rompu et dégradé"
+    },
+    {
+     "verbe": "Construire",
+     "contenu": "un camaïeu ou une harmonie"
+    },
+    {
+     "verbe": "Analyser",
+     "contenu": "les contrastes de couleur d’une image"
+    }
+   ],
+   "situation": "Pour la couverture du recueil de poèmes du lycée de Divo, trois élèves peignent la lagune avec un seul tube de bleu, du blanc, du noir et un peu d’orange. Leurs trois images n’ont pas la même atmosphère. Quels mots précis permettent d’expliquer ces différences ?",
+   "sections": [
+    {
+     "title": "Trois propriétés d’une couleur",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Décrire une couleur",
+       "rows": [
+        [
+         "Propriété",
+         "Question à se poser",
+         "Exemple"
+        ],
+        [
+         "teinte",
+         "quelle famille de couleur ?",
+         "bleu, orangé, vert"
+        ],
+        [
+         "valeur",
+         "claire ou foncée ?",
+         "bleu ciel, bleu nuit"
+        ],
+        [
+         "saturation",
+         "vive ou terne ?",
+         "bleu éclatant, bleu grisé"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Teinte",
+       "text": "Ce qui permet de nommer une couleur sur le cercle chromatique."
+      },
+      {
+       "type": "definition",
+       "title": "Valeur",
+       "text": "Degré de clarté d’une couleur, du plus clair au plus foncé."
+      },
+      {
+       "type": "definition",
+       "title": "Saturation",
+       "text": "Degré d’intensité d’une couleur. Une couleur pure est très saturée, une couleur grisée l’est peu."
+      },
+      {
+       "type": "exemple",
+       "title": "Comparer deux couleurs",
+       "text": "Un drap bleu ciel et un uniforme bleu nuit : quelle propriété change surtout ?",
+       "items": [
+        "Les deux appartiennent à la famille du bleu : la teinte est proche.",
+        "L’un est clair, l’autre foncé.",
+        "C’est surtout la valeur qui change."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "« Foncé » et « saturé » ne sont pas synonymes. Un rouge vif est saturé sans être très foncé. Un bleu presque noir est foncé mais peu éclatant."
+      }
+     ]
+    },
+    {
+     "title": "Modifier une couleur au mélange",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Nommer le mélange",
+       "rows": [
+        [
+         "On ajoute",
+         "Résultat",
+         "Nom"
+        ],
+        [
+         "du blanc",
+         "plus clair",
+         "ton dégradé ou lavé de blanc"
+        ],
+        [
+         "du noir",
+         "plus foncé",
+         "ton rabattu"
+        ],
+        [
+         "la complémentaire",
+         "moins saturé, plus sourd",
+         "ton rompu"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Ton rabattu",
+       "text": "Couleur assombrie par l’ajout de noir."
+      },
+      {
+       "type": "definition",
+       "title": "Ton rompu",
+       "text": "Couleur dont on réduit l’éclat en y ajoutant un peu de sa complémentaire."
+      },
+      {
+       "type": "exemple",
+       "title": "Rompre un bleu",
+       "text": "Tu veux un bleu moins éclatant pour une ombre, sans utiliser de noir. Que faire ?",
+       "items": [
+        "La complémentaire du bleu, dans la palette rouge-jaune-bleu, est l’orangé.",
+        "On ajoute une très petite quantité d’orangé au bleu.",
+        "Le bleu devient plus sourd : c’est un ton rompu."
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Peindre un dégradé régulier",
+       "items": [
+        "Trace six cases de même taille.",
+        "Place le blanc dans la première et la couleur pure dans la dernière.",
+        "Ajoute la couleur au blanc, par petites touches, et non l’inverse.",
+        "Compare en plissant les yeux : l’écart entre deux cases doit rester le même."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Trop de complémentaire donne un brun ou un gris. Ajoute-la goutte à goutte."
+      }
+     ]
+    },
+    {
+     "title": "Harmonies et contrastes",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Camaïeu",
+       "text": "Composition faite avec une seule teinte déclinée en plusieurs valeurs."
+      },
+      {
+       "type": "definition",
+       "title": "Harmonie de voisinage",
+       "text": "Accord de couleurs proches sur le cercle chromatique : jaune, jaune orangé, orangé."
+      },
+      {
+       "type": "tableau",
+       "title": "Quelques contrastes",
+       "rows": [
+        [
+         "Contraste",
+         "Exemple",
+         "Effet fréquent"
+        ],
+        [
+         "clair-obscur",
+         "visage éclairé sur fond noir",
+         "relief, tension"
+        ],
+        [
+         "chaud-froid",
+         "barque orangée sur eau bleue",
+         "la zone chaude attire l’œil"
+        ],
+        [
+         "complémentaires",
+         "rouge et vert",
+         "éclat mutuel"
+        ],
+        [
+         "quantité",
+         "un point jaune sur un grand mur violet",
+         "accent"
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Couleur et profondeur",
+       "text": "Dans un paysage lointain, les couleurs sont souvent plus claires, plus bleutées et moins contrastées. Les peintres imitent cet effet : c’est la perspective atmosphérique."
+      },
+      {
+       "type": "methode",
+       "title": "Analyser la couleur d’une image",
+       "items": [
+        "Repère la teinte dominante et la zone la plus contrastée.",
+        "Nomme les contrastes avec le mot juste.",
+        "Dis où l’œil se pose en premier.",
+        "Relie cet effet au sujet de l’image."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un camaïeu n’est pas une image en noir et blanc : on peut le faire en bleu, en brun ou en vert."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Une couleur se décrit par sa teinte, sa valeur et sa saturation.",
+    "Rabattre, c’est ajouter du noir ; rompre, c’est ajouter la complémentaire.",
+    "Un camaïeu décline une seule teinte en plusieurs valeurs.",
+    "Les lointains sont souvent plus clairs, plus bleutés et moins contrastés.",
+    "Une analyse relie chaque contraste à un effet visible."
+   ],
+   "glossaire": [
+    {
+     "mot": "Dominante",
+     "sens": "Couleur qui occupe la place principale dans une image."
+    },
+    {
+     "mot": "Camaïeu",
+     "sens": "Déclinaison d’une seule teinte."
+    },
+    {
+     "mot": "Clair-obscur",
+     "sens": "Fort contraste entre lumière et ombre."
+    },
+    {
+     "mot": "Perspective atmosphérique",
+     "sens": "Profondeur suggérée par des couleurs plus pâles et bleutées au loin."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "bac-ap-couleur-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Comment appelle-t-on une couleur assombrie avec du noir ?",
+     "points": 1,
+     "options": [
+      "un ton rabattu",
+      "un ton rompu",
+      "un camaïeu"
+     ],
+     "answer": 0,
+     "feedback": "Rabattre, c’est ajouter du noir. Le ton rompu contient de la complémentaire et le camaïeu est une composition."
+    },
+    {
+     "id": "bac-ap-couleur-2",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Quel mot désigne une composition faite avec une seule teinte déclinée en plusieurs valeurs ?",
+     "points": 1,
+     "answer": "camaïeu",
+     "feedback": "On garde la même famille de couleur et on fait varier le clair et le foncé."
+    },
+    {
+     "id": "bac-ap-couleur-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "La saturation indique si une couleur est vive ou terne.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "Une couleur pure est très saturée. En la grisant, on baisse sa saturation."
+    },
+    {
+     "id": "bac-ap-couleur-4",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quelle propriété change surtout entre un rose pâle et un rouge pur ?",
+     "points": 1,
+     "options": [
+      "la teinte seule, qui devient bleue",
+      "le contraste chaud-froid",
+      "la valeur et l’intensité"
+     ],
+     "answer": 2,
+     "feedback": "Le blanc éclaircit le rouge et diminue son intensité. Les deux couleurs restent dans la famille du rouge."
+    },
+    {
+     "id": "bac-ap-couleur-5",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Dans la palette rouge-jaune-bleu, quelle couleur ajoute-t-on en petite quantité au rouge pour obtenir un ton rompu ?",
+     "points": 1,
+     "answer": "vert",
+     "feedback": "La complémentaire du rouge est le mélange du jaune et du bleu, donc le vert."
+    },
+    {
+     "id": "bac-ap-couleur-6",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Une barque orange se détache sur une lagune bleue. Quels contrastes reconnaît-on ?",
+     "points": 1,
+     "options": [
+      "camaïeu et valeur unique",
+      "chaud-froid et complémentaires",
+      "ton rabattu et cadrage"
+     ],
+     "answer": 1,
+     "feedback": "L’orange est chaud, le bleu est froid, et ces deux couleurs sont opposées sur le cercle."
+    },
+    {
+     "id": "bac-ap-couleur-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Pour suggérer l’éloignement d’une montagne, on renforce en général son contraste et ses détails.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "C’est l’inverse : au loin, les contours et les contrastes s’adoucissent et les couleurs pâlissent."
+    },
+    {
+     "id": "bac-ap-couleur-8",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quelle série forme une harmonie de voisinage ?",
+     "points": 1,
+     "options": [
+      "jaune, jaune orangé, orangé",
+      "rouge, vert, noir",
+      "bleu, orangé, blanc"
+     ],
+     "answer": 0,
+     "feedback": "Les trois premières couleurs se suivent sur le cercle chromatique. Rouge et vert, bleu et orangé sont opposés."
+    },
+    {
+     "id": "bac-ap-couleur-9",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Un dégradé compte 6 cases, du blanc à la couleur pure. Si l’on note le blanc 0 % et la couleur pure 100 %, quel écart en % faut-il entre deux cases voisines pour un dégradé régulier ?",
+     "points": 2,
+     "answer": "20",
+     "feedback": "Entre 6 cases, il y a 5 intervalles : 100 ÷ 5 = 20 %.",
+     "indice": "Compte les intervalles, pas les cases."
+    },
+    {
+     "id": "bac-ap-couleur-10",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Un peintre veut une ombre bleue sourde, sans l’aspect éteint que donne le noir. Quel mélange essaie-t-il ?",
+     "points": 2,
+     "options": [
+      "bleu avec beaucoup de noir",
+      "bleu avec beaucoup de blanc",
+      "bleu avec un peu d’orangé"
+     ],
+     "answer": 2,
+     "feedback": "L’orangé, complémentaire du bleu, casse son éclat sans ajouter de noir. Le blanc l’éclaircirait."
+    },
+    {
+     "id": "bac-ap-couleur-11",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Une affiche représente un pêcheur en chemise jaune devant une lagune bleu violacé très foncée. Analyse la couleur en six lignes.",
+     "points": 5,
+     "solution": [
+      "La dominante est un bleu violacé foncé.",
+      "La chemise jaune forme avec elle un contraste clair-foncé et un contraste chaud-froid.",
+      "Le jaune et le violet sont complémentaires, ce qui avive la chemise.",
+      "L’œil se pose d’abord sur le pêcheur.",
+      "Le fond sombre peut évoquer l’aube et l’isolement.",
+      "La couleur sert donc à désigner le personnage principal."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 50,
+    "contexte": "Un groupe de terminale peint un décor de théâtre : une rue de Korhogo à la tombée du jour. Il dispose de bleu, d’orangé, de blanc et de noir.",
+    "questions": [
+     {
+      "text": "Propose un mélange pour les murs éclairés et un mélange pour les murs dans l’ombre. Nomme les tons obtenus.",
+      "points": 6,
+      "solution": [
+       "Murs éclairés : orangé avec du blanc, ton dégradé, clair et chaud (3 points).",
+       "Murs dans l’ombre : orangé avec un peu de bleu, ton rompu, ou avec un peu de noir, ton rabattu (3 points)."
+      ]
+     },
+     {
+      "text": "Explique comment peindre le fond de la rue pour qu’il paraisse lointain.",
+      "points": 5,
+      "solution": [
+       "On utilise des couleurs plus pâles et légèrement bleutées (3 points).",
+       "On réduit les détails et les contrastes : perspective atmosphérique (2 points)."
+      ]
+     },
+     {
+      "text": "Une seule fenêtre doit attirer le regard. Propose une solution de couleur et nomme le contraste.",
+      "points": 4,
+      "solution": [
+       "Une fenêtre orange vif sur un mur bleu sombre (2 points).",
+       "Contraste chaud-froid, clair-foncé ou de complémentaires (2 points)."
+      ]
+     },
+     {
+      "text": "Le groupe hésite entre ce décor et un camaïeu de bleus. Compare l’effet des deux choix en quatre phrases.",
+      "points": 5,
+      "solution": [
+       "Le camaïeu de bleus donne une unité calme et nocturne (2 points).",
+       "Le bleu et l’orangé créent plus de tension et guident l’œil (2 points).",
+       "Le choix dépend de l’atmosphère de la scène jouée (1 point)."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bac-ap-perspective",
+   "title": "La perspective",
+   "theme": "Maîtriser le langage plastique",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "G1",
+    "G2",
+    "GC2"
+   ],
+   "refs": [
+    "D04-P20-01"
+   ],
+   "lessons": [
+    "Perspective à un point de fuite",
+    "Hiérarchie visuelle et composition"
+   ],
+   "ateliers": [],
+   "capsule": "perspective",
+   "habiletes": [
+    {
+     "verbe": "Nommer",
+     "contenu": "ligne d’horizon, point de fuite et fuyantes"
+    },
+    {
+     "verbe": "Construire",
+     "contenu": "une perspective à un ou deux points de fuite"
+    },
+    {
+     "verbe": "Calculer",
+     "contenu": "la taille apparente d’un objet éloigné"
+    },
+    {
+     "verbe": "Critiquer",
+     "contenu": "une perspective fausse"
+    }
+   ],
+   "situation": "Tu dessines le couloir du lycée de Séguéla pour un plan d’accueil. Les portes ont toutes la même hauteur, mais sur la photo la dernière paraît minuscule. Comment respecter cette impression sur une feuille plate ?",
+   "sections": [
+    {
+     "title": "Horizon, point de fuite, fuyantes",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Ligne d’horizon",
+       "text": "Ligne horizontale placée à la hauteur des yeux de l’observateur. Elle monte si l’on dessine debout sur un banc, elle descend si l’on est assis."
+      },
+      {
+       "type": "definition",
+       "title": "Point de fuite",
+       "text": "Point du dessin où semblent se rejoindre des lignes parallèles qui s’éloignent. Pour des lignes horizontales, il se trouve sur l’horizon."
+      },
+      {
+       "type": "definition",
+       "title": "Fuyante",
+       "text": "Ligne qui s’éloigne de l’observateur et se dirige vers un point de fuite."
+      },
+      {
+       "type": "figure",
+       "text": "Couloir vu de face. Les coins A, B, C et D du format sont reliés au point de fuite F, au centre. Le petit rectangle GHJK, inscrit entre les fuyantes, est le mur du fond.",
+       "figure": {
+        "kind": "geometrie",
+        "points": {
+         "A": [
+          0,
+          0
+         ],
+         "B": [
+          10,
+          0
+         ],
+         "C": [
+          10,
+          6
+         ],
+         "D": [
+          0,
+          6
+         ],
+         "F": [
+          5,
+          3
+         ],
+         "G": [
+          3,
+          1.8
+         ],
+         "H": [
+          7,
+          1.8
+         ],
+         "J": [
+          7,
+          4.2
+         ],
+         "K": [
+          3,
+          4.2
+         ]
+        },
+        "segments": [
+         "AB",
+         "BC",
+         "CD",
+         "DA",
+         "AF",
+         "BF",
+         "CF",
+         "DF",
+         "GH",
+         "HJ",
+         "JK",
+         "KG"
+        ]
+       }
+      },
+      {
+       "type": "methode",
+       "title": "Construire un couloir à un point de fuite",
+       "items": [
+        "Trace le format, puis l’horizon à hauteur d’œil.",
+        "Place le point de fuite sur l’horizon.",
+        "Relie légèrement les quatre coins du format à ce point.",
+        "Trace le mur du fond : ses côtés restent horizontaux et verticaux.",
+        "Ajoute les portes : le haut et le bas suivent les fuyantes, les montants restent verticaux."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Seules les lignes qui s’éloignent fuient. Dans une vue de face, les horizontales parallèles au tableau restent horizontales."
+      }
+     ]
+    },
+    {
+     "title": "Deux points de fuite",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Quand on regarde l’angle d’un bâtiment, aucune façade n’est de face. Chaque façade a sa propre direction, donc son propre point de fuite. Les deux points sont sur le même horizon."
+      },
+      {
+       "type": "tableau",
+       "title": "Choisir la construction",
+       "rows": [
+        [
+         "Situation",
+         "Points de fuite principaux",
+         "Ce qui reste vertical"
+        ],
+        [
+         "couloir, rue vus de face",
+         "1",
+         "murs, portes"
+        ],
+        [
+         "angle d’une maison",
+         "2",
+         "arête de l’angle, murs"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Identifier la perspective",
+       "text": "Sur un dessin, l’arête verticale d’une boutique est au premier plan. Les bords du toit partent vers la gauche et vers la droite. Combien de points de fuite faut-il ?",
+       "items": [
+        "Les bords du toit suivent deux directions.",
+        "Chaque direction a son point de fuite.",
+        "Il en faut deux, placés sur la ligne d’horizon."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Place les deux points loin l’un de l’autre, au besoin hors de la feuille. Trop proches, ils déforment la maison."
+      }
+     ]
+    },
+    {
+     "title": "La taille apparente",
+     "blocks": [
+      {
+       "type": "propriete",
+       "title": "Règle des distances",
+       "text": "Pour deux objets de même taille, vus parallèlement au tableau depuis le même endroit, la taille dessinée est inversement proportionnelle à la distance."
+      },
+      {
+       "type": "formule",
+       "title": "Taille dessinée",
+       "text": "taille à la distance d₂ = taille à la distance d₁ × d₁ ÷ d₂",
+       "items": [
+        "Les distances d₁ et d₂ se mesurent depuis l’œil, dans la même unité."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Dessiner deux poteaux égaux",
+       "text": "Un poteau situé à 4 m est dessiné avec 12 cm de haut. Quelle hauteur donner au même poteau situé à 12 m ?",
+       "items": [
+        "On applique la règle : 12 × 4 ÷ 12.",
+        "12 × 4 ÷ 12 = 4.",
+        "Le poteau éloigné mesure 4 cm sur le dessin."
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Autres indices de profondeur",
+       "items": [
+        "un objet proche cache une partie d’un objet lointain",
+        "les détails diminuent avec la distance",
+        "les couleurs lointaines pâlissent"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Des poteaux espacés régulièrement dans la réalité ne le sont pas sur le dessin. Les intervalles se resserrent vers le point de fuite."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "L’horizon est à la hauteur des yeux de l’observateur.",
+    "Des parallèles qui s’éloignent se rejoignent en un point de fuite.",
+    "Une vue de face utilise un point de fuite, une vue d’angle en utilise deux.",
+    "Les verticales du bâtiment restent verticales dans ces constructions.",
+    "Si la distance double, la taille dessinée est divisée par deux."
+   ],
+   "glossaire": [
+    {
+     "mot": "Plan du tableau",
+     "sens": "Surface imaginaire sur laquelle on dessine ce que l’on voit."
+    },
+    {
+     "mot": "Raccourci",
+     "sens": "Diminution apparente d’une forme vue de biais ou en profondeur."
+    },
+    {
+     "mot": "Vue frontale",
+     "sens": "Vue où une face de l’objet est parallèle au tableau."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "bac-ap-perspective-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "À quelle hauteur place-t-on la ligne d’horizon ?",
+     "points": 1,
+     "options": [
+      "toujours au milieu de la feuille",
+      "à la hauteur des yeux de l’observateur",
+      "au pied des bâtiments"
+     ],
+     "answer": 1,
+     "feedback": "L’horizon dépend du regard. Il peut être placé haut ou bas sur la feuille."
+    },
+    {
+     "id": "bac-ap-perspective-2",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Dans la vue frontale d’un couloir, les montants des portes restent verticaux.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "Ils sont parallèles au tableau : ils ne fuient pas."
+    },
+    {
+     "id": "bac-ap-perspective-3",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "On dessine l’angle d’une maison, avec deux façades visibles de biais. Combien de points de fuite principaux utilise-t-on ?",
+     "points": 1,
+     "answer": "2",
+     "feedback": "Chaque façade a sa direction horizontale, donc son point de fuite."
+    },
+    {
+     "id": "bac-ap-perspective-4",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Comment nomme-t-on une ligne qui s’éloigne vers le point de fuite ?",
+     "points": 1,
+     "options": [
+      "une fuyante",
+      "une verticale",
+      "une diagonale"
+     ],
+     "answer": 0,
+     "feedback": "La fuyante représente une ligne qui part en profondeur."
+    },
+    {
+     "id": "bac-ap-perspective-5",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Un lampadaire à 5 m est dessiné avec 10 cm de haut. Le même lampadaire est à 10 m. Quelle hauteur faut-il dessiner, en cm ?",
+     "points": 1,
+     "answer": "5",
+     "feedback": "La distance double, donc la taille est divisée par deux : 10 × 5 ÷ 10 = 5 cm."
+    },
+    {
+     "id": "bac-ap-perspective-6",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Un élève dessine des arbres régulièrement espacés le long d’une rue qui s’éloigne. Que doit-on voir ?",
+     "points": 1,
+     "options": [
+      "des intervalles tous égaux",
+      "des intervalles de plus en plus grands vers le fond",
+      "des intervalles de plus en plus petits vers le fond"
+     ],
+     "answer": 2,
+     "feedback": "La profondeur réduit aussi les écarts, pas seulement la hauteur des arbres."
+    },
+    {
+     "id": "bac-ap-perspective-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Les deux points de fuite d’une maison posée sur un sol plat se placent sur la même ligne d’horizon.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "Les lignes horizontales de chaque façade fuient vers un point situé sur l’horizon."
+    },
+    {
+     "id": "bac-ap-perspective-8",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Un observateur monte sur une table pour dessiner une cour. Que devient l’horizon par rapport au sol de la cour ?",
+     "points": 1,
+     "options": [
+      "il descend",
+      "il monte",
+      "il disparaît"
+     ],
+     "answer": 1,
+     "feedback": "L’horizon suit la hauteur des yeux. Le sol paraît alors plus étendu."
+    },
+    {
+     "id": "bac-ap-perspective-9",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Un mur est dessiné avec 9 cm de haut lorsqu’il est à 6 m de l’œil. À quelle distance en mètres un mur identique est-il dessiné avec 3 cm de haut ?",
+     "points": 2,
+     "answer": "18",
+     "feedback": "La taille est divisée par 3, donc la distance est multipliée par 3 : 6 × 3 = 18 m.",
+     "indice": "Le produit taille × distance reste le même."
+    },
+    {
+     "id": "bac-ap-perspective-10",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Dans une rue vue de face, les bords du trottoir se rejoignent plus haut que les toits des maisons, alors que l’observateur est debout sur le sol. Quelle correction convient ?",
+     "points": 2,
+     "options": [
+      "envoyer ces fuyantes vers un même point, à hauteur d’œil",
+      "rendre les bords du trottoir parallèles sur la feuille",
+      "incliner les murs vers le milieu de la feuille"
+     ],
+     "answer": 0,
+     "feedback": "Trottoirs et toits sont parallèles dans la réalité : ils ont le même point de fuite, placé à hauteur d’œil."
+    },
+    {
+     "id": "bac-ap-perspective-11",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Décris, étape par étape, la construction d’une salle de classe vue de face, avec un tableau au fond et deux fenêtres à gauche.",
+     "points": 5,
+     "solution": [
+      "Je trace le format et l’horizon à hauteur d’œil, puis un point de fuite.",
+      "Je relie les quatre coins à ce point.",
+      "Je trace le mur du fond : un rectangle dont les côtés sont horizontaux et verticaux.",
+      "Le tableau du fond est un rectangle non déformé.",
+      "Pour les fenêtres, le haut et le bas suivent des fuyantes, les montants sont verticaux. La fenêtre du fond est plus petite et plus étroite."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 50,
+    "contexte": "Une architecte de Yamoussoukro prépare la vue d’une allée bordée de lampadaires identiques, vue de face. Le premier est à 6 m de l’œil et mesure 15 cm sur le dessin. Les suivants sont à 10 m et à 30 m.",
+    "questions": [
+     {
+      "text": "Définis la ligne d’horizon et le point de fuite.",
+      "points": 4,
+      "solution": [
+       "L’horizon est la ligne placée à hauteur des yeux (2 points).",
+       "Le point de fuite est le point où se rejoignent les parallèles qui s’éloignent (2 points)."
+      ]
+     },
+     {
+      "text": "Calcule la hauteur dessinée des deux autres lampadaires.",
+      "points": 6,
+      "solution": [
+       "À 10 m : 15 × 6 ÷ 10 = 9 cm (3 points).",
+       "À 30 m : 15 × 6 ÷ 30 = 3 cm (3 points)."
+      ]
+     },
+     {
+      "text": "Explique comment tracer les bords de l’allée et les lampadaires.",
+      "points": 5,
+      "solution": [
+       "Les bords de l’allée sont des fuyantes qui vont vers le point de fuite (3 points).",
+       "Les lampadaires restent verticaux (2 points)."
+      ]
+     },
+     {
+      "text": "L’architecte veut maintenant montrer l’angle du bâtiment d’accueil. Quelle construction doit-elle choisir ? Justifie.",
+      "points": 5,
+      "solution": [
+       "Une perspective à deux points de fuite (2 points).",
+       "Les deux façades s’éloignent dans deux directions différentes et chacune a son point sur l’horizon (3 points)."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bac-ap-images-sequentielles",
+   "title": "Les images séquentielles",
+   "theme": "Maîtriser le langage plastique",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "G1",
+    "G2",
+    "GC2"
+   ],
+   "refs": [
+    "D04-P20-01"
+   ],
+   "lessons": [
+    "Raconter une action par une ellipse visuelle"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Définir",
+     "contenu": "une image séquentielle"
+    },
+    {
+     "verbe": "Construire",
+     "contenu": "un storyboard"
+    },
+    {
+     "verbe": "Calculer",
+     "contenu": "un nombre d’images d’animation"
+    },
+    {
+     "verbe": "Analyser",
+     "contenu": "le rythme et les ellipses d’une séquence"
+    }
+   ],
+   "situation": "Le ciné-club du lycée de Bouaflé veut réaliser un film d’animation de dix secondes : une graine germe et devient un arbre. Avant de dessiner, l’équipe doit savoir combien d’images produire et lesquelles choisir pour que le spectateur comprenne.",
+   "sections": [
+    {
+     "title": "Une image ne vient jamais seule",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Image séquentielle",
+       "text": "Image qui prend son sens dans une suite ordonnée : bande dessinée, storyboard, roman-photo, film d’animation."
+      },
+      {
+       "type": "tableau",
+       "title": "Comparer les supports",
+       "rows": [
+        [
+         "Support",
+         "Mouvement",
+         "Qui règle le rythme ?"
+        ],
+        [
+         "bande dessinée",
+         "suggéré par des images fixes",
+         "le lecteur, aidé par la mise en page"
+        ],
+        [
+         "storyboard",
+         "prévu, noté par des flèches et des durées",
+         "l’équipe du film"
+        ],
+        [
+         "film d’animation",
+         "produit par le défilement",
+         "le réalisateur"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Ellipse",
+       "text": "Moment de l’action que l’on ne montre pas et que le spectateur reconstitue."
+      },
+      {
+       "type": "exemple",
+       "title": "Repérer une ellipse",
+       "text": "Image 1 : une main sème une graine. Image 2 : une pousse a trois feuilles. Que manque-t-il ?",
+       "items": [
+        "Il manque l’arrosage, l’attente et la germination.",
+        "Le lecteur comprend que plusieurs jours sont passés.",
+        "Cette ellipse accélère le récit."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une ellipse doit laisser un indice commun aux deux images : même lieu, même objet, même personnage. Sinon, le lecteur se perd."
+      }
+     ]
+    },
+    {
+     "title": "Le storyboard",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Storyboard",
+       "text": "Suite de vignettes dessinées qui prépare un film. Chaque vignette indique le cadrage, l’action, le son et la durée d’un plan."
+      },
+      {
+       "type": "tableau",
+       "title": "Extrait de storyboard",
+       "rows": [
+        [
+         "Plan",
+         "Cadrage",
+         "Action",
+         "Son",
+         "Durée"
+        ],
+        [
+         "1",
+         "gros plan",
+         "une main sème une graine",
+         "souffle du vent",
+         "2 s"
+        ],
+        [
+         "2",
+         "plan moyen",
+         "la pluie tombe sur la terre",
+         "pluie",
+         "3 s"
+        ],
+        [
+         "3",
+         "gros plan",
+         "la pousse sort du sol",
+         "une note de balafon",
+         "2 s"
+        ],
+        [
+         "4",
+         "plan général",
+         "l’arbre, des enfants dessous",
+         "rires",
+         "3 s"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Préparer une séquence",
+       "items": [
+        "Résume l’action en une phrase.",
+        "Choisis les instants décisifs : début, changement, fin.",
+        "Attribue un cadrage et une durée à chaque plan.",
+        "Garde un repère fixe pour montrer que l’on est au même endroit.",
+        "Additionne les durées et compare avec la durée prévue."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Vérifier une durée",
+       "text": "Les quatre plans de l’extrait durent 2 s, 3 s, 2 s et 3 s. Le film doit durer 10 s. Est-ce respecté ?",
+       "items": [
+        "2 + 3 + 2 + 3 = 10.",
+        "La durée prévue est respectée."
+       ]
+      },
+      {
+       "type": "figure",
+       "text": "Ordre de travail : idée, storyboard, dessins, assemblage, son.",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Idée"
+         },
+         {
+          "label": "Storyboard"
+         },
+         {
+          "label": "Dessins"
+         },
+         {
+          "label": "Assemblage"
+         },
+         {
+          "label": "Son"
+         }
+        ],
+        "cycle": false
+       }
+      }
+     ]
+    },
+    {
+     "title": "Le mouvement et le rythme",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Au cinéma, le mouvement est une illusion : des images fixes, légèrement différentes, se succèdent rapidement."
+      },
+      {
+       "type": "formule",
+       "title": "Nombre d’images",
+       "text": "nombre d’images affichées = images par seconde × durée en secondes",
+       "items": [
+        "Le cinéma utilise couramment 24 images par seconde."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Animer « par deux »",
+       "text": "Un film défile à 24 images par seconde. Chaque dessin est gardé pendant deux images. Combien de dessins faut-il pour 10 s ?",
+       "items": [
+        "Images affichées : 24 × 10 = 240.",
+        "Chaque dessin occupe 2 images : 240 ÷ 2 = 120.",
+        "Il faut 120 dessins."
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Rythme",
+       "text": "Des plans courts et nombreux accélèrent le récit. Des plans longs installent une attente ou une contemplation."
+      },
+      {
+       "type": "methode",
+       "title": "Rendre un mouvement crédible",
+       "items": [
+        "Dessine d’abord les positions extrêmes : départ et arrivée.",
+        "Place ensuite les positions intermédiaires.",
+        "Rapproche les positions pour ralentir, écarte-les pour accélérer."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Plus d’images ne signifie pas toujours un mouvement plus rapide. À cadence égale, c’est l’écart entre deux positions qui donne la vitesse."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Une image séquentielle se lit dans une suite ordonnée.",
+    "L’ellipse supprime un moment que le lecteur reconstitue.",
+    "Le storyboard fixe cadrage, action, son et durée.",
+    "Images affichées = images par seconde × durée.",
+    "Des positions rapprochées ralentissent le mouvement, des positions écartées l’accélèrent."
+   ],
+   "glossaire": [
+    {
+     "mot": "Plan",
+     "sens": "Au cinéma, suite d’images filmée sans coupure."
+    },
+    {
+     "mot": "Cadence",
+     "sens": "Nombre d’images affichées chaque seconde."
+    },
+    {
+     "mot": "Montage",
+     "sens": "Assemblage des plans dans un ordre choisi."
+    },
+    {
+     "mot": "Raccord",
+     "sens": "Lien visuel ou sonore entre deux plans."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "bac-ap-images-sequentielles-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "À quoi sert un storyboard ?",
+     "points": 1,
+     "options": [
+      "à imprimer une affiche en couleur",
+      "à classer des sculptures",
+      "à préparer les plans d’un film"
+     ],
+     "answer": 2,
+     "feedback": "Il montre à l’avance le cadrage, l’action, le son et la durée de chaque plan."
+    },
+    {
+     "id": "bac-ap-images-sequentielles-2",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Quel mot désigne le moment non montré entre deux images d’un récit ?",
+     "points": 1,
+     "answer": "ellipse",
+     "feedback": "Le lecteur reconstitue ce qui s’est passé entre les deux images."
+    },
+    {
+     "id": "bac-ap-images-sequentielles-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Dans un film, le mouvement vient d’une succession rapide d’images fixes.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "Chaque image diffère peu de la précédente. Leur défilement donne l’illusion du mouvement."
+    },
+    {
+     "id": "bac-ap-images-sequentielles-4",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Un film défile à 24 images par seconde. Combien d’images sont affichées en 5 secondes ?",
+     "points": 1,
+     "answer": "120",
+     "feedback": "24 × 5 = 120 images."
+    },
+    {
+     "id": "bac-ap-images-sequentielles-5",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Un réalisateur veut créer une impression d’urgence. Quel choix de montage convient ?",
+     "points": 1,
+     "options": [
+      "un seul plan long et immobile",
+      "une suite de plans courts",
+      "une image noire de dix secondes"
+     ],
+     "answer": 1,
+     "feedback": "Les changements rapides accélèrent le rythme perçu. Un plan long ralentit."
+    },
+    {
+     "id": "bac-ap-images-sequentielles-6",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Une animation défile à 12 images par seconde et compte 96 images. Combien de secondes dure-t-elle ?",
+     "points": 1,
+     "answer": "8",
+     "feedback": "96 ÷ 12 = 8 s."
+    },
+    {
+     "id": "bac-ap-images-sequentielles-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Une ellipse est réussie même si aucun élément commun ne relie les deux images.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "Un lieu, un objet ou un personnage repris permet au lecteur de comprendre le lien."
+    },
+    {
+     "id": "bac-ap-images-sequentielles-8",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Pour montrer qu’une voiture ralentit, comment placer ses positions successives, à cadence constante ?",
+     "points": 1,
+     "options": [
+      "de plus en plus rapprochées",
+      "de plus en plus écartées",
+      "toujours à la même distance"
+     ],
+     "answer": 0,
+     "feedback": "À chaque image, la voiture parcourt une distance plus petite : elle ralentit."
+    },
+    {
+     "id": "bac-ap-images-sequentielles-9",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Un film à 24 images par seconde garde chaque dessin pendant 3 images. Combien de dessins faut-il pour 6 secondes ?",
+     "points": 2,
+     "answer": "48",
+     "feedback": "24 × 6 = 144 images, puis 144 ÷ 3 = 48 dessins.",
+     "indice": "Calcule d’abord le nombre d’images affichées."
+    },
+    {
+     "id": "bac-ap-images-sequentielles-10",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Image 1 : une assiette pleine et une horloge à 12 h. Image 2 : la même assiette vide et l’horloge à 12 h 30. Quel indice mesure l’ellipse ?",
+     "points": 2,
+     "options": [
+      "la couleur de la table",
+      "la forme de l’assiette",
+      "l’horloge"
+     ],
+     "answer": 2,
+     "feedback": "L’horloge montre qu’il s’est écoulé 30 minutes. L’assiette, elle, relie les deux images."
+    },
+    {
+     "id": "bac-ap-images-sequentielles-11",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Imagine le storyboard en trois plans d’une goutte d’eau qui tombe d’une feuille et réveille un lézard. Indique cadrage, action et durée.",
+     "points": 5,
+     "solution": [
+      "Plan 1, gros plan, 3 s : la goutte grossit au bout de la feuille.",
+      "Plan 2, gros plan, 1 s : la goutte tombe.",
+      "Plan 3, plan rapproché, 2 s : le lézard ouvre les yeux et s’enfuit.",
+      "Le plan 2 est court pour marquer la chute. Total : 6 s.",
+      "Toute réponse cohérente avec cadrages, actions et durées est acceptée."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 50,
+    "contexte": "L’équipe d’un lycée prépare un message animé de 15 secondes sur le port du casque à moto. Prévision : plan 1, 4 s, un jeune démarre sans casque ; plan 2, 3 s, son amie lui tend un casque ; plan 3, 2 s, gros plan sur la boucle fermée ; plan 4, le reste, les deux motards roulent casqués.",
+    "questions": [
+     {
+      "text": "Calcule la durée du plan 4.",
+      "points": 3,
+      "solution": [
+       "4 + 3 + 2 = 9 s (2 points).",
+       "15 − 9 = 6 s (1 point)."
+      ]
+     },
+     {
+      "text": "À 24 images par seconde, avec un dessin gardé pendant deux images, calcule le nombre de dessins du film.",
+      "points": 6,
+      "solution": [
+       "24 × 15 = 360 images (3 points).",
+       "360 ÷ 2 = 180 dessins (3 points)."
+      ]
+     },
+     {
+      "text": "Propose un cadrage pour les plans 1 et 4 et justifie.",
+      "points": 6,
+      "solution": [
+       "Plan 1 : plan moyen, pour voir le jeune, la moto et l’absence de casque (3 points).",
+       "Plan 4 : plan général, pour montrer la route et les deux motards en sécurité (3 points)."
+      ]
+     },
+     {
+      "text": "Explique l’ellipse entre les plans 3 et 4 et le lien qui la rend claire.",
+      "points": 5,
+      "solution": [
+       "On ne voit pas les personnages s’installer et repartir (3 points).",
+       "Le casque attaché, visible dans les deux plans, fait le lien (2 points)."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bac-ap-design-paysage",
+   "title": "Produits manufacturés et architecture paysagère",
+   "theme": "Créer, aménager et interpréter",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "G1",
+    "G2",
+    "GC2"
+   ],
+   "refs": [
+    "D04-P21-01"
+   ],
+   "lessons": [
+    "Un jardin accessible au lycée"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Analyser",
+     "contenu": "un produit selon sa forme et sa fonction"
+    },
+    {
+     "verbe": "Représenter",
+     "contenu": "un objet pour le promouvoir honnêtement"
+    },
+    {
+     "verbe": "Lire",
+     "contenu": "un plan de jardin"
+    },
+    {
+     "verbe": "Proposer",
+     "contenu": "un aménagement paysager adapté"
+    }
+   ],
+   "situation": "Au lycée d’Odienné, un terrain vide de 600 m² sépare la cantine des salles. L’administration souhaite un jardin avec des bancs fabriqués par une entreprise locale. Tu dois présenter un modèle de banc et un plan. Quelles contraintes respecter pour que le lieu soit beau, utile et facile à entretenir ?",
+   "sections": [
+    {
+     "title": "Étudier un produit manufacturé",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Produit manufacturé",
+       "text": "Objet fabriqué en série, avec des outils ou des machines, à partir de matières premières."
+      },
+      {
+       "type": "definition",
+       "title": "Design",
+       "text": "Activité qui conçoit la forme, l’usage et l’aspect d’un objet, d’un espace ou d’un service."
+      },
+      {
+       "type": "tableau",
+       "title": "Analyser un gobelet réutilisable",
+       "rows": [
+        [
+         "Critère",
+         "Question",
+         "Réponse possible"
+        ],
+        [
+         "usage",
+         "à quoi sert-il ?",
+         "boire, transporter"
+        ],
+        [
+         "ergonomie",
+         "est-il facile à tenir ?",
+         "diamètre adapté à la main"
+        ],
+        [
+         "matière",
+         "résiste-t-elle ?",
+         "acier inoxydable"
+        ],
+        [
+         "esthétique",
+         "quelles formes, quelles couleurs ?",
+         "cylindre lisse, bleu mat"
+        ],
+        [
+         "environnement",
+         "combien de temps dure-t-il ?",
+         "plusieurs années"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "L’ergonomie n’est pas la décoration. Elle concerne le confort, la sécurité et l’efficacité pour l’utilisateur."
+      }
+     ]
+    },
+    {
+     "title": "Promouvoir un produit",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Une image publicitaire attire l’attention, montre le produit, met en avant un avantage et donne le nom de la marque."
+      },
+      {
+       "type": "methode",
+       "title": "Composer l’image d’un produit",
+       "items": [
+        "Choisis l’avantage principal, vérifiable.",
+        "Montre l’objet en usage ou sous son angle le plus clair.",
+        "Place-le au point le plus contrasté de l’image.",
+        "Rédige une accroche brève, puis le nom et une information utile."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Corriger une accroche",
+       "text": "« Le meilleur sac du monde, incassable à vie ! » Quel est le problème ? Propose mieux.",
+       "items": [
+        "« Le meilleur du monde » et « incassable à vie » ne sont pas vérifiables.",
+        "On cite une caractéristique constatée.",
+        "Proposition : « Coutures doublées, deux poches : un sac pour toute l’année. »"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "La publicité n’a pas le droit de tromper. Une promesse fausse abîme la confiance et peut être sanctionnée."
+      }
+     ]
+    },
+    {
+     "title": "Aménager un paysage",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Architecture paysagère",
+       "text": "Conception d’espaces extérieurs qui associe végétaux, chemins, eau, mobilier et relief pour des usages précis."
+      },
+      {
+       "type": "tableau",
+       "title": "Besoins et réponses",
+       "rows": [
+        [
+         "Besoin",
+         "Réponse"
+        ],
+        [
+         "ombre",
+         "arbres adaptés au climat, pergola"
+        ],
+        [
+         "circulation",
+         "chemins stables, sans marche isolée"
+        ],
+        [
+         "repos",
+         "bancs à l’ombre"
+        ],
+        [
+         "eau de pluie",
+         "sol qui laisse infiltrer, rigole"
+        ],
+        [
+         "entretien",
+         "plantes locales, peu gourmandes en eau"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Construire un projet",
+       "items": [
+        "Mesure le terrain et repère l’entrée, le soleil, la pente et les arbres à garder.",
+        "Interroge les usagers.",
+        "Dessine les circulations avant les massifs.",
+        "Place l’ombre et les bancs, puis les végétaux.",
+        "Vérifie l’accès en fauteuil roulant et l’arrosage."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Répartir une surface",
+       "text": "Un terrain de 600 m² reçoit 40 % de plantations, 25 % de chemins, et le reste en espace de repos. Calcule chaque surface.",
+       "items": [
+        "Plantations : 600 × 40 ÷ 100 = 240 m².",
+        "Chemins : 600 × 25 ÷ 100 = 150 m².",
+        "Repos : 600 − 240 − 150 = 210 m²."
+       ]
+      },
+      {
+       "type": "figure",
+       "text": "Surfaces du projet : plantations 240 m², chemins 150 m², repos 210 m².",
+       "figure": {
+        "kind": "barres",
+        "unit": "m²",
+        "items": [
+         {
+          "label": "Plantations",
+          "value": 240
+         },
+         {
+          "label": "Chemins",
+          "value": 150
+         },
+         {
+          "label": "Repos",
+          "value": 210
+         }
+        ]
+       }
+      },
+      {
+       "type": "attention",
+       "text": "Un petit arbre deviendra grand. Dessine son diamètre adulte pour éviter qu’il touche un mur ou un câble."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Un produit manufacturé est fabriqué en série pour un usage.",
+    "On l’analyse par l’usage, l’ergonomie, la matière, l’esthétique et l’environnement.",
+    "Une publicité met en avant un avantage vérifiable.",
+    "Un jardin se conçoit à partir du terrain et des usagers.",
+    "On trace les circulations avant de placer les végétaux."
+   ],
+   "glossaire": [
+    {
+     "mot": "Ergonomie",
+     "sens": "Adaptation d’un objet ou d’un lieu à l’utilisateur."
+    },
+    {
+     "mot": "Accroche",
+     "sens": "Phrase courte qui attire l’attention dans une publicité."
+    },
+    {
+     "mot": "Massif",
+     "sens": "Groupe de plantes disposées ensemble."
+    },
+    {
+     "mot": "Mobilier urbain",
+     "sens": "Bancs, lampadaires, poubelles et autres objets d’un espace public."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "bac-ap-design-paysage-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel exemple est un produit manufacturé ?",
+     "points": 1,
+     "options": [
+      "une calebasse cueillie dans un champ",
+      "une chaise en plastique moulée en série",
+      "un rocher au bord de la mer"
+     ],
+     "answer": 1,
+     "feedback": "La chaise est fabriquée en grand nombre à partir d’une matière transformée."
+    },
+    {
+     "id": "bac-ap-design-paysage-2",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Quel mot désigne l’adaptation d’un objet au confort et aux gestes de son utilisateur ?",
+     "points": 1,
+     "answer": "ergonomie",
+     "feedback": "L’ergonomie étudie par exemple la hauteur d’un siège ou la forme d’une poignée."
+    },
+    {
+     "id": "bac-ap-design-paysage-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "L’architecture paysagère s’occupe seulement des bâtiments.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "Elle organise les espaces extérieurs : végétaux, chemins, eau, relief et mobilier."
+    },
+    {
+     "id": "bac-ap-design-paysage-4",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Que faut-il dessiner en premier dans un projet de jardin public ?",
+     "points": 1,
+     "options": [
+      "les circulations",
+      "les fleurs",
+      "les lettres du panneau"
+     ],
+     "answer": 0,
+     "feedback": "Les chemins relient l’entrée et les usages. On place les végétaux ensuite."
+    },
+    {
+     "id": "bac-ap-design-paysage-5",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Un jardin de 500 m² réserve 30 % de sa surface aux chemins. Quelle surface cela représente-t-il en m² ?",
+     "points": 1,
+     "answer": "150",
+     "feedback": "500 × 30 ÷ 100 = 150 m²."
+    },
+    {
+     "id": "bac-ap-design-paysage-6",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quelle accroche publicitaire s’appuie sur un avantage vérifiable ?",
+     "points": 1,
+     "options": [
+      "La lampe solaire la plus aimée de l’univers",
+      "La lampe solaire qui rend plus intelligent",
+      "Une lampe solaire testée : 6 heures d’éclairage"
+     ],
+     "answer": 2,
+     "feedback": "Une durée mesurée peut se contrôler. Les deux autres phrases exagèrent."
+    },
+    {
+     "id": "bac-ap-design-paysage-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Un sol entièrement bétonné laisse mieux l’eau de pluie s’infiltrer qu’un sol planté.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "Le béton empêche l’infiltration et augmente le ruissellement. Le sol planté absorbe une partie de l’eau."
+    },
+    {
+     "id": "bac-ap-design-paysage-8",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Dans l’étude d’une bouteille, « tient bien en main » relève de quel critère ?",
+     "points": 1,
+     "options": [
+      "la couleur",
+      "l’ergonomie",
+      "le prix"
+     ],
+     "answer": 1,
+     "feedback": "On parle du confort et du geste de l’utilisateur."
+    },
+    {
+     "id": "bac-ap-design-paysage-9",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Une allée droite de 24 m reçoit un arbre tous les 6 m d’un seul côté, avec un arbre à chaque extrémité. Combien d’arbres faut-il ?",
+     "points": 2,
+     "answer": "5",
+     "feedback": "24 ÷ 6 = 4 intervalles, donc 4 + 1 = 5 arbres.",
+     "indice": "Il y a un arbre de plus que d’intervalles."
+    },
+    {
+     "id": "bac-ap-design-paysage-10",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Un banc est solide et beau, mais il chauffe trop pour qu’on s’y assoie l’après-midi. Quelle modification traite la cause ?",
+     "points": 2,
+     "options": [
+      "le placer à l’ombre ou changer sa matière",
+      "le peindre d’un motif plus joli",
+      "augmenter sa longueur"
+     ],
+     "answer": 0,
+     "feedback": "Le défaut vient du soleil et de la matière. Le décor et la longueur n’y changent rien."
+    },
+    {
+     "id": "bac-ap-design-paysage-11",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Compare un tabouret sculpté à la main et un tabouret en plastique fabriqué en série selon trois critères de ton choix.",
+     "points": 5,
+     "solution": [
+      "Fabrication : le premier est unique ou en petite série, le second est produit en grand nombre.",
+      "Usage : les deux servent à s’asseoir, mais le premier peut aussi avoir une valeur culturelle.",
+      "Matière et entretien : le bois se répare et craint l’humidité, le plastique est léger et lavable, mais il devient un déchet durable.",
+      "Une comparaison équilibrée cite des avantages et des limites pour chacun."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 60,
+    "contexte": "Une cour de lycée mesure 25 m sur 16 m. Le projet prévoit 35 % de plantations, 30 % de chemins et le reste pour le repos. Le sol est en pente légère et un élève se déplace en fauteuil roulant.",
+    "questions": [
+     {
+      "text": "Calcule la surface totale puis les trois surfaces.",
+      "points": 6,
+      "solution": [
+       "25 × 16 = 400 m² (2 points).",
+       "Plantations : 140 m². Chemins : 120 m² (2 points).",
+       "Repos : 400 − 140 − 120 = 140 m² (2 points)."
+      ]
+     },
+     {
+      "text": "Propose deux choix pour gérer l’eau et l’entretien.",
+      "points": 4,
+      "solution": [
+       "Des sols qui laissent l’eau s’infiltrer et une rigole en bas de pente (2 points).",
+       "Des plantes locales qui demandent peu d’arrosage (2 points)."
+      ]
+     },
+     {
+      "text": "Propose deux choix pour l’accès de tous.",
+      "points": 4,
+      "solution": [
+       "Un chemin stable, assez large et sans marche (2 points).",
+       "Un espace libre à côté d’un banc pour le fauteuil (2 points)."
+      ]
+     },
+     {
+      "text": "Décris une image et une accroche pour présenter le banc choisi, avec un avantage vérifiable.",
+      "points": 6,
+      "solution": [
+       "Image : le banc en usage, à l’ombre, sur un fond simple (3 points).",
+       "Accroche : « Trois places, lattes remplaçables » ou autre caractéristique constatée (3 points)."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bac-ap-statuaire-cubisme",
+   "title": "La statuaire africaine et le cubisme",
+   "theme": "Créer, aménager et interpréter",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "G1",
+    "G2",
+    "GC2"
+   ],
+   "refs": [
+    "D04-P21-01"
+   ],
+   "lessons": [
+    "Lire les volumes d’une statue",
+    "Révision · Présenter un objet dans son contexte"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Décrire",
+     "contenu": "les volumes et la composition d’une statue"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "les valeurs portées par la statuaire"
+    },
+    {
+     "verbe": "Analyser",
+     "contenu": "la rencontre entre arts africains et cubisme"
+    },
+    {
+     "verbe": "Rédiger",
+     "contenu": "un cartel exact et respectueux"
+    }
+   ],
+   "situation": "Le Musée des Civilisations de Côte d’Ivoire, à Abidjan, accueille ta classe. Devant une statuette baoulé, un visiteur affirme : « La tête est trop grande, le sculpteur s’est trompé. » Comment lui répondre avec des arguments ?",
+   "sections": [
+    {
+     "title": "Lire une statue",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Statuaire",
+       "text": "Art de sculpter des figures en volume, humaines ou animales. Le mot désigne aussi l’ensemble des statues d’une culture ou d’une époque."
+      },
+      {
+       "type": "definition",
+       "title": "Ronde-bosse",
+       "text": "Sculpture dont on peut faire le tour. Le bas-relief, lui, reste attaché à un fond."
+      },
+      {
+       "type": "tableau",
+       "title": "Une grille de lecture",
+       "rows": [
+        [
+         "Aspect",
+         "Ce que l’on observe"
+        ],
+        [
+         "posture",
+         "debout, assise, bras le long du corps, mains sur le ventre"
+        ],
+        [
+         "axe",
+         "vertical, symétrique ou non"
+        ],
+        [
+         "proportions",
+         "taille de la tête, des jambes, du tronc"
+        ],
+        [
+         "surface",
+         "lisse, patinée, gravée, peinte"
+        ],
+        [
+         "matière et technique",
+         "bois taillé, laiton fondu, terre cuite"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Beaucoup de statues d’Afrique de l’Ouest sont frontales et presque symétriques. La tête peut être agrandie. Ce n’est pas une erreur : le sculpteur donne plus de place à ce qui compte, par exemple la pensée ou la personnalité."
+      },
+      {
+       "type": "exemple",
+       "title": "Mesurer une proportion",
+       "text": "Une statuette de 40 cm a une tête de 10 cm. Compare avec un adulte dont la tête représente environ 1/7 de la taille.",
+       "items": [
+        "10 ÷ 40 = 1/4.",
+        "1/4 est nettement plus grand que 1/7.",
+        "La tête est volontairement agrandie."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Décris avant d’interpréter. « Mains posées sur le ventre » est un fait. « Statue de la fertilité » est une interprétation à vérifier."
+      }
+     ]
+    },
+    {
+     "title": "Les valeurs de la statuaire",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Des fonctions différentes",
+       "rows": [
+        [
+         "Exemple",
+         "Fonction traditionnelle"
+        ],
+        [
+         "statuette baoulé blolo bla ou blolo bian",
+         "représenter l’épouse ou l’époux de l’au-delà"
+        ],
+        [
+         "grand oiseau calao sénoufo",
+         "emblème lié au Poro, institution d’initiation"
+        ],
+        [
+         "figure d’ancêtre ou de notable",
+         "garder la mémoire, montrer l’autorité"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Une statue peut porter une valeur esthétique, religieuse, sociale, éducative, historique ou économique. Ces valeurs se combinent. Dans un musée, l’objet perd une partie de son contexte : gestes, paroles, musique, lieu."
+      },
+      {
+       "type": "methode",
+       "title": "Rédiger un cartel",
+       "items": [
+        "Donne le nom et la nature de l’objet.",
+        "Indique la culture ou la région, si elle est documentée.",
+        "Précise la matière, la technique, les dimensions et la date connue.",
+        "Ajoute la fonction, avec sa source.",
+        "Écris « inconnu » quand l’information manque."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Certains objets ou savoirs sont réservés à des initiés. On respecte ce silence : on ne photographie pas et on ne raconte pas tout sans autorisation."
+      }
+     ]
+    },
+    {
+     "title": "Arts africains et cubisme",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Vers 1906-1907, à Paris, des artistes comme Matisse, Derain et Picasso s’intéressent à des sculptures africaines. En 1907, Picasso visite le musée d’ethnographie du Trocadéro et peint « Les Demoiselles d’Avignon »."
+      },
+      {
+       "type": "tableau",
+       "title": "Ce que des cubistes ont pu observer",
+       "rows": [
+        [
+         "Dans certaines sculptures",
+         "Dans le cubisme"
+        ],
+        [
+         "volumes simples assemblés",
+         "objet réduit à des volumes"
+        ],
+        [
+         "plans nets, arêtes vives",
+         "facettes"
+        ],
+        [
+         "signe plutôt que copie : un cylindre pour un œil",
+         "signes qui évoquent l’objet"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un cas documenté",
+       "text": "Picasso possédait des masques grebo, dont les yeux sont des cylindres en saillie. En 1912, il construit une « Guitare » où le trou de l’instrument est un cylindre en avant. Que peut-on en conclure ?",
+       "items": [
+        "L’artiste connaissait ce type de masque : c’est un fait établi.",
+        "Dans les deux objets, un creux est représenté par un volume en saillie.",
+        "On peut parler d’une source probable, sans dire que la guitare copie le masque."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Les peuples grebo vivent au Liberia et dans le sud-ouest de la Côte d’Ivoire."
+      },
+      {
+       "type": "propriete",
+       "title": "Une rencontre inégale",
+       "text": "Les artistes européens ont regardé surtout les formes. Ils connaissaient mal les auteurs, les usages et le sens des objets, arrivés souvent dans un contexte colonial."
+      },
+      {
+       "type": "attention",
+       "text": "Ne fais pas des arts africains un simple « brouillon » du cubisme. Ils ont leur histoire, leurs maîtres et leurs propres buts."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Une ronde-bosse se regarde de tous les côtés.",
+    "Les proportions d’une statue africaine expriment souvent un choix de sens.",
+    "Une statue porte des valeurs esthétiques, religieuses, sociales, éducatives et historiques.",
+    "Le cubisme s’est nourri de Cézanne, de l’art ibérique et de sculptures africaines.",
+    "Une influence se démontre par une œuvre vue, une date, un document."
+   ],
+   "glossaire": [
+    {
+     "mot": "Frontalité",
+     "sens": "Présentation d’une figure de face, bien droite."
+    },
+    {
+     "mot": "Patine",
+     "sens": "Aspect donné à une surface par l’usage, le temps ou un traitement."
+    },
+    {
+     "mot": "Cartel",
+     "sens": "Petite notice placée à côté d’une œuvre."
+    },
+    {
+     "mot": "Poro",
+     "sens": "Institution d’initiation présente notamment chez les Sénoufo."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "bac-ap-statuaire-cubisme-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Comment nomme-t-on une sculpture dont on peut faire le tour ?",
+     "points": 1,
+     "options": [
+      "un bas-relief",
+      "un camaïeu",
+      "une ronde-bosse"
+     ],
+     "answer": 2,
+     "feedback": "La ronde-bosse est dégagée de tout fond. Le bas-relief est attaché à une surface."
+    },
+    {
+     "id": "bac-ap-statuaire-cubisme-2",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Dans beaucoup de statues africaines, une tête agrandie est un choix du sculpteur.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "La taille donnée à une partie du corps peut montrer son importance."
+    },
+    {
+     "id": "bac-ap-statuaire-cubisme-3",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Quel mot désigne la petite notice placée à côté d’une œuvre exposée ?",
+     "points": 1,
+     "answer": "cartel",
+     "feedback": "Le cartel donne le nom, la matière, la provenance, la date et parfois la fonction."
+    },
+    {
+     "id": "bac-ap-statuaire-cubisme-4",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Dans la culture baoulé, que représente traditionnellement une statuette blolo bla ?",
+     "points": 1,
+     "options": [
+      "un poids à peser l’or",
+      "l’épouse de l’au-delà",
+      "un oiseau calao"
+     ],
+     "answer": 1,
+     "feedback": "Blolo désigne l’au-delà. La blolo bla est l’épouse de l’au-delà, le blolo bian l’époux."
+    },
+    {
+     "id": "bac-ap-statuaire-cubisme-5",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Une statuette de 60 cm a une tête de 15 cm. Quel pourcentage de la hauteur totale représente la tête ?",
+     "points": 1,
+     "answer": "25",
+     "feedback": "15 ÷ 60 = 0,25, soit 25 %. C’est bien plus que chez un adulte réel, où la tête fait environ 1/7 de la taille."
+    },
+    {
+     "id": "bac-ap-statuaire-cubisme-6",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quelle phrase est une description, et non une interprétation ?",
+     "points": 1,
+     "options": [
+      "Les deux bras sont collés au corps",
+      "Cette femme attend son mari",
+      "Le sculpteur était triste"
+     ],
+     "answer": 0,
+     "feedback": "La position des bras se voit. Les deux autres phrases supposent une histoire ou un sentiment."
+    },
+    {
+     "id": "bac-ap-statuaire-cubisme-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Un musée peut restituer tout le contexte d’un masque en le plaçant dans une vitrine.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "La vitrine montre la forme. Il manque la danse, la musique, les paroles et le lieu, que l’on peut seulement expliquer."
+    },
+    {
+     "id": "bac-ap-statuaire-cubisme-8",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel grand oiseau est sculpté par des artistes sénoufo comme emblème ?",
+     "points": 1,
+     "options": [
+      "l’aigle royal",
+      "le paon",
+      "le calao"
+     ],
+     "answer": 2,
+     "feedback": "Le calao apparaît dans de grandes sculptures liées au Poro."
+    },
+    {
+     "id": "bac-ap-statuaire-cubisme-9",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Quel argument prouve le mieux qu’un artiste a pu s’inspirer d’un masque ?",
+     "points": 2,
+     "options": [
+      "la couleur brune de son tableau",
+      "une photographie datée du masque dans son atelier",
+      "le nombre de visiteurs de son exposition"
+     ],
+     "answer": 1,
+     "feedback": "La photographie établit que l’artiste avait l’objet sous les yeux à une date connue."
+    },
+    {
+     "id": "bac-ap-statuaire-cubisme-10",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "En quelle année Picasso visite-t-il le musée d’ethnographie du Trocadéro, l’année même des « Demoiselles d’Avignon » ?",
+     "points": 2,
+     "answer": "1907",
+     "feedback": "Les deux événements ont lieu en 1907. Cette date aide à étudier la rencontre avec les arts africains."
+    },
+    {
+     "id": "bac-ap-statuaire-cubisme-11",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Un camarade écrit : « Les masques africains sont la cause du cubisme. » Corrige cette phrase et justifie en cinq lignes.",
+     "points": 5,
+     "solution": [
+      "On peut écrire : « Des sculptures africaines ont fait partie des sources du cubisme. »",
+      "Picasso les a étudiées et collectionnées.",
+      "Mais la peinture de Cézanne et la sculpture ibérique ont aussi compté.",
+      "Une cause unique simplifie trop l’histoire.",
+      "De plus, les masques ont leurs propres fonctions, indépendantes de l’art européen."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 60,
+    "contexte": "Pour une exposition au lycée de Dimbokro, tu reçois une fiche fictive : « Statuette féminine debout, bois, hauteur 45 cm, tête de 12 cm, mains sur le ventre, scarifications gravées, région de Bouaké, date inconnue ».",
+    "questions": [
+     {
+      "text": "Calcule la part de la tête dans la hauteur, au pour cent près, puis commente.",
+      "points": 4,
+      "solution": [
+       "12 ÷ 45 ≈ 0,267, soit environ 27 % (2 points).",
+       "La tête est agrandie par rapport à un corps réel : c’est un choix expressif (2 points)."
+      ]
+     },
+     {
+      "text": "Rédige un cartel de cinq informations sans rien inventer.",
+      "points": 6,
+      "solution": [
+       "Statuette féminine, bois sculpté, 45 cm, région de Bouaké, date inconnue (5 points).",
+       "Aucune fonction affirmée sans source (1 point)."
+      ]
+     },
+     {
+      "text": "Cite trois valeurs qu’une statue peut porter et explique l’une d’elles.",
+      "points": 5,
+      "solution": [
+       "Par exemple : esthétique, religieuse, sociale (3 points).",
+       "Valeur sociale : elle peut rappeler un ancêtre et renforcer l’unité d’une famille (2 points)."
+      ]
+     },
+     {
+      "text": "Explique en cinq lignes pourquoi des artistes cubistes ont regardé des sculptures africaines.",
+      "points": 5,
+      "solution": [
+       "Ils cherchaient à sortir de l’imitation et de la perspective classique (2 points).",
+       "Ils y trouvaient des volumes simples, des plans nets et des signes (2 points).",
+       "Ils en connaissaient mal l’usage d’origine (1 point)."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bac-ap-aires-culturelles",
+   "title": "Aires culturelles ivoiriennes et art moderne en Afrique",
+   "theme": "Comparer les productions artistiques",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "G1",
+    "G2",
+    "GC2"
+   ],
+   "refs": [
+    "D04-P22-01"
+   ],
+   "lessons": [
+    "Révision · Comparer deux créations ivoiriennes"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Situer",
+     "contenu": "les grandes aires culturelles ivoiriennes"
+    },
+    {
+     "verbe": "Associer",
+     "contenu": "des productions à leur contexte"
+    },
+    {
+     "verbe": "Présenter",
+     "contenu": "des artistes de l’Afrique moderne"
+    },
+    {
+     "verbe": "Comparer",
+     "contenu": "deux œuvres avec méthode"
+    }
+   ],
+   "situation": "Une galerie d’Abidjan expose côte à côte un poids à peser l’or, une toile de Fakaha et une sculpture de cordes de Christian Lattier. Le guide te demande une comparaison de deux minutes. Par où commencer pour ne pas te limiter à « c’est beau » ?",
+   "sections": [
+    {
+     "title": "Quatre grandes aires culturelles",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "On regroupe souvent les peuples de Côte d’Ivoire en quatre grandes aires, selon les langues et l’histoire. Ces ensembles aident à se repérer. Les échanges, les mariages et les villes les mélangent sans cesse."
+      },
+      {
+       "type": "tableau",
+       "title": "Repères",
+       "rows": [
+        [
+         "Aire",
+         "Exemples de peuples",
+         "Exemples de productions"
+        ],
+        [
+         "Akan",
+         "Baoulé, Agni, Abron, peuples lagunaires",
+         "poids à peser l’or, bijoux, statuettes, pagnes tissés"
+        ],
+        [
+         "Krou",
+         "Bété, Wè, Dida",
+         "masques, sculptures, parures"
+        ],
+        [
+         "Mandé",
+         "Malinké, Dan, Gouro",
+         "masques dan et gouro, tissage"
+        ],
+        [
+         "Gour (voltaïque)",
+         "Sénoufo, Koulango, Lobi",
+         "sculptures liées au Poro, toiles de Fakaha, tissage"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Aire culturelle",
+       "text": "Espace où des populations partagent des traits communs : langues, institutions, techniques, formes artistiques."
+      },
+      {
+       "type": "attention",
+       "text": "Une aire culturelle n’est pas une frontière. Le même motif peut se trouver dans plusieurs aires. Seule la provenance documentée permet d’attribuer un objet."
+      }
+     ]
+    },
+    {
+     "title": "Des techniques à connaître",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Fonte à la cire perdue",
+       "text": "On modèle l’objet en cire, on l’enveloppe d’argile, on chauffe pour faire couler la cire, puis on verse le métal fondu à la place."
+      },
+      {
+       "type": "figure",
+       "text": "Cire perdue : modeler la cire, l’enrober d’argile, chauffer et vider la cire, couler le métal, casser le moule.",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Modèle en cire"
+         },
+         {
+          "label": "Moule en argile"
+         },
+         {
+          "label": "Cire fondue évacuée"
+         },
+         {
+          "label": "Métal coulé"
+         },
+         {
+          "label": "Moule cassé"
+         }
+        ],
+        "cycle": false
+       }
+      },
+      {
+       "type": "p",
+       "text": "Les poids akan servaient à peser la poudre d’or. Beaucoup sont en laiton. Leurs formes géométriques, animales ou humaines évoquent parfois un proverbe."
+      },
+      {
+       "type": "p",
+       "text": "À Fakaha, près de Korhogo, des peintres décorent des toiles de coton épais avec des teintures à base de plantes et de terre. On y voit des masques, des animaux et des danseurs."
+      },
+      {
+       "type": "exemple",
+       "title": "Relier technique et forme",
+       "text": "Pourquoi deux poids fondus à la cire perdue dans des moules d’argile ne sont-ils jamais tout à fait identiques ?",
+       "items": [
+        "Il faut casser le moule pour sortir l’objet.",
+        "Un nouveau poids demande donc un nouveau modèle et un nouveau moule.",
+        "Chaque pièce présente de petites différences."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "L’Afrique moderne",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Au XXe siècle, des artistes africains formés dans des écoles d’art ou autodidactes créent des œuvres signées, exposées et vendues. Ils dialoguent avec leurs héritages et avec le monde."
+      },
+      {
+       "type": "figure",
+       "text": "Repères : 1925, naissance de Christian Lattier ; 1960, indépendance de la Côte d’Ivoire ; 1966, premier Festival mondial des arts nègres à Dakar ; années 1970, mouvement vohou-vohou à Abidjan.",
+       "figure": {
+        "kind": "frise",
+        "items": [
+         {
+          "date": "1925",
+          "label": "Naissance de Christian Lattier"
+         },
+         {
+          "date": "1960",
+          "label": "Indépendance ivoirienne"
+         },
+         {
+          "date": "1966",
+          "label": "Festival mondial des arts nègres, Dakar"
+         },
+         {
+          "date": "Années 1970",
+          "label": "Vohou-vohou, Abidjan"
+         }
+        ]
+       }
+      },
+      {
+       "type": "tableau",
+       "title": "Trois repères ivoiriens",
+       "rows": [
+        [
+         "Artiste ou mouvement",
+         "Ce qui le caractérise"
+        ],
+        [
+         "Christian Lattier (1925-1978)",
+         "sculptures de corde sur armature métallique ; récompensé à Dakar en 1966"
+        ],
+        [
+         "Frédéric Bruly Bouabré (mort en 2014)",
+         "dessins sur petits cartons, écriture inventée à partir du bété"
+        ],
+        [
+         "Vohou-vohou",
+         "matériaux locaux : écorce battue, terre, colle, pigments naturels"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Comparer deux œuvres",
+       "items": [
+        "Présente les deux œuvres : auteur, titre, date, matière, dimensions.",
+        "Annonce ce que tu compares : technique, forme, fonction, sens.",
+        "Pour chaque critère, cite un point commun, puis une différence.",
+        "Appuie-toi sur un indice visible ou une source.",
+        "Conclus sur ce que la comparaison apprend."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "« Traditionnel » et « moderne » ne veulent pas dire « ancien » et « meilleur ». Des artisans actuels renouvellent des formes héritées, et des artistes modernes utilisent des matériaux anciens."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "On distingue souvent les aires akan, krou, mandé et gour.",
+    "Une aire culturelle est un repère, pas une frontière.",
+    "La fonte à la cire perdue exige un moule que l’on casse.",
+    "Lattier, Bruly Bouabré et le vohou-vohou sont des repères de l’art moderne ivoirien.",
+    "Une comparaison avance critère par critère, avec des preuves."
+   ],
+   "glossaire": [
+    {
+     "mot": "Laiton",
+     "sens": "Alliage de cuivre et de zinc."
+    },
+    {
+     "mot": "Autodidacte",
+     "sens": "Personne qui s’est formée seule."
+    },
+    {
+     "mot": "Provenance",
+     "sens": "Histoire de l’origine et des propriétaires successifs d’un objet."
+    },
+    {
+     "mot": "Pigment",
+     "sens": "Matière en poudre qui donne la couleur."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "bac-ap-aires-culturelles-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "À quelle grande aire culturelle rattache-t-on habituellement les Baoulé ?",
+     "points": 1,
+     "options": [
+      "akan",
+      "krou",
+      "gour",
+      "mandé"
+     ],
+     "answer": 0,
+     "feedback": "Les Baoulé, comme les Agni et les Abron, appartiennent à l’ensemble akan."
+    },
+    {
+     "id": "bac-ap-aires-culturelles-2",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "À quoi servaient les poids akan en laiton ?",
+     "points": 1,
+     "options": [
+      "à battre le métal",
+      "à lester les filets",
+      "à peser la poudre d’or"
+     ],
+     "answer": 2,
+     "feedback": "On équilibrait la poudre d’or avec ces petits poids sur une balance."
+    },
+    {
+     "id": "bac-ap-aires-culturelles-3",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Dans quelle ville s’est tenu le premier Festival mondial des arts nègres, en 1966 ?",
+     "points": 1,
+     "answer": "Dakar",
+     "feedback": "Ce festival a réuni des artistes d’Afrique et des diasporas dans la capitale du Sénégal."
+    },
+    {
+     "id": "bac-ap-aires-culturelles-4",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Christian Lattier est connu pour ses sculptures de corde et de métal.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "Il tendait et nouait des cordes sur des armatures métalliques."
+    },
+    {
+     "id": "bac-ap-aires-culturelles-5",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Dans la fonte à la cire perdue, que fait-on juste après avoir enrobé le modèle de cire avec de l’argile ?",
+     "points": 1,
+     "options": [
+      "on peint le métal avant de le couler",
+      "on chauffe pour faire sortir la cire",
+      "on casse le moule pour sortir l’objet"
+     ],
+     "answer": 1,
+     "feedback": "La cire fond et laisse un vide où l’on verse le métal. On casse le moule seulement à la fin."
+    },
+    {
+     "id": "bac-ap-aires-culturelles-6",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "La présence de losanges suffit pour attribuer un tissu à un peuple précis.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "Le losange se retrouve dans de nombreuses cultures. Il faut connaître la provenance et la technique."
+    },
+    {
+     "id": "bac-ap-aires-culturelles-7",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Quel est l’alliage de cuivre et de zinc utilisé pour de nombreux poids à peser l’or ?",
+     "points": 1,
+     "answer": "laiton",
+     "feedback": "Le cuivre associé au zinc donne le laiton. Associé à l’étain, il donne le bronze."
+    },
+    {
+     "id": "bac-ap-aires-culturelles-8",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel ensemble de matériaux évoque le mouvement vohou-vohou ?",
+     "points": 1,
+     "options": [
+      "écorce battue, terre, pigments naturels",
+      "marbre blanc et feuille d’or",
+      "verre soufflé et néon"
+     ],
+     "answer": 0,
+     "feedback": "Ces artistes d’Abidjan ont cherché des matériaux locaux pour renouveler la peinture."
+    },
+    {
+     "id": "bac-ap-aires-culturelles-9",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Christian Lattier est né en 1925. Quel âge a-t-il eu dans l’année du festival de Dakar de 1966 ?",
+     "points": 2,
+     "answer": "41",
+     "feedback": "1966 − 1925 = 41 ans."
+    },
+    {
+     "id": "bac-ap-aires-culturelles-10",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Quel plan convient pour comparer une statuette baoulé et une sculpture de Lattier ?",
+     "points": 2,
+     "options": [
+      "prix, prix, prix",
+      "tout sur la première, rien sur la seconde",
+      "technique, forme, fonction, sens"
+     ],
+     "answer": 2,
+     "feedback": "Des critères communs permettent de voir points communs et différences."
+    },
+    {
+     "id": "bac-ap-aires-culturelles-11",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Compare en huit lignes une toile de Fakaha et un dessin de Frédéric Bruly Bouabré selon la technique, le support et la fonction.",
+     "points": 6,
+     "solution": [
+      "Support : la toile est un coton épais, le dessin est fait sur un petit carton.",
+      "Technique : teintures de plantes et de terre d’un côté, dessin et écriture de l’autre.",
+      "Fonction : la toile est aujourd’hui surtout décorative et vendue comme objet d’art et d’artisanat ; le dessin est une œuvre signée qui note des signes et des idées.",
+      "Point commun : les deux utilisent des figures simplifiées pour raconter ou transmettre.",
+      "On accepte toute comparaison appuyée sur des faits."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 60,
+    "contexte": "Le centre culturel de Jacqueville présente deux objets : A, un poids akan en laiton en forme d’oiseau, 4 cm, auteur inconnu ; B, une sculpture moderne en corde et fil de fer, 180 cm, signée. Les visiteurs doivent comprendre leurs différences.",
+    "questions": [
+     {
+      "text": "Présente chaque objet en une phrase avec nature, matière et dimension.",
+      "points": 4,
+      "solution": [
+       "A : petit poids en laiton en forme d’oiseau, haut de 4 cm (2 points).",
+       "B : grande sculpture de corde et de fil de fer, haute de 180 cm, signée (2 points)."
+      ]
+     },
+     {
+      "text": "Explique la technique de la cire perdue pour l’objet A.",
+      "points": 5,
+      "solution": [
+       "On modèle l’oiseau en cire et on l’enrobe d’argile (2 points).",
+       "On chauffe, la cire s’écoule (1 point).",
+       "On verse le métal, puis on casse le moule (2 points)."
+      ]
+     },
+     {
+      "text": "Compare la fonction et le format des deux objets.",
+      "points": 6,
+      "solution": [
+       "A servait à peser la poudre d’or : il est petit et maniable (3 points).",
+       "B est faite pour être exposée et regardée : son grand format occupe l’espace (3 points)."
+      ]
+     },
+     {
+      "text": "Un visiteur dit : « B est moderne, donc supérieure à A. » Réponds en cinq lignes.",
+      "points": 5,
+      "solution": [
+       "« Moderne » situe une œuvre dans une époque et une démarche, ce n’est pas une note (2 points).",
+       "A demande une grande maîtrise du métal et porte une mémoire (2 points).",
+       "On compare selon des critères, sans classer des cultures (1 point)."
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
