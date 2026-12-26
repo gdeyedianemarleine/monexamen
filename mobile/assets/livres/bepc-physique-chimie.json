@@ -146,6 +146,10 @@
        "text": "On en tire deux autres relations, m = ρ × V et V = m/ρ. Pour passer des g/cm³ aux kg/m³, on multiplie par 1000."
       },
       {
+       "type": "p",
+       "text": "Selon les livres, la masse volumique se note ρ ou a. La relation reste la même : a = m/v. Les unités g/cm³, kg/dm³ et t/m³ sont équivalentes. Un nombre donné dans l’une garde la même valeur dans les deux autres."
+      },
+      {
        "type": "tableau",
        "title": "Quelques valeurs approchées",
        "rows": [
@@ -362,6 +366,15 @@
      "feedback": "ρ = 158 ÷ 200 = 0,79 g/cm³. On divise par 1 g/cm³, donc d = 0,79.",
      "points": 2,
      "indice": "Calcule d’abord la masse volumique en g/cm³."
+    },
+    {
+     "id": "pc-masse-volumique-13",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Une substance a une masse volumique de 2,7 g/cm³. Quelle est sa valeur en kg/dm³ ?",
+     "answer": "2,7",
+     "feedback": "1 kg = 1000 g et 1 dm³ = 1000 cm³. On multiplie et on divise par 1000, donc la valeur reste 2,7.",
+     "points": 1
     },
     {
      "id": "pc-masse-volumique-10",
@@ -630,7 +643,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "L’intensité de la pesanteur vaut environ 9,8 N/kg à la surface de la Terre. Elle varie un peu avec la latitude et diminue avec l’altitude. Dans les exercices, on prend souvent g = 10 N/kg."
+       "text": "L’intensité de la pesanteur vaut environ 9,8 N/kg à la surface de la Terre. Elle varie un peu avec la latitude et diminue avec l’altitude. Elle vaut environ 9,78 N/kg à Abidjan et 9,81 N/kg à Paris. Dans les exercices, on prend souvent g = 10 N/kg."
       },
       {
        "type": "tableau",
@@ -826,6 +839,20 @@
      "points": 1
     },
     {
+     "id": "pc-masse-poids-13",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Une même masse a un poids un peu plus grand à Paris qu’à Abidjan. Pourquoi ?",
+     "options": [
+      "La masse d’un corps augmente quand il fait froid",
+      "Le poids dépend seulement de la pression de l’air",
+      "L’intensité de la pesanteur varie avec la latitude"
+     ],
+     "feedback": "La masse est la même. À Abidjan, g vaut environ 9,78 N/kg, contre 9,81 N/kg à Paris.",
+     "points": 1,
+     "answer": 2
+    },
+    {
      "id": "pc-masse-poids-10",
      "niveau": 3,
      "kind": "gap",
@@ -939,6 +966,14 @@
     {
      "verbe": "Représenter",
      "contenu": "une force par un vecteur à l’échelle"
+    },
+    {
+     "verbe": "Distinguer",
+     "contenu": "une force localisée et une force répartie"
+    },
+    {
+     "verbe": "Représenter",
+     "contenu": "la réaction d’un support et la poussée d’Archimède"
     }
    ],
    "situation": "Sur la lagune Ébrié, une pinasse est amarrée au quai par une corde. Le vent pousse la coque, la corde se tend et le bateau pivote. Fatou observe qu’une même corde peut retenir, tirer ou faire tourner. Comment décrire avec précision l’action exercée sur le bateau ?",
@@ -988,7 +1023,7 @@
       },
       {
        "type": "p",
-       "text": "Une force de contact peut être localisée, si le contact se réduit presque à un point, ou répartie, si elle s’exerce sur une surface. Le poids est réparti dans tout le volume du corps."
+       "text": "Une force agit donc par contact ou à distance. On regarde aussi l’étendue de la zone sur laquelle elle s’exerce."
       },
       {
        "type": "attention",
@@ -1107,6 +1142,132 @@
       {
        "type": "attention",
        "text": "Une échelle n’est pas une valeur de force. Écris toujours à côté du schéma l’échelle utilisée."
+      }
+     ]
+    },
+    {
+     "title": "D’autres forces à connaître",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Force localisée et force répartie",
+       "text": "Une force est localisée quand elle s’exerce en un point ou sur une très petite zone. Elle est répartie quand elle s’exerce sur une surface ou dans tout un volume."
+      },
+      {
+       "type": "tableau",
+       "title": "Classer quelques forces",
+       "rows": [
+        [
+         "Force",
+         "Contact ou distance",
+         "Localisée ou répartie"
+        ],
+        [
+         "Tension d’un fil",
+         "Contact",
+         "Localisée, au point d’attache"
+        ],
+        [
+         "Poussée du vent sur une voile",
+         "Contact",
+         "Répartie sur la surface"
+        ],
+        [
+         "Réaction d’une table sur un livre",
+         "Contact",
+         "Répartie sur la surface d’appui"
+        ],
+        [
+         "Poussée d’Archimède",
+         "Contact",
+         "Répartie sur la surface immergée"
+        ],
+        [
+         "Poids",
+         "Distance",
+         "Réparti dans tout le volume"
+        ],
+        [
+         "Force magnétique d’un aimant sur un clou",
+         "Distance",
+         "Répartie dans le clou"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Pour simplifier un schéma, on représente aussi une force répartie par un seul vecteur. Celui du poids part du centre de gravité. Celui de la réaction part d’un point de la surface d’appui."
+      },
+      {
+       "type": "definition",
+       "title": "Réaction d’un support",
+       "text": "C’est la force exercée par un support, comme une table ou un sol, sur l’objet qu’il porte. Pour un objet au repos sur un support horizontal, sans autre force que son poids, elle est verticale, dirigée vers le haut et de même valeur que le poids."
+      },
+      {
+       "type": "p",
+       "text": "Un liquide exerce sur un corps immergé une autre force de contact, la poussée d’Archimède. Elle est verticale et dirigée vers le haut. Son point d’application est le centre du volume immergé. Le chapitre suivant apprend à la calculer."
+      },
+      {
+       "type": "exemple",
+       "title": "Un livre et deux forces",
+       "text": "Un livre de 0,8 kg est immobile sur une table horizontale. Donne ses forces et leurs longueurs à l’échelle 1 cm pour 4 N, avec g = 10 N/kg.",
+       "items": [
+        "Poids : P = 0,8 × 10 = 8 N, vertical vers le bas, appliqué au centre de gravité.",
+        "Réaction de la table : 8 N, verticale vers le haut, appliquée à la surface de contact.",
+        "Longueur de chaque vecteur : 8 ÷ 4 = 2 cm."
+       ]
+      },
+      {
+       "type": "figure",
+       "text": "Forces sur un livre au repos. La table est le segment [ST]. Le vecteur poids va du centre de gravité G vers P, vers le bas. Le vecteur réaction part du point de contact C et va vers R, vers le haut. On les a décalés pour les distinguer : en réalité, ils sont sur la même verticale. Ils ont la même longueur, 2 cm.",
+       "figure": {
+        "kind": "geometrie",
+        "points": {
+         "S": [
+          -3,
+          0
+         ],
+         "T": [
+          3,
+          0
+         ],
+         "G": [
+          -0.4,
+          0.6
+         ],
+         "P": [
+          -0.4,
+          -1.4
+         ],
+         "C": [
+          0.4,
+          0
+         ],
+         "R": [
+          0.4,
+          2
+         ]
+        },
+        "segments": [
+         "ST",
+         "GP",
+         "CR"
+        ],
+        "mesures": [
+         {
+          "segment": "GP",
+          "text": "8 N"
+         },
+         {
+          "segment": "CR",
+          "text": "8 N"
+         }
+        ]
+       }
+      },
+      {
+       "type": "attention",
+       "text": "La réaction n’est pas toujours égale au poids. Si une main appuie sur le livre, la table pousse plus fort."
       }
      ]
     }
@@ -1248,6 +1409,29 @@
      "answer": 1
     },
     {
+     "id": "pc-forces-13",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Laquelle de ces forces est une force localisée ?",
+     "options": [
+      "La tension d’un fil attaché à une lampe",
+      "La poussée du vent sur une grande voile",
+      "L’attraction de la Terre sur un sac de riz"
+     ],
+     "feedback": "Le fil agit au point d’attache. Le vent pousse toute la voile et le poids s’exerce dans tout le volume du sac.",
+     "points": 1,
+     "answer": 0
+    },
+    {
+     "id": "pc-forces-14",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Une caisse de 12 kg est au repos sur un sol horizontal, soumise seulement à son poids et à la réaction du sol. Avec g = 10 N/kg, quelle est la valeur de la réaction en newtons ?",
+     "answer": "120",
+     "feedback": "Le poids vaut 12 × 10 = 120 N. À l’équilibre, la réaction a la même valeur.",
+     "points": 1
+    },
+    {
      "id": "pc-forces-10",
      "niveau": 3,
      "kind": "gap",
@@ -1369,6 +1553,10 @@
     {
      "verbe": "Expliquer",
      "contenu": "la flottaison d’un corps"
+    },
+    {
+     "verbe": "Représenter",
+     "contenu": "les deux forces d’un solide en équilibre"
     }
    ],
    "situation": "À Assinie, une pirogue chargée de poissons s’enfonce davantage qu’une pirogue vide, mais elle ne coule pas. Un caillou, bien plus léger qu’elle, disparaît aussitôt au fond. Quelle force retient la pirogue à la surface, et pourquoi ne suffit-elle pas à retenir le caillou ?",
@@ -1437,7 +1625,15 @@
       },
       {
        "type": "p",
+       "text": "On note aussi cette force PA. Dans certains livres, la masse volumique du liquide est notée aL et le volume immergé Vi. La relation s’écrit alors PA = aL × Vi × g."
+      },
+      {
+       "type": "p",
        "text": "On peut aussi la mesurer. Suspendu à un dynamomètre dans l’air, un solide donne son poids P. Plongé dans l’eau, il donne une valeur plus petite, le poids apparent P′. La poussée vaut A = P − P′."
+      },
+      {
+       "type": "p",
+       "text": "L’air exerce lui aussi une poussée d’Archimède, car c’est un fluide. Elle est très faible pour un caillou. Elle suffit à faire monter un ballon rempli d’hélium."
       },
       {
        "type": "exemple",
@@ -1463,6 +1659,10 @@
        "type": "propriete",
        "title": "Corps flottant",
        "text": "Un corps qui flotte au repos est en équilibre sous deux forces, son poids et la poussée d’Archimède. Ces deux forces ont la même valeur."
+      },
+      {
+       "type": "p",
+       "text": "On écrit la condition de flottaison au repos P = PA. Sur un schéma, les deux vecteurs sont sur la même verticale, de sens opposés et de même longueur."
       },
       {
        "type": "tableau",
@@ -1633,6 +1833,15 @@
      "points": 1
     },
     {
+     "id": "pc-equilibre-13",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "La poussée d’Archimède existe aussi dans l’air.",
+     "answer": 0,
+     "feedback": "L’air est un fluide. Sa masse volumique est faible, donc la poussée est petite, mais elle fait monter un ballon d’hélium.",
+     "points": 1
+    },
+    {
      "id": "pc-equilibre-10",
      "niveau": 3,
      "kind": "choice",
@@ -1669,6 +1878,15 @@
       "V = 300 ÷ 1000 = 0,3 m³."
      ],
      "points": 4
+    },
+    {
+     "id": "pc-equilibre-14",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Un flotteur de 0,45 kg flotte au repos sur l’eau. À l’échelle 1 cm pour 1,5 N et avec g = 10 N/kg, quelle est en cm la longueur du vecteur poussée d’Archimède ?",
+     "answer": "3",
+     "feedback": "P = 0,45 × 10 = 4,5 N. Au repos, la poussée vaut aussi 4,5 N. La longueur est 4,5 ÷ 1,5 = 3 cm.",
+     "points": 2
     }
    ],
    "evaluation": {
@@ -1752,6 +1970,10 @@
     {
      "verbe": "Déterminer",
      "contenu": "le rendement d’un appareil de levage"
+    },
+    {
+     "verbe": "Convertir",
+     "contenu": "des chevaux-vapeur en watts"
     }
    ],
    "situation": "Sur un chantier de Yamoussoukro, un treuil et un ouvrier montent chacun dix sacs de ciment au deuxième étage. À la fin, les sacs sont à la même hauteur, mais le treuil a mis une minute et l’ouvrier vingt. Ont-ils fourni le même travail aux sacs ? Pourquoi dit-on que le treuil est plus puissant ?",
@@ -1769,10 +1991,14 @@
        "text": "W = F × d",
        "items": [
         "F : valeur de la force en N",
-        "d : longueur du déplacement en m",
+        "d : longueur du déplacement en m, parfois notée L",
         "W : travail en joules (J)",
         "Force de même sens que le déplacement"
        ]
+      },
+      {
+       "type": "p",
+       "text": "Le travail est un transfert d’énergie. C’est pourquoi il a la même unité que l’énergie, le joule."
       },
       {
        "type": "tableau",
@@ -1884,6 +2110,19 @@
       {
        "type": "attention",
        "text": "La lettre W a deux sens. Dans une formule, elle désigne le travail. Après un nombre, elle désigne le watt."
+      },
+      {
+       "type": "p",
+       "text": "Sur les moteurs, on lit parfois une puissance en chevaux-vapeur, de symbole ch. 1 ch vaut environ 736 W."
+      },
+      {
+       "type": "exemple",
+       "title": "La puissance d’une motopompe",
+       "text": "Une motopompe a une puissance de 5 ch. Convertis-la en watts, puis en kilowatts.",
+       "items": [
+        "5 × 736 = 3680 W.",
+        "3680 ÷ 1000 = 3,68 kW."
+       ]
       }
      ]
     },
@@ -2055,6 +2294,15 @@
      "feedback": "Le travail du poids ne dépend que de la différence de hauteur, qui est la même.",
      "points": 1,
      "answer": 0
+    },
+    {
+     "id": "pc-travail-puissance-13",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Avec 1 ch = 736 W, quelle est en watts la puissance d’un moteur de 10 ch ?",
+     "answer": "7360",
+     "feedback": "On multiplie par 736, donc 10 × 736 = 7360 W.",
+     "points": 1
     },
     {
      "id": "pc-travail-puissance-10",
@@ -2793,6 +3041,10 @@
         ],
         "cycle": true
        }
+      },
+      {
+       "type": "p",
+       "text": "Fabriquer de l’eau de cette façon coûte beaucoup d’énergie et reste dangereux. On ne remplace donc pas ainsi l’eau des rivières et des nappes. Il faut éviter de la gaspiller et de la polluer."
       }
      ]
     }
@@ -3036,6 +3288,10 @@
     {
      "verbe": "Distinguer",
      "contenu": "une combustion complète et une combustion incomplète"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "les effets des gaz de combustion sur la santé et sur le climat"
     }
    ],
    "situation": "Chez Aminata, à Abobo, la bouteille de gaz porte l’inscription « butane ». Un matin, la flamme du réchaud devient jaune et noircit le fond de la marmite. Sa mère ouvre aussitôt la fenêtre et nettoie le brûleur. Que nous apprennent la couleur de la flamme et le dépôt noir ?",
@@ -3137,12 +3393,53 @@
          "CH₃–CH₂–CH₃"
         ],
         [
-         "Butane (chaîne droite)",
+         "Butane normal (chaîne droite)",
          "CH₃–CH₂–CH₂–CH₃"
         ],
         [
          "Méthylpropane, dit isobutane",
          "CH₃–CH(CH₃)–CH₃"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Passer à la formule développée",
+       "items": [
+        "Écris les atomes de carbone à la suite, reliés par un trait.",
+        "Compte les liaisons de chaque carbone : il en faut quatre.",
+        "Complète avec des atomes d’hydrogène, reliés chacun par un trait.",
+        "Vérifie le nombre total d’hydrogènes avec CₙH₂ₙ₊₂."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Les liaisons dans les quatre premiers alcanes",
+       "rows": [
+        [
+         "Alcane",
+         "Liaisons C–C",
+         "Liaisons C–H"
+        ],
+        [
+         "Méthane CH₄",
+         "0",
+         "4"
+        ],
+        [
+         "Éthane C₂H₆",
+         "1",
+         "6"
+        ],
+        [
+         "Propane C₃H₈",
+         "2",
+         "8"
+        ],
+        [
+         "Butane C₄H₁₀",
+         "3",
+         "10"
         ]
        ]
       },
@@ -3262,6 +3559,10 @@
        ]
       },
       {
+       "type": "p",
+       "text": "Sur un labogaz, une bague percée, la virole, règle l’entrée d’air. Virole ouverte, l’air entre : la flamme est bleue. Virole fermée, l’air manque : la flamme est jaune."
+      },
+      {
        "type": "attention",
        "text": "Le monoxyde de carbone est un gaz mortel, sans couleur et sans odeur. N’allume jamais un réchaud ou un fourneau dans une pièce fermée."
       },
@@ -3276,7 +3577,77 @@
       },
       {
        "type": "p",
-       "text": "Le dioxyde de carbone rejeté dans l’atmosphère par les combustions renforce l’effet de serre."
+       "text": "Le monoxyde de carbone prend la place du dioxygène dans le sang. Le dioxyde de carbone, présent en petite quantité dans l’air, peut asphyxier s’il s’accumule dans un lieu fermé."
+      }
+     ]
+    },
+    {
+     "title": "Les combustions et l’effet de serre",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Effet de serre",
+       "text": "Le Soleil chauffe la surface de la Terre, qui renvoie de la chaleur. Certains gaz de l’atmosphère, comme le dioxyde de carbone, la vapeur d’eau et le méthane, en retiennent une partie. C’est l’effet de serre."
+      },
+      {
+       "type": "p",
+       "text": "Ce phénomène est naturel et utile : sans lui, la Terre serait glacée. Mais les combustions du pétrole, du gaz et du charbon ajoutent beaucoup de dioxyde de carbone. L’effet de serre augmente et le climat se réchauffe."
+      },
+      {
+       "type": "figure",
+       "text": "Des combustions au réchauffement.",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Combustion d’hydrocarbures"
+         },
+         {
+          "label": "Rejet de dioxyde de carbone"
+         },
+         {
+          "label": "Effet de serre renforcé"
+         },
+         {
+          "label": "Hausse de la température moyenne"
+         }
+        ],
+        "cycle": false
+       }
+      },
+      {
+       "type": "liste",
+       "title": "Quelques conséquences",
+       "items": [
+        "Fonte des glaciers et montée du niveau de la mer",
+        "Érosion des côtes et inondation de zones basses",
+        "Sécheresses et fortes pluies plus fréquentes dans certaines régions",
+        "Récoltes plus incertaines"
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Des actions possibles",
+       "items": [
+        "Économiser l’énergie et utiliser des foyers qui consomment moins",
+        "Développer l’énergie solaire et l’hydroélectricité",
+        "Protéger les forêts et replanter, car les arbres absorbent du dioxyde de carbone",
+        "Agir ensemble : par l’Accord de Paris, adopté en 2015, les États se sont engagés à limiter le réchauffement"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Le dioxyde de carbone d’un réchaud",
+       "text": "La combustion complète suit 2 C₄H₁₀ + 13 O₂ → 8 CO₂ + 10 H₂O. Quel volume de CO₂ produisent 5 L de butane gazeux, dans les mêmes conditions de température et de pression ?",
+       "items": [
+        "2 volumes de butane donnent 8 volumes de CO₂.",
+        "1 volume en donne 8 ÷ 2 = 4.",
+        "V(CO₂) = 4 × 5 = 20 L."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "L’effet de serre n’est pas un trou dans la couche d’ozone. Ce sont deux phénomènes différents."
       }
      ]
     }
@@ -3365,6 +3736,20 @@
      "points": 1
     },
     {
+     "id": "pc-alcanes-13",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Sur un labogaz, que se passe-t-il quand on ouvre la virole ?",
+     "options": [
+      "L’air est bloqué et la flamme devient jaune",
+      "L’air entre et la flamme devient bleue",
+      "Le gaz est coupé et la flamme s’éteint"
+     ],
+     "feedback": "La virole règle l’entrée d’air. Avec assez de dioxygène, la combustion est complète et la flamme bleue.",
+     "points": 1,
+     "answer": 1
+    },
+    {
      "id": "pc-alcanes-6",
      "niveau": 2,
      "kind": "gap",
@@ -3411,6 +3796,30 @@
      "feedback": "Le trouble de l’eau de chaux caractérise CO₂. Le sulfate de cuivre anhydre détecte l’eau.",
      "points": 1,
      "answer": 1
+    },
+    {
+     "id": "pc-alcanes-14",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Combien de liaisons entre un atome de carbone et un atome d’hydrogène compte la formule développée du propane C₃H₈ ?",
+     "answer": "8",
+     "feedback": "Chaque atome d’hydrogène forme une seule liaison, ici avec un carbone. Il y a 8 hydrogènes, donc 8 liaisons C–H.",
+     "points": 1
+    },
+    {
+     "id": "pc-alcanes-15",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Laquelle de ces évolutions est une conséquence du renforcement de l’effet de serre ?",
+     "options": [
+      "Le retour régulier des éclipses",
+      "L’alternance du jour et de la nuit",
+      "La montée du niveau de la mer",
+      "La succession des marées"
+     ],
+     "feedback": "Le réchauffement fait fondre les glaciers et dilate l’eau des océans. Le niveau de la mer monte.",
+     "points": 1,
+     "answer": 2
     },
     {
      "id": "pc-alcanes-10",
@@ -3541,6 +3950,18 @@
     {
      "verbe": "Déterminer",
      "contenu": "la position, la taille et la nature d’une image"
+    },
+    {
+     "verbe": "Schématiser",
+     "contenu": "une lentille convergente et une lentille divergente"
+    },
+    {
+     "verbe": "Calculer",
+     "contenu": "la vergence de deux lentilles accolées"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "le principe de l’appareil photographique"
     }
    ],
    "situation": "Le grand-père de Kouadio utilise une loupe pour lire les petites lettres d’une boîte de médicaments. En jouant avec, Kouadio voit sur le mur l’image renversée de la fenêtre. Comment une même lentille peut-elle agrandir un texte et projeter une fenêtre à l’envers ?",
@@ -3578,6 +3999,10 @@
          "Rétréci"
         ]
        ]
+      },
+      {
+       "type": "p",
+       "text": "Sur un schéma, une lentille mince est un trait perpendiculaire à l’axe, terminé par deux pointes de flèche. Pour une lentille convergente, les pointes sont tournées vers l’extérieur. Pour une lentille divergente, elles sont tournées vers l’intérieur."
       },
       {
        "type": "p",
@@ -3638,6 +4063,16 @@
        "items": [
         "f = 1/C.",
         "f = 1 ÷ 5 = 0,2 m, soit 20 cm."
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Déterminer la distance focale d’une lentille convergente",
+       "items": [
+        "Tourne la lentille vers un objet lumineux très éloigné, par exemple une fenêtre au bout d’un long couloir. N’utilise pas le Soleil sans ton professeur.",
+        "Place un écran derrière la lentille et déplace-le jusqu’à obtenir une image nette.",
+        "Mesure la distance entre la lentille et l’écran : c’est à peu près la distance focale.",
+        "Calcule la vergence avec C = 1/f."
        ]
       },
       {
@@ -3752,6 +4187,10 @@
         "A′B′ = G × AB = 0,5 × 2 = 1 cm.",
         "L’image est réduite et renversée."
        ]
+      },
+      {
+       "type": "p",
+       "text": "Certains livres notent le grandissement γ, une lettre grecque qui se lit « gamma »."
       }
      ]
     },
@@ -3802,6 +4241,98 @@
       {
        "type": "attention",
        "text": "Une image renversée n’est pas forcément réduite. Entre f et 2f, elle est à la fois renversée et agrandie."
+      }
+     ]
+    },
+    {
+     "title": "Associer des lentilles et photographier",
+     "blocks": [
+      {
+       "type": "formule",
+       "title": "Deux lentilles accolées",
+       "text": "C = C₁ + C₂",
+       "items": [
+        "C₁ et C₂ : vergences des deux lentilles en dioptries, avec leur signe",
+        "C : vergence de l’ensemble",
+        "Les lentilles sont minces et placées l’une contre l’autre"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Une convergente et une divergente",
+       "text": "On accole une lentille de +6 δ et une lentille de −2 δ. Quelle est la distance focale de l’ensemble ?",
+       "items": [
+        "C = 6 − 2 = 4 δ.",
+        "C est positive : l’ensemble est convergent.",
+        "f = 1 ÷ 4 = 0,25 m, soit 25 cm."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Dans un appareil photographique, l’objectif joue le rôle d’une lentille convergente. Il forme sur une surface sensible une image réelle et renversée. Cette surface est une pellicule dans les anciens appareils et un capteur électronique dans les appareils numériques et les téléphones."
+      },
+      {
+       "type": "tableau",
+       "title": "L’appareil photographique et l’œil",
+       "rows": [
+        [
+         "Appareil",
+         "Rôle",
+         "Partie de l’œil"
+        ],
+        [
+         "Objectif",
+         "Faire converger la lumière",
+         "Cornée et cristallin"
+        ],
+        [
+         "Diaphragme",
+         "Régler la quantité de lumière",
+         "Iris"
+        ],
+        [
+         "Capteur ou pellicule",
+         "Recevoir l’image",
+         "Rétine"
+        ]
+       ]
+      },
+      {
+       "type": "figure",
+       "text": "Trajet simplifié de la lumière dans un appareil photographique.",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Objet éclairé"
+         },
+         {
+          "label": "Objectif et son diaphragme"
+         },
+         {
+          "label": "Image sur le capteur ou la pellicule"
+         }
+        ],
+        "cycle": false
+       }
+      },
+      {
+       "type": "p",
+       "text": "Pour obtenir une image nette, on fait la mise au point : on règle la distance entre l’objectif et le capteur. Plus l’objet est proche, plus l’image se forme loin de l’objectif."
+      },
+      {
+       "type": "exemple",
+       "title": "Photographier un paysage",
+       "text": "Un objectif a une distance focale de 50 mm. À quelle distance de l’objectif, assimilé à une lentille mince, placer le capteur pour photographier une montagne lointaine ?",
+       "items": [
+        "L’objet est très éloigné, ses rayons arrivent presque parallèles.",
+        "L’image se forme donc au foyer image.",
+        "Le capteur doit être à 50 mm de l’objectif."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "On n’additionne pas les distances focales de deux lentilles accolées. On additionne leurs vergences, avec leur signe."
       }
      ]
     }
@@ -3937,6 +4468,29 @@
      "answer": 1
     },
     {
+     "id": "pc-lentilles-13",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "On accole deux lentilles minces de vergences +3 δ et +5 δ. Quelle est la vergence de l’ensemble en dioptries ?",
+     "answer": "8",
+     "feedback": "Les vergences de lentilles accolées s’ajoutent : 3 + 5 = 8 δ.",
+     "points": 1
+    },
+    {
+     "id": "pc-lentilles-15",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Dans un appareil photographique, comment est l’image formée sur le capteur ?",
+     "options": [
+      "Virtuelle et droite",
+      "Virtuelle et renversée",
+      "Réelle et renversée"
+     ],
+     "feedback": "L’objectif se comporte comme une lentille convergente. L’image est reçue sur le capteur, elle est donc réelle, et elle est renversée.",
+     "points": 1,
+     "answer": 2
+    },
+    {
      "id": "pc-lentilles-10",
      "niveau": 3,
      "kind": "gap",
@@ -3972,6 +4526,16 @@
       "L’image est réelle, renversée et agrandie."
      ],
      "points": 4
+    },
+    {
+     "id": "pc-lentilles-14",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "On accole une lentille de +7 δ et une lentille de −2 δ. Quelle est la distance focale de l’ensemble en centimètres ?",
+     "answer": "20",
+     "feedback": "C = 7 − 2 = 5 δ, donc f = 1 ÷ 5 = 0,2 m, soit 20 cm.",
+     "points": 2,
+     "indice": "Ajoute les vergences avec leur signe."
     }
    ],
    "evaluation": {
@@ -4052,6 +4616,10 @@
     {
      "verbe": "Choisir",
      "contenu": "la lentille qui corrige un défaut"
+    },
+    {
+     "verbe": "Construire",
+     "contenu": "le schéma optique d’un œil normal, myope et hypermétrope"
     }
    ],
    "situation": "En classe, Serge plisse les yeux pour lire au tableau, alors qu’il lit sans peine son cahier. Son grand-père, lui, éloigne le journal à bout de bras. L’infirmière du collège leur conseille un examen de la vue. Ont-ils le même défaut, et porteront-ils les mêmes verres ?",
@@ -4062,6 +4630,10 @@
       {
        "type": "p",
        "text": "La lumière entre dans l’œil par la cornée, passe par la pupille, traverse le cristallin et forme une image sur la rétine. La rétine envoie un message au cerveau par le nerf optique."
+      },
+      {
+       "type": "p",
+       "text": "On voit un objet seulement si la lumière qu’il envoie entre dans l’œil. L’objet produit cette lumière, comme une lampe, ou il diffuse celle qu’il reçoit, comme un cahier."
       },
       {
        "type": "tableau",
@@ -4114,7 +4686,7 @@
       },
       {
        "type": "p",
-       "text": "Un œil normal au repos voit nets les objets très éloignés. Quand l’objet se rapproche, le cristallin se bombe. Cet effort a une limite : à moins de 25 cm environ, un œil normal adulte ne voit plus net sans fatigue."
+       "text": "Un œil normal, dit emmétrope, voit nets au repos les objets très éloignés. Quand l’objet se rapproche, le cristallin se bombe. Cet effort a une limite : à moins de 25 cm environ, un œil normal adulte ne voit plus net sans fatigue."
       },
       {
        "type": "exemple",
@@ -4196,6 +4768,203 @@
       {
        "type": "attention",
        "text": "La presbytie n’est pas une myopie. Elle vient avec l’âge et concerne la vision de près."
+      }
+     ]
+    },
+    {
+     "title": "Schématiser l’œil normal et ses défauts",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Construire un schéma optique",
+       "items": [
+        "Trace l’axe, une lentille convergente [LM] pour le cristallin et un trait [RS] pour la rétine.",
+        "Trace deux rayons parallèles venant d’un objet très éloigné.",
+        "Fais-les converger sur la rétine pour l’œil normal, avant pour l’œil myope, après pour l’œil hypermétrope."
+       ]
+      },
+      {
+       "type": "figure",
+       "text": "Œil normal au repos. Les rayons [AC] et [BD] arrivent parallèles sur la lentille [LM] et se croisent en F, exactement sur la rétine [RS].",
+       "figure": {
+        "kind": "geometrie",
+        "points": {
+         "A": [
+          -3,
+          0.8
+         ],
+         "B": [
+          -3,
+          -0.8
+         ],
+         "C": [
+          0,
+          0.8
+         ],
+         "D": [
+          0,
+          -0.8
+         ],
+         "L": [
+          0,
+          1.2
+         ],
+         "M": [
+          0,
+          -1.2
+         ],
+         "R": [
+          2,
+          1.2
+         ],
+         "S": [
+          2,
+          -1.2
+         ],
+         "F": [
+          2,
+          0
+         ]
+        },
+        "segments": [
+         "LM",
+         "RS",
+         "AC",
+         "BD",
+         "CF",
+         "DF"
+        ]
+       }
+      },
+      {
+       "type": "figure",
+       "text": "Œil myope au repos. Les rayons se croisent en F, devant la rétine [RS]. Ils s’écartent ensuite et forment une tache floue entre E et H.",
+       "figure": {
+        "kind": "geometrie",
+        "points": {
+         "A": [
+          -3,
+          0.8
+         ],
+         "B": [
+          -3,
+          -0.8
+         ],
+         "C": [
+          0,
+          0.8
+         ],
+         "D": [
+          0,
+          -0.8
+         ],
+         "L": [
+          0,
+          1.2
+         ],
+         "M": [
+          0,
+          -1.2
+         ],
+         "R": [
+          2,
+          1.2
+         ],
+         "S": [
+          2,
+          -1.2
+         ],
+         "F": [
+          1.5,
+          0
+         ],
+         "E": [
+          2,
+          -0.267
+         ],
+         "H": [
+          2,
+          0.267
+         ]
+        },
+        "segments": [
+         "LM",
+         "RS",
+         "AC",
+         "BD",
+         "CE",
+         "DH"
+        ]
+       }
+      },
+      {
+       "type": "figure",
+       "text": "Œil hypermétrope au repos. Les rayons atteignent la rétine [RS] en E et en H avant de se croiser. Leur point de croisement F serait derrière la rétine.",
+       "figure": {
+        "kind": "geometrie",
+        "points": {
+         "A": [
+          -3,
+          0.8
+         ],
+         "B": [
+          -3,
+          -0.8
+         ],
+         "C": [
+          0,
+          0.8
+         ],
+         "D": [
+          0,
+          -0.8
+         ],
+         "L": [
+          0,
+          1.2
+         ],
+         "M": [
+          0,
+          -1.2
+         ],
+         "R": [
+          2,
+          1.2
+         ],
+         "S": [
+          2,
+          -1.2
+         ],
+         "F": [
+          2.6,
+          0
+         ],
+         "E": [
+          2,
+          0.185
+         ],
+         "H": [
+          2,
+          -0.185
+         ]
+        },
+        "segments": [
+         "LM",
+         "RS",
+         "AC",
+         "BD",
+         "CF",
+         "DF"
+        ]
+       }
+      },
+      {
+       "type": "p",
+       "text": "Pour corriger, on ajoute une lentille devant l’œil. Devant l’œil myope, une divergente écarte un peu les rayons et F recule. Devant l’œil hypermétrope, une convergente les resserre et F avance. Dans les deux cas, F arrive sur la rétine."
+      },
+      {
+       "type": "attention",
+       "text": "On ne dessine pas de rayons qui s’arrêtent au point F chez le myope. Ils continuent jusqu’à la rétine."
       }
      ]
     },
@@ -4302,6 +5071,21 @@
      "points": 1
     },
     {
+     "id": "pc-oeil-13",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Comment appelle-t-on un œil qui a une vision normale ?",
+     "options": [
+      "Myope",
+      "Hypermétrope",
+      "Presbyte",
+      "Emmétrope"
+     ],
+     "feedback": "Dans un œil emmétrope au repos, l’image d’un objet éloigné se forme sur la rétine.",
+     "points": 1,
+     "answer": 3
+    },
+    {
      "id": "pc-oeil-6",
      "niveau": 2,
      "kind": "choice",
@@ -4352,6 +5136,20 @@
      "feedback": "Cet œil n’est pas assez convergent. Les rayons atteignent la rétine avant de se croiser.",
      "points": 1,
      "answer": 3
+    },
+    {
+     "id": "pc-oeil-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Sur un schéma d’œil au repos, deux rayons parallèles se croisent avant la rétine. Quel œil est représenté ?",
+     "options": [
+      "Un œil myope",
+      "Un œil hypermétrope",
+      "Un œil normal"
+     ],
+     "feedback": "L’œil myope est trop convergent, ou trop long. Le point de croisement se trouve devant la rétine.",
+     "points": 1,
+     "answer": 0
     },
     {
      "id": "pc-oeil-10",
@@ -4468,6 +5266,14 @@
     {
      "verbe": "Expliquer",
      "contenu": "la formation de la rouille et les moyens de protection"
+    },
+    {
+     "verbe": "Distinguer",
+     "contenu": "une oxydation lente et une oxydation vive"
+    },
+    {
+     "verbe": "Identifier",
+     "contenu": "le produit de la combustion du fer et du cuivre"
     }
    ],
    "situation": "À Port-Bouët, tout près de la mer, le portail en fer de la famille Konan se couvre d’une couche brune qui s’écaille. La gouttière en aluminium, posée la même année, est restée presque intacte. Pourquoi l’air attaque-t-il un métal plus que l’autre, et comment sauver le portail ?",
@@ -4527,6 +5333,35 @@
          "Aluminium Al",
          "Vive lumière, poudre blanche",
          "Oxyde d’aluminium Al₂O₃, dit alumine"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "On fait brûler de la paille de fer dans un flacon de dioxygène. On met du sable au fond, car les gouttes brûlantes pourraient casser le verre. Le solide gris-noir obtenu est attiré par un aimant : c’est l’oxyde magnétique."
+      },
+      {
+       "type": "p",
+       "text": "L’oxyde de cuivre noir CuO s’appelle aussi oxyde cuivrique, ou oxyde de cuivre II. On le reconnaît en comparant sa couleur à celle d’un échantillon connu."
+      },
+      {
+       "type": "tableau",
+       "title": "Deux vitesses d’oxydation",
+       "rows": [
+        [
+         "Oxydation",
+         "Signes",
+         "Exemples"
+        ],
+        [
+         "Vive",
+         "Rapide, avec lumière et forte chaleur",
+         "Combustions du fer, du carbone, du soufre"
+        ],
+        [
+         "Lente",
+         "Dure des jours ou des mois, sans flamme",
+         "Formation de la rouille"
         ]
        ]
       },
@@ -4772,6 +5607,20 @@
      "answer": 2
     },
     {
+     "id": "pc-oxydation-14",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Laquelle de ces réactions est une oxydation lente ?",
+     "options": [
+      "La combustion du soufre",
+      "La combustion de la paille de fer",
+      "La formation de la rouille"
+     ],
+     "feedback": "La rouille met des jours à se former, sans flamme. Les deux combustions sont des oxydations vives.",
+     "points": 1,
+     "answer": 2
+    },
+    {
      "id": "pc-oxydation-6",
      "niveau": 2,
      "kind": "choice",
@@ -4817,6 +5666,20 @@
      "feedback": "L’aluminium s’oxyde très vite en surface, mais l’alumine formée empêche l’air d’aller plus loin.",
      "points": 1,
      "answer": 0
+    },
+    {
+     "id": "pc-oxydation-13",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Comment peut-on identifier l’oxyde Fe₃O₄ formé par la combustion du fer, un solide gris-noir ?",
+     "options": [
+      "Il colore l’eau en bleu vif",
+      "Il est attiré par un aimant",
+      "Il trouble l’eau de chaux"
+     ],
+     "feedback": "Son nom d’oxyde magnétique rappelle cette propriété. L’eau de chaux sert à reconnaître le dioxyde de carbone.",
+     "points": 1,
+     "answer": 1
     },
     {
      "id": "pc-oxydation-10",
@@ -4932,6 +5795,14 @@
     {
      "verbe": "Expliquer",
      "contenu": "l’obtention de métaux dans l’industrie"
+    },
+    {
+     "verbe": "Décrire",
+     "contenu": "la réaction entre l’aluminium et l’oxyde ferrique"
+    },
+    {
+     "verbe": "Définir",
+     "contenu": "un oxydant, un réducteur et une oxydoréduction"
     }
    ],
    "situation": "Dans une émission sur la métallurgie, Inès découvre que le fer n’existe presque pas pur dans la nature. On l’extrait d’un minerai rouge, riche en oxyde de fer, avec un combustible à base de carbone. Comment peut-on arracher l’oxygène à un oxyde pour récupérer le métal ?",
@@ -4941,7 +5812,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "On mélange de l’oxyde de cuivre CuO, une poudre noire, avec du carbone en poudre, noir lui aussi. On chauffe fortement le mélange dans un tube. Le gaz qui s’échappe trouble l’eau de chaux. Au fond du tube apparaissent des grains rouges."
+       "text": "On mélange de l’oxyde de cuivre CuO, ou oxyde cuivrique, une poudre noire, avec du carbone en poudre, noir lui aussi. On chauffe fortement le mélange dans un tube. Le gaz qui s’échappe trouble l’eau de chaux. Au fond du tube apparaissent des grains rouges."
       },
       {
        "type": "p",
@@ -5025,24 +5896,15 @@
      ]
     },
     {
-     "title": "Obtenir du fer",
+     "title": "Réduire l’oxyde ferrique par l’aluminium",
      "blocks": [
       {
        "type": "p",
-       "text": "Le minerai de fer contient souvent de l’oxyde ferrique Fe₂O₃, de couleur rouge. Dans un haut fourneau, on le chauffe avec du coke, un combustible riche en carbone. Il se forme du monoxyde de carbone CO, qui réduit l’oxyde."
-      },
-      {
-       "type": "formule",
-       "title": "Réduction dans le haut fourneau",
-       "text": "Fe₂O₃ + 3 CO → 2 Fe + 3 CO₂",
-       "items": [
-        "CO : réducteur",
-        "Fe₂O₃ : oxydant"
-       ]
+       "text": "Le professeur mélange de la poudre d’oxyde ferrique, rouge, et de la poudre d’aluminium, grise. Il allume le mélange avec un ruban de magnésium. La réaction est très vive : lumière éblouissante, étincelles et fumée blanche."
       },
       {
        "type": "p",
-       "text": "On obtient de la fonte, un alliage de fer et de carbone. En diminuant la quantité de carbone, on fabrique de l’acier."
+       "text": "Après refroidissement, on trouve un métal gris attiré par un aimant : c’est du fer. Il se forme aussi de l’alumine, un solide blanc lorsqu’elle est pure."
       },
       {
        "type": "definition",
@@ -5067,6 +5929,63 @@
         "Masse des réactifs : 160 + 54 = 214 g.",
         "Masse de fer : 214 − 102 = 112 g."
        ]
+      },
+      {
+       "type": "tableau",
+       "title": "Le vocabulaire sur Fe₂O₃ + 2 Al → Al₂O₃ + 2 Fe",
+       "rows": [
+        [
+         "Corps",
+         "Ce qui lui arrive",
+         "Son rôle"
+        ],
+        [
+         "Fe₂O₃",
+         "Il perd son oxygène, il est réduit",
+         "Oxydant"
+        ],
+        [
+         "Al",
+         "Il gagne de l’oxygène, il est oxydé",
+         "Réducteur"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Préparer le mélange",
+       "text": "Pour 8 g d’oxyde ferrique, il faut 2,7 g d’aluminium. Quelle masse d’aluminium faut-il pour 20 g d’oxyde ferrique ?",
+       "items": [
+        "Les masses sont proportionnelles.",
+        "20 ÷ 8 = 2,5.",
+        "m(Al) = 2,7 × 2,5 = 6,75 g."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "N’essaie jamais cette réaction. Elle projette du métal liquide à plus de 1500 °C. Seul un professeur équipé la réalise, à distance des élèves."
+      }
+     ]
+    },
+    {
+     "title": "Obtenir du fer",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Le minerai de fer contient souvent de l’oxyde ferrique Fe₂O₃, de couleur rouge. Dans un haut fourneau, on le chauffe avec du coke, un combustible riche en carbone. Il se forme du monoxyde de carbone CO, qui réduit l’oxyde."
+      },
+      {
+       "type": "formule",
+       "title": "Réduction dans le haut fourneau",
+       "text": "Fe₂O₃ + 3 CO → 2 Fe + 3 CO₂",
+       "items": [
+        "CO : réducteur",
+        "Fe₂O₃ : oxydant"
+       ]
+      },
+      {
+       "type": "p",
+       "text": "On obtient de la fonte, un alliage de fer et de carbone. En diminuant la quantité de carbone, on fabrique de l’acier."
       },
       {
        "type": "figure",
@@ -5232,6 +6151,29 @@
      "indice": "La masse totale est la même avant et après."
     },
     {
+     "id": "pc-reduction-oxydes-13",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Après la réaction entre l’aluminium et l’oxyde ferrique, comment reconnaît-on le fer formé ?",
+     "options": [
+      "Il est attiré par un aimant",
+      "Il est rouge comme le cuivre",
+      "Il trouble l’eau de chaux"
+     ],
+     "feedback": "Le fer est attiré par un aimant, alors que l’aluminium et l’alumine ne le sont pas.",
+     "points": 1,
+     "answer": 0
+    },
+    {
+     "id": "pc-reduction-oxydes-14",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Pour réduire 8 g d’oxyde ferrique, il faut 2,7 g d’aluminium. Quelle masse d’aluminium faut-il pour réduire 24 g d’oxyde ferrique, en grammes ?",
+     "answer": "8,1",
+     "feedback": "24 ÷ 8 = 3, donc il faut 3 × 2,7 = 8,1 g d’aluminium.",
+     "points": 1
+    },
+    {
      "id": "pc-reduction-oxydes-10",
      "niveau": 3,
      "kind": "choice",
@@ -5345,6 +6287,14 @@
     {
      "verbe": "Prévoir",
      "contenu": "l’effet d’une dilution sur le pH"
+    },
+    {
+     "verbe": "Nommer",
+     "contenu": "les ions responsables de l’acidité et de la basicité"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "l’influence du pH du sol sur les cultures et l’amendement d’un sol"
     }
    ],
    "situation": "À la maison, Prisca trouve trois flacons dont les étiquettes sont effacées : du vinaigre blanc, de l’eau sucrée et un produit pour déboucher l’évier. Son frère veut les goûter pour les reconnaître. Pourquoi est-ce très dangereux, et comment les distinguer sans risque ?",
@@ -5423,6 +6373,36 @@
        "text": "Plus le pH est petit, plus la solution est acide. Plus il est grand, plus elle est basique."
       },
       {
+       "type": "p",
+       "text": "Une solution contient souvent des ions, des particules qui portent une charge électrique. Deux ions expliquent l’acidité et la basicité."
+      },
+      {
+       "type": "tableau",
+       "title": "Les ions responsables",
+       "rows": [
+        [
+         "Nature de la solution",
+         "Ion le plus abondant des deux"
+        ],
+        [
+         "Acide",
+         "Ion hydrogène H⁺"
+        ],
+        [
+         "Neutre",
+         "H⁺ et OH⁻ en quantités égales"
+        ],
+        [
+         "Basique",
+         "Ion hydroxyde OH⁻"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "L’acide muriatique du commerce est une solution d’acide chlorhydrique. Il est très acide et très corrosif."
+      },
+      {
        "type": "attention",
        "text": "Un pH élevé ne veut pas dire « très acide ». C’est l’inverse : une solution de pH 2 est plus acide qu’une solution de pH 5."
       }
@@ -5471,6 +6451,10 @@
        ]
       },
       {
+       "type": "p",
+       "text": "On peut préparer un indicateur coloré avec des fleurs de bissap trempées dans de l’eau chaude. Leur jus est rouge en milieu acide et change de couleur en milieu basique."
+      },
+      {
        "type": "methode",
        "title": "Utiliser le papier pH",
        "items": [
@@ -5502,7 +6486,7 @@
       {
        "type": "definition",
        "title": "Dilution",
-       "text": "Diluer une solution, c’est lui ajouter du solvant, ici de l’eau. La solution obtenue est moins concentrée."
+       "text": "Diluer une solution, c’est lui ajouter du solvant, ici de l’eau. La solution obtenue est moins concentrée. Dans un acide dilué, il y a moins d’ions H⁺ par litre."
       },
       {
        "type": "propriete",
@@ -5526,11 +6510,123 @@
      ]
     },
     {
+     "title": "Le pH du sol et l’amendement",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "L’eau contenue dans un sol est une solution. Elle peut être acide, neutre ou basique. Son pH agit sur les sels minéraux que les racines peuvent absorber. Un sol trop acide ou trop basique nourrit mal les plantes, même s’il contient des sels minéraux."
+      },
+      {
+       "type": "tableau",
+       "title": "pH convenant à quelques cultures (valeurs approchées, variables selon les sources)",
+       "rows": [
+        [
+         "Culture",
+         "pH du sol"
+        ],
+        [
+         "Ananas",
+         "4,5 à 6"
+        ],
+        [
+         "Riz",
+         "5 à 6,5"
+        ],
+        [
+         "Maïs",
+         "5,5 à 7"
+        ],
+        [
+         "Cacaoyer",
+         "5 à 7,5"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Amendement",
+       "text": "Amender un sol, c’est lui apporter une matière qui améliore ses propriétés, par exemple son pH ou sa structure."
+      },
+      {
+       "type": "tableau",
+       "title": "Trois apports à distinguer",
+       "rows": [
+        [
+         "Apport",
+         "Effet principal"
+        ],
+        [
+         "Chaux ou calcaire broyé",
+         "Fait monter le pH d’un sol trop acide"
+        ],
+        [
+         "Compost ou fumier",
+         "Apporte de l’humus, améliore la structure et la réserve d’eau"
+        ],
+        [
+         "Engrais NPK",
+         "Apporte de l’azote, du phosphore et du potassium. Il nourrit surtout la plante"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Corriger un sol trop acide",
+       "items": [
+        "Mélange un peu de terre et d’eau distillée, laisse reposer et mesure le pH du liquide.",
+        "Compare la valeur avec le pH qui convient à la culture.",
+        "Si le sol est trop acide, demande à un technicien agricole la dose de chaux.",
+        "L’agriculteur épand la chaux avec des protections et la mélange à la terre. On mesure de nouveau le pH plus tard."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un champ de maïs à Bouaflé",
+       "text": "Le pH d’un champ est 4,8. Dans cet exercice, le maïs préfère un pH de 5,5 à 7. Que conseiller ?",
+       "items": [
+        "4,8 est inférieur à 5,5 : le sol est trop acide pour cette culture.",
+        "On peut apporter de la chaux, qui est basique et fait monter le pH.",
+        "On peut aussi choisir une culture qui supporte un sol acide, comme l’ananas."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Trop de chaux est nuisible : le sol devient basique. La chaux vive brûle la peau et les yeux. L’engrais, lui, ne corrige pas l’acidité, et certains engrais azotés l’augmentent."
+      }
+     ]
+    },
+    {
      "title": "Se protéger",
      "blocks": [
       {
        "type": "p",
        "text": "Les solutions très acides et très basiques sont corrosives. Elles brûlent la peau et les yeux. Le produit pour évier de Prisca contient souvent de la soude."
+      },
+      {
+       "type": "tableau",
+       "title": "Lire les pictogrammes d’une étiquette",
+       "rows": [
+        [
+         "Dessin",
+         "Danger"
+        ],
+        [
+         "Liquide qui attaque une main et une surface",
+         "Corrosif : brûle la peau et les yeux"
+        ],
+        [
+         "Tête de mort sur deux os croisés",
+         "Toxique : peut empoisonner, même à faible dose"
+        ],
+        [
+         "Flamme",
+         "Inflammable : peut prendre feu"
+        ],
+        [
+         "Point d’exclamation",
+         "Irritant ou nocif"
+        ]
+       ]
       },
       {
        "type": "liste",
@@ -5639,6 +6735,20 @@
      "answer": 2
     },
     {
+     "id": "pc-solutions-ph-13",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel ion est responsable de la basicité d’une solution aqueuse ?",
+     "options": [
+      "L’ion hydrogène H⁺",
+      "L’ion hydroxyde OH⁻",
+      "L’ion sodium Na⁺"
+     ],
+     "feedback": "Dans une solution basique, l’ion hydroxyde OH⁻ l’emporte. L’ion hydrogène H⁺ est responsable de l’acidité.",
+     "points": 1,
+     "answer": 1
+    },
+    {
      "id": "pc-solutions-ph-6",
      "niveau": 2,
      "kind": "choice",
@@ -5691,6 +6801,35 @@
      "answer": "200",
      "feedback": "Les volumes s’ajoutent ici : 50 + 150 = 200 mL.",
      "points": 1
+    },
+    {
+     "id": "pc-solutions-ph-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Un sol de pH 4,5 est trop acide pour la culture prévue. Quel apport fait monter son pH ?",
+     "options": [
+      "De la chaux",
+      "Du jus de citron",
+      "Du sucre",
+      "Du sel de cuisine"
+     ],
+     "feedback": "La chaux est basique. Elle réduit l’acidité du sol. C’est un amendement.",
+     "points": 1,
+     "answer": 0
+    },
+    {
+     "id": "pc-solutions-ph-15",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Une variété de maïs pousse bien dans un sol de pH compris entre 5,5 et 7. Lequel de ces sols lui convient ?",
+     "options": [
+      "Un sol de pH 4,3",
+      "Un sol de pH 8,5",
+      "Un sol de pH 6,2"
+     ],
+     "feedback": "6,2 est compris entre 5,5 et 7. Un sol de pH 4,3 est trop acide et un sol de pH 8,5 trop basique.",
+     "points": 1,
+     "answer": 2
     },
     {
      "id": "pc-solutions-ph-10",
@@ -5819,6 +6958,18 @@
     {
      "verbe": "Estimer",
      "contenu": "le coût d’une consommation"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "la transformation d’énergie électrique en énergie mécanique et l’inverse"
+    },
+    {
+     "verbe": "Déterminer",
+     "contenu": "le rendement d’un moteur ou d’une génératrice"
+    },
+    {
+     "verbe": "Interpréter",
+     "contenu": "une facture d’électricité"
     }
    ],
    "situation": "À la fin du mois, la facture d’électricité de la famille Bamba a doublé. Le père accuse les lampes, la mère accuse le nouveau climatiseur. Leur fille Nadège propose de lire les plaques des appareils et de compter les heures d’utilisation. Comment peut-elle désigner le vrai responsable ?",
@@ -5895,6 +7046,10 @@
        ]
       },
       {
+       "type": "p",
+       "text": "Comme P = U × I, on peut aussi écrire E = U × I × t. Avec des volts, des ampères et des secondes, E est en joules."
+      },
+      {
        "type": "tableau",
        "title": "Relations entre unités",
        "rows": [
@@ -5947,6 +7102,69 @@
      ]
     },
     {
+     "title": "Moteur, génératrice et rendement",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Un moteur électrique reçoit de l’énergie électrique et fournit de l’énergie mécanique : il fait tourner un ventilateur ou monte une charge. Une génératrice, comme la dynamo d’un vélo, fait l’inverse. Elle reçoit de l’énergie mécanique et fournit de l’énergie électrique."
+      },
+      {
+       "type": "tableau",
+       "title": "Deux transformations inverses",
+       "rows": [
+        [
+         "Appareil",
+         "Énergie reçue",
+         "Énergie utile fournie"
+        ],
+        [
+         "Moteur",
+         "Électrique",
+         "Mécanique"
+        ],
+        [
+         "Génératrice, dynamo",
+         "Mécanique",
+         "Électrique"
+        ]
+       ]
+      },
+      {
+       "type": "formule",
+       "title": "Rendement",
+       "text": "η = énergie utile/énergie reçue",
+       "items": [
+        "Les deux énergies sont dans la même unité",
+        "η n’a pas d’unité et reste inférieur ou égal à 1",
+        "L’énergie perdue est surtout transformée en chaleur"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un petit moteur qui soulève une masse",
+       "text": "Un moteur alimenté sous 6 V par un courant de 0,5 A monte une masse de 2 kg à 1,5 m de hauteur en 20 s. Calcule son rendement avec g = 10 N/kg.",
+       "items": [
+        "Énergie reçue : E = U × I × t = 6 × 0,5 × 20 = 60 J.",
+        "Énergie utile : m × g × h = 2 × 10 × 1,5 = 30 J.",
+        "η = 30 ÷ 60 = 0,5, soit 50 %."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Le même appareil en génératrice",
+       "text": "Une masse descend et fait tourner une génératrice. Elle lui fournit 100 J. La génératrice alimente une lampe sous 3 V et 0,4 A pendant 50 s. Calcule son rendement.",
+       "items": [
+        "Énergie utile : 3 × 0,4 × 50 = 60 J.",
+        "η = 60 ÷ 100 = 0,6, soit 60 %."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un rendement plus grand que 1 est impossible. Si tu en trouves un, vérifie les unités et cherche si tu n’as pas inversé les deux énergies."
+      }
+     ]
+    },
+    {
      "title": "Compteur et facture",
      "blocks": [
       {
@@ -5960,6 +7178,26 @@
        "items": [
         "E = 12 612 − 12 450 = 162 kWh.",
         "Coût = 162 × 80 = 12 960 F."
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Interpréter une facture",
+       "items": [
+        "Repère l’ancien et le nouvel index, puis calcule la différence en kWh.",
+        "Repère la période et le prix du kWh. Il peut y avoir plusieurs tranches de prix.",
+        "Ajoute la partie fixe et les taxes.",
+        "Compare avec la facture précédente et cherche la cause d’une hausse."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Une facture simplifiée",
+       "text": "Sur une facture fictive, les index sont 3480 et 3605. Le kWh coûte 80 F, la partie fixe 1500 F et les taxes 900 F. Calcule le montant.",
+       "items": [
+        "Consommation : 3605 − 3480 = 125 kWh.",
+        "Coût de l’énergie : 125 × 80 = 10 000 F.",
+        "Montant : 10 000 + 1500 + 900 = 12 400 F."
        ]
       },
       {
@@ -6093,6 +7331,20 @@
      "answer": 0
     },
     {
+     "id": "pc-puissance-energie-electriques-14",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quelle transformation d’énergie réalise la dynamo d’un vélo ?",
+     "options": [
+      "Mécanique en électrique",
+      "Électrique en mécanique",
+      "Électrique en chimique"
+     ],
+     "feedback": "La roue fait tourner la dynamo, qui alimente la lampe. C’est l’inverse d’un moteur.",
+     "points": 1,
+     "answer": 0
+    },
+    {
      "id": "pc-puissance-energie-electriques-6",
      "niveau": 2,
      "kind": "gap",
@@ -6134,6 +7386,24 @@
      "feedback": "30 min est la moitié d’une heure, soit 30 ÷ 60 = 0,5 h.",
      "points": 1,
      "answer": 1
+    },
+    {
+     "id": "pc-puissance-energie-electriques-13",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Un moteur reçoit 200 J d’énergie électrique et fournit 150 J d’énergie mécanique. Quel est son rendement en pourcentage ? Écris le nombre sans le signe %.",
+     "answer": "75",
+     "feedback": "η = 150 ÷ 200 = 0,75, soit 75 %. Le reste est surtout perdu en chaleur.",
+     "points": 1
+    },
+    {
+     "id": "pc-puissance-energie-electriques-15",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Une facture fictive indique un ancien index de 5210 et un nouvel index de 5300. Le kWh coûte 80 F et la partie fixe 1500 F. Quel est le montant total en francs, sans taxes ?",
+     "answer": "8700",
+     "feedback": "Consommation : 5300 − 5210 = 90 kWh. Montant : 90 × 80 + 1500 = 8700 F.",
+     "points": 2
     },
     {
      "id": "pc-puissance-energie-electriques-10",
@@ -6264,6 +7534,14 @@
     {
      "verbe": "Déterminer",
      "contenu": "la résistance équivalente de deux conducteurs ohmiques"
+    },
+    {
+     "verbe": "Déterminer",
+     "contenu": "une résistance par la méthode graphique, à l’ohmmètre et par le code des couleurs"
+    },
+    {
+     "verbe": "Utiliser",
+     "contenu": "un diviseur de tension"
     }
    ],
    "situation": "Marius veut brancher une petite lampe témoin prévue pour 3 V sur la batterie de 12 V d’une moto. Le réparateur de son quartier, à Yopougon, lui conseille d’ajouter « une résistance ». À quoi sert ce petit composant à anneaux colorés, et comment choisir le bon ?",
@@ -6448,6 +7726,21 @@
        }
       },
       {
+       "type": "methode",
+       "title": "Trouver R par la méthode graphique",
+       "items": [
+        "Trace la droite de U en fonction de I à partir des mesures.",
+        "Choisis sur la droite un point éloigné de l’origine, facile à lire.",
+        "Lis ses coordonnées : I en ampères et U en volts.",
+        "Calcule R = U/I.",
+        "Compare avec la valeur lue à l’ohmmètre et celle donnée par le code des couleurs."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Les trois valeurs sont proches, mais rarement identiques. Les mesures ont une précision limitée et le fabricant garantit la résistance avec une tolérance, donnée par le quatrième anneau."
+      },
+      {
        "type": "formule",
        "title": "Loi d’Ohm",
        "text": "U = R × I",
@@ -6482,9 +7775,35 @@
        "text": "L’intensité est la même dans les deux conducteurs. Les tensions s’ajoutent. La résistance équivalente est Rₑ = R₁ + R₂."
       },
       {
+       "type": "figure",
+       "text": "Deux conducteurs en série : un seul chemin pour le courant.",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Borne + du générateur"
+         },
+         {
+          "label": "R₁"
+         },
+         {
+          "label": "R₂"
+         },
+         {
+          "label": "Borne − du générateur"
+         }
+        ],
+        "cycle": false
+       }
+      },
+      {
        "type": "propriete",
        "title": "En dérivation",
        "text": "La tension est la même aux bornes des deux conducteurs. Les intensités s’ajoutent. La résistance équivalente vérifie 1/Rₑ = 1/R₁ + 1/R₂."
+      },
+      {
+       "type": "p",
+       "text": "Sur le schéma d’un montage en dérivation, R₁ et R₂ sont dessinées sur deux branches qui partent du même point et se rejoignent plus loin. Le courant principal se partage entre ces deux chemins."
       },
       {
        "type": "formule",
@@ -6508,6 +7827,53 @@
       {
        "type": "attention",
        "text": "En dérivation, on n’additionne pas les résistances. Ajouter une branche donne un chemin de plus au courant : la résistance équivalente diminue."
+      }
+     ]
+    },
+    {
+     "title": "Diviser une tension",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Deux conducteurs ohmiques en série se partagent la tension du générateur. On peut ainsi obtenir une tension plus petite que celle du générateur. C’est un montage diviseur de tension."
+      },
+      {
+       "type": "formule",
+       "title": "Diviseur de tension",
+       "text": "Us = Ue × R₂/(R₁ + R₂)",
+       "items": [
+        "Ue : tension d’entrée, fournie par le générateur, en volts",
+        "Us : tension de sortie, aux bornes de R₂, en volts",
+        "On peut écrire Us = Ue × R/Réq, où R est la résistance aux bornes de laquelle on prend la tension",
+        "Aucun appareil n’est branché à la sortie, ou il prend un courant négligeable"
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Cette relation vient de la loi d’Ohm. Le courant commun vaut I = Ue/(R₁ + R₂), et la tension de sortie vaut Us = R₂ × I."
+      },
+      {
+       "type": "exemple",
+       "title": "Obtenir 8 V à partir de 12 V",
+       "text": "On monte en série R₁ = 100 Ω et R₂ = 200 Ω sous 12 V. Quelle tension mesure-t-on aux bornes de R₂ ?",
+       "items": [
+        "Réq = 100 + 200 = 300 Ω.",
+        "Us = 12 × 200 ÷ 300 = 8 V.",
+        "Aux bornes de R₁, il reste 12 − 8 = 4 V."
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Rhéostat et potentiomètre",
+       "text": "Ce sont des conducteurs ohmiques munis d’un curseur mobile. Monté en rhéostat, en série, le composant fait varier l’intensité. Monté en potentiomètre, il forme un diviseur de tension réglable."
+      },
+      {
+       "type": "p",
+       "text": "Dans un montage potentiométrique, le curseur partage la résistance en deux parties. En le déplaçant, on fait varier la tension de sortie de 0 à Ue. On réalise ainsi un générateur de tension réglable, comme le bouton de volume de certaines radios."
+      },
+      {
+       "type": "attention",
+       "text": "Au numérateur, on place la résistance aux bornes de laquelle on prend la tension, pas l’autre. Vérifie que Us est plus petite que Ue."
       }
      ]
     },
@@ -6617,10 +7983,10 @@
     {
      "id": "pc-conducteur-ohmique-4",
      "niveau": 1,
-     "kind": "boolean",
-     "text": "La caractéristique d’un conducteur ohmique est une droite qui passe par l’origine.",
-     "answer": 0,
-     "feedback": "La tension est proportionnelle à l’intensité, ce qui donne une droite passant par l’origine.",
+     "kind": "gap",
+     "text": "La caractéristique d’un conducteur ohmique est une droite qui passe par l’origine et par le point I = 0,2 A et U = 6 V. Quelle est sa résistance en ohms ?",
+     "answer": "30",
+     "feedback": "R = U/I = 6 ÷ 0,2 = 30 Ω. N’importe quel autre point de la droite donnerait la même valeur.",
      "points": 1
     },
     {
@@ -6680,6 +8046,30 @@
      "answer": "25",
      "feedback": "Pour deux résistances égales en dérivation, on divise par deux : 50 ÷ 2 = 25 Ω.",
      "points": 1
+    },
+    {
+     "id": "pc-conducteur-ohmique-14",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Deux conducteurs ohmiques en série, R₁ = 40 Ω et R₂ = 60 Ω, sont soumis à une tension totale de 10 V. Quelle tension mesure-t-on aux bornes de R₂, en volts ?",
+     "answer": "6",
+     "feedback": "Us = Ue × R₂/(R₁ + R₂) = 10 × 60 ÷ 100 = 6 V.",
+     "points": 2,
+     "indice": "Calcule d’abord la résistance équivalente en série."
+    },
+    {
+     "id": "pc-conducteur-ohmique-15",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "À quoi sert un montage potentiométrique ?",
+     "options": [
+      "À augmenter la tension du générateur",
+      "À obtenir une tension de sortie réglable",
+      "À mesurer l’énergie consommée"
+     ],
+     "feedback": "Le curseur partage la résistance en deux. La tension de sortie varie entre 0 et celle du générateur, sans la dépasser.",
+     "points": 1,
+     "answer": 1
     },
     {
      "id": "pc-conducteur-ohmique-10",
