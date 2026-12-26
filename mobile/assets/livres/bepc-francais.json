@@ -22,8 +22,12 @@
      "contenu": "les interlocuteurs, le sujet et la thèse de chacun"
     },
     {
-     "verbe": "Distinguer",
-     "contenu": "thèse, argument, exemple et concession"
+     "verbe": "Amorcer",
+     "contenu": "une conversation, puis la conduire et la terminer"
+    },
+    {
+     "verbe": "Employer",
+     "contenu": "des types de phrases et un registre adaptés"
     },
     {
      "verbe": "Reformuler",
@@ -174,13 +178,119 @@
        "text": "Dans une incise, le sujet se place après le verbe : « répondit Kouassi », et non « Kouassi répondit »."
       }
      ]
+    },
+    {
+     "title": "Ouvrir, conduire et finir un échange oral",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Un dialogue n’est pas toujours un débat. Tu dialogues aussi pour demander ton chemin, un prix ou un service. L’échange suit alors trois temps : on l’ouvre, on le conduit, on le termine."
+      },
+      {
+       "type": "methode",
+       "title": "Demander son chemin",
+       "items": [
+        "Ouvre : salue, excuse-toi de déranger.",
+        "Dis ce que tu cherches par une question précise.",
+        "Écoute, puis répète les repères pour vérifier : « Donc, à gauche après la pharmacie ? »",
+        "Termine : remercie et prends congé."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Choisir son registre de langue",
+       "rows": [
+        [
+         "Registre",
+         "Avec qui ?",
+         "Demander l’heure"
+        ],
+        [
+         "familier",
+         "un ami proche",
+         "T’as l’heure ?"
+        ],
+        [
+         "standard",
+         "un camarade, un commerçant",
+         "Est-ce que tu as l’heure ?"
+        ],
+        [
+         "soutenu",
+         "une autorité, un inconnu âgé",
+         "Pourriez-vous me donner l’heure, s’il vous plaît ?"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Varier les types de phrases",
+       "rows": [
+        [
+         "Type",
+         "Rôle dans l’échange",
+         "Exemple"
+        ],
+        [
+         "déclaratif",
+         "informer",
+         "Le marché est derrière la mosquée."
+        ],
+        [
+         "interrogatif",
+         "demander",
+         "Où se trouve le marché ?"
+        ],
+        [
+         "injonctif",
+         "conseiller, ordonner",
+         "Tournez à droite."
+        ],
+        [
+         "exclamatif",
+         "montrer une émotion",
+         "Quelle belle place !"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Chaque type peut prendre une forme négative (« Ne tournez pas ici ») ou une forme emphatique, qui met un élément en relief (« C’est là que je vais »)."
+      },
+      {
+       "type": "exemple",
+       "title": "Rendre une demande polie",
+       "text": "Un élève dit à une passante âgée : « Eh, c’est où la gare ? » Améliore sa demande.",
+       "items": [
+        "On remplace « Eh » par une salutation : « Bonjour, madame. »",
+        "On choisit le vouvoiement et le registre soutenu.",
+        "On pose une vraie question : « Pourriez-vous m’indiquer la gare, s’il vous plaît ? »"
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Se faire entendre",
+       "items": [
+        "Articuler : chaque syllabe s’entend, même à la fin du mot.",
+        "Régler le débit : ralentir sur l’information importante.",
+        "Régler le volume : la personne la plus éloignée doit t’entendre.",
+        "Regarder son interlocuteur et attendre la fin de sa phrase."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Parler plus fort ne corrige pas une mauvaise articulation. Ralentis d’abord."
+      }
+     ]
     }
    ],
    "retenir": [
     "La thèse est l’avis défendu ; l’argument en donne la raison ; l’exemple le rend concret.",
     "Avant de répondre, reformule l’avis de l’autre.",
     "La concession admet une partie de l’avis adverse, puis « mais » introduit ta réponse.",
-    "À l’écrit, chaque changement de locuteur demande un retour à la ligne et un tiret."
+    "À l’écrit, chaque changement de locuteur demande un retour à la ligne et un tiret.",
+    "Un échange oral s’ouvre, se conduit et se termine.",
+    "Le registre dépend de la personne à qui tu parles."
    ],
    "glossaire": [
     {
@@ -198,6 +308,10 @@
     {
      "mot": "Interlocuteur",
      "sens": "Personne qui prend part à un dialogue."
+    },
+    {
+     "mot": "Registre de langue",
+     "sens": "Manière de parler choisie selon la situation : familière, standard ou soutenue."
     }
    ],
    "exercices": [
@@ -249,6 +363,20 @@
      "feedback": "Le tiret signale au lecteur qu’une autre personne prend la parole."
     },
     {
+     "id": "fr-dialogue-12",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Tu demandes un renseignement à la directrice d’une banque. Quelle phrase convient ?",
+     "points": 1,
+     "options": [
+      "Dis, il est où, le guichet, par ici ?",
+      "Pourriez-vous m’indiquer le guichet ?",
+      "Montre-moi vite le guichet."
+     ],
+     "answer": 1,
+     "feedback": "On parle à une inconnue qui exerce une autorité : le vouvoiement et la demande polie s’imposent."
+    },
+    {
      "id": "fr-dialogue-5",
      "niveau": 2,
      "kind": "choice",
@@ -296,6 +424,15 @@
      "feedback": "La seconde partie s’oppose à la première. La conjonction d’opposition est « mais »."
     },
     {
+     "id": "fr-dialogue-13",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "« Ne traversez pas ici. » Cette phrase donne un ordre. Quel est son type : déclaratif, interrogatif, injonctif ou exclamatif ?",
+     "points": 2,
+     "answer": "injonctif",
+     "feedback": "Le verbe est à l’impératif et cherche à faire agir. La négation change la forme de la phrase, pas son type."
+    },
+    {
      "id": "fr-dialogue-9",
      "niveau": 3,
      "kind": "choice",
@@ -337,6 +474,21 @@
       "Exemple de reformulation : « Si je te suis, tu as peur que nos notes baissent. »",
       "Exemple de concession : « Il est vrai que l’arrosage prend du temps, mais dix minutes par équipe suffisent. »",
       "La dernière réplique propose un accord ou constate un désaccord poli."
+     ]
+    },
+    {
+     "id": "fr-dialogue-14",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Écris en six répliques l’échange entre un visiteur perdu à Bouaké et une vendeuse. Le visiteur cherche la gare routière. Emploie au moins trois types de phrases.",
+     "points": 5,
+     "solution": [
+      "Ouverture : « Bonjour, madame. Excusez-moi de vous déranger. »",
+      "Question précise : « Où se trouve la gare routière, s’il vous plaît ? »",
+      "Réponse avec des repères et une phrase injonctive : « Suivez cette rue, puis tournez à gauche après le marché. »",
+      "Vérification : « Donc, à gauche après le marché ? »",
+      "Clôture : « Merci beaucoup ! Bonne journée. »",
+      "On vérifie les trois types de phrases et le vouvoiement."
      ]
     }
    ],
@@ -400,6 +552,10 @@
    "ateliers": [],
    "habiletes": [
     {
+     "verbe": "Présenter",
+     "contenu": "un auteur, une œuvre, son contexte et un axe d’étude"
+    },
+    {
      "verbe": "Distinguer",
      "contenu": "auteur, narrateur et personnage"
     },
@@ -408,12 +564,16 @@
      "contenu": "le schéma narratif d’un récit"
     },
     {
+     "verbe": "Conduire",
+     "contenu": "une lecture méthodique, de l’hypothèse aux indices"
+    },
+    {
      "verbe": "Analyser",
-     "contenu": "un personnage à partir d’indices du texte"
+     "contenu": "un personnage, une tonalité, des faits d’écriture"
     },
     {
      "verbe": "Dégager",
-     "contenu": "un thème et la leçon d’une œuvre"
+     "contenu": "les thèmes, la portée et un jugement critique"
     }
    ],
    "situation": "Ta classe étudie une œuvre intégrale. Après la lecture, le professeur demande : « Que raconte ce livre et que nous apprend-il ? » Beaucoup d’élèves récitent l’histoire sans répondre à la seconde question. Comment passer de l’histoire au sens ?",
@@ -557,13 +717,200 @@
        "text": "Raconter n’est pas analyser. Après chaque indice, écris une phrase qui commence par « Cela montre que »."
       }
      ]
+    },
+    {
+     "title": "Présenter l’œuvre et choisir un axe d’étude",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Étudier une œuvre intégrale, c’est la lire en entier avec une question en tête. Cette question s’appelle l’axe d’étude. Chaque séance de lecture y apporte une réponse partielle."
+      },
+      {
+       "type": "methode",
+       "title": "Présenter une œuvre",
+       "items": [
+        "L’auteur : nom, pays, époque, une ou deux autres œuvres.",
+        "L’œuvre : titre, genre, date, sujet en une phrase.",
+        "Le contexte : ce qui se passe dans la société à cette époque.",
+        "Le paratexte : titre, couverture, préface, quatrième de couverture.",
+        "L’axe d’étude : la question que tu suis du début à la fin."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Formuler un axe d’étude",
+       "text": "Un roman montre une fille de douze ans qui lutte pour rester à l’école. Propose un axe d’étude.",
+       "items": [
+        "Le sujet est : l’école d’une fille.",
+        "On cherche ce que l’œuvre en montre : des obstacles et une résistance.",
+        "Axe : « Comment l’héroïne conquiert-elle le droit d’apprendre ? »"
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Deux façons de lire en classe",
+       "rows": [
+        [
+         "Lecture",
+         "Longueur",
+         "But"
+        ],
+        [
+         "lecture méthodique",
+         "un court passage",
+         "expliquer en détail comment le texte produit son sens"
+        ],
+        [
+         "lecture suivie ou dirigée",
+         "un chapitre ou plusieurs pages",
+         "suivre un fil conducteur et relier le passage à l’axe d’étude"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un axe d’étude n’est pas un résumé. « L’histoire de l’héroïne » ne pose aucune question."
+      }
+     ]
+    },
+    {
+     "title": "La lecture méthodique d’un passage",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Avancer pas à pas",
+       "items": [
+        "Situe le passage : que s’est-il passé juste avant ?",
+        "Note tes premières impressions après une lecture complète.",
+        "Écris une hypothèse générale : nature du texte, thème et tonalité.",
+        "Découpe cette hypothèse en deux axes de lecture.",
+        "Vérifie chaque axe par des indices, appelés entrées.",
+        "Fais le bilan : l’hypothèse est-elle confirmée ?"
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Des entrées pour prouver",
+       "rows": [
+        [
+         "Entrée",
+         "Que relever ?",
+         "Ce que cela peut montrer"
+        ],
+        [
+         "grammaire",
+         "temps, pronoms, types de phrases",
+         "rythme de l’action, relation entre personnages"
+        ],
+        [
+         "vocabulaire",
+         "mots d’un même champ, mots positifs ou négatifs",
+         "atmosphère, jugement"
+        ],
+        [
+         "figures de style",
+         "comparaison, personnification, hyperbole",
+         "image, exagération, émotion"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Reconnaître la tonalité",
+       "rows": [
+        [
+         "Tonalité",
+         "Effet sur le lecteur",
+         "Indices"
+        ],
+        [
+         "comique",
+         "rire",
+         "exagérations, malentendus, répétitions"
+        ],
+        [
+         "pathétique",
+         "pitié",
+         "souffrance, larmes, exclamations"
+        ],
+        [
+         "tragique",
+         "crainte devant un malheur inévitable",
+         "mort, destin"
+        ],
+        [
+         "lyrique",
+         "partage d’un sentiment",
+         "« je », vocabulaire des émotions"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "De l’hypothèse à la preuve",
+       "text": "« La nuit avalait les cases une à une. Fanta serrait la lampe contre elle, comme un petit cœur chaud. » (texte original de ce livre) Construis une hypothèse et deux entrées.",
+       "items": [
+        "Hypothèse générale : ce récit évoque la peur d’une enfant dans la nuit, avec une tonalité inquiétante.",
+        "Axe 1, la nuit menaçante. Entrée : la personnification « la nuit avalait » en fait une bête vorace.",
+        "Axe 2, un refuge fragile. Entrée : la comparaison « comme un petit cœur chaud » rend la lampe vivante et rassurante.",
+        "Bilan : la peur est réelle, mais l’enfant garde un espoir."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Nommer une figure ne suffit pas. Dis toujours ce qu’elle fait comprendre."
+      }
+     ]
+    },
+    {
+     "title": "Conclure l’étude d’une œuvre",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Le bilan en quatre points",
+       "rows": [
+        [
+         "Point",
+         "Question"
+        ],
+        [
+         "thèmes",
+         "quelles grandes questions l’œuvre traite-t-elle ?"
+        ],
+        [
+         "faits d’écriture",
+         "quels choix l’auteur répète-t-il ?"
+        ],
+        [
+         "portée",
+         "que veut-elle faire comprendre ou changer ?"
+        ],
+        [
+         "jugement critique",
+         "qu’est-ce que j’en pense, et pourquoi ?"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Écrire un jugement critique",
+       "text": "Transforme « J’ai bien aimé ce livre » en jugement critique.",
+       "items": [
+        "On garde l’avis, mais on nomme un aspect précis : le personnage, la langue, la fin.",
+        "On ajoute une raison tirée de l’œuvre.",
+        "« La fin m’a convaincu, car l’héroïne réussit grâce à ses voisins et non par magie. »"
+       ]
+      }
+     ]
     }
    ],
    "retenir": [
     "L’auteur écrit le livre, le narrateur raconte l’histoire, le personnage la vit.",
     "Le schéma narratif compte cinq étapes, de la situation initiale à la situation finale.",
     "Un trait de caractère se prouve par un indice du texte.",
-    "Le thème nomme la question ; la leçon dit ce que l’œuvre fait comprendre."
+    "Le thème nomme la question ; la leçon dit ce que l’œuvre fait comprendre.",
+    "L’axe d’étude est la question qui guide toute la lecture de l’œuvre.",
+    "Une lecture méthodique va de l’hypothèse générale aux axes, puis aux indices, et finit par un bilan."
    ],
    "glossaire": [
     {
@@ -581,6 +928,14 @@
     {
      "mot": "Portée",
      "sens": "Sens ou leçon que l’on peut tirer d’une œuvre."
+    },
+    {
+     "mot": "Axe d’étude",
+     "sens": "Question suivie pendant toute l’étude d’une œuvre."
+    },
+    {
+     "mot": "Tonalité",
+     "sens": "Impression dominante produite par un texte : comique, tragique, lyrique…"
     }
    ],
    "exercices": [
@@ -633,6 +988,20 @@
      "feedback": "« Courut » présente une action achevée qui fait progresser l’histoire."
     },
     {
+     "id": "fr-oeuvre-12",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel élément appartient au paratexte d’un roman ?",
+     "points": 1,
+     "options": [
+      "Le dialogue du deuxième chapitre",
+      "Le portrait du héros",
+      "La quatrième de couverture"
+     ],
+     "answer": 2,
+     "feedback": "Le paratexte entoure le texte : titre, préface, couverture. Le dialogue et le portrait font partie du récit."
+    },
+    {
      "id": "fr-oeuvre-5",
      "niveau": 2,
      "kind": "choice",
@@ -680,6 +1049,20 @@
      "feedback": "Le thème se nomme par un groupe nominal. La leçon affirme quelque chose à son sujet."
     },
     {
+     "id": "fr-oeuvre-13",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "« Le vent hurlait sa colère contre la porte. » Quelle analyse convient ?",
+     "points": 2,
+     "options": [
+      "La personnification rend le vent menaçant.",
+      "La comparaison montre que la porte est vieille et abîmée.",
+      "L’adjectif décrit la couleur du ciel avant la pluie."
+     ],
+     "answer": 0,
+     "feedback": "« Hurler » et « colère » sont des traits humains donnés au vent. Il n’y a pas de mot de comparaison comme « comme »."
+    },
+    {
      "id": "fr-oeuvre-9",
      "niveau": 3,
      "kind": "choice",
@@ -720,6 +1103,33 @@
       "Deux traits, chacun suivi d’un indice précis du livre et d’une phrase « Cela montre que ».",
       "Dernière phrase : une leçon liée au thème de l’œuvre, et non un simple goût.",
       "Vérifie l’orthographe du nom de l’auteur sur la couverture."
+     ]
+    },
+    {
+     "id": "fr-oeuvre-14",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Pour une œuvre où un pêcheur s’oppose à une usine qui salit la lagune, quel est le meilleur axe d’étude ?",
+     "points": 2,
+     "options": [
+      "L’usine se trouve-t-elle au bord d’une lagune ou d’un fleuve ?",
+      "Comment un homme seul défend-il un bien commun ?",
+      "Le résumé de la vie du pêcheur, du premier au dernier chapitre"
+     ],
+     "answer": 1,
+     "feedback": "Un axe d’étude est une question qui demande d’interpréter toute l’œuvre. Une question à réponse unique ou un résumé ne guident pas la lecture."
+    },
+    {
+     "id": "fr-oeuvre-15",
+     "niveau": 3,
+     "kind": "open",
+     "text": "« Le vieux car toussait dans la côte. À chaque virage, les bagages dansaient sur le toit et ma grand-mère priait à voix basse. » (texte original) Propose une hypothèse générale, puis deux entrées avec leur interprétation.",
+     "points": 5,
+     "solution": [
+      "Hypothèse : ce récit de voyage raconte une montée difficile, avec une tonalité à la fois amusante et inquiète.",
+      "Entrée 1 : la personnification « le vieux car toussait » présente le car comme un malade. Elle fait sourire et montre sa faiblesse.",
+      "Entrée 2 : l’imparfait et « à chaque virage » montrent une peur qui recommence sans cesse.",
+      "On accepte aussi « les bagages dansaient » : l’image est joyeuse, mais elle annonce un risque de chute."
      ]
     }
    ],
@@ -786,11 +1196,19 @@
     },
     {
      "verbe": "Reconnaître",
-     "contenu": "les connecteurs logiques et leur rôle"
+     "contenu": "les connecteurs, les modalisateurs et les mots qui jugent"
+    },
+    {
+     "verbe": "Reformuler",
+     "contenu": "une thèse avec ses propres mots"
     },
     {
      "verbe": "Construire",
      "contenu": "un paragraphe argumentatif complet"
+    },
+    {
+     "verbe": "Étayer",
+     "contenu": "ou réfuter une thèse selon la consigne"
     },
     {
      "verbe": "Rédiger",
@@ -935,6 +1353,160 @@
        "text": "La conclusion ne contient pas d’argument nouveau. Si une idée t’arrive à la fin, place-la dans le développement."
       }
      ]
+    },
+    {
+     "title": "Étayer ou réfuter une thèse",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Étayer",
+       "text": "Soutenir une thèse : on apporte des arguments et des exemples qui la rendent plus solide."
+      },
+      {
+       "type": "definition",
+       "title": "Réfuter",
+       "text": "Combattre une thèse : on montre que ses arguments sont faux, faibles ou incomplets."
+      },
+      {
+       "type": "methode",
+       "title": "Réfuter une thèse",
+       "items": [
+        "Reformule la thèse adverse sans la caricaturer.",
+        "Prends un de ses arguments.",
+        "Montre sa faiblesse : fait inexact, cas particulier, conséquence oubliée.",
+        "Oppose-lui un argument contraire et un exemple.",
+        "Conclus par ta propre thèse."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Une même thèse, deux paragraphes",
+       "text": "Thèse : « Le travail en groupe fait progresser les élèves. » Étaye-la, puis réfute-la.",
+       "items": [
+        "Pour étayer : « Le groupe aide à comprendre. En effet, expliquer une règle à un camarade oblige à la clarifier. Ainsi, celui qui raconte le théorème le retient mieux. »",
+        "Pour réfuter : « On affirme que le groupe fait progresser. Cependant, tous n’y travaillent pas. Souvent, deux élèves écrivent et trois bavardent : ces derniers n’apprennent rien. »",
+        "Dans les deux cas, une idée, une explication et un exemple."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Lis bien le verbe de la consigne. Si l’on te demande de réfuter, un devoir qui approuve la thèse est hors sujet, même bien écrit."
+      }
+     ]
+    },
+    {
+     "title": "Repérer la présence de l’auteur",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Modalisateur",
+       "text": "Mot qui montre le degré de certitude de celui qui parle : « certainement », « peut-être », « il semble que », le conditionnel."
+      },
+      {
+       "type": "tableau",
+       "title": "Les traces d’un avis",
+       "rows": [
+        [
+         "Indice",
+         "Exemple",
+         "Ce qu’il révèle"
+        ],
+        [
+         "modalisateur de certitude",
+         "Il est évident que…",
+         "l’auteur ne doute pas"
+        ],
+        [
+         "modalisateur de doute",
+         "Il se peut que…",
+         "l’auteur reste prudent"
+        ],
+        [
+         "mot valorisant",
+         "une idée généreuse",
+         "l’auteur approuve"
+        ],
+        [
+         "mot dévalorisant",
+         "une idée ruineuse",
+         "l’auteur désapprouve"
+        ],
+        [
+         "question rhétorique",
+         "Qui voudrait boire cette eau ?",
+         "l’auteur impose sa réponse"
+        ],
+        [
+         "énumération ou répétition",
+         "Il faut agir, agir vite, agir ensemble.",
+         "l’auteur insiste"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Retrouver la thèse cachée",
+       "text": "« Peut-on encore appeler rivière ce triste égout ? » Quel est l’avis de l’auteur ?",
+       "items": [
+        "La question n’attend pas de réponse : c’est une question rhétorique.",
+        "« Triste » et « égout » sont dévalorisants.",
+        "L’auteur dénonce la pollution de la rivière."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un modalisateur n’est pas un connecteur. « Sans doute » indique un degré de certitude, « donc » relie deux idées."
+      }
+     ]
+    },
+    {
+     "title": "S’entraîner au sujet de composition",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "En composition française, le sujet de type argumentatif donne une situation, puis trois consignes. Tu dis de quel type de texte il s’agit, tu reformules la thèse, puis tu écris pour étayer ou pour réfuter."
+      },
+      {
+       "type": "tableau",
+       "title": "Un exemple de répartition sur 20 points",
+       "rows": [
+        [
+         "Consigne",
+         "Points",
+         "Ce qu’on attend"
+        ],
+        [
+         "type de texte",
+         "2",
+         "« argumentatif », avec un indice"
+        ],
+        [
+         "reformulation de la thèse",
+         "4",
+         "une phrase fidèle, avec tes mots"
+        ],
+        [
+         "production écrite",
+         "14",
+         "structure, idées, expression, présentation"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Répondre aux deux premières consignes",
+       "text": "« Offrons un vélo aux élèves qui habitent loin : ils arriveront à l’heure et moins fatigués. » Donne le type du texte et reformule la thèse.",
+       "items": [
+        "Type : texte argumentatif, car l’auteur défend une idée par des raisons.",
+        "Reformulation : « Selon l’auteur, il faut équiper de bicyclettes les élèves éloignés du collège. »",
+        "On n’a pas recopié la phrase et on n’a pas donné son propre avis."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Garde la plus grande part du temps pour la production : elle rapporte le plus de points."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -942,7 +1514,9 @@
     "Un connecteur montre le lien ; choisis-le d’après le sens, pas au hasard.",
     "Un paragraphe suit l’ordre idée, explication, exemple, bilan.",
     "Va de l’argument le moins fort au plus fort.",
-    "L’introduction annonce, la conclusion rappelle et ouvre."
+    "L’introduction annonce, la conclusion rappelle et ouvre.",
+    "Étayer soutient une thèse, réfuter la combat : la consigne décide.",
+    "Les modalisateurs et les mots qui jugent révèlent l’avis de l’auteur."
    ],
    "glossaire": [
     {
@@ -960,6 +1534,14 @@
     {
      "mot": "Connecteur",
      "sens": "Mot qui relie deux idées en précisant leur rapport."
+    },
+    {
+     "mot": "Étayer",
+     "sens": "Soutenir une thèse par des arguments et des exemples."
+    },
+    {
+     "mot": "Modalisateur",
+     "sens": "Mot qui exprime la certitude, le doute ou la probabilité."
     }
    ],
    "exercices": [
@@ -1009,6 +1591,20 @@
      "points": 1,
      "answer": "développement",
      "feedback": "L’introduction pose la question, le développement argumente, la conclusion répond."
+    },
+    {
+     "id": "fr-argumentation-13",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Dans quelle phrase l’auteur exprime-t-il un doute ?",
+     "points": 1,
+     "options": [
+      "Le pont est terminé depuis lundi matin, je l’ai vu.",
+      "Il est évident que le pont tiendra.",
+      "Le pont serait bientôt terminé, paraît-il."
+     ],
+     "answer": 2,
+     "feedback": "Le conditionnel « serait » et « paraît-il » indiquent une information que l’auteur ne garantit pas."
     },
     {
      "id": "fr-argumentation-5",
@@ -1073,6 +1669,29 @@
      "feedback": "La conclusion fait le bilan. Un argument nouveau n’y serait ni expliqué ni illustré."
     },
     {
+     "id": "fr-argumentation-14",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "La consigne demande : « Montre que cette opinion est inexacte. » Quel verbe à l’infinitif résume cette tâche : étayer ou réfuter ?",
+     "points": 2,
+     "answer": "réfuter",
+     "feedback": "Montrer qu’une opinion est inexacte, c’est la combattre. Étayer consisterait à la soutenir."
+    },
+    {
+     "id": "fr-argumentation-15",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel mot rend cette phrase dévalorisante : « Le maire lance un projet ruineux près du marché » ?",
+     "points": 2,
+     "options": [
+      "ruineux",
+      "projet",
+      "marché"
+     ],
+     "answer": 0,
+     "feedback": "« Ruineux » juge le projet de façon négative. Les autres mots désignent sans juger."
+    },
+    {
      "id": "fr-argumentation-10",
      "niveau": 3,
      "kind": "choice",
@@ -1114,6 +1733,32 @@
       "Exemple précis : un élève peut y emprunter un roman étudié en classe.",
       "Bilan : La bibliothèque aide donc chacun à progresser.",
       "Compte un point par étape et un point pour la langue."
+     ]
+    },
+    {
+     "id": "fr-argumentation-16",
+     "niveau": 3,
+     "kind": "open",
+     "text": "« La télévision abrutit les enfants. » Écris un paragraphe qui réfute cette thèse.",
+     "points": 5,
+     "solution": [
+      "Reformulation : « On accuse la télévision d’abrutir les enfants. »",
+      "Faiblesse : l’accusation confond l’appareil et le choix des programmes.",
+      "Argument contraire : une émission bien choisie fait découvrir le monde.",
+      "Exemple : un documentaire sur les volcans aide à comprendre une leçon de sciences.",
+      "Conclusion : c’est l’excès qui nuit, pas la télévision elle-même."
+     ]
+    },
+    {
+     "id": "fr-argumentation-17",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Texte original : « Donnons des devoirs courts mais quotidiens. Un exercice par soir entretient la mémoire, alors que dix exercices le dimanche découragent. » Donne le type du texte, puis reformule la thèse en une phrase.",
+     "points": 6,
+     "solution": [
+      "Type : argumentatif. L’auteur propose une action et la justifie par deux raisons opposées par « alors que ».",
+      "Thèse reformulée : « L’auteur pense qu’il vaut mieux travailler un peu chaque jour que beaucoup en une seule fois. »",
+      "On retire un point si la phrase du texte est recopiée."
      ]
     }
    ],
@@ -1174,11 +1819,15 @@
    "habiletes": [
     {
      "verbe": "Identifier",
-     "contenu": "la circonstance exprimée : temps, cause, conséquence, but, opposition, condition"
+     "contenu": "la circonstance exprimée : temps, cause, conséquence, but, concession, condition, comparaison"
     },
     {
      "verbe": "Distinguer",
-     "contenu": "groupe nominal, infinitif et proposition subordonnée"
+     "contenu": "les sens de « comme » et de « si »"
+    },
+    {
+     "verbe": "Exprimer",
+     "contenu": "une circonstance dans une phrase simple"
     },
     {
      "verbe": "Employer",
@@ -1237,6 +1886,11 @@
          "Condition",
          "à quelle condition ?",
          "si, à condition que"
+        ],
+        [
+         "Comparaison",
+         "comme quoi ? comme qui ?",
+         "comme, ainsi que, plus … que"
         ]
        ]
       },
@@ -1370,6 +2024,136 @@
        "text": "On ne met pas de conditionnel après « si » d’hypothèse. On écrit « si j’avais », jamais « si j’aurais »."
       }
      ]
+    },
+    {
+     "title": "La comparaison et le piège de « comme » et « si »",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Circonstancielle de comparaison",
+       "text": "Subordonnée qui rapproche deux faits pour montrer une ressemblance ou une différence : « Il court comme son père courait. »"
+      },
+      {
+       "type": "tableau",
+       "title": "Exprimer la comparaison",
+       "rows": [
+        [
+         "Rapport",
+         "Moyens",
+         "Exemple"
+        ],
+        [
+         "ressemblance",
+         "comme, ainsi que, de même que",
+         "Elle chante comme chantait sa mère."
+        ],
+        [
+         "égalité",
+         "aussi … que, autant que",
+         "Il lit autant que je lis."
+        ],
+        [
+         "différence",
+         "plus … que, moins … que",
+         "Le trajet est plus long que je ne pensais."
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Trois sens de « comme »",
+       "rows": [
+        [
+         "Sens",
+         "Test",
+         "Exemple"
+        ],
+        [
+         "cause",
+         "puisque",
+         "Comme il pleuvait, le match fut arrêté."
+        ],
+        [
+         "temps",
+         "au moment où",
+         "Comme il sortait, le téléphone sonna."
+        ],
+        [
+         "comparaison",
+         "de la même façon que",
+         "Il parle comme un juge parlerait."
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Deux « si » différents",
+       "text": "Compare « Si tu viens, je t’attendrai » et « Je me demande si tu viendras ».",
+       "items": [
+        "Dans la première phrase, la venue est une condition : « à condition que tu viennes ».",
+        "Dans la seconde, « si » introduit une question indirecte : « Viendras-tu ? »",
+        "Seul le « si » d’interrogation peut être suivi du futur ou du conditionnel."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Lis toute la phrase avant de nommer la circonstance. Une même conjonction peut en exprimer plusieurs."
+      }
+     ]
+    },
+    {
+     "title": "Exprimer une circonstance dans la phrase simple",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Une phrase simple n’a qu’un verbe conjugué. Elle peut pourtant exprimer toutes les circonstances, sans subordonnée."
+      },
+      {
+       "type": "tableau",
+       "title": "Quatre moyens",
+       "rows": [
+        [
+         "Moyen",
+         "Exemple",
+         "Circonstance"
+        ],
+        [
+         "groupe nominal avec préposition",
+         "Malgré la pluie, ils jouent.",
+         "concession"
+        ],
+        [
+         "préposition + infinitif",
+         "Il économise pour voyager.",
+         "but"
+        ],
+        [
+         "gérondif",
+         "En lisant, on apprend.",
+         "moyen"
+        ],
+        [
+         "adjectif ou participe détaché",
+         "Malade, elle resta au lit.",
+         "cause"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Passer de la phrase complexe à la phrase simple",
+       "text": "Transforme : « Parce qu’elle était épuisée, Mawa s’endormit. »",
+       "items": [
+        "La subordonnée exprime la cause.",
+        "On garde l’idée avec un groupe nominal : « Épuisement » est le nom de la même famille.",
+        "« À cause de son épuisement, Mawa s’endormit », ou plus court : « Épuisée, Mawa s’endormit. »"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "L’infinitif, le gérondif et le participe détaché doivent se rapporter au sujet du verbe. « En arrivant, la porte était fermée » est incorrect : ce n’est pas la porte qui arrive."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -1377,7 +2161,9 @@
     "Pour que, avant que et bien que demandent le subjonctif.",
     "Parce que, si bien que et après que demandent l’indicatif.",
     "Si + imparfait entraîne le conditionnel présent dans la principale.",
-    "Une circonstance s’exprime par un nom, un infinitif ou une subordonnée."
+    "Une circonstance s’exprime par un nom, un infinitif ou une subordonnée.",
+    "« Comme » peut exprimer la cause, le temps ou la comparaison.",
+    "Une phrase simple exprime aussi une circonstance : groupe nominal, infinitif, gérondif, adjectif détaché."
    ],
    "glossaire": [
     {
@@ -1514,6 +2300,43 @@
      "feedback": "On écrit « Si j’avais su, je serais venu ». Le conditionnel ne suit pas « si » d’hypothèse."
     },
     {
+     "id": "fr-circonstances-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "« Comme le bac tardait, ils louèrent une pirogue. » Quelle circonstance exprime « comme » ?",
+     "points": 2,
+     "options": [
+      "La comparaison",
+      "La cause",
+      "Le but"
+     ],
+     "answer": 1,
+     "feedback": "On peut dire « puisque le bac tardait ». Le retard explique la location de la pirogue."
+    },
+    {
+     "id": "fr-circonstances-15",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Dans quelle phrase « si » introduit-il une question indirecte ?",
+     "points": 2,
+     "options": [
+      "Si le car est parti, nous marcherons jusqu’au village.",
+      "Si tu cours, tu l’auras.",
+      "Demande-lui si le car est parti."
+     ],
+     "answer": 2,
+     "feedback": "La question directe est : « Le car est-il parti ? » Dans les autres phrases, « si » pose une condition."
+    },
+    {
+     "id": "fr-circonstances-16",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Transforme la subordonnée en gérondif : « Quand il rentre, il salue ses voisins. » Complète avec deux mots : « … , il salue ses voisins. »",
+     "points": 2,
+     "answer": "en rentrant",
+     "feedback": "Le sujet est le même dans les deux parties. On emploie « en » suivi du participe présent de « rentrer »."
+    },
+    {
      "id": "fr-circonstances-11",
      "niveau": 3,
      "kind": "choice",
@@ -1619,8 +2442,12 @@
      "contenu": "entre infinitif en -er et participe passé en -é"
     },
     {
-     "verbe": "Employer",
-     "contenu": "l’infinitif et le participe pour alléger une phrase"
+     "verbe": "Identifier",
+     "contenu": "les temps, les valeurs et les fonctions de l’infinitif"
+    },
+    {
+     "verbe": "Identifier",
+     "contenu": "les emplois du participe et les valeurs du gérondif"
     }
    ],
    "situation": "Sur l’affiche de la fête du collège, on lit : « Des danseuses souriant accueilleront le public. Venez écouté des histoires passionnant. » Plusieurs lecteurs sentent que quelque chose ne va pas. Comment savoir quand accorder et quand écrire -er ?",
@@ -1744,6 +2571,11 @@
          "exceller",
          "excellant",
          "excellent"
+        ],
+        [
+         "adhérer",
+         "adhérant",
+         "adhérent"
         ]
        ]
       },
@@ -1809,6 +2641,191 @@
        "text": "Deux verbes qui se suivent ne donnent pas toujours un infinitif : après avoir et être, on emploie le participe passé."
       }
      ]
+    },
+    {
+     "title": "L’infinitif : temps, valeurs et fonctions",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Deux temps",
+       "rows": [
+        [
+         "Temps",
+         "Formation",
+         "Emploi"
+        ],
+        [
+         "présent",
+         "finir, partir",
+         "action en même temps ou après : Il pense finir ce soir."
+        ],
+        [
+         "passé",
+         "avoir fini, être parti",
+         "action déjà terminée : Après avoir fini, il sort."
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "L’infinitif joue le rôle d’un nom",
+       "rows": [
+        [
+         "Fonction",
+         "Exemple"
+        ],
+        [
+         "sujet",
+         "Lire instruit."
+        ],
+        [
+         "attribut du sujet",
+         "Son rêve est de voyager."
+        ],
+        [
+         "COD",
+         "Elle veut réussir."
+        ],
+        [
+         "complément du nom",
+         "Il a le désir d’apprendre."
+        ],
+        [
+         "complément circonstanciel",
+         "Il part sans parler."
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "L’infinitif, noyau d’une phrase",
+       "rows": [
+        [
+         "Valeur",
+         "Exemple"
+        ],
+        [
+         "ordre, consigne",
+         "Ne pas courir dans l’escalier."
+        ],
+        [
+         "question",
+         "Que faire ?"
+        ],
+        [
+         "surprise, indignation",
+         "Moi, tricher !"
+        ],
+        [
+         "récit vif",
+         "Et les enfants de rire."
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Proposition infinitive",
+       "text": "Proposition dont le verbe est à l’infinitif et a son propre sujet : « J’entends les oiseaux chanter. » On la trouve après voir, entendre, sentir, laisser."
+      },
+      {
+       "type": "exemple",
+       "title": "Trouver la fonction",
+       "text": "Donne la fonction de l’infinitif dans « Courir fatigue » et dans « Il aime courir ».",
+       "items": [
+        "Qui est-ce qui fatigue ? Courir : l’infinitif est sujet.",
+        "Il aime quoi ? Courir : l’infinitif est COD.",
+        "Le même mot change de fonction selon la phrase."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Dans « J’entends les oiseaux chanter », le sujet de « chanter » est « les oiseaux », pas « je »."
+      }
+     ]
+    },
+    {
+     "title": "Le participe et le gérondif : temps, emplois et valeurs",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les formes du participe",
+       "rows": [
+        [
+         "Forme",
+         "Exemple",
+         "Sens"
+        ],
+        [
+         "présent",
+         "lisant",
+         "action en cours"
+        ],
+        [
+         "présent composé",
+         "ayant lu, étant parti",
+         "action terminée avant une autre"
+        ],
+        [
+         "passé",
+         "lu, partie",
+         "action subie ou achevée"
+        ]
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Trois emplois du participe",
+       "items": [
+        "Épithète d’un nom : « une porte fermée », « un homme portant un sac ».",
+        "Élément d’un temps composé : « ils ont fermé ».",
+        "Noyau d’une proposition participiale, avec son propre sujet : « La pluie ayant cessé, le jeu reprit. »"
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Les valeurs du gérondif",
+       "rows": [
+        [
+         "Valeur",
+         "Exemple"
+        ],
+        [
+         "temps",
+         "En sortant, il croisa Sali."
+        ],
+        [
+         "manière",
+         "Il parle en souriant."
+        ],
+        [
+         "moyen",
+         "Il a réussi en travaillant."
+        ],
+        [
+         "condition",
+         "En partant tôt, tu éviterais la foule."
+        ],
+        [
+         "concession",
+         "Tout en sachant nager, il a eu peur."
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Le gérondif est toujours complément circonstanciel du verbe principal."
+      },
+      {
+       "type": "exemple",
+       "title": "Trouver la valeur d’un gérondif",
+       "text": "« Elle a guéri en suivant son traitement. » Quelle est la valeur du gérondif ?",
+       "items": [
+        "On demande : comment, par quel moyen a-t-elle guéri ?",
+        "Réponse : grâce à son traitement.",
+        "Le gérondif exprime le moyen."
+       ]
+      }
+     ]
     }
    ],
    "retenir": [
@@ -1816,7 +2833,9 @@
     "L’adjectif verbal exprime une qualité et s’accorde avec le nom.",
     "Fatiguant, provoquant et convainquant sont des participes ; fatigant, provocant et convaincant sont des adjectifs.",
     "« Vendre » annonce -er, « vendu » annonce -é.",
-    "Le gérondif est formé de « en » et du participe présent."
+    "Le gérondif est formé de « en » et du participe présent.",
+    "L’infinitif peut être sujet, attribut, COD, complément du nom ou complément circonstanciel.",
+    "Une proposition participiale ou infinitive a son propre sujet."
    ],
    "glossaire": [
     {
@@ -1830,6 +2849,10 @@
     {
      "mot": "Auxiliaire",
      "sens": "Verbe avoir ou être qui sert à former les temps composés."
+    },
+    {
+     "mot": "Proposition participiale",
+     "sens": "Proposition dont le verbe est un participe et qui a son propre sujet."
     }
    ],
    "exercices": [
@@ -1879,6 +2902,20 @@
      "points": 1,
      "answer": "tombées",
      "feedback": "Avec « être », le participe s’accorde avec « les mangues », féminin pluriel."
+    },
+    {
+     "id": "fr-participes-14",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quelle est la fonction de l’infinitif dans « Pêcher demande de la patience » ?",
+     "points": 1,
+     "options": [
+      "Sujet du verbe « demande »",
+      "COD du verbe « demande », car il désigne une action",
+      "Complément du nom « patience »"
+     ],
+     "answer": 0,
+     "feedback": "Qui est-ce qui demande de la patience ? Pêcher. L’infinitif est donc sujet."
     },
     {
      "id": "fr-participes-5",
@@ -1952,6 +2989,29 @@
      "feedback": "« Les congés » est complément d’objet : c’est une action. Le participe s’écrit -ant ; l’adjectif serait « précédent »."
     },
     {
+     "id": "fr-participes-15",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Mets l’infinitif au passé : « Après (manger), les élèves reprennent le travail. » Écris les deux mots.",
+     "points": 2,
+     "answer": "avoir mangé",
+     "feedback": "Le repas est terminé avant la reprise du travail. L’infinitif passé réunit « avoir » et le participe passé."
+    },
+    {
+     "id": "fr-participes-16",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "« En économisant chaque mois, il a acheté une moto. » Quelle valeur a le gérondif ?",
+     "points": 2,
+     "options": [
+      "La concession",
+      "Le moyen",
+      "Le but"
+     ],
+     "answer": 1,
+     "feedback": "Les économies expliquent comment il a pu acheter la moto. C’est le moyen employé, pas l’intention."
+    },
+    {
      "id": "fr-participes-11",
      "niveau": 3,
      "kind": "choice",
@@ -1991,6 +3051,20 @@
       "Exemple : Il parla d’un ton provocant. Adjectif verbal, car il qualifie « ton ».",
       "Exemple : Il apprend en recopiant. Gérondif, car « en » précède le participe présent."
      ]
+    },
+    {
+     "id": "fr-participes-17",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Quelle phrase contient une proposition participiale ?",
+     "points": 2,
+     "options": [
+      "Couchés tôt, les pêcheurs partirent avant l’aube.",
+      "Les pêcheurs rentrèrent en chantant.",
+      "Le soleil couché, les pêcheurs rentrèrent."
+     ],
+     "answer": 2,
+     "feedback": "« Le soleil » est le sujet propre du participe « couché ». Dans la deuxième phrase, « couchés » se rapporte aux pêcheurs, sujet du verbe principal."
     }
    ],
    "evaluation": {
@@ -2053,6 +3127,10 @@
     {
      "verbe": "Employer",
      "contenu": "les conjonctions de coordination selon le sens"
+    },
+    {
+     "verbe": "Identifier",
+     "contenu": "les familles de pronoms"
     },
     {
      "verbe": "Remplacer",
@@ -2263,6 +3341,81 @@
        ]
       }
      ]
+    },
+    {
+     "title": "Les familles de pronoms",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Pronominalisation",
+       "text": "Remplacement d’un groupe nominal, d’un infinitif ou d’une proposition par un pronom, pour éviter une répétition."
+      },
+      {
+       "type": "tableau",
+       "title": "Six familles",
+       "rows": [
+        [
+         "Famille",
+         "Exemples",
+         "Phrase"
+        ],
+        [
+         "personnels",
+         "je, il, le, lui, en, y",
+         "Le car arrive, je le vois."
+        ],
+        [
+         "démonstratifs",
+         "celui, celle, ceci, cela",
+         "Mon sac est lourd, celui de Paul est léger."
+        ],
+        [
+         "possessifs",
+         "le mien, la tienne, les leurs",
+         "Ta note est bonne, la mienne aussi."
+        ],
+        [
+         "relatifs",
+         "qui, que, dont, où, lequel",
+         "Le livre dont je parle est neuf."
+        ],
+        [
+         "indéfinis",
+         "chacun, plusieurs, aucun, tout",
+         "Les élèves sortent, plusieurs courent."
+        ],
+        [
+         "interrogatifs",
+         "qui, que, lequel",
+         "Lequel choisis-tu ?"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Choisir le relatif",
+       "text": "Relie : « Voici le film. Je t’ai parlé de ce film. »",
+       "items": [
+        "Le mot répété est « film ».",
+        "On dit « parler de quelque chose » : le complément commence par « de ».",
+        "Le relatif qui remplace « de + nom » est « dont » : « Voici le film dont je t’ai parlé. »"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Remplacer une proposition",
+       "text": "Remplace la proposition : « Je sais que tu viendras. »",
+       "items": [
+        "« Que tu viendras » est COD du verbe « savoir ».",
+        "Une proposition se remplace par le pronom neutre « le ».",
+        "« Je le sais. »"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Le pronom prend le genre et le nombre du nom remplacé : « ma sœur et celle de Paul », « mes frères et ceux de Paul »."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -2270,7 +3423,8 @@
     "Le, la, les remplacent un COD ; lui et leur remplacent « à » + personne.",
     "Y remplace « à » + chose ou un lieu ; en remplace « de » + chose ou une quantité.",
     "« Leur » devant un verbe ne prend jamais de s.",
-    "Un pronom doit avoir un seul antécédent possible."
+    "Un pronom doit avoir un seul antécédent possible.",
+    "Un pronom peut être personnel, démonstratif, possessif, relatif, indéfini ou interrogatif."
    ],
    "glossaire": [
     {
@@ -2336,6 +3490,20 @@
      "feedback": "« Du poisson » contient un article partitif : le pronom qui reprend cette quantité est « en »."
     },
     {
+     "id": "fr-coordination-pronoms-13",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Dans « Ton vélo est rouge, le mien est noir », quelle est la famille de « le mien » ?",
+     "points": 1,
+     "options": [
+      "pronom possessif",
+      "pronom démonstratif",
+      "pronom relatif"
+     ],
+     "answer": 0,
+     "feedback": "« Le mien » remplace « mon vélo » : il indique à qui appartient l’objet."
+    },
+    {
      "id": "fr-coordination-pronoms-5",
      "niveau": 2,
      "kind": "choice",
@@ -2397,6 +3565,15 @@
      "points": 1,
      "answer": 1,
      "feedback": "« Elle » peut désigner Awa ou Sita. Il faut répéter le prénom."
+    },
+    {
+     "id": "fr-coordination-pronoms-14",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "« Voici l’outil … j’ai besoin. » Complète avec le pronom relatif qui convient.",
+     "points": 2,
+     "answer": "dont",
+     "feedback": "On a besoin de quelque chose. Le complément introduit par « de » est remplacé par « dont »."
     },
     {
      "id": "fr-coordination-pronoms-10",
@@ -2556,6 +3733,10 @@
         [
          "leur / leurs",
          "devant un verbe, « leur » est invariable"
+        ],
+        [
+         "parce que / par ce que",
+         "« parce que » se remplace par « car » ; « par ce que » signifie « par la chose que »"
         ]
        ]
       },
@@ -2572,6 +3753,16 @@
       {
        "type": "attention",
        "text": "Un test s’applique dans toute la phrase, pas sur le mot seul. Relis la phrase entière après le remplacement."
+      },
+      {
+       "type": "exemple",
+       "title": "Un ou trois mots ?",
+       "text": "Complète : « Il est surpris (parce que/par ce que) tu racontes. »",
+       "items": [
+        "« Il est surpris car tu racontes » change le sens de la phrase.",
+        "On peut dire : « par les choses que tu racontes ».",
+        "On écrit donc en trois mots : « Il est surpris par ce que tu racontes. »"
+       ]
       }
      ]
     },
@@ -2848,6 +4039,20 @@
      "feedback": "C’est un déterminant placé devant le nom pluriel « jours »."
     },
     {
+     "id": "fr-homophones-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Dans quelle phrase faut-il écrire « par ce que » en trois mots ?",
+     "points": 2,
+     "options": [
+      "Je reste à la maison … la pluie tombe encore.",
+      "Je suis touché … tu viens de dire.",
+      "Il court … le car part."
+     ],
+     "answer": 1,
+     "feedback": "On est touché « par la chose que » tu viens de dire. Les autres phrases donnent une cause : « car » y convient."
+    },
+    {
      "id": "fr-homophones-11",
      "niveau": 3,
      "kind": "choice",
@@ -2948,8 +4153,12 @@
      "contenu": "un adverbe en -ment à partir d’un adjectif"
     },
     {
-     "verbe": "Distinguer",
-     "contenu": "adverbe et adjectif"
+     "verbe": "Classer",
+     "contenu": "les adverbes selon leur sens"
+    },
+    {
+     "verbe": "Identifier",
+     "contenu": "un groupe adverbial et sa fonction"
     },
     {
      "verbe": "Employer",
@@ -3159,6 +4368,108 @@
        ]
       }
      ]
+    },
+    {
+     "title": "Sens, groupe et fonction de l’adverbe",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Classer les adverbes par le sens",
+       "rows": [
+        [
+         "Valeur",
+         "Exemples"
+        ],
+        [
+         "manière",
+         "bien, vite, doucement"
+        ],
+        [
+         "temps",
+         "hier, bientôt, souvent"
+        ],
+        [
+         "lieu",
+         "ici, dehors, partout"
+        ],
+        [
+         "quantité, intensité",
+         "beaucoup, très, trop"
+        ],
+        [
+         "affirmation, doute",
+         "certainement, peut-être"
+        ],
+        [
+         "négation",
+         "ne … pas, ne … jamais"
+        ],
+        [
+         "interrogation",
+         "quand, comment, pourquoi"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Groupe adverbial",
+       "text": "Groupe dont le mot principal est un adverbe : « très lentement », « assez souvent », « conformément à la règle »."
+      },
+      {
+       "type": "tableau",
+       "title": "Ce qui complète l’adverbe",
+       "rows": [
+        [
+         "Expansion",
+         "Exemple"
+        ],
+        [
+         "un autre adverbe placé devant",
+         "trop vite, bien plus souvent"
+        ],
+        [
+         "un groupe avec préposition placé derrière",
+         "contrairement à son frère, loin du village"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Les fonctions de l’adverbe",
+       "rows": [
+        [
+         "Fonction",
+         "Exemple"
+        ],
+        [
+         "complément circonstanciel du verbe",
+         "Il arrivera demain."
+        ],
+        [
+         "modificateur d’un adjectif ou d’un adverbe",
+         "Elle est très calme."
+        ],
+        [
+         "modificateur de toute la phrase",
+         "Heureusement, personne n’est blessé."
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Analyser un groupe adverbial",
+       "text": "« Il travaille beaucoup plus sérieusement. » Analyse le groupe « beaucoup plus sérieusement ».",
+       "items": [
+        "Le mot principal est « sérieusement » : c’est un adverbe de manière.",
+        "« Plus » modifie « sérieusement », et « beaucoup » modifie « plus ».",
+        "Tout le groupe précise le verbe « travaille » : il est complément circonstanciel de manière."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un adverbe sans -ment reste un adverbe : « hier », « ici », « trop ». À l’inverse, « monument » et « bâtiment » sont des noms."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -3166,7 +4477,8 @@
     "-ent donne souvent -emment ; -ant donne -amment.",
     "Le comparatif compare deux éléments, le superlatif situe dans un groupe.",
     "Bien donne mieux et le mieux ; bon donne meilleur.",
-    "Un superlatif juste précise toujours le groupe observé."
+    "Un superlatif juste précise toujours le groupe observé.",
+    "Un groupe adverbial a un adverbe pour mot principal."
    ],
    "glossaire": [
     {
@@ -3232,6 +4544,20 @@
      "feedback": "« Aussi … que » met deux manières d’écrire au même niveau."
     },
     {
+     "id": "fr-adverbe-13",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quelle est la valeur de l’adverbe dans « Les enfants jouent dehors » ?",
+     "points": 1,
+     "options": [
+      "le temps",
+      "la manière",
+      "le lieu"
+     ],
+     "answer": 2,
+     "feedback": "« Dehors » répond à la question « où ? ». Il indique donc le lieu."
+    },
+    {
      "id": "fr-adverbe-5",
      "niveau": 2,
      "kind": "choice",
@@ -3288,6 +4614,15 @@
      "feedback": "On dit « il parle peu », puis « il parle moins que toi »."
     },
     {
+     "id": "fr-adverbe-14",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "« Elle répond assez rarement. » Quel est l’adverbe principal du groupe « assez rarement » ?",
+     "points": 2,
+     "answer": "rarement",
+     "feedback": "« Assez » précise seulement le degré de « rarement ». On peut le supprimer : « Elle répond rarement. »"
+    },
+    {
      "id": "fr-adverbe-10",
      "niveau": 3,
      "kind": "choice",
@@ -3327,6 +4662,20 @@
       "Issa la répare aussi vite que Jean : les durées sont égales.",
       "Paul la répare le moins vite des trois : 15 min est la durée la plus longue."
      ]
+    },
+    {
+     "id": "fr-adverbe-15",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Dans quelle phrase l’adverbe porte-t-il sur toute la phrase ?",
+     "points": 2,
+     "options": [
+      "Malheureusement, le pont a cédé.",
+      "Le pont a cédé très brusquement ce matin.",
+      "Le pont est trop étroit."
+     ],
+     "answer": 0,
+     "feedback": "« Malheureusement » exprime l’avis de celui qui parle sur tout l’événement. Dans les autres phrases, l’adverbe précise un seul mot."
     }
    ],
    "evaluation": {
@@ -3396,12 +4745,16 @@
      "contenu": "idées principales et exemples"
     },
     {
+     "verbe": "Répondre",
+     "contenu": "à des consignes de compréhension et de vocabulaire"
+    },
+    {
      "verbe": "Reformuler",
      "contenu": "dans l’ordre du texte, sans avis personnel"
     },
     {
      "verbe": "Respecter",
-     "contenu": "une longueur imposée"
+     "contenu": "la longueur et la marge données par la consigne"
     }
    ],
    "situation": "Le club de lecture affiche chaque semaine un article long. Peu d’élèves le lisent en entier. On te demande d’en écrire une version trois fois plus courte, sans trahir l’auteur. Que garder et que supprimer ?",
@@ -3509,12 +4862,12 @@
       {
        "type": "exemple",
        "title": "Résumer au tiers",
-       "text": "Résume ce texte de 129 mots au tiers, avec une tolérance de 10 %.",
+       "text": "Résume ce texte de 129 mots au tiers. Ici, on choisit une marge de 10 %.",
        "items": [
         "Longueur visée : 129 ÷ 3 ≈ 43 mots, soit environ 39 à 47 mots.",
         "On supprime l’image du commerçant et les exemples de la consigne, de la virgule et des dates.",
         "Résumé : « Veiller toute la nuit avant un examen est une erreur. En effet, le sommeil fixe les leçons et la fatigue réduit l’attention. Même si veiller rassure, mieux vaut travailler régulièrement et se coucher tôt : le courage consiste à commencer à temps. »",
-        "Ce résumé compte 42 mots : il est dans la tolérance."
+        "Ce résumé compte 42 mots : il est dans la marge."
        ]
       },
       {
@@ -3582,6 +4935,55 @@
        "text": "Recopier les phrases du texte bout à bout n’est pas résumer. Garde les mots-clés, mais refais les phrases."
       }
      ]
+    },
+    {
+     "title": "Le sujet de résumé",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "En composition française, le second sujet propose un texte argumentatif d’environ 200 à 300 mots. Tu réponds d’abord à quelques consignes de compréhension et de vocabulaire, puis tu résumes le texte au tiers."
+      },
+      {
+       "type": "tableau",
+       "title": "Un exemple de répartition sur 20 points",
+       "rows": [
+        [
+         "Travail",
+         "Points",
+         "Conseil"
+        ],
+        [
+         "compréhension et vocabulaire",
+         "6",
+         "répondre par une phrase, avec un indice du texte"
+        ],
+        [
+         "résumé",
+         "14",
+         "soigner les idées, l’ordre, la reformulation et la longueur"
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "La marge se lit sur le sujet",
+       "text": "La consigne indique le nombre de mots et l’écart permis. Les exercices de ce livre prennent souvent 10 % en plus ou en moins. Le jour d’une épreuve, seul l’écart écrit sur le sujet compte."
+      },
+      {
+       "type": "exemple",
+       "title": "Calculer la longueur",
+       "text": "Un texte compte 270 mots. On le résume au tiers. La consigne accepte 9 mots en plus ou en moins. Quelle longueur viser ?",
+       "items": [
+        "270 ÷ 3 = 90 mots.",
+        "Minimum : 90 − 9 = 81. Maximum : 90 + 9 = 99.",
+        "On vise 90 mots et on s’arrête entre 81 et 99."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Commence par les consignes de compréhension : elles t’aident à trouver la thèse que le résumé devra garder."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -3589,7 +4991,8 @@
     "Il supprime les exemples, les images et les répétitions.",
     "Il suit l’ordre du texte et n’ajoute aucun avis.",
     "Calcule la longueur visée avant d’écrire, puis compte tes mots.",
-    "Mot générique, pronom, nominalisation et participe aident à raccourcir."
+    "Mot générique, pronom, nominalisation et participe aident à raccourcir.",
+    "La marge acceptée est celle qui est écrite dans la consigne."
    ],
    "glossaire": [
     {
@@ -3725,6 +5128,15 @@
      "feedback": "L’, arbre, donne, de, l’, ombre : six mots."
     },
     {
+     "id": "fr-resume-14",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Un texte de 285 mots doit être résumé au tiers. La consigne accepte 10 mots en plus ou en moins. Quel est le nombre minimal de mots ?",
+     "points": 2,
+     "answer": "85",
+     "feedback": "285 ÷ 3 = 95 mots. On enlève les 10 mots de marge : 95 − 10 = 85."
+    },
+    {
      "id": "fr-resume-11",
      "niveau": 3,
      "kind": "choice",
@@ -3790,7 +5202,7 @@
       ]
      },
      {
-      "text": "Résume le texte au tiers, avec une tolérance de 10 %. Indique le nombre de mots.",
+      "text": "Résume le texte au tiers, avec une marge de 10 %. Indique le nombre de mots.",
       "points": 8,
       "solution": [
        "Longueur visée : 95 ÷ 3 ≈ 32 mots.",
@@ -3833,7 +5245,11 @@
     },
     {
      "verbe": "Prendre",
-     "contenu": "la parole devant un groupe"
+     "contenu": "la parole devant un groupe avec un vocabulaire précis"
+    },
+    {
+     "verbe": "Organiser",
+     "contenu": "un débat, de la présentation des participants à la synthèse"
     },
     {
      "verbe": "Participer",
@@ -4056,6 +5472,35 @@
       {
        "type": "attention",
        "text": "Le modérateur ne défend pas son camp. S’il veut donner son avis, il confie d’abord son rôle à un autre."
+      },
+      {
+       "type": "liste",
+       "title": "Ouvrir et fermer le débat",
+       "items": [
+        "Pour ouvrir : saluer, annoncer la question, présenter chaque participant par son nom et sa position, rappeler les règles.",
+        "Pour relancer : « Que répondez-vous à cet argument ? »",
+        "Pour fermer : résumer les accords et les désaccords, remercier, annoncer une suite."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Faire une synthèse",
+       "text": "Deux élèves veulent des poubelles neuves, deux autres veulent d’abord des affiches. Rédige la synthèse.",
+       "items": [
+        "On rassemble ce qui est commun : tous veulent une cour plus propre.",
+        "On nomme le désaccord sans juger : le moyen à choisir en premier.",
+        "« Tous souhaitent une cour propre. Les uns proposent des poubelles, les autres une campagne d’affichage. Le groupe suggère de commencer par les affiches, qui coûtent moins cher. »"
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Préparer le vocabulaire du thème",
+       "items": [
+        "Note dix mots liés au thème : pour l’eau, « borne », « potable », « facture ».",
+        "Vérifie leur sens dans un dictionnaire.",
+        "Classe-les : mots pour défendre, mots pour critiquer.",
+        "Emploie chacun dans une phrase avant le débat."
+       ]
       }
      ]
     }
@@ -4198,6 +5643,20 @@
      "feedback": "Ses notes servent au bilan commun. Elles doivent rendre compte de tous les avis."
     },
     {
+     "id": "fr-expose-debat-13",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Un débat s’achève sans accord. Quelle synthèse est fidèle ?",
+     "points": 2,
+     "options": [
+      "Le débat n’a servi à rien.",
+      "Les deux camps gardent leur avis, mais tous veulent un essai d’un mois.",
+      "Finalement, le premier camp avait raison et le second a perdu son temps."
+     ],
+     "answer": 1,
+     "feedback": "Une synthèse rapporte les positions et le point commun. Elle ne juge pas et ne désigne pas de gagnant."
+    },
+    {
      "id": "fr-expose-debat-10",
      "niveau": 3,
      "kind": "choice",
@@ -4288,6 +5747,487 @@
    }
   },
   {
+   "id": "bepc-fr-communication",
+   "title": "Types de communication, oral, écrit et registres",
+   "theme": "T3 · Communiquer et rapporter un fait",
+   "series": [],
+   "refs": [
+    "D12-P13-01"
+   ],
+   "lessons": [],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Identifier",
+     "contenu": "les types de communication selon le sens utilisé"
+    },
+    {
+     "verbe": "Distinguer",
+     "contenu": "les marques de l’oral et celles de l’écrit"
+    },
+    {
+     "verbe": "Adapter",
+     "contenu": "le registre de langue à la situation"
+    },
+    {
+     "verbe": "Employer",
+     "contenu": "les modalités du discours selon l’intention"
+    }
+   ],
+   "situation": "À Bondoukou, Rokia reçoit trois messages en une heure : la sonnerie du collège, un panneau « Sens interdit » et une note vocale de sa cousine : « Euh… tu viens ou pas ? » Elle doit en faire un compte rendu écrit à son professeur. Que doit-elle changer ?",
+   "sections": [
+    {
+     "title": "Les types de communication",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Communication",
+       "text": "Échange d’un message entre un émetteur et un récepteur, par un moyen que le récepteur peut percevoir."
+      },
+      {
+       "type": "tableau",
+       "title": "Un sens pour chaque message",
+       "rows": [
+        [
+         "Type",
+         "Sens utilisé",
+         "Exemple"
+        ],
+        [
+         "auditive",
+         "l’ouïe",
+         "une sonnerie, un discours à la radio"
+        ],
+        [
+         "visuelle",
+         "la vue",
+         "un panneau, une affiche, un geste"
+        ],
+        [
+         "tactile",
+         "le toucher",
+         "l’écriture braille, une poignée de main"
+        ],
+        [
+         "olfactive",
+         "l’odorat",
+         "l’odeur ajoutée au gaz pour signaler une fuite"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Avec ou sans mots",
+       "rows": [
+        [
+         "Communication",
+         "Moyen",
+         "Exemple"
+        ],
+        [
+         "verbale",
+         "la langue, parlée ou écrite",
+         "une lettre, un appel"
+        ],
+        [
+         "non verbale",
+         "gestes, images, sons, couleurs",
+         "un feu rouge, un sourire"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Classer un message",
+       "text": "Un arbitre siffle puis montre un carton jaune. De quels types de communication s’agit-il ?",
+       "items": [
+        "Le coup de sifflet s’entend : communication auditive.",
+        "Le carton se voit : communication visuelle.",
+        "Aucun mot n’est prononcé : la communication est non verbale."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un même message peut combiner plusieurs types. Une vidéo est à la fois visuelle et auditive."
+      }
+     ]
+    },
+    {
+     "title": "Les marques de l’oral et de l’écrit",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Deux façons de dire la même chose",
+       "rows": [
+        [
+         "À l’oral",
+         "À l’écrit"
+        ],
+        [
+         "hésitations, répétitions : euh, ben, enfin",
+         "phrases construites et complètes"
+        ],
+        [
+         "le « ne » disparaît souvent : je sais pas",
+         "la négation est entière : je ne sais pas"
+        ],
+        [
+         "reprise du sujet : mon frère, il dort",
+         "sujet simple : mon frère dort"
+        ],
+        [
+         "l’intonation montre la question : tu viens ?",
+         "l’inversion ou « est-ce que » : viens-tu ?"
+        ],
+        [
+         "gestes et regard complètent le message",
+         "la ponctuation et les mots remplacent les gestes"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Passer de l’oral à l’écrit",
+       "items": [
+        "Supprime les hésitations et les répétitions.",
+        "Rétablis « ne » et les syllabes avalées : « y a » devient « il y a ».",
+        "Remplace les gestes par des mots précis : « là-bas » devient « près du portail ».",
+        "Ponctue et vérifie les accords."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Récrire une note vocale",
+       "text": "« Euh, ta moto, elle marche pas, hein, y a plus d’essence. » Écris ce message pour un compte rendu.",
+       "items": [
+        "On supprime « euh » et « hein ».",
+        "On enlève la reprise : « ta moto, elle » devient « ta moto ».",
+        "On rétablit les mots absents : « Ta moto ne marche pas, car il n’y a plus d’essence. »"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "L’oral n’est pas un écrit raté. Il a ses propres règles. Un exposé oral peut aussi être très soigné."
+      }
+     ]
+    },
+    {
+     "title": "Les registres et les modalités du discours",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Trois registres",
+       "rows": [
+        [
+         "Registre",
+         "Vocabulaire",
+         "Phrase",
+         "Exemple"
+        ],
+        [
+         "familier",
+         "mots relâchés",
+         "« ne » absent, mots coupés",
+         "J’ai pas pigé."
+        ],
+        [
+         "standard",
+         "mots connus de tous",
+         "complète et simple",
+         "Je n’ai pas compris."
+        ],
+        [
+         "soutenu",
+         "mots choisis",
+         "construite avec soin",
+         "Je n’ai pas saisi le sens de vos propos."
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Modalité du discours",
+       "text": "Attitude que celui qui parle adopte envers son interlocuteur ou envers ce qu’il dit."
+      },
+      {
+       "type": "tableau",
+       "title": "Ce que je fais en parlant",
+       "rows": [
+        [
+         "Modalité",
+         "Intention",
+         "Exemple"
+        ],
+        [
+         "assertion",
+         "affirmer ou nier",
+         "Le puits est à sec."
+        ],
+        [
+         "interrogation",
+         "demander",
+         "Le puits est-il à sec ?"
+        ],
+        [
+         "injonction",
+         "faire agir",
+         "Creusez un autre puits."
+        ],
+        [
+         "exclamation",
+         "montrer une émotion",
+         "Quel malheur, ce puits à sec !"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Ce que je pense de ce que je dis",
+       "rows": [
+        [
+         "Nuance",
+         "Moyens",
+         "Exemple"
+        ],
+        [
+         "certitude",
+         "assurément, je sais que",
+         "Il viendra, c’est sûr."
+        ],
+        [
+         "doute, possibilité",
+         "peut-être, pouvoir, conditionnel",
+         "Il viendrait demain."
+        ],
+        [
+         "obligation",
+         "devoir, il faut que",
+         "Il doit venir."
+        ],
+        [
+         "souhait",
+         "pourvu que, j’espère que",
+         "Pourvu qu’il vienne !"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Une intention, plusieurs formes",
+       "text": "Dis de trois façons à un camarade de fermer la porte.",
+       "items": [
+        "Injonction directe : « Ferme la porte. »",
+        "Question polie : « Peux-tu fermer la porte ? » La forme est interrogative, mais on veut faire agir.",
+        "Assertion : « Il fait froid avec cette porte ouverte. » Le camarade comprend la demande."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "La forme d’une phrase et l’intention peuvent être différentes. Demande-toi toujours ce que la personne cherche à obtenir."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "On distingue la communication auditive, visuelle, tactile et olfactive.",
+    "L’oral hésite, répète et montre ; l’écrit construit, ponctue et précise.",
+    "Le registre familier, standard ou soutenu dépend de la situation.",
+    "Affirmer, demander, faire agir et s’exclamer sont quatre modalités."
+   ],
+   "glossaire": [
+    {
+     "mot": "Non verbal",
+     "sens": "Qui communique sans mots : geste, image, son, couleur."
+    },
+    {
+     "mot": "Intonation",
+     "sens": "Mouvement de la voix qui monte ou descend dans la phrase."
+    },
+    {
+     "mot": "Injonction",
+     "sens": "Parole qui cherche à faire agir : ordre, conseil, prière."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "fr-communication-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Un aveugle lit un livre en braille. De quel type de communication s’agit-il ?",
+     "points": 1,
+     "options": [
+      "olfactive",
+      "auditive",
+      "tactile"
+     ],
+     "answer": 2,
+     "feedback": "Le braille se lit avec les doigts : c’est le sens du toucher."
+    },
+    {
+     "id": "fr-communication-2",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quelle phrase appartient au registre soutenu ?",
+     "points": 1,
+     "options": [
+      "Veuillez patienter quelques instants.",
+      "Attends un peu, j’arrive tout de suite, promis.",
+      "Bouge pas, j’arrive."
+     ],
+     "answer": 0,
+     "feedback": "Le vouvoiement et la formule « veuillez » marquent le soin. « Bouge pas » a perdu son « ne »."
+    },
+    {
+     "id": "fr-communication-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Un panneau de sens interdit est un message verbal.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "Ce panneau emploie une forme et des couleurs, sans aucun mot. La communication est non verbale."
+    },
+    {
+     "id": "fr-communication-4",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "« Taisez-vous. » Cette phrase cherche à faire agir. Quel nom donne-t-on à cette modalité : assertion, interrogation, injonction ou exclamation ?",
+     "points": 1,
+     "answer": "injonction",
+     "feedback": "L’impératif exprime un ordre. L’ordre, le conseil et la prière sont des injonctions."
+    },
+    {
+     "id": "fr-communication-5",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quelle phrase porte le plus de marques de l’oral ?",
+     "points": 2,
+     "options": [
+      "Où ton sac se trouve-t-il donc ce matin ?",
+      "Ben, ton sac, il est où ?",
+      "Je ne trouve pas ton sac."
+     ],
+     "answer": 1,
+     "feedback": "« Ben », la reprise « ton sac, il » et la question par l’intonation sont des marques de l’oral."
+    },
+    {
+     "id": "fr-communication-6",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Récris à l’écrit standard : « Il vient pas. » Complète : « Il … vient pas. »",
+     "points": 2,
+     "answer": "ne",
+     "feedback": "À l’oral, « ne » disparaît souvent. À l’écrit, la négation est entière : « ne … pas »."
+    },
+    {
+     "id": "fr-communication-7",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "« Pourrais-tu m’aider à porter ce seau ? » Quelle est l’intention de celui qui parle ?",
+     "points": 2,
+     "options": [
+      "Vérifier la force de l’autre",
+      "Exprimer sa surprise devant le seau",
+      "Obtenir de l’aide"
+     ],
+     "answer": 2,
+     "feedback": "La phrase a la forme d’une question, mais elle demande une action. C’est une façon polie de faire agir."
+    },
+    {
+     "id": "fr-communication-8",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "« Il se peut que la route soit coupée » exprime une certitude.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "« Il se peut que » présente le fait comme possible. Pour une certitude, on dirait : « La route est coupée. »"
+    },
+    {
+     "id": "fr-communication-9",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Tu écris au maire pour demander un terrain de jeu. Quelle phrase convient ?",
+     "points": 2,
+     "options": [
+      "Nous vous serions reconnaissants d’étudier notre demande.",
+      "Monsieur le maire, on veut un terrain, et vite, hein !",
+      "Tu nous donnes un terrain ou pas ?"
+     ],
+     "answer": 0,
+     "feedback": "Une lettre à une autorité demande le vouvoiement et un registre soutenu. « On veut » et le tutoiement ne conviennent pas."
+    },
+    {
+     "id": "fr-communication-10",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Une radio annonce : « Le pont serait fermé dès lundi. » Que signifie le conditionnel ?",
+     "points": 2,
+     "options": [
+      "La fermeture est une obligation pour lundi.",
+      "La nouvelle n’est pas confirmée.",
+      "Le journaliste souhaite cette fermeture."
+     ],
+     "answer": 1,
+     "feedback": "Ici, le conditionnel marque la prudence : le journaliste rapporte une information qu’il n’a pas vérifiée."
+    },
+    {
+     "id": "fr-communication-11",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Récris ce message oral en registre standard, pour un compte rendu : « Ouais, euh, le prof il est pas là, du coup y a pas cours, quoi. »",
+     "points": 5,
+     "solution": [
+      "On supprime « ouais », « euh », « du coup » et « quoi ».",
+      "On remplace « prof » par « professeur » et on enlève la reprise « il ».",
+      "On rétablit « ne » et « il y a ».",
+      "Exemple : « Le professeur est absent. Il n’y a donc pas cours. »"
+     ]
+    }
+   ],
+   "evaluation": {
+    "contexte": "Au collège de Bouna, un orage a coupé l’électricité. Un élève envoie ce message vocal : « Ben les gars, y a plus de courant, hein. Venez pas en salle info, c’est tout noir ! » La surveillante, elle, agite une cloche et colle une affiche.",
+    "minutes": 40,
+    "questions": [
+     {
+      "text": "Relève les trois moyens de communication employés et donne le type de chacun.",
+      "points": 4,
+      "solution": [
+       "Le message vocal : communication auditive et verbale.",
+       "La cloche : communication auditive et non verbale.",
+       "L’affiche : communication visuelle. Un point par type exact, un point pour la distinction verbal ou non verbal."
+      ]
+     },
+     {
+      "text": "Relève quatre marques de l’oral dans le message de l’élève.",
+      "points": 4,
+      "solution": [
+       "« Ben » et « hein » : mots d’appui.",
+       "« Y a » pour « il y a ».",
+       "« Venez pas » : absence de « ne ».",
+       "« Info », mot coupé, ou « les gars », tournure familière. Un point par marque."
+      ]
+     },
+     {
+      "text": "Donne la modalité de « Venez pas en salle info » et de « c’est tout noir ! ».",
+      "points": 4,
+      "solution": [
+       "« Venez pas » : injonction, car l’élève veut empêcher une action.",
+       "« C’est tout noir ! » : exclamation, car il exprime une réaction.",
+       "Deux points par réponse justifiée."
+      ]
+     },
+     {
+      "text": "Rédige le texte de l’affiche de la surveillante, en registre standard : quatre phrases, avec au moins deux modalités différentes.",
+      "points": 8,
+      "solution": [
+       "Exemple : « Le courant est coupé depuis ce matin. La salle informatique est fermée. Ne vous y rendez pas. Les cours reprendront dès le retour de l’électricité. »",
+       "Assertion : les phrases qui informent. Injonction : « Ne vous y rendez pas. »",
+       "Contenu (3 points), modalités (2 points), registre et langue (3 points)."
+      ]
+     }
+    ]
+   }
+  },
+  {
    "id": "bepc-fr-accords",
    "title": "Les accords du verbe et du participe passé",
    "theme": "T3 · Communiquer et rapporter un fait",
@@ -4307,7 +6247,15 @@
     },
     {
      "verbe": "Accorder",
+     "contenu": "l’adjectif, « même », « tout » et « tel »"
+    },
+    {
+     "verbe": "Accorder",
      "contenu": "le participe passé employé avec être ou avoir"
+    },
+    {
+     "verbe": "Accorder",
+     "contenu": "le participe passé des verbes pronominaux"
     },
     {
      "verbe": "Traiter",
@@ -4476,6 +6424,163 @@
        "text": "Ne change une forme que si tu peux nommer la règle. Une correction faite au hasard ajoute souvent une faute."
       }
      ]
+    },
+    {
+     "title": "Accorder l’adjectif, « même », « tout » et « tel »",
+     "blocks": [
+      {
+       "type": "propriete",
+       "title": "Un adjectif pour plusieurs noms",
+       "text": "L’adjectif qui qualifie plusieurs noms se met au pluriel. Si un seul de ces noms est masculin, l’adjectif prend le masculin pluriel : « une jupe et un pagne neufs »."
+      },
+      {
+       "type": "tableau",
+       "title": "« Même »",
+       "rows": [
+        [
+         "Nature",
+         "Accord",
+         "Exemple"
+        ],
+        [
+         "déterminant devant un nom",
+         "avec le nom",
+         "les mêmes erreurs"
+        ],
+        [
+         "joint à un pronom",
+         "avec le pronom",
+         "elles-mêmes"
+        ],
+        [
+         "adverbe : aussi, jusqu’à",
+         "invariable",
+         "Même les anciens dansaient."
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "« Tout »",
+       "rows": [
+        [
+         "Nature",
+         "Accord",
+         "Exemple"
+        ],
+        [
+         "déterminant : chaque, la totalité",
+         "avec le nom",
+         "toutes les maisons"
+        ],
+        [
+         "pronom",
+         "avec le nom remplacé",
+         "Elles sont toutes venues."
+        ],
+        [
+         "adverbe : entièrement",
+         "invariable, sauf devant un féminin commençant par une consonne ou un h aspiré",
+         "des murs tout blancs, une robe toute blanche"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "« Tel »",
+       "rows": [
+        [
+         "Emploi",
+         "Accord",
+         "Exemple"
+        ],
+        [
+         "tel que",
+         "avec le nom placé avant",
+         "des villes telles que Man et Daloa"
+        ],
+        [
+         "tel quel",
+         "avec le nom",
+         "Laisse les chaises telles quelles."
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "« Tout » adverbe",
+       "text": "Complète avec « tout » : « Awa est … émue, sa sœur est … pâle. »",
+       "items": [
+        "Dans les deux cas, « tout » signifie « entièrement » : c’est un adverbe.",
+        "« Émue » commence par une voyelle : « tout émue ».",
+        "« Pâle » est féminin et commence par une consonne : « toute pâle »."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "« Même » peut-il se déplacer après le nom ? « Les anciens même dansaient » garde le sens de « aussi » : c’est un adverbe, sans s. « Les mêmes erreurs » signifie « des erreurs semblables » : on accorde."
+      }
+     ]
+    },
+    {
+     "title": "Le participe passé des verbes pronominaux",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Verbe pronominal",
+       "text": "Verbe employé avec un pronom de la même personne que le sujet : je me lave, ils se parlent. Aux temps composés, il prend toujours « être »."
+      },
+      {
+       "type": "tableau",
+       "title": "Trois cas",
+       "rows": [
+        [
+         "Cas",
+         "Accord",
+         "Exemple"
+        ],
+        [
+         "verbe toujours pronominal, ou de sens passif",
+         "avec le sujet",
+         "Elles se sont enfuies. Les mangues se sont bien vendues."
+        ],
+        [
+         "« se » est COD",
+         "avec « se », donc avec le sujet",
+         "Elle s’est lavée."
+        ],
+        [
+         "« se » est COI",
+         "avec le COD placé avant, sinon pas d’accord",
+         "Elles se sont parlé. Elle s’est lavé les mains."
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Trouver l’accord",
+       "items": [
+        "Le verbe existe-t-il sans « se » ? Sinon, accorde avec le sujet.",
+        "S’il existe, remplace « être » par « avoir » et demande : qui ? quoi ? à qui ?",
+        "« Se » répond à « qui ? » : accorde.",
+        "« Se » répond à « à qui ? » : cherche un COD placé avant. S’il n’y en a pas, n’accorde pas."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Deux phrases voisines",
+       "text": "Accorde : « Elles se sont (regarder). Elles se sont (sourire). »",
+       "items": [
+        "Elles ont regardé qui ? Elles-mêmes : « se » est COD. On écrit « regardées ».",
+        "Elles ont souri à qui ? À elles-mêmes : « se » est COI. On écrit « souri ».",
+        "« Elles se sont regardées. Elles se sont souri. »"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "« Elle s’est coupée » et « Elle s’est coupé le doigt » : dans la seconde phrase, le COD « le doigt » est placé après, donc on n’accorde pas."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -4483,7 +6588,9 @@
     "Avec être, le participe s’accorde avec le sujet.",
     "Avec avoir, il s’accorde avec le COD placé avant le verbe.",
     "Avec « en » COD, il reste en général invariable.",
-    "Relis en quatre passages, un type d’accord à la fois."
+    "Relis en quatre passages, un type d’accord à la fois.",
+    "Un adjectif qui qualifie des noms masculins et féminins se met au masculin pluriel.",
+    "Pour un verbe pronominal, demande si « se » est COD ou COI."
    ],
    "glossaire": [
     {
@@ -4497,6 +6604,10 @@
     {
      "mot": "Sujet inversé",
      "sens": "Sujet placé après le verbe."
+    },
+    {
+     "mot": "Verbe pronominal",
+     "sens": "Verbe accompagné d’un pronom qui renvoie au sujet : se laver, s’enfuir."
     }
    ],
    "exercices": [
@@ -4547,6 +6658,20 @@
      "points": 1,
      "answer": "volent",
      "feedback": "Qui est-ce qui vole ? Deux oiseaux. Le sujet inversé est au pluriel."
+    },
+    {
+     "id": "fr-accords-15",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "« Il porte une chemise et un pantalon … . » Quelle forme convient ?",
+     "points": 1,
+     "options": [
+      "blanches",
+      "blanche",
+      "blancs"
+     ],
+     "answer": 2,
+     "feedback": "L’adjectif qualifie un nom féminin et un nom masculin. Il se met au masculin pluriel."
     },
     {
      "id": "fr-accords-5",
@@ -4620,6 +6745,29 @@
      "feedback": "Le COD « qu’ » reprend « les pagnes », masculin pluriel, et il est placé avant le verbe."
     },
     {
+     "id": "fr-accords-16",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "« Sa voix est (tout) douce. » Écris le mot « tout » comme il convient.",
+     "points": 2,
+     "answer": "toute",
+     "feedback": "« Tout » signifie « entièrement ». Devant l’adjectif féminin « douce », qui commence par une consonne, il s’écrit « toute »."
+    },
+    {
+     "id": "fr-accords-17",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quelle phrase est correcte ?",
+     "points": 2,
+     "options": [
+      "Même les voisins ont aidé.",
+      "Mêmes les voisins ont aidé.",
+      "Les même voisins ont aidé."
+     ],
+     "answer": 0,
+     "feedback": "Au début de la phrase, « même » signifie « aussi » : il est adverbe et invariable. Entre « les » et un nom, il s’accorde : « les mêmes voisins »."
+    },
+    {
      "id": "fr-accords-11",
      "niveau": 3,
      "kind": "choice",
@@ -4668,6 +6816,29 @@
       "réparées : avec être (« ont été »), accord avec le sujet « les routes ».",
       "vu : COD « en », participe invariable."
      ]
+    },
+    {
+     "id": "fr-accords-18",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "« Les deux sœurs se sont (téléphoner) hier. » Écris le participe passé.",
+     "points": 2,
+     "answer": "téléphoné",
+     "feedback": "On téléphone à quelqu’un : « se » est COI. Il n’y a pas de COD placé avant, donc pas d’accord."
+    },
+    {
+     "id": "fr-accords-19",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Quelle phrase accorde bien le participe ?",
+     "points": 2,
+     "options": [
+      "Aya s’est blessée la main en jouant au handball.",
+      "Aya s’est blessée en jouant.",
+      "Aya et Sali se sont parlées."
+     ],
+     "answer": 1,
+     "feedback": "Aya a blessé qui ? Elle-même : « se » est COD, on accorde. Avec « la main » placé après, on écrit « blessé ». On parle à quelqu’un : « parlé » reste invariable."
     }
    ],
    "evaluation": {
@@ -4722,7 +6893,15 @@
     },
     {
      "verbe": "Construire",
-     "contenu": "un article avec titre, chapeau et corps"
+     "contenu": "le sens d’un article à partir de ses indices"
+    },
+    {
+     "verbe": "Rédiger",
+     "contenu": "un article avec surtitre, titre, chapeau et corps"
+    },
+    {
+     "verbe": "Choisir",
+     "contenu": "une position, témoin ou rapporteur, et une tonalité"
     },
     {
      "verbe": "Séparer",
@@ -4799,6 +6978,10 @@
         [
          "Partie",
          "Rôle"
+        ],
+        [
+         "Surtitre",
+         "placé au-dessus du titre, situer le sujet ou le lieu"
         ],
         [
          "Titre",
@@ -4922,6 +7105,93 @@
        "text": "Le conditionnel signale une information non confirmée : « Le montant des dégâts s’élèverait à… ». Il ne dispense pas de vérifier."
       }
      ]
+    },
+    {
+     "title": "Lire un article et choisir sa position",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Construire le sens d’un article",
+       "items": [
+        "Lis d’abord le surtitre, le titre, le chapeau et la photo.",
+        "Fais une hypothèse sur le sujet, puis vérifie-la dans le corps.",
+        "Relève les indices de lieu et de temps.",
+        "Suis l’ordre des faits grâce aux connecteurs : d’abord, puis, ensuite, enfin.",
+        "Dis si l’auteur informe seulement ou s’il juge."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Deux positions pour raconter",
+       "rows": [
+        [
+         "Position",
+         "Indices",
+         "Effet"
+        ],
+        [
+         "témoin",
+         "« je », « nous », ce que j’ai vu et entendu",
+         "récit vivant, vécu"
+        ],
+        [
+         "rapporteur",
+         "troisième personne, sources citées",
+         "récit distant, neutre"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "La tonalité de l’article",
+       "rows": [
+        [
+         "Tonalité",
+         "Moyens"
+        ],
+        [
+         "neutre",
+         "phrases déclaratives, chiffres, sources"
+        ],
+        [
+         "dramatique",
+         "verbes forts, phrases courtes"
+        ],
+        [
+         "humoristique",
+         "jeux de mots, comparaisons amusantes"
+        ],
+        [
+         "indignée",
+         "mots qui jugent, exclamations"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Changer de position",
+       "text": "« J’ai vu le toit s’envoler et j’ai crié. » Récris cette phrase comme un rapporteur.",
+       "items": [
+        "On abandonne « je » pour la troisième personne.",
+        "On attribue le fait à sa source : une élève présente.",
+        "« Une élève de 3e, présente dans la cour, a vu le toit s’envoler. »"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Écrire un surtitre",
+       "text": "Le titre est « Un toit arraché par l’orage ». Propose un surtitre.",
+       "items": [
+        "Le surtitre donne le cadre que le titre ne dit pas.",
+        "On indique le lieu et le domaine.",
+        "Surtitre : « Collège de Tabou – Intempéries »."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Ne mélange pas les deux positions dans un même article. Le lecteur ne saurait plus qui a vu quoi."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -4929,7 +7199,8 @@
     "L’essentiel vient en premier, dans le titre et le chapeau.",
     "Un fait se vérifie, un commentaire se discute, une rumeur s’écarte.",
     "Toute parole rapportée est attribuée à son auteur.",
-    "Après un verbe au passé, le futur devient conditionnel au discours indirect."
+    "Après un verbe au passé, le futur devient conditionnel au discours indirect.",
+    "Le témoin raconte ce qu’il a vu ; le rapporteur cite ses sources à la troisième personne."
    ],
    "glossaire": [
     {
@@ -4947,6 +7218,10 @@
     {
      "mot": "Brève",
      "sens": "Article très court qui donne l’essentiel d’un fait."
+    },
+    {
+     "mot": "Surtitre",
+     "sens": "Ligne placée au-dessus du titre pour situer le sujet."
     }
    ],
    "exercices": [
@@ -4997,6 +7272,20 @@
      "points": 1,
      "answer": "hier",
      "feedback": "« Hier » situe l’événement dans le temps ; « à Dabou » répond à « Où ? »."
+    },
+    {
+     "id": "fr-journal-13",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Où se place le surtitre d’un article ?",
+     "points": 1,
+     "options": [
+      "Entre deux colonnes du corps",
+      "Sous la signature",
+      "Au-dessus du titre"
+     ],
+     "answer": 2,
+     "feedback": "« Sur- » signifie « au-dessus ». Le surtitre précède le titre et situe le sujet."
     },
     {
      "id": "fr-journal-5",
@@ -5054,6 +7343,20 @@
      "points": 1,
      "answer": 0,
      "feedback": "« Selon » indique qui donne l’information. Le lecteur sait d’où elle vient."
+    },
+    {
+     "id": "fr-journal-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quelle phrase est écrite par un témoin ?",
+     "points": 2,
+     "options": [
+      "Nous avons entendu un craquement, puis j’ai couru.",
+      "Selon les pompiers, la charpente était très ancienne et fragile.",
+      "Un arbre est tombé mardi à Daloa."
+     ],
+     "answer": 0,
+     "feedback": "« Nous » et « je » montrent que l’auteur a vécu la scène. Les autres phrases restent à distance."
     },
     {
      "id": "fr-journal-10",
