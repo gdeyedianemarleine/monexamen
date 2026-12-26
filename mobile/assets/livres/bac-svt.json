@@ -24,19 +24,31 @@
    "habiletes": [
     {
      "verbe": "Identifier",
-     "contenu": "les manifestations d’une réaction émotionnelle"
+     "contenu": "quelques manifestations émotionnelles"
     },
     {
-     "verbe": "Décrire",
-     "contenu": "le trajet du message nerveux, du stimulus à la réponse"
+     "verbe": "Déterminer",
+     "contenu": "quelques causes de ces manifestations"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "la régulation nerveuse et hormonale des réactions"
+    },
+    {
+     "verbe": "Réaliser",
+     "contenu": "les schémas de synthèse, dont l’intégration neuro-hormonale"
+    },
+    {
+     "verbe": "Déduire",
+     "contenu": "les notions de réaction émotionnelle, de stress et d’intégration"
+    },
+    {
+     "verbe": "Proposer",
+     "contenu": "des moyens de gérer les émotions et le stress"
     },
     {
      "verbe": "Localiser",
-     "contenu": "les principales aires du cortex cérébral"
-    },
-    {
-     "verbe": "Interpréter",
-     "contenu": "un tracé d’électroencéphalogramme"
+     "contenu": "les principales aires cérébrales"
     }
    ],
    "situation": "À Yamoussoukro, Aya attend les résultats du concours. À l’appel de son nom, son cœur s’emballe, ses mains deviennent moites et elle pleure de joie. Son voisin, qui n’a rien passé, reste calme. Pourquoi le même son provoque-t-il des réactions si différentes ?",
@@ -195,6 +207,159 @@
      ]
     },
     {
+     "title": "Réguler, puis gérer ses émotions et son stress",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Quelques causes d’une réaction émotionnelle",
+       "rows": [
+        [
+         "Origine",
+         "Exemples"
+        ],
+        [
+         "Extérieure",
+         "Bruit, mauvaise nouvelle, victoire, danger, examen"
+        ],
+        [
+         "Intérieure",
+         "Souvenir, pensée, douleur, idée de l’avenir"
+        ]
+       ]
+      },
+      {
+       "type": "figure",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Hypothalamus"
+         },
+         {
+          "label": "Centres du bulbe et de la moelle épinière"
+         },
+         {
+          "label": "Nerfs sympathiques ou parasympathiques"
+         },
+         {
+          "label": "Cœur, vaisseaux, glandes"
+         }
+        ],
+        "cycle": false
+       },
+       "text": "Schéma de la régulation nerveuse : rapide et brève."
+      },
+      {
+       "type": "figure",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Hypothalamus : CRH"
+         },
+         {
+          "label": "Hypophyse : ACTH"
+         },
+         {
+          "label": "Corticosurrénales : cortisol"
+         },
+         {
+          "label": "Sang"
+         },
+         {
+          "label": "Organes : glucose et énergie disponibles"
+         }
+        ],
+        "cycle": false
+       },
+       "text": "Schéma de la régulation hormonale : plus lente et plus durable. L’hypothalamus agit sur l’hypophyse, qui agit sur les glandes surrénales."
+      },
+      {
+       "type": "definition",
+       "title": "Intégration neuro-hormonale",
+       "text": "C’est la coordination des messages nerveux et des hormones par l’hypothalamus. Il reçoit les informations du cerveau et du sang. Il commande ensuite les nerfs et les glandes pour donner une réponse d’ensemble."
+      },
+      {
+       "type": "tableau",
+       "title": "Synthèse de l’intégration neuro-hormonale",
+       "rows": [
+        [
+         "Niveau",
+         "Voie nerveuse",
+         "Voie hormonale"
+        ],
+        [
+         "Centre",
+         "Hypothalamus",
+         "Hypothalamus"
+        ],
+        [
+         "Relais",
+         "Bulbe, moelle, nerfs sympathiques",
+         "Hypophyse, puis glandes surrénales"
+        ],
+        [
+         "Messager",
+         "Influx et noradrénaline",
+         "Adrénaline et cortisol dans le sang"
+        ],
+        [
+         "Effet",
+         "En quelques secondes, bref",
+         "De quelques secondes à quelques heures"
+        ],
+        [
+         "Retour au calme",
+         "Nerfs parasympathiques",
+         "Le cortisol freine l’hypothalamus et l’hypophyse"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Stress",
+       "text": "C’est la réponse de l’organisme à une situation qui lui demande un effort d’adaptation. Bref, il peut aider à agir. Trop fort ou trop long, il fatigue, trouble le sommeil et peut nuire à la santé."
+      },
+      {
+       "type": "liste",
+       "title": "Des moyens pour gérer une émotion ou un stress",
+       "items": [
+        "Nommer ce que l’on ressent et en parler à une personne de confiance",
+        "Respirer lentement, avec une expiration plus longue que l’inspiration",
+        "Bouger chaque jour et dormir suffisamment",
+        "Préparer son travail à l’avance et le découper en petites tâches",
+        "Éviter l’alcool, le tabac et les médicaments sans ordonnance"
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Décider sous le coup d’une émotion",
+       "items": [
+        "Marque un arrêt et respire.",
+        "Décris le problème avec des faits.",
+        "Cherche au moins deux solutions.",
+        "Compare leurs conséquences pour toi et pour les autres.",
+        "Choisis, agis, puis fais le bilan."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "La veille du baccalauréat",
+       "text": "Aïcha dort mal, son cœur bat vite et elle veut prendre un calmant donné par une voisine. Que lui conseiller ?",
+       "items": [
+        "Son trouble correspond à un stress avant une épreuve.",
+        "Un médicament sans ordonnance est dangereux : elle le refuse.",
+        "Elle arrête les révisions tôt, respire lentement et prépare son matériel.",
+        "Elle parle à un parent. Si les troubles durent, elle consulte un professionnel de santé."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une tristesse ou une angoisse qui dure, ou des idées de se faire du mal, demandent une aide rapide. Il faut en parler tout de suite à un adulte de confiance et à un professionnel de santé."
+      }
+     ]
+    },
+    {
      "title": "Les aires du cortex cérébral",
      "blocks": [
       {
@@ -327,7 +492,9 @@
     "Le système limbique donne une valeur émotionnelle au message, l’hypothalamus commande les réponses involontaires.",
     "Le système sympathique accélère le cœur, le parasympathique le ralentit.",
     "Les aires du cortex sont spécialisées et la commande motrice est croisée.",
-    "L’EEG se lit par la fréquence des ondes : alpha de 8 à 13 Hz, delta sous 4 Hz."
+    "L’EEG se lit par la fréquence des ondes : alpha de 8 à 13 Hz, delta sous 4 Hz.",
+    "L’hypothalamus coordonne la voie nerveuse et la voie hormonale : c’est l’intégration neuro-hormonale.",
+    "Le stress est une réponse d’adaptation ; s’il dure, on se fait aider."
    ],
    "glossaire": [
     {
@@ -404,6 +571,20 @@
      "feedback": "L’adrénaline passe dans le sang et renforce l’action des nerfs sympathiques."
     },
     {
+     "id": "emotions-13",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quelle structure du cerveau coordonne les réponses nerveuses et hormonales d’une émotion ?",
+     "options": [
+      "Le cervelet",
+      "L’aire visuelle",
+      "L’hypothalamus"
+     ],
+     "answer": 2,
+     "feedback": "L’hypothalamus commande à la fois les nerfs sympathiques et l’hypophyse. C’est le centre de l’intégration neuro-hormonale.",
+     "points": 1
+    },
+    {
      "id": "emotions-6",
      "niveau": 2,
      "kind": "gap",
@@ -449,6 +630,33 @@
      ],
      "answer": 1,
      "feedback": "Le récepteur transmet d’abord au cerveau, qui interprète, puis l’hypothalamus commande les organes."
+    },
+    {
+     "id": "emotions-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Après un sursaut, le cœur accélère en une seconde. Pourquoi cette première réponse est-elle si rapide ?",
+     "options": [
+      "Elle passe par des nerfs",
+      "Elle passe par le cortisol",
+      "Elle passe par la digestion"
+     ],
+     "answer": 0,
+     "feedback": "Le message nerveux va très vite et agit directement sur le cœur. Le cortisol agit par le sang, bien plus lentement.",
+     "points": 2
+    },
+    {
+     "id": "emotions-15",
+     "niveau": 2,
+     "kind": "open",
+     "text": "Propose trois moyens sans danger pour mieux vivre le stress d’un examen et dis quand il faut demander de l’aide.",
+     "solution": [
+      "Préparer un planning et découper les révisions.",
+      "Respirer lentement, bouger et garder un sommeil régulier.",
+      "Parler de ses craintes à une personne de confiance.",
+      "Si l’angoisse dure, empêche de dormir ou de vivre normalement, consulter un professionnel de santé."
+     ],
+     "points": 4
     },
     {
      "id": "emotions-10",
@@ -532,6 +740,614 @@
    }
   },
   {
+   "id": "bac-svt-activite-cerebrale",
+   "title": "L’activité cérébrale : mouvement volontaire et mémoire",
+   "theme": "C1 · Expliquer l’activité nerveuse",
+   "series": [
+    "A",
+    "A1",
+    "A2"
+   ],
+   "refs": [
+    "D19-P12-01"
+   ],
+   "lessons": [],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Identifier",
+     "contenu": "quelques manifestations de l’activité cérébrale et les types de mémoire"
+    },
+    {
+     "verbe": "Localiser",
+     "contenu": "les principales aires cérébrales et annoter leur schéma"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "la motricité volontaire, avec la prise d’un objet"
+    },
+    {
+     "verbe": "Schématiser",
+     "contenu": "le trajet de l’influx dans un mouvement volontaire"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "le mécanisme de la mémoire"
+    },
+    {
+     "verbe": "Déduire",
+     "contenu": "la notion d’amnésie"
+    }
+   ],
+   "situation": "Depuis un accident, l’oncle de Koffi, à Bocanda, sent les piqûres sur sa jambe droite mais ne peut plus la bouger. Il cherche ses mots et oublie ce qu’on vient de lui dire. Il reconnaît pourtant ses enfants. Pourquoi certaines capacités sont-elles perdues et d’autres conservées ?",
+   "sections": [
+    {
+     "title": "Ce que fait le cerveau",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Le cerveau reçoit des messages, les compare, les garde en mémoire et commande des réponses. On ne voit pas directement ce travail. On en observe les manifestations."
+      },
+      {
+       "type": "tableau",
+       "title": "Quelques manifestations de l’activité cérébrale",
+       "rows": [
+        [
+         "Manifestation",
+         "Exemple"
+        ],
+        [
+         "Sensation consciente",
+         "Sentir une piqûre, reconnaître une couleur"
+        ],
+        [
+         "Mouvement volontaire",
+         "Écrire, saisir un verre"
+        ],
+        [
+         "Langage",
+         "Comprendre et former une phrase"
+        ],
+        [
+         "Mémoire",
+         "Retenir un numéro, se souvenir d’une fête"
+        ],
+        [
+         "Conscience, attention, sommeil",
+         "Suivre un cours, dormir"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Les principales aires, de l’avant vers l’arrière",
+       "rows": [
+        [
+         "Aire",
+         "Place",
+         "Rôle"
+        ],
+        [
+         "Préfrontale",
+         "Avant du lobe frontal",
+         "Décider, organiser une action"
+        ],
+        [
+         "Du langage parlé, ou aire de Broca",
+         "Lobe frontal, le plus souvent à gauche",
+         "Former les mots"
+        ],
+        [
+         "Prémotrice",
+         "Lobe frontal, en avant de l’aire motrice",
+         "Préparer le programme du geste"
+        ],
+        [
+         "Motrice",
+         "Lobe frontal, juste en avant du sillon central",
+         "Commander les muscles"
+        ],
+        [
+         "Sensitive du corps",
+         "Lobe pariétal, juste en arrière du sillon central",
+         "Recevoir toucher, chaleur, douleur"
+        ],
+        [
+         "De la compréhension du langage, ou aire de Wernicke",
+         "Lobe temporal, le plus souvent à gauche",
+         "Comprendre les mots"
+        ],
+        [
+         "Auditive",
+         "Lobe temporal",
+         "Recevoir les sons"
+        ],
+        [
+         "Visuelle",
+         "Lobe occipital",
+         "Recevoir les images"
+        ]
+       ]
+      },
+      {
+       "type": "figure",
+       "figure": {
+        "kind": "geometrie",
+        "points": {
+         "C": [
+          0,
+          0
+         ],
+         "P": [
+          -3,
+          2.9
+         ],
+         "M": [
+          -1.3,
+          2
+         ],
+         "S": [
+          1.3,
+          2.9
+         ],
+         "V": [
+          4,
+          -0.8
+         ],
+         "B": [
+          -3,
+          -1
+         ],
+         "A": [
+          0.6,
+          -2.6
+         ]
+        },
+        "noms": {
+         "C": "Sillon",
+         "P": "Prémot.",
+         "M": "Motrice",
+         "S": "Sensit.",
+         "V": "Visuelle",
+         "B": "Broca",
+         "A": "Audit."
+        },
+        "cercles": [
+         {
+          "centre": "C",
+          "rayon": 5
+         }
+        ]
+       },
+       "text": "Schéma très simplifié d’un hémisphère gauche, vu de côté, l’avant à gauche. Le cercle est le contour du cerveau. Le point « Sillon » marque le sillon central. De l’avant vers l’arrière : l’aire prémotrice (Prémot.), l’aire motrice, l’aire sensitive (Sensit.), puis l’aire visuelle tout à l’arrière. L’aire de Broca est en bas du lobe frontal et l’aire auditive (Audit.) dans le lobe temporal."
+      },
+      {
+       "type": "methode",
+       "title": "Annoter le schéma des aires",
+       "items": [
+        "Repère l’avant et l’arrière du cerveau.",
+        "Trouve le sillon central, qui sépare les lobes frontal et pariétal.",
+        "Place l’aire motrice juste devant et l’aire sensitive juste derrière.",
+        "Place l’aire auditive sur le côté, l’aire visuelle tout à l’arrière.",
+        "Ajoute l’aire prémotrice et les aires du langage."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Interpréter les troubles de l’oncle",
+       "text": "Il sent les piqûres à la jambe droite, mais ne la bouge plus et cherche ses mots. Quelles aires sont touchées ?",
+       "items": [
+        "Il sent les piqûres : l’aire sensitive fonctionne.",
+        "La jambe droite est paralysée : l’aire motrice gauche ou ses voies sont touchées.",
+        "Il forme mal les mots : l’aire de Broca, voisine et le plus souvent à gauche, est sans doute touchée.",
+        "Une lésion du lobe frontal gauche explique les deux troubles. Les médecins le vérifient par imagerie."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une aire ne travaille jamais seule. Lire à haute voix utilise les aires visuelle, du langage, motrice et auditive."
+      }
+     ]
+    },
+    {
+     "title": "Le mouvement volontaire",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Motricité volontaire",
+       "text": "C’est l’ensemble des mouvements que l’on décide de faire. Ils partent du cortex cérébral, au contraire du réflexe."
+      },
+      {
+       "type": "figure",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Cortex préfrontal : décision"
+         },
+         {
+          "label": "Aire prémotrice : programme du geste"
+         },
+         {
+          "label": "Aire motrice gauche"
+         },
+         {
+          "label": "Bulbe rachidien : croisement"
+         },
+         {
+          "label": "Moelle épinière : neurone moteur"
+         },
+         {
+          "label": "Nerf rachidien"
+         },
+         {
+          "label": "Muscles de la main droite"
+         }
+        ],
+        "cycle": false
+       },
+       "text": "Trajet de l’influx nerveux quand on saisit un objet."
+      },
+      {
+       "type": "p",
+       "text": "Les yeux donnent d’abord la position de l’objet. Le cortex préfrontal décide. L’aire prémotrice prépare l’ordre des contractions. L’aire motrice envoie la commande par de longues fibres : c’est la voie pyramidale. La plupart de ces fibres changent de côté dans le bulbe rachidien."
+      },
+      {
+       "type": "p",
+       "text": "Dans la moelle épinière, le message passe par une synapse au neurone moteur. L’axone de ce neurone suit le nerf jusqu’au muscle, qui se contracte. Le cervelet et des noyaux situés sous le cortex rendent le geste précis. Les récepteurs de la peau et des muscles informent sans cesse le cerveau."
+      },
+      {
+       "type": "methode",
+       "title": "Schématiser le trajet",
+       "items": [
+        "Dessine les deux hémisphères, le bulbe, la moelle et un muscle de la main droite.",
+        "Pars de l’aire motrice gauche.",
+        "Fais passer la fibre de l’autre côté au niveau du bulbe.",
+        "Dessine la synapse dans la substance grise de la moelle.",
+        "Termine par le nerf et le muscle. Ajoute des flèches et un titre."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Où est la lésion ?",
+       "text": "Un patient ne bouge plus la main gauche. Le nerf et le muscle répondent si on les stimule. L’aire motrice de l’hémisphère droit est abîmée. Explique.",
+       "items": [
+        "Le nerf et le muscle fonctionnent : ils ne sont pas en cause.",
+        "La commande ne part plus de l’aire motrice droite.",
+        "Les voies se croisent dans le bulbe : l’hémisphère droit commande la main gauche.",
+        "La paralysie est donc du côté opposé à la lésion."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Paralysé ne veut pas dire insensible. Les voies motrices descendent, les voies sensitives montent. L’une peut être touchée sans l’autre."
+      }
+     ]
+    },
+    {
+     "title": "La mémoire et l’amnésie",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Mémoire",
+       "text": "C’est la capacité d’enregistrer des informations, de les conserver et de les retrouver."
+      },
+      {
+       "type": "tableau",
+       "title": "Les types de mémoire",
+       "rows": [
+        [
+         "Type",
+         "Durée",
+         "Exemple"
+        ],
+        [
+         "Sensorielle",
+         "Moins de quelques secondes",
+         "Garder un instant l’image d’un éclair"
+        ],
+        [
+         "À court terme, ou de travail",
+         "Quelques dizaines de secondes, peu d’éléments",
+         "Retenir un numéro le temps de l’écrire"
+        ],
+        [
+         "À long terme, épisodique",
+         "Jusqu’à toute la vie",
+         "Se rappeler son premier jour de lycée"
+        ],
+        [
+         "À long terme, sémantique",
+         "Jusqu’à toute la vie",
+         "Savoir que Yamoussoukro est une ville"
+        ],
+        [
+         "À long terme, procédurale",
+         "Jusqu’à toute la vie",
+         "Savoir faire du vélo"
+        ]
+       ]
+      },
+      {
+       "type": "figure",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Acquisition : l’attention fait entrer l’information"
+         },
+         {
+          "label": "Consolidation : répétition et sommeil"
+         },
+         {
+          "label": "Stockage dans plusieurs régions du cortex"
+         },
+         {
+          "label": "Rappel : l’information redevient consciente"
+         }
+        ],
+        "cycle": false
+       },
+       "text": "Les étapes de la mémorisation."
+      },
+      {
+       "type": "p",
+       "text": "L’hippocampe, situé à la face interne du lobe temporal, est nécessaire pour former les nouveaux souvenirs conscients. Quand on répète, les synapses utilisées deviennent plus efficaces. Une émotion renforce souvent le souvenir. Le cervelet et des noyaux profonds participent à la mémoire des gestes."
+      },
+      {
+       "type": "definition",
+       "title": "Amnésie",
+       "text": "C’est une perte partielle ou totale de la mémoire. Elle est antérograde si la personne ne forme plus de nouveaux souvenirs. Elle est rétrograde si elle perd des souvenirs d’avant l’accident."
+      },
+      {
+       "type": "liste",
+       "title": "Causes possibles d’une amnésie",
+       "items": [
+        "Choc violent à la tête",
+        "Accident vasculaire cérébral",
+        "Maladie du cerveau, comme la maladie d’Alzheimer",
+        "Alcoolisme important et prolongé"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Analyser un trouble de mémoire",
+       "text": "Après un choc, une femme raconte son enfance et sait toujours tresser. Elle oublie chaque visite au bout de cinq minutes. Quel trouble a-t-elle ?",
+       "items": [
+        "Les souvenirs anciens sont conservés : pas d’amnésie rétrograde nette.",
+        "Elle sait tresser : la mémoire procédurale fonctionne.",
+        "Elle ne garde aucun nouveau souvenir : c’est une amnésie antérograde.",
+        "L’hippocampe est probablement touché."
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Entretenir sa mémoire",
+       "items": [
+        "Revoir une leçon à plusieurs jours d’intervalle",
+        "Se tester sans regarder le cours",
+        "Dormir assez",
+        "Éviter l’alcool et les drogues"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Oublier un nom n’est pas une amnésie. Après un choc à la tête, un trou de mémoire, des vomissements ou une forte somnolence sont une urgence : il faut consulter tout de suite."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Le mouvement volontaire part du cortex, le réflexe d’un centre plus simple.",
+    "La commande suit l’aire prémotrice, l’aire motrice, le bulbe où elle se croise, la moelle, le nerf et le muscle.",
+    "La mémoire peut être sensorielle, à court terme ou à long terme.",
+    "Mémoriser comprend acquisition, consolidation, stockage et rappel.",
+    "L’hippocampe est nécessaire aux nouveaux souvenirs conscients.",
+    "L’amnésie est une perte partielle ou totale de la mémoire."
+   ],
+   "glossaire": [
+    {
+     "mot": "Aire cérébrale",
+     "sens": "Zone du cortex spécialisée dans une fonction."
+    },
+    {
+     "mot": "Voie pyramidale",
+     "sens": "Fibres nerveuses qui descendent de l’aire motrice vers la moelle."
+    },
+    {
+     "mot": "Hippocampe",
+     "sens": "Structure du lobe temporal nécessaire aux nouveaux souvenirs."
+    },
+    {
+     "mot": "Consolidation",
+     "sens": "Renforcement d’un souvenir avec le temps."
+    },
+    {
+     "mot": "Amnésie",
+     "sens": "Perte partielle ou totale de la mémoire."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "activite-cerebrale-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quelle aire envoie la commande d’un mouvement volontaire vers la moelle épinière ?",
+     "options": [
+      "L’aire auditive",
+      "L’aire motrice",
+      "L’aire visuelle"
+     ],
+     "answer": 1,
+     "feedback": "L’aire motrice du lobe frontal est le point de départ de la voie pyramidale. Les deux autres reçoivent des messages sensoriels.",
+     "points": 1
+    },
+    {
+     "id": "activite-cerebrale-2",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Savoir faire du vélo relève de la mémoire procédurale.",
+     "answer": 0,
+     "feedback": "La mémoire procédurale est celle des gestes appris. Elle dure souvent très longtemps.",
+     "points": 1
+    },
+    {
+     "id": "activite-cerebrale-3",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Comment appelle-t-on la perte partielle ou totale de la mémoire ? (un mot)",
+     "answer": "amnésie",
+     "feedback": "L’amnésie peut toucher les souvenirs anciens, la formation de nouveaux souvenirs, ou les deux.",
+     "points": 1
+    },
+    {
+     "id": "activite-cerebrale-4",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quelle mémoire garde un numéro de téléphone juste le temps de le noter ?",
+     "options": [
+      "La mémoire à court terme",
+      "La mémoire procédurale",
+      "La mémoire épisodique"
+     ],
+     "answer": 0,
+     "feedback": "La mémoire à court terme garde peu d’éléments pendant quelques dizaines de secondes.",
+     "points": 1
+    },
+    {
+     "id": "activite-cerebrale-5",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "À quel niveau la plupart des fibres motrices changent-elles de côté ?",
+     "options": [
+      "Dans le muscle",
+      "Dans l’œil",
+      "Dans le bulbe rachidien"
+     ],
+     "answer": 2,
+     "feedback": "Le croisement se fait surtout dans le bulbe rachidien. C’est pourquoi l’hémisphère gauche commande la main droite.",
+     "points": 2
+    },
+    {
+     "id": "activite-cerebrale-6",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Une lésion de l’aire motrice droite paralyse surtout la main droite.",
+     "answer": 1,
+     "feedback": "Les voies sont croisées. Une lésion à droite touche les mouvements du côté gauche.",
+     "points": 2
+    },
+    {
+     "id": "activite-cerebrale-7",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Un patient comprend tout ce qu’on lui dit mais ne forme plus les mots. Son visage et sa langue bougent. Quelle aire est probablement touchée ?",
+     "options": [
+      "L’aire de Broca",
+      "L’aire visuelle",
+      "L’aire de Wernicke"
+     ],
+     "answer": 0,
+     "feedback": "L’aire de Broca sert à former les mots. L’aire de Wernicke, qui sert à comprendre, fonctionne encore.",
+     "points": 2
+    },
+    {
+     "id": "activite-cerebrale-8",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Quelle structure du lobe temporal est nécessaire pour former de nouveaux souvenirs conscients ? (un mot)",
+     "answer": "hippocampe",
+     "feedback": "Une lésion des deux hippocampes empêche de garder les nouveaux souvenirs, mais respecte beaucoup de souvenirs anciens.",
+     "points": 2
+    },
+    {
+     "id": "activite-cerebrale-9",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Après un accident, Jean apprend un nouveau geste en une semaine, mais il jure ne l’avoir jamais travaillé. Que montre ce cas ?",
+     "options": [
+      "Il invente son accident",
+      "La mémoire des gestes et celle des souvenirs sont distinctes",
+      "Toutes les mémoires sont détruites ensemble"
+     ],
+     "answer": 1,
+     "feedback": "Le geste progresse, donc la mémoire procédurale fonctionne. Le souvenir des séances manque, donc la mémoire épisodique est atteinte.",
+     "points": 3
+    },
+    {
+     "id": "activite-cerebrale-10",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Le message parcourt 1,2 m de l’aire motrice aux muscles de la main à 60 m/s. Combien de millisecondes dure la conduction, sans compter les synapses ?",
+     "answer": "20",
+     "feedback": "1,2 ÷ 60 = 0,02 s, soit 20 ms.",
+     "points": 3
+    },
+    {
+     "id": "activite-cerebrale-11",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Tu décides de prendre une mangue avec la main gauche. Décris le trajet des messages, de la vue du fruit à la contraction des muscles.",
+     "solution": [
+      "L’œil reçoit l’image et l’aire visuelle la traite.",
+      "Le cortex préfrontal décide de prendre le fruit.",
+      "L’aire prémotrice prépare le geste, puis l’aire motrice droite envoie la commande.",
+      "Les fibres se croisent dans le bulbe et descendent dans la moelle.",
+      "Le neurone moteur conduit le message par le nerf jusqu’aux muscles de la main gauche.",
+      "Le toucher informe ensuite le cerveau que le fruit est saisi."
+     ],
+     "points": 5
+    }
+   ],
+   "evaluation": {
+    "minutes": 45,
+    "contexte": "Dans un dossier fictif, M. Brou a eu un accident vasculaire cérébral. Il sent le froid sur ses deux mains. Sa main droite ne bouge plus, mais ses muscles répondent à une stimulation électrique. Il parle avec peine et comprend bien. Il se souvient de son mariage, mais oublie ce qu’il a mangé le matin.",
+    "questions": [
+     {
+      "text": "Nomme les aires dont le fonctionnement est conservé et celles qui sont probablement touchées. Justifie.",
+      "points": 5,
+      "solution": [
+       "Il sent le froid : les aires sensitives fonctionnent.",
+       "Il comprend : l’aire de Wernicke fonctionne.",
+       "La main droite ne bouge plus : l’aire motrice gauche ou ses voies sont touchées.",
+       "Il parle avec peine : l’aire de Broca est probablement touchée."
+      ]
+     },
+     {
+      "text": "Pourquoi peut-on écarter une maladie du muscle ?",
+      "points": 3,
+      "solution": [
+       "Le muscle se contracte quand on le stimule directement.",
+       "Il est donc capable de fonctionner : c’est la commande qui manque."
+      ]
+     },
+     {
+      "text": "Décris, sous forme d’une chaîne fléchée, le trajet normal de la commande jusqu’à la main droite.",
+      "points": 6,
+      "solution": [
+       "Cortex préfrontal → aire prémotrice → aire motrice gauche → bulbe, où les fibres se croisent → moelle épinière → neurone moteur et nerf → muscles de la main droite."
+      ]
+     },
+     {
+      "text": "Quel type d’amnésie présente-t-il ? Quelle structure étudier en priorité ?",
+      "points": 4,
+      "solution": [
+       "Le souvenir ancien est conservé et les nouveaux souvenirs manquent : amnésie antérograde.",
+       "On étudie en priorité l’hippocampe."
+      ]
+     },
+     {
+      "text": "Donne deux habitudes qui favorisent la mémorisation chez un élève.",
+      "points": 2,
+      "solution": [
+       "Revoir le cours à plusieurs jours d’intervalle et se tester.",
+       "Dormir suffisamment."
+      ]
+     }
+    ]
+   }
+  },
+  {
    "id": "bac-svt-evolution",
    "title": "Origine de la vie et évolution de la lignée humaine",
    "theme": "C2 · Étudier le vivant et son évolution",
@@ -549,20 +1365,28 @@
    ],
    "habiletes": [
     {
-     "verbe": "Décrire",
-     "contenu": "les grandes étapes de l’apparition de la vie"
+     "verbe": "Identifier",
+     "contenu": "des faits paléontologiques sur l’origine de la vie"
     },
     {
      "verbe": "Expliquer",
-     "contenu": "l’intérêt et les limites de l’expérience de Miller"
+     "contenu": "l’origine de la vie"
     },
     {
-     "verbe": "Lire",
-     "contenu": "un arbre de parenté"
+     "verbe": "Déterminer",
+     "contenu": "des caractéristiques de la lignée humaine et des données moléculaires"
     },
     {
-     "verbe": "Comparer",
-     "contenu": "les caractères des principaux fossiles de la lignée humaine"
+     "verbe": "Relater",
+     "contenu": "le lamarckisme, le darwinisme et le mutationnisme"
+    },
+    {
+     "verbe": "Dégager",
+     "contenu": "la théorie synthétique de l’évolution"
+    },
+    {
+     "verbe": "Déduire",
+     "contenu": "la notion de phylogénie"
     }
    ],
    "situation": "Au musée, une affiche montre un singe voûté qui se redresse peu à peu jusqu’à l’homme moderne. Kouamé conclut : « Donc le chimpanzé est notre grand-père. » Le guide sourit et parle de cousins. Qui a raison, et avec quelles preuves ?",
@@ -616,6 +1440,43 @@
       {
        "type": "p",
        "text": "Plus tard, des bactéries capables de photosynthèse ont rejeté du dioxygène. Il s’est accumulé dans l’air à partir d’environ 2,4 Ga. Les cellules à noyau puis les êtres formés de nombreuses cellules sont apparus ensuite."
+      },
+      {
+       "type": "figure",
+       "figure": {
+        "kind": "frise",
+        "items": [
+         {
+          "date": "3,5 Ga",
+          "label": "Stromatolites, construits par des micro-organismes"
+         },
+         {
+          "date": "2,4 Ga",
+          "label": "Le dioxygène commence à s’accumuler dans l’air"
+         },
+         {
+          "date": "1,7 Ga",
+          "label": "Fossiles de cellules à noyau"
+         },
+         {
+          "date": "575 Ma",
+          "label": "Premiers grands organismes à plusieurs cellules"
+         },
+         {
+          "date": "470 Ma",
+          "label": "Premières plantes terrestres"
+         },
+         {
+          "date": "370 Ma",
+          "label": "Premiers vertébrés à quatre membres"
+         }
+        ]
+       },
+       "text": "Repères fossiles approximatifs de l’histoire de la vie (Ga = milliards d’années, Ma = millions d’années)."
+      },
+      {
+       "type": "p",
+       "text": "Ces faits montrent un ordre : des cellules simples dans l’eau, puis des cellules à noyau, puis des êtres à plusieurs cellules, enfin la conquête des terres. En rejetant du dioxygène, les êtres vivants ont aussi transformé l’atmosphère. Une couche d’ozone s’est formée et a réduit les rayons ultraviolets, ce qui a aidé la vie hors de l’eau."
       },
       {
        "type": "attention",
@@ -680,8 +1541,127 @@
        ]
       },
       {
+       "type": "definition",
+       "title": "Phylogénie",
+       "text": "C’est l’étude des liens de parenté entre les êtres vivants, actuels ou fossiles. Un arbre phylogénétique représente ces liens."
+      },
+      {
+       "type": "tableau",
+       "title": "Des données moléculaires : une chaîne de l’hémoglobine (bêta, 146 acides aminés)",
+       "rows": [
+        [
+         "Espèce comparée à l’humain",
+         "Nombre d’acides aminés différents"
+        ],
+        [
+         "Chimpanzé",
+         "0"
+        ],
+        [
+         "Gorille",
+         "1"
+        ],
+        [
+         "Macaque rhésus",
+         "8"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Exploiter une comparaison de molécules",
+       "text": "Que montre ce tableau sur la parenté de l’humain avec ces trois espèces ?",
+       "items": [
+        "Des molécules qui se ressemblent beaucoup viennent d’un ancêtre commun.",
+        "Moins il y a de différences, plus cet ancêtre est récent en général.",
+        "Le macaque, avec 8 différences, est le plus éloigné : 8 ÷ 146 ≈ 5,5 % de la chaîne.",
+        "Le chimpanzé et le gorille sont très proches de l’humain. Une seule protéine ne suffit pas à les départager : on compare aussi l’ADN et d’autres molécules."
+       ]
+      },
+      {
        "type": "attention",
        "text": "L’humain ne descend pas du chimpanzé actuel. Les deux lignées ont évolué chacune de leur côté depuis leur ancêtre commun."
+      }
+     ]
+    },
+    {
+     "title": "Les théories de l’évolution",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Trois explications historiques",
+       "rows": [
+        [
+         "Théorie",
+         "Auteur et date",
+         "Idée principale",
+         "Limite"
+        ],
+        [
+         "Lamarckisme",
+         "Lamarck, 1809",
+         "Le milieu crée des besoins. Un organe utilisé se développe, puis ce changement passe aux descendants",
+         "Un caractère acquis pendant la vie ne se transmet pas ainsi"
+        ],
+        [
+         "Darwinisme",
+         "Darwin, 1859",
+         "Les individus varient. Les mieux adaptés au milieu laissent plus de descendants : c’est la sélection naturelle",
+         "Darwin ne connaissait pas l’origine des variations"
+        ],
+        [
+         "Mutationnisme",
+         "De Vries, vers 1901",
+         "Des changements brusques et héréditaires, les mutations, créent la nouveauté",
+         "Il sous-estimait le rôle de la sélection"
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "La théorie synthétique",
+       "text": "Construite surtout entre 1930 et 1950, elle réunit la génétique et la sélection naturelle. Les mutations et la reproduction sexuée créent la diversité. La sélection naturelle et le hasard changent la fréquence des allèles. L’isolement de populations peut donner de nouvelles espèces."
+      },
+      {
+       "type": "figure",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Mutations et brassage : diversité"
+         },
+         {
+          "label": "Tri par le milieu et hasard"
+         },
+         {
+          "label": "Certains allèles deviennent plus fréquents"
+         },
+         {
+          "label": "Isolement : espèces différentes"
+         }
+        ],
+        "cycle": false
+       },
+       "text": "Les étapes de l’évolution d’une population selon la théorie synthétique."
+      },
+      {
+       "type": "exemple",
+       "title": "Le cou de la girafe",
+       "text": "Explique le long cou de la girafe selon Lamarck, puis selon la théorie synthétique.",
+       "items": [
+        "Lamarck : la girafe étire son cou pour atteindre les feuilles, il s’allonge et ses petits en héritent.",
+        "Théorie synthétique : des mutations avaient déjà donné des cous de longueurs différentes.",
+        "Les individus mieux nourris, ou avantagés d’une autre façon, ont laissé plus de petits.",
+        "Au fil des générations, les allèles liés à un long cou sont devenus plus fréquents."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Une théorie scientifique s’appuie sur des faits que l’on peut vérifier. Elle répond à la question « comment ? ». Les convictions religieuses répondent à d’autres questions. On peut en discuter avec respect, sans confondre les deux démarches."
+      },
+      {
+       "type": "attention",
+       "text": "L’individu n’évolue pas pour s’adapter. C’est la population qui change, parce que certains de ses membres se reproduisent davantage."
       }
      ]
     },
@@ -787,6 +1767,47 @@
        ]
       },
       {
+       "type": "tableau",
+       "title": "Comparer l’humain actuel et le gorille",
+       "rows": [
+        [
+         "Caractère",
+         "Humain actuel",
+         "Gorille"
+        ],
+        [
+         "Volume du crâne",
+         "Environ 1 350 cm³",
+         "Environ 500 cm³"
+        ],
+        [
+         "Face",
+         "Plate, avec un menton",
+         "Avancée, sans menton"
+        ],
+        [
+         "Trou occipital",
+         "Sous le crâne",
+         "Vers l’arrière"
+        ],
+        [
+         "Bassin",
+         "Court et large",
+         "Haut et étroit"
+        ],
+        [
+         "Membres",
+         "Jambes plus longues que les bras",
+         "Bras plus longs que les jambes"
+        ],
+        [
+         "Locomotion",
+         "Bipédie permanente",
+         "Surtout à quatre pattes"
+        ]
+       ]
+      },
+      {
        "type": "attention",
        "text": "L’évolution humaine n’est pas une échelle. C’est un buisson : plusieurs espèces ont vécu en même temps, comme Homo sapiens et les néandertaliens."
       }
@@ -799,7 +1820,8 @@
     "Deux espèces proches partagent un ancêtre commun récent.",
     "L’humain et le chimpanzé sont cousins : aucun ne descend de l’autre.",
     "Dans la lignée humaine, la bipédie précède la forte augmentation du volume crânien.",
-    "L’évolution humaine est buissonnante et commence en Afrique."
+    "L’évolution humaine est buissonnante et commence en Afrique.",
+    "La théorie synthétique réunit mutations, sélection naturelle et hasard dans les populations."
    ],
    "glossaire": [
     {
@@ -885,6 +1907,20 @@
      "feedback": "L’humain a 46 chromosomes, le chimpanzé 48."
     },
     {
+     "id": "evolution-13",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quelle théorie affirme que les caractères acquis par l’usage se transmettent aux descendants ?",
+     "options": [
+      "Le darwinisme",
+      "Le mutationnisme",
+      "Le lamarckisme"
+     ],
+     "answer": 2,
+     "feedback": "Pour Lamarck, un organe utilisé se développe et ce changement passe aux petits. On sait aujourd’hui que ce mécanisme ne marche pas ainsi.",
+     "points": 1
+    },
+    {
      "id": "evolution-7",
      "niveau": 2,
      "kind": "choice",
@@ -922,6 +1958,29 @@
      "feedback": "1 350 ÷ 450 = 3."
     },
     {
+     "id": "evolution-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Un insecticide tue presque tous les moustiques. Quelques-uns, déjà porteurs d’une mutation, survivent et se reproduisent. Quel mécanisme est décrit ?",
+     "options": [
+      "La sélection naturelle d’une mutation déjà présente",
+      "Une mutation créée par le besoin de survivre",
+      "La transmission d’une habitude"
+     ],
+     "answer": 0,
+     "feedback": "La mutation existait avant l’insecticide. Le milieu a trié les individus et l’allèle de résistance est devenu plus fréquent.",
+     "points": 2
+    },
+    {
+     "id": "evolution-15",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Comment appelle-t-on l’étude des liens de parenté entre les êtres vivants ? (un mot)",
+     "answer": "phylogénie",
+     "feedback": "Un arbre phylogénétique représente ces liens de parenté et les ancêtres communs.",
+     "points": 1
+    },
+    {
      "id": "evolution-10",
      "niveau": 3,
      "kind": "choice",
@@ -957,6 +2016,20 @@
       "Elle fait croire à un but fixé d’avance.",
       "Un arbre buissonnant, avec des branches éteintes et des nœuds d’ancêtres communs, convient mieux."
      ]
+    },
+    {
+     "id": "evolution-16",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Une protéine diffère de celle de l’humain par 2 acides aminés chez l’espèce P et par 15 chez l’espèce Q. Que peut-on proposer ?",
+     "options": [
+      "Q descend de l’humain",
+      "P est probablement plus proche de l’humain que Q",
+      "P et Q sont aussi proches de l’humain"
+     ],
+     "answer": 1,
+     "feedback": "Moins de différences indique en général un ancêtre commun plus récent. D’autres molécules doivent confirmer.",
+     "points": 2
     }
    ],
    "evaluation": {
@@ -1019,20 +2092,28 @@
    ],
    "habiletes": [
     {
+     "verbe": "Identifier",
+     "contenu": "les groupes sanguins du système ABO"
+    },
+    {
      "verbe": "Expliquer",
-     "contenu": "la détermination du sexe à la fécondation"
+     "contenu": "la transmission des groupes et le déterminisme du sexe"
     },
     {
      "verbe": "Déduire",
-     "contenu": "les génotypes possibles d’un groupe sanguin"
+     "contenu": "l’intérêt de connaître son groupe sanguin"
     },
     {
-     "verbe": "Construire",
-     "contenu": "un tableau de croisement"
+     "verbe": "Identifier",
+     "contenu": "quelques maladies héréditaires et en déduire la notion"
     },
     {
-     "verbe": "Calculer",
-     "contenu": "la probabilité d’un caractère à chaque naissance"
+     "verbe": "Expliquer",
+     "contenu": "le déterminisme de la drépanocytose et de l’hémophilie"
+    },
+    {
+     "verbe": "Proposer",
+     "contenu": "des moyens de prévision et dégager leur intérêt"
     }
    ],
    "situation": "Mme Koné a trois filles. Dans le quartier, on lui reproche de ne pas « donner de garçon ». Par ailleurs, son mari s’étonne : il est de groupe A, elle est de groupe B, et leur dernière fille est de groupe O. Que peut répondre un élève de Terminale ?",
@@ -1146,6 +2227,15 @@
        ]
       },
       {
+       "type": "liste",
+       "title": "Pourquoi connaître son groupe sanguin ?",
+       "items": [
+        "Recevoir ou donner du sang avec moins de risques, après contrôle par les soignants",
+        "Préparer une opération ou un accouchement",
+        "Suivre une grossesse, en particulier si la mère est Rhésus négatif"
+       ]
+      },
+      {
        "type": "attention",
        "text": "Le groupe A ne signifie pas toujours AA. Sans information sur la famille, on écrit AA ou AO."
       }
@@ -1229,6 +2319,121 @@
      ]
     },
     {
+     "title": "Les maladies héréditaires et leur prévision",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Maladie héréditaire",
+       "text": "C’est une maladie due à un allèle anormal d’un gène, que les parents peuvent transmettre à leurs enfants. Elle n’est pas contagieuse."
+      },
+      {
+       "type": "tableau",
+       "title": "Quelques maladies héréditaires",
+       "rows": [
+        [
+         "Maladie",
+         "Cause",
+         "Transmission"
+        ],
+        [
+         "Drépanocytose",
+         "Hémoglobine S",
+         "Récessive, gène sur un autosome"
+        ],
+        [
+         "Hémophilie",
+         "Manque d’une protéine de la coagulation",
+         "Récessive, gène sur le chromosome X"
+        ],
+        [
+         "Albinisme",
+         "Manque de mélanine",
+         "Récessive, gène sur un autosome dans les formes courantes"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Dans l’hémophilie, le sang coagule mal et les saignements durent. On note H l’allèle normal et h l’allèle de la maladie. Une femme XᴴXʰ n’est en général pas malade, mais elle peut transmettre h : on la dit conductrice. Un homme n’a qu’un X : XʰY est hémophile."
+      },
+      {
+       "type": "tableau",
+       "title": "Mère conductrice XᴴXʰ et père sain XᴴY",
+       "rows": [
+        [
+         "Gamètes",
+         "Xᴴ (1/2)",
+         "Y (1/2)"
+        ],
+        [
+         "Xᴴ (1/2)",
+         "XᴴXᴴ : fille non atteinte (1/4)",
+         "XᴴY : garçon non atteint (1/4)"
+        ],
+        [
+         "Xʰ (1/2)",
+         "XᴴXʰ : fille conductrice (1/4)",
+         "XʰY : garçon hémophile (1/4)"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Prévoir l’hémophilie",
+       "text": "Une femme conductrice et un homme sain attendent un enfant. Quel est le risque qu’il soit hémophile ? Et si l’échographie montre un garçon ?",
+       "items": [
+        "Une case sur quatre est XʰY : le risque est de 1/4, soit 25 %.",
+        "Parmi les garçons, une case sur deux est XʰY : le risque devient 1/2, soit 50 %.",
+        "Aucune fille n’est hémophile dans ce croisement."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Des moyens de prévision",
+       "rows": [
+        [
+         "Moyen",
+         "Ce qu’il apporte"
+        ],
+        [
+         "Arbre généalogique",
+         "Il montre les personnes atteintes et le mode de transmission"
+        ],
+        [
+         "Dépistage avant le mariage ou la grossesse",
+         "L’électrophorèse de l’hémoglobine repère les personnes AS"
+        ],
+        [
+         "Conseil génétique",
+         "Un médecin calcule et explique le risque"
+        ],
+        [
+         "Diagnostic prénatal",
+         "Un examen de cellules du fœtus, décidé avec un médecin"
+        ],
+        [
+         "Dépistage du nouveau-né",
+         "Un suivi commence avant les complications"
+        ]
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "L’intérêt de la prévision",
+       "items": [
+        "Informer un couple pour qu’il décide librement",
+        "Préparer des soins dès la naissance",
+        "Connaître le risque, plus élevé quand les parents sont de proches parents",
+        "Lutter contre les fausses accusations et les croyances"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une personne AS ou une femme conductrice n’est pas « coupable ». La prévision aide à décider. Elle se fait avec un professionnel de santé et son résultat reste confidentiel."
+      }
+     ]
+    },
+    {
      "title": "Utiliser une prévision avec prudence",
      "blocks": [
       {
@@ -1284,6 +2489,10 @@
     {
      "mot": "Récessif",
      "sens": "Se dit d’un allèle masqué par un autre chez l’hétérozygote."
+    },
+    {
+     "mot": "Conductrice",
+     "sens": "Femme qui porte un allèle récessif sur un seul X et peut le transmettre."
     }
    ],
    "exercices": [
@@ -1343,6 +2552,20 @@
      "feedback": "Un gamète a 23 chromosomes : 22 autosomes et 1 chromosome sexuel."
     },
     {
+     "id": "heredite-sexe-abo-14",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel chromosome porte le gène de l’hémophilie ?",
+     "options": [
+      "Le chromosome X",
+      "Le chromosome Y",
+      "Un autosome"
+     ],
+     "answer": 0,
+     "feedback": "Le gène est sur le chromosome X. Un homme, qui n’a qu’un X, est malade dès qu’il porte l’allèle anormal.",
+     "points": 1
+    },
+    {
      "id": "heredite-sexe-abo-6",
      "niveau": 2,
      "kind": "choice",
@@ -1388,6 +2611,29 @@
      ],
      "answer": 1,
      "feedback": "Sa mère OO lui a forcément transmis un allèle O."
+    },
+    {
+     "id": "heredite-sexe-abo-15",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Une femme conductrice de l’hémophilie et un homme sain attendent un enfant. Quelle est la probabilité, en pourcentage, qu’il soit hémophile ? (nombre seul)",
+     "answer": "25",
+     "feedback": "Sur quatre cases équiprobables, une seule est XʰY : 1/4, soit 25 %.",
+     "points": 2
+    },
+    {
+     "id": "heredite-sexe-abo-16",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel examen repère qu’une personne en bonne santé porte l’allèle de l’hémoglobine S ?",
+     "options": [
+      "La mesure de la tension",
+      "Le test du groupe ABO",
+      "L’électrophorèse de l’hémoglobine"
+     ],
+     "answer": 2,
+     "feedback": "L’électrophorèse sépare les hémoglobines A et S. Une personne AS montre les deux.",
+     "points": 2
     },
     {
      "id": "heredite-sexe-abo-10",
@@ -1499,20 +2745,24 @@
    ],
    "habiletes": [
     {
+     "verbe": "Identifier",
+     "contenu": "les acteurs de la synthèse des protéines"
+    },
+    {
+     "verbe": "Schématiser",
+     "contenu": "les structures de l’ADN et de l’ARN"
+    },
+    {
      "verbe": "Expliquer",
-     "contenu": "le devenir des acides aminés absorbés"
+     "contenu": "le code génétique et le mécanisme de la biosynthèse"
     },
     {
-     "verbe": "Décrire",
-     "contenu": "la transcription et la traduction"
+     "verbe": "Annoter",
+     "contenu": "les schémas de la transcription et de la traduction"
     },
     {
-     "verbe": "Traduire",
-     "contenu": "une séquence d’ARN messager avec le code génétique"
-    },
-    {
-     "verbe": "Relier",
-     "contenu": "une mutation à une protéine modifiée"
+     "verbe": "Déduire",
+     "contenu": "les notions de code génétique, de codon et d’anticodon"
     }
    ],
    "situation": "Au centre de santé de Daloa, l’infirmière conseille à une mère de donner à son enfant du poisson, des œufs et du niébé, car il doit « fabriquer ses protéines ». La mère s’étonne : s’il en mange, pourquoi doit-il en fabriquer ?",
@@ -1639,6 +2889,41 @@
        ]
       },
       {
+       "type": "tableau",
+       "title": "Schéma plan d’un fragment d’ADN (P = phosphate, D = désoxyribose)",
+       "rows": [
+        [
+         "Brin 1",
+         "Bases",
+         "Brin 2"
+        ],
+        [
+         "P – D",
+         "A = T",
+         "D – P"
+        ],
+        [
+         "P – D",
+         "C ≡ G",
+         "D – P"
+        ],
+        [
+         "P – D",
+         "T = A",
+         "D – P"
+        ],
+        [
+         "P – D",
+         "G ≡ C",
+         "D – P"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Un nucléotide réunit un phosphate, un sucre et une base. Les deux brins forment comme les montants d’une échelle et les bases en sont les barreaux. A et T sont unies par deux liaisons hydrogène, C et G par trois. L’ARN se dessine avec un seul montant, le sucre ribose (R) et la base U à la place de T."
+      },
+      {
        "type": "attention",
        "text": "Ne mets jamais de T dans un ARN ni de U dans un ADN."
       }
@@ -1732,6 +3017,86 @@
          "UAA, UAG, UGA",
          "Arrêt"
         ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Les acteurs de la synthèse",
+       "rows": [
+        [
+         "Acteur",
+         "Rôle"
+        ],
+        [
+         "ADN",
+         "Porte le plan"
+        ],
+        [
+         "ARN polymérase",
+         "Fabrique l’ARN messager"
+        ],
+        [
+         "ARN messager",
+         "Transporte la copie du plan"
+        ],
+        [
+         "ARN de transfert",
+         "Porte un acide aminé et un anticodon"
+        ],
+        [
+         "Ribosome",
+         "Lit les codons et relie les acides aminés"
+        ],
+        [
+         "Acides aminés",
+         "Matériaux de la protéine"
+        ],
+        [
+         "ATP et enzymes",
+         "Fournissent l’énergie et accélèrent les réactions"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Anticodon",
+       "text": "Groupe de trois nucléotides de l’ARN de transfert, complémentaire d’un codon. Au codon AUG correspond l’anticodon UAC."
+      },
+      {
+       "type": "definition",
+       "title": "Code génétique",
+       "text": "Correspondance entre les codons et les acides aminés. Il y a 64 codons : 61 désignent un acide aminé et 3 sont des codons d’arrêt, dits non-sens. AUG est le codon initiateur."
+      },
+      {
+       "type": "tableau",
+       "title": "Les trois étapes de la traduction",
+       "rows": [
+        [
+         "Étape",
+         "Ce qui se passe"
+        ],
+        [
+         "Initiation",
+         "Le ribosome s’assemble sur l’ARN messager au codon AUG. Le premier ARN de transfert apporte la méthionine"
+        ],
+        [
+         "Élongation",
+         "Le ribosome avance codon par codon. Chaque ARN de transfert apporte un acide aminé, relié au précédent par une liaison peptidique"
+        ],
+        [
+         "Terminaison",
+         "Un codon d’arrêt arrive. La chaîne se libère et le ribosome se sépare en deux parties"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Trouver un anticodon",
+       "text": "Un codon d’ARN messager est GGC. Quel anticodon s’y associe et quel acide aminé apporte-t-il ?",
+       "items": [
+        "G s’associe à C, G à C, C à G.",
+        "L’anticodon est CCG.",
+        "GGC désigne la glycine : cet ARN de transfert apporte la glycine."
        ]
       },
       {
@@ -1883,6 +3248,20 @@
      "feedback": "Trois nucléotides consécutifs de l’ARN messager désignent un acide aminé ou l’arrêt."
     },
     {
+     "id": "proteines-15",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quelle molécule porte un anticodon ?",
+     "options": [
+      "L’ADN",
+      "L’ARN messager",
+      "L’ARN de transfert"
+     ],
+     "answer": 2,
+     "feedback": "L’anticodon de l’ARN de transfert reconnaît le codon de l’ARN messager.",
+     "points": 1
+    },
+    {
      "id": "proteines-6",
      "niveau": 2,
      "kind": "gap",
@@ -1913,6 +3292,29 @@
      ],
      "answer": 0,
      "feedback": "On lit les codons dans l’ordre et l’arrêt n’ajoute aucun acide aminé."
+    },
+    {
+     "id": "proteines-13",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Quel anticodon s’associe au codon AAA ? (trois lettres)",
+     "answer": "UUU",
+     "feedback": "Dans l’ARN, A s’associe à U. Le codon AAA attire donc l’anticodon UUU.",
+     "points": 2
+    },
+    {
+     "id": "proteines-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Pendant quelle étape de la traduction la chaîne d’acides aminés s’allonge-t-elle ?",
+     "options": [
+      "L’initiation",
+      "L’élongation",
+      "La terminaison"
+     ],
+     "answer": 1,
+     "feedback": "L’élongation ajoute un acide aminé par codon. L’initiation place le premier et la terminaison libère la chaîne.",
+     "points": 2
     },
     {
      "id": "proteines-9",
@@ -2019,20 +3421,28 @@
    "lessons": [],
    "habiletes": [
     {
-     "verbe": "Décrire",
-     "contenu": "les étapes de la spermatogenèse et de l’ovogenèse"
+     "verbe": "Annoter",
+     "contenu": "les schémas de l’ovule et du spermatozoïde"
     },
     {
      "verbe": "Expliquer",
      "contenu": "la réduction du nombre de chromosomes par la méiose"
     },
     {
-     "verbe": "Interpréter",
-     "contenu": "une courbe de quantité d’ADN"
+     "verbe": "Identifier",
+     "contenu": "les étapes de la fécondation"
     },
     {
-     "verbe": "Décrire",
-     "contenu": "les étapes de la fécondation"
+     "verbe": "Expliquer",
+     "contenu": "le mécanisme de la fécondation"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "l’évolution de l’œuf jusqu’à la nidation"
+    },
+    {
+     "verbe": "Annoter",
+     "contenu": "les schémas de la segmentation et de la nidation"
     }
    ],
    "situation": "À la station d’élevage de Bouaké, un technicien compare au microscope le sperme d’un taureau et une coupe d’ovaire de vache. D’un côté, des millions de petites cellules mobiles ; de l’autre, une seule grosse cellule immobile. Comment deux cellules aussi différentes donnent-elles un veau à 60 chromosomes, comme ses parents ?",
@@ -2341,6 +3751,117 @@
        "text": "L’entrée de deux spermatozoïdes donnerait 3n chromosomes. La réaction corticale empêche normalement cette polyspermie."
       }
      ]
+    },
+    {
+     "title": "De l’œuf à la nidation",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les premiers jours chez l’être humain (durées approximatives)",
+       "rows": [
+        [
+         "Moment",
+         "Stade",
+         "Lieu"
+        ],
+        [
+         "Jour 0",
+         "Zygote, une cellule",
+         "Ampoule de la trompe"
+        ],
+        [
+         "Jour 1 à 3",
+         "Segmentation : 2, 4, puis 8 cellules",
+         "Trompe"
+        ],
+        [
+         "Jour 4",
+         "Morula, petite boule pleine d’au moins 16 cellules",
+         "Entrée de l’utérus"
+        ],
+        [
+         "Jour 5",
+         "Blastocyste, creusé d’une cavité",
+         "Cavité de l’utérus"
+        ],
+        [
+         "Jour 6 à 7",
+         "Le blastocyste sort de la zone pellucide et commence la nidation",
+         "Endomètre"
+        ],
+        [
+         "Vers le jour 12",
+         "Nidation terminée",
+         "Dans l’endomètre"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Segmentation",
+       "text": "Suite de mitoses rapides du zygote. Le nombre de cellules augmente, mais l’embryon garde presque le même volume, car il reste enfermé dans la zone pellucide."
+      },
+      {
+       "type": "definition",
+       "title": "Nidation",
+       "text": "Implantation du blastocyste dans la muqueuse de l’utérus, l’endomètre."
+      },
+      {
+       "type": "figure",
+       "figure": {
+        "kind": "geometrie",
+        "points": {
+         "O": [
+          0,
+          0
+         ],
+         "B": [
+          -2.2,
+          0
+         ],
+         "T": [
+          3.6,
+          0
+         ]
+        },
+        "noms": {
+         "O": "Cavité",
+         "B": "Bouton",
+         "T": "Troph."
+        },
+        "cercles": [
+         {
+          "centre": "O",
+          "rayon": 3.6
+         },
+         {
+          "centre": "B",
+          "rayon": 1.2
+         }
+        ]
+       },
+       "text": "Blastocyste en coupe : une couche externe, le trophoblaste (Troph.), entoure une cavité (Cavité). Un amas de cellules, le bouton embryonnaire (Bouton), donnera l’embryon."
+      },
+      {
+       "type": "p",
+       "text": "Les cils et les contractions de la trompe poussent l’embryon vers l’utérus. Les cellules du trophoblaste s’enfoncent dans l’endomètre et participent ensuite au placenta. Elles sécrètent l’hormone hCG. Celle-ci maintient le corps jaune, donc la progestérone : les règles ne viennent pas."
+      },
+      {
+       "type": "exemple",
+       "title": "Comprendre une grossesse hors de l’utérus",
+       "text": "Une trompe abîmée par une infection bloque l’embryon au jour 6. Que peut-il se passer ?",
+       "items": [
+        "L’embryon n’a pas atteint l’utérus alors que le moment de la nidation arrive.",
+        "Il peut s’implanter dans la trompe : c’est une grossesse extra-utérine.",
+        "La trompe ne peut pas s’étirer assez et risque de se rompre.",
+        "Une douleur forte au bas du ventre avec un retard de règles demande une consultation en urgence."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "La fécondation a lieu dans la trompe, pas dans l’utérus. Environ une semaine sépare la fécondation de la nidation."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -2348,7 +3869,8 @@
     "La première division sépare les homologues, la seconde les chromatides.",
     "Un spermatocyte I donne 4 spermatozoïdes ; un ovocyte I donne un seul gamète fonctionnel.",
     "L’ovocyte II termine sa méiose seulement s’il est fécondé.",
-    "La fécondation rétablit la diploïdie et réunit deux lots de chromosomes brassés."
+    "La fécondation rétablit la diploïdie et réunit deux lots de chromosomes brassés.",
+    "Le zygote se segmente en descendant la trompe ; le blastocyste s’implante vers le sixième ou le septième jour."
    ],
    "glossaire": [
     {
@@ -2425,6 +3947,20 @@
      "feedback": "Les spermatogonies sont contre la paroi. Les spermatozoïdes sont libérés dans la lumière."
     },
     {
+     "id": "gametes-15",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Où a lieu le plus souvent la fécondation chez la femme ?",
+     "options": [
+      "Dans l’ovaire",
+      "Dans l’utérus",
+      "Dans la trompe"
+     ],
+     "answer": 2,
+     "feedback": "La rencontre se fait dans l’ampoule de la trompe. L’embryon gagne ensuite l’utérus.",
+     "points": 1
+    },
+    {
      "id": "gametes-6",
      "niveau": 2,
      "kind": "gap",
@@ -2470,6 +4006,29 @@
      "answer": "84",
      "feedback": "42 chromosomes doubles à 2 chromatides : 42 × 2 = 84.",
      "indice": "La réplication a déjà eu lieu."
+    },
+    {
+     "id": "gametes-13",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel stade embryonnaire s’implante dans l’endomètre humain ?",
+     "options": [
+      "Le zygote",
+      "Le blastocyste",
+      "La morula"
+     ],
+     "answer": 1,
+     "feedback": "Le blastocyste, creusé d’une cavité, sort de la zone pellucide puis s’implante vers le jour 6 ou 7.",
+     "points": 2
+    },
+    {
+     "id": "gametes-14",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Un zygote subit quatre mitoses successives complètes. Combien de cellules compte l’embryon ?",
+     "answer": "16",
+     "feedback": "Chaque mitose double le nombre de cellules : 2 × 2 × 2 × 2 = 16.",
+     "points": 2
     },
     {
      "id": "gametes-10",
@@ -2567,19 +4126,27 @@
    "habiletes": [
     {
      "verbe": "Décrire",
-     "contenu": "le rôle des testicules et des ovaires"
+     "contenu": "les cycles ovarien et utérin et annoter leurs schémas"
     },
     {
      "verbe": "Expliquer",
-     "contenu": "la coordination des cycles ovarien et utérin"
-    },
-    {
-     "verbe": "Interpréter",
-     "contenu": "des courbes de dosages hormonaux"
+     "contenu": "le déterminisme et la régulation des cycles"
     },
     {
      "verbe": "Expliquer",
-     "contenu": "le contrôle exercé par l’hypothalamus et l’hypophyse"
+     "contenu": "la régulation des fonctions testiculaires (série D)"
+    },
+    {
+     "verbe": "Réaliser",
+     "contenu": "les schémas de régulation"
+    },
+    {
+     "verbe": "Dégager",
+     "contenu": "le mode d’action de la pilule contraceptive (série D)"
+    },
+    {
+     "verbe": "Déduire",
+     "contenu": "les notions d’hormone et de rétrocontrôle"
     }
    ],
    "situation": "Au lycée, une infirmière anime une séance sur la santé reproductive. Mariam note que ses cycles durent parfois 26, parfois 31 jours. Son amie a lu que l’ovulation tombe toujours au 14e jour. L’infirmière demande : « Vraiment toujours ? »",
@@ -2776,6 +4343,42 @@
        ]
       },
       {
+       "type": "tableau",
+       "title": "Des expériences sur la commande de l’ovaire",
+       "rows": [
+        [
+         "Expérience chez une femelle adulte",
+         "Résultat"
+        ],
+        [
+         "Ablation de l’hypophyse",
+         "Les ovaires et l’utérus s’atrophient, les cycles s’arrêtent"
+        ],
+        [
+         "Injections de FSH et de LH à cette femelle",
+         "L’activité de l’ovaire reprend"
+        ],
+        [
+         "Section des liaisons entre hypothalamus et hypophyse",
+         "Les cycles s’arrêtent"
+        ],
+        [
+         "Ablation des ovaires",
+         "FSH et LH augmentent, les cycles de l’utérus s’arrêtent"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Réaliser le schéma de régulation",
+       "items": [
+        "Écris de haut en bas : hypothalamus, hypophyse, ovaire (ou testicule), organe cible.",
+        "Relie-les par des flèches portant le nom des hormones : GnRH, puis FSH et LH.",
+        "Ajoute une flèche de retour depuis la gonade vers l’hypophyse et l’hypothalamus.",
+        "Marque « − » pour un rétrocontrôle négatif et « + » pour un rétrocontrôle positif."
+       ]
+      },
+      {
        "type": "figure",
        "text": "Allure simplifiée des hormones ovariennes sur 28 jours, en unités arbitraires. Les œstrogènes culminent vers le jour 13 et remontent en phase lutéale. La progestérone, presque nulle avant l’ovulation, culmine vers le jour 21.",
        "figure": {
@@ -2884,6 +4487,84 @@
      ]
     },
     {
+     "title": "La régulation des fonctions testiculaires (série D)",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Des expériences chez un mâle adulte",
+       "rows": [
+        [
+         "Expérience",
+         "Résultat",
+         "Conclusion"
+        ],
+        [
+         "Ablation de l’hypophyse",
+         "Les testicules s’atrophient, plus de spermatozoïdes et presque plus de testostérone",
+         "L’hypophyse commande le testicule"
+        ],
+        [
+         "Injection de LH",
+         "La testostérone remonte",
+         "La LH agit sur les cellules de Leydig"
+        ],
+        [
+         "Injection de LH et de FSH",
+         "La production de spermatozoïdes reprend",
+         "La FSH agit sur les cellules de Sertoli des tubes"
+        ],
+        [
+         "Castration",
+         "LH et FSH augmentent",
+         "Le testicule freine l’hypophyse"
+        ],
+        [
+         "Injection de testostérone à l’animal castré",
+         "La LH baisse",
+         "La testostérone exerce un rétrocontrôle négatif"
+        ]
+       ]
+      },
+      {
+       "type": "figure",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Hypothalamus : GnRH"
+         },
+         {
+          "label": "Hypophyse : LH et FSH"
+         },
+         {
+          "label": "Testicule : cellules de Leydig et de Sertoli"
+         },
+         {
+          "label": "Testostérone et spermatozoïdes"
+         }
+        ],
+        "cycle": false
+       },
+       "text": "Schéma de la commande du testicule. En retour, la testostérone freine l’hypothalamus et l’hypophyse. L’inhibine, sécrétée par les cellules de Sertoli, freine surtout la FSH."
+      },
+      {
+       "type": "exemple",
+       "title": "Interpréter une prise de testostérone",
+       "text": "Un sportif s’injecte de la testostérone pour se doper. Ses testicules diminuent et il produit moins de spermatozoïdes. Explique.",
+       "items": [
+        "Le taux de testostérone dans le sang devient trop élevé.",
+        "Le rétrocontrôle négatif freine l’hypothalamus et l’hypophyse.",
+        "LH et FSH baissent : le testicule n’est plus stimulé.",
+        "La fabrication de spermatozoïdes diminue. Ce dopage est dangereux."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Chez l’homme, il n’y a pas de cycle comparable à celui de la femme : la régulation maintient un taux de testostérone à peu près constant."
+      }
+     ]
+    },
+    {
      "title": "Grossesse et maîtrise de la reproduction",
      "blocks": [
       {
@@ -2903,6 +4584,42 @@
         "La progestérone élevée montre que le corps jaune est encore actif.",
         "La hCG est sécrétée par l’embryon implanté.",
         "Ces résultats indiquent une grossesse. Un professionnel de santé la confirme et la suit."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Le mode d’action de la pilule combinée (série D)",
+       "rows": [
+        [
+         "Lieu",
+         "Effet"
+        ],
+        [
+         "Hypothalamus et hypophyse",
+         "Rétrocontrôle négatif : FSH et LH restent basses, sans pic de LH"
+        ],
+        [
+         "Ovaire",
+         "Les follicules ne mûrissent pas, pas d’ovulation"
+        ],
+        [
+         "Col de l’utérus",
+         "Glaire épaisse, passage difficile des spermatozoïdes"
+        ],
+        [
+         "Endomètre",
+         "Muqueuse mince, peu favorable à la nidation"
+        ]
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Avantages et précautions de la pilule",
+       "items": [
+        "Méthode très efficace si elle est prise chaque jour comme prévu",
+        "Méthode réversible : les cycles reprennent après l’arrêt",
+        "Elle permet d’espacer les naissances et peut réduire les règles douloureuses",
+        "Elle a des contre-indications : une consultation est nécessaire avant de commencer, surtout en cas de tabac, d’hypertension ou d’antécédent de caillot"
        ]
       },
       {
@@ -3046,6 +4763,34 @@
      "indice": "Le 3 mars compte comme jour 1."
     },
     {
+     "id": "cycles-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "On retire les testicules d’un mâle adulte. Comment évolue la LH dans son sang ?",
+     "options": [
+      "Elle augmente",
+      "Elle disparaît",
+      "Elle ne change jamais"
+     ],
+     "answer": 0,
+     "feedback": "La testostérone manque, donc le frein sur l’hypophyse disparaît. La sécrétion de LH augmente.",
+     "points": 2
+    },
+    {
+     "id": "cycles-15",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quelle hormone hypophysaire stimule surtout les cellules de Leydig ?",
+     "options": [
+      "La FSH",
+      "La progestérone",
+      "La LH"
+     ],
+     "answer": 2,
+     "feedback": "La LH stimule les cellules de Leydig, qui sécrètent la testostérone. La FSH agit sur les cellules de Sertoli.",
+     "points": 2
+    },
+    {
      "id": "cycles-10",
      "niveau": 3,
      "kind": "choice",
@@ -3159,19 +4904,23 @@
    "habiletes": [
     {
      "verbe": "Annoter",
-     "contenu": "une fleur, une étamine et un pistil"
-    },
-    {
-     "verbe": "Décrire",
-     "contenu": "la formation du grain de pollen et du sac embryonnaire"
+     "contenu": "la fleur, puis les coupes de l’anthère, de l’ovaire et de l’ovule"
     },
     {
      "verbe": "Expliquer",
-     "contenu": "la double fécondation"
+     "contenu": "la formation des grains de pollen et des sacs embryonnaires"
     },
     {
-     "verbe": "Relier",
-     "contenu": "la fleur au fruit et à la graine"
+     "verbe": "Expliquer",
+     "contenu": "la germination du pollen et la double fécondation"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "la formation du fruit et de la graine"
+    },
+    {
+     "verbe": "Déduire",
+     "contenu": "les notions d’œuf principal et d’œuf accessoire"
     }
    ],
    "situation": "Dans une plantation d’anacardiers près de Korhogo, une année sans abeilles donne beaucoup de fleurs et très peu de noix. Le planteur pense à un manque d’engrais. L’agent agricole regarde plutôt les fleurs. Que cherche-t-il ?",
@@ -3294,6 +5043,84 @@
        ]
       },
       {
+       "type": "tableau",
+       "title": "Annoter la coupe transversale d’une anthère",
+       "rows": [
+        [
+         "Repère",
+         "Description"
+        ],
+        [
+         "Filet, vu en coupe au centre",
+         "Il relie les deux moitiés, avec un faisceau conducteur"
+        ],
+        [
+         "Loges",
+         "Deux moitiés, avec deux sacs polliniques chacune"
+        ],
+        [
+         "Paroi",
+         "Épiderme, puis une assise qui ouvre l’anthère mûre"
+        ],
+        [
+         "Assise nourricière",
+         "Elle nourrit les cellules en méiose"
+        ],
+        [
+         "Grains de pollen",
+         "Ils remplissent les sacs mûrs"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Annoter les coupes de l’ovaire et de l’ovule",
+       "rows": [
+        [
+         "Partie",
+         "Repères"
+        ],
+        [
+         "Ovaire",
+         "Paroi, loge, placenta où s’attachent les ovules"
+        ],
+        [
+         "Ovule",
+         "Funicule (attache), un ou deux téguments, micropyle (ouverture), nucelle"
+        ],
+        [
+         "Sac embryonnaire",
+         "Oosphère et synergides près du micropyle, noyaux polaires au centre, antipodes à l’opposé"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Annoter un grain de pollen mûr",
+       "rows": [
+        [
+         "Partie",
+         "Rôle"
+        ],
+        [
+         "Exine, ornée et percée de pores",
+         "Protège, laisse sortir le tube"
+        ],
+        [
+         "Intine",
+         "Forme la paroi du tube pollinique"
+        ],
+        [
+         "Cellule végétative",
+         "Construit le tube"
+        ],
+        [
+         "Cellule reproductrice",
+         "Donne deux gamètes mâles"
+        ]
+       ]
+      },
+      {
        "type": "attention",
        "text": "Le grain de pollen n’est pas le gamète mâle. Il le transporte : c’est la cellule reproductrice qui donne deux gamètes."
       }
@@ -3357,6 +5184,10 @@
        "type": "propriete",
        "title": "Double fécondation",
        "text": "Un gamète mâle (n) s’unit à l’oosphère (n) : zygote principal à 2n, futur embryon. L’autre gamète mâle (n) s’unit à la cellule centrale (n + n) : zygote accessoire à 3n, futur albumen."
+      },
+      {
+       "type": "p",
+       "text": "Dans certains livres, le zygote principal s’appelle « œuf principal » et le zygote accessoire « œuf accessoire » ou « œuf albumen ». Le premier est à 2n, le second à 3n."
       },
       {
        "type": "exemple",
@@ -3600,6 +5431,29 @@
      "feedback": "60 ÷ 80 = 0,75, soit 75 %."
     },
     {
+     "id": "spermaphytes-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Par quelle ouverture de l’ovule le tube pollinique entre-t-il le plus souvent ?",
+     "options": [
+      "Le funicule",
+      "Le placenta",
+      "Le micropyle"
+     ],
+     "answer": 2,
+     "feedback": "Le micropyle est l’ouverture laissée par les téguments. L’oosphère et les synergides sont juste derrière.",
+     "points": 1
+    },
+    {
+     "id": "spermaphytes-15",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Une espèce a 2n = 24. Combien de chromosomes contient son œuf accessoire ?",
+     "answer": "36",
+     "feedback": "L’œuf accessoire est à 3n. Ici n = 12, donc 3 × 12 = 36.",
+     "points": 2
+    },
+    {
      "id": "spermaphytes-11",
      "niveau": 3,
      "kind": "gap",
@@ -3695,16 +5549,20 @@
    "capsule": "meiose",
    "habiletes": [
     {
-     "verbe": "Analyser",
-     "contenu": "un arbre généalogique"
+     "verbe": "Identifier",
+     "contenu": "quelques caractères héréditaires chez l’être humain"
     },
     {
-     "verbe": "Déterminer",
-     "contenu": "si un allèle est dominant ou récessif, porté ou non par le chromosome X"
+     "verbe": "Expliquer",
+     "contenu": "la transmission d’un caractère autosomal à partir d’un pedigree"
     },
     {
-     "verbe": "Construire",
-     "contenu": "un échiquier de croisement"
+     "verbe": "Expliquer",
+     "contenu": "la transmission d’un caractère lié au chromosome X"
+    },
+    {
+     "verbe": "Déduire",
+     "contenu": "la notion de gène hétérosomal"
     },
     {
      "verbe": "Calculer",
@@ -3769,6 +5627,40 @@
        "text": "Un hétérozygote A//a forme 1/2 de gamètes A et 1/2 de gamètes a, car la méiose sépare les homologues."
       },
       {
+       "type": "tableau",
+       "title": "Quelques caractères héréditaires humains",
+       "rows": [
+        [
+         "Caractère",
+         "Gène porté par"
+        ],
+        [
+         "Groupe sanguin ABO",
+         "Un autosome, trois allèles principaux"
+        ],
+        [
+         "Drépanocytose",
+         "Un autosome"
+        ],
+        [
+         "Albinisme courant",
+         "Un autosome"
+        ],
+        [
+         "Hémophilie",
+         "Le chromosome X"
+        ],
+        [
+         "Daltonisme courant",
+         "Le chromosome X"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "La peau bronzée ou un muscle entraîné ne sont pas héréditaires : ils sont acquis pendant la vie."
+      },
+      {
        "type": "attention",
        "text": "Dominant ne veut pas dire fréquent. Un allèle dominant peut être très rare dans la population."
       }
@@ -3819,6 +5711,22 @@
         "Si le gène était sur X, le père de la fille atteinte porterait a sur son unique X et serait albinos.",
         "Il est pigmenté : le gène est donc autosomal.",
         "Les deux parents sont A//a et II-1 est a//a. II-2 est A//A ou A//a."
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Codominance et polyallélisme",
+       "text": "Deux allèles sont codominants si l’hétérozygote exprime les deux. Un gène est polyallélique s’il possède plus de deux allèles dans la population. Le gène ABO montre les deux : A et B sont codominants, O est récessif."
+      },
+      {
+       "type": "exemple",
+       "title": "Un pedigree avec codominance",
+       "text": "Le père est de groupe AB et la mère de groupe O. Quels groupes sont possibles chez leurs enfants ?",
+       "items": [
+        "Le père est A//B : il donne A (1/2) ou B (1/2).",
+        "La mère est O//O : elle donne toujours O.",
+        "Enfants : A//O, groupe A (1/2), ou B//O, groupe B (1/2).",
+        "Aucun enfant n’est de groupe AB ni O dans ce modèle."
        ]
       },
       {
@@ -3884,6 +5792,11 @@
     {
      "title": "Gènes portés par le chromosome X",
      "blocks": [
+      {
+       "type": "definition",
+       "title": "Gène hétérosomal",
+       "text": "Gène porté par un chromosome sexuel, ou hétérochromosome, X ou Y. Un gène autosomal est porté par un autre chromosome."
+      },
       {
        "type": "p",
        "text": "L’homme n’a qu’un X. Un allèle récessif porté par cet X s’exprime donc toujours chez lui. C’est le cas dans une forme courante de daltonisme et dans l’hémophilie."
@@ -4014,6 +5927,20 @@
      "feedback": "La méiose sépare les deux chromosomes homologues : un gamète sur deux reçoit chaque allèle."
     },
     {
+     "id": "un-caractere-14",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel gène est hétérosomal ?",
+     "options": [
+      "Celui du groupe ABO",
+      "Celui de l’hémophilie",
+      "Celui de la drépanocytose"
+     ],
+     "answer": 1,
+     "feedback": "Le gène de l’hémophilie est sur le chromosome X, un chromosome sexuel. Les deux autres sont sur des autosomes.",
+     "points": 1
+    },
+    {
      "id": "un-caractere-6",
      "niveau": 2,
      "kind": "choice",
@@ -4063,6 +5990,15 @@
      ],
      "answer": 1,
      "feedback": "On retire a//a : il reste A//A (1/4) et A//a (2/4), donc 2 cas sur 3."
+    },
+    {
+     "id": "un-caractere-15",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Un homme A//B et une femme A//O (groupes sanguins) attendent un enfant. Quelle est la probabilité, en pourcentage, qu’il soit de groupe A ? (nombre seul)",
+     "answer": "50",
+     "feedback": "Les quatre cas équiprobables sont A//A, A//O, A//B et B//O. Deux sur quatre donnent le groupe A : 50 %.",
+     "points": 2
     },
     {
      "id": "un-caractere-10",
@@ -4174,12 +6110,12 @@
    ],
    "habiletes": [
     {
-     "verbe": "Distinguer",
-     "contenu": "des gènes indépendants et des gènes liés"
+     "verbe": "Expliquer",
+     "contenu": "la transmission de deux gènes indépendants et le brassage interchromosomique"
     },
     {
-     "verbe": "Interpréter",
-     "contenu": "les résultats d’un croisement-test"
+     "verbe": "Expliquer",
+     "contenu": "la transmission de deux gènes liés et le brassage intrachromosomique"
     },
     {
      "verbe": "Calculer",
@@ -4187,7 +6123,11 @@
     },
     {
      "verbe": "Établir",
-     "contenu": "une petite carte génétique"
+     "contenu": "une carte factorielle"
+    },
+    {
+     "verbe": "Dégager",
+     "contenu": "l’importance de l’hybridation"
     }
    ],
    "situation": "Dans une ferme semencière près de Bouaflé, on veut obtenir des plants de tomate à la fois hauts et résistants à une maladie. On croise deux lignées pures. Tous les plants de la première génération sont hauts et résistants. Leurs descendants le seront-ils aussi ?",
@@ -4343,8 +6283,13 @@
      ]
     },
     {
-     "title": "Ordonner des gènes sur une carte",
+     "title": "Carte factorielle et hybridation",
      "blocks": [
+      {
+       "type": "definition",
+       "title": "Carte factorielle",
+       "text": "Schéma d’un chromosome où les gènes sont placés dans l’ordre, avec leurs distances en centimorgans (cM). On dit aussi carte génétique."
+      },
       {
        "type": "p",
        "text": "Pour des gènes proches, les distances s’ajoutent. La plus grande distance sépare les deux gènes des extrémités."
@@ -4368,6 +6313,44 @@
         "B est entre eux.",
         "Vérification : 18 + 5 = 23.",
         "Ordre : A, B, C, avec B à 5 cM de C."
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Hybridation",
+       "text": "Croisement de deux variétés, races ou lignées différentes pour réunir leurs qualités."
+      },
+      {
+       "type": "tableau",
+       "title": "L’importance de l’hybridation",
+       "rows": [
+        [
+         "Intérêt",
+         "Exemple"
+        ],
+        [
+         "Réunir deux qualités",
+         "Une variété productive et une variété résistante à une maladie"
+        ],
+        [
+         "Obtenir des plants vigoureux et uniformes",
+         "Maïs hybride F1"
+        ],
+        [
+         "Adapter une culture au climat",
+         "Variétés à cycle court pour une saison sèche précoce"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Conseiller un planteur",
+       "text": "Un planteur ressème les grains de son maïs hybride F1. Sa récolte devient irrégulière. Pourquoi ?",
+       "items": [
+        "La F1 est hétérozygote et uniforme.",
+        "À la méiose, les allèles se séparent et se recombinent.",
+        "La génération suivante mélange plusieurs phénotypes et perd une partie de la vigueur.",
+        "Il doit racheter de la semence F1, ou choisir une variété fixée qu’il peut ressemer."
        ]
       },
       {
@@ -4501,6 +6484,20 @@
      "feedback": "Aucun gamète recombiné n’apparaît : les allèles d’un même chromosome sont restés ensemble."
     },
     {
+     "id": "deux-caracteres-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Une variété A est productive, une variété B résiste à un champignon. Que cherche-t-on en les croisant ?",
+     "options": [
+      "Réunir les deux qualités",
+      "Supprimer la méiose",
+      "Créer un clone de A"
+     ],
+     "answer": 0,
+     "feedback": "L’hybridation rassemble des allèles venus des deux variétés. On sélectionne ensuite les plants qui ont les deux qualités.",
+     "points": 1
+    },
+    {
      "id": "deux-caracteres-9",
      "niveau": 3,
      "kind": "gap",
@@ -4626,20 +6623,32 @@
    ],
    "habiletes": [
     {
-     "verbe": "Décrire",
-     "contenu": "les étapes de la respiration cellulaire"
+     "verbe": "Identifier",
+     "contenu": "les sources d’énergie de la cellule"
     },
     {
-     "verbe": "Comparer",
-     "contenu": "la respiration et la fermentation"
+     "verbe": "Déterminer",
+     "contenu": "les voies de dégradation des composés organiques"
     },
     {
-     "verbe": "Calculer",
-     "contenu": "un rendement énergétique et un quotient respiratoire"
+     "verbe": "Localiser",
+     "contenu": "les zones de production d’énergie"
+    },
+    {
+     "verbe": "Schématiser",
+     "contenu": "l’ultrastructure de la mitochondrie"
     },
     {
      "verbe": "Expliquer",
-     "contenu": "l’utilisation et le renouvellement de l’ATP dans le muscle"
+     "contenu": "la respiration et la fermentation"
+    },
+    {
+     "verbe": "Réaliser",
+     "contenu": "les schémas simplifiés du cycle de Krebs et de la chaîne respiratoire"
+    },
+    {
+     "verbe": "Comparer",
+     "contenu": "les bilans énergétiques"
     }
    ],
    "situation": "Au championnat scolaire, Ibrahim court le 100 m presque sans respirer. Sa sœur Fatou court le 5 000 m et respire fort du début à la fin. Leurs muscles utilisent pourtant la même molécule, l’ATP. D’où vient-elle dans chaque cas ?",
@@ -4741,8 +6750,105 @@
        ]
       },
       {
+       "type": "tableau",
+       "title": "L’ultrastructure de la mitochondrie",
+       "rows": [
+        [
+         "Partie",
+         "Description"
+        ],
+        [
+         "Membrane externe",
+         "Lisse, elle entoure la mitochondrie"
+        ],
+        [
+         "Espace intermembranaire",
+         "Mince espace où s’accumulent les protons"
+        ],
+        [
+         "Membrane interne",
+         "Repliée en crêtes, elle porte la chaîne respiratoire et l’ATP synthase"
+        ],
+        [
+         "Matrice",
+         "Milieu central avec les enzymes du cycle de Krebs et un peu d’ADN"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Schématiser une mitochondrie",
+       "items": [
+        "Dessine un ovale allongé : la membrane externe.",
+        "Dessine à l’intérieur une seconde membrane, avec de longs replis : les crêtes.",
+        "Écris « matrice » au centre et « espace intermembranaire » entre les membranes.",
+        "Ajoute le titre et une échelle : environ 1 à 10 µm de long."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Localiser les étapes par l’expérience",
+       "text": "On sépare les mitochondries et le cytoplasme de cellules (résultats simplifiés). Avec du glucose, les mitochondries seules ne consomment pas de O₂. Avec du pyruvate, elles en consomment. Conclus.",
+       "items": [
+        "Les mitochondries n’utilisent pas directement le glucose.",
+        "Elles utilisent le pyruvate et le O₂.",
+        "La transformation du glucose en pyruvate se fait donc avant, dans le cytoplasme.",
+        "La suite de la respiration se fait dans la mitochondrie."
+       ]
+      },
+      {
        "type": "p",
        "text": "Les transporteurs réduits, comme NADH, cèdent leurs électrons à la chaîne respiratoire. Ce passage crée une différence de concentration en protons de part et d’autre de la membrane interne. Les protons reviennent en traversant l’ATP synthase, qui fabrique l’ATP."
+      },
+      {
+       "type": "figure",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Acétyl-CoA (2 C) + corps à 4 C"
+         },
+         {
+          "label": "Corps à 6 C"
+         },
+         {
+          "label": "Corps à 5 C, départ d’un CO₂"
+         },
+         {
+          "label": "Corps à 4 C, départ d’un CO₂, 1 ATP"
+         },
+         {
+          "label": "Corps à 4 C de départ, transporteurs réduits"
+         }
+        ],
+        "cycle": true
+       },
+       "text": "Schéma simplifié du cycle de Krebs, dans la matrice. Un groupe à 2 carbones entre et deux CO₂ sortent à chaque tour."
+      },
+      {
+       "type": "figure",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "NADH et FADH₂ cèdent leurs électrons"
+         },
+         {
+          "label": "Les électrons passent d’un transporteur à l’autre"
+         },
+         {
+          "label": "Des protons sont pompés vers l’espace intermembranaire"
+         },
+         {
+          "label": "O₂ reçoit électrons et protons : H₂O"
+         },
+         {
+          "label": "Les protons reviennent par l’ATP synthase : ATP"
+         }
+        ],
+        "cycle": false
+       },
+       "text": "Schéma simplifié de la chaîne respiratoire, dans la membrane interne."
       },
       {
        "type": "propriete",
@@ -4822,6 +6928,16 @@
         "2 × 30,5 = 61 kJ.",
         "61 ÷ 2 860 ≈ 0,021, soit environ 2,1 %.",
         "L’essentiel de l’énergie reste dans l’éthanol ou l’acide lactique."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Comparer deux bilans",
+       "text": "Une mole de glucose donne 38 moles d’ATP par respiration et 2 par fermentation, dans le bilan classique. Compare.",
+       "items": [
+        "38 ÷ 2 = 19 : la respiration donne 19 fois plus d’ATP.",
+        "La respiration oxyde tout le glucose en CO₂ et H₂O.",
+        "La fermentation laisse un déchet organique encore riche en énergie."
        ]
       },
       {
@@ -5036,6 +7152,29 @@
      "feedback": "Un effort long et modéré repose sur l’oxydation complète des nutriments avec le dioxygène."
     },
     {
+     "id": "energie-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Dans quelle partie de la mitochondrie se déroule le cycle de Krebs ?",
+     "options": [
+      "La membrane externe",
+      "La matrice",
+      "Les crêtes"
+     ],
+     "answer": 1,
+     "feedback": "Les enzymes du cycle de Krebs sont dans la matrice. La chaîne respiratoire est portée par les crêtes de la membrane interne.",
+     "points": 2
+    },
+    {
+     "id": "energie-15",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Un tour du cycle de Krebs libère 2 molécules de CO₂. Combien en libèrent les deux tours permis par une molécule de glucose ?",
+     "answer": "4",
+     "feedback": "2 × 2 = 4. Les deux autres CO₂ du bilan sont libérés quand les pyruvates deviennent de l’acétyl-CoA.",
+     "points": 2
+    },
+    {
      "id": "energie-10",
      "niveau": 3,
      "kind": "gap",
@@ -5121,6 +7260,710 @@
    }
   },
   {
+   "id": "bac-svt-fibre-musculaire",
+   "title": "La fibre musculaire : contraction, fatigue et hygiène",
+   "theme": "C4 · Métabolisme, milieu intérieur et défenses",
+   "series": [
+    "C"
+   ],
+   "refs": [
+    "D19-P13-02"
+   ],
+   "lessons": [],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Annoter",
+     "contenu": "la structure et l’ultrastructure de la fibre musculaire"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "le fonctionnement de la fibre musculaire"
+    },
+    {
+     "verbe": "Schématiser",
+     "contenu": "un sarcomère au repos et en contraction"
+    },
+    {
+     "verbe": "Identifier",
+     "contenu": "les causes et les conséquences de la fatigue musculaire"
+    },
+    {
+     "verbe": "Proposer",
+     "contenu": "des mesures d’hygiène pour le bon fonctionnement du muscle"
+    }
+   ],
+   "situation": "Au laboratoire d’un lycée de Bouaké, deux muscles isolés sont stimulés sans arrêt. Le premier baigne dans un liquide riche en glucose et en dioxygène, le second dans un liquide sans l’un ni l’autre. Le second s’arrête bien plus tôt. Qu’est-ce qui lui manque, et que se passe-t-il à l’intérieur de ses fibres ?",
+   "sections": [
+    {
+     "title": "Du muscle au sarcomère",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les niveaux d’organisation du muscle",
+       "rows": [
+        [
+         "Niveau",
+         "Description"
+        ],
+        [
+         "Muscle",
+         "Ensemble de faisceaux, relié aux os par des tendons"
+        ],
+        [
+         "Faisceau",
+         "Groupe de fibres entouré de tissu conjonctif, avec des vaisseaux et des nerfs"
+        ],
+        [
+         "Fibre musculaire",
+         "Cellule très longue, à plusieurs noyaux"
+        ],
+        [
+         "Myofibrille",
+         "Cylindre fin et strié, dans la fibre"
+        ],
+        [
+         "Sarcomère",
+         "Portion de myofibrille entre deux stries Z"
+        ],
+        [
+         "Myofilament",
+         "Filament fin d’actine ou épais de myosine"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "L’ultrastructure de la fibre",
+       "rows": [
+        [
+         "Élément",
+         "Rôle"
+        ],
+        [
+         "Sarcolemme",
+         "Membrane de la fibre, elle conduit le potentiel d’action"
+        ],
+        [
+         "Sarcoplasme",
+         "Cytoplasme, avec du glycogène et de la myoglobine"
+        ],
+        [
+         "Réticulum sarcoplasmique",
+         "Réserve d’ions Ca²⁺"
+        ],
+        [
+         "Mitochondries",
+         "Production d’ATP"
+        ],
+        [
+         "Myofibrilles",
+         "Contraction"
+        ]
+       ]
+      },
+      {
+       "type": "figure",
+       "figure": {
+        "kind": "geometrie",
+        "points": {
+         "A": [
+          0,
+          0
+         ],
+         "B": [
+          0,
+          4
+         ],
+         "C": [
+          10,
+          0
+         ],
+         "D": [
+          10,
+          4
+         ],
+         "E": [
+          0,
+          2.8
+         ],
+         "F": [
+          4,
+          2.8
+         ],
+         "G": [
+          10,
+          2.8
+         ],
+         "H": [
+          6,
+          2.8
+         ],
+         "I": [
+          2.5,
+          1.2
+         ],
+         "J": [
+          7.5,
+          1.2
+         ]
+        },
+        "segments": [
+         "AB",
+         "CD",
+         "EF",
+         "GH",
+         "IJ"
+        ]
+       },
+       "text": "Un sarcomère au repos. AB et CD sont les stries Z. EF et GH sont des filaments fins d’actine. IJ est un filament épais de myosine. Entre F et H se trouve la zone H, sans actine."
+      },
+      {
+       "type": "figure",
+       "figure": {
+        "kind": "geometrie",
+        "points": {
+         "A": [
+          0,
+          0
+         ],
+         "B": [
+          0,
+          4
+         ],
+         "C": [
+          9,
+          0
+         ],
+         "D": [
+          9,
+          4
+         ],
+         "E": [
+          0,
+          2.8
+         ],
+         "F": [
+          4,
+          2.8
+         ],
+         "G": [
+          9,
+          2.8
+         ],
+         "H": [
+          5,
+          2.8
+         ],
+         "I": [
+          2,
+          1.2
+         ],
+         "J": [
+          7,
+          1.2
+         ]
+        },
+        "segments": [
+         "AB",
+         "CD",
+         "EF",
+         "GH",
+         "IJ"
+        ]
+       },
+       "text": "Le même sarcomère contracté. Les stries Z, AB et CD, sont plus proches. EF, GH et IJ ont gardé leur longueur, mais l’actine s’est enfoncée entre la myosine. La zone H, entre F et H, est plus courte."
+      },
+      {
+       "type": "methode",
+       "title": "Schématiser un sarcomère au repos puis contracté",
+       "items": [
+        "Trace deux stries Z verticales.",
+        "Accroche les filaments d’actine aux stries Z, avec un espace au centre.",
+        "Place les filaments de myosine au milieu, sans toucher les stries Z.",
+        "Pour l’état contracté, rapproche les stries Z sans changer la longueur des filaments.",
+        "Légende : strie Z, actine, myosine, bande A, bandes I, zone H."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Lire les bandes",
+       "rows": [
+        [
+         "Zone",
+         "Contenu",
+         "Pendant la contraction"
+        ],
+        [
+         "Bande sombre A",
+         "Toute la longueur de la myosine",
+         "Garde sa longueur"
+        ],
+        [
+         "Bande claire I",
+         "Actine seule",
+         "Se raccourcit"
+        ],
+        [
+         "Zone H",
+         "Myosine seule, au centre de A",
+         "Se raccourcit"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Mesurer sur deux schémas",
+       "text": "Sur des schémas fictifs, un sarcomère mesure 2,5 µm au repos et 2,1 µm contracté. La bande A vaut 1,6 µm dans les deux cas. Que vaut l’ensemble des bandes claires ?",
+       "items": [
+        "Repos : 2,5 − 1,6 = 0,9 µm.",
+        "Contracté : 2,1 − 1,6 = 0,5 µm.",
+        "La perte de longueur, 0,4 µm, vient seulement des bandes claires.",
+        "Les filaments ont glissé sans se raccourcir."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "La fibre musculaire est une cellule entière. La myofibrille n’est qu’une partie de cette cellule."
+      }
+     ]
+    },
+    {
+     "title": "Le fonctionnement de la fibre",
+     "blocks": [
+      {
+       "type": "figure",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Potentiel d’action de la fibre"
+         },
+         {
+          "label": "Le réticulum libère Ca²⁺"
+         },
+         {
+          "label": "Les sites de l’actine se découvrent"
+         },
+         {
+          "label": "Les têtes de myosine s’accrochent"
+         },
+         {
+          "label": "Elles pivotent et tirent l’actine"
+         },
+         {
+          "label": "L’ATP les détache et les réarme"
+         }
+        ],
+        "cycle": false
+       },
+       "text": "Du message nerveux au raccourcissement."
+      },
+      {
+       "type": "p",
+       "text": "L’ion Ca²⁺ se fixe sur des protéines qui cachent les sites de l’actine. Les têtes de myosine peuvent alors s’accrocher. Chaque tête a déjà coupé un ATP pour s’armer. Elle pivote et tire l’actine vers le centre. Un nouvel ATP la détache et le cycle recommence tant qu’il reste du Ca²⁺ et de l’ATP."
+      },
+      {
+       "type": "p",
+       "text": "Au relâchement, une pompe ramène Ca²⁺ dans le réticulum. Elle consomme aussi de l’ATP. L’énergie chimique de l’ATP devient ainsi du travail mécanique et de la chaleur."
+      },
+      {
+       "type": "tableau",
+       "title": "Les phénomènes qui accompagnent la contraction",
+       "rows": [
+        [
+         "Phénomène",
+         "Observation"
+        ],
+        [
+         "Mécanique",
+         "La fibre se raccourcit ou développe une force"
+        ],
+        [
+         "Électrique",
+         "Un potentiel d’action précède la contraction"
+        ],
+        [
+         "Chimique",
+         "Le muscle consomme du glucose et du O₂, il rejette du CO₂ et parfois de l’acide lactique"
+        ],
+        [
+         "Thermique",
+         "Le muscle dégage de la chaleur"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Exploiter un essai sur des fibres",
+       "text": "Des fibres sans membrane sont placées dans quatre liquides. Seul le liquide qui contient Ca²⁺ et ATP provoque un raccourcissement répété. Avec Ca²⁺ seul, avec ATP seul, ou sans rien, elles ne se raccourcissent pas. Conclus.",
+       "items": [
+        "L’ATP seul ne suffit pas : Ca²⁺ est nécessaire pour découvrir les sites de l’actine.",
+        "Ca²⁺ seul ne suffit pas : l’énergie manque.",
+        "Ca²⁺ déclenche la contraction et l’ATP fournit l’énergie."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "L’ATP sert aussi au relâchement. Sans ATP, les têtes de myosine restent accrochées et le muscle devient raide."
+      }
+     ]
+    },
+    {
+     "title": "La fatigue et l’hygiène du muscle",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Fatigue musculaire",
+       "text": "Baisse passagère de la force ou de la vitesse d’un muscle qui a beaucoup travaillé. Elle disparaît avec le repos."
+      },
+      {
+       "type": "tableau",
+       "title": "Causes et conséquences",
+       "rows": [
+        [
+         "Causes possibles",
+         "Conséquences"
+        ],
+        [
+         "Réserves de glycogène qui s’épuisent",
+         "Contractions plus faibles et plus lentes"
+        ],
+        [
+         "Apport de O₂ insuffisant pendant un effort intense",
+         "Recours plus grand à la fermentation lactique"
+        ],
+        [
+         "Accumulation de déchets, comme les phosphates et les ions H⁺",
+         "Relâchement plus lent, gestes moins précis"
+        ],
+        [
+         "Perte d’eau et de sels par la sueur",
+         "Risque de crampes et de malaise"
+        ],
+        [
+         "Fatigue du système nerveux, manque de sommeil",
+         "Réaction plus lente, risque de blessure"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Une crampe est une contraction involontaire, brusque et douloureuse. Les courbatures apparaissent le lendemain ou le surlendemain d’un effort inhabituel. Elles sont surtout liées à de petites lésions des fibres, qui se réparent en quelques jours. L’acide lactique, lui, a disparu en une heure ou deux."
+      },
+      {
+       "type": "figure",
+       "figure": {
+        "kind": "courbe",
+        "x": "Temps (min)",
+        "y": "Hauteur (mm)",
+        "curves": [
+         {
+          "label": "Avec glucose et O₂",
+          "points": [
+           [
+            0,
+            20
+           ],
+           [
+            1,
+            20
+           ],
+           [
+            2,
+            19
+           ],
+           [
+            3,
+            18
+           ],
+           [
+            4,
+            17
+           ],
+           [
+            5,
+            17
+           ],
+           [
+            6,
+            16
+           ]
+          ]
+         },
+         {
+          "label": "Sans glucose ni O₂",
+          "points": [
+           [
+            0,
+            20
+           ],
+           [
+            1,
+            17
+           ],
+           [
+            2,
+            13
+           ],
+           [
+            3,
+            9
+           ],
+           [
+            4,
+            6
+           ],
+           [
+            5,
+            4
+           ],
+           [
+            6,
+            2
+           ]
+          ]
+         }
+        ]
+       },
+       "text": "Hauteur des contractions d’un muscle isolé stimulé sans repos (données fictives, en mm). Avec glucose et dioxygène, elle passe de 20 à 16 en 6 minutes. Sans eux, elle tombe de 20 à 2."
+      },
+      {
+       "type": "exemple",
+       "title": "Interpréter les deux courbes",
+       "text": "Compare la baisse de hauteur des deux muscles en 6 minutes et explique-la.",
+       "items": [
+        "Avec glucose et O₂ : 20 − 16 = 4 mm, soit 4 ÷ 20 = 20 %.",
+        "Sans eux : 20 − 2 = 18 mm, soit 18 ÷ 20 = 90 %.",
+        "Le glucose et le O₂ permettent de renouveler l’ATP par la respiration.",
+        "Sans eux, l’ATP n’est plus renouvelé assez vite : la fatigue arrive tôt."
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Mesures d’hygiène du muscle",
+       "items": [
+        "S’échauffer avant l’effort et augmenter l’intensité peu à peu",
+        "Boire avant, pendant et après l’effort",
+        "Manger des glucides pour l’énergie et des protides pour réparer les fibres",
+        "Alterner effort et repos, dormir assez",
+        "S’étirer doucement, garder de bonnes postures pour porter une charge",
+        "Refuser le dopage"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une douleur vive et soudaine, un gonflement ou une faiblesse qui dure ne sont pas une simple fatigue. On arrête l’effort et on consulte un professionnel de santé."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "La fibre musculaire est une cellule à plusieurs noyaux, remplie de myofibrilles.",
+    "Le sarcomère se raccourcit parce que l’actine glisse entre la myosine.",
+    "Le Ca²⁺ déclenche la contraction, l’ATP fournit l’énergie et permet le relâchement.",
+    "La fatigue vient surtout d’un ATP renouvelé trop lentement, de réserves épuisées et de déchets accumulés.",
+    "Échauffement, eau, alimentation et repos protègent le muscle."
+   ],
+   "glossaire": [
+    {
+     "mot": "Myofibrille",
+     "sens": "Cylindre contractile situé dans la fibre musculaire."
+    },
+    {
+     "mot": "Sarcolemme",
+     "sens": "Membrane de la fibre musculaire."
+    },
+    {
+     "mot": "Myoglobine",
+     "sens": "Protéine du muscle qui met du dioxygène en réserve."
+    },
+    {
+     "mot": "Crampe",
+     "sens": "Contraction involontaire, brusque et douloureuse."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "fibre-musculaire-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quelles limites encadrent un sarcomère ?",
+     "options": [
+      "Deux noyaux",
+      "Deux tendons",
+      "Deux stries Z"
+     ],
+     "answer": 2,
+     "feedback": "Le sarcomère est la portion de myofibrille comprise entre deux stries Z voisines.",
+     "points": 1
+    },
+    {
+     "id": "fibre-musculaire-2",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Quelle protéine forme les filaments épais du sarcomère ? (un mot)",
+     "answer": "myosine",
+     "feedback": "La myosine forme les filaments épais. L’actine forme les filaments fins.",
+     "points": 1
+    },
+    {
+     "id": "fibre-musculaire-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Une fibre musculaire striée possède plusieurs noyaux.",
+     "answer": 0,
+     "feedback": "Elle provient de la fusion de plusieurs cellules pendant le développement, d’où ses nombreux noyaux.",
+     "points": 1
+    },
+    {
+     "id": "fibre-musculaire-4",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Où sont stockés les ions Ca²⁺ dans une fibre musculaire au repos ?",
+     "options": [
+      "Dans le réticulum sarcoplasmique",
+      "Dans le noyau",
+      "Dans les stries Z"
+     ],
+     "answer": 0,
+     "feedback": "Le réticulum libère Ca²⁺ quand le potentiel d’action arrive, puis une pompe l’y ramène.",
+     "points": 1
+    },
+    {
+     "id": "fibre-musculaire-5",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Un sarcomère passe de 2,4 µm à 2,1 µm. Quel est son raccourcissement en pourcentage ? (nombre à une décimale)",
+     "answer": "12,5",
+     "feedback": "2,4 − 2,1 = 0,3 µm et 0,3 ÷ 2,4 = 0,125, soit 12,5 %.",
+     "points": 2
+    },
+    {
+     "id": "fibre-musculaire-6",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Pendant la contraction, que devient la longueur des filaments d’actine ?",
+     "options": [
+      "Elle diminue de moitié",
+      "Elle ne change pas",
+      "Elle augmente un peu"
+     ],
+     "answer": 1,
+     "feedback": "Les filaments glissent les uns entre les autres. Seule la longueur du sarcomère diminue.",
+     "points": 2
+    },
+    {
+     "id": "fibre-musculaire-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Les courbatures du lendemain sont dues à l’acide lactique resté dans le muscle.",
+     "answer": 1,
+     "feedback": "L’acide lactique disparaît en une heure ou deux. Les courbatures viennent surtout de petites lésions des fibres.",
+     "points": 2
+    },
+    {
+     "id": "fibre-musculaire-8",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel apport retarde le mieux la fatigue d’un muscle isolé stimulé longtemps ?",
+     "options": [
+      "Du dioxyde de carbone",
+      "De l’acide lactique",
+      "Du glucose et du dioxygène"
+     ],
+     "answer": 2,
+     "feedback": "Glucose et dioxygène permettent la respiration, qui renouvelle l’ATP.",
+     "points": 2
+    },
+    {
+     "id": "fibre-musculaire-9",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Un poison bloque la pompe qui ramène Ca²⁺ dans le réticulum. Que fait la fibre après une stimulation ?",
+     "options": [
+      "Elle reste contractée plus longtemps",
+      "Elle ne reçoit plus de message",
+      "Ses filaments se raccourcissent"
+     ],
+     "answer": 0,
+     "feedback": "Tant que Ca²⁺ reste dans le sarcoplasme et qu’il y a de l’ATP, les têtes de myosine continuent leur cycle.",
+     "points": 3
+    },
+    {
+     "id": "fibre-musculaire-10",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "La hauteur des contractions d’un muscle passe de 25 mm à 10 mm. Quelle est la baisse en pourcentage ? (nombre seul)",
+     "answer": "60",
+     "feedback": "25 − 10 = 15 mm et 15 ÷ 25 = 0,6, soit 60 %.",
+     "points": 2
+    },
+    {
+     "id": "fibre-musculaire-11",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Un camarade porte des sacs toute la journée et se plaint de crampes. Explique deux causes possibles de sa fatigue et propose quatre mesures d’hygiène.",
+     "solution": [
+      "Ses réserves de glycogène baissent et l’ATP est renouvelé moins vite.",
+      "Il perd de l’eau et des sels par la sueur.",
+      "Mesures : boire régulièrement, faire des pauses, manger des féculents et des protides, porter la charge jambes fléchies et dos droit.",
+      "Si les douleurs persistent, il consulte un professionnel de santé."
+     ],
+     "points": 5
+    }
+   ],
+   "evaluation": {
+    "minutes": 45,
+    "contexte": "Dans un essai fictif, on mesure un sarcomère à trois moments : 2,6 µm au repos, 2,2 µm en contraction, 2,6 µm après relâchement. La bande sombre A mesure toujours 1,6 µm. Un muscle voisin, stimulé sans repos, perd 45 % de sa force en 5 minutes, puis la retrouve après 20 minutes de repos avec glucose et dioxygène.",
+    "questions": [
+     {
+      "text": "Calcule le raccourcissement du sarcomère en µm, puis en pourcentage, à une décimale près.",
+      "points": 4,
+      "solution": [
+       "2,6 − 2,2 = 0,4 µm.",
+       "0,4 ÷ 2,6 ≈ 0,154, soit environ 15,4 %."
+      ]
+     },
+     {
+      "text": "Calcule la longueur totale des bandes claires au repos et en contraction. Que montre la bande A ?",
+      "points": 4,
+      "solution": [
+       "Repos : 2,6 − 1,6 = 1,0 µm.",
+       "Contraction : 2,2 − 1,6 = 0,6 µm.",
+       "La bande A ne change pas : les filaments de myosine gardent leur longueur."
+      ]
+     },
+     {
+      "text": "Schématise le sarcomère au repos et en contraction, avec les légendes.",
+      "points": 5,
+      "solution": [
+       "Deux stries Z, l’actine accrochée aux stries, la myosine au centre.",
+       "En contraction, les stries Z sont plus proches et l’actine recouvre davantage la myosine.",
+       "Légendes : strie Z, actine, myosine, bande A, bandes I, zone H."
+      ]
+     },
+     {
+      "text": "Explique la baisse de force, puis sa récupération.",
+      "points": 4,
+      "solution": [
+       "L’ATP est consommé plus vite qu’il n’est renouvelé et des déchets s’accumulent : c’est la fatigue.",
+       "Au repos, le glucose et le dioxygène permettent de renouveler l’ATP et le glycogène. Les déchets sont éliminés."
+      ]
+     },
+     {
+      "text": "Propose trois mesures d’hygiène pour un élève qui prépare une épreuve de course.",
+      "points": 3,
+      "solution": [
+       "S’échauffer et progresser peu à peu.",
+       "Boire et manger de façon équilibrée.",
+       "Prévoir du repos et assez de sommeil."
+      ]
+     }
+    ]
+   }
+  },
+  {
    "id": "bac-svt-milieu-interieur",
    "title": "La constance du milieu intérieur",
    "theme": "C4 · Métabolisme, milieu intérieur et défenses",
@@ -5136,20 +7979,28 @@
    ],
    "habiletes": [
     {
-     "verbe": "Définir",
-     "contenu": "le milieu intérieur"
+     "verbe": "Annoter",
+     "contenu": "la structure du rein et du néphron"
+    },
+    {
+     "verbe": "Déterminer",
+     "contenu": "le rôle du rein"
     },
     {
      "verbe": "Expliquer",
-     "contenu": "le fonctionnement du néphron"
+     "contenu": "les mécanismes de régulation par le rein"
+    },
+    {
+     "verbe": "Réaliser",
+     "contenu": "le schéma de synthèse de la régulation"
+    },
+    {
+     "verbe": "Déduire",
+     "contenu": "les notions de milieu intérieur et d’homéostasie"
     },
     {
      "verbe": "Expliquer",
      "contenu": "la régulation de la glycémie"
-    },
-    {
-     "verbe": "Interpréter",
-     "contenu": "un schéma de rétroaction négative"
     }
    ],
    "situation": "Pendant le ramadan, Moussa ne mange ni ne boit de l’aube au coucher du soleil. Pourtant, sa glycémie reste proche de 0,9 g/L et ses urines deviennent rares et foncées. Comment son corps garde-t-il son sang presque inchangé ?",
@@ -5234,6 +8085,78 @@
       {
        "type": "p",
        "text": "Chaque rein contient environ un million de néphrons. Un néphron comprend un glomérule entouré d’une capsule, puis un tube qui mène au canal collecteur."
+      },
+      {
+       "type": "tableau",
+       "title": "Annoter la coupe longitudinale d’un rein",
+       "rows": [
+        [
+         "Partie",
+         "Description"
+        ],
+        [
+         "Capsule",
+         "Enveloppe du rein"
+        ],
+        [
+         "Cortex",
+         "Zone externe, elle contient les glomérules"
+        ],
+        [
+         "Médulla",
+         "Zone interne en pyramides, elle contient les anses et les canaux collecteurs"
+        ],
+        [
+         "Bassinet",
+         "Cavité qui recueille l’urine"
+        ],
+        [
+         "Artère et veine rénales",
+         "Elles amènent et remportent le sang"
+        ],
+        [
+         "Uretère",
+         "Il conduit l’urine à la vessie"
+        ]
+       ]
+      },
+      {
+       "type": "figure",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Glomérule et capsule"
+         },
+         {
+          "label": "Tube proximal"
+         },
+         {
+          "label": "Anse"
+         },
+         {
+          "label": "Tube distal"
+         },
+         {
+          "label": "Canal collecteur"
+         },
+         {
+          "label": "Bassinet"
+         }
+        ],
+        "cycle": false
+       },
+       "text": "Le trajet de l’urine dans le néphron."
+      },
+      {
+       "type": "liste",
+       "title": "Les rôles du rein",
+       "items": [
+        "Éliminer les déchets comme l’urée",
+        "Régler la quantité d’eau et de sels du corps",
+        "Participer au maintien du pH du sang",
+        "Sécréter des substances, comme la rénine et l’érythropoïétine"
+       ]
       },
       {
        "type": "tableau",
@@ -5328,6 +8251,61 @@
        "type": "propriete",
        "title": "Rôle de l’aldostérone",
        "text": "Cette hormone de la corticosurrénale augmente la réabsorption du sodium par le tube. L’eau suit, ce qui soutient le volume sanguin et la pression artérielle."
+      },
+      {
+       "type": "figure",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Le plasma se concentre"
+         },
+         {
+          "label": "L’hypothalamus le détecte : soif"
+         },
+         {
+          "label": "La posthypophyse libère l’ADH"
+         },
+         {
+          "label": "Le canal collecteur réabsorbe plus d’eau"
+         },
+         {
+          "label": "Urine rare, plasma moins concentré"
+         }
+        ],
+        "cycle": true
+       },
+       "text": "Synthèse : quand le corps manque d’eau. Quand le plasma redevient normal, l’hypothalamus réduit la sécrétion d’ADH : c’est un rétrocontrôle négatif."
+      },
+      {
+       "type": "tableau",
+       "title": "Synthèse : quand le volume ou la pression du sang baisse",
+       "rows": [
+        [
+         "Étape",
+         "Événement"
+        ],
+        [
+         "1",
+         "Le rein détecte la baisse et libère de la rénine"
+        ],
+        [
+         "2",
+         "La rénine permet la formation d’angiotensine"
+        ],
+        [
+         "3",
+         "L’angiotensine resserre les vaisseaux et stimule la corticosurrénale"
+        ],
+        [
+         "4",
+         "L’aldostérone augmente la réabsorption de Na⁺, l’eau suit"
+        ],
+        [
+         "5",
+         "Le volume et la pression remontent"
+        ]
+       ]
       },
       {
        "type": "exemple",
@@ -5576,6 +8554,20 @@
      "feedback": "Le glycogène est une grosse molécule formée de nombreux glucoses."
     },
     {
+     "id": "milieu-interieur-14",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Dans quelle zone du rein se trouvent les glomérules ?",
+     "options": [
+      "Le bassinet",
+      "Le cortex",
+      "L’uretère"
+     ],
+     "answer": 1,
+     "feedback": "Les glomérules sont dans le cortex, la zone externe. Le bassinet et l’uretère ne font que recueillir et conduire l’urine.",
+     "points": 1
+    },
+    {
      "id": "milieu-interieur-6",
      "niveau": 2,
      "kind": "gap",
@@ -5634,6 +8626,20 @@
      "points": 1,
      "answer": "2,7",
      "feedback": "0,9 × 3 = 2,7 g."
+    },
+    {
+     "id": "milieu-interieur-15",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel enchaînement répond à une baisse de la pression du sang ?",
+     "options": [
+      "ADH, glucagon, insuline",
+      "Insuline, rénine, ADH",
+      "Rénine, angiotensine, aldostérone"
+     ],
+     "answer": 2,
+     "feedback": "Le rein libère la rénine, qui permet la formation d’angiotensine. Celle-ci stimule la sécrétion d’aldostérone.",
+     "points": 2
     },
     {
      "id": "milieu-interieur-11",
@@ -5729,20 +8735,28 @@
    ],
    "habiletes": [
     {
-     "verbe": "Distinguer",
-     "contenu": "l’immunité innée et l’immunité adaptative"
+     "verbe": "Mettre en évidence",
+     "contenu": "le soi, le non-soi et la défense spécifique"
     },
     {
-     "verbe": "Décrire",
-     "contenu": "la phagocytose et la réaction inflammatoire"
+     "verbe": "Identifier",
+     "contenu": "les étapes de la défense non spécifique"
+    },
+    {
+     "verbe": "Identifier",
+     "contenu": "le rôle des acteurs de la reconnaissance"
     },
     {
      "verbe": "Expliquer",
-     "contenu": "les réponses à médiation humorale et cellulaire"
+     "contenu": "l’immunité à médiation humorale et à médiation cellulaire"
     },
     {
-     "verbe": "Justifier",
-     "contenu": "l’intérêt de la vaccination et de la sérothérapie"
+     "verbe": "Annoter",
+     "contenu": "les schémas des deux réponses"
+    },
+    {
+     "verbe": "Déduire",
+     "contenu": "les notions de CMH et de coopération cellulaire"
     }
    ],
    "situation": "Yao se blesse au pied avec un clou rouillé dans un champ de Gagnoa. Au centre de santé, l’infirmier nettoie la plaie, puis lui injecte un sérum et un vaccin contre le tétanos. « Pourquoi deux piqûres ? » demande Yao.",
@@ -5758,6 +8772,42 @@
       {
        "type": "p",
        "text": "L’organisme distingue ses propres molécules, le soi, de ce qui lui est étranger ou modifié, le non-soi. Les molécules du CMH, appelées HLA chez l’être humain, sont des marqueurs du soi portés par la surface des cellules."
+      },
+      {
+       "type": "tableau",
+       "title": "Des greffes de peau pour distinguer le soi",
+       "rows": [
+        [
+         "Greffe",
+         "Résultat",
+         "Interprétation"
+        ],
+        [
+         "Sur la même personne (autogreffe)",
+         "Acceptée",
+         "Molécules du soi"
+        ],
+        [
+         "Entre vrais jumeaux",
+         "Acceptée en général",
+         "Même CMH"
+        ],
+        [
+         "Entre deux personnes différentes (allogreffe)",
+         "Rejetée en une à deux semaines sans traitement",
+         "Le CMH du donneur est du non-soi"
+        ],
+        [
+         "Seconde greffe du même donneur",
+         "Rejetée plus vite",
+         "Mémoire de la première rencontre"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Complexe majeur d’histocompatibilité (CMH)",
+       "text": "Groupe de gènes qui commande les molécules marquant les cellules du soi. Ces molécules présentent des fragments de protéines aux lymphocytes T. Presque toutes les personnes, sauf les vrais jumeaux, ont une combinaison différente."
       },
       {
        "type": "tableau",
@@ -5941,6 +8991,107 @@
        "type": "propriete",
        "title": "Structure de l’anticorps",
        "text": "Un anticorps a la forme d’un Y. Il comprend quatre chaînes : deux lourdes et deux légères. Ses deux sites de fixation, au bout des bras, sont spécifiques d’un antigène. La tige est la partie constante."
+      },
+      {
+       "type": "tableau",
+       "title": "Mettre en évidence les deux réponses par transfert entre souris",
+       "rows": [
+        [
+         "Ce que reçoit une souris non immunisée",
+         "Épreuve",
+         "Résultat"
+        ],
+        [
+         "Sérum d’une souris immunisée contre une toxine",
+         "Toxine",
+         "Survie : anticorps, réponse humorale"
+        ],
+        [
+         "Lymphocytes T d’une souris guérie du bacille de la tuberculose",
+         "Bacille",
+         "Protection : réponse cellulaire"
+        ],
+        [
+         "Sérum de cette même souris",
+         "Bacille",
+         "Pas de protection nette"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Le lymphocyte B reconnaît l’antigène directement, avec ses anticorps de membrane. Le lymphocyte T ne reconnaît qu’un fragment d’antigène présenté par une molécule du CMH."
+      },
+      {
+       "type": "definition",
+       "title": "Coopération cellulaire",
+       "text": "C’est l’action commune des cellules présentatrices, des lymphocytes T CD4 et des lymphocytes B ou T CD8. Les T CD4 activés libèrent des interleukines. Sans elles, les B et les T CD8 se multiplient et se transforment mal."
+      },
+      {
+       "type": "figure",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Le lymphocyte B reconnaît l’antigène"
+         },
+         {
+          "label": "Le T CD4 activé libère des interleukines"
+         },
+         {
+          "label": "Le clone de B se multiplie"
+         },
+         {
+          "label": "Plasmocytes et B mémoire"
+         },
+         {
+          "label": "Anticorps et complexes immuns"
+         },
+         {
+          "label": "Phagocytose"
+         }
+        ],
+        "cycle": false
+       },
+       "text": "Schéma de la réponse à médiation humorale."
+      },
+      {
+       "type": "figure",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Le T CD8 reconnaît l’antigène présenté par le CMH"
+         },
+         {
+          "label": "Le T CD4 activé libère des interleukines"
+         },
+         {
+          "label": "Le clone de T CD8 se multiplie"
+         },
+         {
+          "label": "T cytotoxiques et T mémoire"
+         },
+         {
+          "label": "Contact avec la cellule infectée"
+         },
+         {
+          "label": "Destruction de la cellule"
+         }
+        ],
+        "cycle": false
+       },
+       "text": "Schéma de la réponse à médiation cellulaire."
+      },
+      {
+       "type": "exemple",
+       "title": "Prouver la coopération",
+       "text": "On cultive des cellules avec un antigène (résultats simplifiés). B seuls : très peu d’anticorps. B et T CD4 : peu. B, T CD4 et macrophages : beaucoup. Conclus.",
+       "items": [
+        "Les B seuls produisent peu d’anticorps.",
+        "La production est forte quand les trois types de cellules sont réunis.",
+        "Le macrophage présente l’antigène, le T CD4 active le B : c’est une coopération cellulaire."
+       ]
       },
       {
        "type": "p",
@@ -6228,6 +9379,34 @@
      "indice": "Compte d’abord le nombre de divisions."
     },
     {
+     "id": "immunite-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Une greffe de peau entre deux personnes est rejetée en 12 jours. Une seconde greffe du même donneur est rejetée en 5 jours. Que montre cette différence ?",
+     "options": [
+      "Une mémoire immunitaire",
+      "Une perte de défense",
+      "Une identité des CMH"
+     ],
+     "answer": 0,
+     "feedback": "Le système immunitaire a déjà rencontré ce non-soi. Des cellules mémoire répondent plus vite.",
+     "points": 2
+    },
+    {
+     "id": "immunite-15",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel est le rôle principal des lymphocytes T CD4 activés ?",
+     "options": [
+      "Digérer les microbes",
+      "Transporter le dioxygène",
+      "Coordonner la réponse par des interleukines"
+     ],
+     "answer": 2,
+     "feedback": "Les interleukines stimulent les lymphocytes B et T CD8. Les phagocytes, eux, digèrent les microbes.",
+     "points": 2
+    },
+    {
      "id": "immunite-11",
      "niveau": 3,
      "kind": "gap",
@@ -6321,20 +9500,24 @@
    ],
    "habiletes": [
     {
-     "verbe": "Décrire",
-     "contenu": "la structure et le cycle du VIH"
-    },
-    {
-     "verbe": "Interpréter",
-     "contenu": "l’évolution de la charge virale et des lymphocytes T CD4"
+     "verbe": "Annoter",
+     "contenu": "le schéma de l’ultrastructure du VIH"
     },
     {
      "verbe": "Expliquer",
-     "contenu": "l’apparition des maladies opportunistes"
+     "contenu": "le mécanisme d’infection du lymphocyte T4"
     },
     {
-     "verbe": "Citer",
-     "contenu": "des moyens de prévention, de dépistage et de traitement"
+     "verbe": "Dégager",
+     "contenu": "les conséquences de cette infection"
+    },
+    {
+     "verbe": "Proposer",
+     "contenu": "des mesures de protection"
+    },
+    {
+     "verbe": "Déduire",
+     "contenu": "la notion de dysfonctionnement du système immunitaire"
     }
    ],
    "situation": "Lors d’une journée de dépistage gratuit à Man, un étudiant hésite : « Je me sens bien, donc je ne suis pas malade. » L’animatrice lui répond avec un graphique où deux courbes se croisent. Que montre ce graphique ?",
@@ -6372,6 +9555,47 @@
          "Copie l’ARN viral en ADN"
         ]
        ]
+      },
+      {
+       "type": "figure",
+       "figure": {
+        "kind": "geometrie",
+        "points": {
+         "O": [
+          0,
+          0
+         ],
+         "E": [
+          0,
+          4
+         ],
+         "G": [
+          4.4,
+          0
+         ],
+         "C": [
+          0,
+          2.2
+         ]
+        },
+        "noms": {
+         "O": "ARN",
+         "E": "Env.",
+         "G": "gp120",
+         "C": "Capside"
+        },
+        "cercles": [
+         {
+          "centre": "O",
+          "rayon": 4
+         },
+         {
+          "centre": "O",
+          "rayon": 2.2
+         }
+        ]
+       },
+       "text": "Schéma simplifié du VIH en coupe, de l’extérieur vers l’intérieur : enveloppe (Env.) portant la gp120, capside, puis deux molécules d’ARN avec la transcriptase inverse au centre."
       },
       {
        "type": "propriete",
@@ -6541,6 +9765,11 @@
        "text": "Les lymphocytes T CD4 coordonnent les réponses humorale et cellulaire. Quand ils manquent, les deux réponses s’affaiblissent."
       },
       {
+       "type": "definition",
+       "title": "Dysfonctionnement du système immunitaire",
+       "text": "C’est un défaut des défenses. Dans l’infection au VIH, il s’agit d’une immunodéficience acquise : les défenses deviennent insuffisantes. D’autres dysfonctionnements existent, comme l’allergie ou les maladies auto-immunes."
+      },
+      {
        "type": "exemple",
        "title": "Lire des résultats",
        "text": "Un patient a 640 T CD4 par µL en 2018 et 480 en 2022, sans traitement (valeurs fictives). Calcule la baisse moyenne par an et dis s’il est au stade sida selon ce critère.",
@@ -6590,6 +9819,16 @@
        "type": "propriete",
        "title": "Effet du traitement sur la transmission",
        "text": "Une personne qui suit son traitement et dont la charge virale reste indétectable ne transmet pas le VIH par voie sexuelle."
+      },
+      {
+       "type": "methode",
+       "title": "Résister à une pression",
+       "items": [
+        "Dis non clairement, avec une phrase courte.",
+        "Donne ta raison, sans t’excuser.",
+        "Propose autre chose ou quitte le lieu.",
+        "Parles-en à une personne de confiance si la pression continue."
+       ]
       },
       {
        "type": "attention",
@@ -6769,6 +10008,20 @@
      "feedback": "Les antibiotiques visent des structures bactériennes que les virus ne possèdent pas."
     },
     {
+     "id": "vih-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Pourquoi parle-t-on d’immunodéficience dans l’infection au VIH non traitée ?",
+     "options": [
+      "Le corps attaque ses propres organes",
+      "Les défenses deviennent insuffisantes",
+      "Le corps réagit trop fort au pollen"
+     ],
+     "answer": 1,
+     "feedback": "Les T CD4 diminuent et les deux réponses adaptatives s’affaiblissent. Les autres propositions décrivent une maladie auto-immune et une allergie.",
+     "points": 2
+    },
+    {
      "id": "vih-10",
      "niveau": 3,
      "kind": "choice",
@@ -6882,19 +10135,31 @@
    "habiletes": [
     {
      "verbe": "Décrire",
-     "contenu": "l’organisation du tissu nerveux"
+     "contenu": "la structure du nerf et du neurone et annoter leurs schémas"
     },
     {
-     "verbe": "Interpréter",
-     "contenu": "l’enregistrement d’un potentiel d’action"
+     "verbe": "Déterminer",
+     "contenu": "la nature du message nerveux"
+    },
+    {
+     "verbe": "Déterminer",
+     "contenu": "les propriétés des structures nerveuses (série D)"
     },
     {
      "verbe": "Expliquer",
-     "contenu": "la transmission à une synapse chimique"
+     "contenu": "le fonctionnement d’une synapse et le schématiser"
+    },
+    {
+     "verbe": "Déduire",
+     "contenu": "les notions de potentiel de membrane, de potentiel d’action et de synapse"
     },
     {
      "verbe": "Expliquer",
-     "contenu": "l’action de drogues sur le système nerveux"
+     "contenu": "les effets, le mode d’action et les conséquences des drogues (série C)"
+    },
+    {
+     "verbe": "Proposer",
+     "contenu": "des solutions aux problèmes liés aux drogues (série C)"
     }
    ],
    "situation": "Un conducteur de gbaka a pris du tramadol sans ordonnance « pour tenir ». Un agent de prévention lui explique que ce comprimé agit exactement là où ses neurones se parlent. Comment les neurones se parlent-ils, et que vient perturber la drogue ?",
@@ -6931,6 +10196,124 @@
       {
        "type": "p",
        "text": "Un nerf est un faisceau de fibres nerveuses, donc d’axones ou de prolongements comparables, entouré de tissu conjonctif. Des cellules gliales nourrissent et protègent les neurones. Certaines forment la gaine de myéline."
+      },
+      {
+       "type": "figure",
+       "figure": {
+        "kind": "geometrie",
+        "points": {
+         "N": [
+          0,
+          0
+         ],
+         "A": [
+          -2.2,
+          1.2
+         ],
+         "B": [
+          2.2,
+          1.2
+         ],
+         "C": [
+          0,
+          -2.4
+         ],
+         "F": [
+          2.9,
+          0.5
+         ]
+        },
+        "noms": {
+         "N": "Nerf",
+         "A": "Fais. 1",
+         "B": "Fais. 2",
+         "C": "Fais. 3",
+         "F": "Fibre"
+        },
+        "cercles": [
+         {
+          "centre": "N",
+          "rayon": 5
+         },
+         {
+          "centre": "A",
+          "rayon": 1.6
+         },
+         {
+          "centre": "B",
+          "rayon": 1.6
+         },
+         {
+          "centre": "C",
+          "rayon": 1.6
+         },
+         {
+          "centre": "F",
+          "rayon": 0.3
+         }
+        ]
+       },
+       "text": "Coupe transversale très simplifiée d’un nerf. Le grand cercle est l’épinèvre, qui entoure tout le nerf. Les trois cercles moyens sont des faisceaux de fibres (Fais.), chacun entouré du périnèvre. Dans un faisceau, les petites fibres (Fibre) sont séparées par l’endonèvre."
+      },
+      {
+       "type": "tableau",
+       "title": "Annoter la coupe transversale du nerf",
+       "rows": [
+        [
+         "Repère",
+         "Rôle"
+        ],
+        [
+         "Épinèvre",
+         "Tissu conjonctif qui entoure le nerf entier"
+        ],
+        [
+         "Périnèvre",
+         "Enveloppe de chaque faisceau"
+        ],
+        [
+         "Endonèvre",
+         "Tissu très fin entre les fibres d’un faisceau"
+        ],
+        [
+         "Fibre nerveuse",
+         "Axone, avec ou sans gaine de myéline"
+        ],
+        [
+         "Vaisseaux sanguins",
+         "Apport de glucose et de dioxygène"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Annoter le schéma du neurone",
+       "rows": [
+        [
+         "Partie",
+         "Rôle"
+        ],
+        [
+         "Dendrites",
+         "Reçoivent les messages"
+        ],
+        [
+         "Corps cellulaire, avec le noyau",
+         "Intègre les messages"
+        ],
+        [
+         "Axone",
+         "Conduit le message"
+        ],
+        [
+         "Gaine de myéline et nœuds de Ranvier",
+         "Accélèrent la conduction"
+        ],
+        [
+         "Arborisation terminale",
+         "Transmet le message à la cellule suivante"
+        ]
+       ]
       },
       {
        "type": "exemple",
@@ -7054,6 +10437,162 @@
      ]
     },
     {
+     "title": "Les propriétés du nerf et de la fibre (série D)",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Excitabilité et conductibilité",
+       "text": "L’excitabilité est la capacité de répondre à une stimulation. La conductibilité est la capacité de propager le message le long de la fibre."
+      },
+      {
+       "type": "p",
+       "text": "Une stimulation doit avoir une intensité suffisante et durer assez longtemps. Plus elle est intense, plus la durée nécessaire est courte."
+      },
+      {
+       "type": "tableau",
+       "title": "Les grandeurs de l’excitabilité",
+       "rows": [
+        [
+         "Grandeur",
+         "Définition"
+        ],
+        [
+         "Rhéobase",
+         "Plus petite intensité efficace, quelle que soit la durée"
+        ],
+        [
+         "Temps utile",
+         "Plus petite durée efficace pour une intensité donnée"
+        ],
+        [
+         "Chronaxie",
+         "Temps utile pour une intensité double de la rhéobase"
+        ]
+       ]
+      },
+      {
+       "type": "figure",
+       "figure": {
+        "kind": "courbe",
+        "x": "Durée (ms)",
+        "y": "Intensité (V)",
+        "curves": [
+         {
+          "label": "Seuil",
+          "points": [
+           [
+            0.2,
+            6
+           ],
+           [
+            0.4,
+            4
+           ],
+           [
+            0.8,
+            3
+           ],
+           [
+            1.6,
+            2.5
+           ],
+           [
+            3.2,
+            2.25
+           ],
+           [
+            6.4,
+            2.1
+           ],
+           [
+            10,
+            2
+           ]
+          ]
+         }
+        ]
+       },
+       "text": "Courbe intensité-durée d’un nerf (données fictives). Au-dessus de la courbe, la stimulation est efficace. L’intensité seuil est de 6 V pour 0,2 ms, 4 V pour 0,4 ms, 3 V pour 0,8 ms, puis elle se rapproche de 2 V."
+      },
+      {
+       "type": "exemple",
+       "title": "Lire la rhéobase et la chronaxie",
+       "text": "Sur cette courbe fictive, le seuil tend vers 2 V et vaut 4 V pour 0,4 ms. Trouve la rhéobase et la chronaxie.",
+       "items": [
+        "La plus petite intensité efficace est 2 V : c’est la rhéobase.",
+        "Le double de la rhéobase vaut 2 × 2 = 4 V.",
+        "À 4 V, la durée minimale est 0,4 ms : c’est la chronaxie.",
+        "Plus la chronaxie est courte, plus le nerf est excitable."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Deux autres propriétés",
+       "rows": [
+        [
+         "Propriété",
+         "Observation"
+        ],
+        [
+         "Sommation",
+         "Deux stimulations trop faibles, mais très rapprochées, peuvent ensemble donner une réponse"
+        ],
+        [
+         "Période réfractaire absolue",
+         "Juste après un potentiel d’action, aucune stimulation n’est efficace"
+        ],
+        [
+         "Période réfractaire relative",
+         "Ensuite, seule une stimulation plus forte est efficace"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Deux façons d’enregistrer",
+       "rows": [
+        [
+         "Montage",
+         "Tracé"
+        ],
+        [
+         "Une électrode dans la fibre, une à l’extérieur",
+         "Potentiel d’action monophasique : une seule déviation"
+        ],
+        [
+         "Deux électrodes à la surface",
+         "Potentiel d’action diphasique : deux déviations de sens opposés, car le message passe sous l’une puis sous l’autre"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Deux modes de conduction",
+       "rows": [
+        [
+         "Fibre",
+         "Mode",
+         "Vitesse"
+        ],
+        [
+         "Sans myéline",
+         "De proche en proche, par courants locaux",
+         "Lente, environ 1 m/s"
+        ],
+        [
+         "Avec myéline",
+         "Saltatoire, d’un nœud de Ranvier au suivant",
+         "Rapide, jusqu’à environ 100 m/s"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "La période réfractaire empêche le message de revenir en arrière. Elle limite aussi le nombre de potentiels d’action par seconde."
+      }
+     ]
+    },
+    {
      "title": "La synapse chimique (séries C et D)",
      "blocks": [
       {
@@ -7091,6 +10630,47 @@
         ],
         "cycle": false
        }
+      },
+      {
+       "type": "tableau",
+       "title": "L’ultrastructure de deux synapses",
+       "rows": [
+        [
+         "Partie",
+         "Entre deux neurones",
+         "Plaque motrice, entre nerf et muscle"
+        ],
+        [
+         "Élément présynaptique",
+         "Bouton terminal avec vésicules et mitochondries",
+         "Terminaison du neurone moteur, avec vésicules d’acétylcholine"
+        ],
+        [
+         "Fente",
+         "Environ 20 nm",
+         "Environ 50 nm"
+        ],
+        [
+         "Élément postsynaptique",
+         "Dendrite ou corps cellulaire, avec récepteurs",
+         "Membrane de la fibre musculaire, très plissée, avec récepteurs"
+        ],
+        [
+         "Effet",
+         "Excitateur ou inhibiteur",
+         "Toujours excitateur chez l’être humain"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Réaliser le schéma d’une synapse",
+       "items": [
+        "Dessine un bouton terminal, une fente, puis la membrane de la cellule suivante.",
+        "Place les vésicules, les mitochondries et les canaux à Ca²⁺ dans le bouton.",
+        "Place les récepteurs sur la membrane postsynaptique.",
+        "Numérote les étapes : arrivée du potentiel d’action, entrée de Ca²⁺, libération, fixation, nouveau potentiel, arrêt du signal."
+       ]
       },
       {
        "type": "tableau",
@@ -7221,6 +10801,43 @@
        "text": "Un médicament comme le tramadol a un usage médical, sur ordonnance. Pris sans contrôle, il peut provoquer convulsions, dépendance et arrêt respiratoire. Une personne dépendante a besoin de soins, pas de moqueries."
       },
       {
+       "type": "tableau",
+       "title": "Des conséquences sur le corps et sur la vie sociale",
+       "rows": [
+        [
+         "Domaine",
+         "Exemples"
+        ],
+        [
+         "Physiologique",
+         "Sommeil perturbé, amaigrissement, troubles du cœur, du foie ou de la respiration, convulsions, surdose"
+        ],
+        [
+         "Psychique",
+         "Anxiété, troubles de la mémoire, idées fausses"
+        ],
+        [
+         "Familial et scolaire",
+         "Conflits, absences, échec, dépenses"
+        ],
+        [
+         "Social",
+         "Accidents de la route, violences, vols, exclusion, ennuis avec la justice"
+        ]
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Des solutions",
+       "items": [
+        "S’informer auprès de sources sérieuses et refuser la première prise",
+        "Développer le sport, les clubs et les activités de groupe",
+        "Repérer tôt un changement de comportement et en parler sans juger",
+        "Orienter vers un professionnel de santé ou un centre de soins : l’arrêt brutal de certains produits, comme l’alcool, peut être dangereux",
+        "Accompagner le retour à l’école, au travail et dans la famille"
+       ]
+      },
+      {
        "type": "attention",
        "text": "« Naturel » ou « légal » ne veut pas dire sans danger. L’alcool et le tabac créent aussi une dépendance."
       }
@@ -7314,6 +10931,20 @@
      "feedback": "L’acétylcholine se fixe sur les récepteurs de la fibre musculaire et la dépolarise."
     },
     {
+     "id": "nerveux-15",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quelle enveloppe entoure chaque faisceau de fibres d’un nerf ?",
+     "options": [
+      "L’épinèvre",
+      "Le périnèvre",
+      "La myéline"
+     ],
+     "answer": 1,
+     "feedback": "Le périnèvre entoure un faisceau. L’épinèvre entoure le nerf entier et la myéline une seule fibre.",
+     "points": 1
+    },
+    {
      "id": "nerveux-6",
      "niveau": 2,
      "kind": "gap",
@@ -7359,6 +10990,29 @@
      ],
      "answer": 0,
      "feedback": "L’organisme s’habitue. Augmenter la dose accroît aussi le risque de surdose."
+    },
+    {
+     "id": "nerveux-14",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "La rhéobase d’un nerf vaut 3 V. À quelle intensité, en volts, mesure-t-on sa chronaxie ?",
+     "answer": "6",
+     "feedback": "La chronaxie est le temps utile pour une intensité double de la rhéobase : 2 × 3 = 6 V.",
+     "points": 2
+    },
+    {
+     "id": "nerveux-16",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Un ami prend un produit chaque jour et se sent mal dès qu’il arrête. Quelle aide est la plus sûre ?",
+     "options": [
+      "Le pousser à arrêter seul et d’un coup",
+      "Garder le secret",
+      "L’accompagner vers un professionnel de santé"
+     ],
+     "answer": 2,
+     "feedback": "Le manque montre une dépendance physique. L’arrêt de certains produits peut être dangereux : il doit être suivi.",
+     "points": 2
     },
     {
      "id": "nerveux-10",
@@ -8049,20 +11703,32 @@
    ],
    "habiletes": [
     {
-     "verbe": "Décrire",
-     "contenu": "la structure d’une fibre musculaire striée"
+     "verbe": "Expliquer",
+     "contenu": "les caractéristiques du muscle à partir de myogrammes"
+    },
+    {
+     "verbe": "Annoter",
+     "contenu": "la structure et l’ultrastructure du muscle"
     },
     {
      "verbe": "Expliquer",
-     "contenu": "le mécanisme de la contraction"
+     "contenu": "le mécanisme de la contraction et ses phénomènes énergétiques"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "l’automatisme cardiaque et préciser son siège"
     },
     {
      "verbe": "Interpréter",
-     "contenu": "des enregistrements de secousses et de tétanos"
+     "contenu": "un cardiogramme et un électrocardiogramme"
     },
     {
      "verbe": "Expliquer",
-     "contenu": "l’automatisme cardiaque et sa régulation"
+     "contenu": "la régulation de l’activité cardiaque et la schématiser"
+    },
+    {
+     "verbe": "Déduire",
+     "contenu": "la notion de médiateur chimique"
     }
    ],
    "situation": "Au stade, Serge soulève un haltère, puis pose deux doigts sur son poignet. Son bras se contracte quand il le décide. Son cœur, lui, bat sans demander son avis et accélère tout seul. Deux muscles striés, deux fonctionnements : pourquoi ?",
@@ -8073,6 +11739,159 @@
       {
        "type": "p",
        "text": "Un muscle squelettique est formé de faisceaux de fibres. Chaque fibre est une cellule longue à plusieurs noyaux. Elle contient des myofibrilles, où alternent bandes sombres et bandes claires."
+      },
+      {
+       "type": "tableau",
+       "title": "Annoter la coupe transversale d’un muscle",
+       "rows": [
+        [
+         "Repère",
+         "Description"
+        ],
+        [
+         "Épimysium",
+         "Enveloppe du muscle entier"
+        ],
+        [
+         "Périmysium",
+         "Enveloppe de chaque faisceau"
+        ],
+        [
+         "Endomysium",
+         "Tissu fin autour de chaque fibre"
+        ],
+        [
+         "Fibres",
+         "Cellules à noyaux placés sous la membrane"
+        ],
+        [
+         "Vaisseaux et nerfs",
+         "Entre les faisceaux"
+        ]
+       ]
+      },
+      {
+       "type": "figure",
+       "figure": {
+        "kind": "geometrie",
+        "points": {
+         "A": [
+          0,
+          0
+         ],
+         "B": [
+          0,
+          4
+         ],
+         "C": [
+          10,
+          0
+         ],
+         "D": [
+          10,
+          4
+         ],
+         "E": [
+          0,
+          2.8
+         ],
+         "F": [
+          4,
+          2.8
+         ],
+         "G": [
+          10,
+          2.8
+         ],
+         "H": [
+          6,
+          2.8
+         ],
+         "I": [
+          2.5,
+          1.2
+         ],
+         "J": [
+          7.5,
+          1.2
+         ]
+        },
+        "segments": [
+         "AB",
+         "CD",
+         "EF",
+         "GH",
+         "IJ"
+        ]
+       },
+       "text": "Un sarcomère au repos. AB et CD sont les stries Z. EF et GH sont des filaments fins d’actine. IJ est un filament épais de myosine. Entre F et H se trouve la zone H, sans actine."
+      },
+      {
+       "type": "figure",
+       "figure": {
+        "kind": "geometrie",
+        "points": {
+         "A": [
+          0,
+          0
+         ],
+         "B": [
+          0,
+          4
+         ],
+         "C": [
+          9,
+          0
+         ],
+         "D": [
+          9,
+          4
+         ],
+         "E": [
+          0,
+          2.8
+         ],
+         "F": [
+          4,
+          2.8
+         ],
+         "G": [
+          9,
+          2.8
+         ],
+         "H": [
+          5,
+          2.8
+         ],
+         "I": [
+          2,
+          1.2
+         ],
+         "J": [
+          7,
+          1.2
+         ]
+        },
+        "segments": [
+         "AB",
+         "CD",
+         "EF",
+         "GH",
+         "IJ"
+        ]
+       },
+       "text": "Le même sarcomère contracté. Les stries Z, AB et CD, sont plus proches. EF, GH et IJ ont gardé leur longueur, mais l’actine s’est enfoncée entre la myosine. La zone H, entre F et H, est plus courte."
+      },
+      {
+       "type": "methode",
+       "title": "Schématiser un sarcomère au repos puis contracté",
+       "items": [
+        "Trace deux stries Z verticales.",
+        "Accroche les filaments d’actine aux stries Z, avec un espace au centre.",
+        "Place les filaments de myosine au milieu, sans toucher les stries Z.",
+        "Pour l’état contracté, rapproche les stries Z sans changer la longueur des filaments.",
+        "Légende : strie Z, actine, myosine, bande A, bandes I, zone H."
+       ]
       },
       {
        "type": "definition",
@@ -8161,6 +11980,95 @@
        }
       },
       {
+       "type": "definition",
+       "title": "Myographe et myogramme",
+       "text": "Le myographe est l’appareil qui enregistre les contractions d’un muscle. Le tracé obtenu est un myogramme."
+      },
+      {
+       "type": "tableau",
+       "title": "Lire un myogramme",
+       "rows": [
+        [
+         "Observation",
+         "Explication"
+        ],
+        [
+         "La réponse grandit quand l’intensité augmente, puis plafonne",
+         "De plus en plus de fibres se contractent, puis toutes : c’est le recrutement"
+        ],
+        [
+         "Une seule fibre répond au maximum ou pas du tout",
+         "Loi du tout ou rien pour la fibre"
+        ],
+        [
+         "Les secousses fusionnent quand la fréquence augmente",
+         "Le muscle n’a plus le temps de se relâcher"
+        ],
+        [
+         "Les réponses diminuent après de longues stimulations",
+         "Fatigue musculaire"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Les phénomènes de la contraction",
+       "rows": [
+        [
+         "Phénomène",
+         "Description"
+        ],
+        [
+         "Mécanique",
+         "Raccourcissement ou force"
+        ],
+        [
+         "Électrique",
+         "Un potentiel d’action précède la contraction de quelques millisecondes"
+        ],
+        [
+         "Chimique",
+         "Consommation d’ATP, de glucose et de O₂, rejet de CO₂"
+        ],
+        [
+         "Thermique",
+         "Chaleur initiale pendant la contraction, puis chaleur retardée pendant la remise en état"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Restaurer l’ATP",
+       "rows": [
+        [
+         "Voie",
+         "Vitesse et durée"
+        ],
+        [
+         "Phosphocréatine + ADP → ATP + créatine",
+         "Très rapide, quelques secondes"
+        ],
+        [
+         "Fermentation lactique",
+         "Rapide, domine dans un effort intense d’environ une à deux minutes"
+        ],
+        [
+         "Respiration",
+         "Plus lente à s’installer, mais très longue"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Suivre l’ATP dans un muscle",
+       "text": "Un muscle contient 5 µmol d’ATP par gramme et en consomme 50 µmol par gramme pendant un exercice (valeurs simplifiées). À la fin, il en contient toujours 5. Explique.",
+       "items": [
+        "Le stock seul aurait été épuisé dix fois : 50 ÷ 5 = 10.",
+        "Le stock reste constant, donc l’ATP est renouvelé au fur et à mesure.",
+        "La phosphocréatine, la fermentation et la respiration s’en chargent."
+       ]
+      },
+      {
        "type": "propriete",
        "title": "Double rôle de l’ATP",
        "text": "L’ATP permet à la tête de myosine de se détacher de l’actine puis de se réarmer. Il alimente aussi la pompe qui ramène le Ca²⁺ dans le réticulum."
@@ -8241,6 +12149,71 @@
         ],
         "cycle": false
        }
+      },
+      {
+       "type": "tableau",
+       "title": "Trouver le siège de l’automatisme",
+       "rows": [
+        [
+         "Expérience sur un cœur de grenouille",
+         "Résultat",
+         "Conclusion"
+        ],
+        [
+         "On isole le cœur dans un liquide nourricier",
+         "Il bat encore",
+         "Il est automatique"
+        ],
+        [
+         "On serre un fil entre le sinus veineux et l’oreillette",
+         "Le sinus bat, le reste s’arrête d’abord",
+         "Le sinus commande"
+        ],
+        [
+         "On serre ensuite un fil entre oreillettes et ventricule",
+         "Le ventricule se remet à battre, plus lentement",
+         "Il existe un second centre, moins rapide"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Chez les mammifères, le centre principal est le nœud sinusal, dans la paroi de l’oreillette droite. Ses cellules se dépolarisent toutes seules : on parle de cellules pacemaker."
+      },
+      {
+       "type": "tableau",
+       "title": "Lire un électrocardiogramme (ECG)",
+       "rows": [
+        [
+         "Onde",
+         "Événement électrique"
+        ],
+        [
+         "P",
+         "Dépolarisation des oreillettes"
+        ],
+        [
+         "QRS",
+         "Dépolarisation des ventricules"
+        ],
+        [
+         "T",
+         "Repolarisation des ventricules"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Le cardiogramme enregistre les mouvements du cœur : une petite montée pour la systole des oreillettes, une grande pour celle des ventricules, puis la diastole. L’ECG enregistre, lui, l’activité électrique. Chaque onde électrique précède le mouvement."
+      },
+      {
+       "type": "exemple",
+       "title": "Calculer une fréquence sur un ECG",
+       "text": "Deux ondes R successives sont séparées de 0,75 s. Quelle est la fréquence cardiaque ?",
+       "items": [
+        "Un cycle dure 0,75 s.",
+        "60 ÷ 0,75 = 80 battements par minute."
+       ]
       },
       {
        "type": "tableau",
@@ -8334,6 +12307,39 @@
       {
        "type": "p",
        "text": "Des barorécepteurs situés dans la crosse de l’aorte et le sinus carotidien mesurent la pression artérielle. Si elle monte, le bulbe rachidien renforce le frein vagal et diminue l’action orthosympathique. La fréquence baisse et la pression revient vers sa valeur."
+      },
+      {
+       "type": "definition",
+       "title": "Médiateur chimique",
+       "text": "Substance libérée par une terminaison nerveuse, qui transmet le message à la cellule voisine. L’acétylcholine et la noradrénaline en sont deux."
+      },
+      {
+       "type": "figure",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Pression artérielle élevée"
+         },
+         {
+          "label": "Barorécepteurs stimulés"
+         },
+         {
+          "label": "Nerfs sensitifs vers le bulbe"
+         },
+         {
+          "label": "Nerf vague renforcé, orthosympathique freiné"
+         },
+         {
+          "label": "Cœur ralenti, vaisseaux dilatés"
+         },
+         {
+          "label": "La pression baisse"
+         }
+        ],
+        "cycle": true
+       },
+       "text": "Schéma du retour à la normale quand la pression artérielle augmente."
       },
       {
        "type": "exemple",
@@ -8486,6 +12492,43 @@
      "feedback": "Le frein permanent exercé par le nerf vague disparaît."
     },
     {
+     "id": "muscle-coeur-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Sur un électrocardiogramme, que traduit le complexe QRS ?",
+     "options": [
+      "Le repos des ventricules",
+      "La dépolarisation des ventricules",
+      "La dépolarisation des oreillettes"
+     ],
+     "answer": 1,
+     "feedback": "Le complexe QRS correspond à la dépolarisation des ventricules, juste avant leur contraction. L’onde P concerne les oreillettes.",
+     "points": 2
+    },
+    {
+     "id": "muscle-coeur-15",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Sur un ECG, deux ondes R sont séparées de 0,6 s. Quelle est la fréquence cardiaque, en battements par minute ?",
+     "answer": "100",
+     "feedback": "60 ÷ 0,6 = 100 battements par minute.",
+     "points": 2
+    },
+    {
+     "id": "muscle-coeur-16",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quelle voie renouvelle l’ATP dès les premières secondes d’un sprint ?",
+     "options": [
+      "La respiration",
+      "La digestion",
+      "La phosphocréatine"
+     ],
+     "answer": 2,
+     "feedback": "La phosphocréatine cède très vite son phosphate à l’ADP. La respiration met plus de temps à s’installer.",
+     "points": 2
+    },
+    {
      "id": "muscle-coeur-10",
      "niveau": 3,
      "kind": "choice",
@@ -8594,20 +12637,32 @@
    ],
    "habiletes": [
     {
-     "verbe": "Expliquer",
-     "contenu": "la formation d’un gisement de pétrole"
+     "verbe": "Localiser",
+     "contenu": "les gisements pétrolifères (série C) et miniers (série D) de Côte d’Ivoire"
+    },
+    {
+     "verbe": "Identifier",
+     "contenu": "les roches encaissantes et les pièges"
     },
     {
      "verbe": "Expliquer",
-     "contenu": "la concentration d’un métal dans un gisement"
+     "contenu": "la formation d’un gisement de pétrole, puis d’un gisement d’or"
+    },
+    {
+     "verbe": "Décrire",
+     "contenu": "les méthodes de prospection et d’exploitation"
     },
     {
      "verbe": "Calculer",
-     "contenu": "un volume récupérable, une teneur ou une masse de métal"
+     "contenu": "une profondeur, un volume récupérable ou une masse de métal"
     },
     {
-     "verbe": "Discuter",
-     "contenu": "les effets de l’exploitation sur le milieu et des mesures de protection"
+     "verbe": "Dégager",
+     "contenu": "les effets de l’exploitation et proposer des solutions"
+    },
+    {
+     "verbe": "Déduire",
+     "contenu": "les notions de gisement, de minerai et de roche encaissante"
     }
    ],
    "situation": "Dans un journal de classe, deux titres se suivent : « Du pétrole au large des côtes ivoiriennes » et « L’orpaillage clandestin salit la rivière ». Salimata s’interroge : pourquoi l’or est-il à l’intérieur du pays et le pétrole au sud, sous la mer ?",
@@ -8659,6 +12714,61 @@
         "Le socle granitique n’a pas ces roches mères sédimentaires.",
         "Le bassin côtier réunit sédiments riches en matière organique, enfouissement et pièges."
        ]
+      },
+      {
+       "type": "definition",
+       "title": "Roche encaissante",
+       "text": "Roche dans laquelle se trouve un gisement, ou qui l’entoure. Le quartz des filons aurifères ivoiriens traverse souvent des schistes ou d’anciennes roches volcaniques."
+      },
+      {
+       "type": "tableau",
+       "title": "Des gisements à placer sur une carte",
+       "rows": [
+        [
+         "Ressource",
+         "Exemples de sites",
+         "Zone"
+        ],
+        [
+         "Pétrole et gaz",
+         "Bélier, Espoir, Lion, Foxtrot, Baobab, Baleine",
+         "En mer, au large de la côte"
+        ],
+        [
+         "Or",
+         "Ity ; Tongon ; Agbaou et Bonikro",
+         "Ouest ; Nord ; centre-sud"
+        ],
+        [
+         "Diamant",
+         "Tortiya ; Séguéla",
+         "Nord ; centre-ouest"
+        ],
+        [
+         "Manganèse",
+         "Région de Bondoukou ; région de Grand-Lahou ; région d’Odienné",
+         "Nord-est ; Sud ; Nord-ouest"
+        ],
+        [
+         "Fer",
+         "Monts Klahoyo, Gao et Nimba",
+         "Ouest"
+        ],
+        [
+         "Nickel, avec un peu de cuivre",
+         "Région de Biankouma et de Touba",
+         "Ouest"
+        ],
+        [
+         "Bauxite, minerai d’aluminium",
+         "Région de Bongouanou",
+         "Centre-est"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Des indices de titane, d’étain et de molybdène sont aussi signalés dans le pays. Un indice ne prouve pas qu’on peut exploiter. Une carte récente des ressources permet de vérifier l’état d’un site."
       },
       {
        "type": "attention",
@@ -8722,6 +12832,130 @@
          "Argile, sel"
         ]
        ]
+      },
+      {
+       "type": "tableau",
+       "title": "Les types de pièges à pétrole",
+       "rows": [
+        [
+         "Type",
+         "Forme du piège"
+        ],
+        [
+         "Anticlinal",
+         "Couches plissées en voûte, l’huile monte au sommet"
+        ],
+        [
+         "Faille",
+         "Une couche imperméable vient buter contre le réservoir"
+        ],
+        [
+         "Discordance",
+         "Des couches imperméables recouvrent des couches inclinées et érodées"
+        ],
+        [
+         "Dôme de sel",
+         "Le sel, imperméable, traverse et relève les couches"
+        ],
+        [
+         "Biseau",
+         "La roche réservoir s’amincit et disparaît dans une roche imperméable"
+        ]
+       ]
+      },
+      {
+       "type": "figure",
+       "figure": {
+        "kind": "geometrie",
+        "points": {
+         "A": [
+          0,
+          2.7
+         ],
+         "B": [
+          2.5,
+          7.2
+         ],
+         "C": [
+          5,
+          9.0
+         ],
+         "D": [
+          7.5,
+          7.2
+         ],
+         "E": [
+          10,
+          2.7
+         ],
+         "P": [
+          0,
+          -2.7
+         ],
+         "Q": [
+          2.5,
+          1.8
+         ],
+         "R": [
+          5,
+          3.6
+         ],
+         "S": [
+          7.5,
+          1.8
+         ],
+         "T": [
+          10,
+          -2.7
+         ],
+         "G": [
+          3.3,
+          7.78
+         ],
+         "H": [
+          6.7,
+          7.78
+         ],
+         "I": [
+          2,
+          6.3
+         ],
+         "J": [
+          8,
+          6.3
+         ],
+         "U": [
+          5,
+          8.28
+         ],
+         "V": [
+          5,
+          7.02
+         ],
+         "W": [
+          5,
+          4.86
+         ]
+        },
+        "segments": [
+         "AB",
+         "BC",
+         "CD",
+         "DE",
+         "PQ",
+         "QR",
+         "RS",
+         "ST",
+         "GH",
+         "IJ"
+        ],
+        "noms": {
+         "U": "Gaz",
+         "V": "Huile",
+         "W": "Eau"
+        }
+       },
+       "text": "Piège anticlinal en coupe. La courbe du haut est la base de la roche couverture. Celle du bas est la base du réservoir. Le segment GH limite le gaz (Gaz) et l’huile. Le segment IJ limite l’huile (Huile) et l’eau (Eau)."
       },
       {
        "type": "propriete",
@@ -8802,6 +13036,64 @@
        ]
       },
       {
+       "type": "tableau",
+       "title": "Gisements d’or primaires et secondaires (série D)",
+       "rows": [
+        [
+         "Type",
+         "Formation",
+         "Lieu"
+        ],
+        [
+         "Primaire",
+         "Des eaux chaudes riches en or circulent dans des fractures, puis l’or se dépose avec le quartz",
+         "Filon dans la roche encaissante"
+        ],
+        [
+         "Secondaire éluvionnaire",
+         "Le filon s’altère et l’or libéré reste presque sur place",
+         "Sol et débris près du filon"
+        ],
+        [
+         "Secondaire alluvionnaire",
+         "Les eaux transportent l’or, qui se dépose là où le courant faiblit",
+         "Sables et graviers de rivière"
+        ]
+       ]
+      },
+      {
+       "type": "figure",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Dépôt dans un filon de quartz"
+         },
+         {
+          "label": "Altération et érosion de la roche"
+         },
+         {
+          "label": "Transport par la rivière"
+         },
+         {
+          "label": "Dépôt des grains denses quand le courant faiblit"
+         }
+        ],
+        "cycle": false
+       },
+       "text": "De l’or primaire à l’or secondaire."
+      },
+      {
+       "type": "exemple",
+       "title": "Trouver l’origine d’un or",
+       "text": "Dans une rivière, les grains d’or sont arrondis. Dix kilomètres en amont, l’or est anguleux et mêlé au quartz. Explique.",
+       "items": [
+        "L’or anguleux, dans le quartz, est proche de sa source : gisement primaire.",
+        "Les grains arrondis ont été usés par le transport : gisement secondaire alluvionnaire.",
+        "Le prospecteur remonte la rivière pour chercher le filon."
+       ]
+      },
+      {
        "type": "formule",
        "title": "Teneur et métal",
        "text": "masse de métal = masse de minerai × teneur",
@@ -8835,6 +13127,105 @@
       {
        "type": "attention",
        "text": "Une teneur de 2 g/t semble minuscule. Pour l’or, elle peut être rentable ; pour le fer, il faut plusieurs dizaines de pour cent."
+      }
+     ]
+    },
+    {
+     "title": "Prospecter et exploiter",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Rechercher un gisement",
+       "rows": [
+        [
+         "Méthode",
+         "Principe"
+        ],
+        [
+         "Géologique, directe",
+         "Observer les affleurements, faire des cartes, prélever des roches"
+        ],
+        [
+         "Géochimique",
+         "Doser un métal dans les sols et les sables des rivières"
+        ],
+        [
+         "Géophysique, indirecte",
+         "Mesurer le magnétisme, la pesanteur, la résistance électrique ou l’écho d’ondes"
+        ],
+        [
+         "Sondage",
+         "Forer et étudier les carottes pour vérifier"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Sismique réflexion",
+       "text": "On produit des ondes en surface. Elles se réfléchissent sur les limites entre les couches et reviennent à des récepteurs. Le temps d’aller et retour indique la profondeur."
+      },
+      {
+       "type": "formule",
+       "title": "Profondeur d’une couche",
+       "text": "profondeur = vitesse × temps d’aller et retour ÷ 2",
+       "items": []
+      },
+      {
+       "type": "exemple",
+       "title": "Calculer la profondeur d’un piège",
+       "text": "Une onde va à 2 500 m/s dans les roches. L’écho du toit d’un piège revient après 1,6 s. À quelle profondeur est-il sous le point de tir ?",
+       "items": [
+        "Distance aller et retour : 2 500 × 1,6 = 4 000 m.",
+        "Profondeur : 4 000 ÷ 2 = 2 000 m."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Exploiter le pétrole par forage (série C)",
+       "rows": [
+        [
+         "Récupération",
+         "Comment l’huile monte"
+        ],
+        [
+         "Naturelle, ou primaire",
+         "La pression du gaz et de l’eau du gisement pousse l’huile. Une pompe peut aider"
+        ],
+        [
+         "Assistée",
+         "On injecte de l’eau ou du gaz pour maintenir la pression, ou un produit qui rend l’huile plus fluide"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Le forage commence par une phase d’exploration, puis on fore des puits de production. En mer, une plateforme ou un navire reçoit l’huile. On sépare ensuite l’huile, le gaz et l’eau, puis un pipeline ou un tanker transporte le pétrole brut vers la raffinerie."
+      },
+      {
+       "type": "tableau",
+       "title": "Exploiter une mine (série D)",
+       "rows": [
+        [
+         "Méthode",
+         "Étapes"
+        ],
+        [
+         "À ciel ouvert",
+         "Enlever la végétation et la terre, creuser en gradins, abattre, charger, transporter, traiter"
+        ],
+        [
+         "Souterraine",
+         "Creuser puits et galeries, soutenir le toit, aérer, pomper l’eau, abattre, remonter le minerai"
+        ],
+        [
+         "Batée",
+         "Laver le sable dans un plat : l’or, très dense, reste au fond"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "La sismique montre un piège possible, pas le pétrole lui-même. Seul le forage confirme sa présence."
       }
      ]
     },
@@ -8887,6 +13278,43 @@
        "items": [
         "280 000 ÷ 40 000 = 7 ans.",
         "Il faut prévoir dès le départ la remise en état du site et la reconversion des emplois."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Les deux faces de l’exploitation",
+       "rows": [
+        [
+         "Aspects positifs",
+         "Aspects négatifs"
+        ],
+        [
+         "Emplois et formation",
+         "Déplacement de villages, perte de champs"
+        ],
+        [
+         "Impôts et ventes à l’étranger",
+         "Dépendance à des prix qui changent"
+        ],
+        [
+         "Routes, énergie, écoles ou centres de santé parfois construits",
+         "Bruit, poussière, accidents, conflits"
+        ],
+        [
+         "Énergie et matières premières",
+         "Marées noires, eau et air pollués, gaz à effet de serre"
+        ]
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Des solutions pour l’environnement et l’énergie",
+       "items": [
+        "Étudier l’impact avant les travaux et consulter les habitants",
+        "Traiter l’eau et surveiller les installations",
+        "Réparer le site pendant et après l’exploitation",
+        "Économiser l’énergie et développer le solaire, l’hydraulique et la biomasse",
+        "Recycler les métaux"
        ]
       },
       {
@@ -8983,6 +13411,20 @@
      "feedback": "On sépare la gangue du minéral utile après broyage."
     },
     {
+     "id": "gisements-15",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quelle roche entoure ou contient un gisement ?",
+     "options": [
+      "La gangue",
+      "La roche encaissante",
+      "La roche mère"
+     ],
+     "answer": 1,
+     "feedback": "La roche encaissante contient ou entoure le gisement. La gangue est la partie sans valeur du minerai et la roche mère produit les hydrocarbures.",
+     "points": 1
+    },
+    {
      "id": "gisements-6",
      "niveau": 2,
      "kind": "gap",
@@ -9023,6 +13465,29 @@
      ],
      "answer": 1,
      "feedback": "L’eau emporte les éléments solubles, les éléments peu solubles se concentrent sur place."
+    },
+    {
+     "id": "gisements-14",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Une onde sismique va à 3 000 m/s et son écho revient après 1,2 s. Quelle est la profondeur de la couche, en mètres ?",
+     "answer": "1800",
+     "feedback": "3 000 × 1,2 = 3 600 m aller et retour. 3 600 ÷ 2 = 1 800 m.",
+     "points": 2
+    },
+    {
+     "id": "gisements-16",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Des grains d’or arrondis sont trouvés dans le gravier d’une rivière. Quel type de gisement est-ce ?",
+     "options": [
+      "Un gisement secondaire",
+      "Un gisement primaire",
+      "Un piège anticlinal"
+     ],
+     "answer": 0,
+     "feedback": "Les grains ont été libérés, usés et transportés, puis déposés : le gisement est secondaire, alluvionnaire.",
+     "points": 2
     },
     {
      "id": "gisements-10",
@@ -9133,20 +13598,28 @@
    ],
    "habiletes": [
     {
-     "verbe": "Relier",
-     "contenu": "la texture et la structure d’un sol à ses propriétés"
+     "verbe": "Expliquer",
+     "contenu": "le mode d’action des amendements calcaires et humifères"
+    },
+    {
+     "verbe": "Dégager",
+     "contenu": "les avantages et les inconvénients des engrais"
     },
     {
      "verbe": "Expliquer",
-     "contenu": "le rôle du complexe argilo-humique"
+     "contenu": "les techniques d’amélioration et de protection des sols"
     },
     {
      "verbe": "Calculer",
      "contenu": "un bilan minéral et une dose d’engrais"
     },
     {
-     "verbe": "Proposer",
-     "contenu": "des techniques d’amélioration et de protection du sol"
+     "verbe": "Établir",
+     "contenu": "la relation entre l’usage raisonné des techniques et l’environnement"
+    },
+    {
+     "verbe": "Déduire",
+     "contenu": "la notion d’amendement et l’intérêt de ces techniques"
     }
    ],
    "situation": "À Sinématiali, Fanta cultive la même parcelle de maïs depuis dix ans. Le rendement baisse, l’eau ruisselle et la terre s’en va à chaque orage. Son voisin lui conseille « plus d’engrais ». Est-ce suffisant ?",
@@ -9288,6 +13761,94 @@
        ]
       },
       {
+       "type": "definition",
+       "title": "Amendement",
+       "text": "Substance apportée pour améliorer les propriétés du sol : structure, pH, vie du sol. Un engrais, lui, nourrit surtout la plante."
+      },
+      {
+       "type": "tableau",
+       "title": "Le mode d’action des amendements",
+       "rows": [
+        [
+         "Amendement",
+         "Action"
+        ],
+        [
+         "Calcaire (chaulage)",
+         "Il neutralise les ions H⁺ et relève le pH. Ca²⁺ prend la place de H⁺ sur le complexe argilo-humique, l’aide à former des grumeaux et améliore l’air du sol"
+        ],
+        [
+         "Humifère (fumier, compost, paille)",
+         "Il donne de l’humus, qui lie les grumeaux, retient l’eau et les cations, et nourrit les êtres vivants du sol"
+        ]
+       ]
+      },
+      {
+       "type": "figure",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Feuilles, fumier"
+         },
+         {
+          "label": "Décomposition par les êtres vivants du sol"
+         },
+         {
+          "label": "Humification : formation d’humus"
+         },
+         {
+          "label": "Minéralisation : ions NO₃⁻, PO₄³⁻, K⁺"
+         },
+         {
+          "label": "Absorption par les racines"
+         }
+        ],
+        "cycle": false
+       },
+       "text": "Le devenir de la matière organique."
+      },
+      {
+       "type": "p",
+       "text": "L’humification transforme une partie des débris en humus. La minéralisation libère des ions que la plante absorbe. Sous climat chaud et humide, la minéralisation est rapide : il faut renouveler souvent les apports organiques."
+      },
+      {
+       "type": "tableau",
+       "title": "Les effets des engrais",
+       "rows": [
+        [
+         "Effets positifs",
+         "Effets négatifs d’un usage excessif"
+        ],
+        [
+         "Ils compensent les éléments emportés par la récolte",
+         "Nitrates entraînés vers les puits et les rivières"
+        ],
+        [
+         "Ils augmentent le rendement jusqu’à une dose optimale",
+         "Algues abondantes, eau privée de dioxygène"
+        ],
+        [
+         "Leur action est rapide pour l’engrais minéral",
+         "Sol acidifié par certains engrais azotés, vie du sol réduite"
+        ],
+        [
+         "Ils évitent de défricher de nouvelles terres",
+         "Dépense inutile"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Trouver la dose raisonnable",
+       "text": "Un essai fictif donne 1,5 t/ha de maïs sans engrais, 2,6 t/ha avec 100 kg/ha, 3,0 t/ha avec 200 kg/ha et 3,0 t/ha avec 300 kg/ha. Quelle dose conseiller ?",
+       "items": [
+        "De 0 à 100 kg : gain de 1,1 t. De 100 à 200 kg : gain de 0,4 t.",
+        "De 200 à 300 kg : aucun gain.",
+        "On ne dépasse pas 200 kg/ha. Entre 100 et 200 kg/ha, on compare le prix de l’engrais et celui du maïs."
+       ]
+      },
+      {
        "type": "propriete",
        "title": "Loi du minimum",
        "text": "Le rendement est limité par l’élément le plus insuffisant par rapport aux besoins. Ajouter les autres ne sert alors à rien."
@@ -9371,6 +13932,47 @@
          "Restaure l’humus et la structure"
         ]
        ]
+      },
+      {
+       "type": "tableau",
+       "title": "D’autres techniques et leur intérêt",
+       "rows": [
+        [
+         "Technique",
+         "Principe",
+         "Intérêt"
+        ],
+        [
+         "Assolement et rotation",
+         "Diviser le champ en parcelles et changer la culture chaque saison",
+         "Besoins différents, moins de parasites"
+        ],
+        [
+         "Terrasses",
+         "Couper la pente en marches",
+         "L’eau ralentit et s’infiltre"
+        ],
+        [
+         "Plantes de couverture",
+         "Semer une plante qui couvre vite le sol",
+         "Moins d’érosion et d’herbes"
+        ],
+        [
+         "Jachère améliorée",
+         "Laisser reposer avec des légumineuses",
+         "Retour de l’azote et de l’humus"
+        ],
+        [
+         "Agroforesterie",
+         "Associer arbres et cultures",
+         "Ombre, racines, feuilles mortes"
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Des techniques bien choisies protègent l’environnement",
+       "text": "Une bonne dose, au bon moment, limite la pollution de l’eau. Un sol couvert garde sa terre. Un sol fertile longtemps évite de couper la forêt pour ouvrir de nouveaux champs."
       },
       {
        "type": "propriete",
@@ -9492,6 +14094,20 @@
      "feedback": "L’ordre est toujours N, P, K : le premier nombre est l’azote."
     },
     {
+     "id": "sols-15",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quelle transformation libère les ions minéraux de l’humus ?",
+     "options": [
+      "La minéralisation",
+      "L’humification",
+      "L’érosion"
+     ],
+     "answer": 0,
+     "feedback": "La minéralisation, due aux microbes du sol, libère des ions que les racines absorbent. L’humification fabrique l’humus.",
+     "points": 1
+    },
+    {
      "id": "sols-6",
      "niveau": 2,
      "kind": "gap",
@@ -9546,6 +14162,20 @@
      ],
      "answer": 2,
      "feedback": "D’après la loi du minimum, l’élément le plus insuffisant limite la récolte."
+    },
+    {
+     "id": "sols-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Comment agit un amendement calcaire sur un sol acide ?",
+     "options": [
+      "Il apporte surtout de l’azote",
+      "Il abaisse encore le pH",
+      "Il remplace des ions H⁺ par Ca²⁺"
+     ],
+     "answer": 2,
+     "feedback": "Le calcaire neutralise l’acidité. Les ions Ca²⁺ prennent la place des H⁺ sur le complexe argilo-humique et le pH monte.",
+     "points": 2
     },
     {
      "id": "sols-11",
