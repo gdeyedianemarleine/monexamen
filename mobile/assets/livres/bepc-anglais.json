@@ -1,0 +1,3765 @@
+{
+ "schema": 1,
+ "level": "BEPC",
+ "subject": "Anglais",
+ "title": "Anglais · Troisième",
+ "chapters": [
+  {
+   "id": "bepc-anglais-presentation",
+   "title": "Introducing yourself and your club: se présenter à l’oral et à l’écrit",
+   "theme": "Réactiver les acquis",
+   "series": [],
+   "refs": [
+    "D02-P07-01"
+   ],
+   "lessons": [
+    "Daily routines",
+    "Révision · Introducing a school health club"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Se présenter",
+     "contenu": "à l’oral et à l’écrit en cinq phrases"
+    },
+    {
+     "verbe": "Distinguer",
+     "contenu": "le présent simple et le présent continu"
+    },
+    {
+     "verbe": "Poser",
+     "contenu": "des questions avec do, does, am, is ou are"
+    },
+    {
+     "verbe": "Donner",
+     "contenu": "un conseil de santé avec should"
+    }
+   ],
+   "situation": "Au collège moderne de Daloa, le club santé reçoit par visioconférence un groupe d’élèves ghanéens. Affoué doit présenter son club, dire ce que ses camarades font chaque semaine et ce qu’ils préparent en ce moment. Comment parler de soi et de ses habitudes sans mélanger les deux présents ?",
+   "sections": [
+    {
+     "title": "Lire un texte : A health club in Daloa",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "A health club in Daloa",
+       "text": "Hello! My name is Affoué and I am fifteen years old. I live in Daloa with my parents and my two brothers. I am the secretary of our school health club. The club has twenty members and we meet every Wednesday afternoon. We usually clean the classrooms and talk about malaria. This week, we are not cleaning. We are preparing a short video on our teacher’s phone, because we want to share our advice with students in Ghana. My friend Yao writes the texts and I speak in front of the camera. I don’t like my voice, but my friends say it is clear!"
+      },
+      {
+       "type": "p",
+       "text": "Le texte mêle deux sortes d’actions. Les habitudes du club (we meet, we clean) sont au présent simple. Ce qui se passe cette semaine (we are preparing) est au présent continu."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique de la présentation et de la santé",
+       "rows": [
+        [
+         "Anglais",
+         "Français",
+         "Dans une phrase"
+        ],
+        [
+         "a member",
+         "un membre",
+         "The club has twenty members."
+        ],
+        [
+         "to meet",
+         "se réunir, rencontrer",
+         "We meet every Wednesday."
+        ],
+        [
+         "advice (indénombrable)",
+         "des conseils",
+         "She gives good advice."
+        ],
+        [
+         "a mosquito net",
+         "une moustiquaire",
+         "Sleep under a mosquito net."
+        ],
+        [
+         "to share",
+         "partager",
+         "We share our videos."
+        ],
+        [
+         "healthy",
+         "sain, en bonne santé",
+         "Fruit is healthy."
+        ],
+        [
+         "an illness",
+         "une maladie",
+         "Malaria is a serious illness."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Advice ne prend jamais de s et ne s’emploie pas avec an. Dis some advice ou a piece of advice."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : présent simple ou présent continu ?",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Présent simple",
+       "text": "Il exprime une habitude, un goût ou une vérité générale. On emploie la base verbale, avec -s à la troisième personne du singulier : she lives, he watches."
+      },
+      {
+       "type": "definition",
+       "title": "Présent continu",
+       "text": "Il exprime une action en cours ou une situation temporaire. On emploie am, is ou are + verbe en -ing : we are preparing a video."
+      },
+      {
+       "type": "tableau",
+       "title": "Les trois formes",
+       "rows": [
+        [
+         "Forme",
+         "Présent simple",
+         "Présent continu"
+        ],
+        [
+         "Affirmative",
+         "Yao writes texts.",
+         "Yao is writing a text now."
+        ],
+        [
+         "Négative",
+         "Yao does not write texts.",
+         "Yao is not writing now."
+        ],
+        [
+         "Interrogative",
+         "Does Yao write texts?",
+         "Is Yao writing now?"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Choisir le bon présent",
+       "items": [
+        "Cherche le repère de temps : every day, usually, often annoncent une habitude ; now, at the moment, this week annoncent souvent une action en cours.",
+        "Identifie le sujet : he, she, it demandent -s au présent simple.",
+        "À la forme négative ou interrogative, place do ou does et enlève le -s du verbe.",
+        "Relis : au présent continu, vérifie la présence de am, is ou are ET de -ing."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Mettre les verbes à la bonne forme",
+       "text": "Complete: My sister (go) to the club every Friday, but today she (stay) at home.",
+       "items": [
+        "Every Friday indique une habitude : présent simple.",
+        "My sister = she, donc goes.",
+        "Today indique une situation temporaire : présent continu, she is staying.",
+        "Réponse : My sister goes to the club every Friday, but today she is staying at home."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Like, want, know et need décrivent un goût, une volonté ou un état. Même avec now, on écrit normalement I want, et non « I am wanting »."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : saluer, demander, conseiller",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "En anglais"
+        ],
+        [
+         "Se présenter",
+         "My name is… I am from… I am in 3e, the last year of junior secondary school."
+        ],
+        [
+         "Demander une information",
+         "Where do you live? What do you do on Wednesdays?"
+        ],
+        [
+         "Demander de répéter",
+         "Sorry, could you repeat that, please?"
+        ],
+        [
+         "Conseiller",
+         "You should drink clean water. You shouldn’t skip breakfast."
+        ],
+        [
+         "Remercier",
+         "Thank you for your help. You’re welcome."
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Should",
+       "text": "Should donne un conseil. Il est suivi de la base verbale, sans to, et garde la même forme à toutes les personnes : he should rest."
+      },
+      {
+       "type": "exemple",
+       "title": "Un court dialogue",
+       "text": "Ama, du Ghana, interroge Yao sur son club.",
+       "items": [
+        "Ama: What do you do in your club?",
+        "Yao: We talk about health and we clean the school.",
+        "Ama: What are you doing this week?",
+        "Yao: We are making a video about malaria.",
+        "Ama: I often forget my mosquito net. What should I do?",
+        "Yao: You should put it over your bed every morning."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Écrire : présenter son club en 80 mots",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Construire sa présentation",
+       "items": [
+        "Présente-toi : nom, âge, ville, classe.",
+        "Présente le club : nom, nombre de membres, jour de réunion.",
+        "Donne deux habitudes au présent simple.",
+        "Donne une activité en cours au présent continu.",
+        "Termine par un conseil avec should ou une invitation."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Introduce your reading club to a pen friend.",
+       "items": [
+        "My name is Issa. I am fifteen and I live in Korhogo.",
+        "I am a member of the reading club. We are twelve students and we meet every Thursday.",
+        "We usually read short stories and discuss them.",
+        "This month, we are writing our own story.",
+        "You should visit our club. You are welcome!"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "En anglais, l’âge s’exprime avec be, jamais avec have : I am fifteen, et non « I have fifteen years »."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Le présent simple exprime une habitude ; he, she, it prennent -s à la forme affirmative.",
+    "Le présent continu se forme avec am, is ou are + verbe en -ing.",
+    "Avec do ou does, le verbe revient à la base verbale : Does she live here?",
+    "Should + base verbale donne un conseil.",
+    "L’âge se dit avec be : I am fifteen years old."
+   ],
+   "glossaire": [
+    {
+     "mot": "Base verbale",
+     "sens": "Forme du verbe sans to ni terminaison, par exemple write."
+    },
+    {
+     "mot": "Advice",
+     "sens": "Des conseils ; nom indénombrable, toujours suivi d’un verbe au singulier."
+    },
+    {
+     "mot": "Pen friend",
+     "sens": "Correspondant à qui l’on écrit."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "anglais-presentation-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Choose the correct sentence.",
+     "options": [
+      "She lives in Daloa.",
+      "She live in Daloa.",
+      "She is live in Daloa."
+     ],
+     "feedback": "Avec she, le verbe prend -s au présent simple. « Is » ne se place pas devant une base verbale.",
+     "answer": 0
+    },
+    {
+     "id": "anglais-presentation-2",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« I have fifteen years old » est une phrase correcte pour dire son âge.",
+     "answer": 1,
+     "feedback": "L’âge se dit avec be : I am fifteen years old."
+    },
+    {
+     "id": "anglais-presentation-3",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complete with one word: They ___ preparing a video at the moment.",
+     "answer": "are",
+     "feedback": "At the moment annonce le présent continu : are, car le sujet est they, + verbe en -ing."
+    },
+    {
+     "id": "anglais-presentation-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Complete: « ___ your brother play football every week? »",
+     "options": [
+      "Do",
+      "Does",
+      "Is"
+     ],
+     "feedback": "Your brother = he. Avec un verbe ordinaire au présent simple, la question commence par does.",
+     "answer": 1
+    },
+    {
+     "id": "anglais-presentation-5",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Mets le verbe entre parenthèses au présent simple, en un mot : My mother (watch) ___ the news every evening.",
+     "answer": "watches",
+     "feedback": "Après -ch, la troisième personne prend -es : she watches."
+    },
+    {
+     "id": "anglais-presentation-6",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "Dans « This week, we are not cleaning », l’action de nettoyer n’a pas lieu cette semaine.",
+     "answer": 0,
+     "feedback": "Are not cleaning est un présent continu négatif : l’activité habituelle est suspendue pour cette semaine."
+    },
+    {
+     "id": "anglais-presentation-7",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "A classmate has a headache. Which advice is correct?",
+     "options": [
+      "You should to rest.",
+      "You should resting.",
+      "You should rest."
+     ],
+     "feedback": "Should est suivi de la base verbale, sans to ni -ing.",
+     "answer": 2
+    },
+    {
+     "id": "anglais-presentation-8",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Mets « He eats meat » à la forme négative en ajoutant un mot : « He does ___ eat meat. »",
+     "answer": "not",
+     "feedback": "La négation au présent simple se forme avec does + not + base verbale. Le -s de eats disparaît."
+    },
+    {
+     "id": "anglais-presentation-9",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Which sentence describes a habit?",
+     "options": [
+      "We usually meet on Wednesdays.",
+      "We are meeting the teacher now.",
+      "We are preparing a video this week."
+     ],
+     "feedback": "Usually signale une habitude, exprimée au présent simple. Now et this week accompagnent ici une action en cours.",
+     "answer": 0
+    },
+    {
+     "id": "anglais-presentation-10",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Read: « The club has twenty members. Eight are boys. » How many girls are there? Write the number in digits.",
+     "answer": "12",
+     "feedback": "20 − 8 = 12. Il y a donc twelve girls dans le club."
+    },
+    {
+     "id": "anglais-presentation-11",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Correct the sentence: « I am wanting an advice. »",
+     "options": [
+      "I want an advice.",
+      "I want some advice.",
+      "I am wanting some advices."
+     ],
+     "feedback": "Want décrit une volonté et s’emploie ici au présent simple. Advice est indénombrable : ni an, ni -s.",
+     "answer": 1
+    },
+    {
+     "id": "anglais-presentation-12",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Write a dialogue of six lines between you and a new student. Ask two questions in the present simple and one in the present continuous.",
+     "solution": [
+      "You: Hello! What is your name?",
+      "Awa: My name is Awa. I come from Bouaké.",
+      "You: Where do you live now?",
+      "Awa: I live near the market.",
+      "You: What are you doing here this morning?",
+      "Awa: I am looking for the library.",
+      "Vérifie : do + base verbale dans la question d’habitude, are + -ing dans la question sur l’action en cours."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 40,
+    "contexte": "Read the text. « Kouamé is in 3e in Yamoussoukro. He is the president of the environment club. Every Saturday, the members plant trees and collect plastic bags. This month, they are painting the school walls because visitors are coming in June. Kouamé doesn’t paint. He takes photos and writes articles for the school magazine. »",
+    "questions": [
+     {
+      "text": "Answer in full sentences: a) What do the members do every Saturday? b) Why are they painting the walls?",
+      "points": 4,
+      "solution": [
+       "a) They plant trees and collect plastic bags every Saturday.",
+       "b) They are painting the walls because visitors are coming in June.",
+       "2 points par réponse : 1 pour l’information, 1 pour la phrase correcte."
+      ]
+     },
+     {
+      "text": "True or false? Justify with words from the text: a) Kouamé is a painter in the club. b) Kouamé writes for the magazine. c) The club meets on Sundays.",
+      "points": 3,
+      "solution": [
+       "a) False: « Kouamé doesn’t paint. »",
+       "b) True: « He … writes articles for the school magazine. »",
+       "c) False: « Every Saturday »."
+      ]
+     },
+     {
+      "text": "Put the verbs into the correct form: a) Kouamé (take) photos every week. b) Look! The girls (paint) the wall. c) He (not / like) plastic bags. d) (you / live) in Yamoussoukro? e) They (not / work) now.",
+      "points": 5,
+      "solution": [
+       "a) takes — habitude, troisième personne.",
+       "b) are painting — action en cours.",
+       "c) doesn’t like (does not like).",
+       "d) Do you live",
+       "e) aren’t working (are not working)."
+      ]
+     },
+     {
+      "text": "You want to join the club. Write a message of about 80 words to Kouamé. Introduce yourself, say what you usually do for the environment, give one piece of advice to the club and ask one question.",
+      "points": 8,
+      "solution": [
+       "Exemple : Hello Kouamé, my name is Mariam. I am fifteen years old and I live in Yamoussoukro. I am in 3e. I love nature. I usually water the plants at home and I never throw plastic in the street. At the moment, I am making a small garden with my sister. I would like to join your club. You should put a big bin near the school gate, because many students buy water there. When do you meet on Saturdays? Thank you for your answer. Mariam",
+       "Barème : consignes respectées 3, temps et accords 3, vocabulaire et orthographe 2."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-anglais-ecole-vacances",
+   "title": "School life and holiday memories: raconter au passé",
+   "theme": "Communiquer oralement",
+   "series": [],
+   "refs": [
+    "D02-P07-02"
+   ],
+   "lessons": [
+    "A trip last weekend",
+    "School work • demander de l’aide",
+    "Révision · Interviewing a shopkeeper about the holidays"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Raconter",
+     "contenu": "un souvenir de vacances au prétérit"
+    },
+    {
+     "verbe": "Former",
+     "contenu": "le prétérit des verbes réguliers et irréguliers"
+    },
+    {
+     "verbe": "Interroger",
+     "contenu": "quelqu’un sur son passé avec did, was ou were"
+    },
+    {
+     "verbe": "Demander",
+     "contenu": "de l’aide poliment en classe"
+    }
+   ],
+   "situation": "C’est la rentrée au lycée de Gagnoa. Le professeur d’anglais demande à chaque élève d’interviewer un camarade sur ses vacances, puis de raconter ses réponses à la classe. Comment poser des questions sur le passé et ordonner le récit ?",
+   "sections": [
+    {
+     "title": "Lire un texte : My week in Sassandra",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "My week in Sassandra",
+       "text": "Last August, I spent a week in Sassandra with my cousins. We travelled by bus and arrived in the evening. The next morning, my uncle took us to the beach. He was a fisherman and he knew everyone there. We helped him with the nets, but we did not catch many fish. Then it rained and we ran back to the house. My aunt cooked rice with fresh fish and we told stories until midnight. I didn’t have my phone, so I wrote everything in a small notebook. When school started in September, I read my notes to my classmates."
+      },
+      {
+       "type": "p",
+       "text": "Tout le récit est terminé : last August le situe dans le passé. Les verbes sont donc au prétérit. Certains prennent -ed (helped, cooked), d’autres changent de forme (spent, took, ran)."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique de l’école et des vacances",
+       "rows": [
+        [
+         "Anglais",
+         "Français",
+         "Dans une phrase"
+        ],
+        [
+         "the holidays",
+         "les vacances",
+         "The holidays were short."
+        ],
+        [
+         "to spend a week",
+         "passer une semaine",
+         "I spent a week in Man."
+        ],
+        [
+         "homework (indénombrable)",
+         "les devoirs",
+         "I did my homework."
+        ],
+        [
+         "a classmate",
+         "un camarade de classe",
+         "My classmates laughed."
+        ],
+        [
+         "to be late",
+         "être en retard",
+         "He was late yesterday."
+        ],
+        [
+         "to borrow",
+         "emprunter",
+         "Can I borrow your pen?"
+        ],
+        [
+         "to lend",
+         "prêter",
+         "Can you lend me your pen?"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Borrow, c’est prendre ; lend, c’est donner pour un temps. On dit Can I borrow your ruler? ou Can you lend me your ruler?"
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : le prétérit simple",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Prétérit simple",
+       "text": "Il raconte une action passée, terminée et située dans le temps : yesterday, last week, in 2024, two days ago."
+      },
+      {
+       "type": "tableau",
+       "title": "Former le prétérit",
+       "rows": [
+        [
+         "Type",
+         "Règle",
+         "Exemples"
+        ],
+        [
+         "Régulier",
+         "base verbale + -ed",
+         "help → helped, arrive → arrived"
+        ],
+        [
+         "Régulier en consonne + y",
+         "y devient -ied",
+         "study → studied, carry → carried"
+        ],
+        [
+         "Irrégulier",
+         "forme à apprendre",
+         "go → went, take → took, write → wrote, spend → spent"
+        ],
+        [
+         "Be",
+         "was ou were",
+         "I was, he was, we were, they were"
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Négation et question",
+       "text": "Avec un verbe ordinaire : did not + base verbale ; did + sujet + base verbale. Avec be : was not, were not ; was he? were they?"
+      },
+      {
+       "type": "methode",
+       "title": "Poser une question sur le passé",
+       "items": [
+        "Choisis le mot interrogatif : what, where, when, who, why, how.",
+        "Ajoute did, puis le sujet.",
+        "Écris le verbe à la base verbale : went redevient go.",
+        "Avec be, n’emploie pas did : Where were you?"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Trouver la question",
+       "text": "The answer is: « She went to Man last July. » Ask about the place.",
+       "items": [
+        "L’information cherchée est le lieu : where.",
+        "Le verbe est went, prétérit de go. On emploie did et la base verbale go.",
+        "Le sujet est she et le repère last July reste à la fin.",
+        "Réponse : Where did she go last July?"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Did porte déjà la marque du passé. « Did you went? » contient deux passés : il faut écrire Did you go?"
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : interviewer et demander de l’aide",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "En anglais"
+        ],
+        [
+         "Interroger sur les vacances",
+         "How were your holidays? Who did you travel with?"
+        ],
+        [
+         "Réagir",
+         "Really? That sounds great! Oh, what a pity!"
+        ],
+        [
+         "Demander de l’aide",
+         "Could you help me with this exercise, please?"
+        ],
+        [
+         "Dire qu’on ne comprend pas",
+         "I’m sorry, I don’t understand this word."
+        ],
+        [
+         "Ordonner un récit",
+         "First, then, after that, finally"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Une interview",
+       "text": "Bintou interviews Serge about his holidays.",
+       "items": [
+        "Bintou: How were your holidays, Serge?",
+        "Serge: They were great! I went to my grandmother’s village.",
+        "Bintou: What did you do there?",
+        "Serge: First, I helped her in the field. Then I learned to ride a bike.",
+        "Bintou: Did you fall?",
+        "Serge: Yes, I did. I fell three times!"
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Réponse courte",
+       "text": "On reprend l’auxiliaire, pas le verbe : Did you fall? Yes, I did. / No, I didn’t."
+      }
+     ]
+    },
+    {
+     "title": "Écrire : raconter un souvenir",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Bâtir un récit en quatre temps",
+       "items": [
+        "Présente le cadre : quand, où, avec qui.",
+        "Raconte deux ou trois actions dans l’ordre avec first, then, after that.",
+        "Ajoute un détail ou un problème avec but.",
+        "Conclus par un sentiment : I was happy because…"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Tell your classmates about a school trip.",
+       "items": [
+        "Last May, our class visited Grand-Bassam.",
+        "First, we walked along the beach. Then we saw old houses and took photos.",
+        "After that, we wanted to eat outside, but it rained.",
+        "I was a little sad, but we sang on the bus and I laughed a lot."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Ne traduis pas « il y a deux jours » par there is : on dit two days ago, avec ago placé après la durée."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Le prétérit raconte une action passée, terminée et datée.",
+    "Verbe régulier : -ed. Verbe irrégulier : une forme à apprendre.",
+    "Après did et did not, le verbe reste à la base verbale.",
+    "Be n’utilise pas did : Were you at school yesterday?",
+    "Ago se place après la durée : three weeks ago."
+   ],
+   "glossaire": [
+    {
+     "mot": "Prétérit",
+     "sens": "Temps du récit passé en anglais, aussi appelé simple past."
+    },
+    {
+     "mot": "Ago",
+     "sens": "Il y a, pour situer un moment passé par rapport à maintenant."
+    },
+    {
+     "mot": "Auxiliaire",
+     "sens": "Verbe comme do, did ou be qui aide à former la négation et la question."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "anglais-ecole-vacances-1",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Write the past simple of « go » in one word: Yesterday, I ___ to the market.",
+     "answer": "went",
+     "feedback": "Go est irrégulier : son prétérit est went."
+    },
+    {
+     "id": "anglais-ecole-vacances-2",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Choose the correct question about yesterday.",
+     "options": [
+      "Did you saw the teacher?",
+      "Do you saw the teacher?",
+      "Did you see the teacher?"
+     ],
+     "feedback": "Did marque le passé ; le verbe reste à la base verbale see.",
+     "answer": 2
+    },
+    {
+     "id": "anglais-ecole-vacances-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "Le prétérit de « study » s’écrit « studied ».",
+     "answer": 0,
+     "feedback": "Study finit par une consonne + y : le y devient i avant -ed."
+    },
+    {
+     "id": "anglais-ecole-vacances-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Complete: « We ___ late for school last Monday. »",
+     "options": [
+      "were",
+      "was",
+      "did"
+     ],
+     "feedback": "Avec we, be prend la forme were au prétérit.",
+     "answer": 0
+    },
+    {
+     "id": "anglais-ecole-vacances-5",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complete with one word meaning « il y a » : I met him three days ___.",
+     "answer": "ago",
+     "feedback": "Ago suit la durée et situe l’action dans le passé."
+    },
+    {
+     "id": "anglais-ecole-vacances-6",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "Dans la phrase « We did not catch many fish », le verbe catch devrait être au prétérit, caught.",
+     "answer": 1,
+     "feedback": "Après did not, le verbe reste à la base verbale. Le passé est déjà porté par did."
+    },
+    {
+     "id": "anglais-ecole-vacances-7",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "You need a pen. What do you say to your classmate?",
+     "options": [
+      "Can I lend your pen, please?",
+      "Can I borrow your pen, please?",
+      "Can you borrow me your pen, please?"
+     ],
+     "feedback": "Celui qui prend emprunte : borrow. Lend signifie prêter.",
+     "answer": 1
+    },
+    {
+     "id": "anglais-ecole-vacances-8",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complete the short answer with one word: « Did your cousins help you? » « Yes, they ___. »",
+     "answer": "did",
+     "feedback": "La réponse courte reprend l’auxiliaire de la question, ici did."
+    },
+    {
+     "id": "anglais-ecole-vacances-9",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Which question matches the answer « She bought a dress »?",
+     "options": [
+      "What did she bought?",
+      "What does she buy?",
+      "What did she buy?"
+     ],
+     "feedback": "Bought est le prétérit de buy. La question au passé emploie did et la base verbale buy.",
+     "answer": 2
+    },
+    {
+     "id": "anglais-ecole-vacances-10",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Read: « Awa left on Monday and came back four days later. » On which day did she come back? Write the English word.",
+     "answer": "Friday",
+     "feedback": "Monday + quatre jours : Tuesday, Wednesday, Thursday, Friday."
+    },
+    {
+     "id": "anglais-ecole-vacances-11",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Put the events in order: « Before dinner, Ali did his homework. After dinner, he phoned Eva. »",
+     "options": [
+      "homework, dinner, phone call",
+      "dinner, homework, phone call",
+      "phone call, dinner, homework"
+     ],
+     "feedback": "Before place les devoirs avant le dîner ; after place l’appel après le dîner.",
+     "answer": 0
+    },
+    {
+     "id": "anglais-ecole-vacances-12",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Write the past simple of « write » : Last night, Koffi ___ a long letter to his father.",
+     "answer": "wrote",
+     "feedback": "Write est irrégulier : wrote. Written est le participe passé, employé avec have ou be."
+    },
+    {
+     "id": "anglais-ecole-vacances-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Your friend was absent yesterday. Tell him or her in five sentences what happened at school. Use at least four different verbs in the past simple and two linking words.",
+     "solution": [
+      "Yesterday, we had a maths test in the morning.",
+      "First, the teacher gave us three exercises.",
+      "Then we corrected them on the board.",
+      "In the afternoon, we played football, but our team lost.",
+      "After that, I copied the English lesson for you.",
+      "Vérifie : had, gave, corrected, played, lost, copied sont au prétérit ; first, then et after that ordonnent le récit."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 45,
+    "contexte": "Read the text. « Last July, Fatou worked in her aunt’s shop in Abengourou. Every morning, she opened the shop at eight. She sold rice, oil and soap. One day, a customer forgot his wallet on the counter. Fatou ran after him and gave it back. The man was so happy that he thanked her in front of everybody. At the end of the month, Fatou bought her school books with her own money. »",
+    "questions": [
+     {
+      "text": "Answer in full sentences: a) Where did Fatou work? b) What did the customer forget? c) How did Fatou pay for her school books?",
+      "points": 6,
+      "solution": [
+       "a) She worked in her aunt’s shop in Abengourou.",
+       "b) He forgot his wallet.",
+       "c) She bought them with her own money.",
+       "2 points par réponse : information 1, langue 1."
+      ]
+     },
+     {
+      "text": "Find in the text the past simple of: sell, run, give, buy, forget, be.",
+      "points": 3,
+      "solution": [
+       "sold, ran, gave, bought, forgot, was",
+       "0,5 point par forme."
+      ]
+     },
+     {
+      "text": "Ask a question about the idea in brackets: a) She opened the shop at eight (time). b) She sold rice (thing). c) She worked with her aunt (person).",
+      "points": 3,
+      "solution": [
+       "a) When did she open the shop? ou What time did she open the shop?",
+       "b) What did she sell?",
+       "c) Who did she work with?"
+      ]
+     },
+     {
+      "text": "Write a paragraph of about 80 words about the best day of your last holidays. Say when, where and with whom, tell three actions in order and explain your feelings.",
+      "points": 8,
+      "solution": [
+       "Exemple : Last August, I spent a day in Grand-Bassam with my brother and two friends. We left Abidjan early in the morning. First, we swam in the lagoon near my uncle’s house. Then we ate grilled fish and listened to music. After that, we played football on the beach. I lost one of my shoes, but everybody helped me and we found it under a boat. We came back in the evening. I was tired, but I was very happy because we laughed all day.",
+       "Barème : contenu et ordre 3, prétérit 3, vocabulaire et orthographe 2."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-anglais-femmes-travail",
+   "title": "Women at work: parler de parcours et de métiers",
+   "theme": "Communiquer oralement",
+   "series": [],
+   "refs": [
+    "D02-P07-02"
+   ],
+   "lessons": [],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Décrire",
+     "contenu": "un métier et un parcours professionnel"
+    },
+    {
+     "verbe": "Employer",
+     "contenu": "le present perfect avec for, since, ever et never"
+    },
+    {
+     "verbe": "Distinguer",
+     "contenu": "present perfect et prétérit"
+    },
+    {
+     "verbe": "Exprimer",
+     "contenu": "un accord ou un désaccord sur l’égalité des métiers"
+    }
+   ],
+   "situation": "Pour une exposition du collège de San-Pédro sur les femmes au travail, Ismaël interviewe la mécanicienne de son quartier. Elle exerce depuis plusieurs années et continue aujourd’hui. Quel temps anglais relie un début passé au présent ?",
+   "sections": [
+    {
+     "title": "Lire un texte : Mariam, a mechanic in San-Pédro",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "Mariam, a mechanic in San-Pédro",
+       "text": "Mariam Koné is a mechanic. She has worked in the same garage since 2018. When she was a girl, she repaired her father’s bicycle. « People laughed at me, » she says, « but my mother encouraged me. » She trained for three years and opened her own garage. Today she employs four people and two of them are women. She has repaired hundreds of cars, but she has never driven a lorry. « I have already taught my daughter to change a wheel, » she adds with a smile. « A job has no gender. »"
+      },
+      {
+       "type": "p",
+       "text": "Mariam est un personnage inventé. Has worked since 2018 : elle a commencé en 2018 et travaille encore. Trained for three years : la formation est terminée, le verbe est au prétérit."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique du travail",
+       "rows": [
+        [
+         "Anglais",
+         "Français",
+         "Dans une phrase"
+        ],
+        [
+         "a job",
+         "un emploi, un métier",
+         "She has a good job."
+        ],
+        [
+         "to earn money",
+         "gagner de l’argent",
+         "She earns her own money."
+        ],
+        [
+         "a nurse",
+         "un infirmier, une infirmière",
+         "The nurse is kind."
+        ],
+        [
+         "a farmer",
+         "un agriculteur, une agricultrice",
+         "My aunt is a farmer."
+        ],
+        [
+         "to run a business",
+         "diriger une entreprise",
+         "She runs a small business."
+        ],
+        [
+         "equal pay",
+         "un salaire égal",
+         "Women want equal pay."
+        ],
+        [
+         "a housewife",
+         "une femme au foyer",
+         "The housewife works hard."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Devant un nom de métier au singulier, l’anglais met a ou an : She is a nurse, she is an engineer. Le français dit « elle est infirmière »."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : le present perfect",
+     "blocks": [
+      {
+       "type": "formule",
+       "title": "Present perfect",
+       "text": "have / has + participe passé",
+       "items": [
+        "He, she, it → has ; I, you, we, they → have",
+        "Régulier : work → worked",
+        "Irrégulier : teach → taught, drive → driven, see → seen"
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "À quoi sert-il ?",
+       "text": "Il relie le passé au présent : une situation qui dure encore (since, for), une expérience de vie (ever, never), un résultat actuel (already, yet, just)."
+      },
+      {
+       "type": "tableau",
+       "title": "For ou since ?",
+       "rows": [
+        [
+         "Mot",
+         "Ce qui suit",
+         "Exemple"
+        ],
+        [
+         "for",
+         "une durée",
+         "for three years, for a long time"
+        ],
+        [
+         "since",
+         "un point de départ",
+         "since 2018, since Monday"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Choisir entre present perfect et prétérit",
+       "items": [
+        "Cherche une date ou un moment terminé (yesterday, in 2015, last year) : c’est le prétérit.",
+        "Cherche un lien avec maintenant (since, already, never, yet) : c’est le present perfect.",
+        "Écris have ou has selon le sujet, puis le participe passé.",
+        "Ne mets jamais une date passée terminée avec le present perfect."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un métier commencé en 2020",
+       "text": "Mrs Bamba started this job in 2020 and she is still in this job. Complete: Mrs Bamba (have) this job ___ 2020.",
+       "items": [
+        "La situation continue : present perfect.",
+        "Mrs Bamba = she, donc has ; le participe passé de have est had.",
+        "2020 est un point de départ : since.",
+        "Réponse : Mrs Bamba has had this job since 2020."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "« Elle travaille ici depuis 2018 » ne se traduit pas par un présent simple. On dit She has worked here since 2018."
+      },
+      {
+       "type": "figure",
+       "text": "Le parcours de Mariam : elle ouvre une période de travail en 2018, qui dure jusqu’à aujourd’hui. C’est le present perfect qui couvre toute la période.",
+       "figure": {
+        "kind": "frise",
+        "items": [
+         {
+          "date": "2018",
+          "label": "She started in the garage"
+         },
+         {
+          "date": "2018 → now",
+          "label": "She has worked there since 2018"
+         },
+         {
+          "date": "now",
+          "label": "She is still a mechanic"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : interviewer et donner son avis",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "En anglais"
+        ],
+        [
+         "Interroger sur la durée",
+         "How long have you worked here?"
+        ],
+        [
+         "Interroger sur une expérience",
+         "Have you ever driven a taxi?"
+        ],
+        [
+         "Être d’accord",
+         "I agree with you. That’s true."
+        ],
+        [
+         "Ne pas être d’accord",
+         "I don’t agree. I’m afraid that’s not true."
+        ],
+        [
+         "Donner son avis",
+         "I think that… In my opinion,…"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Une discussion",
+       "text": "Ismaël and Prisca talk about jobs.",
+       "items": [
+        "Prisca: Have you ever seen a woman pilot?",
+        "Ismaël: No, I haven’t. But I have read about one.",
+        "Prisca: In my opinion, women can do every job.",
+        "Ismaël: I agree with you. My aunt has been an electrician for ten years."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "On dit I agree, et non « I am agree ». Agree est un verbe : il se conjugue seul."
+      }
+     ]
+    },
+    {
+     "title": "Écrire : le portrait d’une femme qui travaille",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Rédiger un portrait",
+       "items": [
+        "Présente la personne : nom, métier, lieu, au présent simple.",
+        "Raconte ses débuts au prétérit, avec une date.",
+        "Montre ce qui dure avec since ou for au present perfect.",
+        "Termine par ton opinion avec because."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Write a portrait of a woman farmer you know.",
+       "items": [
+        "My aunt Akissi is a farmer in Bongouanou.",
+        "She started with a small field in 2015.",
+        "She has grown vegetables for many years and she has never stopped learning.",
+        "I admire her because she works hard and helps other women."
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Present perfect : have ou has + participe passé.",
+    "For introduit une durée, since un point de départ.",
+    "Une date passée terminée demande le prétérit.",
+    "Ever sert à interroger sur une expérience, never à la nier.",
+    "Un métier au singulier prend a ou an : She is an engineer."
+   ],
+   "glossaire": [
+    {
+     "mot": "Participe passé",
+     "sens": "Forme du verbe employée après have ou be : worked, seen, taught."
+    },
+    {
+     "mot": "Equal pay",
+     "sens": "Salaire égal pour un même travail."
+    },
+    {
+     "mot": "Gender",
+     "sens": "Le genre, le fait d’être femme ou homme."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "anglais-femmes-travail-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Complete: « She has worked here ___ 2018. »",
+     "options": [
+      "for",
+      "since",
+      "ago"
+     ],
+     "feedback": "2018 est un point de départ : since. For serait suivi d’une durée.",
+     "answer": 1
+    },
+    {
+     "id": "anglais-femmes-travail-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complete with for or since: They have lived in San-Pédro ___ six years.",
+     "answer": "for",
+     "feedback": "Six years est une durée : for."
+    },
+    {
+     "id": "anglais-femmes-travail-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« She has taught English for ten years » signifie qu’elle enseigne encore l’anglais.",
+     "answer": 0,
+     "feedback": "Le present perfect avec for relie une période commencée dans le passé au moment présent."
+    },
+    {
+     "id": "anglais-femmes-travail-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Which sentence is correct?",
+     "options": [
+      "My sister is engineer.",
+      "My sister is a engineer.",
+      "My sister is an engineer."
+     ],
+     "feedback": "Un métier au singulier demande un article, et an devant une voyelle prononcée.",
+     "answer": 2
+    },
+    {
+     "id": "anglais-femmes-travail-5",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Write the past participle of « see » in one word: Have you ever ___ a woman pilot?",
+     "answer": "seen",
+     "feedback": "See, saw, seen. Après have, on emploie le participe passé seen."
+    },
+    {
+     "id": "anglais-femmes-travail-6",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "La phrase « I have met her in 2015 » est correcte.",
+     "answer": 1,
+     "feedback": "In 2015 est un moment terminé. Il faut le prétérit : I met her in 2015."
+    },
+    {
+     "id": "anglais-femmes-travail-7",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Which question asks about duration?",
+     "options": [
+      "How long have you been a nurse?",
+      "When did you first become a nurse?",
+      "Where do you work as a nurse?"
+     ],
+     "feedback": "How long interroge sur la durée. When demande un moment et where un lieu.",
+     "answer": 0
+    },
+    {
+     "id": "anglais-femmes-travail-8",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complete with have or has: Mrs Touré ___ already repaired two cars this morning.",
+     "answer": "has",
+     "feedback": "Mrs Touré = she, donc has."
+    },
+    {
+     "id": "anglais-femmes-travail-9",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Your friend says: « Women can be good pilots. » You have the same opinion. What do you say?",
+     "options": [
+      "I am agree with you.",
+      "I agree with you.",
+      "I am disagree with you."
+     ],
+     "feedback": "Agree est un verbe ordinaire : I agree, sans am. I disagree signifierait le contraire.",
+     "answer": 1
+    },
+    {
+     "id": "anglais-femmes-travail-10",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Read: « Mariam trained for three years and then opened her garage. » What is true?",
+     "options": [
+      "She is still in training.",
+      "She opened the garage before her training.",
+      "Her training is finished."
+     ],
+     "feedback": "Trained est au prétérit et then place l’ouverture après la formation : la formation est terminée.",
+     "answer": 2
+    },
+    {
+     "id": "anglais-femmes-travail-11",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Read: « Awa became a nurse in 2015. It is now 2025 and she is still a nurse. » Complete with a number in digits: She has been a nurse for ___ years.",
+     "answer": "10",
+     "feedback": "2025 − 2015 = 10. La durée est introduite par for."
+    },
+    {
+     "id": "anglais-femmes-travail-12",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Complete with one word meaning « jamais » : She has repaired many cars, but she has ___ driven a lorry.",
+     "answer": "never",
+     "feedback": "Never se place entre has et le participe passé. La phrase ne prend pas de deuxième négation."
+    },
+    {
+     "id": "anglais-femmes-travail-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Interview a woman who works in your area. Write three questions (present simple, past simple, present perfect) and her answers.",
+     "solution": [
+      "What do you do? — I am a tailor and I run a small workshop.",
+      "When did you learn this job? — I learned it when I was seventeen.",
+      "How long have you had this workshop? — I have had it for five years.",
+      "Vérifie : do + base verbale, did + base verbale, have + participe passé."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 45,
+    "contexte": "Read the text. The characters are fictional. « Aya Kouassi has driven a taxi in Bouaké for six years. She was the first woman in her company. At the beginning, some passengers refused to get into her car. She did not give up. Now many families call her because she is careful and never late. Aya has already saved enough money to buy a second car. Next year, her younger sister wants to drive it. »",
+    "questions": [
+     {
+      "text": "Answer in full sentences: a) How long has Aya driven a taxi? b) What was the problem at the beginning? c) Why do many families call her now?",
+      "points": 6,
+      "solution": [
+       "a) She has driven a taxi for six years.",
+       "b) Some passengers refused to get into her car.",
+       "c) They call her because she is careful and never late."
+      ]
+     },
+     {
+      "text": "Find in the text: a) a verb which means « abandonner » b) the opposite of « older ».",
+      "points": 2,
+      "solution": [
+       "a) give up",
+       "b) younger"
+      ]
+     },
+     {
+      "text": "Put the verbs into the past simple or the present perfect: a) Aya (start) in 2019. b) She (never / have) an accident. c) Last week, she (meet) a journalist. d) We (know) her since 2020.",
+      "points": 4,
+      "solution": [
+       "a) started",
+       "b) has never had",
+       "c) met",
+       "d) have known"
+      ]
+     },
+     {
+      "text": "Some people say: « Driving is not a job for a woman. » Write about 80 words to give your opinion. Use one example, « because » and at least one verb in the present perfect.",
+      "points": 8,
+      "solution": [
+       "Exemple : I do not agree with this opinion. In my opinion, a woman can do every job if she learns it well. For example, my neighbour has driven a school bus for four years. She has never had an accident and the children love her. She earns her own money and she pays for her daughter’s studies. Some people laughed at her at the beginning, but they have changed their minds. We should respect her because she works hard. A good driver is a careful person, man or woman.",
+       "Barème : opinion et exemple 3, grammaire 3, vocabulaire et orthographe 2."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-anglais-voyages",
+   "title": "Travel and transport: préparer un voyage",
+   "theme": "Écrire en anglais",
+   "series": [],
+   "refs": [
+    "D02-P07-03"
+   ],
+   "lessons": [
+    "Révision · Writing a travel note about clothes"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Exprimer",
+     "contenu": "un projet avec be going to et une prévision avec will"
+    },
+    {
+     "verbe": "Demander",
+     "contenu": "un renseignement et un billet dans une gare"
+    },
+    {
+     "verbe": "Employer",
+     "contenu": "les prépositions de lieu, de temps et de transport"
+    },
+    {
+     "verbe": "Rédiger",
+     "contenu": "un message de voyage"
+    }
+   ],
+   "situation": "Pendant les congés de Pâques, Junior rejoint son correspondant à Accra. Il doit écrire un message pour annoncer son itinéraire, ses heures de départ et d’arrivée, et les vêtements qu’il emporte. Comment parler de projets déjà décidés ?",
+   "sections": [
+    {
+     "title": "Lire un texte : Junior’s travel plan",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "Junior’s travel plan",
+       "text": "Dear Kofi, I am going to visit you next month! I am going to travel by coach because the plane is too expensive. The coach leaves Abidjan at seven in the morning. We will cross the border at Noé, so I must not forget my travel documents. I think the journey will be long, but I will have a book and some music. I am taking light clothes, a raincoat and a present for your mother. Will it be hot in Accra? Please meet me at the coach station. I will call you when I arrive. See you soon, Junior"
+      },
+      {
+       "type": "p",
+       "text": "Dans cette lettre, going to présente ce qui est déjà décidé. Will annonce ce que Junior prévoit ou promet. L’horaire du car est au présent simple : the coach leaves."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique du voyage",
+       "rows": [
+        [
+         "Anglais",
+         "Français",
+         "Dans une phrase"
+        ],
+        [
+         "a journey",
+         "un trajet, un voyage",
+         "The journey was long."
+        ],
+        [
+         "a coach",
+         "un car",
+         "The coach leaves at seven."
+        ],
+        [
+         "a ticket",
+         "un billet",
+         "I bought two tickets."
+        ],
+        [
+         "luggage (indénombrable)",
+         "les bagages",
+         "My luggage is heavy."
+        ],
+        [
+         "the border",
+         "la frontière",
+         "We crossed the border."
+        ],
+        [
+         "to arrive in / at",
+         "arriver dans une ville / à un lieu précis",
+         "We arrived in Accra, at the station."
+        ],
+        [
+         "to miss the bus",
+         "rater le bus",
+         "Hurry up or we will miss the bus."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Travel est surtout un verbe. Pour « un voyage », dis a journey ou a trip, et non « a travel »."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : parler du futur",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Trois façons de parler de l’avenir",
+       "rows": [
+        [
+         "Forme",
+         "Emploi",
+         "Exemple"
+        ],
+        [
+         "be going to + base verbale",
+         "intention déjà décidée, indice visible",
+         "I am going to visit Accra."
+        ],
+        [
+         "will + base verbale",
+         "prévision, promesse, décision immédiate",
+         "I will call you."
+        ],
+        [
+         "présent simple",
+         "horaire fixe",
+         "The coach leaves at seven."
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Choisir entre going to et will",
+       "items": [
+        "Demande-toi si la décision est déjà prise : si oui, choisis be going to.",
+        "S’il s’agit d’une promesse, d’une offre ou d’une décision prise en parlant, choisis will.",
+        "Pour going to, accorde be avec le sujet.",
+        "Après to comme après will, écris la base verbale."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Une décision immédiate",
+       "text": "The phone is ringing. You decide to answer it now. Choose: « I (answer) it! »",
+       "items": [
+        "La décision est prise au moment où l’on parle.",
+        "On emploie will, pas going to.",
+        "Will + base verbale : I will answer it, ou I’ll answer it."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Après when, l’anglais n’emploie pas will pour le futur : I will call you when I arrive, et non « when I will arrive »."
+      },
+      {
+       "type": "tableau",
+       "title": "Les prépositions du voyage",
+       "rows": [
+        [
+         "Préposition",
+         "Emploi",
+         "Exemple"
+        ],
+        [
+         "by",
+         "moyen de transport, sans article",
+         "by bus, by plane"
+        ],
+        [
+         "on",
+         "à pied ; jour",
+         "on foot, on Monday"
+        ],
+        [
+         "at",
+         "heure ; lieu précis",
+         "at six o’clock, at the station"
+        ],
+        [
+         "in",
+         "mois, année ; ville, pays",
+         "in July, in Ghana"
+        ],
+        [
+         "from … to",
+         "point de départ et d’arrivée",
+         "from Abidjan to Accra"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : à la gare routière",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "En anglais"
+        ],
+        [
+         "Demander un billet",
+         "I’d like a ticket to Bouaké, please."
+        ],
+        [
+         "Demander un horaire",
+         "What time does the bus leave?"
+        ],
+        [
+         "Demander un prix",
+         "How much is a return ticket?"
+        ],
+        [
+         "Demander son chemin",
+         "Excuse me, how can I get to the station?"
+        ],
+        [
+         "Indiquer le chemin",
+         "Go straight on, then turn left."
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Au guichet",
+       "text": "A traveller buys a ticket to Bouaké.",
+       "items": [
+        "Clerk: Good morning. Can I help you?",
+        "Traveller: Yes. I’d like a ticket to Bouaké, please.",
+        "Clerk: A single or a return ticket?",
+        "Traveller: A return ticket. How much is it?",
+        "Clerk: It’s twelve thousand francs.",
+        "Traveller: What time does the next coach leave?",
+        "Clerk: At half past nine."
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Dire l’heure",
+       "text": "Half past nine = 9 h 30 ; a quarter past nine = 9 h 15 ; a quarter to nine = 8 h 45."
+      }
+     ]
+    },
+    {
+     "title": "Écrire : annoncer son arrivée",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Rédiger un message de voyage",
+       "items": [
+        "Salue ton correspondant : Dear… ou Hello…",
+        "Annonce ton projet avec be going to.",
+        "Donne le moyen de transport, le jour et l’heure avec by, on et at.",
+        "Dis ce que tu emportes et pose une question avec will.",
+        "Termine par une formule simple : See you soon."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Tell your cousin that you are arriving on Saturday.",
+       "items": [
+        "Hello Rita, I am going to spend the weekend in Korhogo.",
+        "I am going to travel by bus on Saturday. The bus leaves at eight.",
+        "I will bring some books for you. Will you be at the station?",
+        "See you soon, Paul"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Dis on Saturday mais in July et at eight o’clock. La préposition change avec la précision du moment."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Be going to exprime un projet déjà décidé.",
+    "Will exprime une prévision, une promesse ou une décision immédiate.",
+    "Après when, on emploie le présent pour parler du futur.",
+    "On dit by bus mais on foot ; on Monday, in July, at seven.",
+    "Luggage est indénombrable, comme advice et homework."
+   ],
+   "glossaire": [
+    {
+     "mot": "Coach",
+     "sens": "Car de voyage entre deux villes."
+    },
+    {
+     "mot": "Return ticket",
+     "sens": "Billet aller-retour ; single ticket désigne un aller simple."
+    },
+    {
+     "mot": "Journey",
+     "sens": "Trajet d’un lieu à un autre."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "anglais-voyages-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Complete: « I usually go to school ___ foot. »",
+     "options": [
+      "on",
+      "by",
+      "in"
+     ],
+     "feedback": "On foot est l’expression figée. By s’emploie avec un véhicule : by bus.",
+     "answer": 0
+    },
+    {
+     "id": "anglais-voyages-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complete with one preposition: The meeting is ___ Monday morning.",
+     "answer": "on",
+     "feedback": "Devant un jour, même suivi de morning, on emploie on."
+    },
+    {
+     "id": "anglais-voyages-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« It is a quarter to nine » signifie qu’il est 9 h 15.",
+     "answer": 1,
+     "feedback": "A quarter to nine signifie un quart d’heure avant neuf heures : 8 h 45."
+    },
+    {
+     "id": "anglais-voyages-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "The bags are packed and the tickets are bought. Which sentence fits best?",
+     "options": [
+      "We travelled tomorrow.",
+      "We are going to travel tomorrow.",
+      "We are going travel tomorrow."
+     ],
+     "feedback": "Tout est décidé : be going to + base verbale. Tomorrow exclut le prétérit.",
+     "answer": 1
+    },
+    {
+     "id": "anglais-voyages-5",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complete with one word: We will ___ (be) in Accra next Sunday.",
+     "answer": "be",
+     "feedback": "Après will, le verbe reste à la base verbale, y compris be."
+    },
+    {
+     "id": "anglais-voyages-6",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "Dans « The coach leaves at seven tomorrow », le présent simple parle d’un horaire futur.",
+     "answer": 0,
+     "feedback": "Un horaire fixe de transport se donne au présent simple même quand le départ est à venir."
+    },
+    {
+     "id": "anglais-voyages-7",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Your grandmother is carrying heavy bags. What do you say?",
+     "options": [
+      "I helped you.",
+      "I am helped you.",
+      "I will help you."
+     ],
+     "feedback": "Une offre décidée au moment de parler s’exprime avec will.",
+     "answer": 2
+    },
+    {
+     "id": "anglais-voyages-8",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Put the verb into the correct form, in one word: I will phone you when I (get) ___ home.",
+     "answer": "get",
+     "feedback": "Après when, on emploie le présent simple, pas will. Avec I, get ne prend pas de -s."
+    },
+    {
+     "id": "anglais-voyages-9",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Which question asks for a price?",
+     "options": [
+      "How much is a return ticket?",
+      "How many tickets are there?",
+      "How long is the journey?"
+     ],
+     "feedback": "How much interroge sur le prix. How many compte des objets, how long mesure une durée.",
+     "answer": 0
+    },
+    {
+     "id": "anglais-voyages-10",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "A coach leaves at 7:30 a.m. The journey takes four hours. At what time does it arrive? Write the time like this: 9:15.",
+     "answer": "11:30",
+     "feedback": "7:30 + 4 heures = 11:30, soit half past eleven."
+    },
+    {
+     "id": "anglais-voyages-11",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Read: « I wanted to fly, but the plane was too expensive, so I took the coach. » Why did the traveller take the coach?",
+     "options": [
+      "Because the coach was faster than the plane.",
+      "Because the plane cost too much.",
+      "Because there was no plane."
+     ],
+     "feedback": "Too expensive signifie « trop cher » et so introduit la conséquence : le choix du car.",
+     "answer": 1
+    },
+    {
+     "id": "anglais-voyages-12",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Correct the sentence: « My luggages are heavy. »",
+     "options": [
+      "My luggages is heavy.",
+      "My luggage are heavy.",
+      "My luggage is heavy."
+     ],
+     "feedback": "Luggage est indénombrable : ni -s, ni verbe au pluriel.",
+     "answer": 2
+    },
+    {
+     "id": "anglais-voyages-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Your pen friend is coming to Abidjan. Write a message of six sentences: explain how to get from the coach station to your house, say what the weather will be like and what you are going to do together.",
+     "solution": [
+      "Hello Ama, I am happy to welcome you.",
+      "Leave the coach station and take a taxi to the market.",
+      "Go straight on, then turn right after the pharmacy.",
+      "It will be hot, so you should bring light clothes.",
+      "We are going to visit my school and swim on Saturday.",
+      "I will wait for you in front of the house.",
+      "Vérifie : impératif pour le chemin, will pour la prévision, going to pour le programme."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 45,
+    "contexte": "Read the message. « Hi Linda, I have good news! My class is going to visit Man in April. We are going to travel by coach and stay there for three days. On the first day, we will walk to the waterfall. My father thinks it will rain, so I am going to take a raincoat and strong shoes. The coach leaves at 6 a.m. on Thursday. I hope I won’t be late! I will send you photos when I arrive. Love, Estelle »",
+    "questions": [
+     {
+      "text": "Answer in full sentences: a) How is the class going to travel? b) Why is Estelle going to take a raincoat? c) When does the coach leave?",
+      "points": 6,
+      "solution": [
+       "a) The class is going to travel by coach.",
+       "b) Because her father thinks it will rain.",
+       "c) It leaves at 6 a.m. on Thursday."
+      ]
+     },
+     {
+      "text": "True or false? Justify: a) Estelle is already in Man. b) The visit is three days long. c) Estelle promises to send photos.",
+      "points": 3,
+      "solution": [
+       "a) False: « My class is going to visit Man in April. »",
+       "b) True: « stay there for three days ».",
+       "c) True: « I will send you photos »."
+      ]
+     },
+     {
+      "text": "Complete with by, on, at, in, from or to (six gaps): We are leaving ___ Friday ___ 5 p.m. We are going ___ train ___ Bouaké ___ Abidjan. It is hot there ___ March.",
+      "points": 3,
+      "solution": [
+       "on Friday, at 5 p.m., by train, from Bouaké, to Abidjan, in March",
+       "0,5 point par préposition."
+      ]
+     },
+     {
+      "text": "Write a reply from Linda (about 80 words). React to the news, give two pieces of advice, ask two questions and talk about your own holiday plans.",
+      "points": 8,
+      "solution": [
+       "Exemple : Hi Estelle, what wonderful news! I visited Man two years ago and I loved the mountains. You should take warm clothes, because the evenings are cool. You shouldn’t go to the waterfall alone. Will your English teacher travel with you? Where are you going to sleep? In April, I am going to stay with my grandmother in Dabou. I am going to help her in the garden and read a lot. I will wait for your photos. Have a safe journey! Linda",
+       "Barème : consignes respectées 3, futur et should 3, vocabulaire et orthographe 2."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-anglais-mode-cosmetiques",
+   "title": "Fashion and cosmetics: décrire, comparer, mettre en garde",
+   "theme": "Écrire en anglais",
+   "series": [],
+   "refs": [
+    "D02-P07-03",
+    "D02-P08-01"
+   ],
+   "lessons": [
+    "Révision · Reading a cosmetics label before writing"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Décrire",
+     "contenu": "une tenue avec les adjectifs dans le bon ordre"
+    },
+    {
+     "verbe": "Comparer",
+     "contenu": "deux articles avec le comparatif et le superlatif"
+    },
+    {
+     "verbe": "Exprimer",
+     "contenu": "l’excès et la suffisance avec too et enough"
+    },
+    {
+     "verbe": "Lire",
+     "contenu": "une étiquette de cosmétique avant de l’utiliser"
+    }
+   ],
+   "situation": "Au marché de Cocody, Rokia hésite entre deux pagnes et une crème qui promet une peau plus claire. L’étiquette est en anglais. Sa cousine lui conseille de lire avant d’acheter. Comment décrire, comparer et repérer un danger ?",
+   "sections": [
+    {
+     "title": "Lire un texte : Two dresses and a jar of cream",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "Two dresses and a jar of cream",
+       "text": "Rokia needs a dress for her sister’s wedding. The first dress is a beautiful long blue cotton dress. The second one is shorter and cheaper, but it is too tight. « The blue one is the most elegant, » says her cousin Nadia. Then Rokia sees a jar of cream. The seller says: « This cream will make your skin lighter in one week! » Nadia reads the label. There is no list of ingredients. « Don’t buy it, » she says. « Some skin-lightening creams contain dangerous products. Your skin is beautiful and healthy. A good dress is safer than a bad cream! »"
+      },
+      {
+       "type": "p",
+       "text": "Nadia juge le produit sur un indice précis : la liste des ingrédients manque. C’est un bon réflexe de lecteur comme de consommateur."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique de la mode et des cosmétiques",
+       "rows": [
+        [
+         "Anglais",
+         "Français",
+         "Dans une phrase"
+        ],
+        [
+         "clothes (toujours pluriel)",
+         "des vêtements",
+         "These clothes are new."
+        ],
+        [
+         "to wear, wore, worn",
+         "porter (un vêtement)",
+         "She wore a blue dress."
+        ],
+        [
+         "to try on",
+         "essayer (un vêtement)",
+         "Can I try it on?"
+        ],
+        [
+         "tight / loose",
+         "serré / ample",
+         "These shoes are too tight."
+        ],
+        [
+         "skin",
+         "la peau",
+         "This soap is good for dry skin."
+        ],
+        [
+         "a label",
+         "une étiquette",
+         "Read the label first."
+        ],
+        [
+         "harmful",
+         "nocif",
+         "This product is harmful."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Clothes est toujours au pluriel : my clothes are clean. Pour un seul vêtement, dis a piece of clothing. Ne confonds pas wear (porter sur soi) et carry (porter dans les mains)."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : adjectifs, comparatifs et superlatifs",
+     "blocks": [
+      {
+       "type": "propriete",
+       "title": "Place de l’adjectif",
+       "text": "L’adjectif se place avant le nom et ne prend jamais de -s : two red dresses. Ordre courant : opinion, taille, couleur, matière : a beautiful long blue cotton dress."
+      },
+      {
+       "type": "tableau",
+       "title": "Comparatif et superlatif",
+       "rows": [
+        [
+         "Adjectif",
+         "Comparatif",
+         "Superlatif"
+        ],
+        [
+         "court : cheap",
+         "cheaper than",
+         "the cheapest"
+        ],
+        [
+         "en -y : pretty",
+         "prettier than",
+         "the prettiest"
+        ],
+        [
+         "long : expensive",
+         "more expensive than",
+         "the most expensive"
+        ],
+        [
+         "irrégulier : good",
+         "better than",
+         "the best"
+        ],
+        [
+         "irrégulier : bad",
+         "worse than",
+         "the worst"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Comparer deux articles",
+       "items": [
+        "Compte les syllabes : une syllabe, ou deux avec -y, prennent -er ; les autres adjectifs longs prennent more.",
+        "Ajoute than devant le deuxième élément.",
+        "Pour l’égalité, emploie as + adjectif + as.",
+        "Pour un seul élément parmi plusieurs, emploie the + superlatif."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Construire une comparaison",
+       "text": "Dress A costs 8,000 francs. Dress B costs 12,000 francs. Compare them with « cheap » and « expensive ».",
+       "items": [
+        "Cheap est court : cheaper than.",
+        "Expensive est long : more expensive than.",
+        "Réponse 1 : Dress A is cheaper than dress B.",
+        "Réponse 2 : Dress B is more expensive than dress A."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "N’additionne jamais les deux marques : « more cheaper » est faux. C’est -er ou more."
+      },
+      {
+       "type": "definition",
+       "title": "Too et enough",
+       "text": "Too + adjectif signifie « trop » : too tight. Enough se place après l’adjectif mais avant le nom : big enough, enough money."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : dans une boutique",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "En anglais"
+        ],
+        [
+         "Demander à essayer",
+         "Can I try this shirt on, please?"
+        ],
+        [
+         "Demander une taille",
+         "Have you got a bigger size?"
+        ],
+        [
+         "Négocier un prix",
+         "It’s too expensive. Can you lower the price?"
+        ],
+        [
+         "Donner un avis",
+         "It suits you. I prefer the red one."
+        ],
+        [
+         "Mettre en garde",
+         "Be careful! Don’t use this cream."
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Au magasin",
+       "text": "Ben wants to buy a shirt.",
+       "items": [
+        "Seller: Can I help you?",
+        "Ben: Yes, please. I’m looking for a white shirt.",
+        "Seller: What size do you wear?",
+        "Ben: Medium. Can I try this one on?",
+        "Seller: Of course. Does it fit?",
+        "Ben: No, it isn’t big enough. Have you got a larger one?"
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "One et ones",
+       "text": "One remplace un nom singulier déjà cité, ones un nom pluriel : the blue dress or the red one? the black shoes or the brown ones?"
+      }
+     ]
+    },
+    {
+     "title": "Écrire : donner son avis sur un produit",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Rédiger un avis utile",
+       "items": [
+        "Nomme le produit et décris-le avec deux adjectifs.",
+        "Compare-le à un autre produit.",
+        "Donne une qualité et un défaut avec but.",
+        "Termine par une recommandation : I recommend it, ou Don’t buy it."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Write a short review of a pair of shoes.",
+       "items": [
+        "I bought a pair of small black leather shoes last month.",
+        "They are more comfortable than my old ones, but they are too warm for April.",
+        "They are the cheapest shoes in the shop and they are strong enough for school.",
+        "I recommend them."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Ne promets pas ce qu’un produit ne prouve pas. Une étiquette sans ingrédients ni date est une raison de ne pas l’utiliser."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "L’adjectif anglais se place avant le nom et reste invariable.",
+    "Adjectif court : -er than, the -est. Adjectif long : more … than, the most …",
+    "Good, better, the best ; bad, worse, the worst.",
+    "Too se place avant l’adjectif, enough après lui.",
+    "Avant d’utiliser un cosmétique, lis les ingrédients, la date et les précautions."
+   ],
+   "glossaire": [
+    {
+     "mot": "Label",
+     "sens": "Étiquette qui donne la composition, le mode d’emploi et les précautions."
+    },
+    {
+     "mot": "To suit",
+     "sens": "Aller bien à quelqu’un, en parlant de l’apparence ; to fit concerne la taille."
+    },
+    {
+     "mot": "Skin lightening",
+     "sens": "Éclaircissement de la peau par un produit."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "anglais-mode-cosmetiques-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Choose the correct phrase.",
+     "options": [
+      "two red dresses",
+      "two reds dresses",
+      "two dresses red"
+     ],
+     "feedback": "L’adjectif anglais se place avant le nom et ne prend pas de -s.",
+     "answer": 0
+    },
+    {
+     "id": "anglais-mode-cosmetiques-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Write the comparative of « cheap » in one word: This shirt is ___ than that one.",
+     "answer": "cheaper",
+     "feedback": "Cheap a une seule syllabe : on ajoute -er. Than suit déjà dans la phrase."
+    },
+    {
+     "id": "anglais-mode-cosmetiques-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« More better » est le comparatif correct de « good ».",
+     "answer": 1,
+     "feedback": "Good est irrégulier : better. On n’ajoute pas more."
+    },
+    {
+     "id": "anglais-mode-cosmetiques-4",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Write the irregular superlative of « good » in one word: It is the ___ shop in town.",
+     "answer": "best",
+     "feedback": "Good, better, the best."
+    },
+    {
+     "id": "anglais-mode-cosmetiques-5",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Complete: « These shoes are ___ small. I can’t walk! »",
+     "options": [
+      "enough",
+      "too",
+      "to"
+     ],
+     "feedback": "Too devant l’adjectif exprime l’excès. Enough se placerait après l’adjectif.",
+     "answer": 1
+    },
+    {
+     "id": "anglais-mode-cosmetiques-6",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Which sentence means that the two bags have the same price?",
+     "options": [
+      "The red bag is more expensive than the black one.",
+      "The red bag is the most expensive.",
+      "The red bag is as expensive as the black one."
+     ],
+     "feedback": "As … as exprime l’égalité ; more … than et the most expriment une différence.",
+     "answer": 2
+    },
+    {
+     "id": "anglais-mode-cosmetiques-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "Dans « The blue one is the most elegant », one remplace le mot dress si l’on parle de robes.",
+     "answer": 0,
+     "feedback": "One évite de répéter un nom singulier déjà cité."
+    },
+    {
+     "id": "anglais-mode-cosmetiques-8",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Put « enough » or « too » in the gap: This T-shirt isn’t big ___ for me.",
+     "answer": "enough",
+     "feedback": "Enough suit l’adjectif : big enough, assez grand."
+    },
+    {
+     "id": "anglais-mode-cosmetiques-9",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "You want to know if a dress is your size before buying it. What do you say?",
+     "options": [
+      "Can I try it on, please?",
+      "Can I wear it off, please?",
+      "Can I carry it, please?"
+     ],
+     "feedback": "Try on signifie essayer un vêtement. Carry signifie porter dans les mains.",
+     "answer": 0
+    },
+    {
+     "id": "anglais-mode-cosmetiques-10",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "A label says: « For external use only. Keep away from eyes. » What must you NOT do?",
+     "options": [
+      "Put a little on your arm.",
+      "Drink the product.",
+      "Read the instructions."
+     ],
+     "feedback": "External use only signifie « usage externe uniquement » : le produit ne s’avale pas.",
+     "answer": 1
+    },
+    {
+     "id": "anglais-mode-cosmetiques-11",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Shirt A costs 5,000 francs, shirt B 7,000 francs and shirt C 6,000 francs. Which shirt is the most expensive? Write one letter.",
+     "answer": "B",
+     "feedback": "7 000 est le prix le plus élevé, donc shirt B."
+    },
+    {
+     "id": "anglais-mode-cosmetiques-12",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Put the adjectives in the usual order: cotton / nice / white.",
+     "options": [
+      "a cotton white nice shirt",
+      "a white cotton nice shirt",
+      "a nice white cotton shirt"
+     ],
+     "feedback": "L’ordre courant est opinion (nice), couleur (white), matière (cotton).",
+     "answer": 2
+    },
+    {
+     "id": "anglais-mode-cosmetiques-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Your friend wants to buy a cream without a list of ingredients. Write five sentences to convince him or her not to buy it. Use a comparative, « should » and « because ».",
+     "solution": [
+      "Don’t buy this cream, because there is no list of ingredients.",
+      "It may be harmful for your skin.",
+      "You should ask a nurse or a pharmacist first.",
+      "Clean water and a simple soap are safer than an unknown product.",
+      "Your skin is more important than an advertisement.",
+      "Vérifie : safer than, more important than, should ask, because."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 45,
+    "contexte": "Read the text. The survey is fictional. « Our school magazine asked thirty students about clothes. For eighteen of them, comfort is more important than the brand. Twelve prefer famous brands. Desmond, 15, says: “Branded shoes are the most expensive, but they are not always the strongest. My cousin makes nice cotton shirts and I wear them every weekend.” Grace, 14, thinks that local fabrics are more colourful than imported ones. »",
+    "questions": [
+     {
+      "text": "Answer in full sentences: a) How many students think that comfort is more important? b) Who makes Desmond’s shirts? c) What does Grace think of local fabrics?",
+      "points": 6,
+      "solution": [
+       "a) Eighteen students think that comfort is more important than the brand.",
+       "b) His cousin makes them.",
+       "c) She thinks that they are more colourful than imported ones."
+      ]
+     },
+     {
+      "text": "Is the majority for comfort or for famous brands? Justify with the numbers.",
+      "points": 2,
+      "solution": [
+       "The majority is for comfort: eighteen students out of thirty, against twelve for famous brands."
+      ]
+     },
+     {
+      "text": "Complete: a) Cotton is (light) than leather. b) This is the (pretty) dress in the shop. c) My shoes are (bad) than yours. d) A handmade bag is (original) than a factory bag.",
+      "points": 4,
+      "solution": [
+       "a) lighter",
+       "b) prettiest",
+       "c) worse",
+       "d) more original"
+      ]
+     },
+     {
+      "text": "Write an article of about 80 words for the magazine: describe your favourite outfit, compare it with another one and explain what is important for you when you buy clothes.",
+      "points": 8,
+      "solution": [
+       "Exemple : My favourite outfit is a long yellow cotton dress. My aunt made it for my birthday. It is more comfortable than my jeans and it is cool enough for hot days. I wear it with simple brown sandals. When I buy clothes, the price is important because I don’t have much money. Quality is even more important than the brand. Some shirts are cheap, but you can’t wear them for long. The best clothes are not always the most expensive ones!",
+       "Barème : description et comparaison 3, grammaire 3, vocabulaire et orthographe 2."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-anglais-ville-village",
+   "title": "Town and village life: écouter et comparer",
+   "theme": "Comprendre à l’écoute",
+   "series": [],
+   "refs": [
+    "D02-P08-02"
+   ],
+   "lessons": [
+    "Village life • écouter et comparer"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Repérer",
+     "contenu": "à l’écoute les mots-clés et les nombres"
+    },
+    {
+     "verbe": "Comparer",
+     "contenu": "la vie en ville et la vie au village"
+    },
+    {
+     "verbe": "Quantifier",
+     "contenu": "avec much, many, a lot of, a few et a little"
+    },
+    {
+     "verbe": "Exprimer",
+     "contenu": "une préférence justifiée"
+    }
+   ],
+   "situation": "Une radio scolaire diffuse l’interview de deux élèves : l’un a quitté Abidjan pour un village près de Tiassalé, l’autre a fait le chemin inverse. Tu n’entendras le document que deux fois. Que faut-il noter pour comparer leurs vies ?",
+   "sections": [
+    {
+     "title": "Écouter et lire : Two ways of life",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "Two ways of life",
+       "text": "Presenter: Good morning, Eric. You moved from Abidjan to a village last year. What has changed? Eric: Everything! In Abidjan there was too much noise and there were too many cars. Here it is quieter and I walk to school in ten minutes. But there are fewer shops and we have less water in the dry season. Presenter: And you, Salimata? Salimata: I left my village two years ago. In town, there are more jobs and a big hospital. But life is more expensive and I have few friends in my street. I miss my grandmother’s stories. Presenter: Where would you like to live? Both: In a village with good roads and a hospital!"
+      },
+      {
+       "type": "p",
+       "text": "Fais lire ce dialogue à voix haute par un camarade, ou lis-le une fois sans t’arrêter, puis réponds. Tu travailles ainsi la compréhension orale même sans enregistrement."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique de la ville et du village",
+       "rows": [
+        [
+         "Anglais",
+         "Français",
+         "Dans une phrase"
+        ],
+        [
+         "noise / noisy",
+         "le bruit / bruyant",
+         "The street is noisy."
+        ],
+        [
+         "a field",
+         "un champ",
+         "They work in the field."
+        ],
+        [
+         "traffic (indénombrable)",
+         "la circulation",
+         "There is a lot of traffic."
+        ],
+        [
+         "a borehole",
+         "un forage",
+         "The borehole gives clean water."
+        ],
+        [
+         "to move to",
+         "déménager à",
+         "We moved to Bouaké."
+        ],
+        [
+         "to miss",
+         "regretter l’absence de",
+         "I miss my village."
+        ],
+        [
+         "peaceful",
+         "paisible",
+         "Village life is peaceful."
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Réussir une écoute",
+       "items": [
+        "Avant : lis les questions et souligne ce qu’on demande (who, where, when, how many).",
+        "Première écoute : repère le thème, les personnes et le ton.",
+        "Deuxième écoute : note des mots-clés et des nombres, pas des phrases.",
+        "Après : vérifie chaque réponse et attention aux mots de contraste comme but."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Thirteen (13) porte l’accent sur la fin, thirty (30) sur le début. Dans une écoute, vérifie le nombre avec le contexte."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : quantifier et comparer des quantités",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Choisir le bon mot de quantité",
+       "rows": [
+        [
+         "Sens",
+         "Noms dénombrables pluriels",
+         "Noms indénombrables"
+        ],
+        [
+         "beaucoup",
+         "many cars, a lot of cars",
+         "much noise, a lot of noise"
+        ],
+        [
+         "trop",
+         "too many cars",
+         "too much noise"
+        ],
+        [
+         "quelques, un peu",
+         "a few shops",
+         "a little water"
+        ],
+        [
+         "plus",
+         "more jobs",
+         "more money"
+        ],
+        [
+         "moins",
+         "fewer shops",
+         "less water"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Choisir entre much et many",
+       "items": [
+        "Demande-toi si le nom se compte : one car, two cars → dénombrable.",
+        "S’il se compte, prends many, a few ou fewer et mets le nom au pluriel.",
+        "S’il ne se compte pas (water, noise, money, traffic), prends much, a little ou less.",
+        "À la forme affirmative courante, a lot of convient dans les deux cas."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Comparer deux villages",
+       "text": "Village A has 3 shops and one borehole. Village B has 9 shops and two boreholes. Compare the shops and the water points.",
+       "items": [
+        "Shops est dénombrable : fewer / more.",
+        "Village A has fewer shops than village B.",
+        "Boreholes est dénombrable : Village B has more boreholes than village A."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Money ne se compte pas en anglais : how much money, et non « how many money »."
+      },
+      {
+       "type": "propriete",
+       "title": "Few et a few",
+       "text": "Few insiste sur le manque : I have few friends (peu d’amis). A few indique une petite quantité suffisante : I have a few friends (quelques amis)."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : comparer et préférer",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "En anglais"
+        ],
+        [
+         "Exprimer une préférence",
+         "I prefer the village to the town."
+        ],
+        [
+         "Dire ce qu’on aimerait",
+         "I would like to live near the sea."
+        ],
+        [
+         "Donner un avantage",
+         "One advantage is that life is cheaper."
+        ],
+        [
+         "Donner un inconvénient",
+         "One problem is that there is no hospital."
+        ],
+        [
+         "Opposer",
+         "but, however, on the other hand"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Deux avis",
+       "text": "Sonia and Marc compare their lives.",
+       "items": [
+        "Sonia: I prefer the town because there are more libraries.",
+        "Marc: Yes, but the village is less noisy.",
+        "Sonia: That’s true. On the other hand, you have to travel far to see a doctor.",
+        "Marc: You’re right. We need more health centres."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Prefer se construit avec to, pas avec than : I prefer tea to coffee."
+      }
+     ]
+    },
+    {
+     "title": "Écrire : comparer deux lieux",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Construire un paragraphe de comparaison",
+       "items": [
+        "Annonce les deux lieux comparés.",
+        "Donne deux avantages du premier, avec un exemple.",
+        "Introduis le second avec however ou on the other hand.",
+        "Conclus par ta préférence et une raison."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Compare your town and your grandparents’ village.",
+       "items": [
+        "I live in Bouaké, but my grandparents live in a small village.",
+        "In Bouaké, there are more schools and shops.",
+        "However, there is too much traffic. The village is quieter and the food is fresher.",
+        "I prefer the village for the holidays because I can rest there."
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Many et fewer vont avec un nom dénombrable pluriel ; much et less avec un nom indénombrable.",
+    "Too much et too many expriment l’excès.",
+    "Prefer A to B, jamais « prefer than ».",
+    "À l’écoute, note des mots-clés, des noms et des nombres.",
+    "However et on the other hand introduisent le point de vue opposé."
+   ],
+   "glossaire": [
+    {
+     "mot": "Dénombrable",
+     "sens": "Se dit d’un nom que l’on peut compter : a shop, two shops."
+    },
+    {
+     "mot": "Borehole",
+     "sens": "Forage qui fournit de l’eau souterraine."
+    },
+    {
+     "mot": "Traffic",
+     "sens": "Circulation des véhicules ; ce mot est indénombrable."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "anglais-ville-village-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Complete: « There are too ___ cars in this street. »",
+     "options": [
+      "many",
+      "much",
+      "little"
+     ],
+     "feedback": "Cars est dénombrable et pluriel : too many.",
+     "answer": 0
+    },
+    {
+     "id": "anglais-ville-village-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complete with much or many: How ___ water do you drink every day?",
+     "answer": "much",
+     "feedback": "Water est indénombrable : how much."
+    },
+    {
+     "id": "anglais-ville-village-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "Dans « Village life is peaceful », le mot « peaceful » signifie « paisible ».",
+     "answer": 0,
+     "feedback": "Peaceful vient de peace, la paix."
+    },
+    {
+     "id": "anglais-ville-village-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Which nouns are all uncountable in English?",
+     "options": [
+      "car, shop, road",
+      "noise, traffic, money",
+      "water, field, school"
+     ],
+     "feedback": "Noise, traffic et money ne se comptent pas directement : a lot of noise. Field et school se comptent.",
+     "answer": 1
+    },
+    {
+     "id": "anglais-ville-village-5",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complete with a two-letter preposition: I prefer the village ___ the town.",
+     "answer": "to",
+     "feedback": "Prefer se construit avec to devant le deuxième élément."
+    },
+    {
+     "id": "anglais-ville-village-6",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« I have few friends here » veut dire que j’ai beaucoup d’amis ici.",
+     "answer": 1,
+     "feedback": "Few insiste sur le petit nombre : j’ai peu d’amis. A few signifierait « quelques »."
+    },
+    {
+     "id": "anglais-ville-village-7",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complete with less or fewer: There are ___ shops in the village than in the town.",
+     "answer": "fewer",
+     "feedback": "Shops est un nom dénombrable pluriel : fewer. Less accompagne un nom indénombrable."
+    },
+    {
+     "id": "anglais-ville-village-8",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Listen to a friend reading: « I miss my grandmother. » What does the speaker mean?",
+     "options": [
+      "I arrived late and did not see the bus.",
+      "I made a mistake about her name.",
+      "She is not here and I am sad about it."
+     ],
+     "feedback": "Miss + une personne exprime le manque affectif. To miss the bus signifie rater le bus.",
+     "answer": 2
+    },
+    {
+     "id": "anglais-ville-village-9",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Which linking word introduces a contrast? « The town has a big hospital. ___, life there is expensive. »",
+     "options": [
+      "However",
+      "Because",
+      "For example"
+     ],
+     "feedback": "However oppose deux idées. Because donne une cause, for example une illustration.",
+     "answer": 0
+    },
+    {
+     "id": "anglais-ville-village-10",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Read: « The first village has 40 families. The second has 15 more. » How many families live in the second village? Write the number in digits.",
+     "answer": "55",
+     "feedback": "Fifteen more signifie quinze de plus : 40 + 15 = 55."
+    },
+    {
+     "id": "anglais-ville-village-11",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Eric says: « Here it is quieter, but we have less water in the dry season. » What is the disadvantage of the village for Eric?",
+     "options": [
+      "There is too much noise.",
+      "There is not much water in the dry season.",
+      "The school is too far from the village centre."
+     ],
+     "feedback": "But introduit l’inconvénient. Less water signifie « moins d’eau ». Quieter est un avantage.",
+     "answer": 1
+    },
+    {
+     "id": "anglais-ville-village-12",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Complete the comparison with one word: In town, there is ___ noise than in the village; the town is louder.",
+     "answer": "more",
+     "feedback": "La ville est plus bruyante (louder) : more noise than."
+    },
+    {
+     "id": "anglais-ville-village-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Write a dialogue of eight lines between a town boy and a village girl. Each one gives one advantage and one disadvantage. Use « prefer », « fewer » and « too much ».",
+     "solution": [
+      "Boy: I love my town because there are many cinemas and libraries.",
+      "Girl: But there is too much traffic!",
+      "Boy: That’s true. I am often late. And your village?",
+      "Girl: It is peaceful and the fruit is fresh.",
+      "Boy: What is the problem there?",
+      "Girl: There are fewer shops and the hospital is far away.",
+      "Boy: So, where do you want to live?",
+      "Girl: I prefer the village to the town, but we need better roads."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 45,
+    "contexte": "Ask someone to read this text aloud twice, or read it twice yourself without stopping. The village is fictional. « Welcome to Radio Jeunes. Today we are in N’Drikro, a village of sixty families. Three years ago, the villagers built a new school with six classrooms. There is a borehole, so the girls no longer walk five kilometres to fetch water. However, there is no health centre. Sick people travel to the town by motorbike, and the road is bad in the rainy season. The young people have started a vegetable garden. They want to sell tomatoes and buy an ambulance. »",
+    "questions": [
+     {
+      "text": "Write the correct number: a) families in the village b) classrooms c) years since the school was built d) kilometres the girls walked before.",
+      "points": 4,
+      "solution": [
+       "a) 60",
+       "b) 6",
+       "c) 3",
+       "d) 5"
+      ]
+     },
+     {
+      "text": "Answer in full sentences: a) How do sick people go to town? b) Why do the young people want to sell tomatoes?",
+      "points": 4,
+      "solution": [
+       "a) They go to town by motorbike.",
+       "b) They want to sell tomatoes to buy an ambulance."
+      ]
+     },
+     {
+      "text": "Complete with much, many, fewer or less: a) How ___ classrooms are there? b) There isn’t ___ traffic in the village. c) The village has ___ shops than the town. d) There is ___ noise in the village than in the town.",
+      "points": 4,
+      "solution": [
+       "a) many",
+       "b) much",
+       "c) fewer",
+       "d) less"
+      ]
+     },
+     {
+      "text": "Your cousin wants to leave this village for Abidjan. Write a letter of about 80 words: give two advantages of town life, two disadvantages and your advice.",
+      "points": 8,
+      "solution": [
+       "Exemple : Dear Yves, I understand your project, but think carefully. In Abidjan, there are more jobs and the hospitals are bigger. There are also many schools where you can learn a trade. However, life is more expensive than in the village and there is too much traffic. You will have fewer friends at the beginning. In my opinion, you should finish school first. Then you should visit us for a month before you decide. Your vegetable garden is a very good idea! Your cousin, Laure",
+       "Barème : idées 3, quantité et comparaison 3, vocabulaire et orthographe 2."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-anglais-droits",
+   "title": "Human rights and children’s rights: droits et devoirs",
+   "theme": "Comprendre à l’écoute",
+   "series": [],
+   "refs": [
+    "D02-P08-02"
+   ],
+   "lessons": [
+    "My rights at school • exprimer une obligation",
+    "Révision · Listening for a right and an obstacle"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Nommer",
+     "contenu": "des droits de l’enfant et des devoirs"
+    },
+    {
+     "verbe": "Exprimer",
+     "contenu": "l’obligation, l’interdiction et la permission"
+    },
+    {
+     "verbe": "Repérer",
+     "contenu": "à l’écoute un droit et l’obstacle qui l’empêche"
+    },
+    {
+     "verbe": "Rédiger",
+     "contenu": "une affiche ou un court appel"
+    }
+   ],
+   "situation": "Pour la Journée de l’enfant africain, célébrée le 16 juin, le collège de Séguéla prépare une émission. Des élèves y parlent du droit d’aller à l’école et de ce qui l’empêche parfois. Comment dire ce qu’on doit faire, ce qui est interdit et ce qui est permis ?",
+   "sections": [
+    {
+     "title": "Lire un texte : Every child has a right to learn",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "Every child has a right to learn",
+       "text": "Salif is thirteen. Last year, he could not go to school because he had to look after his uncle’s animals. His teacher visited the family. « Every child has the right to education, » she explained. « Salif must go to school. You mustn’t keep him at home. » His uncle listened. He was not a bad man, but he needed help. The family found a solution: now Salif doesn’t have to work in the morning. He can study, and he helps his uncle after school. « I have rights, » says Salif, « but I have duties too. I must respect my teachers and do my homework. »"
+      },
+      {
+       "type": "p",
+       "text": "Le texte nomme un droit (the right to education), un obstacle (he had to look after the animals) et une solution. Cherche toujours ces trois éléments à l’écoute d’un document sur les droits."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique des droits",
+       "rows": [
+        [
+         "Anglais",
+         "Français",
+         "Dans une phrase"
+        ],
+        [
+         "a right",
+         "un droit",
+         "Children have rights."
+        ],
+        [
+         "a duty",
+         "un devoir",
+         "It is our duty to help."
+        ],
+        [
+         "freedom",
+         "la liberté",
+         "Freedom of speech is important."
+        ],
+        [
+         "child labour",
+         "le travail des enfants",
+         "Child labour must stop."
+        ],
+        [
+         "to be allowed to",
+         "avoir la permission de",
+         "We are allowed to ask questions."
+        ],
+        [
+         "to protect",
+         "protéger",
+         "The law protects children."
+        ],
+        [
+         "equal",
+         "égal",
+         "Girls and boys are equal."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Right a plusieurs sens : a right (un droit), turn right (à droite), that’s right (c’est exact). Le contexte décide."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : obligation, interdiction, permission",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Quatre idées à ne pas confondre",
+       "rows": [
+        [
+         "Idée",
+         "Forme",
+         "Exemple"
+        ],
+        [
+         "Obligation",
+         "must / have to",
+         "You must respect others."
+        ],
+        [
+         "Interdiction",
+         "must not (mustn’t)",
+         "You mustn’t hit anyone."
+        ],
+        [
+         "Absence d’obligation",
+         "don’t have to",
+         "You don’t have to pay."
+        ],
+        [
+         "Permission",
+         "can / be allowed to",
+         "We can wear sandals."
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Must et have to",
+       "text": "Must est un modal : pas de -s, pas de to, pas de do. Have to se conjugue comme un verbe ordinaire : he has to, does he have to?, he had to."
+      },
+      {
+       "type": "methode",
+       "title": "Exprimer une règle",
+       "items": [
+        "Demande-toi si l’action est obligatoire, interdite, permise ou simplement non nécessaire.",
+        "Choisis la forme du tableau.",
+        "Après must, can et have to, écris la base verbale.",
+        "Au passé, remplace must par had to et can par could."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Traduire deux règles",
+       "text": "Translate: « Tu n’es pas obligé de venir samedi » and « Il est interdit de fumer ici ».",
+       "items": [
+        "« Pas obligé » : il n’y a pas d’obligation, donc don’t have to.",
+        "You don’t have to come on Saturday.",
+        "« Interdit » : mustn’t.",
+        "You mustn’t smoke here."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Mustn’t et don’t have to n’ont pas le même sens. You mustn’t go = c’est interdit. You don’t have to go = tu peux y aller, mais ce n’est pas obligatoire."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : défendre un droit",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "En anglais"
+        ],
+        [
+         "Énoncer un droit",
+         "Everyone has the right to health care."
+        ],
+        [
+         "Énoncer un devoir",
+         "We must respect other people."
+        ],
+        [
+         "Demander la permission",
+         "Can I leave the classroom, please?"
+        ],
+        [
+         "Protester poliment",
+         "I’m sorry, but that isn’t fair."
+        ],
+        [
+         "Proposer une solution",
+         "Why don’t we talk to the headmaster?"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Une discussion en classe",
+       "text": "The students talk about the class rules.",
+       "items": [
+        "Teacher: What rules do we need?",
+        "Aminata: We must listen when someone is speaking.",
+        "Loïc: We mustn’t laugh at other students.",
+        "Aminata: Do we have to stand up when a visitor comes?",
+        "Teacher: Yes, you do. But you don’t have to raise your hand in group work."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Deux textes de référence protègent les enfants : la Convention relative aux droits de l’enfant (1989, Nations unies) et la Charte africaine des droits et du bien-être de l’enfant (1990)."
+      },
+      {
+       "type": "attention",
+       "text": "Après to have the right, on emploie to + base verbale (the right to learn) ou to + nom (the right to education)."
+      }
+     ]
+    },
+    {
+     "title": "Écrire : une affiche sur les droits et devoirs",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Composer une affiche en anglais",
+       "items": [
+        "Trouve un titre court et fort.",
+        "Écris deux droits avec Every child has the right to…",
+        "Écris deux règles avec must et mustn’t.",
+        "Ajoute une permission ou une invitation."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Make a poster for your library.",
+       "items": [
+        "OUR LIBRARY IS FOR EVERYONE!",
+        "Every student has the right to read and learn.",
+        "You must bring back your books on time.",
+        "You mustn’t write in the books.",
+        "You can ask the librarian for help."
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Must et have to expriment l’obligation ; mustn’t exprime l’interdiction.",
+    "Don’t have to signifie « ne pas être obligé de ».",
+    "Au passé, must devient had to et can devient could.",
+    "Every child has the right to + verbe ou nom.",
+    "Pour comprendre un témoignage, repère le droit, l’obstacle et la solution."
+   ],
+   "glossaire": [
+    {
+     "mot": "Duty",
+     "sens": "Devoir, ce que l’on doit faire envers les autres."
+    },
+    {
+     "mot": "Child labour",
+     "sens": "Travail qui prive un enfant de son enfance, de l’école ou de sa santé."
+    },
+    {
+     "mot": "Fair",
+     "sens": "Juste, équitable ; unfair signifie injuste."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "anglais-droits-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "What does « You mustn’t run in the corridor » mean?",
+     "options": [
+      "It is not necessary to run.",
+      "It is possible to run.",
+      "It is forbidden to run."
+     ],
+     "feedback": "Mustn’t exprime l’interdiction. L’absence d’obligation se dit don’t have to.",
+     "answer": 2
+    },
+    {
+     "id": "anglais-droits-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complete with one word: Every child has the ___ to education. (un droit)",
+     "answer": "right",
+     "feedback": "A right est un droit ; to have the right to + nom ou verbe."
+    },
+    {
+     "id": "anglais-droits-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "On peut dire « He musts work ».",
+     "answer": 1,
+     "feedback": "Must est un modal : il ne prend jamais de -s. On dit He must work."
+    },
+    {
+     "id": "anglais-droits-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Complete: « ___ I open the window, please? »",
+     "options": [
+      "Can",
+      "Must",
+      "Have"
+     ],
+     "feedback": "Can sert à demander la permission. Must demanderait si c’est une obligation.",
+     "answer": 0
+    },
+    {
+     "id": "anglais-droits-5",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Write the past form in one word: Last year, Salif ___ to work in the field. (have to)",
+     "answer": "had",
+     "feedback": "Have to devient had to au passé."
+    },
+    {
+     "id": "anglais-droits-6",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« You don’t have to pay » signifie que ce n’est pas obligatoire de payer.",
+     "answer": 0,
+     "feedback": "Don’t have to exprime l’absence d’obligation. L’action reste possible."
+    },
+    {
+     "id": "anglais-droits-7",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Complete: « She ___ to wear a uniform. It is the rule in her school. »",
+     "options": [
+      "must",
+      "has",
+      "can"
+     ],
+     "feedback": "To suit le verbe : has to. Must et can se construisent sans to.",
+     "answer": 1
+    },
+    {
+     "id": "anglais-droits-8",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complete with one word: We are ___ to use the computers after class. (permission, mot qui commence par a)",
+     "answer": "allowed",
+     "feedback": "To be allowed to exprime la permission reçue."
+    },
+    {
+     "id": "anglais-droits-9",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Which sentence is a duty, not a right?",
+     "options": [
+      "I can say what I think.",
+      "I have the right to go to school.",
+      "I must respect my classmates."
+     ],
+     "feedback": "Must exprime ce que je dois faire. Les deux autres phrases disent ce que je peux faire ou obtenir.",
+     "answer": 2
+    },
+    {
+     "id": "anglais-droits-10",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Read: « Rita wants to study, but the school is ten kilometres away and there is no bus. » What is the obstacle?",
+     "options": [
+      "The distance and the lack of transport.",
+      "Rita does not like going to school at all.",
+      "Her parents refuse."
+     ],
+     "feedback": "But introduit l’obstacle : dix kilomètres et pas de bus. Rien n’est dit d’un refus des parents.",
+     "answer": 0
+    },
+    {
+     "id": "anglais-droits-11",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Complete with one word (past of « can »): In 2020, my grandmother ___ not read. Today she reads every day.",
+     "answer": "could",
+     "feedback": "Au passé, can devient could."
+    },
+    {
+     "id": "anglais-droits-12",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Which sentence means the same as « Phones are not allowed in the exam room »?",
+     "options": [
+      "You don’t have to use your phone in the exam room.",
+      "You mustn’t use your phone in the exam room.",
+      "You must use your phone in the exam room."
+     ],
+     "feedback": "Not allowed signifie « non autorisé », donc interdit : mustn’t.",
+     "answer": 1
+    },
+    {
+     "id": "anglais-droits-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Write five rules for a good school. Use must, mustn’t, can, don’t have to and « have the right to ».",
+     "solution": [
+      "Every student has the right to feel safe at school.",
+      "We must arrive on time.",
+      "We mustn’t fight or insult other people.",
+      "We can ask questions when we don’t understand.",
+      "We don’t have to buy new books; we can use the library.",
+      "Vérifie : base verbale après chaque modal et sens exact de don’t have to."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 45,
+    "contexte": "Read the text aloud twice, or ask someone to read it. The story is fictional. « Good evening. My name is Clarisse and I am sixteen. When I was twelve, my family could not pay for my books, and I had to sell water in the street. I couldn’t play and I was always tired. Then an association helped my parents. I went back to school. Today I speak on the radio for other children. Children mustn’t work instead of learning. We have the right to play, to learn and to be protected. Adults must listen to us. »",
+    "questions": [
+     {
+      "text": "Answer in full sentences: a) Why did Clarisse leave school? b) Who helped her parents?",
+      "points": 4,
+      "solution": [
+       "a) She left school because her family could not pay for her books.",
+       "b) An association helped them."
+      ]
+     },
+     {
+      "text": "Find in the text three rights of children.",
+      "points": 3,
+      "solution": [
+       "The right to play, the right to learn and the right to be protected."
+      ]
+     },
+     {
+      "text": "Complete with must, mustn’t, don’t have to, had to or can: a) You ___ throw stones. It is dangerous. b) Books are free: you ___ pay. c) When she was twelve, she ___ work. d) Adults ___ protect children. e) If you finish early, you ___ go home.",
+      "points": 5,
+      "solution": [
+       "a) mustn’t",
+       "b) don’t have to",
+       "c) had to",
+       "d) must",
+       "e) can"
+      ]
+     },
+     {
+      "text": "Write a short speech of about 80 words for the Day of the African Child. Present one right, one obstacle, one duty and one solution.",
+      "points": 8,
+      "solution": [
+       "Exemple : Dear friends, today I want to talk about the right to education. Every child has the right to go to school. However, some children have to work in the fields and they cannot study. This is not fair. Parents must protect their children and send them to school. We, students, have duties too: we must work hard and respect our teachers. Why don’t we collect books for the children who have none? Together, we can help them. Thank you for listening.",
+       "Barème : contenu demandé 3, modaux 3, vocabulaire et orthographe 2."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-anglais-hygiene-numerique",
+   "title": "Hygiene, health and digital life: comprendre et donner des consignes",
+   "theme": "Lire et comprendre",
+   "series": [],
+   "refs": [
+    "D02-P08-03"
+   ],
+   "lessons": [
+    "Sending a clear message • comprendre une consigne numérique",
+    "Révision · Following a digital hygiene notice"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Lire",
+     "contenu": "une notice d’hygiène ou une consigne numérique"
+    },
+    {
+     "verbe": "Donner",
+     "contenu": "des instructions à l’impératif"
+    },
+    {
+     "verbe": "Exprimer",
+     "contenu": "une condition réelle avec if"
+    },
+    {
+     "verbe": "Rédiger",
+     "contenu": "un message d’information clair"
+    }
+   ],
+   "situation": "Une épidémie de diarrhée touche plusieurs quartiers. Le collège de Bondoukou envoie aux élèves un message en anglais préparé avec un collège partenaire. Il explique quoi faire et avertit des fausses nouvelles. Comment lire et écrire une consigne que chacun comprend du premier coup ?",
+   "sections": [
+    {
+     "title": "Lire un texte : Clean hands, clear messages",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "Clean hands, clear messages",
+       "text": "Dear students, dirty hands carry germs. Wash your hands with soap before meals and after using the toilet. Don’t share your bottle. If you feel sick, tell an adult at once. If you drink dirty water, you will get ill. There is also another danger: false messages. Yesterday, someone sent a text: « Salt cures everything. » It is not true. Before you share a message, check the source. Ask a nurse. Don’t click on unknown links and never give your password to anyone. If you are not sure, don’t send it! The Health Club"
+      },
+      {
+       "type": "p",
+       "text": "La notice emploie des phrases courtes, un verbe par consigne et un ordre logique. Chaque « Don’t » signale un danger."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique de l’hygiène et du numérique",
+       "rows": [
+        [
+         "Anglais",
+         "Français",
+         "Dans une phrase"
+        ],
+        [
+         "soap",
+         "le savon",
+         "Use soap and clean water."
+        ],
+        [
+         "germs",
+         "les microbes",
+         "Germs are everywhere."
+        ],
+        [
+         "to feel sick",
+         "se sentir mal",
+         "I feel sick."
+        ],
+        [
+         "to wash",
+         "laver",
+         "Wash the fruit."
+        ],
+        [
+         "a password",
+         "un mot de passe",
+         "Change your password."
+        ],
+        [
+         "to click on a link",
+         "cliquer sur un lien",
+         "Don’t click on this link."
+        ],
+        [
+         "to share",
+         "partager",
+         "Don’t share false news."
+        ],
+        [
+         "the source",
+         "la source",
+         "Check the source."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Information et news sont indénombrables en anglais : some information, the news is good. On n’écrit pas « informations »."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : impératif et condition",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Impératif",
+       "text": "Pour une consigne, emploie la base verbale sans sujet : Wash your hands. À la forme négative : Don’t + base verbale : Don’t share your bottle."
+      },
+      {
+       "type": "formule",
+       "title": "Condition réelle (type 1)",
+       "text": "If + présent simple, will + base verbale",
+       "items": [
+        "If you drink dirty water, you will get ill.",
+        "La consigne peut remplacer will : If you feel sick, tell an adult."
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Construire une phrase avec if",
+       "items": [
+        "Place la condition après if, au présent simple.",
+        "Place la conséquence dans l’autre partie avec will ou won’t.",
+        "Si la phrase commence par if, mets une virgule entre les deux parties.",
+        "Vérifie que will n’apparaît pas juste après if."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Relier une cause et une conséquence",
+       "text": "Join the ideas with « if »: you / not wash / fruit → you / be ill.",
+       "items": [
+        "Condition au présent simple : If you don’t wash the fruit,",
+        "Conséquence avec will : you will be ill.",
+        "Réponse : If you don’t wash the fruit, you will be ill."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "« If you will wash… » est faux pour exprimer une condition. Après if, garde le présent simple."
+      },
+      {
+       "type": "propriete",
+       "title": "Unless",
+       "text": "Unless signifie « à moins que, sauf si » : You will be late unless you run = You will be late if you don’t run."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : expliquer une démarche",
+     "blocks": [
+      {
+       "type": "figure",
+       "text": "Se laver les mains : mouiller, savonner, frotter partout, rincer, sécher.",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Wet your hands"
+         },
+         {
+          "label": "Use soap"
+         },
+         {
+          "label": "Rub your hands everywhere"
+         },
+         {
+          "label": "Rinse with clean water"
+         },
+         {
+          "label": "Dry your hands"
+         }
+        ]
+       }
+      },
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "En anglais"
+        ],
+        [
+         "Décrire des étapes",
+         "First, wet your hands. Next, use soap. Finally, dry them."
+        ],
+        [
+         "Dire où l’on a mal",
+         "I have a headache. My stomach hurts."
+        ],
+        [
+         "Demander l’état de santé",
+         "What’s the matter? How do you feel?"
+        ],
+        [
+         "Avertir",
+         "Be careful! Watch out!"
+        ],
+        [
+         "Vérifier une information",
+         "Who wrote this? When? Is there another source?"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "À l’infirmerie",
+       "text": "Paulin visits the school nurse.",
+       "items": [
+        "Nurse: Good morning. What’s the matter?",
+        "Paulin: My stomach hurts and I have a headache.",
+        "Nurse: Did you drink water from the river?",
+        "Paulin: Yes, I did.",
+        "Nurse: Sit down, please. If you have a fever, we will call your parents."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "On dit I have a headache avec a, et My head hurts avec un verbe. Ne mélange pas : « I have hurt at the head » n’est pas anglais."
+      }
+     ]
+    },
+    {
+     "title": "Écrire : une notice en cinq consignes",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Rédiger une notice claire",
+       "items": [
+        "Écris un titre qui annonce l’action.",
+        "Donne une seule action par phrase, à l’impératif.",
+        "Range les actions dans l’ordre avec first, then, finally.",
+        "Ajoute un danger avec Don’t ou Never.",
+        "Termine par une condition : If you need help,…"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Write a notice about safe passwords.",
+       "items": [
+        "KEEP YOUR ACCOUNT SAFE",
+        "First, choose a long password with letters and numbers.",
+        "Then change it if someone sees it.",
+        "Never write it on your desk. Don’t give it to your friends.",
+        "If you see a strange message, tell your teacher."
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Une consigne s’écrit à la base verbale : Wash, check, ask.",
+    "L’interdiction se forme avec Don’t ou Never + base verbale.",
+    "If + présent simple, will + base verbale.",
+    "Unless signifie « sauf si » ; il remplace if … not.",
+    "Avant de partager une nouvelle, vérifie l’auteur, la date et une autre source."
+   ],
+   "glossaire": [
+    {
+     "mot": "Germ",
+     "sens": "Microbe qui peut provoquer une maladie."
+    },
+    {
+     "mot": "Password",
+     "sens": "Mot de passe qui protège un compte."
+    },
+    {
+     "mot": "Fake news",
+     "sens": "Fausses informations diffusées comme si elles étaient vraies."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "anglais-hygiene-numerique-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Choose the correct instruction.",
+     "options": [
+      "You washing your hands before meals.",
+      "To wash your hands before meals.",
+      "Wash your hands before meals."
+     ],
+     "feedback": "Une consigne s’écrit à la base verbale, sans sujet ni to.",
+     "answer": 2
+    },
+    {
+     "id": "anglais-hygiene-numerique-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complete with one word: ___ your hands with soap. (laver)",
+     "answer": "Wash",
+     "feedback": "L’impératif anglais est la base verbale : wash."
+    },
+    {
+     "id": "anglais-hygiene-numerique-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« Don’t click on this link » est une interdiction.",
+     "answer": 0,
+     "feedback": "Don’t + base verbale demande de ne pas faire l’action."
+    },
+    {
+     "id": "anglais-hygiene-numerique-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Complete: « If you ___ dirty water, you will be ill. »",
+     "options": [
+      "drink",
+      "will drink",
+      "drank"
+     ],
+     "feedback": "Après if, dans une condition réelle, on emploie le présent simple.",
+     "answer": 0
+    },
+    {
+     "id": "anglais-hygiene-numerique-5",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "You have pain in your head. What do you say?",
+     "options": [
+      "I am a headache.",
+      "I have a headache.",
+      "I have hurt my head pain."
+     ],
+     "feedback": "Une douleur courante s’exprime avec have a + headache, toothache ou stomach ache.",
+     "answer": 1
+    },
+    {
+     "id": "anglais-hygiene-numerique-6",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« Some informations » est correct en anglais.",
+     "answer": 1,
+     "feedback": "Information est indénombrable : some information, sans -s."
+    },
+    {
+     "id": "anglais-hygiene-numerique-7",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complete with will or won’t: If you wash your hands, you ___ carry fewer germs.",
+     "answer": "will",
+     "feedback": "La conséquence d’une condition réelle s’exprime avec will. Fewer germs est un effet positif attendu."
+    },
+    {
+     "id": "anglais-hygiene-numerique-8",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complete with one word: ___ give your password to a stranger. (jamais)",
+     "answer": "Never",
+     "feedback": "Never + base verbale exprime une interdiction forte."
+    },
+    {
+     "id": "anglais-hygiene-numerique-9",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Which sentence means « You will be ill unless you see a doctor »?",
+     "options": [
+      "If you see a doctor, you will be ill.",
+      "You will see a doctor because you are already ill.",
+      "If you don’t see a doctor, you will be ill."
+     ],
+     "feedback": "Unless équivaut à if … not.",
+     "answer": 2
+    },
+    {
+     "id": "anglais-hygiene-numerique-10",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "A message says: « Miracle drink! Send this to ten friends now! » There is no author and no date. What is the best reaction?",
+     "options": [
+      "Check with a reliable source before sharing.",
+      "Send it to ten friends quickly.",
+      "Send it, but only to your close family members."
+     ],
+     "feedback": "Pas d’auteur, pas de date et une urgence artificielle : ce sont trois signes d’un message douteux.",
+     "answer": 0
+    },
+    {
+     "id": "anglais-hygiene-numerique-11",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Read the label: « Take one tablet three times a day for five days. » How many tablets will you take in all? Write the number in digits.",
+     "answer": "15",
+     "feedback": "1 × 3 × 5 = 15 comprimés. Three times a day signifie trois fois par jour."
+    },
+    {
+     "id": "anglais-hygiene-numerique-12",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Put the verb into the correct form, in one word: If my brother (feel) ___ sick, he will stay at home.",
+     "answer": "feels",
+     "feedback": "Présent simple après if ; my brother = he, donc -s."
+    },
+    {
+     "id": "anglais-hygiene-numerique-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Write a notice of six sentences for your class about clean drinking water. Use « First », « Then », « Don’t », « If » and « will ».",
+     "solution": [
+      "SAFE WATER FOR EVERYONE",
+      "First, wash the bottle with soap.",
+      "Then fill it with clean water and close it.",
+      "Don’t put your fingers in the water.",
+      "Don’t share your cup when you are ill.",
+      "If the water looks dirty, don’t drink it.",
+      "If you follow this advice, you will stay healthier.",
+      "Vérifie : base verbale pour les consignes, présent après if."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 45,
+    "contexte": "Read the notice. « SAFE ONLINE, SAFE AT HOME. 1. Choose a strong password and keep it secret. 2. Don’t publish photos of your friends if they don’t agree. 3. If a stranger writes to you, don’t answer. Tell your parents or a teacher. 4. Turn off your phone one hour before bed. If you sleep well, you will learn better. 5. Clean your screen regularly: it carries germs. The ICT Club »",
+    "questions": [
+     {
+      "text": "Answer in full sentences: a) What must you do if a stranger writes to you? b) When should you turn off your phone? c) Why should you clean your screen?",
+      "points": 6,
+      "solution": [
+       "a) You must not answer; you must tell your parents or a teacher.",
+       "b) You should turn it off one hour before bed.",
+       "c) Because it carries germs."
+      ]
+     },
+     {
+      "text": "Find in the notice: a) the opposite of « weak » b) a word which means « inconnu ».",
+      "points": 2,
+      "solution": [
+       "a) strong",
+       "b) a stranger"
+      ]
+     },
+     {
+      "text": "Complete with the correct form: a) If you (eat) well, you will be healthy. b) If he doesn’t rest, he (be) tired. c) (not / open) this link! d) We will be safe if we (check) the source.",
+      "points": 4,
+      "solution": [
+       "a) eat",
+       "b) will be",
+       "c) Don’t open",
+       "d) check"
+      ]
+     },
+     {
+      "text": "Your little brother has received his first phone. Write him a message of about 80 words: give four instructions, one condition with « if » and one reason.",
+      "points": 8,
+      "solution": [
+       "Exemple : Dear Yann, congratulations on your new phone! First, choose a long password and don’t give it to your friends. Don’t answer messages from strangers. If someone frightens you, tell Mum at once. Never share a story before you check it, because false news can hurt people. Turn off your phone at night: you need to sleep. If you spend too much time on games, you will have bad marks. Use your phone to learn English too. We can write to each other every weekend! Your sister, Inès",
+       "Barème : consignes respectées 3, impératif et condition 3, vocabulaire et orthographe 2."
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

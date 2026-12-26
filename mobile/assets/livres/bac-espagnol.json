@@ -1,0 +1,4225 @@
+{
+ "schema": 1,
+ "level": "BAC",
+ "subject": "Espagnol",
+ "title": "Espagnol · Terminale",
+ "chapters": [
+  {
+   "id": "bac-espagnol-tiempos-indicativo",
+   "title": "Contar y describir: les temps de l’indicatif",
+   "theme": "Décrire, raconter et argumenter",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "G1",
+    "G2",
+    "GC2"
+   ],
+   "refs": [
+    "D10-P10-01"
+   ],
+   "lessons": [
+    "Narrar un recuerdo"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Distinguer",
+     "contenu": "pretérito indefinido, imperfecto, perfecto et pluscuamperfecto"
+    },
+    {
+     "verbe": "Employer",
+     "contenu": "le futur et le conditionnel"
+    },
+    {
+     "verbe": "Raconter",
+     "contenu": "un souvenir en organisant les plans du récit"
+    },
+    {
+     "verbe": "Décrire",
+     "contenu": "un lieu et une personne au passé"
+    }
+   ],
+   "situation": "Pour un recueil bilingue, les élèves du lycée de Sassandra écrivent un souvenir d’enfance. Un premier brouillon met tous les verbes au même temps : le décor et l’événement se confondent. Comment faire voir le cadre, puis surgir l’action ?",
+   "sections": [
+    {
+     "title": "Lire un texte : La noche del apagón",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "La noche del apagón",
+       "text": "Yo tenía ocho años y vivía con mis abuelos cerca de Sassandra. Aquella noche hacía mucho calor y todos estábamos en el patio. De repente, se fue la luz. Mi hermana gritó, pero mi abuelo se rio. Encendió una lámpara, se sentó en su silla y empezó a contar la historia de un pescador que había perdido su barca. Nunca habíamos oído ese cuento. Escuchamos en silencio hasta que volvió la luz. Nadie se levantó. Hoy mi abuelo ya no está con nosotros, pero he escrito su cuento en un cuaderno. Algún día lo leeré a mis hijos."
+      },
+      {
+       "type": "p",
+       "text": "Le décor est à l’imparfait (tenía, vivía, hacía). Les événements qui font avancer le récit sont au passé simple espagnol (se fue, gritó, encendió). Ce qui précède est au plus-que-parfait (había perdido)."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique du récit",
+       "rows": [
+        [
+         "Español",
+         "Français",
+         "Exemple"
+        ],
+        [
+         "un recuerdo",
+         "un souvenir",
+         "Es mi mejor recuerdo."
+        ],
+        [
+         "de repente",
+         "soudain",
+         "De repente, se fue la luz."
+        ],
+        [
+         "la infancia",
+         "l’enfance",
+         "Recuerdo mi infancia."
+        ],
+        [
+         "un cuento",
+         "un conte",
+         "Mi abuelo contaba cuentos."
+        ],
+        [
+         "mientras",
+         "pendant que, tandis que",
+         "Mientras hablaba, llovía."
+        ],
+        [
+         "al cabo de",
+         "au bout de",
+         "Al cabo de una hora, volvió."
+        ],
+        [
+         "ya no",
+         "ne … plus",
+         "Ya no vive aquí."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Recordar se construit sans pronom : recuerdo aquella noche. Acordarse demande un pronom et de : me acuerdo de aquella noche."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : quatre passés, quatre rôles",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Le rôle de chaque temps",
+       "rows": [
+        [
+         "Tiempo",
+         "Rôle",
+         "Exemple"
+        ],
+        [
+         "Imperfecto",
+         "décor, habitude, action en cours",
+         "Vivía cerca del mar."
+        ],
+        [
+         "Pretérito indefinido",
+         "action achevée, événement situé",
+         "Llegó a las ocho."
+        ],
+        [
+         "Pretérito perfecto",
+         "fait relié au présent, expérience",
+         "Hoy he leído dos cuentos."
+        ],
+        [
+         "Pluscuamperfecto",
+         "action antérieure à une autre action passée",
+         "Ya había salido cuando llamé."
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Formes du pretérito indefinido et de l’imperfecto",
+       "rows": [
+        [
+         "Persona",
+         "hablar",
+         "comer / vivir",
+         "Imperfecto -ar",
+         "Imperfecto -er, -ir"
+        ],
+        [
+         "yo",
+         "hablé",
+         "comí / viví",
+         "hablaba",
+         "comía"
+        ],
+        [
+         "tú",
+         "hablaste",
+         "comiste / viviste",
+         "hablabas",
+         "comías"
+        ],
+        [
+         "él, ella, usted",
+         "habló",
+         "comió / vivió",
+         "hablaba",
+         "comía"
+        ],
+        [
+         "nosotros",
+         "hablamos",
+         "comimos / vivimos",
+         "hablábamos",
+         "comíamos"
+        ],
+        [
+         "vosotros",
+         "hablasteis",
+         "comisteis / vivisteis",
+         "hablabais",
+         "comíais"
+        ],
+        [
+         "ellos, ustedes",
+         "hablaron",
+         "comieron / vivieron",
+         "hablaban",
+         "comían"
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Irréguliers à connaître",
+       "text": "ser et ir : fui, fuiste, fue, fuimos, fuisteis, fueron. Tener : tuve ; estar : estuve ; hacer : hice, hizo ; decir : dije, dijeron ; venir : vine ; poder : pude ; poner : puse. À l’imparfait, trois irréguliers seulement : era, iba, veía."
+      },
+      {
+       "type": "propriete",
+       "title": "Futur et conditionnel",
+       "text": "On ajoute les terminaisons à l’infinitif. Futur : -é, -ás, -á, -emos, -éis, -án. Conditionnel : -ía, -ías, -ía, -íamos, -íais, -ían. Radicaux irréguliers : tendr-, har-, dir-, podr-, saldr-, vendr-, habr-."
+      },
+      {
+       "type": "methode",
+       "title": "Choisir le temps du passé",
+       "items": [
+        "La phrase plante-t-elle un décor ou une habitude ? Imperfecto.",
+        "L’action est-elle achevée et fait-elle avancer l’histoire ? Indefinido.",
+        "L’action est-elle liée au présent par hoy, esta semana, ya, todavía no ? Perfecto, usage courant en Espagne.",
+        "L’action précède-t-elle un autre fait passé ? Pluscuamperfecto : había + participe."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Conjuguer dans un récit",
+       "text": "Completa: « Cuando (llegar) ___ el profesor, los alumnos (hablar) ___ y Ana ya (borrar) ___ la pizarra. »",
+       "items": [
+        "L’arrivée est l’événement : llegó.",
+        "Parler est l’action en cours : hablaban.",
+        "Ya indique une action antérieure : había borrado.",
+        "Réponse : llegó, hablaban, había borrado."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un accent change le temps et la personne : hablo (je parle), habló (il parla). Dans un récit, relis chaque -ó."
+      },
+      {
+       "type": "propriete",
+       "title": "Usage régional",
+       "text": "Dans une grande partie de l’Amérique hispanique, l’indefinido remplace souvent le perfecto : Hoy comí tarde. Les deux usages sont corrects dans leur région ; reste cohérent."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : partager un souvenir",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "En español"
+        ],
+        [
+         "Introduire un souvenir",
+         "Recuerdo el día en que…"
+        ],
+        [
+         "Situer",
+         "Cuando era pequeño, … / Hace diez años, …"
+        ],
+        [
+         "Marquer une surprise",
+         "De repente, … / En aquel momento, …"
+        ],
+        [
+         "Interroger",
+         "¿Qué pasó después?"
+        ],
+        [
+         "Conclure",
+         "Nunca olvidaré aquel día."
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Dialogue",
+       "text": "Carmen interroga a Yves sobre un recuerdo.",
+       "items": [
+        "—¿Cuál es tu mejor recuerdo de infancia?",
+        "—Recuerdo el día en que aprendí a nadar. Tenía siete años.",
+        "—¿Quién te enseñó?",
+        "—Mi tío. Al principio yo tenía miedo, pero él estaba a mi lado.",
+        "—¿Y qué pasó después?",
+        "—Crucé la piscina solo y todos aplaudieron."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "« Hace diez años » + passé signifie « il y a dix ans ». « Desde hace diez años » signifie « depuis dix ans » et s’emploie avec le présent si l’action continue."
+      }
+     ]
+    },
+    {
+     "title": "Écrire : un récit de souvenir",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Construire un récit au passé",
+       "items": [
+        "Plante le décor en deux phrases à l’imparfait : âge, lieu, ambiance.",
+        "Introduis l’événement avec de repente ou un día et l’indefinido.",
+        "Enchaîne trois actions avec entonces, después, al final.",
+        "Explique une cause antérieure au pluscuamperfecto.",
+        "Termine par le sens de ce souvenir aujourd’hui, au présent."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Cuenta tu primer día de colegio.",
+       "items": [
+        "Era un lunes de septiembre y llovía. Yo llevaba una mochila demasiado grande.",
+        "Cuando entré en el aula, no conocía a nadie.",
+        "Entonces una niña me dio la mano. Había perdido su lápiz y yo le presté el mío.",
+        "Después jugamos juntas en el patio.",
+        "Hoy, diez años después, sigue siendo mi mejor amiga."
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Imperfecto : décor, habitude, action en cours.",
+    "Indefinido : événement achevé qui fait avancer le récit.",
+    "Pluscuamperfecto : había + participe, pour l’antériorité.",
+    "Futur et conditionnel se forment sur l’infinitif, avec quelques radicaux irréguliers.",
+    "Hablo et habló ne diffèrent que par l’accent : il est obligatoire."
+   ],
+   "glossaire": [
+    {
+     "mot": "Pretérito indefinido",
+     "sens": "Passé simple espagnol, aussi appelé pretérito perfecto simple ; très courant à l’oral."
+    },
+    {
+     "mot": "Pluscuamperfecto",
+     "sens": "Plus-que-parfait, temps de l’antériorité dans le passé."
+    },
+    {
+     "mot": "Apagón",
+     "sens": "Coupure de courant."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "espagnol-tiempos-indicativo-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Completa: « Cuando era pequeño, ___ en un pueblo. »",
+     "options": [
+      "vivía",
+      "vivo",
+      "viviré"
+     ],
+     "feedback": "Cuando era pequeño plante un cadre durable : imperfecto.",
+     "answer": 0
+    },
+    {
+     "id": "espagnol-tiempos-indicativo-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Conjugue au pretérito indefinido, en un mot : Ayer yo (comer) ___ pescado.",
+     "answer": "comí",
+     "feedback": "Ayer situe une action achevée. Première personne : -í, avec accent."
+    },
+    {
+     "id": "espagnol-tiempos-indicativo-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« Fui » peut être le passé de « ser » ou de « ir ».",
+     "answer": 0,
+     "feedback": "Ser et ir ont les mêmes formes à l’indefinido ; le contexte les distingue."
+    },
+    {
+     "id": "espagnol-tiempos-indicativo-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Quelle phrase décrit une habitude passée ?",
+     "options": [
+      "El domingo pasado fuimos al río.",
+      "Todos los domingos íbamos al río.",
+      "El domingo próximo iremos al río."
+     ],
+     "feedback": "Todos los domingos + imperfecto indique la répétition dans le passé.",
+     "answer": 1
+    },
+    {
+     "id": "espagnol-tiempos-indicativo-5",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Conjugue au futur, en un mot : Mañana nosotros (tener) ___ un examen.",
+     "answer": "tendremos",
+     "feedback": "Tener a pour radical du futur tendr- : tendremos."
+    },
+    {
+     "id": "espagnol-tiempos-indicativo-6",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Completa: « Cuando llegamos, el tren ya ___. »",
+     "options": [
+      "ha salido",
+      "saldrá",
+      "había salido"
+     ],
+     "feedback": "Le départ précède notre arrivée : pluscuamperfecto.",
+     "answer": 2
+    },
+    {
+     "id": "espagnol-tiempos-indicativo-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« Habló » signifie « je parle ».",
+     "answer": 1,
+     "feedback": "Habló, avec accent, signifie « il ou elle parla ». Je parle se dit hablo."
+    },
+    {
+     "id": "espagnol-tiempos-indicativo-8",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Conjugue au pretérito indefinido, en un mot : Mis padres (hacer) ___ un viaje en 2019.",
+     "answer": "hicieron",
+     "feedback": "Hacer est irrégulier : hice, hiciste, hizo, hicimos, hicisteis, hicieron."
+    },
+    {
+     "id": "espagnol-tiempos-indicativo-9",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Complète avec le verbe qui se construit sans pronom : « ___ muy bien aquella noche. »",
+     "options": [
+      "Recuerdo",
+      "Acuerdo",
+      "Me recuerdo de"
+     ],
+     "feedback": "Recordar algo ne prend ni pronom ni de. L’autre construction est acordarse de.",
+     "answer": 0
+    },
+    {
+     "id": "espagnol-tiempos-indicativo-10",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "« Mientras mi madre cocinaba, mi hermano rompió un vaso. » Quelle action sert de décor ?",
+     "options": [
+      "mi hermano rompió un vaso",
+      "mi madre cocinaba",
+      "Les deux actions sont successives"
+     ],
+     "feedback": "L’imperfecto décrit l’action en cours ; l’indefinido rompió l’interrompt.",
+     "answer": 1
+    },
+    {
+     "id": "espagnol-tiempos-indicativo-11",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Conjugue au conditionnel, en un mot : Con más dinero, yo (poder) ___ viajar.",
+     "answer": "podría",
+     "feedback": "Poder a pour radical podr- et la terminaison est -ía, avec accent."
+    },
+    {
+     "id": "espagnol-tiempos-indicativo-12",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Traduis : « Il vit ici depuis cinq ans. »",
+     "options": [
+      "Vivió aquí hace cinco años.",
+      "Vive aquí desde cinco años.",
+      "Vive aquí desde hace cinco años."
+     ],
+     "feedback": "L’action continue : présent + desde hace + durée. Desde seul demande un point de départ.",
+     "answer": 2
+    },
+    {
+     "id": "espagnol-tiempos-indicativo-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Cuenta en unas 100 palabras un día en que aprendiste algo importante. Emplea al menos tres verbos en imperfecto, cuatro en indefinido y uno en pluscuamperfecto.",
+     "solution": [
+      "Tenía doce años y trabajaba mal en matemáticas.",
+      "Mis padres estaban preocupados porque había sacado malas notas.",
+      "Un día, mi vecina me encontró en la calle y me preguntó por qué estaba triste.",
+      "Me invitó a su casa y me explicó los ejercicios con piedras y frutas.",
+      "Al cabo de un mes, aprobé el examen.",
+      "Aquel día comprendí que pedir ayuda no es una vergüenza.",
+      "Vérifie : imperfecto pour le cadre, indefinido pour les étapes, había sacado pour l’antériorité."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 60,
+    "contexte": "Lee el texto. « Era una tarde de agosto y el mercado estaba lleno. Awa vendía naranjas al lado de su tía. De pronto, un hombre mayor dejó caer su bolsa y las monedas rodaron por el suelo. Algunos niños corrieron. Awa pensó que iban a robar el dinero. Pero los niños recogieron las monedas una por una y se las devolvieron al hombre. Él, que había temido lo peor, les compró naranjas a todos. Awa nunca ha olvidado aquella tarde. »",
+    "questions": [
+     {
+      "text": "Contesta con tus palabras: a) ¿Dónde ocurre la escena? b) ¿Qué pensó Awa? c) ¿Qué lección podemos sacar del relato?",
+      "points": 5,
+      "solution": [
+       "a) La escena ocurre en un mercado, una tarde de agosto.",
+       "b) Pensó que los niños querían robar las monedas.",
+       "c) No debemos juzgar a las personas antes de ver sus actos.",
+       "Barème : 1 point pour a, 2 pour b, 2 pour c."
+      ]
+     },
+     {
+      "text": "Clasifica estos verbos: estaba, dejó, había temido, corrieron, vendía, ha olvidado. ¿En qué tiempo están?",
+      "points": 3,
+      "solution": [
+       "Imperfecto: estaba, vendía.",
+       "Indefinido: dejó, corrieron.",
+       "Pluscuamperfecto: había temido. Pretérito perfecto: ha olvidado."
+      ]
+     },
+     {
+      "text": "Conjuga en el tiempo correcto: a) Mientras nosotros (dormir), (empezar) la tormenta. b) Cuando yo (llegar), mis amigos ya (comer). c) El año próximo (haber) más libros. d) De niña, mi madre (ir) a pie a la escuela.",
+      "points": 4,
+      "solution": [
+       "a) dormíamos, empezó",
+       "b) llegué, habían comido",
+       "c) habrá",
+       "d) iba"
+      ]
+     },
+     {
+      "text": "Escribe un relato de unas 120 palabras que empiece así: « Aquella mañana, nadie esperaba una sorpresa… »",
+      "points": 8,
+      "solution": [
+       "Exemple : Aquella mañana, nadie esperaba una sorpresa. Hacía frío y los alumnos hablaban en voz baja delante del colegio. Yo estaba cansada porque había estudiado hasta muy tarde. De repente, llegó un autobús azul. Bajó una mujer que llevaba una caja enorme. La directora la saludó y nos llamó a todos. La mujer abrió la caja: ¡estaba llena de libros! Nos dijo que había sido alumna de nuestro colegio treinta años antes. Entonces no había biblioteca y ella soñaba con leer novelas. Todos aplaudimos. Mi amigo Luc eligió un libro de poemas y yo tomé una historia de piratas. Aquel día empecé a amar la lectura. Hoy trabajo como voluntaria en la biblioteca y cuento esta historia a los más pequeños.",
+       "Barème : cohérence du récit 3, temps du passé 3, lexique et orthographe 2."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bac-espagnol-subjuntivo",
+   "title": "El presente de subjuntivo: exprimer ce qui n’est pas encore réel",
+   "theme": "Décrire, raconter et argumenter",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "G1",
+    "G2",
+    "GC2"
+   ],
+   "refs": [
+    "D10-P10-01"
+   ],
+   "lessons": [
+    "Cuando • annoncer un voyage futur"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Former",
+     "contenu": "le présent du subjonctif régulier et irrégulier"
+    },
+    {
+     "verbe": "Opposer",
+     "contenu": "l’indicatif du fait constaté et le subjonctif du non réalisé"
+    },
+    {
+     "verbe": "Employer",
+     "contenu": "cuando, para que et antes de que"
+    },
+    {
+     "verbe": "Annoncer",
+     "contenu": "un projet et ses conditions"
+    }
+   ],
+   "situation": "Une délégation du lycée de Katiola prépare un séjour à Las Palmas. « Quand j’arriverai, je t’appellerai », veut écrire Franck. S’il traduit mot à mot, il se trompe de mode. Quand l’espagnol exige-t-il le subjonctif ?",
+   "sections": [
+    {
+     "title": "Lire un texte : Antes del viaje",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "Antes del viaje",
+       "text": "Querida Marta: Dentro de tres semanas saldremos para Las Palmas. Cuando llegue al aeropuerto, te llamaré. El profesor quiere que preparemos una exposición sobre nuestra región para que vuestros compañeros descubran Katiola y su cerámica. Es necesario que todos hablemos en público, aunque algunos seamos tímidos. Mi madre teme que yo pierda el pasaporte: me lo recuerda cada vez que hablamos. Antes de que empiece el viaje, ¿puedes decirme qué ropa debo llevar? Espero que haga buen tiempo. Cuando viajo, siempre leo; esta vez leeré una novela de tu país. Hasta que nos veamos, un abrazo. Franck"
+      },
+      {
+       "type": "p",
+       "text": "Compare « Cuando llegue, te llamaré » (l’arrivée est encore à venir) et « Cuando viajo, siempre leo » (une habitude constatée). Le même mot cuando appelle deux modes."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique du voyage et du projet",
+       "rows": [
+        [
+         "Español",
+         "Français",
+         "Exemple"
+        ],
+        [
+         "el pasaporte",
+         "le passeport",
+         "Busco mi pasaporte."
+        ],
+        [
+         "dentro de tres días",
+         "dans trois jours",
+         "Salimos dentro de tres días."
+        ],
+        [
+         "el equipaje",
+         "les bagages",
+         "El equipaje pesa mucho."
+        ],
+        [
+         "el intercambio",
+         "l’échange",
+         "Es un intercambio escolar."
+        ],
+        [
+         "la cerámica",
+         "la poterie, la céramique",
+         "La cerámica es bonita."
+        ],
+        [
+         "facturar",
+         "enregistrer (des bagages)",
+         "Hay que facturar la maleta."
+        ],
+        [
+         "aunque",
+         "bien que, même si",
+         "Iré aunque llueva."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Dentro de + durée se tourne vers l’avenir (dans trois jours). En + durée indique le temps nécessaire : Lo hice en tres días."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : former le subjonctif présent",
+     "blocks": [
+      {
+       "type": "propriete",
+       "title": "Principe",
+       "text": "On part de la première personne du présent de l’indicatif, on enlève -o et on échange les voyelles : verbes en -ar → -e ; verbes en -er et -ir → -a. Tengo → tenga ; hago → haga ; digo → diga."
+      },
+      {
+       "type": "tableau",
+       "title": "Conjugaisons régulières",
+       "rows": [
+        [
+         "Persona",
+         "hablar",
+         "comer",
+         "vivir"
+        ],
+        [
+         "yo",
+         "hable",
+         "coma",
+         "viva"
+        ],
+        [
+         "tú",
+         "hables",
+         "comas",
+         "vivas"
+        ],
+        [
+         "él, ella, usted",
+         "hable",
+         "coma",
+         "viva"
+        ],
+        [
+         "nosotros",
+         "hablemos",
+         "comamos",
+         "vivamos"
+        ],
+        [
+         "vosotros",
+         "habléis",
+         "comáis",
+         "viváis"
+        ],
+        [
+         "ellos, ustedes",
+         "hablen",
+         "coman",
+         "vivan"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Six verbes à apprendre",
+       "rows": [
+        [
+         "Infinitivo",
+         "Yo",
+         "Nosotros"
+        ],
+        [
+         "ser",
+         "sea",
+         "seamos"
+        ],
+        [
+         "estar",
+         "esté",
+         "estemos"
+        ],
+        [
+         "ir",
+         "vaya",
+         "vayamos"
+        ],
+        [
+         "haber",
+         "haya",
+         "hayamos"
+        ],
+        [
+         "saber",
+         "sepa",
+         "sepamos"
+        ],
+        [
+         "dar",
+         "dé",
+         "demos"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Indicatif ou subjonctif ?",
+       "rows": [
+        [
+         "Déclencheur",
+         "Mode",
+         "Exemple"
+        ],
+        [
+         "volonté : querer que",
+         "subjonctif",
+         "Quiero que vengas."
+        ],
+        [
+         "nécessité : es necesario que",
+         "subjonctif",
+         "Es necesario que hables."
+        ],
+        [
+         "but : para que",
+         "subjonctif",
+         "Te lo digo para que lo sepas."
+        ],
+        [
+         "antériorité : antes de que",
+         "subjonctif",
+         "Sal antes de que llueva."
+        ],
+        [
+         "cuando + futur non réalisé",
+         "subjonctif",
+         "Cuando llegue, te llamaré."
+        ],
+        [
+         "cuando + habitude ou passé",
+         "indicatif",
+         "Cuando llego, te llamo."
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Écrire « quand » + futur en espagnol",
+       "items": [
+        "Vérifie que l’action n’a pas encore eu lieu.",
+        "Mets le verbe après cuando au présent du subjonctif.",
+        "Mets le verbe principal au futur ou à l’impératif.",
+        "Ne mets jamais le futur juste après ce cuando."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Traduire",
+       "text": "Traduis : « Quand tu auras le temps, tu viendras. »",
+       "items": [
+        "Avoir le temps est encore à venir : tener au subjonctif.",
+        "Tengo → tenga ; avec tú : tengas.",
+        "Venir au futur : vendrás.",
+        "Réponse : Cuando tengas tiempo, vendrás."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Même sujet : infinitif. Quiero viajar (je veux voyager). Deux sujets : que + subjonctif. Quiero que viajes (je veux que tu voyages)."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : parler d’un projet",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "En español"
+        ],
+        [
+         "Annoncer un projet",
+         "Tengo la intención de viajar."
+        ],
+        [
+         "Donner un but",
+         "Trabajo para que mi familia esté orgullosa."
+        ],
+        [
+         "Fixer une condition",
+         "Iré con tal de que vengas conmigo."
+        ],
+        [
+         "Dire une limite",
+         "Me quedaré hasta que termine el curso."
+        ],
+        [
+         "Répondre",
+         "¡Ojalá sea así!"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Dialogue",
+       "text": "Marta llama a Franck antes del viaje.",
+       "items": [
+        "—¿Qué harás cuando llegues?",
+        "—Primero buscaré a tu familia. ¿Es necesario que lleve un abrigo?",
+        "—No, pero trae una chaqueta para que no tengas frío por la noche.",
+        "—De acuerdo. ¿Me esperarás en el aeropuerto?",
+        "—Claro. Te esperaré hasta que salgas."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Aunque + indicatif présente un fait reconnu (Aunque llueve, salgo). Aunque + subjonctif présente une éventualité (Aunque llueva, saldré)."
+      }
+     ]
+    },
+    {
+     "title": "Écrire : présenter un projet d’échange",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Rédiger une lettre de projet",
+       "items": [
+        "Annonce le projet au futur ou avec ir a + infinitif.",
+        "Explique son but avec para que.",
+        "Donne une étape avec cuando + subjonctif.",
+        "Exprime une nécessité avec es importante que.",
+        "Pose une question et prends congé."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Presenta un proyecto de biblioteca.",
+       "items": [
+        "El próximo curso abriremos una pequeña biblioteca.",
+        "La abrimos para que todos puedan leer sin comprar libros.",
+        "Cuando recibamos los primeros libros, organizaremos una fiesta.",
+        "Es importante que cada alumno respete el material.",
+        "¿Podéis enviarnos algunos cuentos en español?"
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Subjonctif présent : -ar → -e, -er et -ir → -a, à partir du radical de yo.",
+    "Cuando + action future → subjonctif ; cuando + habitude → indicatif.",
+    "Para que et antes de que demandent toujours le subjonctif.",
+    "Même sujet : infinitif ; sujets différents : que + subjonctif.",
+    "Aunque + indicatif pour un fait, + subjonctif pour une éventualité."
+   ],
+   "glossaire": [
+    {
+     "mot": "Subjuntivo",
+     "sens": "Mode de ce qui est voulu, nécessaire, possible ou non réalisé."
+    },
+    {
+     "mot": "Ojalá",
+     "sens": "Pourvu que ; toujours suivi du subjonctif."
+    },
+    {
+     "mot": "Con tal de que",
+     "sens": "Pourvu que, à condition que."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "espagnol-subjuntivo-1",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Conjugue au présent du subjonctif, en un mot : Quiero que tú (hablar) ___ más alto.",
+     "answer": "hables",
+     "feedback": "Querer que + sujet différent demande le subjonctif. Les verbes en -ar prennent -e."
+    },
+    {
+     "id": "espagnol-subjuntivo-2",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Completa: « Cuando ___ a casa, te llamaré. »",
+     "options": [
+      "llegue",
+      "llegaré",
+      "llegar"
+     ],
+     "feedback": "L’arrivée est à venir : cuando + présent du subjonctif.",
+     "answer": 0
+    },
+    {
+     "id": "espagnol-subjuntivo-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "Après « cuando », l’espagnol emploie toujours le subjonctif.",
+     "answer": 1,
+     "feedback": "Pour une habitude ou un fait passé, on emploie l’indicatif : Cuando llueve, me quedo en casa."
+    },
+    {
+     "id": "espagnol-subjuntivo-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Quelle est la première personne du subjonctif présent de « tener » ?",
+     "options": [
+      "tiene",
+      "tenga",
+      "tena"
+     ],
+     "feedback": "Tengo donne le radical teng- : tenga.",
+     "answer": 1
+    },
+    {
+     "id": "espagnol-subjuntivo-5",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Conjugue au présent du subjonctif, en un mot : Es necesario que nosotros (ser) ___ prudentes.",
+     "answer": "seamos",
+     "feedback": "Ser est irrégulier : sea, seas, sea, seamos, seáis, sean."
+    },
+    {
+     "id": "espagnol-subjuntivo-6",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Traduis : « Je veux voyager. »",
+     "options": [
+      "Quiero que viaje.",
+      "Quiero que viajo.",
+      "Quiero viajar."
+     ],
+     "feedback": "Le même sujet veut et voyage : infinitif, sans que.",
+     "answer": 2
+    },
+    {
+     "id": "espagnol-subjuntivo-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "Dans « Te lo digo para que lo sepas », « sepas » est au subjonctif à cause de « para que ».",
+     "answer": 0,
+     "feedback": "Le but est une intention, non un fait constaté : para que + subjonctif."
+    },
+    {
+     "id": "espagnol-subjuntivo-8",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Conjugue au présent du subjonctif, en un mot : Sal antes de que (empezar) ___ la lluvia.",
+     "answer": "empiece",
+     "feedback": "Antes de que + subjonctif. Le e devient ie et z devient c devant e : empiece."
+    },
+    {
+     "id": "espagnol-subjuntivo-9",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Quelle phrase parle d’une pluie constatée ?",
+     "options": [
+      "Aunque llueve, salimos.",
+      "Aunque llueva, saldremos.",
+      "Saldremos antes de que llueva."
+     ],
+     "feedback": "Aunque + indicatif reconnaît un fait. Les deux autres phrases présentent une pluie possible.",
+     "answer": 0
+    },
+    {
+     "id": "espagnol-subjuntivo-10",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Traduis : « Quand tu viendras, nous mangerons ensemble. »",
+     "options": [
+      "Cuando vendrás, comeremos juntos.",
+      "Cuando vengas, comeremos juntos.",
+      "Cuando vienes, comeremos juntos."
+     ],
+     "feedback": "Cuando + action future → subjonctif : vengo donne vengas. Le futur reste dans la principale.",
+     "answer": 1
+    },
+    {
+     "id": "espagnol-subjuntivo-11",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Conjugue au présent du subjonctif, en un mot : Espero que mañana (hacer) ___ buen tiempo.",
+     "answer": "haga",
+     "feedback": "Hago donne haga. Esperar que exprime ici un souhait sur un fait non réalisé."
+    },
+    {
+     "id": "espagnol-subjuntivo-12",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "« Me quedaré hasta que termine el curso. » Que comprend-on ?",
+     "options": [
+      "Le cours est déjà terminé.",
+      "La personne partira avant la fin du cours.",
+      "La personne partira après la fin du cours."
+     ],
+     "feedback": "Hasta que + subjonctif fixe une limite encore à venir.",
+     "answer": 2
+    },
+    {
+     "id": "espagnol-subjuntivo-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Escribe un correo de unas 100 palabras para anunciar un viaje futuro a un amigo. Emplea « cuando », « para que », « antes de que » y « es importante que ».",
+     "solution": [
+      "Hola, Diego: En julio viajaré a Málaga con mi clase.",
+      "Cuando llegue, te mandaré un mensaje para que podamos vernos.",
+      "Antes de que terminen las clases, prepararemos una exposición sobre nuestras máscaras.",
+      "Es importante que me digas cuánto cuesta el autobús.",
+      "Llevaré un regalo para tu familia.",
+      "¡Ojalá haga sol! Un abrazo, Nadège",
+      "Vérifie : llegue, podamos, terminen, digas, haga au subjonctif ; viajaré, mandaré au futur."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 60,
+    "contexte": "Lee el texto. « La asociación Manos Unidas del Barrio, creada para este ejercicio, quiere que los jóvenes aprendan un oficio. “Cuando tengamos un local, abriremos dos talleres”, explica su presidenta. “Es urgente que el ayuntamiento nos responda antes de que termine el año.” Mientras tanto, los voluntarios enseñan en la calle. Cuando llueve, se instalan en casa de una vecina. Aunque trabajan sin dinero, no se desaniman. “Seguiremos hasta que cada joven encuentre su camino.” »",
+    "questions": [
+     {
+      "text": "Contesta: a) ¿Qué quiere la asociación? b) ¿Qué hará cuando tenga un local?",
+      "points": 4,
+      "solution": [
+       "a) Quiere que los jóvenes aprendan un oficio.",
+       "b) Abrirá dos talleres."
+      ]
+     },
+     {
+      "text": "Justifica el modo de los verbos: a) « Cuando tengamos un local » b) « Cuando llueve, se instalan en casa de una vecina ».",
+      "points": 4,
+      "solution": [
+       "a) Subjuntivo: la acción es futura, el local no existe todavía.",
+       "b) Indicativo: es una situación habitual, comprobada."
+      ]
+     },
+     {
+      "text": "Completa: a) Quiero que tú (venir). b) Es posible que ellos (estar) cansados. c) Te lo explico para que lo (comprender). d) Cuando yo (ser) médico, trabajaré aquí.",
+      "points": 4,
+      "solution": [
+       "a) vengas",
+       "b) estén",
+       "c) comprendas",
+       "d) sea"
+      ]
+     },
+     {
+      "text": "Eres miembro de la asociación. Escribe al alcalde una carta de unas 120 palabras para pedir un local. Emplea al menos cuatro subjuntivos.",
+      "points": 8,
+      "solution": [
+       "Exemple : Señor alcalde: Le escribo en nombre de una asociación de jóvenes. Desde hace dos años enseñamos costura y mecánica en la calle. Queremos que los jóvenes del barrio aprendan un oficio y ganen su vida con dignidad. Sin embargo, cuando llueve no podemos trabajar. Es necesario que tengamos un local antes de que empiece la estación de lluvias. La antigua oficina de correos está vacía. Si usted nos la presta, la limpiaremos y la pintaremos nosotros mismos. Cuando los talleres estén abiertos, le invitaremos a conocer a los alumnos. Le pedimos una reunión para que podamos presentarle el proyecto. Le agradecemos su atención y esperamos su respuesta. Atentamente, Josiane Kouadio",
+       "Barème : lettre adaptée au destinataire 3, subjonctif et temps 3, lexique et orthographe 2."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bac-espagnol-mundo-africa",
+   "title": "El mundo hispánico y África: rencontrer et comparer deux cultures",
+   "theme": "Décrire, raconter et argumenter",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "G1",
+    "G2",
+    "GC2"
+   ],
+   "refs": [
+    "D10-P10-01"
+   ],
+   "lessons": [
+    "Révision · Contar un encuentro entre dos culturas"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Situer",
+     "contenu": "des liens entre l’Afrique et le monde hispanique"
+    },
+    {
+     "verbe": "Comparer",
+     "contenu": "deux réalités avec précision"
+    },
+    {
+     "verbe": "Relier",
+     "contenu": "des phrases avec les relatifs que, quien, donde, cuyo"
+    },
+    {
+     "verbe": "Raconter",
+     "contenu": "une rencontre sans caricature"
+    }
+   ],
+   "situation": "Une exposition du lycée de Grand-Lahou s’intitule « Dos orillas ». Un panneau affirme que l’espagnol n’a aucun lien avec l’Afrique. Les élèves cherchent des faits : une langue officielle, des musiques, des échanges, des migrations. Comment les présenter ?",
+   "sections": [
+    {
+     "title": "Lire un texte : Dos orillas",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "Dos orillas",
+       "text": "Me llamo Trinidad y soy de Bata, una ciudad de Guinea Ecuatorial que mira al mar. En casa hablamos fang; en la escuela, español. El año pasado participé en un encuentro de jóvenes en Cartagena de Indias, en Colombia. Allí conocí a Yeison, cuya abuela canta canciones que se parecen a las nuestras. Me explicó que muchos africanos fueron llevados a la fuerza a América como esclavos y que sus descendientes conservaron ritmos, palabras y recetas. Cuando oí los tambores, sentí una emoción extraña: estaba lejos de mi casa y, sin embargo, reconocía algo. No somos iguales, pero nuestras historias se cruzan. Desde entonces, Yeison y yo nos escribimos."
+      },
+      {
+       "type": "p",
+       "text": "Trinidad et Yeison sont des personnages inventés. Le contexte est réel : l’espagnol est langue officielle en Guinée équatoriale, où l’on parle aussi le fang, et la traite a déporté de nombreux Africains vers l’Amérique, en particulier par le port de Carthagène des Indes."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique de la rencontre",
+       "rows": [
+        [
+         "Español",
+         "Français",
+         "Exemple"
+        ],
+        [
+         "la orilla",
+         "la rive",
+         "Está en la otra orilla."
+        ],
+        [
+         "un esclavo, una esclava",
+         "un, une esclave",
+         "Fueron vendidos como esclavos."
+        ],
+        [
+         "la herencia",
+         "l’héritage",
+         "Es una herencia africana."
+        ],
+        [
+         "el antepasado",
+         "l’ancêtre",
+         "Mis antepasados eran pescadores."
+        ],
+        [
+         "el mestizaje",
+         "le métissage",
+         "La música muestra el mestizaje."
+        ],
+        [
+         "el tambor",
+         "le tambour",
+         "Suena el tambor."
+        ],
+        [
+         "parecerse a",
+         "ressembler à",
+         "Se parece a su padre."
+        ],
+        [
+         "compartir",
+         "partager",
+         "Compartimos una lengua."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Iberoamérica réunit des pays de langues espagnole et portugaise. Hispanoamérica désigne ceux de langue espagnole. Le Brésil appartient à la première, pas à la seconde."
+      },
+      {
+       "type": "figure",
+       "text": "Trois repères de l’histoire du monde hispanique et de l’Afrique.",
+       "figure": {
+        "kind": "frise",
+        "items": [
+         {
+          "date": "1492",
+          "label": "Llegada de Colón a América"
+         },
+         {
+          "date": "1960",
+          "label": "Independencia de Costa de Marfil"
+         },
+         {
+          "date": "1968",
+          "label": "Independencia de Guinea Ecuatorial"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : comparer et relier",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Comparer",
+       "rows": [
+        [
+         "Relation",
+         "Avec un adjectif",
+         "Avec un nom"
+        ],
+        [
+         "Supériorité",
+         "más antiguo que",
+         "más habitantes que"
+        ],
+        [
+         "Infériorité",
+         "menos conocido que",
+         "menos turistas que"
+        ],
+        [
+         "Égalité",
+         "tan rico como",
+         "tanta lluvia como, tantos barcos como"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Les relatifs",
+       "rows": [
+        [
+         "Relatif",
+         "Emploi",
+         "Exemple"
+        ],
+        [
+         "que",
+         "personne ou chose",
+         "la canción que canta"
+        ],
+        [
+         "quien, quienes",
+         "personne, surtout après une préposition",
+         "el chico con quien hablo"
+        ],
+        [
+         "donde",
+         "lieu",
+         "la ciudad donde nací"
+        ],
+        [
+         "cuyo, -a, -os, -as",
+         "possession ; s’accorde avec la chose possédée",
+         "Yeison, cuya abuela canta"
+        ],
+        [
+         "lo que",
+         "ce que",
+         "No entiendo lo que dice."
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Employer cuyo",
+       "items": [
+        "Repère le possesseur : il se place avant cuyo.",
+        "Repère la chose possédée : elle suit cuyo sans article.",
+        "Accorde cuyo avec cette chose, et non avec le possesseur.",
+        "Vérifie qu’on peut traduire par « dont le, dont la, dont les »."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Relier deux phrases",
+       "text": "Une las frases: « Conozco a una escritora. Sus libros hablan de África. »",
+       "items": [
+        "Possesseur : una escritora.",
+        "Chose possédée : libros, masculin pluriel → cuyos.",
+        "Réponse : Conozco a una escritora cuyos libros hablan de África."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Tanto s’accorde avec le nom (tantas canciones como), tan reste invariable devant l’adjectif. Pas d’article après cuyo : « cuya la abuela » est faux."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : dialoguer entre cultures",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "En español"
+        ],
+        [
+         "Interroger avec respect",
+         "¿Qué significa esta costumbre para vosotros?"
+        ],
+        [
+         "Comparer",
+         "En mi región, en cambio, …"
+        ],
+        [
+         "Trouver un point commun",
+         "Tenemos en común…"
+        ],
+        [
+         "Éviter la généralisation",
+         "En algunas familias… / Depende de la región."
+        ],
+        [
+         "Exprimer la curiosité",
+         "Me gustaría saber más sobre…"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Dialogue",
+       "text": "Trinidad y Yeison hablan de comida.",
+       "items": [
+        "—¿Qué coméis con el pescado?",
+        "—Plátano frito, muchas veces. ¿Y vosotros?",
+        "—Nosotros también, aunque depende de la familia.",
+        "—En mi casa, en cambio, preferimos el arroz con coco.",
+        "—Me gustaría probarlo. ¿Me das la receta?"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une culture n’est pas un bloc. Évite los africanos son… et los latinos son… ; précise le pays, le groupe ou la famille dont tu parles."
+      }
+     ]
+    },
+    {
+     "title": "Écrire : raconter une rencontre",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Raconter sans caricaturer",
+       "items": [
+        "Situe la rencontre : lieu, date, personnes, à l’imparfait et à l’indefinido.",
+        "Décris une différence observée, sans la juger.",
+        "Fais parler l’autre pour expliquer son point de vue.",
+        "Trouve un point commun avec tan … como ou tener en común.",
+        "Conclus par ce que tu as appris."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Cuenta un encuentro en un tren.",
+       "items": [
+        "Viajaba a Bobo-Dioulasso cuando una señora mexicana se sentó a mi lado.",
+        "Al principio no comprendía su acento.",
+        "Me explicó que en su pueblo recordaban a los muertos con flores y comida.",
+        "Yo le hablé de nuestras ceremonias. Eran diferentes, pero tan emotivas como las suyas.",
+        "Aprendí que una pregunta respetuosa abre más puertas que una opinión."
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "L’espagnol est langue officielle en Guinée équatoriale, en Afrique centrale.",
+    "Tan + adjectif + como ; tanto, -a, -os, -as + nom + como.",
+    "Cuyo s’accorde avec la chose possédée et refuse l’article.",
+    "Après une préposition, quien représente une personne.",
+    "Décris un groupe précis, jamais un peuple entier."
+   ],
+   "glossaire": [
+    {
+     "mot": "Mestizaje",
+     "sens": "Mélange de populations et de cultures."
+    },
+    {
+     "mot": "Fang",
+     "sens": "Peuple et langue d’Afrique centrale, présents notamment en Guinée équatoriale."
+    },
+    {
+     "mot": "Orilla",
+     "sens": "Rive d’un fleuve ou rivage de la mer."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "espagnol-mundo-africa-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "¿En qué país de África es oficial el español?",
+     "options": [
+      "Guinea Ecuatorial",
+      "Angola",
+      "Ghana"
+     ],
+     "feedback": "La Guinée équatoriale, ancienne colonie espagnole indépendante depuis 1968, a l’espagnol comme langue officielle.",
+     "answer": 0
+    },
+    {
+     "id": "espagnol-mundo-africa-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec le relatif de lieu : Bata es la ciudad ___ nací.",
+     "answer": "donde",
+     "feedback": "Donde reprend un lieu. Il ne porte pas d’accent, car il n’est pas interrogatif."
+    },
+    {
+     "id": "espagnol-mundo-africa-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "Le Brésil appartient à l’Hispanoamérica parce qu’on y parle espagnol.",
+     "answer": 1,
+     "feedback": "Au Brésil, on parle portugais. Ce pays fait partie de l’Iberoamérica."
+    },
+    {
+     "id": "espagnol-mundo-africa-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Completa: « Lima tiene ___ calles antiguas como Cuzco. »",
+     "options": [
+      "tan",
+      "tantas",
+      "tantos"
+     ],
+     "feedback": "Devant un nom, tanto s’accorde : calles est féminin pluriel, donc tantas.",
+     "answer": 1
+    },
+    {
+     "id": "espagnol-mundo-africa-5",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec la bonne forme de cuyo : El músico, ___ canciones escucho, es cubano.",
+     "answer": "cuyas",
+     "feedback": "Cuyo s’accorde avec la chose possédée : canciones, féminin pluriel."
+    },
+    {
+     "id": "espagnol-mundo-africa-6",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Completa: « El amigo con ___ viajo es peruano. »",
+     "options": [
+      "cuyo",
+      "donde",
+      "quien"
+     ],
+     "feedback": "Après une préposition, quien représente une personne.",
+     "answer": 2
+    },
+    {
+     "id": "espagnol-mundo-africa-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "Dans « tan antiguo como », le mot « tan » est invariable.",
+     "answer": 0,
+     "feedback": "Tan modifie un adjectif et ne s’accorde pas : tan antiguas como."
+    },
+    {
+     "id": "espagnol-mundo-africa-8",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec un seul mot : Yeison se parece ___ su abuela.",
+     "answer": "a",
+     "feedback": "Parecerse se construit avec a."
+    },
+    {
+     "id": "espagnol-mundo-africa-9",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Quelle phrase évite la généralisation ?",
+     "options": [
+      "En algunas familias de Cartagena se cocina con coco.",
+      "Todos los colombianos cocinan con coco.",
+      "Los latinos siempre cocinan el arroz y el pescado con coco."
+     ],
+     "feedback": "Algunas et le nom d’une ville limitent l’affirmation à un groupe précis.",
+     "answer": 0
+    },
+    {
+     "id": "espagnol-mundo-africa-10",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Une las frases: « Visité un pueblo. Sus casas son blancas. »",
+     "options": [
+      "Visité un pueblo cuyo las casas son blancas.",
+      "Visité un pueblo cuyas casas son blancas.",
+      "Visité un pueblo cuyo casas son blancas."
+     ],
+     "feedback": "Casas est féminin pluriel : cuyas, sans article.",
+     "answer": 1
+    },
+    {
+     "id": "espagnol-mundo-africa-11",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Guinea Ecuatorial se independizó en 1968 y Costa de Marfil en 1960. ¿Cuántos años separan estas dos fechas? Escribe el número en cifras.",
+     "answer": "8",
+     "feedback": "1968 − 1960 = 8 ans."
+    },
+    {
+     "id": "espagnol-mundo-africa-12",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Un viajero dice: « No comprendía aquella costumbre, así que pregunté su significado. » ¿Qué actitud muestra?",
+     "options": [
+      "indiferencia y cansancio",
+      "desprecio",
+      "curiosidad y respeto"
+     ],
+     "feedback": "Il reconnaît son ignorance et cherche un sens au lieu de juger.",
+     "answer": 2
+    },
+    {
+     "id": "espagnol-mundo-africa-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Presenta en unas 100 palabras un punto común y una diferencia entre tu región y un país hispánico que conoces. Emplea « tan… como », « cuyo » o « cuya » y « en cambio ».",
+     "solution": [
+      "Vivo en Grand-Lahou, una ciudad cuyo puerto antiguo recuerda la historia del comercio.",
+      "En Cuba también hay ciudades que miran al mar.",
+      "El mar es tan importante para sus pescadores como para los nuestros.",
+      "En mi región se comen muchos platos con attiéké; en Cuba, en cambio, el arroz con frijoles es un plato muy conocido.",
+      "No puedo decir que todos coman lo mismo: depende de la familia.",
+      "Me gustaría hablar con un joven cubano para saber más.",
+      "Vérifie : cuyo + puerto (masculin), tan + adjectif + como."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 60,
+    "contexte": "Lee el texto. Los personajes son inventados. « Mbasogo, profesor en Malabo, pasa un mes en Bouaké para enseñar español. El primer día se sorprende: en el patio, los alumnos cambian del francés al baoulé con tanta facilidad como sus propios alumnos cambian del español al bubi. Un estudiante, cuyo padre es comerciante, le pregunta si el español sirve para algo en África. El profesor sonríe: “Tú acabas de hablar con un africano en español.” Desde aquel día, el joven, que antes estudiaba sin ganas, llega siempre el primero. »",
+    "questions": [
+     {
+      "text": "Contesta: a) ¿Por qué está Mbasogo en Bouaké? b) ¿Qué punto común descubre? c) Explica su respuesta al estudiante.",
+      "points": 5,
+      "solution": [
+       "a) Está allí para enseñar español durante un mes.",
+       "b) Los alumnos de los dos países cambian de una lengua a otra con facilidad.",
+       "c) Muestra con un ejemplo inmediato que el español también es una lengua de África y permite comunicarse entre africanos.",
+       "Barème : 1 point pour a, 2 pour b, 2 pour c."
+      ]
+     },
+     {
+      "text": "Une las frases con un relativo: a) Es un profesor. Su voz es suave. b) Hablo con una chica. La chica vive en Malabo. c) Es la isla. Pasé mis vacaciones en la isla. d) Leo un libro. El libro cuenta un viaje.",
+      "points": 4,
+      "solution": [
+       "a) Es un profesor cuya voz es suave.",
+       "b) La chica con quien hablo vive en Malabo.",
+       "c) Es la isla donde pasé mis vacaciones.",
+       "d) Leo un libro que cuenta un viaje."
+      ]
+     },
+     {
+      "text": "Completa: a) Este mercado es ___ grande como el otro. b) Hay ___ barcos como ayer. c) Malabo tiene más lluvia ___ mi ciudad.",
+      "points": 3,
+      "solution": [
+       "a) tan",
+       "b) tantos",
+       "c) que"
+      ]
+     },
+     {
+      "text": "Redacción (unas 130 palabras): « Viajar y hablar otra lengua nos ayuda a comprender mejor a los demás. » ¿Estás de acuerdo?",
+      "points": 8,
+      "solution": [
+       "Plan : opinion ; argument et exemple ; nuance ; conclusion.",
+       "Exemple : Muchas personas creen que basta con viajar para comprender a los demás. Estoy de acuerdo en parte. Hablar otra lengua permite escuchar directamente a la gente, sin intermediarios. Por ejemplo, un joven marfileño que aprende español puede hablar con un estudiante de Malabo, cuya vida quizás se parece a la suya. También descubre palabras que no existen en su lengua y otra manera de ver el mundo. Sin embargo, un turista que solo visita hoteles puede volver con los mismos prejuicios. Lo que importa no es la distancia, sino la curiosidad. Además, es posible conocer otras culturas en nuestro propio barrio, donde viven familias de muchos países. En conclusión, los viajes y las lenguas abren puertas, pero tenemos que cruzarlas con respeto.",
+       "Barème : argumentation 3, grammaire et relatifs 3, lexique et orthographe 2."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bac-espagnol-estilo-indirecto",
+   "title": "Informar y relatar: rapporter des paroles et des faits",
+   "theme": "Décrire, raconter et argumenter",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "G1",
+    "G2",
+    "GC2"
+   ],
+   "refs": [
+    "D10-P10-01"
+   ],
+   "lessons": [],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Rapporter",
+     "contenu": "des paroles au présent et au passé"
+    },
+    {
+     "verbe": "Interroger",
+     "contenu": "et mener une interview"
+    },
+    {
+     "verbe": "Organiser",
+     "contenu": "un article autour des questions essentielles"
+    },
+    {
+     "verbe": "Employer",
+     "contenu": "les verbes introducteurs avec nuance"
+    }
+   ],
+   "situation": "Le journal du lycée d’Agnibilékrou publie l’interview d’une ancienne élève devenue vétérinaire. La place est limitée : il faut résumer ses réponses au discours indirect, sans trahir ses paroles. Que deviennent les temps, les pronoms et les repères ?",
+   "sections": [
+    {
+     "title": "Lire un texte : Entrevista a una veterinaria",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "Entrevista a una veterinaria",
+       "text": "La semana pasada, nuestra redacción entrevistó a la doctora Kra, veterinaria en Agnibilékrou. Nos dijo que siempre había querido trabajar con animales y que su padre criaba ovejas. Le preguntamos si sus estudios habían sido difíciles. Contestó que sí, pero que nunca había estado sola, porque sus compañeros la ayudaban. Añadió que aquel año abriría una pequeña clínica. Quisimos saber por qué había vuelto a su región. Explicó que los ganaderos necesitaban consejos y que una vaca enferma podía arruinar a una familia. Al final nos pidió que publicáramos un mensaje para las chicas: que no abandonaran las ciencias."
+      },
+      {
+       "type": "p",
+       "text": "La docteure Kra est un personnage inventé. Avec un verbe introducteur au passé (dijo, contestó, añadió), les temps reculent : « Abriré una clínica » devient que abriría una clínica."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique de l’information",
+       "rows": [
+        [
+         "Español",
+         "Français",
+         "Exemple"
+        ],
+        [
+         "una entrevista",
+         "une interview, un entretien",
+         "Es una entrevista corta."
+        ],
+        [
+         "un periodista, una periodista",
+         "un, une journaliste",
+         "La periodista pregunta."
+        ],
+        [
+         "la noticia",
+         "la nouvelle",
+         "Es una buena noticia."
+        ],
+        [
+         "el titular",
+         "le titre de presse",
+         "Lee el titular."
+        ],
+        [
+         "añadir",
+         "ajouter",
+         "Añadió un ejemplo."
+        ],
+        [
+         "contestar, responder",
+         "répondre",
+         "Contestó que sí."
+        ],
+        [
+         "el ganadero",
+         "l’éleveur",
+         "El ganadero vende vacas."
+        ],
+        [
+         "una fuente fiable",
+         "une source fiable",
+         "Busca una fuente fiable."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Pedir que + subjonctif rapporte une demande d’action ; preguntar si + indicatif rapporte une question."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : le style indirect",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Verbe introducteur au passé : les temps reculent",
+       "rows": [
+        [
+         "Estilo directo",
+         "Estilo indirecto"
+        ],
+        [
+         "presente : « Trabajo aquí. »",
+         "imperfecto : Dijo que trabajaba allí."
+        ],
+        [
+         "indefinido ou perfecto : « Terminé. » « He terminado. »",
+         "pluscuamperfecto : Dijo que había terminado."
+        ],
+        [
+         "futuro : « Volveré. »",
+         "condicional : Dijo que volvería."
+        ],
+        [
+         "imperativo : « Ven. »",
+         "imperfecto de subjuntivo : Me dijo que viniera."
+        ],
+        [
+         "imperfecto : « Llovía. »",
+         "imperfecto : Dijo que llovía."
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Les repères se déplacent",
+       "rows": [
+        [
+         "Directo",
+         "Indirecto"
+        ],
+        [
+         "hoy",
+         "aquel día"
+        ],
+        [
+         "ayer",
+         "el día anterior"
+        ],
+        [
+         "mañana",
+         "al día siguiente"
+        ],
+        [
+         "aquí",
+         "allí"
+        ],
+        [
+         "este",
+         "aquel"
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Verbe introducteur au présent",
+       "text": "Avec dice que ou explica que, les temps ne changent pas : « Trabajo aquí » → Dice que trabaja aquí. L’ordre passe au présent du subjonctif : « Ven » → Me dice que venga."
+      },
+      {
+       "type": "methode",
+       "title": "Passer au style indirect",
+       "items": [
+        "Regarde le temps du verbe introducteur : présent ou passé ?",
+        "Choisis le lien : que pour une affirmation, si pour une question fermée, le mot interrogatif accentué pour une question ouverte.",
+        "Change les personnes et les possessifs.",
+        "Recule les temps si nécessaire.",
+        "Adapte les repères de temps et de lieu."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Transformer deux répliques",
+       "text": "« ¿Dónde vives? », me preguntó Paula. « Mañana iré a tu casa », añadió.",
+       "items": [
+        "Question ouverte : dónde garde son accent. Vives devient vivía.",
+        "Paula me preguntó dónde vivía.",
+        "Iré devient iría, mañana devient al día siguiente, tu devient mi.",
+        "Añadió que al día siguiente iría a mi casa."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Decir que + indicatif rapporte une information ; decir que + subjonctif rapporte un ordre. Dijo que venía (il a dit qu’il venait) n’est pas Dijo que viniera (il a dit de venir)."
+      },
+      {
+       "type": "propriete",
+       "title": "Imperfecto de subjuntivo",
+       "text": "Pars de la troisième personne du pluriel de l’indefinido et remplace -ron par -ra : vinieron → viniera ; hablaron → hablara ; publicaron → publicáramos avec nosotros. La forme en -se (viniese, hablase) existe aussi et a le même sens."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : mener une interview",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "En español"
+        ],
+        [
+         "Ouvrir l’entretien",
+         "Gracias por recibirnos. ¿Podría presentarse?"
+        ],
+        [
+         "Faire préciser",
+         "¿Qué quiere decir con…?"
+        ],
+        [
+         "Relancer",
+         "Usted ha dicho que… ¿Podría darnos un ejemplo?"
+        ],
+        [
+         "Vérifier",
+         "Si he entendido bien, …"
+        ],
+        [
+         "Clore",
+         "Le agradecemos su tiempo."
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Fragment d’interview",
+       "text": "Una alumna entrevista a un panadero.",
+       "items": [
+        "—Señor Diallo, ¿desde cuándo hace usted pan?",
+        "—Desde hace quince años.",
+        "—¿Por qué eligió este oficio?",
+        "—Porque me gusta trabajar cuando la ciudad duerme.",
+        "—Si he entendido bien, usted empieza de noche.",
+        "—Sí, a las dos de la mañana."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Avec usted, le possessif est su et le pronom complément le : Le agradecemos su tiempo, et non « te agradecemos »."
+      }
+     ]
+    },
+    {
+     "title": "Écrire : un article d’information",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Rédiger un article court",
+       "items": [
+        "Choisis un titre exact, sans exagération.",
+        "Réponds dans le premier paragraphe à qué, quién, dónde, cuándo.",
+        "Développe cómo et por qué ensuite.",
+        "Rapporte deux propos avec des verbes différents : explicó, añadió, reconoció.",
+        "Distingue le fait, la citation et ton commentaire."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Escribe la noticia de una carrera escolar.",
+       "items": [
+        "Cien alumnos corren por la limpieza del barrio",
+        "El sábado pasado, cien alumnos del liceo participaron en una carrera en Agnibilékrou.",
+        "El director explicó que la carrera servía para comprar cubos de basura.",
+        "Una participante añadió que estaba cansada, pero contenta.",
+        "La próxima carrera tendrá lugar en mayo."
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Verbe introducteur au présent : les temps restent ; au passé : ils reculent.",
+    "Futur → conditionnel ; indefinido et perfecto → pluscuamperfecto.",
+    "Question fermée : preguntar si ; question ouverte : mot interrogatif accentué.",
+    "Ordre rapporté : que + subjonctif.",
+    "Un article répond à qué, quién, cuándo, dónde, cómo, por qué."
+   ],
+   "glossaire": [
+    {
+     "mot": "Estilo indirecto",
+     "sens": "Discours rapporté sans guillemets."
+    },
+    {
+     "mot": "Titular",
+     "sens": "Titre d’un article de presse."
+    },
+    {
+     "mot": "Fuente",
+     "sens": "Source d’une information ; désigne aussi une fontaine."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "espagnol-estilo-indirecto-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "« Trabajo en Man. » → Dice que…",
+     "options": [
+      "trabaja en Man.",
+      "trabajaba en Man.",
+      "trabajo en Man."
+     ],
+     "feedback": "Dice est au présent : le temps ne change pas, mais la personne devient él ou ella.",
+     "answer": 0
+    },
+    {
+     "id": "espagnol-estilo-indirecto-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec un seul mot : « ¿Tienes hambre? » → Me preguntó ___ tenía hambre.",
+     "answer": "si",
+     "feedback": "Une question fermée est introduite par si, sans accent."
+    },
+    {
+     "id": "espagnol-estilo-indirecto-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "Avec un verbe introducteur au passé, le futur devient conditionnel.",
+     "answer": 0,
+     "feedback": "« Volveré » → Dijo que volvería."
+    },
+    {
+     "id": "espagnol-estilo-indirecto-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "« Estoy enferma », dijo Ana. → Ana dijo que…",
+     "options": [
+      "esté enferma.",
+      "estaba enferma.",
+      "estará enferma."
+     ],
+     "feedback": "Présent → imparfait après dijo.",
+     "answer": 1
+    },
+    {
+     "id": "espagnol-estilo-indirecto-5",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Conjugue comme il convient, en un mot : « Vendré. » → Luis dijo que (venir) ___.",
+     "answer": "vendría",
+     "feedback": "Futur → conditionnel : radical vendr- + -ía."
+    },
+    {
+     "id": "espagnol-estilo-indirecto-6",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "« ¿Cuándo llega el tren? » → Preguntó…",
+     "options": [
+      "si cuándo llegaba el tren.",
+      "cuando llega el tren.",
+      "cuándo llegaba el tren."
+     ],
+     "feedback": "On garde le mot interrogatif avec son accent, sans si, et le présent devient imparfait.",
+     "answer": 2
+    },
+    {
+     "id": "espagnol-estilo-indirecto-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« Me dijo que viniera » rapporte une information : il m’a dit qu’il venait.",
+     "answer": 1,
+     "feedback": "Le subjonctif viniera rapporte un ordre : il m’a dit de venir."
+    },
+    {
+     "id": "espagnol-estilo-indirecto-8",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète en un mot, avec le recul du temps : « He terminado. » → Dijo que ___ terminado.",
+     "answer": "había",
+     "feedback": "Le perfecto recule au pluscuamperfecto : había terminado."
+    },
+    {
+     "id": "espagnol-estilo-indirecto-9",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Au style indirect passé, « mañana » devient généralement…",
+     "options": [
+      "al día siguiente",
+      "el día anterior",
+      "la semana siguiente"
+     ],
+     "feedback": "Le lendemain d’un moment passé se dit al día siguiente.",
+     "answer": 0
+    },
+    {
+     "id": "espagnol-estilo-indirecto-10",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "« No abras la puerta. » → Mi madre me dijo que…",
+     "options": [
+      "no abría la puerta.",
+      "no abriera la puerta.",
+      "no abriré la puerta."
+     ],
+     "feedback": "Un ordre rapporté au passé demande l’imparfait du subjonctif : abrieron → abriera.",
+     "answer": 1
+    },
+    {
+     "id": "espagnol-estilo-indirecto-11",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Conjugue à l’imparfait du subjonctif, forme en -ra, en un mot : Nos pidió que (hablar) ___ más bajo. (nosotros)",
+     "answer": "habláramos",
+     "feedback": "Hablaron → hablara ; avec nosotros, habláramos, accent sur la."
+    },
+    {
+     "id": "espagnol-estilo-indirecto-12",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Quel verbe introducteur montre qu’une personne admet une erreur ?",
+     "options": [
+      "preguntó",
+      "añadió",
+      "reconoció"
+     ],
+     "feedback": "Reconocer signifie ici admettre. Añadir ajoute, preguntar interroge.",
+     "answer": 2
+    },
+    {
+     "id": "espagnol-estilo-indirecto-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Transforma esta entrevista en un párrafo en estilo indirecto. Periodista: « ¿Le gusta su oficio? » Enfermera: « Sí, pero trabajo mucho. Ayer atendí a treinta personas. Mañana descansaré. » Periodista: « Cuéntenos su mejor recuerdo. »",
+     "solution": [
+      "El periodista le preguntó a la enfermera si le gustaba su oficio.",
+      "Ella contestó que sí, pero que trabajaba mucho.",
+      "Explicó que el día anterior había atendido a treinta personas y añadió que descansaría al día siguiente.",
+      "El periodista le pidió que les contara su mejor recuerdo.",
+      "Vérifie : si, había atendido, descansaría, contara et repères déplacés."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 60,
+    "contexte": "Lee el texto. Los hechos son inventados. « Un grupo de alumnos preguntó a la directora: “¿Por qué está cerrada la biblioteca?” Ella respondió: “Estamos reparando el techo. La lluvia dañó muchos libros.” Los alumnos propusieron: “Nosotros limpiaremos los libros el sábado.” La directora aceptó y les dijo: “Traed guantes y llegad a las ocho.” El sábado, cuarenta voluntarios esperaban delante de la puerta. »",
+    "questions": [
+     {
+      "text": "Contesta: a) ¿Por qué está cerrada la biblioteca? b) ¿Qué muestra el número de voluntarios?",
+      "points": 4,
+      "solution": [
+       "a) Porque están reparando el techo después de la lluvia.",
+       "b) Muestra que los alumnos quieren participar y que la biblioteca es importante para ellos."
+      ]
+     },
+     {
+      "text": "Pasa al estilo indirecto en pasado: a) la pregunta de los alumnos b) las dos frases de la respuesta c) la propuesta de los alumnos d) la orden de la directora.",
+      "points": 5,
+      "solution": [
+       "a) Preguntaron por qué estaba cerrada la biblioteca.",
+       "b) Respondió que estaban reparando el techo y que la lluvia había dañado muchos libros.",
+       "c) Dijeron que ellos limpiarían los libros el sábado.",
+       "d) Les dijo que trajeran guantes y que llegaran a las ocho.",
+       "Barème : a 1 point, b 2 points, c 1 point, d 1 point."
+      ]
+     },
+     {
+      "text": "Explica la diferencia: « Dijo que venía » / « Dijo que viniera ».",
+      "points": 3,
+      "solution": [
+       "« Venía » (indicativo) informa: esa persona venía.",
+       "« Viniera » (subjuntivo) transmite una orden o una petición: otra persona debía venir."
+      ]
+     },
+     {
+      "text": "Escribe un artículo de unas 130 palabras sobre este sábado de trabajo. Pon un titular, responde a las preguntas esenciales y relata dos declaraciones en estilo indirecto.",
+      "points": 8,
+      "solution": [
+       "Exemple : Cuarenta alumnos salvan los libros del liceo. El sábado pasado, cuarenta alumnos limpiaron la biblioteca de su liceo, que estaba cerrada desde las últimas lluvias. El agua había entrado por el techo y había dañado muchos libros. Los voluntarios llegaron a las ocho con guantes. Primero sacaron los libros al sol; después limpiaron las estanterías. La directora explicó que las obras terminarían pronto y añadió que estaba orgullosa de sus alumnos. Una voluntaria reconoció que nunca había leído una novela entera, pero dijo que aquel día había elegido una. A mediodía, algunas madres trajeron arroz y fruta para todos. No se han salvado todos los libros. Sin embargo, el liceo ha descubierto algo importante: una biblioteca también vive gracias a sus lectores.",
+       "Barème : article structuré 3, style indirect et temps 3, lexique et orthographe 2."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bac-espagnol-opinion",
+   "title": "Argumentar y matizar: défendre une opinion et nuancer une objection",
+   "theme": "Décrire, raconter et argumenter",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "G1",
+    "G2",
+    "GC2"
+   ],
+   "refs": [
+    "D10-P10-01"
+   ],
+   "lessons": [
+    "Expresar desacuerdo • nuancer une objection"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Exprimer",
+     "contenu": "une certitude, un doute et un désaccord"
+    },
+    {
+     "verbe": "Choisir",
+     "contenu": "l’indicatif ou le subjonctif après les verbes d’opinion"
+    },
+    {
+     "verbe": "Nuancer",
+     "contenu": "avec aunque, sin embargo, no obstante, sino"
+    },
+    {
+     "verbe": "Rédiger",
+     "contenu": "un essai argumenté"
+    }
+   ],
+   "situation": "Deux équipes du lycée de Tengrela débattent : « Las redes sociales nos separan. » L’une affirme, l’autre doute. En espagnol, passer de « creo que » à « no creo que » change le mode du verbe. Comment exprimer précisément ce degré de certitude ?",
+   "sections": [
+    {
+     "title": "Lire un texte : ¿Juntos o separados?",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "¿Juntos o separados?",
+       "text": "Todos los días oigo la misma frase: « Las redes sociales nos separan. » No creo que sea totalmente cierto. Es verdad que muchas personas miran la pantalla mientras cenan. Sin embargo, mi hermano, que estudia en Marruecos, habla con mi madre cada noche gracias al móvil. El problema no es la herramienta, sino el uso que hacemos de ella. Dudo que prohibir las redes cambie nuestras costumbres. Pienso que debemos aprender a apagarlas. Aunque algunos amigos me critiquen, dejo el teléfono en la cocina a las nueve. Desde entonces duermo mejor y, curiosamente, mis padres hablan más."
+      },
+      {
+       "type": "p",
+       "text": "L’auteur cite une thèse, la conteste avec no creo que + subjonctif, concède un fait avec es verdad que, puis propose une position nuancée."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique du débat",
+       "rows": [
+        [
+         "Español",
+         "Français",
+         "Exemple"
+        ],
+        [
+         "las redes sociales",
+         "les réseaux sociaux",
+         "Uso poco las redes sociales."
+        ],
+        [
+         "la herramienta",
+         "l’outil",
+         "Es una herramienta útil."
+        ],
+        [
+         "estar a favor de / en contra de",
+         "être pour / contre",
+         "Estoy a favor de la idea."
+        ],
+        [
+         "dudar que",
+         "douter que",
+         "Dudo que venga."
+        ],
+        [
+         "un prejuicio",
+         "un préjugé",
+         "Es un prejuicio antiguo."
+        ],
+        [
+         "convencer (a)",
+         "convaincre",
+         "No me convence."
+        ],
+        [
+         "la mayoría de",
+         "la plupart de",
+         "La mayoría de los alumnos vota."
+        ],
+        [
+         "prohibir",
+         "interdire",
+         "Prohíben fumar aquí."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Les formes de prohibir portent un accent quand le i est tonique : prohíbo, prohíbes, prohíbe, prohíben, mais prohibimos."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : opinion et mode du verbe",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Indicatif de la certitude, subjonctif du doute",
+       "rows": [
+        [
+         "Expression",
+         "Mode",
+         "Exemple"
+        ],
+        [
+         "creo que, pienso que, me parece que",
+         "indicatif",
+         "Creo que es útil."
+        ],
+        [
+         "es verdad que, es evidente que",
+         "indicatif",
+         "Es verdad que cuesta dinero."
+        ],
+        [
+         "no creo que, no pienso que",
+         "subjonctif",
+         "No creo que sea útil."
+        ],
+        [
+         "dudo que, no es cierto que",
+         "subjonctif",
+         "Dudo que tenga razón."
+        ],
+        [
+         "es importante que, es normal que",
+         "subjonctif",
+         "Es normal que dudes."
+        ],
+        [
+         "quizás, tal vez (avant le verbe)",
+         "subjonctif ou indicatif selon la certitude",
+         "Tal vez venga."
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Choisir le mode",
+       "items": [
+        "Repère le verbe d’opinion.",
+        "Est-il affirmatif et présente-t-il l’idée comme vraie ? Indicatif.",
+        "Est-il nié, ou exprime-t-il un doute ou un jugement ? Subjonctif.",
+        "Conjugue le verbe qui suit que, avec son nouveau sujet."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Transformer une opinion",
+       "text": "Pon en forma negativa: « Creo que los jóvenes leen poco. »",
+       "items": [
+        "Creo devient No creo : l’idée n’est plus affirmée.",
+        "Leen (indicatif) devient lean (subjonctif).",
+        "Réponse : No creo que los jóvenes lean poco."
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Pero, sino, sino que",
+       "text": "Pero ajoute une réserve. Sino corrige une négation devant un nom, un adjectif ou un infinitif : No es un lujo, sino un derecho. Sino que précède un verbe conjugué : No llora, sino que ríe."
+      },
+      {
+       "type": "attention",
+       "text": "Sino (mais plutôt) et si no (sinon, si… ne… pas) sont différents : Corre; si no, perderás el tren."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : débattre avec nuance",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "En español"
+        ],
+        [
+         "Affirmer",
+         "Estoy convencido de que… / Estoy convencida de que…"
+        ],
+        [
+         "Concéder",
+         "Es verdad que…, pero…"
+        ],
+        [
+         "Objecter",
+         "No estoy de acuerdo con usted en ese punto."
+        ],
+        [
+         "Nuancer",
+         "Hasta cierto punto… / Depende de…"
+        ],
+        [
+         "Demander une preuve",
+         "¿En qué se basa para decir eso?"
+        ],
+        [
+         "Conclure",
+         "En definitiva, …"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un débat",
+       "text": "Tema: « El uniforme es inútil. »",
+       "items": [
+        "Alicia: Creo que el uniforme es inútil. Cada uno debe elegir su ropa.",
+        "Kouamé: Es verdad que la libertad es importante, pero no creo que la ropa sea la libertad más urgente.",
+        "Alicia: ¿En qué se basa para decir eso?",
+        "Kouamé: En mi clase, algunos no pueden comprar ropa cada mes. El uniforme evita burlas.",
+        "Alicia: Hasta cierto punto tiene razón, aunque también cuesta dinero."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Estoy convencido de que garde la préposition de devant que. L’oublier est une faute fréquente ; l’ajouter où il ne faut pas aussi : pienso que, jamais « pienso de que »."
+      }
+     ]
+    },
+    {
+     "title": "Écrire : un essai argumenté",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Organiser l’essai",
+       "items": [
+        "Introduction : cite l’idée, explique la question, annonce ta réponse.",
+        "Premier paragraphe : l’argument principal, avec un exemple concret.",
+        "Deuxième paragraphe : une objection et ta réponse, avec sin embargo ou no obstante.",
+        "Conclusion : ta position nuancée et une ouverture.",
+        "Relis les modes après chaque verbe d’opinion."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Une introduction et un argument",
+       "text": "Tema: « ¿Hay que prohibir las bolsas de plástico? »",
+       "items": [
+        "Cada lluvia arrastra bolsas hasta el mar. ¿Es suficiente prohibirlas?",
+        "Pienso que la prohibición es necesaria, porque las bolsas dañan la pesca.",
+        "No creo, sin embargo, que una ley baste: es importante que los comercios ofrezcan otra solución.",
+        "Por ejemplo, un mercado puede vender cestas baratas."
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Creo que + indicatif ; no creo que + subjonctif.",
+    "Dudar que et es importante que demandent le subjonctif.",
+    "Pero nuance ; sino corrige une négation.",
+    "Une concession précède souvent une objection : es verdad que…, pero…",
+    "Estoy convencido de que, mais pienso que."
+   ],
+   "glossaire": [
+    {
+     "mot": "Matizar",
+     "sens": "Nuancer une affirmation."
+    },
+    {
+     "mot": "Objeción",
+     "sens": "Argument opposé à une idée."
+    },
+    {
+     "mot": "No obstante",
+     "sens": "Cependant, néanmoins."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "espagnol-opinion-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Completa: « Creo que el proyecto ___ útil. »",
+     "options": [
+      "es",
+      "sea",
+      "ser"
+     ],
+     "feedback": "Creo que affirme : indicatif.",
+     "answer": 0
+    },
+    {
+     "id": "espagnol-opinion-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Conjugue au mode qui convient, en un mot : No creo que Pedro (tener) ___ razón.",
+     "answer": "tenga",
+     "feedback": "No creo que n’affirme pas l’idée : subjonctif de tener."
+    },
+    {
+     "id": "espagnol-opinion-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« Pienso de que es justo » est correct.",
+     "answer": 1,
+     "feedback": "Pensar que se construit sans de : Pienso que es justo."
+    },
+    {
+     "id": "espagnol-opinion-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Quel mot corrige une négation ? « No es un juego, ___ un trabajo. »",
+     "options": [
+      "pero",
+      "sino",
+      "si no"
+     ],
+     "feedback": "Sino remplace l’élément nié. Si no, en deux mots, signifie « sinon ».",
+     "answer": 1
+    },
+    {
+     "id": "espagnol-opinion-5",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Conjugue au mode qui convient, en un mot : Es verdad que la vida (ser) ___ cara.",
+     "answer": "es",
+     "feedback": "Es verdad que présente un fait comme vrai : indicatif."
+    },
+    {
+     "id": "espagnol-opinion-6",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Quelle phrase exprime un doute ?",
+     "options": [
+      "Sé que llega a tiempo.",
+      "Es evidente que llega a tiempo.",
+      "Dudo que llegue a tiempo."
+     ],
+     "feedback": "Dudar que + subjonctif. Sé que et es evidente que affirment.",
+     "answer": 2
+    },
+    {
+     "id": "espagnol-opinion-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "Dans « No llora, sino que ríe », on emploie « sino que » parce qu’un verbe conjugué suit.",
+     "answer": 0,
+     "feedback": "Sino suffit devant un nom, un adjectif ou un infinitif ; sino que introduit un verbe conjugué."
+    },
+    {
+     "id": "espagnol-opinion-8",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec un seul mot : Estoy convencida ___ que ganaremos.",
+     "answer": "de",
+     "feedback": "Estar convencido se construit avec de que."
+    },
+    {
+     "id": "espagnol-opinion-9",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Quelle réponse exprime un désaccord poli ?",
+     "options": [
+      "Entiendo su idea, pero no estoy de acuerdo en ese punto.",
+      "Usted no sabe nada.",
+      "Eso es una tontería y usted habla sin pensar en nada."
+     ],
+     "feedback": "La phrase reconnaît l’interlocuteur et limite le désaccord à un point.",
+     "answer": 0
+    },
+    {
+     "id": "espagnol-opinion-10",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Pon en forma negativa: « Pienso que estas medidas bastan. »",
+     "options": [
+      "No pienso que estas medidas bastan.",
+      "No pienso que estas medidas basten.",
+      "No pienso que estas medidas bastarán."
+     ],
+     "feedback": "La négation entraîne le subjonctif : bastan → basten.",
+     "answer": 1
+    },
+    {
+     "id": "espagnol-opinion-11",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Conjugue au mode qui convient, en un mot : Dudo que ellos (saber) ___ la respuesta.",
+     "answer": "sepan",
+     "feedback": "Saber est irrégulier au subjonctif : sepa, sepas, sepa, sepamos, sepáis, sepan."
+    },
+    {
+     "id": "espagnol-opinion-12",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "« Es verdad que el tren es lento. Sin embargo, contamina menos. » Quelle est la position de l’auteur ?",
+     "options": [
+      "Il rejette le train parce qu’il est trop lent.",
+      "Il pense que le train est rapide.",
+      "Il reconnaît un défaut, puis défend le train."
+     ],
+     "feedback": "Es verdad que concède ; sin embargo introduit l’argument qui compte pour lui.",
+     "answer": 2
+    },
+    {
+     "id": "espagnol-opinion-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "« Los jóvenes ya no se interesan por la lectura. » Da tu opinión en unas 120 palabras. Emplea « no creo que », « es verdad que », « sino » y un ejemplo.",
+     "solution": [
+      "Oigo a menudo esta idea, pero no creo que sea exacta.",
+      "Es verdad que muchos jóvenes compran pocos libros.",
+      "Sin embargo, leen mensajes, artículos y cuentos en sus teléfonos. No han dejado de leer, sino que leen de otra manera.",
+      "En mi liceo, por ejemplo, diez alumnos comparten novelas digitales.",
+      "Es importante que las bibliotecas propongan textos que hablen de nuestra vida.",
+      "En definitiva, no falta interés, sino acceso.",
+      "Vérifie : sea et propongan au subjonctif, compran à l’indicatif, sino que devant un verbe conjugué."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 60,
+    "contexte": "Lee el texto. « En mi clase, algunos piensan que solo hay éxito si uno trabaja en una oficina. No creo que sea verdad. Mi tío es agricultor y habla tres lenguas. Lee los precios en su teléfono y emplea a cinco personas. Es verdad que su trabajo es duro y que depende de la lluvia. No obstante, dice que es libre. El éxito no es un título en la pared, sino la satisfacción de ser útil. Dudo que todos mis compañeros compartan esta opinión, pero es importante que la escuchen. »",
+    "questions": [
+     {
+      "text": "Contesta: a) ¿Qué idea critica la autora o el autor? b) ¿Con qué ejemplo la critica? c) ¿Qué concesión hace?",
+      "points": 5,
+      "solution": [
+       "a) Critica la idea de que solo hay éxito en una oficina.",
+       "b) Da el ejemplo de su tío, un agricultor que habla tres lenguas y emplea a cinco personas.",
+       "c) Reconoce que el trabajo es duro y depende de la lluvia.",
+       "Barème : 2 points pour a, 2 pour b, 1 pour c."
+      ]
+     },
+     {
+      "text": "Explica la frase: « El éxito no es un título en la pared, sino la satisfacción de ser útil. »",
+      "points": 3,
+      "solution": [
+       "Para el autor, un diploma o una apariencia no bastan.",
+       "Tener éxito significa hacer algo que sirve a los demás y estar contento con ello."
+      ]
+     },
+     {
+      "text": "Conjuga en el modo correcto: a) Creo que tú (tener) razón. b) No creo que ellos (decir) la verdad. c) Es normal que nosotros (estar) cansados. d) Es evidente que la ley (ser) necesaria.",
+      "points": 4,
+      "solution": [
+       "a) tienes",
+       "b) digan",
+       "c) estemos",
+       "d) es"
+      ]
+     },
+     {
+      "text": "Redacción (unas 150 palabras): « ¿Es necesario salir de su país para tener éxito? » Defiende una opinión matizada.",
+      "points": 8,
+      "solution": [
+       "Exemple : Muchos jóvenes sueñan con vivir en el extranjero. ¿Es necesario salir de su país para tener éxito? No creo que sea una condición obligatoria. Es verdad que algunos estudios no existen en todas partes. Una estudiante que quiere especializarse puede encontrar en otro país laboratorios y profesores. Además, viajar enseña a ser independiente. Sin embargo, el éxito no depende solo del lugar, sino del trabajo y de las oportunidades. Mi vecina abrió un taller de costura en nuestra ciudad y ahora forma a seis aprendices. Dudo que tenga menos mérito que un empleado de una gran empresa europea. También es importante que los gobiernos apoyen a los jóvenes que crean empleos. En definitiva, salir puede ser una oportunidad, pero quedarse no es un fracaso. Lo esencial es elegir libremente y compartir lo que uno aprende.",
+       "Barème : argumentation 3, modes et connecteurs 3, lexique et orthographe 2."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bac-espagnol-deseos-esperanza",
+   "title": "Deseos, pena y esperanza: exprimer un état d’esprit",
+   "theme": "Exprimer un état d’esprit et prendre la parole",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "G1",
+    "G2",
+    "GC2"
+   ],
+   "refs": [
+    "D10-P11-01"
+   ],
+   "lessons": [
+    "Expresar un deseo",
+    "Révision · Expresar esperanza en una intervención"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Exprimer",
+     "contenu": "un souhait, une peine, un regret et un espoir"
+    },
+    {
+     "verbe": "Employer",
+     "contenu": "ojalá, esperar que, sentir que avec le subjonctif"
+    },
+    {
+     "verbe": "Distinguer",
+     "contenu": "un souhait réalisable et un souhait irréel"
+    },
+    {
+     "verbe": "Prendre",
+     "contenu": "la parole pour encourager un groupe"
+    }
+   ],
+   "situation": "À la fin de l’année, une élève de Béoumi doit parler au nom de sa classe. Un camarade gravement malade a manqué plusieurs mois. Elle veut dire la peine de tous, puis l’espoir, sans grands mots vides. Quels verbes portent ces sentiments ?",
+   "sections": [
+    {
+     "title": "Lire un texte : Palabras para Hervé",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "Palabras para Hervé",
+       "text": "Querido Hervé, queridos amigos: Me han pedido que hable en nombre de todos. Siento mucho que nuestro amigo no pueda estar hoy con nosotros. Nos da pena que haya pasado estos meses en un hospital. Pero ayer nos llamó y nos dijo que ya camina solo. ¡Qué alegría! Esperamos que vuelva en octubre. Ojalá tenga la fuerza que siempre tuvo en el campo de fútbol. Hervé, ojalá estuvieras aquí ahora: verías tu silla con tu camiseta. Te deseamos que te recuperes pronto. Y a vosotros, compañeros, os deseo que nunca perdáis la esperanza. Muchas gracias."
+      },
+      {
+       "type": "p",
+       "text": "Le discours suit un mouvement clair : la peine (siento que, nos da pena que), la bonne nouvelle, l’espoir (esperamos que, ojalá), puis le vœu adressé à tous."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique des états d’esprit",
+       "rows": [
+        [
+         "Español",
+         "Français",
+         "Exemple"
+        ],
+        [
+         "desear",
+         "souhaiter, désirer",
+         "Te deseo suerte."
+        ],
+        [
+         "la esperanza",
+         "l’espoir",
+         "No pierdas la esperanza."
+        ],
+        [
+         "esperar",
+         "espérer ; attendre",
+         "Espero que vengas."
+        ],
+        [
+         "la pena",
+         "la peine, le chagrin",
+         "Me da pena."
+        ],
+        [
+         "lamentar",
+         "regretter",
+         "Lamento lo ocurrido."
+        ],
+        [
+         "alegrarse de",
+         "se réjouir de",
+         "Me alegro de verte."
+        ],
+        [
+         "echar de menos",
+         "regretter l’absence de",
+         "Te echo de menos."
+        ],
+        [
+         "recuperarse",
+         "se rétablir",
+         "Se recupera despacio."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Esperar a deux sens : Espero el autobús (j’attends le bus), Espero que llegue pronto (j’espère qu’il arrivera bientôt)."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : souhait et sentiment",
+     "blocks": [
+      {
+       "type": "propriete",
+       "title": "Sentiment + que + subjonctif",
+       "text": "Quand le sujet change, le verbe qui suit une émotion se met au subjonctif : Me alegro de que estés aquí ; Siento que no puedas venir ; Nos da pena que se vaya."
+      },
+      {
+       "type": "tableau",
+       "title": "Trois degrés du souhait avec ojalá",
+       "rows": [
+        [
+         "Structure",
+         "Valeur",
+         "Exemple"
+        ],
+        [
+         "ojalá + présent du subjonctif",
+         "souhait réalisable",
+         "Ojalá llueva mañana."
+        ],
+        [
+         "ojalá + imparfait du subjonctif",
+         "souhait peu probable ou irréel aujourd’hui",
+         "Ojalá tuviera alas."
+        ],
+        [
+         "ojalá + pluscuamperfecto de subjuntivo",
+         "regret d’un fait passé",
+         "Ojalá hubiera estudiado más."
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Former l’imparfait du subjonctif",
+       "rows": [
+        [
+         "Indefinido (ellos)",
+         "Radical",
+         "Yo",
+         "Nosotros"
+        ],
+        [
+         "hablaron",
+         "habla-",
+         "hablara",
+         "habláramos"
+        ],
+        [
+         "tuvieron",
+         "tuvie-",
+         "tuviera",
+         "tuviéramos"
+        ],
+        [
+         "pudieron",
+         "pudie-",
+         "pudiera",
+         "pudiéramos"
+        ],
+        [
+         "fueron",
+         "fue-",
+         "fuera",
+         "fuéramos"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Exprimer un souhait",
+       "items": [
+        "Demande-toi si le souhait peut encore se réaliser.",
+        "S’il est réalisable, emploie espero que ou ojalá + présent du subjonctif.",
+        "S’il contredit la réalité présente, emploie ojalá + imparfait du subjonctif.",
+        "S’il regrette le passé, emploie ojalá + hubiera + participe.",
+        "Même sujet : infinitif. Espero aprobar."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Choisir la forme",
+       "text": "Traduis : « Pourvu qu’il guérisse vite ! » et « Si seulement j’avais une voiture ! »",
+       "items": [
+        "Guérir est possible : présent du subjonctif. ¡Ojalá se cure pronto!",
+        "Je n’ai pas de voiture : souhait irréel, imparfait du subjonctif.",
+        "¡Ojalá tuviera un coche!"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Gustaría + que demande l’imparfait du subjonctif : Me gustaría que vinieras, et non « que vengas » dans l’usage soigné."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : consoler, encourager, féliciter",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "En español"
+        ],
+        [
+         "Présenter ses condoléances",
+         "Le acompaño en el sentimiento. / Mi más sentido pésame."
+        ],
+        [
+         "Exprimer un regret",
+         "Siento mucho lo que ha pasado."
+        ],
+        [
+         "Encourager",
+         "¡Ánimo! Seguro que puedes."
+        ],
+        [
+         "Souhaiter la réussite",
+         "¡Que tengas suerte! ¡Que te vaya bien!"
+        ],
+        [
+         "Partager une joie",
+         "Me alegro mucho por ti."
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Dialogue",
+       "text": "Adjoua llama a Teresa, que ha suspendido un examen.",
+       "items": [
+        "—Hola, Teresa. Siento que no hayas aprobado.",
+        "—Gracias. Estoy desanimada. Ojalá hubiera trabajado más.",
+        "—No te castigues. Lo importante es que lo intentes otra vez.",
+        "—¿Tú crees que puedo?",
+        "—Claro. Te deseo que recuperes la confianza. Estudiaremos juntas.",
+        "—Me alegro de tenerte como amiga."
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Que + subjonctif seul",
+       "text": "Cette formule exprime un vœu direct : ¡Que descanses! ¡Que cumplas muchos más! Elle est très courante à l’oral."
+      }
+     ]
+    },
+    {
+     "title": "Écrire : une allocution courte",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Préparer un discours d’une minute",
+       "items": [
+        "Adresse-toi à ton public : Queridos amigos, Señoras y señores.",
+        "Dis pourquoi tu parles et au nom de qui.",
+        "Nomme le sentiment du groupe et sa cause réelle.",
+        "Tourne le discours vers l’avenir avec esperamos que ou ojalá.",
+        "Termine par un remerciement ou un vœu bref."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Despide a una profesora que se jubila.",
+       "items": [
+        "Querida profesora: Hablo en nombre de sus alumnos.",
+        "Nos da pena que deje el liceo después de tantos años.",
+        "Usted nos enseñó a preguntar antes de juzgar.",
+        "Esperamos que descanse y que viaje mucho. ¡Ojalá vuelva a visitarnos!",
+        "Muchas gracias por todo."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Évite les formules exagérées. Un détail vrai (la chaise vide, un appel, un souvenir) touche davantage que « es la mayor tragedia del mundo »."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Sentiment + que + autre sujet → subjonctif.",
+    "Ojalá + présent : souhait possible ; + imparfait : souhait irréel ; + hubiera + participe : regret.",
+    "Même sujet → infinitif : Espero aprobar.",
+    "Imparfait du subjonctif : ellos à l’indefinido, -ron remplacé par -ra.",
+    "¡Que + subjonctif! formule un vœu direct."
+   ],
+   "glossaire": [
+    {
+     "mot": "Pésame",
+     "sens": "Condoléances."
+    },
+    {
+     "mot": "Echar de menos",
+     "sens": "Ressentir l’absence de quelqu’un ; en Amérique, extrañar."
+    },
+    {
+     "mot": "Suspender",
+     "sens": "Échouer à un examen ; aprobar signifie le réussir."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "espagnol-deseos-esperanza-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Completa: « Espero que tú ___ pronto. »",
+     "options": [
+      "vuelvas",
+      "vuelves",
+      "volver"
+     ],
+     "feedback": "Esperar que + sujet différent : subjonctif de volver.",
+     "answer": 0
+    },
+    {
+     "id": "espagnol-deseos-esperanza-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Conjugue au présent du subjonctif, en un mot : Ojalá (tener, nosotros) ___ suerte mañana.",
+     "answer": "tengamos",
+     "feedback": "Ojalá demande toujours le subjonctif. Tengo → tengamos."
+    },
+    {
+     "id": "espagnol-deseos-esperanza-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« Suspender un examen » signifie « réussir un examen ».",
+     "answer": 1,
+     "feedback": "Suspender signifie échouer ; réussir se dit aprobar."
+    },
+    {
+     "id": "espagnol-deseos-esperanza-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Un ami part passer un entretien. Que lui souhaites-tu ?",
+     "options": [
+      "¡Que tienes suerte!",
+      "¡Que tengas suerte!",
+      "¡Mi más sentido pésame!"
+     ],
+     "feedback": "Que + subjonctif formule un vœu. La dernière formule présente des condoléances.",
+     "answer": 1
+    },
+    {
+     "id": "espagnol-deseos-esperanza-5",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Conjugue à l’imparfait du subjonctif, forme en -ra, en un mot : ¡Ojalá yo (poder) ___ volar!",
+     "answer": "pudiera",
+     "feedback": "Souhait irréel. Pudieron → pudiera."
+    },
+    {
+     "id": "espagnol-deseos-esperanza-6",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Traduis : « J’espère réussir. »",
+     "options": [
+      "Espero que apruebo.",
+      "Espero que aprobar.",
+      "Espero aprobar."
+     ],
+     "feedback": "Le sujet est le même : infinitif sans que.",
+     "answer": 2
+    },
+    {
+     "id": "espagnol-deseos-esperanza-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« Ojalá hubiera estudiado más » exprime un regret sur le passé.",
+     "answer": 0,
+     "feedback": "Hubiera + participe présente un fait passé non réalisé : la personne n’a pas assez étudié."
+    },
+    {
+     "id": "espagnol-deseos-esperanza-8",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec un seul mot : Me alegro ___ que estés mejor.",
+     "answer": "de",
+     "feedback": "Alegrarse se construit avec de : me alegro de que + subjonctif."
+    },
+    {
+     "id": "espagnol-deseos-esperanza-9",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "« Te echo de menos » signifie…",
+     "options": [
+      "tu me manques",
+      "je te jette dehors",
+      "je t’en veux moins"
+     ],
+     "feedback": "Echar de menos est une expression figée. Le sujet espagnol est la personne qui ressent l’absence.",
+     "answer": 0
+    },
+    {
+     "id": "espagnol-deseos-esperanza-10",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Quelle phrase exprime un souhait encore réalisable ?",
+     "options": [
+      "Ojalá tuviera diez años menos.",
+      "Ojalá apruebe el examen de mañana.",
+      "Ojalá hubiera nacido en otro siglo."
+     ],
+     "feedback": "Ojalá + présent du subjonctif concerne un fait possible. Les deux autres souhaits sont irréalisables.",
+     "answer": 1
+    },
+    {
+     "id": "espagnol-deseos-esperanza-11",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Conjugue à l’imparfait du subjonctif, forme en -ra, en un mot : Me gustaría que tú (venir) ___ a mi fiesta.",
+     "answer": "vinieras",
+     "feedback": "Le conditionnel me gustaría que entraîne l’imparfait du subjonctif : vinieron → vinieras."
+    },
+    {
+     "id": "espagnol-deseos-esperanza-12",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Traduis : « Je regrette que vous soyez malade. » (à une personne vouvoyée)",
+     "options": [
+      "Siento que está usted enfermo.",
+      "Siento que estés enfermo.",
+      "Siento que esté usted enfermo."
+     ],
+     "feedback": "Sentir que + subjonctif ; usted demande la troisième personne : esté.",
+     "answer": 2
+    },
+    {
+     "id": "espagnol-deseos-esperanza-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Tu mejor amigo se va a vivir a otra ciudad. Escribe un mensaje de unas 100 palabras: expresa pena, recuerda un momento, expresa dos deseos y termina con una despedida.",
+     "solution": [
+      "Querido Éric: Siento mucho que te vayas.",
+      "Recuerdo la tarde en que reparamos tu bicicleta bajo la lluvia.",
+      "Voy a echarte de menos en clase.",
+      "Espero que encuentres buenos amigos y que te guste tu nuevo liceo.",
+      "Ojalá pudiéramos hacer el viaje juntos, pero tengo exámenes.",
+      "Escríbeme cuando llegues. ¡Que te vaya muy bien!",
+      "Vérifie : vayas, encuentres, guste, pudiéramos, llegues au subjonctif."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 60,
+    "contexte": "Lee el texto. « Vecinos y amigos: El fuego destruyó anoche tres puestos de nuestro mercado. Sentimos que tres familias hayan perdido su trabajo de muchos años. Nadie ha resultado herido, y eso nos alivia. Doña Mariam me dijo esta mañana: “Ojalá hubiera guardado mis telas en casa.” No tiene la culpa. Hoy no podemos cambiar lo que pasó, pero esperamos que todos ayuden a reconstruir los puestos. Que cada uno traiga lo que pueda: madera, tiempo o una comida caliente. ¡Ánimo! » (Discurso inventado.)",
+    "questions": [
+     {
+      "text": "Contesta: a) ¿Qué pasó? b) ¿Qué lamenta doña Mariam? c) ¿Qué pide el orador?",
+      "points": 5,
+      "solution": [
+       "a) Un incendio destruyó tres puestos del mercado.",
+       "b) Lamenta no haber guardado sus telas en casa.",
+       "c) Pide a todos que ayuden a reconstruir los puestos y que traigan madera, tiempo o comida.",
+       "Barème : 1 point pour a, 2 pour b, 2 pour c."
+      ]
+     },
+     {
+      "text": "Busca en el texto una expresión de pena, una de esperanza y una de ánimo.",
+      "points": 3,
+      "solution": [
+       "Pena: « Sentimos que tres familias hayan perdido su trabajo ».",
+       "Esperanza: « esperamos que todos ayuden ».",
+       "Ánimo: « ¡Ánimo! »"
+      ]
+     },
+     {
+      "text": "Completa: a) Nos da pena que Ana (irse). b) Ojalá yo (saber) cantar, pero canto muy mal. c) Espero (ver) pronto a mis primos. d) Me alegro de que vosotros (estar) bien.",
+      "points": 4,
+      "solution": [
+       "a) se vaya",
+       "b) supiera",
+       "c) ver",
+       "d) estéis"
+      ]
+     },
+     {
+      "text": "Escribe un discurso de unas 130 palabras para el último día de clase. Habla en nombre de tus compañeros: recuerda una dificultad, da las gracias y expresa tres deseos.",
+      "points": 8,
+      "solution": [
+       "Exemple : Queridos profesores, queridos compañeros: Hoy termina una etapa de nuestra vida. Recuerdo el primer mes, cuando teníamos una sola sala para dos clases. Hacía calor y muchos querían abandonar. Pero nadie se fue. Damos las gracias a los profesores, que se quedaban con nosotros después de las clases, y a nuestros padres, que han hecho grandes sacrificios. Nos da pena que este grupo se separe. Algunos irán a la universidad, otros aprenderán un oficio. Espero que cada uno encuentre su camino y que nadie se avergüence de empezar poco a poco. Ojalá volvamos a vernos dentro de diez años en este mismo patio. Y a los alumnos que llegan, les deseo que sean tan felices aquí como nosotros. ¡Que todos tengamos suerte! Muchas gracias.",
+       "Barème : discours adapté au public 3, subjonctif et vœux 3, lexique et orthographe 2."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bac-espagnol-orden-consejo",
+   "title": "Orden y consejo: ordonner, interdire et recommander",
+   "theme": "Exprimer un état d’esprit et prendre la parole",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "G1",
+    "G2",
+    "GC2"
+   ],
+   "refs": [
+    "D10-P11-01"
+   ],
+   "lessons": [
+    "Consejos • proposer sans imposer",
+    "Consejos • construire une recommandation au subjonctif"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Former",
+     "contenu": "l’impératif affirmatif et négatif"
+    },
+    {
+     "verbe": "Vouvoyer",
+     "contenu": "une ou plusieurs personnes dans un ordre"
+    },
+    {
+     "verbe": "Nuancer",
+     "contenu": "l’ordre en conseil ou en suggestion"
+    },
+    {
+     "verbe": "Placer",
+     "contenu": "les pronoms compléments"
+    }
+   ],
+   "situation": "Un hôpital reçoit des bénévoles hispanophones. Les élèves du lycée de Daoukro traduisent les consignes d’accueil : on dit « tú » à un volontaire de son âge, « usted » à un visiteur, et l’on ne donne pas un conseil comme un ordre. Comment choisir ?",
+   "sections": [
+    {
+     "title": "Lire un texte : Normas para los voluntarios",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "Normas para los voluntarios",
+       "text": "Bienvenidos. Lean estas normas antes de entrar. Lávense las manos al llegar y al salir. No entren en una habitación sin permiso. Hablen en voz baja y no hagan fotos a los enfermos. Si un niño llora, no lo dejen solo: siéntense a su lado y escúchenlo. Es mejor que preparen juegos sencillos. Les aconsejamos que traigan agua y que descansen quince minutos cada dos horas. No den nunca un medicamento: avisen a la enfermera. Si se sienten tristes, díganselo a su responsable. Cuidar a los demás es importante, pero no se olviden de ustedes mismos."
+      },
+      {
+       "type": "p",
+       "text": "Tout le texte s’adresse à ustedes. Les ordres (lean, hablen) voisinent avec des conseils plus doux (es mejor que, les aconsejamos que), tous construits avec le subjonctif."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique des règles et du soin",
+       "rows": [
+        [
+         "Español",
+         "Français",
+         "Exemple"
+        ],
+        [
+         "una norma",
+         "une règle, une consigne",
+         "Respeta las normas."
+        ],
+        [
+         "avisar",
+         "prévenir",
+         "Avise a la enfermera."
+        ],
+        [
+         "cuidar a / de alguien",
+         "prendre soin de quelqu’un",
+         "Cuida a su abuela."
+        ],
+        [
+         "el permiso",
+         "la permission",
+         "Pide permiso."
+        ],
+        [
+         "aconsejar",
+         "conseiller",
+         "Te aconsejo que duermas."
+        ],
+        [
+         "recomendar (e → ie)",
+         "recommander",
+         "Le recomiendo este libro."
+        ],
+        [
+         "en voz baja",
+         "à voix basse",
+         "Habla en voz baja."
+        ],
+        [
+         "rechazar",
+         "refuser, rejeter",
+         "Rechazó la oferta."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Avisar signifie « prévenir », pas « donner son avis ». Donner son avis se dit dar su opinión."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : l’impératif complet",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les formes de l’impératif",
+       "rows": [
+        [
+         "Persona",
+         "Affirmatif : hablar, comer, escribir",
+         "Négatif"
+        ],
+        [
+         "tú",
+         "habla, come, escribe",
+         "no hables, no comas, no escribas"
+        ],
+        [
+         "usted",
+         "hable, coma, escriba",
+         "no hable, no coma, no escriba"
+        ],
+        [
+         "nosotros",
+         "hablemos, comamos, escribamos",
+         "no hablemos, no comamos, no escribamos"
+        ],
+        [
+         "vosotros",
+         "hablad, comed, escribid",
+         "no habléis, no comáis, no escribáis"
+        ],
+        [
+         "ustedes",
+         "hablen, coman, escriban",
+         "no hablen, no coman, no escriban"
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "La règle à retenir",
+       "text": "Seules les formes affirmatives de tú et de vosotros sont propres à l’impératif. Toutes les autres, et tout l’impératif négatif, viennent du présent du subjonctif."
+      },
+      {
+       "type": "propriete",
+       "title": "Place des pronoms",
+       "text": "À l’affirmatif, ils se collent après le verbe : dámelo, siéntese. Au négatif, ils se placent avant : no me lo des, no se siente. Devant lo, la, los, las, le et les deviennent se : díselo."
+      },
+      {
+       "type": "methode",
+       "title": "Passer de l’ordre affirmatif à la défense",
+       "items": [
+        "Repère la personne : tú, usted, vosotros, ustedes.",
+        "Mets le verbe au présent du subjonctif.",
+        "Place no devant.",
+        "Détache les pronoms et place-les entre no et le verbe.",
+        "Supprime l’accent devenu inutile : dímelo → no me lo digas."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Transformer",
+       "text": "Pon en forma negativa: « Ponte el abrigo » y « Dígaselo a Juan ».",
+       "items": [
+        "Ponte : pon + te. Subjonctif de poner avec tú : pongas. → No te pongas el abrigo.",
+        "Dígaselo : usted, diga + se + lo. → No se lo diga a Juan."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Avec vosotros et le pronom os, le -d tombe : sentad + os → sentaos. Exception : idos."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : de l’ordre à la suggestion",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Du plus ferme au plus doux",
+       "rows": [
+        [
+         "Intensité",
+         "Structure",
+         "Exemple"
+        ],
+        [
+         "Ordre",
+         "impératif",
+         "Cierra la puerta."
+        ],
+        [
+         "Obligation",
+         "tener que, deber + infinitif",
+         "Debes cerrar la puerta."
+        ],
+        [
+         "Recommandation",
+         "aconsejar que, recomendar que + subjonctif",
+         "Te aconsejo que cierres la puerta."
+        ],
+        [
+         "Conseil",
+         "deberías, podrías + infinitif",
+         "Deberías cerrar la puerta."
+        ],
+        [
+         "Suggestion",
+         "¿Por qué no…? ¿Y si…?",
+         "¿Por qué no cierras la puerta?"
+        ],
+        [
+         "Se mettre à la place",
+         "Yo que tú + conditionnel",
+         "Yo que tú, cerraría la puerta."
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Adoucir un ordre",
+       "text": "Un amigo trabaja demasiado. Da el mismo consejo de tres maneras.",
+       "items": [
+        "Recommandation : Te aconsejo que descanses un poco.",
+        "Conseil : Deberías descansar un poco.",
+        "Suggestion : ¿Por qué no descansas un poco?"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Te aconsejo descansar et Te aconsejo que descanses sont tous deux possibles ; mais jamais « te aconsejo que descansas » : après que, le subjonctif est obligatoire."
+      }
+     ]
+    },
+    {
+     "title": "Écrire : une réponse au courrier des lecteurs",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Conseiller par écrit",
+       "items": [
+        "Montre que tu as compris le problème : Comprendo que…",
+        "Donne un premier conseil avec deberías.",
+        "Ajoute une recommandation avec te aconsejo que + subjonctif.",
+        "Écris une mise en garde à l’impératif négatif.",
+        "Laisse la décision au lecteur : La decisión es tuya."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Responde a un joven que quiere dejar sus estudios.",
+       "items": [
+        "Querido lector: Comprendo que estés cansado.",
+        "Deberías hablar primero con un profesor de confianza.",
+        "Te aconsejo que escribas lo que te gusta y lo que te preocupa.",
+        "No tomes una decisión hoy, cuando estás enfadado.",
+        "La decisión es tuya, pero no estás solo."
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Impératif négatif = no + présent du subjonctif, à toutes les personnes.",
+    "Usted et ustedes empruntent toujours leurs formes au subjonctif.",
+    "Pronoms collés après l’affirmatif, placés avant le verbe au négatif.",
+    "Aconsejar que, recomendar que + subjonctif.",
+    "Deberías et yo que tú + conditionnel adoucissent le conseil."
+   ],
+   "glossaire": [
+    {
+     "mot": "Imperativo",
+     "sens": "Mode de l’ordre, de la consigne et de l’invitation."
+    },
+    {
+     "mot": "Norma",
+     "sens": "Règle de conduite."
+    },
+    {
+     "mot": "Yo que tú",
+     "sens": "À ta place ; suivi du conditionnel."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "espagnol-orden-consejo-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Pon en forma negativa: « Habla. »",
+     "options": [
+      "No hables.",
+      "No habla.",
+      "No hablas."
+     ],
+     "feedback": "L’impératif négatif de tú emprunte le présent du subjonctif : no hables.",
+     "answer": 0
+    },
+    {
+     "id": "espagnol-orden-consejo-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Écris l’impératif de politesse (usted) : Señora, (leer) ___ esta norma, por favor.",
+     "answer": "lea",
+     "feedback": "Usted emprunte le subjonctif : leo → lea."
+    },
+    {
+     "id": "espagnol-orden-consejo-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "À l’impératif affirmatif, le pronom se colle après le verbe : « Dame el libro ».",
+     "answer": 0,
+     "feedback": "Da + me = dame. À la forme négative : No me des el libro."
+    },
+    {
+     "id": "espagnol-orden-consejo-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Completa: « Te aconsejo que ___ más agua. »",
+     "options": [
+      "bebes",
+      "bebas",
+      "beber"
+     ],
+     "feedback": "Aconsejar que + subjonctif : bebo → bebas.",
+     "answer": 1
+    },
+    {
+     "id": "espagnol-orden-consejo-5",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Écris l’impératif négatif avec tú, en un mot : No (hacer) ___ ruido.",
+     "answer": "hagas",
+     "feedback": "Hago → haga ; avec tú : no hagas."
+    },
+    {
+     "id": "espagnol-orden-consejo-6",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Quelle phrase est la plus douce ?",
+     "options": [
+      "¡Descansa ahora mismo!",
+      "Tienes que descansar ahora mismo.",
+      "¿Por qué no descansas un poco?"
+     ],
+     "feedback": "La question suggère sans imposer.",
+     "answer": 2
+    },
+    {
+     "id": "espagnol-orden-consejo-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« Avisar » signifie « donner son avis ».",
+     "answer": 1,
+     "feedback": "Avisar signifie prévenir, avertir. Donner son avis se dit dar su opinión."
+    },
+    {
+     "id": "espagnol-orden-consejo-8",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Écris l’impératif avec vosotros, en un mot : ¡(venir) ___ todos a la fiesta!",
+     "answer": "Venid",
+     "feedback": "Avec vosotros, le -r de l’infinitif devient -d : venid."
+    },
+    {
+     "id": "espagnol-orden-consejo-9",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Pon en forma negativa: « Dímelo. »",
+     "options": [
+      "No me lo digas.",
+      "No dímelo.",
+      "No dígasmelo."
+     ],
+     "feedback": "Les pronoms passent avant le verbe et tú prend le subjonctif digas.",
+     "answer": 0
+    },
+    {
+     "id": "espagnol-orden-consejo-10",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Completa: « Yo que tú, ___ con el médico. »",
+     "options": [
+      "hablo",
+      "hablaría",
+      "hable"
+     ],
+     "feedback": "Yo que tú signifie « à ta place » et introduit le conditionnel.",
+     "answer": 1
+    },
+    {
+     "id": "espagnol-orden-consejo-11",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Écris en un seul mot l’ordre donné à une personne vouvoyée (sentarse) : Señor, ___ aquí, por favor.",
+     "answer": "siéntese",
+     "feedback": "Subjonctif de usted : siente + se. L’accent garde la force sur sién."
+    },
+    {
+     "id": "espagnol-orden-consejo-12",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Escribe la orden con pronombres: « Da el libro a María. » (tú)",
+     "options": [
+      "Dálelo.",
+      "Selo da.",
+      "Dáselo."
+     ],
+     "feedback": "Le devient se devant lo : da + se + lo, avec accent : dáselo.",
+     "answer": 2
+    },
+    {
+     "id": "espagnol-orden-consejo-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Escribe ocho normas para un laboratorio escolar dirigidas a tus compañeros (vosotros o ustedes). Incluye tres prohibiciones y dos consejos con subjuntivo.",
+     "solution": [
+      "Con ustedes : Entren en silencio. Lean las instrucciones. Lávense las manos.",
+      "Prohibiciones : No coman aquí. No toquen los productos sin permiso. No corran.",
+      "Consejos : Les aconsejamos que lleven una bata. Es mejor que trabajen en grupos de tres.",
+      "Avec vosotros : Entrad, leed, lavaos, no comáis, no toquéis, no corráis, os aconsejamos que llevéis, es mejor que trabajéis.",
+      "Vérifie : garde la même personne du début à la fin."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 60,
+    "contexte": "Lee la carta. « Querida Consuelo: Tengo dieciocho años y paso cinco horas al día con el móvil. Me acuesto a la una y por la mañana no comprendo nada en clase. Mi padre me gritó: “¡Apaga ese teléfono! ¡No lo toques más!” Me enfadé y ahora no nos hablamos. Quiero cambiar, pero cuando intento dejarlo, me siento solo. ¿Qué me aconsejas? Bruno »",
+    "questions": [
+     {
+      "text": "Contesta: a) ¿Qué consecuencias tiene el móvil en la vida de Bruno? Da dos. b) ¿Por qué no consigue dejarlo?",
+      "points": 4,
+      "solution": [
+       "a) Duerme poco y no comprende nada en clase; además, no habla con su padre. (Deux conséquences attendues.)",
+       "b) Porque se siente solo cuando intenta dejarlo."
+      ]
+     },
+     {
+      "text": "Pasa las dos órdenes del padre a la persona usted.",
+      "points": 3,
+      "solution": [
+       "¡Apague ese teléfono!",
+       "¡No lo toque más!"
+      ]
+     },
+     {
+      "text": "Transforma: a) Escúchame. (negativo, tú) b) No te levantes. (afirmativo, tú) c) Cierra la ventana. (usted) d) Descansa. (te aconsejo que…) e) Habla con él. (Yo que tú…)",
+      "points": 5,
+      "solution": [
+       "a) No me escuches.",
+       "b) Levántate.",
+       "c) Cierre la ventana.",
+       "d) Te aconsejo que descanses.",
+       "e) Yo que tú, hablaría con él."
+      ]
+     },
+     {
+      "text": "Eres Consuelo. Responde a Bruno en unas 130 palabras: muestra comprensión, da cuatro consejos con estructuras diferentes y una advertencia.",
+      "points": 8,
+      "solution": [
+       "Exemple : Querido Bruno: Comprendo que te sientas solo y admiro que quieras cambiar. No intentes dejar el móvil en un solo día: sería demasiado difícil. Empieza poco a poco. Te aconsejo que lo apagues una hora antes de dormir y que lo dejes fuera de tu habitación. Compra un despertador sencillo; así no tendrás una excusa. También deberías hablar con tu padre. Yo que tú, le explicaría con calma lo que sientes y le propondría un horario. Para no estar solo, ¿por qué no te apuntas a un equipo de fútbol o a un grupo de teatro? No te castigues si un día fracasas. Lo importante es que vuelvas a empezar al día siguiente. Si sigues triste, busca a un adulto de confianza o a un enfermero. ¡Ánimo! Consuelo",
+       "Barème : réponse adaptée 3, impératif et subjonctif 3, lexique et orthographe 2."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bac-espagnol-tecnicas-expresion",
+   "title": "Técnicas de expresión: comprendre, résumer et prendre la parole",
+   "theme": "Exprimer un état d’esprit et prendre la parole",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "G1",
+    "G2",
+    "GC2"
+   ],
+   "refs": [
+    "D10-P11-01"
+   ],
+   "lessons": [],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Dégager",
+     "contenu": "l’idée principale et le plan d’un texte"
+    },
+    {
+     "verbe": "Résumer",
+     "contenu": "un texte avec ses propres mots"
+    },
+    {
+     "verbe": "Préparer",
+     "contenu": "un exposé oral à partir de notes"
+    },
+    {
+     "verbe": "Réviser",
+     "contenu": "ses fautes les plus fréquentes"
+    }
+   ],
+   "situation": "Au lycée de Bongouanou, un élève connaît bien les verbes, mais son exposé est une lecture monotone et son essai n’a pas de plan. Le jury d’entraînement lui donne dix minutes de préparation. Quelle méthode transforme des idées dispersées en parole claire ?",
+   "sections": [
+    {
+     "title": "Lire un texte : El arte de escuchar",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "El arte de escuchar",
+       "text": "Hablamos mucho y escuchamos poco. En una reunión, cada uno prepara su respuesta mientras el otro todavía habla. Sin embargo, escuchar no es callarse: es intentar comprender. En primer lugar, quien escucha aprende cosas nuevas. En segundo lugar, evita conflictos, porque muchos problemas nacen de una palabra mal entendida. Una enfermera me contó que un anciano rechazaba su tratamiento. Todos creían que era terco. Ella le preguntó por qué, y descubrió que el hombre no podía leer la receta. Bastó una pregunta para resolverlo todo. Por eso, antes de contestar, deberíamos contar hasta tres. El silencio también es una forma de respeto."
+      },
+      {
+       "type": "p",
+       "text": "Plan du texte : thèse (écouter, c’est comprendre), deux arguments annoncés (en primer lugar, en segundo lugar), un exemple (l’infirmière), une conclusion (por eso). Les connecteurs dessinent le plan."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique de l’analyse",
+       "rows": [
+        [
+         "Español",
+         "Français",
+         "Exemple"
+        ],
+        [
+         "el tema",
+         "le thème",
+         "El tema es la escucha."
+        ],
+        [
+         "la idea principal",
+         "l’idée principale",
+         "Busca la idea principal."
+        ],
+        [
+         "el párrafo",
+         "le paragraphe",
+         "El texto tiene un párrafo."
+        ],
+        [
+         "resumir",
+         "résumer",
+         "Resume el texto."
+        ],
+        [
+         "el autor, la autora",
+         "l’auteur, l’autrice",
+         "La autora critica el ruido."
+        ],
+        [
+         "subrayar",
+         "souligner",
+         "Subraya las palabras clave."
+        ],
+        [
+         "destacar",
+         "mettre en valeur, faire ressortir",
+         "Quiero destacar un punto."
+        ],
+        [
+         "terco, -a",
+         "têtu, têtue",
+         "Es un hombre terco."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Largo signifie « long », et non « large » (ancho). Constipado signifie « enrhumé ». Ces faux amis faussent souvent la compréhension."
+      }
+     ]
+    },
+    {
+     "title": "Comprendre et résumer",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Trouver l’idée principale",
+       "items": [
+        "Lis le titre, la première et la dernière phrase.",
+        "Repère les mots répétés et les connecteurs.",
+        "Sépare les arguments des exemples.",
+        "Écris une phrase : El texto trata de… El autor defiende que…",
+        "Vérifie que ta phrase couvre tout le texte, pas un seul détail."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Résumer le texte « El arte de escuchar »",
+       "text": "Résume en deux phrases le texte ci-dessus.",
+       "items": [
+        "Idée principale : écouter, c’est chercher à comprendre l’autre.",
+        "Arguments : on apprend, on évite des conflits. L’exemple de l’infirmière n’est pas indispensable.",
+        "Résumé : El autor defiende que escuchar significa intentar comprender. Según él, esta actitud nos enseña cosas nuevas y evita conflictos."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un résumé ne recopie pas des phrases et n’ajoute pas ton opinion. Écris el autor afirma que…, jamais yo pienso que…"
+      },
+      {
+       "type": "tableau",
+       "title": "Des verbes pour rendre compte d’un texte",
+       "rows": [
+        [
+         "Verbe",
+         "Sens"
+        ],
+        [
+         "afirma que, sostiene que",
+         "il affirme, il soutient que"
+        ],
+        [
+         "critica, denuncia",
+         "il critique, il dénonce"
+        ],
+        [
+         "compara … con …",
+         "il compare … avec …"
+        ],
+        [
+         "propone que + subjonctif",
+         "il propose que"
+        ],
+        [
+         "pone de relieve",
+         "il met en relief"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Prendre la parole",
+     "blocks": [
+      {
+       "type": "figure",
+       "text": "Préparer un exposé en dix minutes : comprendre le sujet, chercher trois idées, choisir un ordre, noter des mots-clés, s’entraîner à voix haute.",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Comprender el tema"
+         },
+         {
+          "label": "Buscar tres ideas"
+         },
+         {
+          "label": "Ordenarlas"
+         },
+         {
+          "label": "Anotar palabras clave"
+         },
+         {
+          "label": "Ensayar en voz alta"
+         }
+        ]
+       }
+      },
+      {
+       "type": "tableau",
+       "title": "Les phrases d’un exposé",
+       "rows": [
+        [
+         "Moment",
+         "En español"
+        ],
+        [
+         "Commencer",
+         "Voy a hablar de… / Mi exposición trata de…"
+        ],
+        [
+         "Annoncer le plan",
+         "Primero… Después… Por último…"
+        ],
+        [
+         "Passer à une autre idée",
+         "En cuanto a… / Pasemos a…"
+        ],
+        [
+         "Donner un exemple",
+         "Un ejemplo claro es…"
+        ],
+        [
+         "Rattraper une erreur",
+         "Perdón, quería decir que…"
+        ],
+        [
+         "Conclure",
+         "Para terminar, …"
+        ],
+        [
+         "Inviter à questionner",
+         "¿Tenéis alguna pregunta?"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Des notes au discours",
+       "text": "Notas: « agua — escasa — mujeres caminan — bomba — cuidar ». Construye tres frases.",
+       "items": [
+        "Voy a hablar del agua, que es escasa en algunos pueblos.",
+        "Muchas mujeres caminan durante horas para buscarla.",
+        "Una bomba cambia su vida, pero es necesario que todos la cuiden."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Des notes sont des mots, pas des phrases. Si tu écris tout, tu liras et tu perdras le contact avec ton public."
+      }
+     ]
+    },
+    {
+     "title": "Écrire et se relire",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Réviser sa copie en cinq passages",
+       "items": [
+        "Verbes : la terminaison correspond-elle au sujet et au temps ?",
+        "Accords : article, nom et adjectif ont-ils même genre et même nombre ?",
+        "Ser, estar, haber : le bon verbe pour la bonne idée ?",
+        "Mode : subjonctif après quiero que, no creo que, para que ?",
+        "Signes : accents, ñ, ¿ et ¡ sont-ils présents ?"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Corriger une phrase",
+       "text": "Corrige: « Mis hermanas esta muy cansado, porque ayer trabajan mucho. »",
+       "items": [
+        "Mis hermanas demande le pluriel : están.",
+        "L’adjectif est féminin pluriel : cansadas.",
+        "Ayer situe l’action dans le passé : trabajaron.",
+        "Réponse : Mis hermanas están muy cansadas, porque ayer trabajaron mucho."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Des connecteurs pour chaque étape",
+       "rows": [
+        [
+         "Étape",
+         "Connecteurs"
+        ],
+        [
+         "Ordonner",
+         "en primer lugar, en segundo lugar, por último"
+        ],
+        [
+         "Ajouter",
+         "además, asimismo"
+        ],
+        [
+         "Opposer",
+         "sin embargo, en cambio, no obstante"
+        ],
+        [
+         "Expliquer",
+         "es decir, ya que"
+        ],
+        [
+         "Conclure",
+         "en resumen, por lo tanto"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "L’idée principale couvre tout le texte ; l’exemple l’illustre.",
+    "Un résumé est fidèle, court, reformulé et sans opinion personnelle.",
+    "À l’oral, note des mots-clés et annonce ton plan.",
+    "Propone que, comme quiere que, demande le subjonctif.",
+    "Relis cinq fois, avec un seul objectif à chaque passage."
+   ],
+   "glossaire": [
+    {
+     "mot": "Resumen",
+     "sens": "Résumé."
+    },
+    {
+     "mot": "Palabra clave",
+     "sens": "Mot-clé."
+    },
+    {
+     "mot": "Falso amigo",
+     "sens": "Mot proche du français mais de sens différent."
+    },
+    {
+     "mot": "Ensayar",
+     "sens": "S’entraîner, répéter avant une présentation."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "espagnol-tecnicas-expresion-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Que contient un bon résumé ?",
+     "options": [
+      "L’idée principale et les arguments, reformulés",
+      "Mon opinion sur le texte",
+      "Les phrases du texte, recopiées l’une après l’autre"
+     ],
+     "feedback": "Un résumé est fidèle mais reformulé, et il ne juge pas le texte.",
+     "answer": 0
+    },
+    {
+     "id": "espagnol-tecnicas-expresion-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec un seul mot : Mi exposición trata ___ la música.",
+     "answer": "de",
+     "feedback": "Tratar de signifie « porter sur, traiter de »."
+    },
+    {
+     "id": "espagnol-tecnicas-expresion-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« Largo » signifie « large ».",
+     "answer": 1,
+     "feedback": "Largo signifie « long ». Large se dit ancho."
+    },
+    {
+     "id": "espagnol-tecnicas-expresion-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Quel connecteur introduit une conclusion ?",
+     "options": [
+      "en primer lugar",
+      "en resumen",
+      "además"
+     ],
+     "feedback": "En resumen annonce une synthèse. En primer lugar ouvre une liste, además ajoute.",
+     "answer": 1
+    },
+    {
+     "id": "espagnol-tecnicas-expresion-5",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Corrige la forme verbale, en un mot : « Ayer mis amigos trabajan mucho » → Ayer mis amigos ___ mucho.",
+     "answer": "trabajaron",
+     "feedback": "Ayer appelle l’indefinido : trabajaron, troisième personne du pluriel."
+    },
+    {
+     "id": "espagnol-tecnicas-expresion-6",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Tu te trompes pendant un exposé. Que dis-tu ?",
+     "options": [
+      "¡Enhorabuena!",
+      "Lo siento mucho, adiós a todos.",
+      "Perdón, quería decir que…"
+     ],
+     "feedback": "Cette formule permet de corriger et de poursuivre calmement.",
+     "answer": 2
+    },
+    {
+     "id": "espagnol-tecnicas-expresion-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« Es decir » sert à reformuler ou à expliquer.",
+     "answer": 0,
+     "feedback": "Es decir signifie « c’est-à-dire »."
+    },
+    {
+     "id": "espagnol-tecnicas-expresion-8",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Quelle phrase rend compte d’un texte sans donner son avis ?",
+     "options": [
+      "La autora sostiene que el ruido es peligroso.",
+      "Yo creo que la autora se equivoca.",
+      "Me encanta este texto porque defiende el silencio."
+     ],
+     "feedback": "Sostiene que attribue l’idée à l’autrice. Les deux autres phrases expriment un avis personnel.",
+     "answer": 0
+    },
+    {
+     "id": "espagnol-tecnicas-expresion-9",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Conjugue au mode qui convient, en un mot : El autor propone que nosotros (escuchar) ___ más.",
+     "answer": "escuchemos",
+     "feedback": "Proponer que + subjonctif : escuchemos."
+    },
+    {
+     "id": "espagnol-tecnicas-expresion-10",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Lee: « Un anciano rechazaba su tratamiento. Todos creían que era terco, pero no podía leer la receta. » ¿Qué muestra el ejemplo?",
+     "options": [
+      "Los ancianos son tercos.",
+      "Hay que preguntar antes de juzgar.",
+      "Las recetas de los médicos son inútiles."
+     ],
+     "feedback": "Pero renverse le jugement : la cause réelle n’était pas l’entêtement.",
+     "answer": 1
+    },
+    {
+     "id": "espagnol-tecnicas-expresion-11",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "¿Qué frase es totalmente correcta?",
+     "options": [
+      "Mis primas son cansadas porque trabajaron ayer.",
+      "Mis primas están cansados porque trabajan ayer.",
+      "Mis primas están cansadas porque trabajaron ayer."
+     ],
+     "feedback": "État passager : estar ; féminin pluriel : cansadas ; ayer : indefinido.",
+     "answer": 2
+    },
+    {
+     "id": "espagnol-tecnicas-expresion-12",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Complète avec le connecteur d’opposition en deux mots qui commence par « en » : Mi hermano habla mucho; yo, ___, prefiero escuchar.",
+     "answer": "en cambio",
+     "feedback": "En cambio oppose deux personnes ou deux situations. Il signifie « en revanche »."
+    },
+    {
+     "id": "espagnol-tecnicas-expresion-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Prepara una exposición de un minuto sobre « La amistad ». Escribe primero cinco palabras clave y después un texto de unas 100 palabras con introducción, dos ideas, un ejemplo y una conclusión.",
+     "solution": [
+      "Palabras clave : confianza, ayuda, verdad, ejemplo, tiempo.",
+      "Voy a hablar de la amistad. Primero explicaré por qué es importante y después daré un ejemplo.",
+      "En primer lugar, un amigo nos da confianza en los momentos difíciles.",
+      "En segundo lugar, nos dice la verdad, aunque no nos guste.",
+      "Un ejemplo claro es mi amiga Rose, que me ayudó cuando perdí mis cuadernos.",
+      "Para terminar, creo que la amistad necesita tiempo y respeto. ¿Tenéis alguna pregunta?",
+      "Vérifie : plan annoncé, mots-clés réutilisés, aunque + subjonctif pour une éventualité."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 70,
+    "contexte": "Lee el texto. « Cada año, las lluvias se llevan una parte del camino que une dos barrios de una ciudad inventada, Río Claro. Durante mucho tiempo, los vecinos esperaron una solución. En 2023, una carpintera propuso construir un puente de madera. Al principio nadie la creyó. Ella dibujó un plano, calculó el precio y pidió a cada familia una hora de trabajo. En primer lugar, reunió a los jóvenes; después, convenció a los comerciantes, que ofrecieron la madera. El puente se terminó en seis semanas. No es bonito, dice ella, pero nos ha enseñado que un barrio puede cambiar cuando sus habitantes se escuchan. »",
+    "questions": [
+     {
+      "text": "¿Cuál es la idea principal? Elige y justifica: a) La madera es mejor que la piedra. b) La cooperación permite resolver un problema común. c) Las lluvias destruyen todas las ciudades.",
+      "points": 3,
+      "solution": [
+       "b) La cooperación permite resolver un problema común.",
+       "El texto cuenta cómo cada grupo participa y termina con la lección de la carpintera."
+      ]
+     },
+     {
+      "text": "Resume el texto en unas 40 palabras, sin copiar frases enteras.",
+      "points": 5,
+      "solution": [
+       "Exemple : Las lluvias cortaban el camino entre dos barrios. Una carpintera propuso construir un puente y organizó la ayuda de las familias, los jóvenes y los comerciantes. La obra, acabada en seis semanas, demostró la fuerza de la cooperación.",
+       "Barème : idée principale 2, étapes utiles 2, reformulation et langue 1."
+      ]
+     },
+     {
+      "text": "Corrige cada error: a) El puente es construido cerca del río y esta sólido. b) No creo que es fácil. c) Las vecinas estaban contento. d) Quiero que tú vienes.",
+      "points": 4,
+      "solution": [
+       "a) El puente está construido cerca del río y es sólido.",
+       "b) No creo que sea fácil.",
+       "c) Las vecinas estaban contentas.",
+       "d) Quiero que tú vengas."
+      ]
+     },
+     {
+      "text": "Prepara tu intervención (unas 130 palabras) para una reunión del barrio: « ¿Cómo podemos mejorar nuestro barrio juntos? » Saluda, anuncia tu plan, da dos propuestas, una objeción y una conclusión.",
+      "points": 8,
+      "solution": [
+       "Exemple : Buenas tardes a todos. Voy a hablar de nuestro barrio y de lo que podemos hacer juntos. Primero propondré dos ideas y después responderé a una objeción. En primer lugar, propongo que limpiemos la plaza un sábado al mes. Si cada familia trae una escoba, terminaremos en dos horas. En segundo lugar, sería útil crear un grupo de apoyo escolar. Los alumnos mayores podríamos ayudar a los más pequeños en matemáticas y en lectura. Algunos dirán que nadie tiene tiempo. Es verdad que todos trabajamos mucho. Sin embargo, no pido un día entero, sino una hora. Para terminar, quiero recordar que un barrio limpio y unido protege también a nuestros hijos. Espero que participen. ¿Tienen alguna pregunta? Muchas gracias por su atención.",
+       "Barème : plan et prise de parole 3, grammaire et modes 3, lexique et orthographe 2."
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

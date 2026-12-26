@@ -319,8 +319,8 @@
      "text": "Quel est le rôle principal des protides ?",
      "options": [
       "Construire et réparer le corps",
-      "Remplacer l’eau",
-      "Colorer les aliments"
+      "Remplacer l’eau perdue par la sueur",
+      "Faciliter le transit dans l’intestin"
      ],
      "feedback": "Les protides sont des bâtisseurs. Ils servent à former et à renouveler les muscles et les autres tissus.",
      "points": 1,
@@ -398,11 +398,11 @@
      "kind": "choice",
      "text": "Quel repas est le plus équilibré ?",
      "options": [
-      "Riz, pain et igname",
+      "Riz, pain, igname et boisson sucrée",
       "Attiéké, poisson, légumes et une orange",
-      "Alloco, frites et boisson sucrée"
+      "Alloco, frites, beignets et une orange"
      ],
-     "feedback": "Il réunit un aliment énergétique, un bâtisseur et des protecteurs. Les deux autres repas manquent surtout de bâtisseurs et de protecteurs.",
+     "feedback": "Il réunit un aliment énergétique, un bâtisseur et des protecteurs. Les deux autres repas ne contiennent presque pas de bâtisseurs.",
      "points": 1,
      "answer": 1
     },
@@ -412,8 +412,8 @@
      "kind": "choice",
      "text": "Un aliment ne change pas la couleur de l’eau iodée, mais il donne un précipité rouge brique avec la liqueur de Fehling à chaud. Que peut-on conclure ?",
      "options": [
-      "Il contient de l’amidon et des protides",
-      "Il ne contient aucun glucide",
+      "Il contient de l’amidon, mais aucun sucre comme le glucose",
+      "Il contient des protides et des lipides, sans aucun glucide",
       "Il contient un sucre comme le glucose, sans amidon visible"
      ],
      "feedback": "Le test à l’eau iodée est négatif pour l’amidon. Le précipité rouge brique indique un sucre comme le glucose.",
@@ -865,8 +865,8 @@
      "kind": "choice",
      "text": "On mélange de l’amidon et de la salive bouillie à 37 °C. Après 30 minutes, l’eau iodée donne un bleu-violet. Pourquoi ?",
      "options": [
-      "La salive ne contient jamais d’enzyme",
-      "L’amidon s’est transformé en glucose",
+      "L’enzyme a transformé tout l’amidon en glucose",
+      "L’enzyme n’agit qu’à une température de 100 °C",
       "L’ébullition a détruit l’enzyme de la salive"
      ],
      "feedback": "Le bleu-violet montre que l’amidon est toujours là. L’enzyme, détruite par la chaleur, n’a pas agi.",
@@ -903,9 +903,9 @@
      "kind": "choice",
      "text": "À quoi servent les nombreuses villosités de l’intestin grêle ?",
      "options": [
-      "À broyer les aliments",
+      "À broyer les gros morceaux d’aliments",
       "À augmenter la surface d’absorption",
-      "À fabriquer la bile",
+      "À fabriquer la bile qui disperse les graisses",
       "À stocker les selles"
      ],
      "feedback": "Plus la surface d’échange est grande, plus les nutriments passent vite dans le sang et la lymphe.",
@@ -1320,9 +1320,9 @@
      "kind": "choice",
      "text": "Quel est le rôle principal des leucocytes ?",
      "options": [
-      "Transporter le dioxygène",
+      "Transporter le dioxygène vers les organes",
       "Former les filaments de fibrine",
-      "Digérer les aliments",
+      "Transporter les nutriments vers le foie",
       "Défendre l’organisme contre les microbes"
      ],
      "feedback": "Les globules blancs participent à la défense de l’organisme.",
@@ -1401,9 +1401,9 @@
      "kind": "choice",
      "text": "Une analyse indique 60 000 plaquettes par mm³ pour un intervalle habituel de 150 000 à 400 000. Quel risque peut-on craindre ?",
      "options": [
-      "Un manque de dioxygène uniquement",
+      "Une défense plus faible contre les microbes",
       "Des saignements plus difficiles à arrêter",
-      "Une digestion plus lente"
+      "Un transport plus lent du dioxygène"
      ],
      "feedback": "Les plaquettes participent à l’arrêt des saignements. Leur nombre est ici trop faible, un médecin doit être consulté.",
      "points": 1,
@@ -2848,8 +2848,8 @@
      "text": "Une élève pense être enceinte. Quelle est la meilleure première démarche ?",
      "options": [
       "En parler à un adulte de confiance et aller au centre de santé",
-      "Attendre plusieurs mois en secret",
-      "Prendre un produit conseillé sur un réseau social"
+      "Attendre plusieurs mois en secret pour voir si les règles reviennent",
+      "Prendre sans avis médical un produit conseillé sur un réseau social"
      ],
      "feedback": "Un professionnel peut faire un test, écouter et organiser un suivi. Attendre ou prendre un produit inconnu augmente les risques.",
      "points": 1,
@@ -2917,8 +2917,8 @@
      "text": "Un garçon affirme : « Si mon amie prend la pilule, nous n’avons aucun risque. » Quelle réponse est exacte ?",
      "options": [
       "La pilule réduit le risque de grossesse mais ne protège pas des IST",
-      "La pilule protège de tout",
-      "La pilule protège des IST mais pas d’une grossesse"
+      "La pilule protège à la fois d’une grossesse et de toutes les IST",
+      "La pilule protège des IST mais elle n’agit pas sur le risque de grossesse"
      ],
      "feedback": "La pilule agit surtout sur l’ovulation. Elle ne fait pas barrière aux microbes, contrairement au préservatif.",
      "points": 2,
@@ -2930,9 +2930,9 @@
      "kind": "choice",
      "text": "Quelqu’un promet un téléphone à une élève en échange d’un rapport sexuel. Que doit-elle savoir ?",
      "options": [
-      "Un cadeau accepté l’oblige à dire oui",
+      "Si elle a déjà accepté le cadeau, elle n’a plus le droit de changer d’avis",
       "Elle a le droit de refuser et peut demander de l’aide à un adulte de confiance",
-      "Elle doit garder le secret pour ne pas avoir de problème"
+      "Elle doit garder le secret, car en parler lui attirerait des ennuis"
      ],
      "feedback": "Personne ne peut acheter un consentement. Parler à un adulte de confiance permet d’être protégé.",
      "points": 2,
@@ -3308,7 +3308,7 @@
      "kind": "choice",
      "text": "Laquelle de ces situations peut transmettre le VIH ?",
      "options": [
-      "Serrer la main d’une personne séropositive",
+      "Serrer la main ou embrasser la joue d’une personne séropositive",
       "Se faire piquer par un moustique",
       "Utiliser une lame souillée par le sang d’une autre personne",
       "S’asseoir sur le même banc"
@@ -3363,7 +3363,7 @@
      "options": [
       "Il est trop tôt, il faudra refaire le test",
       "L’infection est exclue de façon certaine",
-      "La personne est protégée pour toujours"
+      "La personne est désormais protégée du virus"
      ],
      "feedback": "L’organisme n’a pas encore produit de signes détectables. Un soignant fixe la date d’un nouveau test.",
      "points": 1,
@@ -3725,7 +3725,7 @@
       },
       {
        "type": "p",
-       "text": "Dans les régions très pluvieuses, l’eau emporte une partie des sels minéraux. Les sols y sont souvent acides. Beaucoup de plantes cultivées préfèrent un sol faiblement acide à neutre."
+       "text": "Dans les régions très pluvieuses, l’eau emporte une partie des sels minéraux. Les sols y sont souvent acides. Beaucoup de plantes cultivées préfèrent un sol faiblement acide à neutre. D’autres, comme l’ananas, supportent un sol plus acide."
       },
       {
        "type": "exemple",
@@ -3880,7 +3880,7 @@
      "options": [
       "Prendre des tubes de tailles différentes",
       "Utiliser la même masse de terre et le même volume d’eau",
-      "Verser plus d’eau sur le sol argileux"
+      "Verser plus d’eau sur le sol qui la laisse passer lentement"
      ],
      "feedback": "On ne change qu’une condition à la fois, ici la nature du sol. Sinon, on ne sait pas d’où vient la différence.",
      "points": 2,
@@ -4364,9 +4364,9 @@
      "kind": "choice",
      "text": "Un sol manque d’azote mais il est riche en potassium. On ajoute seulement du potassium. Que devient la récolte ?",
      "options": [
-      "Elle double à coup sûr",
+      "Elle augmente, car le potassium remplace l’azote",
       "Elle reste limitée par le manque d’azote",
-      "Le potassium se transforme en azote"
+      "Elle augmente autant qu’avec un engrais complet"
      ],
      "feedback": "L’élément qui manque le plus limite la croissance. Un autre élément ne le remplace pas.",
      "points": 1,
@@ -4387,7 +4387,7 @@
      "kind": "choice",
      "text": "Pourquoi alterner le maïs et le niébé sur une parcelle ?",
      "options": [
-      "Le niébé supprime tout besoin d’eau",
+      "Le niébé et le maïs ont exactement les mêmes besoins",
       "Le maïs fixe l’azote de l’air pour le niébé",
       "Les restes du niébé enrichissent le sol en azote"
      ],
@@ -4685,7 +4685,7 @@
       {
        "type": "definition",
        "title": "Amendement",
-       "text": "C’est un apport qui améliore surtout les propriétés du sol, comme sa structure ou son pH. La chaux corrige l’acidité et le compost apporte de l’humus."
+       "text": "C’est un apport qui améliore surtout les propriétés du sol, comme sa structure ou son pH. La chaux est basique : elle fait monter le pH d’un sol trop acide. Le compost apporte de l’humus."
       },
       {
        "type": "definition",
@@ -4722,6 +4722,10 @@
          "Plus d’humus, meilleure structure et rétention d’eau"
         ]
        ]
+      },
+      {
+       "type": "p",
+       "text": "Avant d’apporter de la chaux, on mesure le pH du sol et on demande la dose à un technicien agricole. Un excès rendrait le sol basique. Un engrais ne corrige pas l’acidité, et certains engrais azotés l’augmentent."
       },
       {
        "type": "methode",
@@ -4789,7 +4793,7 @@
      "text": "Quel sol est le plus exposé à l’érosion par la pluie ?",
      "options": [
       "Un sol nu sur une pente",
-      "Un sol couvert d’herbe",
+      "Un sol en pente couvert d’herbe",
       "Un sol de forêt",
       "Un sol plat et paillé"
      ],
@@ -4812,9 +4816,9 @@
      "kind": "choice",
      "text": "Qu’est-ce que la jachère ?",
      "options": [
-      "Un engrais chimique",
+      "Un apport d’engrais minéral",
       "Le repos donné à une parcelle",
-      "Un labour profond",
+      "Un labour profond de la parcelle",
       "Un feu de brousse contrôlé"
      ],
      "feedback": "Pendant ce repos, la végétation revient et enrichit le sol en matière organique.",
@@ -4882,8 +4886,8 @@
      "kind": "choice",
      "text": "Quel est l’effet principal du paillage ?",
      "options": [
-      "Il augmente la pente du champ",
-      "Il remplace les racines des cultures",
+      "Il augmente le ruissellement à la surface",
+      "Il apporte surtout du sable au sol",
       "Il couvre le sol et limite l’évaporation"
      ],
      "feedback": "La paille amortit la pluie et garde l’humidité. En se décomposant, elle nourrit aussi le sol.",
@@ -4907,8 +4911,8 @@
      "text": "Un paysan brûle son champ chaque année et remarque une bonne récolte juste après, puis une baisse. Comment l’expliquer ?",
      "options": [
       "L’effet des cendres est court et l’humus manque",
-      "Le feu apporte de l’humus pour toujours",
-      "La pluie transforme les cendres en argile"
+      "Le feu crée un humus qui dure toujours",
+      "La pluie transforme peu à peu les cendres en argile"
      ],
      "feedback": "L’effet des cendres est court. Le feu détruit la matière organique et laisse le sol nu.",
      "points": 2,
