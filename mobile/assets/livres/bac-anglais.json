@@ -367,7 +367,7 @@
      "options": [
       "Parents work longer hours.",
       "Children buy snacks.",
-      "Snacks are cheap."
+      "Snacks are cheaper than meals."
      ],
      "feedback": "So introduit la conséquence. Ce qui précède so est la cause.",
      "answer": 0
@@ -388,7 +388,7 @@
      "points": 2,
      "text": "Choose the best main idea for: « Many families moved to town. Meals became shorter. Now some of them cook together on Sundays to stay close. »",
      "options": [
-      "Sunday is the best day to cook.",
+      "Sunday is the best day to cook because nobody has to work then.",
       "City life has changed family meals, and families are adapting.",
       "Many families moved to town."
      ],
@@ -400,7 +400,7 @@
      "niveau": 3,
      "kind": "choice",
      "points": 2,
-     "text": "Which sentence is correct?",
+     "text": "Which sentence correctly expresses « Je le connais depuis dix ans »?",
      "options": [
       "I know him since ten years.",
       "I have known him since ten years.",
@@ -799,7 +799,7 @@
      "options": [
       "a future obligation",
       "regret or reproach about the past",
-      "a permission"
+      "a permission given to someone today"
      ],
      "feedback": "Should have + participe passé juge une action passée : tu aurais dû voter, mais tu ne l’as pas fait.",
      "answer": 1
@@ -853,7 +853,7 @@
      "text": "Which sentence is the most polite way to disagree?",
      "options": [
       "I’m afraid I can’t agree with that point.",
-      "You are wrong and you know it.",
+      "You are completely wrong and you know it.",
       "That is a stupid idea."
      ],
      "feedback": "I’m afraid atténue le désaccord et la phrase vise l’argument, non la personne.",
@@ -889,7 +889,7 @@
      "points": 2,
      "text": "In « I don’t need a favour. Equal access is a right », what is the speaker’s argument?",
      "options": [
-      "The clerk was rude.",
+      "The clerk was rude and must be punished quickly.",
       "Favours are illegal.",
       "Access must not depend on someone’s kindness."
      ],
@@ -1316,7 +1316,7 @@
      "niveau": 2,
      "kind": "choice",
      "points": 1,
-     "text": "Choose the correct sentence.",
+     "text": "Which sentence correctly expresses « de plus en plus cher »?",
      "options": [
       "Food is becoming more expensive and expensive.",
       "Food is becoming the more expensive.",
@@ -2252,7 +2252,7 @@
      "text": "Choose the right meaning of « to waste energy ».",
      "options": [
       "gaspiller de l’énergie",
-      "produire de l’énergie",
+      "économiser de l’énergie",
       "mesurer l’énergie"
      ],
      "feedback": "Waste s’oppose à save, économiser.",
@@ -2814,7 +2814,7 @@
      "text": "An engineer says: « Difficulties exist, and I don’t hide them. But Africa is not one story. » What is her intention?",
      "options": [
       "To deny every difficulty.",
-      "To complain about foreign journalists.",
+      "To complain about the work of foreign journalists.",
       "To give a balanced view of the continent."
      ],
      "feedback": "Elle concède les difficultés, puis refuse une image unique : son propos est équilibré.",
@@ -3313,7 +3313,7 @@
      "points": 2,
      "text": "Which sentence is the most accurate report of a survey of 50 students in Daloa?",
      "options": [
-      "Ivorians want better buses.",
+      "According to this survey, most Ivorians want better buses today.",
       "All students in Daloa want better buses.",
       "Forty of the 50 students surveyed in Daloa want better buses."
      ],
@@ -3817,7 +3817,7 @@
      "options": [
       "A misunderstanding about the role of greetings.",
       "Emma wanted to insult the shopkeeper.",
-      "Shopkeepers dislike foreign visitors."
+      "Shopkeepers in this town dislike all foreign visitors."
      ],
      "feedback": "L’usage diffère d’un lieu à l’autre. Rien ne prouve une intention blessante ni une hostilité générale.",
      "answer": 0
