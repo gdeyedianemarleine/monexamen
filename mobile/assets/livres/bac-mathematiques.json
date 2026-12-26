@@ -894,33 +894,27 @@
        "rows": [
         [
          "x",
-         "−∞",
-         "",
+         "]−∞ ; −1[",
          "−1",
-         "",
+         "]−1 ; 1[",
          "1",
-         "",
-         "+∞"
+         "]1 ; +∞["
         ],
         [
          "f′(x)",
-         "",
          "+",
          "0",
          "−",
          "0",
-         "+",
-         ""
+         "+"
         ],
         [
          "f(x)",
-         "−∞",
-         "monte",
+         "monte depuis −∞",
          "3",
          "descend",
          "−1",
-         "monte",
-         "+∞"
+         "monte vers +∞"
         ]
        ],
        "title": "Tableau de variation de f(x) = x³ − 3x + 1"
@@ -2016,7 +2010,7 @@
      "contenu": "si un jeu est favorable, équitable ou défavorable"
     }
    ],
-   "situation": "Au marché de Gouro, à Treichville, Koffi propose un jeu : on tire un jeton et on gagne ou on perd une somme. Il affirme que « tout le monde peut gagner ». Avant d’y mettre son argent de poche, Mariam veut calculer ce que ce jeu rapporte en moyenne à un joueur qui y revient souvent.",
+   "situation": "Au marché Gouro d’Adjamé, Koffi propose un jeu : on tire un jeton et on gagne ou on perd une somme. Il affirme que « tout le monde peut gagner ». Avant d’y mettre son argent de poche, Mariam veut calculer ce que ce jeu rapporte en moyenne à un joueur qui y revient souvent.",
    "sections": [
     {
      "title": "Loi de probabilité",
@@ -2350,7 +2344,7 @@
    ],
    "evaluation": {
     "minutes": 50,
-    "contexte": "Au marché de Gouro, Koffi propose de tirer un jeton au hasard dans un sac de 10 jetons indiscernables. Un jeton est doré, 3 sont verts et 6 sont gris. Un joueur mise 200 F. Il reçoit 1 700 F avec le jeton doré, 500 F avec un jeton vert et rien avec un gris. X est le gain algébrique du joueur, en francs.",
+    "contexte": "Au marché Gouro d’Adjamé, Koffi propose de tirer un jeton au hasard dans un sac de 10 jetons indiscernables. Un jeton est doré, 3 sont verts et 6 sont gris. Un joueur mise 200 F. Il reçoit 1 700 F avec le jeton doré, 500 F avec un jeton vert et rien avec un gris. X est le gain algébrique du joueur, en francs.",
     "questions": [
      {
       "text": "Justifie que X prend les valeurs 1 500, 300 et −200.",
@@ -3984,9 +3978,9 @@
      "id": "a-exponentielle-8",
      "niveau": 2,
      "kind": "boolean",
-     "text": "La limite de x − eˣ en +∞ est −∞.",
+     "text": "La limite de x − eˣ en +∞ est +∞.",
      "points": 1,
-     "answer": 0,
+     "answer": 1,
      "feedback": "x − eˣ = x(1 − eˣ/x). Or eˣ/x tend vers +∞, donc la parenthèse tend vers −∞ et le produit vers −∞."
     },
     {
@@ -6380,10 +6374,10 @@
      "id": "cd-limites-8",
      "niveau": 2,
      "kind": "boolean",
-     "text": "La limite de x + sin x en +∞ est +∞.",
+     "text": "Comme sin x n’a pas de limite en +∞, x + sin x n’a pas de limite en +∞.",
      "points": 1,
-     "answer": 0,
-     "feedback": "x + sin x ≥ x − 1, et x − 1 tend vers +∞. Le théorème de comparaison donne le résultat."
+     "answer": 1,
+     "feedback": "x + sin x ≥ x − 1, et x − 1 tend vers +∞. Par comparaison, x + sin x tend vers +∞."
     },
     {
      "id": "cd-limites-9",
@@ -9653,9 +9647,9 @@
      "id": "c-coniques-4",
      "niveau": 1,
      "kind": "boolean",
-     "text": "Pour tout point M de l’ellipse d’équation x²/49 + y²/16 = 1, la somme des distances de M aux deux foyers vaut 14.",
+     "text": "Pour tout point M de l’ellipse d’équation x²/49 + y²/16 = 1, la somme des distances de M aux deux foyers vaut 7.",
      "points": 1,
-     "answer": 0,
+     "answer": 1,
      "feedback": "a = 7 et la définition bifocale donne MF + MF′ = 2a = 14."
     },
     {
@@ -10645,10 +10639,10 @@
      "id": "cd-exponentielles-8",
      "niveau": 2,
      "kind": "boolean",
-     "text": "La fonction x ↦ 0,8ˣ est décroissante sur ℝ.",
+     "text": "La fonction x ↦ 0,8ˣ est croissante sur ℝ.",
      "points": 1,
-     "answer": 0,
-     "feedback": "Sa dérivée est (ln 0,8) × 0,8ˣ. Comme 0 < 0,8 < 1, ln 0,8 est négatif et la dérivée aussi."
+     "answer": 1,
+     "feedback": "Sa dérivée est (ln 0,8) × 0,8ˣ. Comme 0 < 0,8 < 1, ln 0,8 est négatif : la fonction est décroissante."
     },
     {
      "id": "cd-exponentielles-9",
@@ -11319,7 +11313,7 @@
        "type": "tableau",
        "rows": [
         [
-         "",
+         "Suite",
          "Arithmétique, raison r",
          "Géométrique, raison q"
         ],
@@ -11995,10 +11989,10 @@
      "id": "c-isometries-7",
      "niveau": 2,
      "kind": "boolean",
-     "text": "La composée de deux antidéplacements est un déplacement.",
+     "text": "La composée de deux antidéplacements est un antidéplacement.",
      "points": 1,
-     "answer": 0,
-     "feedback": "Chaque antidéplacement change un angle orienté en son opposé. Deux changements de signe redonnent l’angle de départ."
+     "answer": 1,
+     "feedback": "Chaque antidéplacement change un angle orienté en son opposé. Deux changements de signe redonnent l’angle de départ : la composée est un déplacement."
     },
     {
      "id": "c-isometries-8",
@@ -14283,7 +14277,7 @@
      "contenu": "un changement de variable pour un nuage courbé"
     }
    ],
-   "situation": "Une coopérative de Soubré suit pendant six ans la surface d’une plantation d’anacarde et cherche à prévoir la suite. Trois membres tracent chacun une droite « à l’œil » dans le nuage de points et obtiennent trois prévisions différentes. Existe-t-il une droite que l’on puisse défendre devant tout le monde, et un nombre qui dise si elle est digne de confiance ?",
+   "situation": "Une coopérative de Séguéla suit pendant six ans la surface d’une plantation d’anacarde et cherche à prévoir la suite. Trois membres tracent chacun une droite « à l’œil » dans le nuage de points et obtiennent trois prévisions différentes. Existe-t-il une droite que l’on puisse défendre devant tout le monde, et un nombre qui dise si elle est digne de confiance ?",
    "sections": [
     {
      "title": "Nuage, moyennes et covariance",
@@ -14580,9 +14574,9 @@
      "id": "cd-statistique-double-2",
      "niveau": 1,
      "kind": "boolean",
-     "text": "La covariance d’une série double peut être négative.",
+     "text": "La covariance d’une série double n’est jamais négative.",
      "points": 1,
-     "answer": 0,
+     "answer": 1,
      "feedback": "Elle est négative quand y a tendance à diminuer lorsque x augmente. Seule la variance ne peut pas être négative."
     },
     {
@@ -14715,7 +14709,7 @@
    ],
    "evaluation": {
     "minutes": 55,
-    "contexte": "Données fictives. Une coopérative de Soubré relève la surface y, en hectares, d’une plantation d’anacarde pendant les années de rang x = 0, 1, 2, 3, 4, 5. Elle trouve dans l’ordre y = 20, 26, 29, 36, 41, 46.",
+    "contexte": "Données fictives. Une coopérative de Séguéla relève la surface y, en hectares, d’une plantation d’anacarde pendant les années de rang x = 0, 1, 2, 3, 4, 5. Elle trouve dans l’ordre y = 20, 26, 29, 36, 41, 46.",
     "questions": [
      {
       "text": "Calcule les coordonnées du point moyen G.",
@@ -15294,9 +15288,9 @@
      "id": "cd-equations-differentielles-8",
      "niveau": 2,
      "kind": "boolean",
-     "text": "Si f est solution de y′ = −0,5y + 3, alors f(x) tend vers 6 en +∞.",
+     "text": "Si f est solution de y′ = −0,5y + 3, alors f(x) tend vers 3 en +∞.",
      "points": 1,
-     "answer": 0,
+     "answer": 1,
      "feedback": "f(x) = 6 + Ce^(−0,5x) et e^(−0,5x) tend vers 0 : la limite est 6, quelle que soit la constante C."
     },
     {
