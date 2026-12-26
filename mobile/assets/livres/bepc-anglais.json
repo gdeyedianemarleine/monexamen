@@ -1278,7 +1278,7 @@
      "text": "Which question asks about duration?",
      "options": [
       "How long have you been a nurse?",
-      "When did you become a nurse?",
+      "When did you first become a nurse?",
       "Where do you work as a nurse?"
      ],
      "feedback": "How long interroge sur la durée. When demande un moment et where un lieu.",
@@ -1807,7 +1807,7 @@
      "points": 2,
      "text": "Read: « I wanted to fly, but the plane was too expensive, so I took the coach. » Why did the traveller take the coach?",
      "options": [
-      "Because the coach was faster.",
+      "Because the coach was faster than the plane.",
       "Because the plane cost too much.",
       "Because there was no plane."
      ],
@@ -2754,7 +2754,7 @@
      "options": [
       "There is too much noise.",
       "There is not much water in the dry season.",
-      "The school is too far."
+      "The school is too far from the village centre."
      ],
      "feedback": "But introduit l’inconvénient. Less water signifie « moins d’eau ». Quieter est un avantage.",
      "answer": 1
@@ -3206,7 +3206,7 @@
      "text": "Read: « Rita wants to study, but the school is ten kilometres away and there is no bus. » What is the obstacle?",
      "options": [
       "The distance and the lack of transport.",
-      "Rita does not like school.",
+      "Rita does not like going to school at all.",
       "Her parents refuse."
      ],
      "feedback": "But introduit l’obstacle : dix kilomètres et pas de bus. Rien n’est dit d’un refus des parents.",
@@ -3663,7 +3663,7 @@
      "text": "Which sentence means « You will be ill unless you see a doctor »?",
      "options": [
       "If you see a doctor, you will be ill.",
-      "You will see a doctor because you are ill.",
+      "You will see a doctor because you are already ill.",
       "If you don’t see a doctor, you will be ill."
      ],
      "feedback": "Unless équivaut à if … not.",
@@ -3678,7 +3678,7 @@
      "options": [
       "Check with a reliable source before sharing.",
       "Send it to ten friends quickly.",
-      "Send it, but only to your family."
+      "Send it, but only to your close family members."
      ],
      "feedback": "Pas d’auteur, pas de date et une urgence artificielle : ce sont trois signes d’un message douteux.",
      "answer": 0
