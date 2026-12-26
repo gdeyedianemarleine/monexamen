@@ -97,7 +97,8 @@ class _BookPageState extends State<BookPage> {
         .length;
     final state = bookProgress.stateOf(target);
     final scale = MediaQuery.textScalerOf(context).scale(16) / 16;
-    final tall = !wide && scale > 1.3;
+    final tall =
+        !wide && (scale > 1.3 || MediaQuery.sizeOf(context).width < 360);
     final titles =
         Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
       BookHeading(book.title, size: wide ? 30 : 23),

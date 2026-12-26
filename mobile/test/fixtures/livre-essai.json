@@ -132,12 +132,63 @@
          "watt"
         ]
        ]
+      },
+      {
+       "type": "p",
+       "title": "Poème d’essai",
+       "text": "La lumière monte sur la lagune,\nUne pirogue glisse sans bruit et sans hâte vers la rive.\n\nLe pêcheur compte ses poissons."
       }
      ]
     },
     {
      "title": "Toutes les figures du livre",
      "blocks": [
+      {
+       "type": "figure",
+       "text": "Un livre posé sur une table : le poids P et la réaction R ont la même valeur.",
+       "figure": {
+        "kind": "geometrie",
+        "points": {
+         "A": [
+          0,
+          0
+         ],
+         "B": [
+          4,
+          0
+         ],
+         "G": [
+          2,
+          0
+         ],
+         "P": [
+          2,
+          -2
+         ],
+         "R": [
+          2,
+          2
+         ]
+        },
+        "segments": [
+         "AB"
+        ],
+        "fleches": [
+         "GP",
+         "GR"
+        ],
+        "noms": {
+         "P": "P⃗",
+         "R": "F′"
+        },
+        "mesures": [
+         {
+          "segment": "GP",
+          "text": "5 N"
+         }
+        ]
+       }
+      },
       {
        "type": "figure",
        "title": "Repères",
@@ -368,6 +419,36 @@
          {
           "centre": "O",
           "rayon": 5
+         }
+        ]
+       }
+      },
+      {
+       "type": "figure",
+       "text": "Sept étapes.",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Étape de travail numéro 1, avec une consigne un peu longue"
+         },
+         {
+          "label": "Étape de travail numéro 2, avec une consigne un peu longue"
+         },
+         {
+          "label": "Étape de travail numéro 3, avec une consigne un peu longue"
+         },
+         {
+          "label": "Étape de travail numéro 4, avec une consigne un peu longue"
+         },
+         {
+          "label": "Étape de travail numéro 5, avec une consigne un peu longue"
+         },
+         {
+          "label": "Étape de travail numéro 6, avec une consigne un peu longue"
+         },
+         {
+          "label": "Étape de travail numéro 7, avec une consigne un peu longue"
          }
         ]
        }

@@ -37,6 +37,7 @@ void main() {
       {Size size = const Size(375, 812),
       double scale = 1,
       String? page,
+      Chapter? chapter,
       List<Map<String, dynamic>> rows = const []}) async {
     t.view.physicalSize = size;
     t.view.devicePixelRatio = 1;
@@ -57,11 +58,12 @@ void main() {
             scope: LibraryScope(
                 books: [book],
                 exam: book.level,
-                series: book.level == 'BAC' ? 'C' : '',
+                series: chapter?.series.firstOrNull ??
+                    (book.level == 'BAC' ? 'C' : ''),
                 rows: rows,
                 onLesson: (r) => opened.add(r['id'])),
             book: book,
-            chapter: book.chapters.first,
+            chapter: chapter ?? book.chapters.first,
             page: page)));
     // Les réponses déjà prêtes arrivent hors du temps simulé.
     await t.runAsync(() async {});
@@ -106,7 +108,7 @@ void main() {
   }
 
   testWidgets('Tous les blocs sont rendus, chacun avec son libellé', (t) async {
-    await show(t, essai, page: 'section-0', size: const Size(375, 3200));
+    await show(t, essai, page: 'section-0', size: const Size(375, 6000));
     for (final label in [
       'Définition  Photosynthèse',
       'Propriété  Conservation',
@@ -121,8 +123,8 @@ void main() {
     }
     expect(find.byType(BookTable), findsNWidgets(2));
     expect(find.byType(CapsuleView), findsOneWidget);
-    await show(t, essai, page: 'section-1', size: const Size(375, 3200));
-    expect(find.byType(BookFigureView), findsNWidgets(6));
+    await show(t, essai, page: 'section-1', size: const Size(375, 6000));
+    expect(find.byType(BookFigureView), findsNWidgets(8));
   });
 
   testWidgets('Un mot du glossaire ouvre sa définition', (t) async {
@@ -257,6 +259,8 @@ void main() {
     expect(find.text('Progression DPFC 2026-2027, 3e, page 5'), findsWidgets);
     await tap(t, find.text('Composer un examen'));
     expect(t.widget<BookExams>(find.byType(BookExams)).chapter, c.id);
+    Navigator.of(t.element(find.byType(BookExams))).pop();
+    await t.pumpAndSettle();
 
     await show(t, essai, page: 'suite');
     expect(find.text('Ateliers'), findsNothing, reason: 'identifiant absent');
@@ -264,4 +268,30 @@ void main() {
     expect(find.text('Chapitre 2'), findsOneWidget);
     expect(find.text('1 / 6'), findsOneWidget);
   });
+
+  // Tous les livres embarqués, toutes les pages, au plus étroit et au plus grand.
+  for (final file in Directory('assets/livres')
+      .listSync()
+      .map((f) => f.path)
+      .where((p) => p.endsWith('.json'))
+      .toList()
+    ..sort()) {
+    testWidgets('Aucun débordement dans $file', (t) async {
+      final book = read(file);
+      for (final (size, scale, grow) in [
+        (const Size(320, 568), 1.6, 3),
+        (const Size(320, 568), 1.0, 1),
+        (const Size(1280, 800), 1.0, 1),
+      ]) {
+        for (final c in book.chapters) {
+          for (final p in pagesOf(c)) {
+            bookProgress.resize(grow);
+            await show(t, book,
+                size: size, scale: scale, chapter: c, page: p.id);
+            expect(t.takeException(), isNull, reason: '${c.id} ${p.id} $size');
+          }
+        }
+      }
+    }, timeout: const Timeout(Duration(minutes: 5)));
+  }
 }

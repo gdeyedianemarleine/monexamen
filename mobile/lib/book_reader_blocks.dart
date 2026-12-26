@@ -395,10 +395,35 @@ class BookBlockView extends StatelessWidget {
             BookHeading(b.title, size: 17.5),
             const SizedBox(height: 5)
           ],
-          TermText(b.text, finder),
+          if (b.text.contains('\n'))
+            _Lines(b.text, finder)
+          else
+            TermText(b.text, finder),
         ]);
     }
   }
+}
+
+/// Poème ou scène : chaque ligne reste distincte, même quand elle se replie.
+class _Lines extends StatelessWidget {
+  const _Lines(this.text, this.finder);
+  final String text;
+  final TermFinder finder;
+  @override
+  Widget build(BuildContext context) => Container(
+      padding: const EdgeInsets.fromLTRB(16, 2, 0, 2),
+      decoration: const BoxDecoration(
+          border: Border(left: BorderSide(color: Color(0xffcfc6f6), width: 3))),
+      child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+        for (final line in text.split('\n'))
+          if (line.trim().isEmpty)
+            const SizedBox(height: 16)
+          else
+            Padding(
+                padding: const EdgeInsets.only(bottom: 5),
+                child: TermText(line, finder,
+                    style: bookText.copyWith(height: 1.4)))
+      ]));
 }
 
 /// Tableau qui défile dans son cadre quand il est plus large que la page.
@@ -422,7 +447,23 @@ class _BookTableState extends State<BookTable> {
         final columns = widget.rows.first.length;
         final scale = MediaQuery.textScalerOf(context).scale(15) / 15;
         final fair = box.maxWidth / columns;
-        final cell = columns <= 2 ? fair : math.max(fair, 158 * scale);
+        // Une colonne ne coupe jamais un mot : le tableau défile plutôt.
+        final painter = TextPainter(
+            textDirection: TextDirection.ltr,
+            textScaler: MediaQuery.textScalerOf(context));
+        var word = 0.0;
+        for (final text in widget.rows.expand((r) => r)) {
+          painter
+            ..text = TextSpan(
+                text: text,
+                style: DefaultTextStyle.of(context).style.merge(
+                    const TextStyle(fontSize: 15, fontWeight: FontWeight.w800)))
+            ..layout();
+          word = math.max(word, painter.minIntrinsicWidth);
+        }
+        painter.dispose();
+        final cell = math.max(
+            columns <= 2 ? fair : math.max(fair, 158 * scale), word + 26);
         return Container(
             clipBehavior: Clip.antiAlias,
             decoration: BoxDecoration(borderRadius: BorderRadius.circular(16)),

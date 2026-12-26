@@ -471,9 +471,8 @@ class _ChapterEvaluationState extends State<ChapterEvaluation> {
       Text(test.context, style: bookText),
       for (final (i, q) in test.questions.indexed) ...[
         const SizedBox(height: 22),
-        Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
-          Expanded(child: BookHeading('Question ${i + 1}', size: 17.5)),
-          const SizedBox(width: 8),
+        Wrap(alignment: WrapAlignment.spaceBetween, spacing: 8, children: [
+          BookHeading('Question ${i + 1}', size: 17.5),
           Text(points(q.points),
               style: const TextStyle(
                   color: Color(0xff4b2fd0),

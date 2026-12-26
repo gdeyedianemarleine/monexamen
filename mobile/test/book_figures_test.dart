@@ -32,13 +32,53 @@ void main() {
 
   test('Le texte alternatif contient toutes les données', () {
     final all = figuresOf(book).map(describeFigure).toList();
-    expect(all[0], contains('7 août 1960 : Indépendance de la Côte d’Ivoire'));
-    expect(all[1], contains('Cacao : 12\u00a0500\u00a0t'));
-    expect(all[2], contains('y = 2x + 3 passe par (−2 ; −1), (3 ; 9)'));
-    expect(all[3], contains('retour à l’étape 1'));
-    expect(all[4], contains('Angle droit en A, noté BAC.'));
-    expect(all[4], contains('BC : 5 cm.'));
-    expect(all[5], contains('Cercle de centre O, de rayon 5'));
+    expect(all[1], contains('7 août 1960 : Indépendance de la Côte d’Ivoire'));
+    expect(all[2], contains('Cacao : 12\u00a0500\u00a0t'));
+    expect(all[3], contains('y = 2x + 3 passe par (−2 ; −1), (3 ; 9)'));
+    expect(all[4], contains('retour à l’étape 1'));
+    expect(all[5], contains('Angle droit en A, noté BAC.'));
+    expect(all[5], contains('BC : 5 cm.'));
+    expect(all[6], contains('Cercle de centre O, de rayon 5'));
+    expect(all[0], contains('Flèche de G vers F′.'));
+    expect(all[0], isNot(contains('Points A, B, G, P, R')));
+  });
+
+  test('Flèches et noms de points sont validés', () {
+    Book parse(Map<String, dynamic> extra) {
+      final raw =
+          jsonDecode(File('test/fixtures/livre-essai.json').readAsStringSync())
+              as Map;
+      final figure = raw['chapters'][0]['sections'][1]['blocks'][0]['figure'];
+      (figure as Map).addAll(extra);
+      return Book.parse(jsonEncode(raw));
+    }
+
+    expect(parse({}).chapters, isNotEmpty);
+    for (final bad in <Map<String, dynamic>>[
+      {
+        'fleches': ['GZ']
+      },
+      {
+        'fleches': ['GG']
+      },
+      {
+        'fleches': ['GPA']
+      },
+      {
+        'noms': {'Z': 'F'}
+      },
+      {
+        'noms': {'P': ''}
+      },
+      {
+        'noms': {'P': 'beaucoup trop long'}
+      },
+      {
+        'noms': ['P']
+      },
+    ]) {
+      expect(() => parse(bad), throwsFormatException, reason: '$bad');
+    }
   });
 
   test('Les angles codés droits le sont dans tous les livres', () {

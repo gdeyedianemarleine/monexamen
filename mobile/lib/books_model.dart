@@ -181,7 +181,9 @@ class BookBlock {
 /// courbe : curves [{label, points [[x, y]…]}], x, y (noms des axes)
 /// etapes : items [{label}] reliés par des flèches, cycle (booléen)
 /// geometrie : points {A: [x, y]}, segments ["AB"], droits ["ABC"] (angle
-/// droit en B), mesures [{segment, text}], cercles [{centre, rayon}]
+/// droit en B), mesures [{segment, text}], cercles [{centre, rayon}],
+/// noms {G: "F′"} (étiquette affichée à la place de la lettre du point),
+/// fleches ["AB"] (vecteur ou force, la pointe en B)
 class BookFigure {
   const BookFigure(this.kind, this.data);
   final String kind;
@@ -234,6 +236,16 @@ class BookFigure {
         }
         for (final s in _strings(f['droits'] ?? const [], 'droits')) {
           known(s, 3);
+        }
+        for (final s in _strings(f['fleches'] ?? const [], 'fleches')) {
+          known(s, 2);
+          _need(s[0] != s[1], 'fleches');
+        }
+        final names = f['noms'] ?? const {};
+        _need(names is Map, 'noms');
+        for (final e in (names as Map).entries) {
+          known('${e.key}', 1);
+          _need(_text(e.value, 'noms').length <= 8, 'noms');
         }
         for (final m in _maybe(f['mesures'])) {
           known(_text(m['segment'], 'segment'), 2);

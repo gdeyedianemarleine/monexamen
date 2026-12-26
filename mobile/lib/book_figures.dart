@@ -67,17 +67,24 @@ String describeFigure(BookFigure f) {
           ].join(', ')}'
       ].join('. ')}.';
     case 'geometrie':
-      final points = (d['points'] as Map).keys.join(', ');
-      final segments =
-          ((d['segments'] ?? const []) as List).map((s) => '[$s]').join(', ');
+      final names = (d['noms'] ?? const {}) as Map;
+      String name(Object? letters) =>
+          '$letters'.split('').map((l) => names[l] ?? l).join();
+      final points = (d['points'] as Map).keys.map(name).join(', ');
+      final segments = ((d['segments'] ?? const []) as List)
+          .map((s) => '[${name(s)}]')
+          .join(', ');
       return [
         'Figure de géométrie. Points $points',
         if (segments.isNotEmpty) 'Segments $segments',
         for (final a in (d['droits'] ?? const []) as List)
-          'Angle droit en ${(a as String)[1]}, noté $a',
-        for (final m in _items(f, 'mesures')) '${m['segment']} : ${m['text']}',
+          'Angle droit en ${name((a as String)[1])}, noté ${name(a)}',
+        for (final a in (d['fleches'] ?? const []) as List)
+          'Flèche de ${name((a as String)[0])} vers ${name(a[1])}',
+        for (final m in _items(f, 'mesures'))
+          '${name(m['segment'])} : ${m['text']}',
         for (final c in _items(f, 'cercles'))
-          'Cercle de centre ${c['centre']}, de rayon ${frenchNumber(c['rayon'])} sur le dessin',
+          'Cercle de centre ${name(c['centre'])}, de rayon ${frenchNumber(c['rayon'])} sur le dessin',
       ].map((s) => '$s.').join(' ');
   }
   return '';
@@ -483,6 +490,8 @@ class _Plan {
                 (e.value[0] as num).toDouble(), (e.value[1] as num).toDouble())
         },
         segments = ((d['segments'] ?? const []) as List).cast<String>(),
+        arrows = ((d['fleches'] ?? const []) as List).cast<String>(),
+        names = ((d['noms'] ?? const {}) as Map).cast<String, String>(),
         rights = ((d['droits'] ?? const []) as List).cast<String>(),
         measures = [
           for (final m in (d['mesures'] ?? const []) as List)
@@ -493,7 +502,11 @@ class _Plan {
             (c['centre'] as String, (c['rayon'] as num).toDouble())
         ];
   final Map<String, Offset> points;
-  final List<String> segments, rights;
+  final List<String> segments, arrows, rights;
+  final Map<String, String> names;
+
+  /// Tous les traits droits, fléchés ou non.
+  List<String> get lines => [...segments, ...arrows];
   final List<(String, String)> measures;
   final List<(String, double)> circles;
 
@@ -538,6 +551,21 @@ class _GeometryPainter extends CustomPainter {
       canvas.drawLine(points[s[0]]!, points[s[1]]!, line);
     }
     Offset unit(Offset v) => v.distance < 1e-6 ? Offset.zero : v / v.distance;
+    for (final a in plan.arrows) {
+      final from = points[a[0]]!, tip = points[a[1]]!;
+      final u = unit(tip - from), n = Offset(-u.dy, u.dx);
+      final head = math.min(15.0, (tip - from).distance * .45);
+      canvas.drawLine(
+          from,
+          tip - u * head * .8,
+          Paint()
+            ..color = jade
+            ..strokeWidth = 3
+            ..strokeCap = StrokeCap.round);
+      final base = tip - u * head, side = n * head * .42;
+      canvas.drawPath(Path()..addPolygon([tip, base + side, base - side], true),
+          Paint()..color = jade);
+    }
     for (final a in plan.rights) {
       final o = points[a[1]]!;
       final u = points[a[0]]! - o, v = points[a[2]]! - o;
@@ -567,7 +595,7 @@ class _GeometryPainter extends CustomPainter {
         }
       }
       // Un texte ne doit pas non plus être barré par un trait.
-      for (final s in plan.segments) {
+      for (final s in plan.lines) {
         final p = points[s[0]]!, q = points[s[1]]!;
         for (var n = 0; n <= 40; n++) {
           if (r.contains(Offset.lerp(p, q, n / 40)!)) sum += 25;
@@ -602,9 +630,12 @@ class _GeometryPainter extends CustomPainter {
     }
 
     for (final e in points.entries) {
-      canvas.drawCircle(e.value, 3.4, Paint()..color = ink);
+      // Un point ne cache pas la pointe d’une flèche.
+      if (!plan.arrows.any((a) => a[1] == e.key)) {
+        canvas.drawCircle(e.value, 3.4, Paint()..color = ink);
+      }
       var pull = Offset.zero;
-      for (final s in plan.segments) {
+      for (final s in plan.lines) {
         if (s.contains(e.key)) {
           final other = points[s[0] == e.key ? s[1] : s[0]]!;
           pull += unit(other - e.value);
@@ -613,9 +644,9 @@ class _GeometryPainter extends CustomPainter {
       var away = unit(-pull);
       if (pull.distance < .2) away = unit(e.value - centre);
       if (away == Offset.zero) away = const Offset(0, -1);
-      final text =
-          _write(e.key, scaler, color: iris, size: 17, weight: FontWeight.w800);
-      final far = scaler.scale(15);
+      final text = _write(plan.names[e.key] ?? e.key, scaler,
+          color: iris, size: 17, weight: FontWeight.w800);
+      final far = math.max(scaler.scale(15), text.width / 2 + 7);
       place(text, [
         for (final turn in [0, .5, -.5, 1, -1, 1.6, -1.6, 2.4, -2.4, math.pi])
           e.value + Offset.fromDirection(away.direction + turn, far)
