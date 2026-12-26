@@ -580,6 +580,18 @@
     {
      "verbe": "Apprécier",
      "contenu": "le bilan de l’organisation"
+    },
+    {
+     "verbe": "Schématiser",
+     "contenu": "le système des Nations unies"
+    },
+    {
+     "verbe": "Exploiter",
+     "contenu": "la Déclaration universelle des droits de l’homme"
+    },
+    {
+     "verbe": "Examiner",
+     "contenu": "les perspectives de réforme de l’ONU"
     }
    ],
    "situation": "Lors d’un club ONU au lycée de San-Pédro, quinze élèves jouent le Conseil de sécurité. Douze votent pour une intervention, deux s’abstiennent. Un seul vote contre : l’élève qui représente un membre permanent. La résolution est rejetée. « Injuste ! » protestent certains. Pourquoi cette règle existe-t-elle ?",
@@ -851,6 +863,113 @@
        "text": "Évite les jugements d’un mot : « inutile », « toute-puissante ». Donne un critère, un fait, puis une nuance."
       }
      ]
+    },
+    {
+     "title": "Schématiser l’ONU, lire la DUDH, examiner l’avenir",
+     "blocks": [
+      {
+       "type": "figure",
+       "text": "Le trajet d’une crise dans le système : un État saisit l’ONU, le Conseil de sécurité débat, il vote, le Secrétariat fait appliquer.",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Un État alerte l’ONU"
+         },
+         {
+          "label": "Le Conseil débat"
+         },
+         {
+          "label": "Le Conseil vote"
+         },
+         {
+          "label": "Le Secrétariat organise l’action"
+         }
+        ],
+        "cycle": false
+       }
+      },
+      {
+       "type": "methode",
+       "title": "Schématiser le système des Nations unies",
+       "items": [
+        "Place les six organes principaux dans des cases.",
+        "Relie l’Assemblée générale au Conseil de sécurité : elle élit les dix membres non permanents.",
+        "Relie l’Assemblée au Secrétaire général : elle le nomme sur recommandation du Conseil.",
+        "Rattache les institutions spécialisées au Conseil économique et social.",
+        "Ajoute les fonds et programmes, comme l’UNICEF ou le PNUD, sous l’Assemblée.",
+        "Termine par une légende : organe, lien d’élection, lien de coopération."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "La Déclaration de 1948 : trois familles de droits",
+       "rows": [
+        [
+         "Famille",
+         "Articles",
+         "Exemples"
+        ],
+        [
+         "Droits civils",
+         "3 à 17 surtout",
+         "vie, liberté, procès équitable, propriété"
+        ],
+        [
+         "Libertés publiques et politiques",
+         "18 à 21",
+         "pensée, expression, réunion, vote"
+        ],
+        [
+         "Droits économiques, sociaux et culturels",
+         "22 à 27",
+         "travail, santé, éducation, culture"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Exploiter la Déclaration universelle",
+       "text": "Quelle est la portée de ce texte adopté le 10 décembre 1948 ?",
+       "items": [
+        "Nature : une déclaration de l’Assemblée générale, donc un idéal commun et non un traité.",
+        "Contexte : la mémoire des crimes nazis et le début de la guerre froide. Huit États se sont abstenus, aucun n’a voté contre.",
+        "Idée centrale : les droits appartiennent à toute personne, sans distinction.",
+        "Limite : à l’origine, le texte n’est pas contraignant ; beaucoup de peuples sont encore colonisés.",
+        "Portée : il inspire des Constitutions et deux pactes internationaux adoptés en 1966."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Quelles perspectives ?",
+       "rows": [
+        [
+         "Question",
+         "Pistes débattues"
+        ],
+        [
+         "Représentation",
+         "élargir le Conseil de sécurité, donner des sièges permanents à l’Afrique"
+        ],
+        [
+         "Veto",
+         "limiter son usage en cas de crimes de masse"
+        ],
+        [
+         "Moyens",
+         "contributions payées à temps, missions mieux équipées"
+        ],
+        [
+         "Nouveaux défis",
+         "climat, pandémies, cyberattaques, Objectifs de développement durable à l’horizon 2030"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une perspective n’est pas une prédiction. Présente-la comme une piste, avec sa condition : ici, l’accord des États."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -982,6 +1101,20 @@
      "feedback": "180 × 2 ÷ 3 = 120."
     },
     {
+     "id": "onu-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quelle affirmation décrit correctement la Déclaration universelle des droits de l’homme en 1948 ?",
+     "points": 1,
+     "options": [
+      "Un traité signé et ratifié par tous les États",
+      "Une résolution du Conseil de sécurité",
+      "Une déclaration de l’Assemblée générale fixant un idéal commun"
+     ],
+     "answer": 2,
+     "feedback": "Elle proclame des droits. Les pactes de 1966 leur donnent ensuite une forme de traité."
+    },
+    {
      "id": "onu-10",
      "niveau": 3,
      "kind": "choice",
@@ -1034,6 +1167,19 @@
       "Explication : ses troupes, son budget et ses décisions viennent des États membres.",
       "Exemple : pendant la guerre froide, les vetos paralysent souvent le Conseil de sécurité.",
       "Nuance : quand les États s’accordent, une opération comme l’ONUCI, de 2004 à 2017, peut accompagner une sortie de crise."
+     ]
+    },
+    {
+     "id": "onu-15",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Examine deux perspectives de réforme de l’ONU et indique, pour chacune, l’obstacle principal.",
+     "points": 4,
+     "solution": [
+      "Perspective 1 : élargir le Conseil de sécurité pour mieux représenter l’Afrique.",
+      "Obstacle : la révision de la Charte demande l’accord des cinq membres permanents.",
+      "Perspective 2 : donner des moyens plus sûrs aux missions de paix.",
+      "Obstacle : l’ONU dépend des contributions et des troupes des États."
      ]
     }
    ],
@@ -1124,6 +1270,18 @@
     {
      "verbe": "Analyser",
      "contenu": "la place du non-alignement"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "le fonctionnement de chaque bloc"
+    },
+    {
+     "verbe": "Définir",
+     "contenu": "la coexistence pacifique et la détente"
+    },
+    {
+     "verbe": "Analyser",
+     "contenu": "les facteurs et les étapes de l’effondrement du bloc de l’Est"
     }
    ],
    "situation": "Dans un grenier de Grand-Bassam, Paul trouve deux magazines de 1962. L’un titre sur la défense du « monde libre », l’autre sur la lutte contre « l’impérialisme ». Ils parlent pourtant de la même crise, à Cuba. Comment un seul événement reçoit-il deux récits opposés ?",
@@ -1401,6 +1559,169 @@
        "text": "Bandung (1955) et Belgrade (1961) sont deux étapes. Le mouvement naît officiellement à Belgrade."
       }
      ]
+    },
+    {
+     "title": "Fonctionnement des blocs, coexistence et effondrement",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Comment chaque bloc fonctionne",
+       "rows": [
+        [
+         "Aspect",
+         "Bloc de l’Ouest",
+         "Bloc de l’Est"
+        ],
+        [
+         "Chef de file et partenaires",
+         "États-Unis et États alliés",
+         "URSS et États dits « satellites »"
+        ],
+        [
+         "Lien politique",
+         "alliances entre gouvernements, forte influence américaine",
+         "partis communistes alignés sur Moscou, interventions à Budapest en 1956 et à Prague en 1968"
+        ],
+        [
+         "Économie",
+         "OECE en 1948, devenue OCDE en 1961",
+         "CAEM : échanges et spécialisations planifiés"
+        ],
+        [
+         "Défense",
+         "OTAN, 1949",
+         "pacte de Varsovie, 1955"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "« Satellite » insiste sur la dépendance envers Moscou. Les alliés de Washington gardaient une plus grande marge : la France quitte le commandement intégré de l’OTAN en 1966."
+      },
+      {
+       "type": "tableau",
+       "title": "Deux crises à ajouter",
+       "rows": [
+        [
+         "Crise",
+         "Faits",
+         "Issue"
+        ],
+        [
+         "Seconde crise de Berlin, 1958-1961",
+         "Khrouchtchev exige le départ des Occidentaux ; des Allemands de l’Est fuient vers l’Ouest",
+         "construction du mur à partir du 13 août 1961"
+        ],
+        [
+         "Seconde guerre du Vietnam, 1964-1975",
+         "le Sud soutenu par les États-Unis affronte le Nord et le Viêt-cong, aidés par l’URSS et la Chine",
+         "accords de Paris en janvier 1973, prise de Saigon le 30 avril 1975"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Coexistence pacifique",
+       "text": "Idée défendue par Khrouchtchev en 1956 : les deux systèmes restent rivaux, mais évitent la guerre et se concurrencent autrement."
+      },
+      {
+       "type": "definition",
+       "title": "Détente",
+       "text": "Période d’apaisement entre les deux Grands après la crise de Cuba. Elle s’appuie sur le dialogue et sur des accords."
+      },
+      {
+       "type": "tableau",
+       "title": "Pourquoi l’apaisement, et jusqu’où ?",
+       "rows": [
+        [
+         "Facteurs",
+         "Limites"
+        ],
+        [
+         "peur d’une guerre nucléaire après 1962",
+         "guerre du Vietnam jusqu’en 1975"
+        ],
+        [
+         "coût de la course aux armements",
+         "armes toujours plus précises malgré les accords SALT"
+        ],
+        [
+         "rupture entre l’URSS et la Chine, crise de confiance américaine",
+         "conflits indirects en Afrique et en Asie"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Les facteurs de l’effondrement du bloc de l’Est",
+       "rows": [
+        [
+         "Facteur",
+         "Explication"
+        ],
+        [
+         "Idéologique",
+         "l’idéal communiste ne convainc plus une partie de la population"
+        ],
+        [
+         "Politique",
+         "parti unique contesté, syndicat Solidarność en Pologne dès 1980"
+        ],
+        [
+         "Économique",
+         "pénuries, agriculture peu efficace, dépenses militaires"
+        ],
+        [
+         "Technologique",
+         "retard dans l’informatique et l’électronique"
+        ],
+        [
+         "International",
+         "échec en Afghanistan, de 1979 à 1989"
+        ]
+       ]
+      },
+      {
+       "type": "figure",
+       "text": "Le processus de désagrégation : 1985 Gorbatchev ; 1987 traité sur les euromissiles ; 1989 ouverture du mur ; 1991 dissolution du CAEM, du pacte de Varsovie puis de l’URSS.",
+       "figure": {
+        "kind": "frise",
+        "items": [
+         {
+          "date": "1985",
+          "label": "Gorbatchev au pouvoir"
+         },
+         {
+          "date": "Déc. 1987",
+          "label": "Traité de Washington sur les euromissiles"
+         },
+         {
+          "date": "1989",
+          "label": "Chute de régimes communistes, ouverture du mur"
+         },
+         {
+          "date": "1991",
+          "label": "Fin du CAEM, du pacte de Varsovie et de l’URSS"
+         }
+        ]
+       }
+      },
+      {
+       "type": "exemple",
+       "title": "Expliquer sans cause unique",
+       "text": "Gorbatchev est-il le seul responsable de la fin de l’URSS ?",
+       "items": [
+        "Il voulait réformer le système, non le supprimer.",
+        "La glasnost a libéré des critiques et des revendications nationales.",
+        "Mais les difficultés économiques et la contestation existaient avant lui.",
+        "Il accélère donc un processus qui a des causes profondes."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Après 1991, une seule superpuissance subsiste. On parle de monde unipolaire."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -1486,6 +1807,21 @@
      "feedback": "Les États-Unis financent la reconstruction et espèrent limiter l’influence communiste."
     },
     {
+     "id": "bipolarisation-14",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quelle organisation économique réunit l’URSS et ses alliés à partir de 1949 ?",
+     "points": 1,
+     "options": [
+      "L’OCDE",
+      "Le CAEM",
+      "L’OTAN",
+      "L’OECE"
+     ],
+     "answer": 1,
+     "feedback": "Le CAEM, ou Comecon, organise les échanges du bloc de l’Est. L’OTAN est militaire."
+    },
+    {
      "id": "bipolarisation-6",
      "niveau": 2,
      "kind": "gap",
@@ -1530,6 +1866,20 @@
      "points": 1,
      "answer": "Belgrade",
      "feedback": "La conférence de Belgrade, en Yougoslavie, prolonge l’esprit de Bandung."
+    },
+    {
+     "id": "bipolarisation-15",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Que veut dire « coexistence pacifique » pour Khrouchtchev en 1956 ?",
+     "points": 1,
+     "options": [
+      "Rivaliser sans guerre directe",
+      "Fusionner les deux systèmes",
+      "Supprimer toutes les armes"
+     ],
+     "answer": 0,
+     "feedback": "La rivalité continue dans l’économie, la propagande et l’espace."
     },
     {
      "id": "bipolarisation-10",
@@ -1585,6 +1935,20 @@
       "II. Détente et limites, 1963-1979 : téléphone rouge, SALT I, Helsinki, mais Vietnam.",
       "III. Regain de tension puis dégel, 1979-1991 : Afghanistan, IDS, Gorbatchev, mur de Berlin, fin de l’URSS.",
       "Conclusion : une rivalité mondiale, sans affrontement direct, close par l’effondrement d’un camp."
+     ]
+    },
+    {
+     "id": "bipolarisation-16",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Montre que l’effondrement du bloc de l’Est résulte de plusieurs facteurs. Donne quatre facteurs et une date pour deux d’entre eux.",
+     "points": 5,
+     "solution": [
+      "Économique : pénuries et poids des dépenses militaires.",
+      "Politique : contestation, par exemple Solidarność en 1980.",
+      "Technologique : retard dans l’informatique.",
+      "International : guerre d’Afghanistan, de 1979 à 1989.",
+      "Les réformes de Gorbatchev à partir de 1985 accélèrent l’ensemble."
      ]
     }
    ],
@@ -1674,6 +2038,18 @@
     {
      "verbe": "Critiquer",
      "contenu": "un classement de puissances"
+    },
+    {
+     "verbe": "Montrer",
+     "contenu": "le leadership américain de 1991 à 2001 et son affaiblissement"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "le jeu des puissances et de leurs organisations"
+    },
+    {
+     "verbe": "Apprécier",
+     "contenu": "les forces et les faiblesses des pôles"
     }
    ],
    "situation": "Au débat du lycée de Korhogo, une équipe affirme : « Il n’y a qu’une superpuissance. » L’autre répond : « Regardez les sommets des BRICS, le poids de la Chine, l’Union européenne ! » Les deux équipes citent des faits exacts. Qui a raison ?",
@@ -1937,6 +2313,181 @@
        "text": "Sur l’actualité, date toujours tes informations. Une alliance ou un classement peut changer entre deux années scolaires."
       }
      ]
+    },
+    {
+     "title": "Leadership américain, pôles et jeu des puissances",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les États-Unis, « gendarmes du monde » de 1991 à 2001",
+       "rows": [
+        [
+         "Intervention",
+         "Cadre et résultat"
+        ],
+        [
+         "Koweït, 1991",
+         "coalition autorisée par le Conseil de sécurité ; l’Irak est chassé"
+        ],
+        [
+         "Somalie, 1992",
+         "opération humanitaire et militaire ; retrait après des pertes en 1993"
+        ],
+        [
+         "Bosnie, 1995",
+         "pression militaire et diplomatique ; accords de Dayton"
+        ],
+        [
+         "Kosovo, 1999",
+         "frappes de l’OTAN sans autorisation explicite du Conseil de sécurité"
+        ]
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Un leadership affaibli après 2001",
+       "items": [
+        "Les attentats du 11 septembre 2001 montrent une vulnérabilité.",
+        "Les guerres d’Afghanistan et d’Irak sont longues, coûteuses et contestées.",
+        "La crise financière de 2008 part des États-Unis.",
+        "La Chine et d’autres pays émergents pèsent davantage."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "« Affaibli » ne veut pas dire « effacé ». Les États-Unis gardent la première armée du monde et une monnaie centrale."
+      },
+      {
+       "type": "tableau",
+       "title": "D’autres puissances influentes",
+       "rows": [
+        [
+         "Pays",
+         "Atout principal"
+        ],
+        [
+         "Corée du Sud",
+         "industrie, électronique, culture populaire"
+        ],
+        [
+         "Turquie",
+         "position entre Europe et Asie, armée, membre de l’OTAN"
+        ],
+        [
+         "Iran",
+         "hydrocarbures, influence régionale"
+        ],
+        [
+         "Arabie saoudite",
+         "pétrole, lieux saints de l’islam, membre du G20"
+        ],
+        [
+         "Israël",
+         "haute technologie, armée, alliance avec les États-Unis"
+        ]
+       ]
+      },
+      {
+       "type": "figure",
+       "text": "Des organisations pour peser ensemble : 1991 Mercosur ; 1992 traité de Maastricht créant l’Union européenne ; 1997 ASEAN+3 ; 2001 Organisation de coopération de Shanghai ; 2009 premier sommet des BRIC.",
+       "figure": {
+        "kind": "frise",
+        "items": [
+         {
+          "date": "1991",
+          "label": "Mercosur"
+         },
+         {
+          "date": "1992",
+          "label": "Traité de Maastricht : Union européenne"
+         },
+         {
+          "date": "1997",
+          "label": "ASEAN+3 : Chine, Japon, Corée du Sud"
+         },
+         {
+          "date": "2001",
+          "label": "Organisation de coopération de Shanghai"
+         },
+         {
+          "date": "2009",
+          "label": "Premier sommet des BRIC"
+         }
+        ]
+       }
+      },
+      {
+       "type": "tableau",
+       "title": "Comment jouent les puissances ?",
+       "rows": [
+        [
+         "Pratique",
+         "Sens"
+        ],
+        [
+         "Alliances et accords",
+         "gagner des partenaires, dans l’économie ou la défense"
+        ],
+        [
+         "Unilatéralisme",
+         "agir seul, sans accord international"
+        ],
+        [
+         "Multilatéralisme",
+         "décider à plusieurs, dans des organisations"
+        ],
+        [
+         "Influence culturelle",
+         "attirer par les médias, l’université, le sport"
+        ],
+        [
+         "Sanctions",
+         "faire pression sans combattre"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Forces et faiblesses",
+       "rows": [
+        [
+         "Pôle",
+         "Forces",
+         "Faiblesses"
+        ],
+        [
+         "Union européenne",
+         "grand marché, monnaie, aide au développement",
+         "défense et diplomatie difficiles à unir"
+        ],
+        [
+         "Chine",
+         "population, industrie, armée, veto",
+         "vieillissement, tensions en mer de Chine"
+        ],
+        [
+         "Russie",
+         "arme nucléaire, énergie, veto",
+         "économie dépendante des matières premières, sanctions"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Un monde à plusieurs pôles n’est pas forcément plus stable. Des conflits durent au Moyen-Orient et au Sahel. Le terrorisme frappe plusieurs continents. La prolifération nucléaire inquiète : l’Inde et le Pakistan ont procédé à des essais en 1998, la Corée du Nord à partir de 2006. Le programme iranien fait l’objet de négociations et de sanctions."
+      },
+      {
+       "type": "exemple",
+       "title": "Analyser un jeu de puissances",
+       "text": "Un État achète des armes à un pays, vend son pétrole à un autre et signe un accord commercial avec un troisième. Que montre cette attitude ?",
+       "items": [
+        "Il ne s’aligne pas sur un seul protecteur.",
+        "Il profite de la concurrence entre les pôles.",
+        "C’est une diplomatie à partenaires multiples, plus facile dans un monde multipolaire.",
+        "Limite : une crise peut l’obliger à choisir."
+       ]
+      }
+     ]
     }
    ],
    "retenir": [
@@ -1944,7 +2495,8 @@
     "Les années 1990 sont marquées par la prééminence américaine.",
     "L’intervention en Irak de 2003 montre une puissance forte mais contestée.",
     "Le monde devient multipolaire : Chine, Union européenne, Russie, Inde et d’autres pôles.",
-    "La puissance se mesure par plusieurs critères, dont l’économie, la défense et l’influence."
+    "La puissance se mesure par plusieurs critères, dont l’économie, la défense et l’influence.",
+    "De 1991 à 2001, les États-Unis dominent ; ensuite, plusieurs pôles s’affirment sans créer un ordre stable."
    ],
    "glossaire": [
     {
@@ -2072,6 +2624,34 @@
      "feedback": "L’Union africaine obtient un siège au sommet de New Delhi, en septembre 2023."
     },
     {
+     "id": "multipolaire-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel accord met fin au conflit de Bosnie en 1995, avec un rôle décisif des États-Unis ?",
+     "points": 1,
+     "options": [
+      "Les accords d’Évian",
+      "Les accords de Dayton",
+      "Les accords d’Arusha"
+     ],
+     "answer": 1,
+     "feedback": "Ils sont négociés à Dayton, aux États-Unis, puis signés à Paris en décembre 1995."
+    },
+    {
+     "id": "multipolaire-15",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Un État attaque un autre pays sans accord international. Quelle pratique illustre-t-il ?",
+     "points": 1,
+     "options": [
+      "L’unilatéralisme",
+      "Le multilatéralisme",
+      "Le non-alignement"
+     ],
+     "answer": 0,
+     "feedback": "Agir seul s’oppose à la décision commune, dite multilatérale."
+    },
+    {
      "id": "multipolaire-10",
      "niveau": 3,
      "kind": "choice",
@@ -2119,6 +2699,20 @@
       "Explication : un pays dépend d’autres pour l’énergie, les composants ou les débouchés.",
       "Exemple : la Chine et les États-Unis commercent beaucoup, tout en s’opposant sur les technologies et les droits de douane.",
       "Conclusion : l’interdépendance peut freiner un conflit ouvert, sans supprimer la concurrence."
+     ]
+    },
+    {
+     "id": "multipolaire-16",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Compare les forces et les faiblesses de deux pôles d’influence de ton choix, puis conclus sur la stabilité du monde multipolaire.",
+     "points": 5,
+     "solution": [
+      "Exemple : l’Union européenne a un grand marché et une monnaie, mais peine à unir sa défense.",
+      "La Chine a une industrie et une armée puissantes, mais sa population vieillit.",
+      "Les deux pôles coopèrent et se concurrencent.",
+      "Conclusion : la puissance est mieux répartie, mais les règles communes sont disputées.",
+      "Toute comparaison juste avec les mêmes critères est acceptée."
      ]
     }
    ],
@@ -2206,6 +2800,14 @@
     {
      "verbe": "Comparer",
      "contenu": "les réponses des puissances coloniales"
+    },
+    {
+     "verbe": "Définir",
+     "contenu": "nationalisme et décolonisation"
+    },
+    {
+     "verbe": "Caractériser",
+     "contenu": "les mouvements nationalistes et apprécier leur rôle"
     }
    ],
    "situation": "Le grand-père de Fatoumata raconte : « On a combattu pour libérer la France. Au retour, on nous réquisitionnait encore pour les plantations. » Fatoumata note la phrase pour son exposé. Que nous apprend ce témoignage sur l’Afrique de 1945 ?",
@@ -2488,6 +3090,88 @@
        "text": "1960 est « l’année de l’Afrique », mais pas la fin de la décolonisation. Les colonies portugaises attendent les années 1970."
       }
      ]
+    },
+    {
+     "title": "Caractériser les mouvements nationalistes",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Décolonisation",
+       "text": "Processus par lequel des peuples colonisés mettent fin à la domination d’une métropole et accèdent à la souveraineté. Elle est politique, mais aussi économique et culturelle."
+      },
+      {
+       "type": "tableau",
+       "title": "Des mouvements différents",
+       "rows": [
+        [
+         "Type",
+         "Objectif et méthode",
+         "Exemple"
+        ],
+        [
+         "Réformiste",
+         "égalité des droits, élections, négociation",
+         "RDA après son désapparentement du Parti communiste en 1950"
+        ],
+        [
+         "Radical non violent",
+         "indépendance rapide par la grève et le boycott",
+         "Convention People’s Party de Nkrumah en Gold Coast"
+        ],
+        [
+         "Armé",
+         "indépendance par la guérilla, quand la voie légale est fermée",
+         "FLN en Algérie à partir de 1954"
+        ],
+        [
+         "Religieux ou culturel",
+         "défense d’une identité et d’une dignité",
+         "Oulémas en Algérie, mouvements kimbanguistes au Congo belge"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Leur rôle dans la décolonisation",
+       "rows": [
+        [
+         "Rôle",
+         "Effet"
+        ],
+        [
+         "Éveiller les consciences",
+         "journaux, réunions, écoles"
+        ],
+        [
+         "Organiser le peuple",
+         "sections locales, grèves, collectes"
+        ],
+        [
+         "Négocier",
+         "obtenir réformes et élections"
+        ],
+        [
+         "Porter la cause au dehors",
+         "ONU, conférences, presse étrangère"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Apprécier leur rôle avec nuance",
+       "text": "Les partis nationalistes ont-ils à eux seuls provoqué la décolonisation ?",
+       "items": [
+        "Leur rôle est décisif : ils transforment des plaintes en revendication organisée.",
+        "Mais les paysans, les travailleurs et les femmes les ont portés.",
+        "Le contexte compte aussi : métropoles affaiblies, ONU, indépendances en Asie.",
+        "Leurs divisions ont parfois ralenti la lutte."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un même mouvement change avec le temps. Précise toujours la date avant de dire « réformiste » ou « radical »."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -2624,6 +3308,20 @@
      "feedback": "Cette contradiction donne de la force aux demandes. L’indigénat et le travail forcé ne sont abolis qu’en 1946."
     },
     {
+     "id": "nationalismes-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel moyen caractérise le mouvement du FLN algérien à partir de novembre 1954 ?",
+     "points": 1,
+     "options": [
+      "La négociation parlementaire",
+      "Le recours à la lutte armée",
+      "Le boycott sans violence"
+     ],
+     "answer": 1,
+     "feedback": "Le FLN déclenche l’insurrection le 1er novembre 1954 et agit aussi sur le plan diplomatique."
+    },
+    {
      "id": "nationalismes-10",
      "niveau": 3,
      "kind": "choice",
@@ -2676,6 +3374,19 @@
       "Réformes : loi abolissant le travail forcé et loi Lamine Guèye en 1946, loi-cadre en 1956.",
       "Répression : Thiaroye en 1944, Sétif en 1945, Madagascar en 1947.",
       "Conclusion : la répression renforce souvent la mobilisation, tandis que les réformes ouvrent des espaces politiques aux partis."
+     ]
+    },
+    {
+     "id": "nationalismes-15",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Compare un mouvement nationaliste réformiste et un mouvement armé : objectif, moyens, limite.",
+     "points": 4,
+     "solution": [
+      "Le mouvement réformiste cherche des droits par les élections et la négociation, comme le RDA dans les années 1950.",
+      "Le mouvement armé cherche l’indépendance par la guérilla, comme le FLN.",
+      "Limite du premier : il dépend des concessions de la métropole.",
+      "Limite du second : un très lourd coût humain."
      ]
     }
    ],
@@ -2765,6 +3476,26 @@
     {
      "verbe": "Comparer",
      "contenu": "deux décolonisations selon des critères communs"
+    },
+    {
+     "verbe": "Caractériser",
+     "contenu": "les recommandations de la conférence de Brazzaville"
+    },
+    {
+     "verbe": "Montrer",
+     "contenu": "le rôle des acteurs de la lutte anticoloniale"
+    },
+    {
+     "verbe": "Analyser",
+     "contenu": "les réformes françaises de 1946 à 1958"
+    },
+    {
+     "verbe": "Identifier",
+     "contenu": "les composantes du nationalisme algérien avant 1954"
+    },
+    {
+     "verbe": "Décrire",
+     "contenu": "la situation des Algériens et le statut de 1947"
     }
    ],
    "situation": "Sur deux timbres, deux dates : 7 août 1960 pour la Côte d’Ivoire, 5 juillet 1962 pour l’Algérie. Le même colonisateur, à deux ans d’écart. L’un des pays a connu près de huit ans de guerre, l’autre non. Pourquoi ?",
@@ -2881,6 +3612,109 @@
      ]
     },
     {
+     "title": "Réformes françaises et rôle des acteurs ivoiriens",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Accession à l’indépendance",
+       "text": "Processus politique et juridique par lequel un territoire dominé devient un État souverain. Il peut être négocié, arraché par la lutte, ou les deux."
+      },
+      {
+       "type": "tableau",
+       "title": "Les recommandations de Brazzaville (30 janvier - 8 février 1944)",
+       "rows": [
+        [
+         "Domaine",
+         "Contenu"
+        ],
+        [
+         "Politique",
+         "représentation des colonies dans les assemblées ; autonomie hors du cadre français écartée"
+        ],
+        [
+         "Social",
+         "fin progressive du travail forcé et du régime de l’indigénat, école et santé à développer"
+        ],
+        [
+         "Économique",
+         "améliorer la production et équiper les territoires"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Les participants sont surtout des administrateurs français. Les peuples africains n’y sont pas représentés par des délégués élus."
+      },
+      {
+       "type": "tableau",
+       "title": "De l’Union française à l’indépendance",
+       "rows": [
+        [
+         "Texte",
+         "Apport",
+         "Limite"
+        ],
+        [
+         "Constitution d’octobre 1946",
+         "Union française, députés africains, assemblées locales",
+         "deux collèges électoraux et pouvoir du gouverneur"
+        ],
+        [
+         "Loi-cadre de juin 1956",
+         "suffrage universel, collège unique, conseil de gouvernement",
+         "gouverneur toujours présent, AOF affaiblie"
+        ],
+        [
+         "Constitution de 1958",
+         "Communauté, États autonomes",
+         "défense, monnaie et diplomatie communes"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Des acteurs et leur rôle",
+       "rows": [
+        [
+         "Acteur",
+         "Rôle"
+        ],
+        [
+         "Planteurs du SAA",
+         "premier appui social du mouvement"
+        ],
+        [
+         "PDCI-RDA",
+         "mobilisation, élections, boycotts"
+        ],
+        [
+         "Femmes",
+         "marche sur Grand-Bassam en décembre 1949"
+        ],
+        [
+         "Partis rivaux et administration",
+         "division du mouvement, répression"
+        ],
+        [
+         "Syndicats et étudiants",
+         "grèves, idées plus radicales"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Mesurer les conséquences de la lutte de 1949-1950",
+       "text": "La répression a-t-elle brisé le mouvement ivoirien ?",
+       "items": [
+        "À court terme : morts, arrestations, dirigeants emprisonnés.",
+        "En 1950, le RDA rompt avec le Parti communiste et choisit la collaboration avec l’administration.",
+        "À moyen terme, il gagne les élections de 1956 et participe au gouvernement français.",
+        "La lutte a donc obligé la métropole à négocier, mais elle a aussi changé la stratégie du parti."
+       ]
+      }
+     ]
+    },
+    {
      "title": "L’Algérie : une colonie de peuplement en guerre",
      "blocks": [
       {
@@ -2948,6 +3782,105 @@
       {
        "type": "attention",
        "text": "Les accords d’Évian ne sont pas l’indépendance. Ils arrêtent les combats entre les deux armées et ouvrent la voie au référendum."
+      }
+     ]
+    },
+    {
+     "title": "L’Algérie avant 1954 : une société inégale, un nationalisme divisé",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "La situation des Algériens musulmans",
+       "rows": [
+        [
+         "Domaine",
+         "Réalité"
+        ],
+        [
+         "Politique",
+         "citoyenneté et vote inégaux, régime de l’indigénat jusqu’aux années 1940"
+        ],
+        [
+         "Économique",
+         "terres souvent pauvres, beaucoup de paysans sans terre, emplois peu payés"
+        ],
+        [
+         "Social",
+         "faible scolarisation, chômage, départs vers la France"
+        ],
+        [
+         "Culturel",
+         "langue arabe et culture musulmane peu reconnues par l’école coloniale"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Les composantes du nationalisme",
+       "rows": [
+        [
+         "Courant",
+         "Demande principale"
+        ],
+        [
+         "Étoile nord-africaine (1926), PPA (1937), puis MTLD (1946), avec Messali Hadj",
+         "indépendance"
+        ],
+        [
+         "Oulémas, avec Ben Badis (1931)",
+         "identité arabe et musulmane, enseignement"
+        ],
+        [
+         "UDMA de Ferhat Abbas (1946)",
+         "république algérienne liée à la France, par la voie légale"
+        ],
+        [
+         "Parti communiste algérien (1936)",
+         "égalité sociale, puis émancipation"
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Le statut du 20 septembre 1947",
+       "text": "Il crée une Assemblée algérienne de 120 membres. Elle est élue par deux collèges de 60 sièges : l’un surtout européen, l’autre pour la majorité musulmane. Le gouverneur général garde un grand pouvoir."
+      },
+      {
+       "type": "exemple",
+       "title": "Montrer l’inégalité du statut (données simplifiées)",
+       "text": "Un groupe de 1 million d’habitants élit 60 délégués. Un autre de 8 millions en élit aussi 60. Combien d’habitants pour un délégué dans chaque groupe ?",
+       "items": [
+        "Premier groupe : 1 000 000 ÷ 60 ≈ 16 667 habitants.",
+        "Second groupe : 8 000 000 ÷ 60 ≈ 133 333 habitants.",
+        "Une voix du premier groupe pèse environ 8 fois plus.",
+        "Le statut affiche une représentation, mais refuse l’égalité."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Les élections de 1948 à l’Assemblée algérienne sont truquées par l’administration. Beaucoup de jeunes militants cessent de croire à la voie légale. Certains fondent le FLN en 1954."
+      },
+      {
+       "type": "tableau",
+       "title": "L’action du général de Gaulle, de 1958 à 1962",
+       "rows": [
+        [
+         "Date",
+         "Décision"
+        ],
+        [
+         "Septembre 1959",
+         "il propose l’autodétermination"
+        ],
+        [
+         "Janvier 1961",
+         "un référendum approuve ce principe"
+        ],
+        [
+         "18 mars 1962",
+         "signature des accords d’Évian"
+        ]
+       ]
       }
      ]
     },
@@ -3023,7 +3956,8 @@
     "Le PDCI-RDA privilégie la voie politique et négociée après la répression de 1949-1950.",
     "La guerre d’Algérie commence le 1er novembre 1954.",
     "Les accords d’Évian du 18 mars 1962 conduisent au référendum, puis à l’indépendance du 5 juillet.",
-    "Le peuplement européen et le statut de départements expliquent en grande partie la violence du cas algérien."
+    "Le peuplement européen et le statut de départements expliquent en grande partie la violence du cas algérien.",
+    "En Algérie, un statut inégal et des élections truquées poussent des nationalistes vers la lutte armée."
    ],
    "glossaire": [
     {
@@ -3155,6 +4089,47 @@
      "feedback": "1954, 1958, mars 1962, juillet 1962."
     },
     {
+     "id": "independances-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel texte crée l’Union française et maintient deux collèges électoraux dans les territoires ?",
+     "points": 1,
+     "options": [
+      "La Constitution de 1946",
+      "La loi-cadre de 1956",
+      "La Constitution de 1958"
+     ],
+     "answer": 0,
+     "feedback": "Le collège unique ne vient qu’avec la loi-cadre de 1956."
+    },
+    {
+     "id": "independances-15",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel dirigeant est lié à l’Étoile nord-africaine, au PPA puis au MTLD ?",
+     "points": 1,
+     "options": [
+      "Ferhat Abbas",
+      "Abdelhamid Ben Badis",
+      "Messali Hadj"
+     ],
+     "answer": 2,
+     "feedback": "Il réclame l’indépendance. Ferhat Abbas dirige l’UDMA et Ben Badis les Oulémas."
+    },
+    {
+     "id": "independances-16",
+     "niveau": 2,
+     "kind": "open",
+     "text": "Présente deux avancées et deux limites des recommandations de Brazzaville de 1944.",
+     "points": 4,
+     "solution": [
+      "Avancée : la fin progressive du travail forcé et de l’indigénat est recommandée.",
+      "Avancée : les colonies doivent être représentées dans les assemblées.",
+      "Limite : l’idée d’indépendance est écartée.",
+      "Limite : les populations n’y ont pas de délégués élus."
+     ]
+    },
+    {
      "id": "independances-10",
      "niveau": 3,
      "kind": "choice",
@@ -3204,6 +4179,20 @@
       "II. Des acteurs et des moyens différents : PDCI-RDA et élections, FLN et lutte armée, mais répression dans les deux cas.",
       "III. Deux aboutissements : autonomie puis indépendance en 1960 ; accords d’Évian, référendum et indépendance en 1962.",
       "Conclusion : le poids du peuplement européen et le blocage politique expliquent l’essentiel de l’écart."
+     ]
+    },
+    {
+     "id": "independances-17",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Explique pourquoi des militants algériens passent de la voie légale à la lutte armée entre 1945 et 1954.",
+     "points": 5,
+     "solution": [
+      "La répression de mai 1945 à Sétif et Guelma laisse une colère profonde.",
+      "Le statut de 1947 garde deux collèges inégaux.",
+      "Les élections de 1948 sont truquées.",
+      "Le mouvement de Messali Hadj se divise et de jeunes militants veulent agir.",
+      "Le FLN lance l’insurrection le 1er novembre 1954."
      ]
     }
    ],
@@ -3291,6 +4280,18 @@
     {
      "verbe": "Apprécier",
      "contenu": "ses résultats et ses limites"
+    },
+    {
+     "verbe": "Énoncer",
+     "contenu": "les grands principes de l’UA"
+    },
+    {
+     "verbe": "Réaliser",
+     "contenu": "l’organigramme de l’UA"
+    },
+    {
+     "verbe": "Examiner",
+     "contenu": "les perspectives de l’organisation"
     }
    ],
    "situation": "Pour la Journée de l’Afrique, le 25 mai, le lycée de Divo prépare une exposition. Un groupe écrit « Création de l’Union africaine : 1963 ». Un autre écrit « 2002 ». Le professeur sourit : les deux dates comptent, mais pas pour la même organisation.",
@@ -3565,6 +4566,80 @@
        "text": "Évite les formules définitives sur l’UA. Donne un critère, puis un exemple daté."
       }
      ]
+    },
+    {
+     "title": "Principes, organigramme et perspectives",
+     "blocks": [
+      {
+       "type": "liste",
+       "title": "Les grands principes",
+       "items": [
+        "Égalité souveraine et interdépendance des États.",
+        "Respect des frontières existant à l’indépendance.",
+        "Règlement pacifique des conflits et interdiction de la force entre États membres.",
+        "Non-ingérence d’un État dans les affaires d’un autre.",
+        "Droit de l’Union d’intervenir face aux crimes de guerre, au génocide et aux crimes contre l’humanité.",
+        "Rejet des changements de gouvernement contraires à la Constitution."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Non-ingérence d’un État et droit d’intervention de l’Union se complètent. Le second appartient à l’Union, pas à un voisin."
+      },
+      {
+       "type": "methode",
+       "title": "Réaliser l’organigramme de l’UA",
+       "items": [
+        "En haut, écris Conférence de l’Union : chefs d’État et de gouvernement.",
+        "En dessous, Conseil exécutif, puis Comité des représentants permanents.",
+        "Sur un côté, la Commission, qui prépare et exécute.",
+        "Sur l’autre, le Conseil de paix et de sécurité, rattaché à la Conférence.",
+        "Ajoute les organes de conseil ou de justice : Parlement panafricain, Conseil économique, social et culturel, Cour africaine.",
+        "Utilise des flèches : décide, prépare, conseille."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Limites et perspectives",
+       "rows": [
+        [
+         "Limite",
+         "Piste d’amélioration"
+        ],
+        [
+         "Budget dépendant de partenaires",
+         "taxe de 0,2 % sur certaines importations, décidée en 2016 et inégalement appliquée"
+        ],
+        [
+         "Décisions peu suivies",
+         "bilans publics et sanctions prévues"
+        ],
+        [
+         "Conflits et coups d’État",
+         "alerte précoce, médiation rapide, gouvernance"
+        ],
+        [
+         "Échanges internes faibles",
+         "application de la ZLECAf, routes et énergie"
+        ],
+        [
+         "Voix encore modeste dans le monde",
+         "présence au G20, demande de sièges au Conseil de sécurité"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Exploiter un extrait (texte écrit pour ce livre)",
+       "text": "« Notre Union a les plans. Il lui manque des recettes sûres et des États qui appliquent ce qu’ils votent. » Dégage la thèse et discute-la.",
+       "items": [
+        "Thèse : le problème vient des moyens et de l’application, non des projets.",
+        "Appui : l’Agenda 2063 et la ZLECAf existent ; le financement dépend en partie de l’extérieur.",
+        "Nuance : des projets peuvent aussi être trop nombreux ou mal choisis.",
+        "Conclusion : la perspective dépend de la volonté des États."
+       ]
+      }
+     ]
     }
    ],
    "retenir": [
@@ -3696,6 +4771,20 @@
      "feedback": "80 000 × 0,15 = 12 000 F CFA."
     },
     {
+     "id": "union-africaine-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Dans quel cas l’Acte constitutif reconnaît-il à l’Union africaine un droit d’intervenir dans un État membre ?",
+     "points": 1,
+     "options": [
+      "Une dette trop élevée",
+      "Un désaccord commercial",
+      "Un génocide"
+     ],
+     "answer": 2,
+     "feedback": "Ce droit vise les circonstances graves : crimes de guerre, génocide, crimes contre l’humanité."
+    },
+    {
      "id": "union-africaine-10",
      "niveau": 3,
      "kind": "choice",
@@ -3748,6 +4837,19 @@
       "Elle agit donc peu dans les guerres civiles.",
       "L’UA se dote d’un Conseil de paix et de sécurité et d’un droit d’intervention pour les crimes graves.",
       "Exemple : la mission africaine en Somalie, à partir de 2007. Limite : les moyens restent insuffisants et les États ne sont pas toujours d’accord."
+     ]
+    },
+    {
+     "id": "union-africaine-15",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Examine deux perspectives de l’Union africaine en indiquant une condition de réussite pour chacune.",
+     "points": 4,
+     "solution": [
+      "Zone de libre-échange : elle peut accroître les échanges entre pays africains.",
+      "Condition : des règles appliquées, des routes et de l’énergie.",
+      "Financement par les États : il peut rendre l’Union plus autonome.",
+      "Condition : que tous versent régulièrement leur part."
      ]
     }
    ],
@@ -3837,6 +4939,26 @@
     {
      "verbe": "Expliquer",
      "contenu": "les mutations culturelles contemporaines"
+    },
+    {
+     "verbe": "Localiser",
+     "contenu": "le monde occidental et la civilisation négro-africaine"
+    },
+    {
+     "verbe": "Analyser",
+     "contenu": "la démocratie libérale et le libéralisme économique"
+    },
+    {
+     "verbe": "Apprécier",
+     "contenu": "le rôle des médias dans la diffusion des valeurs"
+    },
+    {
+     "verbe": "Décrire",
+     "contenu": "l’organisation politique, sociale et économique traditionnelle"
+    },
+    {
+     "verbe": "Analyser",
+     "contenu": "les mutations politiques, économiques, sociales et religieuses"
     }
    ],
    "situation": "À Bouaké, une fête de famille est filmée et diffusée en direct. La grand-mère bénit les mariés en baoulé, un cousin répond en anglais depuis Londres, la musique mêle balafon et ordinateur. Tradition perdue ou tradition vivante ?",
@@ -3987,6 +5109,153 @@
      ]
     },
     {
+     "title": "Démocratie libérale, économie et médias en Occident",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Localiser le monde occidental",
+       "rows": [
+        [
+         "Ensemble",
+         "Exemples d’États"
+        ],
+        [
+         "Europe occidentale",
+         "France, Royaume-Uni, Allemagne, Italie, Espagne, Portugal, Belgique, Pays-Bas"
+        ],
+        [
+         "Europe du Nord",
+         "Suède, Norvège, Danemark, Finlande"
+        ],
+        [
+         "Amérique du Nord",
+         "États-Unis, Canada"
+        ],
+        [
+         "Océanie",
+         "Australie, Nouvelle-Zélande"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Démocratie libérale",
+       "text": "Régime où le peuple choisit ses dirigeants par des élections libres et où la loi protège les libertés, même contre la majorité."
+      },
+      {
+       "type": "tableau",
+       "title": "Trois pouvoirs, trois régimes",
+       "rows": [
+        [
+         "Régime",
+         "Principe",
+         "Exemple"
+        ],
+        [
+         "Parlementaire",
+         "le gouvernement dépend de la confiance du Parlement",
+         "Royaume-Uni"
+        ],
+        [
+         "Présidentiel",
+         "pouvoirs nettement séparés, président chef du gouvernement",
+         "États-Unis"
+        ],
+        [
+         "Semi-présidentiel",
+         "président élu et Premier ministre responsable devant l’Assemblée",
+         "France depuis 1962"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Forces de la vie politique",
+       "rows": [
+        [
+         "Force",
+         "Rôle"
+        ],
+        [
+         "Conservateurs et libéraux",
+         "ordre, tradition ou initiative privée"
+        ],
+        [
+         "Sociaux-démocrates",
+         "marché encadré, protection sociale"
+        ],
+        [
+         "Écologistes",
+         "protection de l’environnement"
+        ],
+        [
+         "Syndicats",
+         "défendre les salariés, négocier, faire grève"
+        ],
+        [
+         "Groupes de pression",
+         "influencer les décisions sans chercher à gouverner"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Une économie entre marché et État",
+       "rows": [
+        [
+         "Idée",
+         "Contenu"
+        ],
+        [
+         "Libéralisme économique",
+         "propriété privée, concurrence, liberté d’entreprendre, prix fixés par l’offre et la demande"
+        ],
+        [
+         "Interventionnisme",
+         "l’État corrige les crises et les inégalités : New Deal aux États-Unis à partir de 1933, sécurité sociale en Europe après 1945"
+        ],
+        [
+         "Retour du marché",
+         "années 1980 : privatisations, baisse de certains impôts et règles"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Le rôle des médias",
+       "rows": [
+        [
+         "Apports",
+         "Risques"
+        ],
+        [
+         "information et débat politique",
+         "fausses nouvelles, concentration entre peu de propriétaires"
+        ],
+        [
+         "diffusion du cinéma, de la musique, de la mode",
+         "modèles uniformes, publicité"
+        ],
+        [
+         "contrôle du pouvoir par l’enquête",
+         "spectacle et émotions plutôt qu’explications"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Apprécier l’influence d’une série télévisée",
+       "text": "Une série américaine est suivie dans quarante pays. Que diffuse-t-elle, en plus d’une histoire ?",
+       "items": [
+        "Une langue, des modes de vie, des objets, une image de la réussite.",
+        "Elle peut faire connaître des valeurs, comme l’égalité devant la justice.",
+        "Elle peut aussi donner une image fausse ou partielle du pays.",
+        "Le public n’est pas passif : il adapte, critique ou rejette."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Les fondements de la civilisation négro-africaine",
      "blocks": [
       {
@@ -4072,6 +5341,86 @@
      ]
     },
     {
+     "title": "L’organisation des sociétés négro-africaines",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Avant la colonisation",
+       "rows": [
+        [
+         "Domaine",
+         "Formes"
+        ],
+        [
+         "Politique",
+         "empires et royaumes, comme le Mali ou l’Ashanti ; chefferies ; sociétés sans État, dirigées par des conseils d’anciens"
+        ],
+        [
+         "Social",
+         "famille élargie, lignage, classes d’âge ; dans certaines sociétés, castes et captifs"
+        ],
+        [
+         "Économique",
+         "agriculture, élevage, artisanat, terre gérée par la communauté, marchés et longues routes commerciales"
+        ],
+        [
+         "Religieux",
+         "ancêtres, forces de la nature, puis islam et christianisme"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Ces sociétés n’étaient ni toutes égalitaires ni toutes soumises à un roi. Précise le lieu et l’époque."
+      },
+      {
+       "type": "tableau",
+       "title": "Des mutations dans quatre domaines",
+       "rows": [
+        [
+         "Domaine",
+         "Changement",
+         "Conséquence"
+        ],
+        [
+         "Politique",
+         "États, partis, élections",
+         "chefs traditionnels au rôle surtout social et de médiation"
+        ],
+        [
+         "Économique",
+         "monnaie, cultures d’exportation, salariat",
+         "enrichissement de certains, dépendance envers le marché"
+        ],
+        [
+         "Social",
+         "école, villes, travail salarié des femmes",
+         "autonomie plus grande, solidarité familiale fragilisée"
+        ],
+        [
+         "Religieux",
+         "progrès de l’islam et du christianisme, Églises indépendantes",
+         "mélange ou recul des cultes anciens"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Analyser une mutation politique",
+       "text": "Dans un village, un comité élu gère la pompe, mais le chef règle les disputes de terre. Tradition ou modernité ?",
+       "items": [
+        "Le comité élu vient des institutions modernes.",
+        "Le chef garde une autorité reconnue par la coutume.",
+        "Les deux pouvoirs coexistent : la société associe l’ancien et le nouveau."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "La civilisation négro-africaine se localise surtout au sud du Sahara. Elle a aussi marqué les Amériques et les Caraïbes, où des captifs africains ont été déportés."
+      }
+     ]
+    },
+    {
      "title": "Des mutations contemporaines",
      "blocks": [
       {
@@ -4147,7 +5496,8 @@
     "Liberté, démocratie et droits humains sont proclamés avant d’être appliqués à tous.",
     "Solidarité, respect des aînés et oralité sont des traits fréquents des sociétés négro-africaines.",
     "École, ville, religions, médias et migrations transforment les pratiques.",
-    "Une mutation peut être un abandon, une conservation ou une synthèse."
+    "Une mutation peut être un abandon, une conservation ou une synthèse.",
+    "La démocratie libérale associe élections, séparation des pouvoirs et protection des libertés."
    ],
    "glossaire": [
     {
@@ -4228,6 +5578,20 @@
      "feedback": "Contes, proverbes et récits de griots en sont des formes."
     },
     {
+     "id": "cultures-14",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Dans quel régime le gouvernement dépend-il de la confiance du Parlement, comme au Royaume-Uni ?",
+     "points": 1,
+     "options": [
+      "Le régime parlementaire",
+      "Le régime présidentiel",
+      "La monarchie absolue"
+     ],
+     "answer": 0,
+     "feedback": "Si le Parlement retire sa confiance, le gouvernement tombe."
+    },
+    {
      "id": "cultures-6",
      "niveau": 2,
      "kind": "choice",
@@ -4277,6 +5641,20 @@
      ],
      "answer": 2,
      "feedback": "La langue est conservée. Le récit quitte la veillée pour un public plus large."
+    },
+    {
+     "id": "cultures-15",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "À partir de 1933, l’État américain lance de grands travaux et aide les chômeurs. De quoi s’agit-il ?",
+     "points": 1,
+     "options": [
+      "D’un retour au troc",
+      "D’une politique interventionniste",
+      "D’un exemple de libéralisme pur"
+     ],
+     "answer": 1,
+     "feedback": "C’est le New Deal : l’État intervient pour corriger la crise."
     },
     {
      "id": "cultures-10",
@@ -4331,6 +5709,31 @@
       "Renouveler : la ville réunit des groupes différents et crée des formes nouvelles.",
       "Exemple : le zouglou, né en Côte d’Ivoire vers 1990, mêle français populaire et rythmes locaux.",
       "Conclusion : la ville transforme plus qu’elle ne détruit, selon la place donnée à la transmission."
+     ]
+    },
+    {
+     "id": "cultures-16",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Montre que les médias diffusent les valeurs occidentales, mais que leur influence a des limites.",
+     "points": 4,
+     "solution": [
+      "Films, chaînes et réseaux montrent des modes de vie et des libertés.",
+      "Ils font connaître des œuvres dans de nombreux pays.",
+      "Le public choisit, critique et adapte ce qu’il reçoit.",
+      "D’autres pays exportent aussi leur culture, comme le Nigeria avec son cinéma."
+     ]
+    },
+    {
+     "id": "cultures-17",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Présente une conséquence politique, une conséquence économique et une conséquence sociale des mutations des sociétés négro-africaines.",
+     "points": 3,
+     "solution": [
+      "Politique : des États et des élections remplacent ou complètent les anciens pouvoirs.",
+      "Économique : la monnaie et les cultures d’exportation se généralisent.",
+      "Sociale : l’école et la ville transforment la famille."
      ]
     }
    ],
@@ -4418,6 +5821,22 @@
     {
      "verbe": "Calculer",
      "contenu": "une valeur ajoutée et une part sectorielle"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "l’influence de la colonisation et l’évolution du système économique"
+    },
+    {
+     "verbe": "Distinguer",
+     "contenu": "les types d’industries, leur localisation et leurs étapes"
+    },
+    {
+     "verbe": "Analyser",
+     "contenu": "le commerce extérieur et le tourisme"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "le rôle de la fiscalité et les impôts par secteur"
     }
    ],
    "situation": "Un camion quitte Soubré chargé de fèves de cacao. Trois jours plus tard, une partie devient de la pâte dans une usine d’Abidjan, une autre embarque à San-Pédro. En suivant ce camion, on traverse les trois secteurs de l’économie ivoirienne. Lesquels ?",
@@ -4567,6 +5986,112 @@
      ]
     },
     {
+     "title": "Héritage colonial, système économique et fiscalité",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Ce que la colonisation a mis en place",
+       "rows": [
+        [
+         "Élément",
+         "Trace dans l’économie"
+        ],
+        [
+         "Cultures de rente",
+         "café, cacao, bois, puis palmier et hévéa vendus à l’extérieur"
+        ],
+        [
+         "Commercialisation",
+         "maisons de commerce, ports et chemin de fer tournés vers l’exportation"
+        ],
+        [
+         "Main-d’œuvre",
+         "travail forcé jusqu’en 1946, migrations vers les plantations"
+        ],
+        [
+         "Régions",
+         "Sud plus équipé que le Nord"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Système économique",
+       "text": "Manière dont une société organise la propriété, la production et les échanges. La Côte d’Ivoire a choisi le capitalisme, avec une forte action de l’État."
+      },
+      {
+       "type": "figure",
+       "text": "L’évolution du capitalisme ivoirien depuis 1960.",
+       "figure": {
+        "kind": "frise",
+        "items": [
+         {
+          "date": "1960-1980",
+          "label": "Capitalisme d’État : sociétés publiques et capitaux étrangers"
+         },
+         {
+          "date": "1980-1990",
+          "label": "Crise et ajustement structurel"
+         },
+         {
+          "date": "1990-2000",
+          "label": "Privatisations, dévaluation de 1994"
+         },
+         {
+          "date": "2002-2011",
+          "label": "Crise politique, croissance ralentie"
+         },
+         {
+          "date": "Depuis 2012",
+          "label": "Plans nationaux de développement, investissements"
+         }
+        ]
+       }
+      },
+      {
+       "type": "exemple",
+       "title": "Repérer un tournant",
+       "text": "Pourquoi 1980 environ marque-t-il un tournant ?",
+       "items": [
+        "Avant, les recettes du café et du cacao financent les sociétés publiques.",
+        "Les prix baissent et la dette augmente.",
+        "L’État doit réduire ses dépenses et privatiser ensuite des entreprises.",
+        "Le secteur privé prend une place plus grande, sans que l’État disparaisse."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "À quoi sert la fiscalité ?",
+       "rows": [
+        [
+         "Fonction",
+         "Exemple"
+        ],
+        [
+         "Financer",
+         "écoles, hôpitaux, routes, sécurité"
+        ],
+        [
+         "Orienter",
+         "avantages fiscaux pour une usine qui transforme le cacao"
+        ],
+        [
+         "Redistribuer",
+         "aider les régions et les familles pauvres"
+        ],
+        [
+         "Réduire la dépendance",
+         "moins emprunter"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une fiscalité trop lourde peut décourager l’activité ; trop faible, elle prive l’État de moyens. L’enjeu est l’équilibre et la justice."
+      }
+     ]
+    },
+    {
      "title": "Trois secteurs complémentaires",
      "blocks": [
       {
@@ -4622,6 +6147,165 @@
      ]
     },
     {
+     "title": "Industries, commerce, tourisme et impôts",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "L’industrialisation par étapes",
+       "rows": [
+        [
+         "Période",
+         "Caractère"
+        ],
+        [
+         "Avant 1960",
+         "quelques usines : huileries, scieries, textile à Bouaké"
+        ],
+        [
+         "1960-1980",
+         "produire sur place ce que l’on importait ; valoriser les produits agricoles ; raffinerie d’Abidjan en 1965"
+        ],
+        [
+         "Années 1980-1990",
+         "crise, fermetures et privatisations"
+        ],
+        [
+         "Depuis 2012",
+         "broyage du cacao, transformation de l’anacarde, ciment, nouvelles zones industrielles"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Types d’industries et localisation",
+       "rows": [
+        [
+         "Type",
+         "Exemples",
+         "Foyers"
+        ],
+        [
+         "Agroalimentaire",
+         "cacao, café, huile, sucre",
+         "Abidjan, San-Pédro, complexes sucriers du Nord"
+        ],
+        [
+         "Textile",
+         "filature, tissage",
+         "Bouaké, Abidjan"
+        ],
+        [
+         "Chimie et énergie",
+         "raffinage, plastiques, caoutchouc",
+         "Abidjan"
+        ],
+        [
+         "Matériaux et bâtiment",
+         "ciment, bois",
+         "Abidjan, San-Pédro"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Abidjan concentre la plus grande partie des industries : port, énergie, main-d’œuvre, banques et clients s’y trouvent."
+      },
+      {
+       "type": "tableau",
+       "title": "Les types de commerce",
+       "rows": [
+        [
+         "Type",
+         "Contenu"
+        ],
+        [
+         "Intérieur traditionnel",
+         "marchés, vente ambulante"
+        ],
+        [
+         "Intérieur moderne",
+         "supermarchés, grossistes, vente en ligne"
+        ],
+        [
+         "Extérieur",
+         "exportations de cacao, d’anacarde, d’or, de pétrole et de caoutchouc ; importations de machines, de riz, de blé, de médicaments"
+        ]
+       ]
+      },
+      {
+       "type": "formule",
+       "title": "Solde du commerce extérieur",
+       "text": "solde = exportations − importations"
+      },
+      {
+       "type": "exemple",
+       "title": "Lire un commerce extérieur (données fictives)",
+       "text": "Un pays exporte pour 8 000 milliards et importe pour 7 400 milliards. Le cacao rapporte 3 200 milliards. Calcule le solde et la part du cacao.",
+       "items": [
+        "Solde : 8 000 − 7 400 = 600 milliards, donc un excédent.",
+        "Part du cacao : 3 200 ÷ 8 000 × 100 = 40 %.",
+        "L’excédent est réel, mais il dépend beaucoup d’un seul produit."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Le tourisme",
+       "rows": [
+        [
+         "Atout",
+         "Exemple"
+        ],
+        [
+         "Balnéaire",
+         "Assinie, Grand-Bassam, Sassandra"
+        ],
+        [
+         "Historique et religieux",
+         "ville historique de Grand-Bassam, basilique de Yamoussoukro, mosquées de style soudanais du Nord"
+        ],
+        [
+         "Nature",
+         "parcs de Taï et de la Comoé, montagnes de Man"
+        ],
+        [
+         "Affaires et culture",
+         "congrès à Abidjan, MASA, fêtes traditionnelles"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Le tourisme crée des emplois et des recettes. Il demande sécurité, routes, hôtels à prix variés et protection des sites."
+      },
+      {
+       "type": "tableau",
+       "title": "Des impôts selon le secteur",
+       "rows": [
+        [
+         "Secteur",
+         "Exemples"
+        ],
+        [
+         "Primaire",
+         "taxes à l’exportation, impôt foncier"
+        ],
+        [
+         "Secondaire",
+         "impôt sur les bénéfices, TVA, taxes sur certains produits"
+        ],
+        [
+         "Tertiaire",
+         "TVA sur les services, impôt sur les bénéfices, taxes communales des petits commerces"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Les taux et les noms des impôts changent avec la loi de finances. Cite le type d’impôt, puis vérifie les chiffres dans un document daté."
+      }
+     ]
+    },
+    {
      "title": "Mesurer la création de richesse",
      "blocks": [
       {
@@ -4668,7 +6352,8 @@
     "L’État ivoirien a combiné libéralisme, ouverture et investissements publics.",
     "La Côte d’Ivoire est le premier producteur mondial de cacao.",
     "Le tertiaire domine la production, l’agriculture pèse dans l’emploi et l’exportation.",
-    "Transformer sur place augmente la valeur ajoutée conservée dans le pays."
+    "Transformer sur place augmente la valeur ajoutée conservée dans le pays.",
+    "Depuis 1960, le capitalisme ivoirien passe d’un État entrepreneur à un rôle plus grand du privé."
    ],
    "glossaire": [
     {
@@ -4750,6 +6435,21 @@
      "feedback": "Il relie la lagune Ébrié à la mer et permet l’entrée des navires."
     },
     {
+     "id": "economie-ivoirienne-14",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quelle ville ivoirienne concentre la plus grande partie des industries ?",
+     "points": 1,
+     "options": [
+      "Man",
+      "Korhogo",
+      "Odienné",
+      "Abidjan"
+     ],
+     "answer": 3,
+     "feedback": "Port, énergie, main-d’œuvre et marché y sont réunis."
+    },
+    {
      "id": "economie-ivoirienne-6",
      "niveau": 2,
      "kind": "gap",
@@ -4794,6 +6494,34 @@
      ],
      "answer": 1,
      "feedback": "La pêche prélève, la conserverie transforme, la vente en gros est un service."
+    },
+    {
+     "id": "economie-ivoirienne-15",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Une politique d’industrialisation cherche à fabriquer sur place des biens jusque-là achetés à l’étranger. Comment l’appelle-t-on ?",
+     "points": 1,
+     "options": [
+      "La substitution aux importations",
+      "La dévaluation monétaire",
+      "La désindustrialisation"
+     ],
+     "answer": 0,
+     "feedback": "On remplace des importations par une production locale."
+    },
+    {
+     "id": "economie-ivoirienne-16",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Données fictives : exportations 5 000, importations 4 200, en milliards. Quel est le solde commercial ?",
+     "points": 1,
+     "options": [
+      "−800 milliards",
+      "9 200 milliards",
+      "+800 milliards"
+     ],
+     "answer": 2,
+     "feedback": "5 000 − 4 200 = 800 : le solde est excédentaire."
     },
     {
      "id": "economie-ivoirienne-10",
@@ -4844,6 +6572,34 @@
       "Explication : il exporte cacao, café et autres produits, et importe machines, blé ou carburants.",
       "Exemple : l’ouverture du canal de Vridi en 1950 a attiré usines, entrepôts et emplois.",
       "Nuance : cette concentration accentue le poids d’Abidjan face au reste du pays."
+     ]
+    },
+    {
+     "id": "economie-ivoirienne-17",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Montre l’influence de la colonisation sur l’économie ivoirienne actuelle, puis nuance ta réponse.",
+     "points": 5,
+     "solution": [
+      "Les cultures de rente et leur vente à l’extérieur viennent de cette période.",
+      "Les premiers axes de transport relient l’intérieur à la côte.",
+      "Le Sud a été équipé plus tôt que le Nord.",
+      "Nuance : après 1960, l’État a créé des entreprises, des barrages et le port de San-Pédro.",
+      "L’économie actuelle résulte donc d’un héritage et de choix nationaux."
+     ]
+    },
+    {
+     "id": "economie-ivoirienne-18",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Explique la place du tourisme dans l’économie ivoirienne : trois atouts, un apport, un obstacle.",
+     "points": 5,
+     "solution": [
+      "Atout balnéaire : Assinie ou Grand-Bassam.",
+      "Atout naturel : les parcs de Taï et de la Comoé.",
+      "Atout culturel : la basilique de Yamoussoukro ou les fêtes traditionnelles.",
+      "Apport : des emplois et des recettes.",
+      "Obstacle : transports, coût du séjour ou protection insuffisante des sites."
      ]
     }
    ],
@@ -4932,6 +6688,22 @@
     {
      "verbe": "Évaluer",
      "contenu": "des solutions"
+    },
+    {
+     "verbe": "Analyser",
+     "contenu": "les problèmes de chaque secteur d’activité"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "les effets des problèmes environnementaux sur la qualité de vie"
+    },
+    {
+     "verbe": "Identifier",
+     "contenu": "les problèmes de recouvrement de l’impôt"
+    },
+    {
+     "verbe": "Apprécier",
+     "contenu": "le civisme fiscal comme solution"
     }
    ],
    "situation": "Issouf, planteur près de Daloa, dit que la récolte était belle mais que l’argent n’a pas suivi : le prix mondial avait baissé. Son fils cherche un emploi à Abidjan depuis un an. Croissance et difficultés peuvent-elles aller ensemble ?",
@@ -5164,6 +6936,134 @@
        "text": "Une liste de solutions n’est pas une réponse. Relie chaque solution à un problème précis."
       }
      ]
+    },
+    {
+     "title": "Problèmes par secteur, ville polluée et civisme fiscal",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Trois secteurs, trois séries de problèmes",
+       "rows": [
+        [
+         "Secteur",
+         "Problèmes",
+         "Réponses"
+        ],
+        [
+         "Primaire",
+         "vieillissement des vergers, maladies, conflits de terres, outils simples",
+         "variétés résistantes, titres fonciers, conseil agricole"
+        ],
+        [
+         "Secondaire",
+         "énergie coûteuse, pièces importées, faible intégration des filières",
+         "centrales, zones industrielles, formation technique"
+        ],
+        [
+         "Tertiaire",
+         "poids de l’informel, crédit cher, réseaux saturés",
+         "enregistrement simplifié, microfinance, transports collectifs"
+        ]
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Des problèmes démographiques",
+       "items": [
+        "Une population très jeune demande beaucoup d’écoles et d’emplois.",
+        "Les villes grandissent plus vite que les réseaux d’eau et de transport.",
+        "Les départs vident certaines campagnes de leurs jeunes."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "L’environnement et la qualité de vie",
+       "rows": [
+        [
+         "Problème",
+         "Effet sur les habitants"
+        ],
+        [
+         "Déforestation",
+         "sols fragiles, pluies perturbées, espèces menacées"
+        ],
+        [
+         "Déchets et eaux usées en ville",
+         "maladies, caniveaux bouchés, inondations"
+        ],
+        [
+         "Fumées des véhicules et des usines",
+         "troubles respiratoires"
+        ],
+        [
+         "Orpaillage illégal",
+         "eau polluée au mercure"
+        ],
+        [
+         "Érosion du littoral",
+         "maisons et plages perdues"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Relier ville et santé",
+       "text": "Dans un quartier fictif, les déchets bouchent les caniveaux. Montre l’enchaînement des problèmes.",
+       "items": [
+        "L’eau de pluie ne s’écoule plus : le quartier est inondé.",
+        "L’eau stagnante favorise les moustiques et les maladies.",
+        "Les soins coûtent cher et font perdre des journées de travail.",
+        "Solution : collecte régulière, tri, curage et participation des habitants."
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Recouvrement de l’impôt",
+       "text": "Ensemble des opérations par lesquelles l’administration perçoit les impôts dus."
+      },
+      {
+       "type": "tableau",
+       "title": "Pourquoi l’impôt rentre-t-il mal ?",
+       "rows": [
+        [
+         "Cause",
+         "Réponse"
+        ],
+        [
+         "activités informelles peu connues de l’administration",
+         "enregistrement simple, avantages pour ceux qui déclarent"
+        ],
+        [
+         "fraude et corruption",
+         "contrôles, paiement électronique, sanctions"
+        ],
+        [
+         "manque de confiance",
+         "comptes publics clairs, services visibles"
+        ],
+        [
+         "démarches compliquées",
+         "guichets proches, explications"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Civisme fiscal",
+       "text": "Volonté de déclarer et de payer sa part, dans le délai, parce que l’impôt finance des biens communs."
+      },
+      {
+       "type": "exemple",
+       "title": "Calculer un taux de recouvrement (données fictives)",
+       "text": "Une commune attend 250 millions d’impôts et en perçoit 175 millions. Quel est le taux de recouvrement ? Que pourrait-elle financer en plus avec un taux de 90 % ?",
+       "items": [
+        "175 ÷ 250 × 100 = 70 %.",
+        "À 90 % : 250 × 0,90 = 225 millions.",
+        "Gain : 225 − 175 = 50 millions, par exemple pour des salles de classe.",
+        "Le civisme fiscal est donc un moyen de développement, si la dépense est bien contrôlée."
+       ]
+      }
+     ]
     }
    ],
    "retenir": [
@@ -5171,7 +7071,8 @@
     "La dépendance aux matières premières expose aux variations des prix mondiaux.",
     "Les écarts entre territoires se comparent avec des taux.",
     "Problèmes économiques, sociaux et environnementaux se renforcent.",
-    "Transformation, diversification, formation et équipement des régions sont des réponses à évaluer avec des indicateurs."
+    "Transformation, diversification, formation et équipement des régions sont des réponses à évaluer avec des indicateurs.",
+    "Le civisme fiscal finance le développement si l’argent public est bien géré."
    ],
    "glossaire": [
     {
@@ -5298,6 +7199,33 @@
      "feedback": "Il faut plus de monnaie nationale pour acheter la même marchandise étrangère. La dette extérieure s’alourdit pour la même raison."
     },
     {
+     "id": "problemes-developpement-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Une commune fictive attend 400 millions d’impôts et en perçoit 300 millions. Quel est son taux de recouvrement ?",
+     "points": 1,
+     "options": [
+      "25 %",
+      "75 %",
+      "133 %"
+     ],
+     "answer": 1,
+     "feedback": "300 ÷ 400 × 100 = 75 %."
+    },
+    {
+     "id": "problemes-developpement-15",
+     "niveau": 2,
+     "kind": "open",
+     "text": "Donne un problème du secteur secondaire et un problème du secteur tertiaire en Côte d’Ivoire, avec une solution pour chacun.",
+     "points": 4,
+     "solution": [
+      "Secondaire : l’énergie coûte cher aux usines.",
+      "Solution : investir dans des centrales et des réseaux fiables.",
+      "Tertiaire : beaucoup d’activités sont informelles.",
+      "Solution : simplifier l’enregistrement et faciliter le crédit."
+     ]
+    },
+    {
      "id": "problemes-developpement-10",
      "niveau": 3,
      "kind": "gap",
@@ -5345,6 +7273,20 @@
       "Mécanisme : les rendements baissent, les planteurs défrichent de nouvelles terres ou perdent des revenus.",
       "Conséquence économique : production fragile, pauvreté rurale, conflits fonciers.",
       "Réponse possible : agroforesterie, conseil agricole et revenus diversifiés."
+     ]
+    },
+    {
+     "id": "problemes-developpement-16",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Dans quelle mesure le civisme fiscal peut-il aider à résoudre les problèmes de développement ?",
+     "points": 5,
+     "solution": [
+      "Il augmente les recettes pour l’école, la santé et les routes.",
+      "Il réduit le besoin d’emprunter.",
+      "Il est plus juste, car la charge est mieux partagée.",
+      "Mais il suppose une administration simple et des dépenses contrôlées.",
+      "Il ne suffit pas : l’énergie, l’emploi et l’environnement demandent aussi des choix politiques."
      ]
     }
    ],
@@ -5434,6 +7376,22 @@
     {
      "verbe": "Expliquer",
      "contenu": "les difficultés de l’économie française"
+    },
+    {
+     "verbe": "Identifier",
+     "contenu": "les fondements naturels, humains et historiques"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "le rôle de l’État, de la PAC et de l’Union européenne"
+    },
+    {
+     "verbe": "Réaliser",
+     "contenu": "un graphique sur la population"
+    },
+    {
+     "verbe": "Apprécier",
+     "contenu": "les réponses aux problèmes structurels"
     }
    ],
    "situation": "Une entreprise d’Abidjan achète des pièces d’avion à Toulouse et envoie du chocolat au Havre. Son directeur demande à une stagiaire de préparer une fiche sur la France : ce qui fait sa force, ce qui la fragilise.",
@@ -5514,6 +7472,131 @@
       {
        "type": "attention",
        "text": "La France importe la totalité ou presque de son pétrole et de son gaz. Le nucléaire réduit la dépendance pour l’électricité, pas pour tous les usages."
+      }
+     ]
+    },
+    {
+     "title": "Relief, climats, population et héritage historique",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Le milieu naturel",
+       "rows": [
+        [
+         "Élément",
+         "Caractères"
+        ],
+        [
+         "Relief",
+         "plaines et plateaux dominants au nord et à l’ouest ; Massif central ; Alpes, Pyrénées, Jura et Vosges"
+        ],
+        [
+         "Climats",
+         "océanique à l’ouest, plus continental à l’est, méditerranéen au sud-est, montagnard en altitude"
+        ],
+        [
+         "Fleuves",
+         "Seine, Loire, Garonne, Rhône ; Rhin à la frontière avec l’Allemagne"
+        ],
+        [
+         "Ressources",
+         "bonnes terres agricoles, eau, bois ; charbon et fer aujourd’hui presque plus exploités"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Les fondements humains",
+       "rows": [
+        [
+         "Aspect",
+         "Rôle"
+        ],
+        [
+         "Population",
+         "environ 68 millions d’habitants, vieillissante, très urbaine"
+        ],
+        [
+         "Immigration",
+         "main-d’œuvre des mines, des usines et du bâtiment au XXe siècle ; aujourd’hui aussi dans la santé, la recherche et les services"
+        ],
+        [
+         "Formation",
+         "main-d’œuvre qualifiée, forte productivité"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Les fondements historiques",
+       "rows": [
+        [
+         "Héritage",
+         "Effet"
+        ],
+        [
+         "Industrialisation du XIXe siècle",
+         "charbon, acier, textile, chemins de fer"
+        ],
+        [
+         "Empire colonial",
+         "matières premières et débouchés, encore importants dans les années 1950"
+        ],
+        [
+         "Territoires d’outre-mer",
+         "Guadeloupe, Martinique, Guyane, La Réunion, Mayotte, Polynésie… vaste espace maritime"
+        ],
+        [
+         "Construction européenne",
+         "marché ouvert, monnaie commune"
+        ],
+        [
+         "Langue et valeurs",
+         "Francophonie, idéal des droits de l’homme"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Les colonies ont soutenu l’économie, mais elles n’expliquent pas tout. L’innovation, l’école et le marché européen comptent aussi."
+      },
+      {
+       "type": "tableau",
+       "title": "Un capitalisme où l’État oriente",
+       "rows": [
+        [
+         "Trait",
+         "Exemple"
+        ],
+        [
+         "Planification souple",
+         "Commissariat général du Plan créé en 1946"
+        ],
+        [
+         "Entreprises publiques ou à participation de l’État",
+         "énergie, transports"
+        ],
+        [
+         "Coopératives",
+         "collecte de céréales et de lait, vin, banques mutualistes"
+        ],
+        [
+         "Ouverture",
+         "accords de l’Union européenne, entreprises présentes dans le monde"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Construire un graphique de population",
+       "text": "France métropolitaine, données arrondies : environ 42 millions d’habitants en 1950 et 64 millions en 2015. Échelle : 1 cm pour 10 millions. Calcule les hauteurs et l’évolution.",
+       "items": [
+        "1950 : 42 ÷ 10 = 4,2 cm.",
+        "2015 : 64 ÷ 10 = 6,4 cm.",
+        "Hausse : 64 − 42 = 22 millions.",
+        "22 ÷ 42 × 100 ≈ 52 %.",
+        "Causes : baby-boom, allongement de la vie, immigration."
+       ]
       }
      ]
     },
@@ -5667,6 +7750,104 @@
      ]
     },
     {
+     "title": "Pêche, politique agricole commune, place et solutions",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "La pêche emploie peu de monde. Elle s’appuie sur trois façades maritimes et sur l’outre-mer. Boulogne-sur-Mer est un grand port de pêche et de transformation. Les quotas européens protègent les stocks de poissons."
+      },
+      {
+       "type": "tableau",
+       "title": "Bilan de la politique agricole commune (depuis 1962)",
+       "rows": [
+        [
+         "Effets positifs",
+         "Effets discutés"
+        ],
+        [
+         "production et rendements en forte hausse",
+         "surproduction dans les années 1980"
+        ],
+        [
+         "revenus soutenus par des aides",
+         "aides souvent liées à la taille des exploitations"
+        ],
+        [
+         "exportations agroalimentaires",
+         "pollution par les engrais et les pesticides"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "La France dans l’Union européenne et dans le monde",
+       "rows": [
+        [
+         "Domaine",
+         "Place"
+        ],
+        [
+         "Production totale",
+         "deuxième économie de l’Union européenne, parmi les dix premières du monde"
+        ],
+        [
+         "Agriculture",
+         "au premier rang de l’Union européenne par la valeur produite"
+        ],
+        [
+         "Industrie",
+         "aéronautique, luxe, pharmacie, énergie nucléaire"
+        ],
+        [
+         "Services",
+         "tourisme, banque, grande distribution"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Problèmes structurels et réponses",
+       "rows": [
+        [
+         "Problème",
+         "Réponse"
+        ],
+        [
+         "Usines fermées, emplois perdus",
+         "recherche, relocalisation de productions utiles, formation"
+        ],
+        [
+         "Agriculteurs peu nombreux et âgés",
+         "aide à l’installation, vente directe, qualité"
+        ],
+        [
+         "Dette publique",
+         "choix de dépenses et de recettes, croissance"
+        ],
+        [
+         "Écarts entre territoires",
+         "transports, numérique, services publics"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Évaluer une solution",
+       "text": "L’État aide une usine de batteries à s’installer dans le Nord. Est-ce une bonne réponse à la désindustrialisation ?",
+       "items": [
+        "Effet attendu : des emplois et moins d’importations.",
+        "Atouts : ancienne région industrielle, main-d’œuvre, proximité des marchés.",
+        "Conditions : formation, énergie, clients durables.",
+        "Limite : le coût public et la concurrence. On juge après quelques années avec le nombre d’emplois."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un rang mondial change d’une année à l’autre. Donne la date et la source avec le classement."
+      }
+     ]
+    },
+    {
      "title": "Des difficultés et des inégalités",
      "blocks": [
       {
@@ -5737,7 +7918,8 @@
     "L’agriculture emploie peu mais produit beaucoup.",
     "L’industrie recule dans l’emploi, mais garde des branches fortes comme l’aéronautique.",
     "Le tertiaire fournit la grande majorité des emplois et de la richesse.",
-    "Chômage, dette, déficit commercial et inégalités territoriales sont les principales difficultés."
+    "Chômage, dette, déficit commercial et inégalités territoriales sont les principales difficultés.",
+    "Milieu, population, histoire et Europe fondent ensemble la puissance économique française."
    ],
    "glossaire": [
     {
@@ -5819,6 +8001,20 @@
      "feedback": "L’axe de la Seine sert au transport par eau, par route et par rail."
     },
     {
+     "id": "france-14",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel climat trouve-t-on surtout dans l’ouest de la France ?",
+     "points": 1,
+     "options": [
+      "Un climat océanique",
+      "Un climat méditerranéen",
+      "Un climat désertique"
+     ],
+     "answer": 0,
+     "feedback": "L’océan Atlantique adoucit les températures et apporte des pluies régulières."
+    },
+    {
      "id": "france-6",
      "niveau": 2,
      "kind": "gap",
@@ -5863,6 +8059,20 @@
      ],
      "answer": 2,
      "feedback": "Ses plaines limoneuses, vastes et mécanisées, donnent de hauts rendements."
+    },
+    {
+     "id": "france-15",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel effet négatif reproche-t-on souvent à l’agriculture intensive française ?",
+     "points": 1,
+     "options": [
+      "La baisse des rendements",
+      "La disparition des aides",
+      "La pollution des eaux"
+     ],
+     "answer": 2,
+     "feedback": "Engrais et pesticides peuvent atteindre les nappes et les rivières."
     },
     {
      "id": "france-10",
@@ -5912,6 +8122,19 @@
       "Définition : une puissance économique produit, innove, échange et influence.",
       "Problématique : sur quels atouts repose cette puissance, et quelles faiblesses la menacent ?",
       "Plan : les fondements, les secteurs d’activité, puis les difficultés et les réponses."
+     ]
+    },
+    {
+     "id": "france-16",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Montre que l’histoire a contribué à la puissance économique de la France. Donne trois exemples et une limite.",
+     "points": 4,
+     "solution": [
+      "L’industrialisation du XIXe siècle a créé des usines et des réseaux.",
+      "L’empire colonial a fourni des matières premières et des débouchés.",
+      "La construction européenne a ouvert un vaste marché.",
+      "Limite : la puissance actuelle dépend aussi de la recherche, de la formation et des services."
      ]
     }
    ],
@@ -6000,6 +8223,18 @@
     {
      "verbe": "Apprécier",
      "contenu": "ses résultats et ses difficultés"
+    },
+    {
+     "verbe": "Citer",
+     "contenu": "les pays membres et les principes de la CEDEAO"
+    },
+    {
+     "verbe": "Analyser",
+     "contenu": "le rôle des commissions techniques"
+    },
+    {
+     "verbe": "Identifier",
+     "contenu": "les potentialités et les opportunités de la CEDEAO"
     }
    ],
    "situation": "Mawa vend des pagnes entre Abidjan et Accra. Avec sa carte d’identité ou son passeport, elle passe la frontière sans visa. Mais les contrôles se répètent et la route est abîmée. « La CEDEAO existe ou pas ? » soupire-t-elle.",
@@ -6296,6 +8531,169 @@
        "text": "Reste neutre sur les conflits politiques récents. Expose les faits, les dates et les arguments de chacun."
       }
      ]
+    },
+    {
+     "title": "Membres, principes, commissions et potentialités",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les douze membres depuis le 29 janvier 2025",
+       "rows": [
+        [
+         "Langue officielle principale",
+         "États"
+        ],
+        [
+         "Français",
+         "Bénin, Côte d’Ivoire, Guinée, Sénégal, Togo"
+        ],
+        [
+         "Anglais",
+         "Gambie, Ghana, Liberia, Nigeria, Sierra Leone"
+        ],
+        [
+         "Portugais",
+         "Cap-Vert, Guinée-Bissau"
+        ]
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Les grands principes",
+       "items": [
+        "Égalité et interdépendance des États membres.",
+        "Solidarité et autosuffisance collective.",
+        "Non-agression et règlement pacifique des différends.",
+        "Coopération et harmonisation des politiques.",
+        "Respect des droits de l’homme et de la démocratie."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Le rôle des commissions techniques",
+       "rows": [
+        [
+         "Domaine",
+         "Exemple de politique commune"
+        ],
+        [
+         "Agriculture et alimentation",
+         "réserve de sécurité alimentaire"
+        ],
+        [
+         "Transports, communications, tourisme",
+         "corridors routiers"
+        ],
+        [
+         "Commerce, douanes, monnaie",
+         "tarif extérieur commun"
+        ],
+        [
+         "Industrie, énergie",
+         "interconnexion des réseaux électriques"
+        ],
+        [
+         "Environnement et ressources naturelles",
+         "lutte contre la désertification"
+        ],
+        [
+         "Affaires sociales et culturelles",
+         "équivalence de diplômes, santé"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Ces commissions réunissent des représentants des États. Elles préparent des programmes, suivent leur application et adressent des recommandations. Elles ne remplacent pas les décisions des chefs d’État et des ministres."
+      },
+      {
+       "type": "figure",
+       "text": "Le trajet d’une politique commune.",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Commission technique : prépare"
+         },
+         {
+          "label": "Commission de la CEDEAO : propose"
+         },
+         {
+          "label": "Conseil des ministres : examine"
+         },
+         {
+          "label": "Chefs d’État : décident"
+         },
+         {
+          "label": "États : appliquent"
+         }
+        ],
+        "cycle": false
+       }
+      },
+      {
+       "type": "tableau",
+       "title": "Les potentialités",
+       "rows": [
+        [
+         "Atout",
+         "Exemples"
+        ],
+        [
+         "Marché",
+         "le Nigeria compte à lui seul plus de 200 millions d’habitants"
+        ],
+        [
+         "Agriculture",
+         "cacao, anacarde, coton, riz, élevage"
+        ],
+        [
+         "Sous-sol",
+         "pétrole et gaz du Nigeria, bauxite de Guinée, or du Ghana"
+        ],
+        [
+         "Façade maritime",
+         "ports d’Abidjan, Lagos, Tema, Lomé, Dakar"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Des opportunités avec l’UEMOA",
+       "rows": [
+        [
+         "Opportunité",
+         "Explication"
+        ],
+        [
+         "Marché plus large",
+         "les pays de l’UEMOA membres de la CEDEAO vendent aussi au Ghana ou au Nigeria"
+        ],
+        [
+         "Monnaie commune de l’UEMOA",
+         "pas de change entre les pays utilisant le franc CFA"
+        ],
+        [
+         "Règles proches",
+         "tarif douanier commun à l’UEMOA depuis 2000, puis à la CEDEAO en 2015"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Le Mali, le Burkina Faso et le Niger ont quitté la CEDEAO, mais ils sont restés membres de l’UEMOA. Ne confonds pas les deux organisations."
+      },
+      {
+       "type": "exemple",
+       "title": "Saisir une opportunité",
+       "text": "Une entreprise d’Abidjan fabrique des jus. Pourquoi peut-elle s’intéresser au Ghana ?",
+       "items": [
+        "Le Ghana est membre de la CEDEAO : les droits de douane peuvent être supprimés si l’origine du produit est prouvée.",
+        "Le pays est voisin et relié par la route côtière.",
+        "Difficultés : langue des étiquettes, normes et change entre le franc CFA et le cedi."
+       ]
+      }
+     ]
     }
    ],
    "retenir": [
@@ -6381,6 +8779,20 @@
      "feedback": "Elle est créée en 1994 et coexiste avec la CEDEAO."
     },
     {
+     "id": "cedeao-14",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Lequel de ces groupes ne contient que des membres de la CEDEAO en 2025 ?",
+     "points": 1,
+     "options": [
+      "Ghana, Togo, Sénégal",
+      "Mali, Bénin, Gambie",
+      "Mauritanie, Nigeria, Guinée"
+     ],
+     "answer": 0,
+     "feedback": "La Mauritanie est partie en 2000 ; le Mali a quitté l’organisation en janvier 2025."
+    },
+    {
      "id": "cedeao-6",
      "niveau": 2,
      "kind": "choice",
@@ -6425,6 +8837,20 @@
      ],
      "answer": 2,
      "feedback": "Deux pays producteurs de cacao brut vendent plutôt à des pays transformateurs."
+    },
+    {
+     "id": "cedeao-15",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel est le rôle d’une commission technique de la CEDEAO ?",
+     "points": 1,
+     "options": [
+      "Commander l’armée des États membres",
+      "Préparer et suivre un programme dans un domaine",
+      "Élire les chefs d’État de la région"
+     ],
+     "answer": 1,
+     "feedback": "Elle travaille sur un secteur, comme l’agriculture ou les transports, et fait des recommandations."
     },
     {
      "id": "cedeao-10",
@@ -6474,6 +8900,18 @@
       "Exemple : commerçants et étudiants se déplacent entre Abidjan, Accra et Lomé avec une pièce d’identité reconnue.",
       "Limites : contrôles répétés, paiements abusifs, méconnaissance des droits.",
       "Conclusion : il faut appliquer les textes et informer les voyageurs autant que signer des accords."
+     ]
+    },
+    {
+     "id": "cedeao-16",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Explique deux opportunités que la CEDEAO offre à un pays de l’UEMOA comme la Côte d’Ivoire, puis cite une difficulté.",
+     "points": 3,
+     "solution": [
+      "Elle donne accès à de grands marchés, comme le Nigeria et le Ghana.",
+      "Elle facilite la circulation des personnes et des marchandises.",
+      "Difficulté : les monnaies différentes et les contrôles sur les routes coûtent cher."
      ]
     }
    ],
@@ -6562,6 +9000,18 @@
     {
      "verbe": "Discuter",
      "contenu": "le bilan de cette coopération"
+    },
+    {
+     "verbe": "Localiser",
+     "contenu": "les pays de l’UE et le groupe ACP, et les comparer"
+    },
+    {
+     "verbe": "Réaliser",
+     "contenu": "l’organigramme des institutions paritaires"
+    },
+    {
+     "verbe": "Apprécier",
+     "contenu": "la mise en œuvre du STABEX, du SYSMIN et des APE"
     }
    ],
    "situation": "Dans un supermarché de Paris, des bananes de Côte d’Ivoire côtoient des bananes d’Amérique latine. Les premières entrent dans l’Union européenne sans droit de douane. Pourquoi cet avantage ? Et que demande l’Europe en échange ?",
@@ -6797,6 +9247,134 @@
        "text": "L’aide n’est ni un simple cadeau ni une simple ruse. Chaque partenaire y poursuit des intérêts : débouchés, influence, financement, développement."
       }
      ]
+    },
+    {
+     "title": "Deux groupes, des institutions communes, des mécanismes",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Comparer les deux ensembles",
+       "rows": [
+        [
+         "Critère",
+         "Union européenne",
+         "Groupe ACP"
+        ],
+        [
+         "Nombre d’États",
+         "27 depuis le départ du Royaume-Uni en 2020",
+         "environ 80"
+        ],
+        [
+         "Localisation",
+         "Europe",
+         "Afrique au sud du Sahara, Caraïbes, Pacifique"
+        ],
+        [
+         "Niveau de développement",
+         "élevé, avec des écarts internes",
+         "surtout pays en développement, très divers"
+        ],
+        [
+         "Lien entre membres",
+         "union politique et économique, marché unique",
+         "coopération et négociation commune"
+        ],
+        [
+         "Histoire",
+         "plusieurs anciennes métropoles",
+         "en majorité anciennes colonies"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Les institutions paritaires",
+       "rows": [
+        [
+         "Institution",
+         "Composition",
+         "Rôle"
+        ],
+        [
+         "Conseil des ministres",
+         "ministres des ACP, représentants du Conseil et de la Commission de l’Union",
+         "oriente et décide"
+        ],
+        [
+         "Comité des ambassadeurs",
+         "ambassadeurs des États",
+         "prépare et suit les décisions"
+        ],
+        [
+         "Assemblée parlementaire paritaire",
+         "autant de parlementaires des deux côtés",
+         "débat et donne des avis"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Paritaire",
+       "text": "Se dit d’une institution où chaque partie est représentée de façon égale."
+      },
+      {
+       "type": "methode",
+       "title": "Réaliser l’organigramme des institutions paritaires",
+       "items": [
+        "Dessine deux colonnes : États ACP et Union européenne.",
+        "Au centre, place le Conseil des ministres commun.",
+        "En dessous, place le Comité des ambassadeurs, relié par une flèche « prépare ».",
+        "Sur le côté, place l’Assemblée parlementaire paritaire, avec une flèche « donne un avis ».",
+        "Ajoute un titre et la date : accord de Cotonou, 2000."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "L’accord de Samoa garde ces trois institutions communes. Il y ajoute des institutions pour chaque région : Afrique, Caraïbes et Pacifique."
+      },
+      {
+       "type": "tableau",
+       "title": "La mise en œuvre des mécanismes",
+       "rows": [
+        [
+         "Mécanisme",
+         "Fonctionnement",
+         "Bilan"
+        ],
+        [
+         "STABEX (1975)",
+         "verse une aide quand les recettes d’un produit agricole baissent fortement",
+         "utile en cas de choc, mais argent limité et dépendance maintenue"
+        ],
+        [
+         "SYSMIN (1979)",
+         "finance des projets quand une activité minière est menacée",
+         "peu de pays et de produits concernés"
+        ],
+        [
+         "APE (préparés après 2000)",
+         "ouverture progressive et partielle des deux marchés",
+         "accès durable au marché européen, mais crainte pour les usines locales et les recettes douanières"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Le STABEX et le SYSMIN disparaissent avec l’accord de Cotonou. Ne les présente pas comme des aides actuelles."
+      },
+      {
+       "type": "exemple",
+       "title": "Discuter le caractère équitable d’un APE",
+       "text": "Un pays pauvre et un grand marché riche baissent leurs taxes en même temps. L’égalité des règles suffit-elle à la justice ?",
+       "items": [
+        "Les deux partenaires n’ont pas la même industrie ni les mêmes moyens.",
+        "Des produits européens peuvent concurrencer de jeunes entreprises.",
+        "Les partisans répondent que l’ouverture est étalée et que des produits sensibles sont exclus.",
+        "L’équité demande donc des délais, des protections et une aide à la production."
+       ]
+      }
+     ]
     }
    ],
    "retenir": [
@@ -6804,7 +9382,8 @@
     "Lomé repose sur des préférences sans réciprocité, le Stabex, le Sysmin et le FED.",
     "L’accord de Cotonou, signé le 23 juin 2000, ajoute le dialogue politique et prépare les APE.",
     "L’accord de Samoa est signé le 15 novembre 2023 avec l’OEACP.",
-    "Le bilan est contrasté : débouchés et projets, mais diversification limitée et rapports inégaux."
+    "Le bilan est contrasté : débouchés et projets, mais diversification limitée et rapports inégaux.",
+    "Conseil des ministres, Comité des ambassadeurs et Assemblée paritaire associent les deux partenaires."
    ],
    "glossaire": [
     {
@@ -6881,6 +9460,21 @@
      "feedback": "Le Sysmin concernait le secteur minier."
     },
     {
+     "id": "ue-acp-14",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Combien d’États compte l’Union européenne après le départ du Royaume-Uni ?",
+     "points": 1,
+     "options": [
+      "15",
+      "27",
+      "28",
+      "54"
+     ],
+     "answer": 1,
+     "feedback": "Le Royaume-Uni est sorti le 31 janvier 2020. L’Union est passée de 28 à 27 États."
+    },
+    {
      "id": "ue-acp-6",
      "niveau": 2,
      "kind": "choice",
@@ -6925,6 +9519,20 @@
      "points": 1,
      "answer": "20",
      "feedback": "800 ÷ 40 = 20 sacs."
+    },
+    {
+     "id": "ue-acp-15",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel mécanisme créé en 1979 soutenait des pays touchés par une crise minière ?",
+     "points": 1,
+     "options": [
+      "Le SYSMIN",
+      "Le STABEX",
+      "Le TEC"
+     ],
+     "answer": 0,
+     "feedback": "Le STABEX concernait surtout les recettes agricoles."
     },
     {
      "id": "ue-acp-10",
@@ -6975,6 +9583,18 @@
       "Cotonou prépare des accords de partenariat économique, avec une ouverture progressive des deux côtés.",
       "Politique : Lomé porte surtout sur le commerce et l’aide.",
       "Cotonou renforce le dialogue sur la démocratie et les droits humains et associe davantage la société civile."
+     ]
+    },
+    {
+     "id": "ue-acp-16",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Présente les trois institutions paritaires de l’accord de Cotonou et leurs liens.",
+     "points": 3,
+     "solution": [
+      "Le Conseil des ministres oriente et décide.",
+      "Le Comité des ambassadeurs prépare et suit son travail.",
+      "L’Assemblée parlementaire paritaire débat et donne des avis."
      ]
     }
    ],
