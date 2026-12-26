@@ -30,6 +30,10 @@
     },
     {
      "verbe": "Identifier",
+     "contenu": "les sous-genres du roman et le pacte de lecture"
+    },
+    {
+     "verbe": "Identifier",
      "contenu": "le point de vue adopté dans un récit"
     },
     {
@@ -199,6 +203,66 @@
        ]
       }
      ]
+    },
+    {
+     "title": "Les visages du roman",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Reconnaître un sous-genre",
+       "rows": [
+        [
+         "Sous-genre",
+         "Trait dominant",
+         "Exemple"
+        ],
+        [
+         "roman historique",
+         "une époque passée porte l’intrigue",
+         "Ahmadou Kourouma, Monnè, outrages et défis (1990)"
+        ],
+        [
+         "roman autobiographique",
+         "une vie proche de celle de l’auteur, sous un nom inventé",
+         "Bernard Dadié, Climbié (1956)"
+        ],
+        [
+         "roman d’analyse",
+         "l’étude fine des sentiments",
+         "Madame de La Fayette, La Princesse de Clèves (1678)"
+        ],
+        [
+         "roman réaliste",
+         "la société décrite avec précision",
+         "Honoré de Balzac, Le Père Goriot (1835)"
+        ],
+        [
+         "nouveau roman",
+         "intrigue et personnage effacés, objets et regards au premier plan",
+         "Alain Robbe-Grillet, La Jalousie (1957)"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Pacte de lecture",
+       "text": "Accord implicite entre l’auteur et le lecteur sur la vérité du récit. Pacte réel : l’auteur dit « c’est ma vie » et garde son nom. Pacte fictif : il invente un nom et des événements, même s’il s’inspire de lui."
+      },
+      {
+       "type": "exemple",
+       "title": "Pacte réel ou pacte fictif ?",
+       "text": "Dans Amkoullel, l’enfant peul (1991), Amadou Hampâté Bâ raconte son enfance sous sa propre identité. Dans Climbié, le héros ne porte pas le nom de Dadié. Quels sont les pactes ?",
+       "items": [
+        "Hampâté Bâ : auteur, narrateur et personnage sont la même personne. Le pacte est réel, c’est une autobiographie.",
+        "Dadié : le héros a un autre nom que l’auteur. Le pacte est fictif, on parle de roman autobiographique.",
+        "Dans le second cas, on n’écrit pas « Dadié fait ceci », mais « Climbié fait ceci »."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une œuvre peut relever de deux sous-genres. Un roman historique peut aussi analyser finement les sentiments."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -206,7 +270,8 @@
     "Interne : un personnage ; externe : un témoin ; omniscient : tout.",
     "Le point de vue peut changer dans un même passage.",
     "Le discours indirect libre mêle la voix du narrateur et celle du personnage.",
-    "Un procédé n’a d’intérêt que si l’on explique son effet."
+    "Un procédé n’a d’intérêt que si l’on explique son effet.",
+    "Historique, autobiographique, d’analyse, réaliste, nouveau roman : le sous-genre se prouve par des indices."
    ],
    "glossaire": [
     {
@@ -224,6 +289,10 @@
     {
      "mot": "Incipit",
      "sens": "Début d’un roman."
+    },
+    {
+     "mot": "Pacte de lecture",
+     "sens": "Accord implicite sur la vérité ou la fiction du récit."
     }
    ],
    "exercices": [
@@ -320,6 +389,45 @@
      "answer": 0
     },
     {
+     "id": "fr-roman-narrateur-11",
+     "niveau": 2,
+     "kind": "open",
+     "text": "Réécris au point de vue interne : « Un garçon entra dans la salle. Il s’arrêta près de la porte. Tout le monde se tut. »",
+     "points": 4,
+     "solution": [
+      "On doit entrer dans la perception du garçon : ce qu’il voit, entend, craint.",
+      "Exemple : « Il poussa la porte. Trente visages se tournèrent vers lui. Pourquoi se taisaient-ils ? On avait donc parlé de lui. »",
+      "Ne pas donner les pensées certaines des autres personnages.",
+      "Garder la troisième personne et les temps du récit."
+     ]
+    },
+    {
+     "id": "fr-roman-narrateur-13",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Un roman ne raconte presque rien, décrit longuement une table et ne nomme pas son héros. De quel sous-genre se rapproche-t-il ?",
+     "points": 2,
+     "options": [
+      "Du roman historique",
+      "Du nouveau roman",
+      "Du roman d’analyse du XVIIe siècle"
+     ],
+     "answer": 1,
+     "feedback": "L’effacement de l’intrigue et du personnage, au profit des objets, caractérise le nouveau roman des années 1950."
+    },
+    {
+     "id": "fr-roman-narrateur-14",
+     "niveau": 2,
+     "kind": "open",
+     "text": "Un écrivain publie un récit à la première personne. Le héros s’appelle comme lui et la préface annonce : « Je raconte ici mes années d’école. » Nomme le pacte et le genre, puis justifie.",
+     "points": 4,
+     "solution": [
+      "Pacte réel : la préface promet un récit vrai.",
+      "Genre : autobiographie, car auteur, narrateur et personnage portent le même nom.",
+      "Si le héros avait un nom inventé, on parlerait de roman autobiographique et de pacte fictif."
+     ]
+    },
+    {
      "id": "fr-roman-narrateur-9",
      "niveau": 3,
      "kind": "choice",
@@ -346,19 +454,6 @@
      ],
      "feedback": "« Déjà » et « la maison qu’il quittait » associent l’odeur à la séparation. Le détail concret porte une émotion.",
      "answer": 2
-    },
-    {
-     "id": "fr-roman-narrateur-11",
-     "niveau": 2,
-     "kind": "open",
-     "text": "Réécris au point de vue interne : « Un garçon entra dans la salle. Il s’arrêta près de la porte. Tout le monde se tut. »",
-     "points": 4,
-     "solution": [
-      "On doit entrer dans la perception du garçon : ce qu’il voit, entend, craint.",
-      "Exemple : « Il poussa la porte. Trente visages se tournèrent vers lui. Pourquoi se taisaient-ils ? On avait donc parlé de lui. »",
-      "Ne pas donner les pensées certaines des autres personnages.",
-      "Garder la troisième personne et les temps du récit."
-     ]
     },
     {
      "id": "fr-roman-narrateur-12",
@@ -435,20 +530,28 @@
    "ateliers": [],
    "habiletes": [
     {
+     "verbe": "Présenter",
+     "contenu": "une œuvre, son contexte, sa structure et un axe d’étude"
+    },
+    {
      "verbe": "Reconstituer",
      "contenu": "l’intrigue et la chronologie d’une œuvre"
     },
     {
      "verbe": "Analyser",
-     "contenu": "l’ordre et le rythme du récit"
+     "contenu": "l’ordre et le rythme du récit, un personnage, un espace"
     },
     {
-     "verbe": "Caractériser",
-     "contenu": "un personnage et l’espace où il évolue"
+     "verbe": "Conduire",
+     "contenu": "une lecture méthodique et une lecture dirigée"
+    },
+    {
+     "verbe": "Exposer",
+     "contenu": "une analyse et animer l’échange qui suit"
     },
     {
      "verbe": "Dégager",
-     "contenu": "la portée d’une œuvre"
+     "contenu": "les thèmes, la portée et un jugement critique"
     }
    ],
    "situation": "Pour présenter le roman étudié en classe, Bintou, élève à Bouaflé, raconte l’histoire du début à la fin pendant vingt minutes. Son professeur l’arrête : « Je sais ce qui se passe. Dis-moi maintenant comment c’est construit et ce que cela veut dire. » Comment passer du résumé d’une œuvre à son étude ?",
@@ -662,6 +765,132 @@
        ]
       }
      ]
+    },
+    {
+     "title": "Conduire l’étude d’une œuvre intégrale",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Avant de lire : présenter l’œuvre",
+       "rows": [
+        [
+         "Élément",
+         "Ce que l’on cherche"
+        ],
+        [
+         "auteur et contexte",
+         "époque, pays, événements qui éclairent le livre"
+        ],
+        [
+         "courant",
+         "réalisme, négritude, nouveau roman…"
+        ],
+        [
+         "paratexte",
+         "titre, dédicace, préface, quatrième de couverture"
+        ],
+        [
+         "structure externe",
+         "nombre de parties et de chapitres"
+        ],
+        [
+         "structure interne",
+         "grandes étapes de l’action"
+        ],
+        [
+         "axe d’étude",
+         "la question qui guidera toutes les séances"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Lecture méthodique d’un extrait",
+       "items": [
+        "Situe l’extrait et note tes impressions.",
+        "Formule une hypothèse générale : type de texte, thème, tonalité.",
+        "Annonce deux axes de lecture tirés de cette hypothèse.",
+        "Prouve chaque axe par des entrées : temps, lexique, figures, point de vue.",
+        "Dresse le bilan et relie l’extrait à l’axe d’étude."
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Lecture dirigée",
+       "text": "Lecture d’une partie plus longue, un chapitre par exemple, à partir d’un fil conducteur : une question suivie d’étape en étape. Elle va plus vite que la lecture méthodique et prépare l’extrait suivant."
+      },
+      {
+       "type": "exemple",
+       "title": "De l’hypothèse aux entrées",
+       "text": "« Le ruban trempé pendait entre deux poteaux. Personne ne trouvait les ciseaux. Doumbia le dénoua, lentement, comme on ouvre une chemise d’enfant. » (texte original) Construis une lecture méthodique.",
+       "items": [
+        "Hypothèse générale : ce récit d’une cérémonie ratée devient un moment de tendresse.",
+        "Axe 1, une fête manquée. Entrées : l’adjectif « trempé », la négation « personne ne trouvait ».",
+        "Axe 2, un geste d’amour. Entrées : l’adverbe « lentement », la comparaison avec « une chemise d’enfant ».",
+        "Bilan : le vrai sens de l’inauguration est dans la main de Doumbia, non dans le protocole."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une hypothèse peut être fausse. Si les indices la contredisent, corrige-la au lieu de forcer le texte."
+      }
+     ]
+    },
+    {
+     "title": "Exposer et conclure",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Présenter un exposé sur une œuvre",
+       "items": [
+        "Un modérateur ouvre la séance et présente les exposants.",
+        "L’introduction amène le sujet, pose le problème et annonce le plan.",
+        "Deux parties développent l’analyse, avec une citation par idée.",
+        "La conclusion répond au problème et ouvre une piste.",
+        "Le modérateur organise les échanges, puis fait la synthèse."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "En classe, on peut prévoir environ quinze minutes d’exposé et vingt-cinq minutes d’échanges. Suis la durée fixée par ton professeur."
+      },
+      {
+       "type": "tableau",
+       "title": "Conclure l’étude de l’œuvre",
+       "rows": [
+        [
+         "Point",
+         "Question"
+        ],
+        [
+         "thèmes",
+         "quelles idées reviennent et comment évoluent-elles ?"
+        ],
+        [
+         "faits d’écriture",
+         "quels procédés signent le style de l’auteur ?"
+        ],
+        [
+         "portée",
+         "que dit l’œuvre de l’homme ou de la société ?"
+        ],
+        [
+         "jugement critique",
+         "quelle est sa force, quelle est sa limite, à mon avis ?"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Passer de l’éloge au jugement",
+       "text": "Améliore : « Ce roman est magnifique. »",
+       "items": [
+        "On nomme une qualité précise : la langue, la construction, un personnage.",
+        "On donne une preuve et on accepte une réserve.",
+        "« La construction en retours en arrière rend sensible le poids du passé, même si elle égare le lecteur au début. »"
+       ]
+      }
+     ]
     }
    ],
    "retenir": [
@@ -669,7 +898,8 @@
     "Une analepse revient en arrière, une prolepse annonce, une ellipse saute.",
     "Une scène ralentit, un sommaire accélère.",
     "Un personnage se révèle par le texte, par ses actes et par ses relations.",
-    "Étudier une œuvre, c’est relier sa construction à sa portée."
+    "Étudier une œuvre, c’est relier sa construction à sa portée.",
+    "L’axe d’étude guide l’œuvre entière ; l’axe de lecture guide un extrait."
    ],
    "glossaire": [
     {
@@ -687,6 +917,10 @@
     {
      "mot": "Vraisemblable",
      "sens": "Qui pourrait être vrai, même si c’est inventé."
+    },
+    {
+     "mot": "Axe d’étude",
+     "sens": "Question directrice suivie pendant toute l’étude d’une œuvre."
     }
    ],
    "exercices": [
@@ -737,6 +971,20 @@
      "answer": 0
     },
     {
+     "id": "fr-oeuvre-narrative-13",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Que désigne la structure externe d’un roman ?",
+     "points": 1,
+     "options": [
+      "Les grandes étapes de son action, du début à la fin",
+      "La vie de son auteur",
+      "Sa division en parties et en chapitres"
+     ],
+     "answer": 2,
+     "feedback": "La structure externe se voit en feuilletant le livre. Les étapes de l’action forment la structure interne."
+    },
+    {
      "id": "fr-oeuvre-narrative-5",
      "niveau": 2,
      "kind": "choice",
@@ -783,6 +1031,33 @@
      "feedback": "Une route peut signifier un départ, un mur une séparation. Il faut le justifier par des indices du texte."
     },
     {
+     "id": "fr-oeuvre-narrative-11",
+     "niveau": 2,
+     "kind": "open",
+     "text": "Écris la même histoire en deux ordres : une élève perd son carnet, le cherche, le retrouve chez sa grand-mère. Utilise une fois l’ordre chronologique, une fois une analepse.",
+     "points": 4,
+     "solution": [
+      "Version 1 : perte, recherche, découverte.",
+      "Version 2 : on commence chez la grand-mère, carnet en main, puis « Le matin même, elle l’avait cherché partout ».",
+      "Le plus-que-parfait marque l’antériorité.",
+      "Une phrase finale explique l’effet : la seconde version crée une question dès le début."
+     ]
+    },
+    {
+     "id": "fr-oeuvre-narrative-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Une classe étudie tout un chapitre en suivant la question « Comment la peur gagne-t-elle le village ? ». Comment nomme-t-on cette activité ?",
+     "points": 2,
+     "options": [
+      "Une lecture dirigée",
+      "Une lecture méthodique d’extrait",
+      "Un résumé au quart"
+     ],
+     "answer": 0,
+     "feedback": "Le passage est long et une question sert de fil conducteur. La lecture méthodique porte sur un extrait court, étudié en détail."
+    },
+    {
      "id": "fr-oeuvre-narrative-9",
      "niveau": 3,
      "kind": "choice",
@@ -809,19 +1084,6 @@
      ],
      "feedback": "La première phrase relie un élément du récit à une idée générale. Les autres résument ou décrivent.",
      "answer": 1
-    },
-    {
-     "id": "fr-oeuvre-narrative-11",
-     "niveau": 2,
-     "kind": "open",
-     "text": "Écris la même histoire en deux ordres : une élève perd son carnet, le cherche, le retrouve chez sa grand-mère. Utilise une fois l’ordre chronologique, une fois une analepse.",
-     "points": 4,
-     "solution": [
-      "Version 1 : perte, recherche, découverte.",
-      "Version 2 : on commence chez la grand-mère, carnet en main, puis « Le matin même, elle l’avait cherché partout ».",
-      "Le plus-que-parfait marque l’antériorité.",
-      "Une phrase finale explique l’effet : la seconde version crée une question dès le début."
-     ]
     },
     {
      "id": "fr-oeuvre-narrative-12",
@@ -899,7 +1161,15 @@
    "habiletes": [
     {
      "verbe": "Analyser",
-     "contenu": "un sujet de dissertation littéraire"
+     "contenu": "un sujet : type, information, consigne, mots clés"
+    },
+    {
+     "verbe": "Formuler",
+     "contenu": "une problématique"
+    },
+    {
+     "verbe": "Rechercher",
+     "contenu": "des idées selon l’auteur, l’œuvre et le lecteur"
     },
     {
      "verbe": "Construire",
@@ -907,7 +1177,7 @@
     },
     {
      "verbe": "Exploiter",
-     "contenu": "des exemples tirés d’œuvres lues"
+     "contenu": "des exemples et des citations exactes"
     },
     {
      "verbe": "Rédiger",
@@ -1099,6 +1369,101 @@
        ]
       }
      ]
+    },
+    {
+     "title": "Types de sujets et perspectives",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Reconnaître le type de sujet",
+       "rows": [
+        [
+         "Type",
+         "Forme",
+         "Travail principal"
+        ],
+        [
+         "citation à commenter",
+         "une phrase d’écrivain ou de critique",
+         "l’expliquer, l’illustrer, en montrer les limites"
+        ],
+        [
+         "question",
+         "« La poésie doit-elle… ? »",
+         "construire une réponse progressive"
+        ],
+        [
+         "notion à définir",
+         "« Qu’est-ce qu’un héros de roman ? »",
+         "dégager des traits et les vérifier sur des œuvres"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Un libellé contient deux choses. L’information donne l’opinion ou le thème. La consigne dit ce qu’il faut en faire. Sépare-les au brouillon."
+      },
+      {
+       "type": "tableau",
+       "title": "Trois angles pour trouver des idées",
+       "rows": [
+        [
+         "Perspective",
+         "Question",
+         "Exemple d’idée"
+        ],
+        [
+         "l’auteur",
+         "que cherche-t-il en écrivant ?",
+         "témoigner d’une époque"
+        ],
+        [
+         "l’œuvre",
+         "par quels moyens agit-elle ?",
+         "un personnage qui résiste"
+        ],
+        [
+         "le lecteur",
+         "que reçoit-il ?",
+         "du plaisir, une prise de conscience"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Interroger un sujet sous trois angles",
+       "text": "Sujet : « Le théâtre est l’école du peuple. » Trouve une idée par perspective.",
+       "items": [
+        "Auteur : il veut instruire en montrant des défauts sur scène.",
+        "Œuvre : la parole directe et les gestes rendent la leçon visible, même pour qui ne lit pas.",
+        "Lecteur ou spectateur : il rit d’Harpagon, puis se demande s’il lui ressemble.",
+        "Problématique : une salle qui rit apprend-elle vraiment quelque chose ?"
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "L’introduction en trois mouvements",
+       "items": [
+        "Perspective générale : amène le sujet par une remarque sur la littérature.",
+        "Le sujet : cite ou reformule l’opinion, puis pose le problème.",
+        "Annonce le plan : une phrase courte pour chaque partie."
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Insérer une citation d’œuvre",
+       "items": [
+        "Annonce qui parle et dans quel livre.",
+        "Garde les mots exacts entre guillemets.",
+        "Coupe avec des points de suspension entre crochets si besoin.",
+        "Explique la citation dans la phrase suivante."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une citation dont tu n’es pas sûr se remplace par un résumé fidèle de l’idée, sans guillemets."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -1220,6 +1585,48 @@
      "feedback": "On ne peut discuter que ce que l’on a d’abord expliqué. L’ordre des verbes indique le mouvement du devoir."
     },
     {
+     "id": "fr-dissertation-11",
+     "niveau": 2,
+     "kind": "open",
+     "text": "Rédige l’introduction du sujet : « La poésie ne sert qu’à exprimer des sentiments. » Discutez.",
+     "points": 5,
+     "solution": [
+      "Amorce précise sur la poésie.",
+      "Opinion rappelée avec le mot « ne… que ».",
+      "Définition courte de l’expression des sentiments, ou lyrisme.",
+      "Question directrice : la poésie n’est-elle que la voix du cœur ?",
+      "Annonce : expression des sentiments ; combat, jeu et recherche de la beauté ; langage qui unit émotion et idée."
+     ]
+    },
+    {
+     "id": "fr-dissertation-13",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "« La lecture d’un roman est un voyage. » Commentez et discutez. Dans ce libellé, où est la consigne ?",
+     "points": 2,
+     "options": [
+      "Dans le mot « voyage »",
+      "Dans « commentez et discutez »",
+      "Dans « la lecture d’un roman »"
+     ],
+     "answer": 1,
+     "feedback": "L’opinion est l’information. Les verbes à l’impératif disent le travail à faire."
+    },
+    {
+     "id": "fr-dissertation-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quelle idée adopte la perspective du lecteur ?",
+     "points": 2,
+     "options": [
+      "L’écrivain se libère de ses souvenirs en les écrivant.",
+      "L’alternance des chapitres crée le suspense.",
+      "Le roman nous fait partager une vie inconnue."
+     ],
+     "answer": 2,
+     "feedback": "Le « nous » reçoit l’œuvre : c’est le lecteur. Les autres idées concernent l’auteur et la construction du texte."
+    },
+    {
      "id": "fr-dissertation-9",
      "niveau": 3,
      "kind": "choice",
@@ -1246,20 +1653,6 @@
      ],
      "feedback": "Une ouverture doit prolonger la réflexion. Une question sans rapport avec la réponse affaiblit la fin du devoir.",
      "answer": 2
-    },
-    {
-     "id": "fr-dissertation-11",
-     "niveau": 2,
-     "kind": "open",
-     "text": "Rédige l’introduction du sujet : « La poésie ne sert qu’à exprimer des sentiments. » Discutez.",
-     "points": 5,
-     "solution": [
-      "Amorce précise sur la poésie.",
-      "Opinion rappelée avec le mot « ne… que ».",
-      "Définition courte de l’expression des sentiments, ou lyrisme.",
-      "Question directrice : la poésie n’est-elle que la voix du cœur ?",
-      "Annonce : expression des sentiments ; combat, jeu et recherche de la beauté ; langage qui unit émotion et idée."
-     ]
     },
     {
      "id": "fr-dissertation-12",
@@ -1334,6 +1727,10 @@
    "ateliers": [],
    "habiletes": [
     {
+     "verbe": "Analyser",
+     "contenu": "le libellé et ses centres d’intérêt"
+    },
+    {
      "verbe": "Observer",
      "contenu": "un texte littéraire et formuler une première hypothèse"
     },
@@ -1347,7 +1744,7 @@
     },
     {
      "verbe": "Organiser",
-     "contenu": "des remarques en centres d’intérêt"
+     "contenu": "un plan détaillé avec idées, moyens et transitions"
     }
    ],
    "situation": "Un élève de Terminale à Dabou a souligné quarante-deux mots dans un poème. « J’ai trouvé toutes les figures ! » dit-il. Sa voisine n’en a retenu que six, mais elle sait dire à quoi elles servent. Pourquoi sa copie sera-t-elle plus claire ?",
@@ -1564,6 +1961,41 @@
        "text": "Une bonne question de lecture guide l’ensemble. Pour le texte d’étude, on peut demander : comment le récit transforme-t-il une montée des eaux en avertissement ?"
       }
      ]
+    },
+    {
+     "title": "Partir du libellé et bâtir un plan détaillé",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Le libellé d’un commentaire composé peut indiquer les centres d’intérêt : « Vous montrerez comment… et vous étudierez… ». Dans ce cas, tes grandes parties sont données. Ton travail est de trouver les sous-parties et les preuves."
+      },
+      {
+       "type": "methode",
+       "title": "Exploiter un libellé guidé",
+       "items": [
+        "Souligne chaque piste proposée : elle devient une grande partie.",
+        "Définis ses mots clés.",
+        "Cherche deux ou trois idées pour chaque piste.",
+        "Associe à chaque idée ses moyens : figures, temps, lexique, rythme.",
+        "Écris une conclusion partielle et une transition."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Du libellé au plan détaillé",
+       "text": "Texte original : « Le vieux tailleur n’avait plus de clients, mais il allumait sa lampe chaque soir. Sa machine ronronnait à vide. Il cousait l’air, disait-on. Il cousait ses souvenirs. » Libellé : « Vous montrerez la solitude du personnage, puis sa fidélité à son métier. »",
+       "items": [
+        "I. Une solitude. Idée 1, l’absence : la négation « plus de clients ». Idée 2, un travail sans objet : « ronronnait à vide ».",
+        "Conclusion partielle : tout autour de lui s’est arrêté. Transition : lui continue pourtant.",
+        "II. Une fidélité. Idée 1, la répétition du geste : « chaque soir », l’imparfait d’habitude. Idée 2, un sens caché : la métaphore « Il cousait ses souvenirs ».",
+        "Conclusion partielle : le métier est devenu une façon de garder la mémoire."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Si le libellé ne donne aucune piste, tu choisis toi-même deux ou trois centres d’intérêt. S’il en donne, ne les remplace pas."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -1685,6 +2117,32 @@
      "feedback": "Une répétition peut traduire l’amour ou la fatigue. L’interprétation dépend du contexte."
     },
     {
+     "id": "fr-commentaire-lire-11",
+     "niveau": 2,
+     "kind": "open",
+     "text": "Analyse en quelques phrases : « Le soleil frappait les tôles comme un créancier frappe à la porte. »",
+     "points": 3,
+     "solution": [
+      "Procédé : comparaison introduite par « comme » et jeu sur le verbe « frapper ».",
+      "Effet : la chaleur devient insistante et menaçante.",
+      "Interprétation : la comparaison avec le créancier associe la chaleur à la pauvreté et à la dette."
+     ]
+    },
+    {
+     "id": "fr-commentaire-lire-13",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Libellé : « Vous étudierez la peinture du marché, puis la critique sociale. » Quel est le meilleur plan ?",
+     "points": 2,
+     "options": [
+      "I. Un marché vivant. II. Une société injuste.",
+      "I. Les figures de style. II. Les temps des verbes employés dans le texte.",
+      "I. L’auteur. II. Le marché."
+     ],
+     "answer": 0,
+     "feedback": "Le libellé donne les deux centres d’intérêt et leur ordre. Un plan par procédés ou sur la vie de l’auteur ne répond pas à la demande."
+    },
+    {
      "id": "fr-commentaire-lire-9",
      "niveau": 3,
      "kind": "choice",
@@ -1711,18 +2169,6 @@
      ],
      "feedback": "Bouteilles et cendres sont des déchets, « mots » ne l’est pas. L’énumération montre que l’on méprise la lagune en actes et en paroles.",
      "answer": 0
-    },
-    {
-     "id": "fr-commentaire-lire-11",
-     "niveau": 2,
-     "kind": "open",
-     "text": "Analyse en quelques phrases : « Le soleil frappait les tôles comme un créancier frappe à la porte. »",
-     "points": 3,
-     "solution": [
-      "Procédé : comparaison introduite par « comme » et jeu sur le verbe « frapper ».",
-      "Effet : la chaleur devient insistante et menaçante.",
-      "Interprétation : la comparaison avec le créancier associe la chaleur à la pauvreté et à la dette."
-     ]
     },
     {
      "id": "fr-commentaire-lire-12",
@@ -1778,6 +2224,1039 @@
    }
   },
   {
+   "id": "bac-fr-enonciation-sens",
+   "title": "Énonciation, opinion et sens des mots",
+   "theme": "T1 · Lire, disserter et préparer l’oral",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "C",
+    "D"
+   ],
+   "refs": [
+    "D14-P11-01",
+    "D14-P14-01"
+   ],
+   "lessons": [],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Identifier",
+     "contenu": "les indices de personne, de lieu et de temps"
+    },
+    {
+     "verbe": "Distinguer",
+     "contenu": "énoncé ancré et énoncé coupé de la situation"
+    },
+    {
+     "verbe": "Repérer",
+     "contenu": "modalisateurs, vocabulaire affectif et évaluatif"
+    },
+    {
+     "verbe": "Dégager",
+     "contenu": "l’opinion d’un auteur"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "polysémie, sens figuré, connotation, champs lexical et sémantique"
+    }
+   ],
+   "situation": "Deux journaux de Daloa rendent compte du même concert. Le premier écrit : « Le chanteur est monté sur scène à 21 h. » Le second : « Notre idole a enfin daigné paraître ! » Le fait est le même. Quels mots trahissent celui qui écrit ?",
+   "sections": [
+    {
+     "title": "Qui parle, à qui, où et quand ?",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Énonciation",
+       "text": "Acte de produire un énoncé : quelqu’un parle à quelqu’un, en un lieu et à un moment donnés."
+      },
+      {
+       "type": "tableau",
+       "title": "Les indices de l’énonciation",
+       "rows": [
+        [
+         "Indice",
+         "Exemples",
+         "Question"
+        ],
+        [
+         "personne",
+         "je, nous, tu, vous, mon, votre",
+         "Qui parle ? À qui ?"
+        ],
+        [
+         "lieu",
+         "ici, là-bas, dans cette salle",
+         "D’où parle-t-on ?"
+        ],
+        [
+         "temps",
+         "hier, aujourd’hui, demain, maintenant",
+         "Quand parle-t-on ?"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Deux plans d’énonciation",
+       "rows": [
+        [
+         "Énoncé ancré : discours",
+         "Énoncé coupé : récit"
+        ],
+        [
+         "je, tu, ici, demain",
+         "il, elle, là-bas, le lendemain"
+        ],
+        [
+         "présent, passé composé, futur",
+         "passé simple, imparfait, plus-que-parfait"
+        ],
+        [
+         "le lecteur se sent interpellé",
+         "les faits semblent se raconter seuls"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Reconnaître le plan d’énonciation",
+       "text": "« Hier, je t’ai attendue ici » et « La veille, il l’avait attendue là ». Compare.",
+       "items": [
+        "La première phrase dépend du moment et du lieu où l’on parle : énoncé ancré.",
+        "La seconde se comprend par rapport à un autre fait du récit : énoncé coupé.",
+        "« Hier » devient « la veille », « ici » devient « là », le passé composé devient plus-que-parfait."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Le présent n’est pas toujours celui du discours. Dans un récit au passé, le présent de narration rend une action plus vive."
+      }
+     ]
+    },
+    {
+     "title": "Exprimer et repérer une opinion",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les traces de la subjectivité",
+       "rows": [
+        [
+         "Moyen",
+         "Exemple",
+         "Effet"
+        ],
+        [
+         "modalisateur de certitude",
+         "assurément, il est clair que",
+         "affirmer"
+        ],
+        [
+         "modalisateur de doute",
+         "peut-être, sembler, conditionnel",
+         "rester prudent"
+        ],
+        [
+         "vocabulaire affectif",
+         "hélas, chère maison, horreur",
+         "montrer une émotion"
+        ],
+        [
+         "vocabulaire évaluatif",
+         "admirable, médiocre, trop, à peine",
+         "juger, en bien ou en mal"
+        ],
+        [
+         "ponctuation et ironie",
+         "Belle réussite !",
+         "dire le contraire de ce qu’on pense"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Dégager l’opinion d’un auteur",
+       "items": [
+        "Relève les mots qui jugent ou qui émeuvent.",
+        "Classe-les : valorisants, dévalorisants.",
+        "Observe le degré de certitude.",
+        "Formule l’opinion en une phrase et cite deux preuves."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Une opinion sans « je »",
+       "text": "« Quelques lampadaires fatigués prétendent éclairer l’avenue. » Quelle est l’opinion de l’auteur ?",
+       "items": [
+        "« Fatigués » personnifie et dévalorise les lampadaires.",
+        "« Prétendent » indique qu’ils n’éclairent pas vraiment.",
+        "L’auteur critique l’éclairage de l’avenue, sans jamais dire « je »."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Le sens des mots",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Dire le sens avec précision",
+       "rows": [
+        [
+         "Notion",
+         "Définition",
+         "Exemple"
+        ],
+        [
+         "polysémie",
+         "plusieurs sens pour un même mot",
+         "feuille d’arbre, feuille de papier"
+        ],
+        [
+         "sens propre, sens figuré",
+         "sens premier, sens imagé",
+         "un cœur malade, le cœur de la ville"
+        ],
+        [
+         "dénotation",
+         "sens stable du dictionnaire",
+         "« nuit » : absence de lumière"
+        ],
+        [
+         "connotation",
+         "idées et émotions associées",
+         "« nuit » : mystère, peur, repos"
+        ],
+        [
+         "synonymes",
+         "sens proches, nuances différentes",
+         "maison, demeure, case"
+        ],
+        [
+         "paronymes",
+         "formes voisines, sens différents",
+         "compréhensif, compréhensible"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Deux champs à distinguer",
+       "rows": [
+        [
+         "Champ",
+         "Contenu",
+         "Exemple"
+        ],
+        [
+         "lexical",
+         "mots différents sur un même thème",
+         "mer : vague, port, voile, marée"
+        ],
+        [
+         "sémantique",
+         "tous les sens d’un seul mot",
+         "tête : partie du corps, chef, début d’une file"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Analyser une connotation",
+       "text": "« Il rentra dans sa tanière. » Pourquoi ne pas dire « dans sa chambre » ?",
+       "items": [
+        "Dénotation : la tanière est l’abri d’une bête sauvage.",
+        "Connotations : solitude, obscurité, méfiance.",
+        "Le mot suggère un homme farouche, qui fuit les autres."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Deux synonymes ne sont presque jamais interchangeables. « Demeure » est plus noble que « maison »."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "« Je, ici, maintenant » ancrent un énoncé dans la situation.",
+    "Une opinion peut se lire dans un seul adjectif ou un seul verbe.",
+    "La dénotation est commune à tous ; la connotation dépend du contexte et de la culture.",
+    "Champ lexical : plusieurs mots, un thème. Champ sémantique : un mot, plusieurs sens."
+   ],
+   "glossaire": [
+    {
+     "mot": "Énoncé",
+     "sens": "Ce qui est dit ou écrit."
+    },
+    {
+     "mot": "Subjectivité",
+     "sens": "Présence de l’avis ou des sentiments de celui qui parle."
+    },
+    {
+     "mot": "Connotation",
+     "sens": "Idée ou émotion qui s’ajoute au sens premier d’un mot."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "fr-enonciation-sens-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel mot est un indice de l’énonciation dans « Demain, le bac ouvrira à six heures » ?",
+     "points": 1,
+     "options": [
+      "bac",
+      "demain",
+      "ouvrira à six heures"
+     ],
+     "answer": 1,
+     "feedback": "« Demain » ne se comprend que si l’on sait quel jour la phrase est prononcée. L’heure indiquée reste la même pour tous."
+    },
+    {
+     "id": "fr-enonciation-sens-2",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Le champ lexical regroupe tous les sens d’un même mot.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "C’est la définition du champ sémantique. Le champ lexical réunit des mots différents autour d’un thème."
+    },
+    {
+     "id": "fr-enonciation-sens-3",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "« Il est peut-être malade. » Quel mot, ou groupe de deux mots reliés par un trait d’union, exprime le doute ?",
+     "points": 1,
+     "answer": "peut-être",
+     "feedback": "« Peut-être » est un modalisateur : le locuteur présente la maladie comme possible, non comme certaine."
+    },
+    {
+     "id": "fr-enonciation-sens-4",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Dans quelle phrase « racine » a-t-il un sens figuré ?",
+     "points": 1,
+     "options": [
+      "La racine du manguier soulève le trottoir.",
+      "Le guérisseur pile une racine amère.",
+      "Il cherche la racine du conflit."
+     ],
+     "answer": 2,
+     "feedback": "La racine du conflit est sa cause profonde. Dans les autres phrases, il s’agit d’une vraie partie de plante."
+    },
+    {
+     "id": "fr-enonciation-sens-5",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Mets dans un récit coupé de la situation : « Aujourd’hui, je pars d’ici. »",
+     "points": 2,
+     "options": [
+      "Ce jour-là, il partait de là.",
+      "Demain, il partira d’ici avec ses frères.",
+      "Aujourd’hui, tu pars de là."
+     ],
+     "answer": 0,
+     "feedback": "« Aujourd’hui » devient « ce jour-là », « je » devient « il », « ici » devient « là », et le présent passe à l’imparfait."
+    },
+    {
+     "id": "fr-enonciation-sens-6",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "« Gare, train, voyageur, billet, quai » : ces mots forment-ils un champ lexical ou un champ sémantique ? Réponds par l’adjectif.",
+     "points": 2,
+     "answer": "lexical",
+     "feedback": "Ce sont des mots différents qui se rapportent au même thème, le voyage en train."
+    },
+    {
+     "id": "fr-enonciation-sens-7",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "« Ce prétendu expert a encore parlé. » Que révèle l’adjectif « prétendu » ?",
+     "points": 2,
+     "options": [
+      "L’auteur admire l’expert et l’écoute avec plaisir.",
+      "L’auteur ne croit pas à cette compétence.",
+      "L’expert a parlé trop bas."
+     ],
+     "answer": 1,
+     "feedback": "« Prétendu » signifie que le titre est contestable. C’est un mot évaluatif dévalorisant."
+    },
+    {
+     "id": "fr-enonciation-sens-8",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "« Le film dure deux heures » contient un jugement de l’auteur.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "La durée se vérifie. Un jugement apparaîtrait dans « deux longues heures » ou « à peine deux heures »."
+    },
+    {
+     "id": "fr-enonciation-sens-9",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "« Le ministre a gratifié la foule d’un discours de trois heures. » Que suggère « gratifié » ?",
+     "points": 2,
+     "options": [
+      "Une admiration sincère pour la longueur du discours.",
+      "Une information neutre.",
+      "Une ironie : la foule a subi ce discours."
+     ],
+     "answer": 2,
+     "feedback": "« Gratifier » signifie offrir un cadeau. Appliqué à trois heures de discours, le mot se moque."
+    },
+    {
+     "id": "fr-enonciation-sens-10",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "« Elle habitait un nid au bout de l’allée. » Quelle analyse de « nid » est la plus juste ?",
+     "points": 2,
+     "options": [
+      "La métaphore connote la chaleur et la protection.",
+      "Le mot dénote un abri d’oiseau, donc elle vivait dans un arbre.",
+      "Le mot indique une maison sale."
+     ],
+     "answer": 0,
+     "feedback": "Le sens propre est impossible ici. Le sens figuré apporte des idées de douceur, de petite taille et de sécurité."
+    },
+    {
+     "id": "fr-enonciation-sens-11",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Texte original : « Notre cher lycée possède une bibliothèque remarquable : trois livres, dont un sans couverture. » Dégage l’opinion de l’auteur, avec deux preuves.",
+     "points": 5,
+     "solution": [
+      "Opinion : l’auteur dénonce la pauvreté de la bibliothèque.",
+      "Preuve 1 : « remarquable » est démenti par « trois livres » : c’est une ironie.",
+      "Preuve 2 : le détail « dont un sans couverture » aggrave le constat.",
+      "« Notre cher lycée » est un terme affectif : l’auteur critique un lieu auquel il est attaché."
+     ]
+    }
+   ],
+   "evaluation": {
+    "contexte": "Texte original : « Hier encore, je suis passée devant l’ancien cinéma. Vous souvenez-vous de ses néons ? Aujourd’hui, une chaîne rouillée garde fidèlement… rien. On nous promet un centre commercial. Quelle chance ! Nous pourrons acheter des téléviseurs là où, jadis, nous rêvions ensemble. »",
+    "minutes": 60,
+    "questions": [
+     {
+      "text": "Relève les indices de l’énonciation : deux de personne, deux de temps. Qui parle à qui ?",
+      "points": 5,
+      "solution": [
+       "Personne : « je », « vous », « nous » (2 points).",
+       "Temps : « hier », « aujourd’hui » (2 points).",
+       "Une habitante s’adresse à ceux qui ont connu le cinéma (1 point)."
+      ]
+     },
+     {
+      "text": "Quelle est l’opinion de l’auteure sur le centre commercial ? Donne deux preuves.",
+      "points": 5,
+      "solution": [
+       "Elle le désapprouve (1 point).",
+       "« Quelle chance ! » est ironique : la suite montre une perte (2 points).",
+       "L’opposition entre « acheter » et « rêvions ensemble » dévalorise le projet (2 points)."
+      ]
+     },
+     {
+      "text": "Explique les connotations de « rouillée » dans ce texte.",
+      "points": 4,
+      "solution": [
+       "Dénotation : attaquée par la rouille (1 point).",
+       "Connotations : abandon, temps passé, oubli (2 points).",
+       "Le mot fait du cinéma un lieu mort (1 point)."
+      ]
+     },
+     {
+      "text": "Récris les deux premières phrases dans un récit à la troisième personne, coupé de la situation.",
+      "points": 6,
+      "solution": [
+       "Exemple : « La veille encore, elle était passée devant l’ancien cinéma. Elle demanda à ses voisins s’ils se souvenaient de ses néons. »",
+       "Personnes et repères de temps transformés (3 points).",
+       "Temps du récit et question indirecte corrects (3 points)."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bac-fr-tonalites-figures",
+   "title": "Tonalités, figures de style, temps et rythme",
+   "theme": "T1 · Lire, disserter et préparer l’oral",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "C",
+    "D"
+   ],
+   "refs": [
+    "D14-P11-01",
+    "D14-P14-01"
+   ],
+   "lessons": [],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Identifier",
+     "contenu": "la tonalité d’un texte à partir d’indices"
+    },
+    {
+     "verbe": "Reconnaître",
+     "contenu": "les figures d’analogie, de substitution, d’insistance, d’atténuation et d’opposition"
+    },
+    {
+     "verbe": "Interpréter",
+     "contenu": "l’effet d’une figure"
+    },
+    {
+     "verbe": "Analyser",
+     "contenu": "les valeurs des temps du récit et du discours"
+    },
+    {
+     "verbe": "Étudier",
+     "contenu": "le rythme d’une phrase en prose"
+    }
+   ],
+   "situation": "Au lycée d’Adzopé, Clarisse lit deux récits du même orage. Dans l’un, un géant combat le vent. Dans l’autre, un chapeau s’envole et poursuit son propriétaire. L’orage est le même, mais on tremble dans le premier et on rit dans le second. D’où vient la différence ?",
+   "sections": [
+    {
+     "title": "Les tonalités",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Tonalité",
+       "text": "Impression dominante qu’un texte produit sur le lecteur. On dit aussi registre littéraire."
+      },
+      {
+       "type": "tableau",
+       "title": "Dix tonalités",
+       "rows": [
+        [
+         "Tonalité",
+         "Effet recherché",
+         "Indices fréquents"
+        ],
+        [
+         "lyrique",
+         "partager un sentiment",
+         "« je », exclamations, nature"
+        ],
+        [
+         "épique",
+         "admirer un exploit",
+         "héros, foule, hyperboles, combats"
+        ],
+        [
+         "tragique",
+         "effrayer devant un destin inévitable",
+         "fatalité, mort, impuissance"
+        ],
+        [
+         "pathétique",
+         "émouvoir, faire plaindre",
+         "souffrance, larmes, faiblesse"
+        ],
+        [
+         "dramatique",
+         "tenir en haleine",
+         "action rapide, danger, attente"
+        ],
+        [
+         "comique",
+         "faire rire",
+         "exagération, malentendu, surprise"
+        ],
+        [
+         "ironique",
+         "critiquer en disant le contraire",
+         "éloge exagéré, contradiction"
+        ],
+        [
+         "fantastique",
+         "inquiéter, faire hésiter",
+         "événement inexplicable dans un cadre réel"
+        ],
+        [
+         "réaliste",
+         "donner l’illusion du vrai",
+         "détails précis, chiffres, métiers"
+        ],
+        [
+         "oratoire",
+         "entraîner un public",
+         "apostrophes, questions, phrases amples"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Trois formes de comique critique",
+       "rows": [
+        [
+         "Forme",
+         "Principe"
+        ],
+        [
+         "parodie",
+         "imiter une œuvre ou un style pour s’en amuser"
+        ],
+        [
+         "satire",
+         "se moquer d’un défaut ou d’une société pour les corriger"
+        ],
+        [
+         "burlesque",
+         "traiter un sujet noble de façon ridicule"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Pathétique ou tragique ?",
+       "text": "« L’enfant tendit son bol vide. On lui dit de revenir demain. Il savait qu’il n’y aurait pas de demain. » (texte original) Quelle tonalité domine à chaque étape ?",
+       "items": [
+        "« L’enfant », « bol vide » : un être faible souffre. La tonalité est pathétique.",
+        "« Il savait qu’il n’y aurait pas de demain » : la mort est certaine, sans issue. La tonalité devient tragique.",
+        "Le passage d’une tonalité à l’autre fait croître l’émotion."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "« Dramatique » ne signifie pas « triste ». C’est l’action tendue qui définit cette tonalité."
+      }
+     ]
+    },
+    {
+     "title": "Les figures de style par familles",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Rapprocher",
+       "rows": [
+        [
+         "Figure",
+         "Principe",
+         "Exemple original"
+        ],
+        [
+         "comparaison",
+         "deux éléments et un outil",
+         "La lune est comme une calebasse."
+        ],
+        [
+         "métaphore",
+         "deux éléments sans outil",
+         "La lune, calebasse de lait."
+        ],
+        [
+         "personnification",
+         "traits humains donnés à une chose",
+         "La lune nous épie."
+        ],
+        [
+         "allégorie",
+         "une idée devient un personnage",
+         "La Faim entra et s’assit à table."
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Remplacer",
+       "rows": [
+        [
+         "Figure",
+         "Principe",
+         "Exemple"
+        ],
+        [
+         "métonymie",
+         "un mot lié par le sens remplace l’autre",
+         "boire un verre"
+        ],
+        [
+         "synecdoque",
+         "la partie pour le tout",
+         "dix voiles à l’horizon, pour dix bateaux"
+        ],
+        [
+         "périphrase",
+         "plusieurs mots pour un seul",
+         "le roi des animaux, pour le lion"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Insister ou atténuer",
+       "rows": [
+        [
+         "Figure",
+         "Principe",
+         "Exemple"
+        ],
+        [
+         "hyperbole",
+         "exagérer",
+         "mourir de rire"
+        ],
+        [
+         "gradation",
+         "termes de plus en plus forts, ou faibles",
+         "Il murmura, parla, hurla."
+        ],
+        [
+         "anaphore",
+         "même mot en tête de phrases ou de vers",
+         "Partout la poussière, partout le vent."
+        ],
+        [
+         "euphémisme",
+         "adoucir",
+         "Il nous a quittés."
+        ],
+        [
+         "litote",
+         "dire moins pour suggérer plus",
+         "Ce n’est pas mauvais."
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Opposer ou supprimer",
+       "rows": [
+        [
+         "Figure",
+         "Principe",
+         "Exemple"
+        ],
+        [
+         "antithèse",
+         "deux idées contraires en présence",
+         "Il rit le jour, il pleure la nuit."
+        ],
+        [
+         "oxymore",
+         "deux mots contraires unis",
+         "un silence bruyant"
+        ],
+        [
+         "antiphrase",
+         "dire le contraire de sa pensée",
+         "Bravo, quel beau désordre !"
+        ],
+        [
+         "ellipse",
+         "supprimer des mots attendus",
+         "Lui, muet. Elle, furieuse."
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Distinguer euphémisme et litote",
+       "text": "Compare « Il s’est éteint » et « Je ne te déteste pas ».",
+       "items": [
+        "« Il s’est éteint » adoucit une réalité pénible, la mort : euphémisme.",
+        "« Je ne te déteste pas » dit peu pour faire entendre beaucoup, l’amour : litote.",
+        "L’euphémisme cache la force, la litote l’augmente."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "L’ironie est un ton. L’antiphrase est l’une des figures qui la créent."
+      }
+     ]
+    },
+    {
+     "title": "Temps des verbes et rythme de la prose",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les temps dans leur système",
+       "rows": [
+        [
+         "Système",
+         "Temps",
+         "Valeur"
+        ],
+        [
+         "récit",
+         "passé simple",
+         "action achevée au premier plan"
+        ],
+        [
+         "récit",
+         "imparfait",
+         "décor, habitude, action en cours"
+        ],
+        [
+         "récit",
+         "plus-que-parfait",
+         "action antérieure"
+        ],
+        [
+         "discours",
+         "présent",
+         "moment où l’on parle, vérité générale"
+        ],
+        [
+         "discours",
+         "passé composé, futur",
+         "fait passé ou à venir vu d’aujourd’hui"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Le rythme d’une phrase",
+       "rows": [
+        [
+         "Rythme",
+         "Principe",
+         "Effet possible"
+        ],
+        [
+         "binaire",
+         "deux groupes équilibrés",
+         "ordre, opposition"
+        ],
+        [
+         "ternaire",
+         "trois groupes",
+         "ampleur, solennité"
+        ],
+        [
+         "croissant",
+         "groupes de plus en plus longs",
+         "élan"
+        ],
+        [
+         "décroissant",
+         "groupes de plus en plus courts",
+         "chute, épuisement"
+        ],
+        [
+         "haché",
+         "phrases très brèves",
+         "urgence, choc"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Analyser un rythme",
+       "text": "« Il partit seul, sans un mot, sans un regard pour la maison de son enfance. » Étudie le rythme.",
+       "items": [
+        "Groupes : « seul » ; « sans un mot » ; « sans un regard pour la maison de son enfance ».",
+        "Il y en a trois, de plus en plus longs : rythme ternaire croissant.",
+        "Effet : la phrase s’étire vers la maison. Le regard refusé trahit le regret."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Compter les groupes ne suffit pas. Lis à voix haute, puis dis ce que ton souffle te fait ressentir."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Une tonalité se prouve par au moins deux indices.",
+    "Une figure rapproche, remplace, insiste, atténue ou oppose.",
+    "L’euphémisme adoucit ; la litote dit moins pour suggérer plus.",
+    "Le passé simple met l’action au premier plan, l’imparfait installe l’arrière-plan.",
+    "Une phrase peut avoir un rythme binaire, ternaire, croissant, décroissant ou haché."
+   ],
+   "glossaire": [
+    {
+     "mot": "Allégorie",
+     "sens": "Représentation concrète d’une idée abstraite."
+    },
+    {
+     "mot": "Apostrophe",
+     "sens": "Mot par lequel on s’adresse directement à quelqu’un."
+    },
+    {
+     "mot": "Satire",
+     "sens": "Critique moqueuse des défauts d’une personne ou d’une société."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "fr-tonalites-figures-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "« Ô ma lagune, que mon cœur est lourd ce soir ! » Quelle tonalité domine ?",
+     "points": 1,
+     "options": [
+      "épique",
+      "lyrique",
+      "réaliste"
+     ],
+     "answer": 1,
+     "feedback": "La première personne, l’exclamation et l’expression d’un sentiment sont des indices du lyrisme."
+    },
+    {
+     "id": "fr-tonalites-figures-2",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "« Un silence bruyant » : quelle figure unit deux mots de sens contraire dans un même groupe ?",
+     "points": 1,
+     "answer": "oxymore",
+     "feedback": "« Silence » et « bruyant » se contredisent et sont réunis dans le même groupe nominal. L’antithèse oppose des idées à distance."
+    },
+    {
+     "id": "fr-tonalites-figures-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "L’imparfait peut exprimer une habitude dans le passé.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "« Chaque soir, il fermait la boutique » : l’action se répète."
+    },
+    {
+     "id": "fr-tonalites-figures-4",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "« Tout le village dansait. » Quelle figure reconnais-tu ?",
+     "points": 1,
+     "options": [
+      "une litote",
+      "un oxymore",
+      "une métonymie"
+     ],
+     "answer": 2,
+     "feedback": "Le lieu désigne ses habitants : un mot en remplace un autre qui lui est lié."
+    },
+    {
+     "id": "fr-tonalites-figures-5",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "« Il chuchota, parla, cria, rugit. » Quelle est la figure ?",
+     "points": 2,
+     "options": [
+      "une gradation",
+      "une périphrase",
+      "une antiphrase"
+     ],
+     "answer": 0,
+     "feedback": "Les verbes se suivent dans un ordre d’intensité croissante."
+    },
+    {
+     "id": "fr-tonalites-figures-6",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "À minuit, un portrait cligne de l’œil. Le narrateur, seul, doute de sa raison. Quelle est la tonalité ?",
+     "points": 2,
+     "options": [
+      "épique",
+      "fantastique",
+      "oratoire"
+     ],
+     "answer": 1,
+     "feedback": "Un fait inexplicable surgit dans un cadre ordinaire et le narrateur hésite : c’est la définition du fantastique."
+    },
+    {
+     "id": "fr-tonalites-figures-7",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "« Le porteur ouvrit la porte, posa la malle et salua. » À quel temps du passé ces verbes sont-ils conjugués ? Réponds en deux mots.",
+     "points": 2,
+     "answer": "passé simple",
+     "feedback": "Ces actions brèves se succèdent au premier plan du récit : c’est l’emploi habituel de ce temps."
+    },
+    {
+     "id": "fr-tonalites-figures-8",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "« Elle nous a quittés », pour annoncer une mort, est une hyperbole.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "La formule adoucit une réalité pénible : c’est un euphémisme. L’hyperbole exagère."
+    },
+    {
+     "id": "fr-tonalites-figures-9",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "« Quel courage ! Il a attaqué, à dix, un vieillard endormi. » Quel est le procédé et son effet ?",
+     "points": 2,
+     "options": [
+      "Une hyperbole qui célèbre un exploit guerrier",
+      "Une litote qui cache un amour",
+      "Une antiphrase qui dénonce une lâcheté"
+     ],
+     "answer": 2,
+     "feedback": "« Courage » dit le contraire de ce que montrent les faits. L’éloge devient une condamnation ironique."
+    },
+    {
+     "id": "fr-tonalites-figures-10",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "« La porte. Un cri. Plus rien. » Quel effet produit ce rythme ?",
+     "points": 2,
+     "options": [
+      "Il imite un choc brutal et laisse deviner le drame.",
+      "Il ralentit l’action pour décrire la maison.",
+      "Il installe une atmosphère paisible et solennelle."
+     ],
+     "answer": 0,
+     "feedback": "Trois phrases sans verbe se succèdent : le rythme est haché et l’ellipse laisse le lecteur imaginer."
+    },
+    {
+     "id": "fr-tonalites-figures-11",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Texte original : « Le vélo de Bakary avait traversé trois guerres, dont deux contre les nids-de-poule. Ce matin-là, héroïque, il perdit une pédale au champ d’honneur. » Identifie la tonalité, nomme deux procédés et leur effet.",
+     "points": 5,
+     "solution": [
+      "Tonalité comique, de type parodique : le récit imite l’épopée pour un sujet banal.",
+      "Procédé 1 : la personnification du vélo, « héroïque », en fait un soldat.",
+      "Procédé 2 : le vocabulaire de la guerre, « trois guerres », « champ d’honneur », crée un décalage.",
+      "Effet : on sourit, mais on sent aussi la tendresse pour le vieux vélo et une critique des routes."
+     ]
+    }
+   ],
+   "evaluation": {
+    "contexte": "Texte original : « La Soif marchait devant nous. Elle avait déjà pris le puits, le ruisseau, la mare. Nous avancions : dix, puis six, puis deux. Mon frère ne se plaignait pas ; il n’était pas très bavard, ce jour-là. Quand la pluie vint, elle tomba comme une excuse. »",
+    "minutes": 75,
+    "questions": [
+     {
+      "text": "Quelle est la tonalité dominante ? Donne deux indices.",
+      "points": 4,
+      "solution": [
+       "Tonalité tragique, avec des éléments pathétiques (2 points).",
+       "Indices : la progression « dix, puis six, puis deux », la soif présentée comme une force invincible, la pluie qui arrive trop tard (2 points)."
+      ]
+     },
+     {
+      "text": "Identifie et interprète la figure de la première phrase et celle de « comme une excuse ».",
+      "points": 6,
+      "solution": [
+       "« La Soif marchait » : allégorie, la soif devient un ennemi qui conduit le groupe (3 points).",
+       "« Comme une excuse » : comparaison, la pluie semble demander pardon de son retard (3 points)."
+      ]
+     },
+     {
+      "text": "« Il n’était pas très bavard, ce jour-là. » Nomme la figure et explique ce qu’elle cache.",
+      "points": 4,
+      "solution": [
+       "Litote ou euphémisme accepté si l’explication est juste (2 points).",
+       "La phrase laisse comprendre que le frère est épuisé, peut-être mourant (2 points)."
+      ]
+     },
+     {
+      "text": "Rédige un paragraphe sur le rythme et les temps du texte.",
+      "points": 6,
+      "solution": [
+       "Énumérations ternaires : « le puits, le ruisseau, la mare » ; « dix, puis six, puis deux », décroissante (2 points).",
+       "Imparfait de la longue marche, passé simple de la pluie qui rompt l’attente (2 points).",
+       "Interprétation et langue (2 points)."
+      ]
+     }
+    ]
+   }
+  },
+  {
    "id": "bac-fr-theatre",
    "title": "Le théâtre : un texte écrit pour la scène",
    "theme": "T2 · Interpréter et résumer",
@@ -1812,7 +3291,11 @@
     },
     {
      "verbe": "Différencier",
-     "contenu": "les grands genres dramatiques et leurs tonalités"
+     "contenu": "tragédie, comédie, drames et théâtre de l’absurde"
+    },
+    {
+     "verbe": "Suivre",
+     "contenu": "la progression de l’intrigue et le rapport de forces"
     }
    ],
    "situation": "La troupe d’un lycée de Bingerville répète. Le texte dit seulement : « LE FILS, après un silence : Oui, père. » Le premier acteur prononce « oui » en souriant, le deuxième en baissant les yeux, le troisième en serrant les poings. Trois scènes différentes naissent du même mot. Que faut-il regarder dans un texte de théâtre, en plus des paroles ?",
@@ -2013,6 +3496,66 @@
        "text": "Une pièce peut mêler les tonalités. Une scène drôle dans une tragédie n’en fait pas une comédie : regarde l’action entière."
       }
      ]
+    },
+    {
+     "title": "Du drame bourgeois au théâtre de l’absurde",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Le drame et ses suites",
+       "rows": [
+        [
+         "Genre",
+         "Traits",
+         "Repère"
+        ],
+        [
+         "drame bourgeois, XVIIIe siècle",
+         "familles ordinaires, vertu, émotion, prose",
+         "Diderot, Le Fils naturel (1757)"
+        ],
+        [
+         "drame romantique, XIXe siècle",
+         "mélange du rire et des larmes, unités refusées",
+         "Hugo, Hernani (1830)"
+        ],
+        [
+         "drame moderne, XXe siècle",
+         "conflits politiques, sociaux ou intérieurs",
+         "Césaire, La Tragédie du roi Christophe (1963)"
+        ],
+        [
+         "théâtre de l’absurde, vers 1950",
+         "intrigue presque nulle, langage déréglé, attente sans but",
+         "Ionesco, La Cantatrice chauve (1950) ; Beckett, En attendant Godot (1952)"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Reconnaître l’absurde",
+       "text": "« A. — Quelle heure est-il ? B. — Bleue. A. — Déjà ! Il faut partir. (Ils ne bougent pas.) » (dialogue original) Justifie le genre.",
+       "items": [
+        "La réponse ne correspond pas à la question : le langage est déréglé.",
+        "La didascalie contredit la parole : l’action est bloquée.",
+        "Le rire cache une inquiétude : les personnages ne se comprennent pas. C’est la manière du théâtre de l’absurde."
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Suivre la progression de l’intrigue",
+       "items": [
+        "Nomme le personnage qui veut quelque chose et l’objet de son désir.",
+        "Cherche qui l’aide et qui s’oppose à lui.",
+        "Repère, scène après scène, ce qui a changé dans ce rapport de forces.",
+        "Dis si le dénouement est heureux, malheureux ou ouvert."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "« Absurde » ne veut pas dire « mal écrit ». Le désordre du langage est un choix qui exprime la solitude ou le non-sens."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -2020,7 +3563,8 @@
     "Le monologue est prononcé par un personnage seul ; la tirade s’adresse à quelqu’un.",
     "Au théâtre, on parle à un personnage et au public en même temps.",
     "Tragédie, comédie et drame se distinguent par l’action, les personnages et l’effet.",
-    "Un silence ou un geste a autant de sens qu’une phrase."
+    "Un silence ou un geste a autant de sens qu’une phrase.",
+    "Le théâtre de l’absurde dérègle l’intrigue et le langage pour exprimer un malaise."
    ],
    "glossaire": [
     {
@@ -2134,6 +3678,33 @@
      "feedback": "La tragédie classique concentre une seule action, en un jour et en un lieu. Hugo refuse cette contrainte dans la préface de Cromwell."
     },
     {
+     "id": "fr-theatre-11",
+     "niveau": 2,
+     "kind": "open",
+     "text": "Ajoute trois didascalies différentes à la réplique « Entre, je t’attendais. » et explique ce que chacune change.",
+     "points": 4,
+     "solution": [
+      "Exemple 1 : « avec un sourire » : accueil sincère.",
+      "Exemple 2 : « sans lever les yeux » : reproche ou froideur.",
+      "Exemple 3 : « cachant une lettre derrière son dos » : secret, inquiétude du public.",
+      "L’explication relie chaque geste à une interprétation."
+     ]
+    },
+    {
+     "id": "fr-theatre-13",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Une pièce du XVIIIe siècle montre un père de famille commerçant, sérieux et émouvant, qui parle en prose. À quel genre se rattache-t-elle ?",
+     "points": 2,
+     "options": [
+      "À la tragédie classique",
+      "Au drame bourgeois",
+      "Au théâtre de l’absurde"
+     ],
+     "answer": 1,
+     "feedback": "Un milieu ordinaire traité avec sérieux et émotion, en prose : ce sont les traits du drame bourgeois défendu par Diderot."
+    },
+    {
      "id": "fr-theatre-9",
      "niveau": 3,
      "kind": "choice",
@@ -2160,19 +3731,6 @@
      ],
      "feedback": "Les répliques très courtes se heurtent. La sécheresse des réponses laisse deviner ce que les personnages ne disent pas.",
      "answer": 1
-    },
-    {
-     "id": "fr-theatre-11",
-     "niveau": 2,
-     "kind": "open",
-     "text": "Ajoute trois didascalies différentes à la réplique « Entre, je t’attendais. » et explique ce que chacune change.",
-     "points": 4,
-     "solution": [
-      "Exemple 1 : « avec un sourire » : accueil sincère.",
-      "Exemple 2 : « sans lever les yeux » : reproche ou froideur.",
-      "Exemple 3 : « cachant une lettre derrière son dos » : secret, inquiétude du public.",
-      "L’explication relie chaque geste à une interprétation."
-     ]
     },
     {
      "id": "fr-theatre-12",
@@ -2234,10 +3792,14 @@
    "title": "Comparer des scènes et étudier une œuvre théâtrale",
    "theme": "T2 · Interpréter et résumer",
    "series": [
+    "A",
+    "A1",
+    "A2",
     "C",
     "D"
    ],
    "refs": [
+    "D14-P12-01",
     "D14-P15-01",
     "D14-P16-01"
    ],
@@ -2261,6 +3823,10 @@
     {
      "verbe": "Relier",
      "contenu": "une scène à l’ensemble d’une œuvre"
+    },
+    {
+     "verbe": "Conclure",
+     "contenu": "similitudes, écarts, portée et jugement critique"
     }
    ],
    "situation": "Un professeur de Bouaké donne deux scènes : dans la première, un patron renvoie un employé ; dans la seconde, une fille tient tête à sa tante. « Ces textes n’ont rien à voir », dit Hervé. « Si, répond Nadia : à chaque fois, on se demande qui a vraiment le pouvoir. » Comment comparer deux scènes sans les raconter l’une après l’autre ?",
@@ -2455,6 +4021,63 @@
        "text": "Proposer une mise en scène, c’est interpréter. Pour le texte B, on peut placer la tante sur une estrade au début et l’en faire descendre : le spectateur verrait son autorité diminuer. Ce choix doit s’appuyer sur le texte."
       }
      ]
+    },
+    {
+     "title": "Conclure un groupement de textes",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Le tableau de synthèse",
+       "rows": [
+        [
+         "Élément",
+         "Similitudes",
+         "Écarts"
+        ],
+        [
+         "thème",
+         "la même question",
+         "des réponses différentes"
+        ],
+        [
+         "personnages",
+         "des rôles proches",
+         "statut, âge, pouvoir"
+        ],
+        [
+         "écriture",
+         "didascalies, types de répliques",
+         "tonalité, longueur, registre"
+        ],
+        [
+         "sens",
+         "une critique commune",
+         "un espoir ou un échec"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Rédiger le bilan",
+       "items": [
+        "Rappelle la question commune.",
+        "Écris deux similitudes importantes, puis deux écarts.",
+        "Dégage la portée : ce que l’ensemble fait comprendre.",
+        "Donne un jugement critique justifié : quel texte te semble le plus fort, et pourquoi ?"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un bilan rédigé",
+       "text": "Deux scènes montrent un chef que l’on n’écoute plus. Dans l’une, on rit ; dans l’autre, il meurt seul. Rédige le bilan.",
+       "items": [
+        "Similitude : « Les deux scènes montrent un pouvoir qui se vide de sa force. »",
+        "Écart : « La première s’en moque, la seconde en fait un malheur. »",
+        "Portée : « Ensemble, elles rappellent qu’un chef n’existe que par ceux qui le reconnaissent. »",
+        "Jugement : « La seconde me frappe davantage, car le silence y dit plus que les moqueries. »"
+       ]
+      }
+     ]
     }
    ],
    "retenir": [
@@ -2576,6 +4199,19 @@
      "feedback": "Un personnage peut parler beaucoup parce qu’il perd le contrôle. Un silence ou une phrase courte peut dominer."
     },
     {
+     "id": "fr-scenes-comparees-11",
+     "niveau": 2,
+     "kind": "open",
+     "text": "Compare en un paragraphe ces deux répliques originales : « LE CHEF. — J’ordonne qu’on m’aime ! » et « LA REINE, à voix basse. — Si vous restez, restez libres. »",
+     "points": 4,
+     "solution": [
+      "Point commun : deux détenteurs du pouvoir parlent du lien avec les autres.",
+      "Différence : le chef commande un sentiment, ce qui est absurde ; la reine accorde une liberté.",
+      "Moyens : exclamation et verbe « ordonner » d’un côté, voix basse et hypothèse de l’autre.",
+      "Bilan : l’autorité la plus bruyante paraît la plus faible."
+     ]
+    },
+    {
      "id": "fr-scenes-comparees-9",
      "niveau": 3,
      "kind": "choice",
@@ -2602,19 +4238,6 @@
      ],
      "feedback": "La comparaison explique une différence d’effet par une différence d’enjeu. Constater le thème commun ne suffit pas.",
      "answer": 0
-    },
-    {
-     "id": "fr-scenes-comparees-11",
-     "niveau": 2,
-     "kind": "open",
-     "text": "Compare en un paragraphe ces deux répliques originales : « LE CHEF. — J’ordonne qu’on m’aime ! » et « LA REINE, à voix basse. — Si vous restez, restez libres. »",
-     "points": 4,
-     "solution": [
-      "Point commun : deux détenteurs du pouvoir parlent du lien avec les autres.",
-      "Différence : le chef commande un sentiment, ce qui est absurde ; la reine accorde une liberté.",
-      "Moyens : exclamation et verbe « ordonner » d’un côté, voix basse et hypothèse de l’autre.",
-      "Bilan : l’autorité la plus bruyante paraît la plus faible."
-     ]
     },
     {
      "id": "fr-scenes-comparees-12",
@@ -2840,6 +4463,30 @@
       {
        "type": "attention",
        "text": "N’introduis pas une nouvelle analyse longue dans la conclusion. Si une idée est importante, elle doit être dans le développement."
+      },
+      {
+       "type": "definition",
+       "title": "Conclusion partielle",
+       "text": "Phrase qui ferme une grande partie en résumant ce qu’elle a montré. La transition vient ensuite et ouvre la partie suivante."
+      },
+      {
+       "type": "liste",
+       "title": "Ouvrir la conclusion finale",
+       "items": [
+        "Vers un autre texte sur le même thème, à condition de le connaître.",
+        "Vers une autre œuvre d’art : un tableau, une chanson, un film.",
+        "Vers une question que le texte pose encore aujourd’hui."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Une ouverture utile",
+       "text": "Le texte montre un père qui « parle à la terre ». Compare deux ouvertures.",
+       "items": [
+        "« On peut se demander si l’agriculture est importante. » Trop vague : le texte disparaît.",
+        "« Cette attention à la terre rappelle les chants de travail, où le geste et la parole avancent aussi ensemble. »",
+        "La seconde relie une autre forme d’art à une idée précise du commentaire."
+       ]
       }
      ]
     },
@@ -3001,6 +4648,32 @@
      "feedback": "On ne garde que ce qui éclaire le passage. Une biographie sans lien avec le texte est hors sujet."
     },
     {
+     "id": "fr-commentaire-rediger-11",
+     "niveau": 2,
+     "kind": "open",
+     "text": "Réécris cette remarque pour en faire une analyse : « Dans la phrase « Le silence cria plus fort que nous », il y a une personnification et une antithèse. »",
+     "points": 4,
+     "solution": [
+      "Conserver les deux procédés, en les reliant à un effet.",
+      "Exemple : « Le silence, sujet du verbe « cria », devient un personnage ; l’antithèse entre le silence et le cri montre que ne rien dire peut accuser plus durement qu’une protestation. »",
+      "La phrase doit être correcte et la citation exacte."
+     ]
+    },
+    {
+     "id": "fr-commentaire-rediger-13",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "« La nature apparaît donc comme une amie. Mais cette amie peut trahir. » Quel est le rôle de ces deux phrases entre deux parties ?",
+     "points": 2,
+     "options": [
+      "Une introduction, puis une citation",
+      "Une amorce, puis l’annonce du plan entier du devoir",
+      "Une conclusion partielle, puis une transition"
+     ],
+     "answer": 2,
+     "feedback": "« Donc » ferme la partie précédente. « Mais » appelle l’idée suivante."
+    },
+    {
      "id": "fr-commentaire-rediger-9",
      "niveau": 3,
      "kind": "choice",
@@ -3027,18 +4700,6 @@
      ],
      "feedback": "« Lumineux » et « qui brille » disent la même chose. La seconde partie doit aller plus loin, par exemple vers ce que cache la lumière.",
      "answer": 1
-    },
-    {
-     "id": "fr-commentaire-rediger-11",
-     "niveau": 2,
-     "kind": "open",
-     "text": "Réécris cette remarque pour en faire une analyse : « Dans la phrase « Le silence cria plus fort que nous », il y a une personnification et une antithèse. »",
-     "points": 4,
-     "solution": [
-      "Conserver les deux procédés, en les reliant à un effet.",
-      "Exemple : « Le silence, sujet du verbe « cria », devient un personnage ; l’antithèse entre le silence et le cri montre que ne rien dire peut accuser plus durement qu’une protestation. »",
-      "La phrase doit être correcte et la citation exacte."
-     ]
     },
     {
      "id": "fr-commentaire-rediger-12",
@@ -3115,11 +4776,15 @@
     },
     {
      "verbe": "Identifier",
-     "contenu": "les strophes, les rimes et les formes poétiques"
+     "contenu": "les strophes, les rimes, les formes et les genres poétiques"
     },
     {
      "verbe": "Analyser",
-     "contenu": "le rythme, les sonorités et les images"
+     "contenu": "accents, coupes, rejets et sonorités"
+    },
+    {
+     "verbe": "Analyser",
+     "contenu": "les images"
     },
     {
      "verbe": "Interpréter",
@@ -3323,6 +4988,26 @@
       {
        "type": "attention",
        "text": "Une allitération ne se devine pas à l’œil. Prononce : c’est le son qui compte, non la lettre."
+      },
+      {
+       "type": "definition",
+       "title": "Accent et coupe",
+       "text": "L’accent tombe sur la dernière syllabe prononcée d’un groupe de mots. La coupe, notée par une barre oblique, suit cette syllabe et sépare les mesures du vers."
+      },
+      {
+       "type": "definition",
+       "title": "Contre-rejet",
+       "text": "Mot ou groupe bref placé à la fin d’un vers, alors que sa phrase se poursuit au vers suivant : « Le vent se lève. Alors / La pirogue repart. »"
+      },
+      {
+       "type": "exemple",
+       "title": "Couper un octosyllabe",
+       "text": "Étudie le rythme de « Je marche, et la lagune écoute » (poème d’étude original).",
+       "items": [
+        "La virgule sépare « Je marche » du reste.",
+        "Je / mar / ch(e) et / la / la / gu / n(e) é / coute : 8 syllabes, avec une coupe après la deuxième.",
+        "Mesures : 2, puis 6. Le premier groupe est bref comme un pas, le second s’allonge comme l’eau : le rythme est croissant."
+       ]
       }
      ]
     },
@@ -3374,6 +5059,73 @@
          "Un combat pour une cause"
         ]
        ]
+      }
+     ]
+    },
+    {
+     "title": "Les genres de la poésie",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Thèmes et écriture",
+       "rows": [
+        [
+         "Genre",
+         "Thèmes",
+         "Écriture",
+         "Repère"
+        ],
+        [
+         "lyrique",
+         "amour, nature, temps",
+         "« je », musique du vers",
+         "Lamartine, « Le Lac » (1820)"
+        ],
+        [
+         "épique",
+         "exploits, peuples",
+         "amplification, récit",
+         "Hugo, La Légende des siècles (1859)"
+        ],
+        [
+         "didactique",
+         "enseigner un savoir, une morale",
+         "clarté, conseils",
+         "La Fontaine, Fables"
+        ],
+        [
+         "satirique",
+         "défauts, abus",
+         "ironie, caricature",
+         "Boileau, Satires"
+        ],
+        [
+         "parnassien",
+         "beauté, art, objets",
+         "vers travaillé, émotion retenue",
+         "Gautier, Émaux et Camées (1852)"
+        ],
+        [
+         "engagé",
+         "liberté, justice",
+         "apostrophes, images fortes",
+         "David Diop, Coups de pilon (1956)"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Identifier un genre",
+       "text": "« Qu’on me sculpte ce vase où nul pleur ne demeure, / Froid, parfait, sous la main qui polit et l’effleure. » (vers originaux) À quel genre se rattachent-ils ?",
+       "items": [
+        "Thème : un objet d’art, non un sentiment.",
+        "Écriture : le vocabulaire du travail, « sculpte », « polit », et le refus des larmes.",
+        "Ces vers imitent l’idéal parnassien : la beauté avant l’émotion."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un poème peut appartenir à deux genres. La poésie engagée est souvent aussi lyrique."
       }
      ]
     }
@@ -3494,6 +5246,42 @@
      "feedback": "La fin du vers ne coïncide pas avec la fin de la phrase, ce qui crée souvent un effet d’élan."
     },
     {
+     "id": "fr-poesie-11",
+     "niveau": 2,
+     "kind": "open",
+     "text": "Écris un quatrain d’octosyllabes à rimes croisées sur la pluie. Compte les syllabes de chaque vers.",
+     "points": 4,
+     "solution": [
+      "Quatre vers de 8 syllabes.",
+      "Schéma ABAB respecté.",
+      "Au moins une image : comparaison, métaphore ou personnification.",
+      "Le décompte des syllabes est écrit sous chaque vers."
+     ]
+    },
+    {
+     "id": "fr-poesie-13",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Un poème raconte en vers amples la marche d’un peuple et grandit ses héros. Quel est son genre ?",
+     "points": 2,
+     "options": [
+      "épique",
+      "didactique",
+      "parnassien"
+     ],
+     "answer": 0,
+     "feedback": "L’exploit collectif et l’amplification définissent la poésie épique. Le poème didactique cherche d’abord à instruire."
+    },
+    {
+     "id": "fr-poesie-14",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "« La nuit descend. Soudain / Un tambour nous appelle. » Comment nomme-t-on la place de « Soudain », à la fin du vers alors que sa phrase continue ?",
+     "points": 2,
+     "answer": "contre-rejet",
+     "feedback": "« Soudain » appartient à la phrase du vers suivant. Le rejet serait l’inverse : un mot renvoyé au début du vers suivant."
+    },
+    {
      "id": "fr-poesie-9",
      "niveau": 3,
      "kind": "choice",
@@ -3520,19 +5308,6 @@
      ],
      "feedback": "L’adjectif est séparé de « joue ». Le lecteur s’arrête sur lui : la douceur du geste rencontre l’obscurité.",
      "answer": 1
-    },
-    {
-     "id": "fr-poesie-11",
-     "niveau": 2,
-     "kind": "open",
-     "text": "Écris un quatrain d’octosyllabes à rimes croisées sur la pluie. Compte les syllabes de chaque vers.",
-     "points": 4,
-     "solution": [
-      "Quatre vers de 8 syllabes.",
-      "Schéma ABAB respecté.",
-      "Au moins une image : comparaison, métaphore ou personnification.",
-      "Le décompte des syllabes est écrit sous chaque vers."
-     ]
     },
     {
      "id": "fr-poesie-12",
@@ -3609,15 +5384,19 @@
    "habiletes": [
     {
      "verbe": "Dégager",
-     "contenu": "la thèse et la structure d’un texte argumentatif"
+     "contenu": "la situation d’argumentation, la thèse et la visée"
     },
     {
      "verbe": "Sélectionner",
-     "contenu": "les idées essentielles"
+     "contenu": "les idées essentielles et écarter les digressions"
     },
     {
      "verbe": "Reformuler",
      "contenu": "sans déformer ni commenter"
+    },
+    {
+     "verbe": "Transformer",
+     "contenu": "des phrases complexes en phrases simples"
     },
     {
      "verbe": "Respecter",
@@ -3670,7 +5449,7 @@
        "items": [
         "Repère le nombre de mots du texte, s’il est indiqué.",
         "Multiplie par la fraction demandée : un quart, un tiers.",
-        "Calcule la marge autorisée, souvent 10 % en plus ou en moins.",
+        "Calcule la marge si la consigne en donne une. Dans ce livre, on prend 10 % pour s’entraîner.",
         "Compte tes mots et indique honnêtement leur nombre, si la consigne le demande."
        ]
       },
@@ -3838,6 +5617,68 @@
        "text": "S’il faut réduire, coupe d’abord les adverbes et les répétitions. S’il faut allonger, vérifie si tu n’as pas oublié une étape ou une nuance."
       }
      ]
+    },
+    {
+     "title": "Le résumé dans l’épreuve sur texte",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Trois volets à traiter",
+       "rows": [
+        [
+         "Volet",
+         "Travail"
+        ],
+        [
+         "questions",
+         "comprendre et expliquer, avec des réponses rédigées"
+        ],
+        [
+         "résumé",
+         "réduire un texte d’environ 800 mots, au quart"
+        ],
+        [
+         "production écrite",
+         "étayer ou réfuter une opinion tirée du texte"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Prévoir la longueur",
+       "text": "Un texte de 800 mots est à résumer au quart. Combien de mots viser ?",
+       "items": [
+        "800 ÷ 4 = 200 mots.",
+        "Si la consigne donne une marge, on l’applique autour de 200.",
+        "Si elle n’en donne pas, on reste le plus près possible de 200."
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Situation d’argumentation",
+       "text": "Ensemble formé par celui qui argumente, son destinataire, le problème débattu, la thèse défendue et la thèse rejetée. La visée est ce que l’auteur veut obtenir : convaincre, dénoncer, faire agir."
+      },
+      {
+       "type": "methode",
+       "title": "Alléger une phrase complexe",
+       "items": [
+        "Repère la proposition principale.",
+        "Supprime une digression, c’est-à-dire un détour qui n’aide pas la thèse.",
+        "Remplace une subordonnée par un nom, un adjectif ou un participe.",
+        "Vérifie que le lien logique reste visible."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "D’une phrase complexe à une phrase simple",
+       "text": "« Bien que les routes soient mauvaises, les commerçants, qui n’ont pas d’autre choix, continuent de voyager parce qu’ils doivent nourrir leur famille. » Réduis-la.",
+       "items": [
+        "« Bien que les routes soient mauvaises » devient « malgré le mauvais état des routes ».",
+        "« Parce qu’ils doivent nourrir leur famille » devient « par nécessité ». La relative dit la même chose : on la supprime.",
+        "« Malgré le mauvais état des routes, les commerçants voyagent par nécessité. »"
+       ]
+      }
+     ]
     }
    ],
    "retenir": [
@@ -3846,7 +5687,8 @@
     "On supprime la plupart des exemples et toutes les répétitions.",
     "Reformuler n’est ni copier ni commenter.",
     "Une concession ne doit jamais devenir la thèse.",
-    "La longueur demandée se calcule avant d’écrire."
+    "La longueur demandée se calcule avant d’écrire.",
+    "La marge se lit dans la consigne ; elle ne s’invente pas."
    ],
    "glossaire": [
     {
@@ -3960,6 +5802,33 @@
      "feedback": "Le raisonnement de l’auteur dépend de l’ordre de ses étapes. Le changer risque de modifier le sens."
     },
     {
+     "id": "fr-resume-11",
+     "niveau": 2,
+     "kind": "open",
+     "text": "Résume en une phrase de 15 à 20 mots ce texte original : « On croit gagner du temps en faisant deux choses à la fois. On lit un message en écoutant le cours, on mange en révisant. À la fin, on a mal lu, mal écouté, mal mangé et rien retenu. »",
+     "points": 4,
+     "solution": [
+      "Idée essentielle : faire plusieurs tâches à la fois donne l’illusion de l’efficacité et nuit à toutes.",
+      "Exemple de réponse : « Faire deux activités en même temps semble efficace, mais on les réussit mal et on n’en retient rien. »",
+      "Cet exemple compte 19 mots.",
+      "Les exemples du message et du repas ont disparu ; l’opposition est gardée."
+     ]
+    },
+    {
+     "id": "fr-resume-13",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "« Un article sur l’école s’arrête pour raconter la vie du directeur, puis revient à son sujet. » Que fait-on de ce passage dans un résumé ?",
+     "points": 2,
+     "options": [
+      "On le garde en entier, car il est vivant et concret.",
+      "On le supprime : c’est une digression.",
+      "On le place en conclusion."
+     ],
+     "answer": 1,
+     "feedback": "La digression s’éloigne de la thèse. Le résumé ne retient que ce qui fait avancer l’argumentation."
+    },
+    {
      "id": "fr-resume-9",
      "niveau": 3,
      "kind": "choice",
@@ -3981,19 +5850,6 @@
      "points": 2,
      "answer": "162",
      "feedback": "540 ÷ 3 = 180 mots. 10 % de 180 font 18, donc le minimum est 180 − 18 = 162 mots."
-    },
-    {
-     "id": "fr-resume-11",
-     "niveau": 2,
-     "kind": "open",
-     "text": "Résume en une phrase de 15 à 20 mots ce texte original : « On croit gagner du temps en faisant deux choses à la fois. On lit un message en écoutant le cours, on mange en révisant. À la fin, on a mal lu, mal écouté, mal mangé et rien retenu. »",
-     "points": 4,
-     "solution": [
-      "Idée essentielle : faire plusieurs tâches à la fois donne l’illusion de l’efficacité et nuit à toutes.",
-      "Exemple de réponse : « Faire deux activités en même temps semble efficace, mais on les réussit mal et on n’en retient rien. »",
-      "Cet exemple compte 19 mots.",
-      "Les exemples du message et du repas ont disparu ; l’opposition est gardée."
-     ]
     },
     {
      "id": "fr-resume-12",
@@ -4067,7 +5923,7 @@
    "habiletes": [
     {
      "verbe": "Présenter",
-     "contenu": "un recueil et son organisation"
+     "contenu": "un recueil, son contexte et son organisation"
     },
     {
      "verbe": "Identifier",
@@ -4080,6 +5936,10 @@
     {
      "verbe": "Discuter",
      "contenu": "les fonctions de la poésie"
+    },
+    {
+     "verbe": "Conclure",
+     "contenu": "thèmes, faits d’écriture, portée et jugement critique"
     }
    ],
    "situation": "Une classe de Terminale A de Gagnoa ouvre un recueil au hasard. Le poème parle d’une mère. Le suivant, d’un pays. Un autre, d’un tambour. « C’est du désordre », dit Franck. « Et si c’était la même voix qui cherchait la même chose ? » répond Estelle. Comment lire un recueil comme une œuvre entière ?",
@@ -4274,6 +6134,47 @@
        ]
       }
      ]
+    },
+    {
+     "title": "Conclure l’étude d’un recueil",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Quatre questions pour le bilan",
+       "rows": [
+        [
+         "Point",
+         "Question"
+        ],
+        [
+         "thèmes",
+         "comment évoluent-ils du premier au dernier poème ?"
+        ],
+        [
+         "faits d’écriture",
+         "quels vers, quelles images, quels rythmes reviennent ?"
+        ],
+        [
+         "portée",
+         "que change ce recueil dans notre regard ?"
+        ],
+        [
+         "jugement critique",
+         "quel poème défendrais-tu, et avec quel argument ?"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Rédiger un jugement",
+       "text": "Un recueil imaginaire répète le mot « retour » dans chaque poème. Rédige un jugement critique de deux phrases.",
+       "items": [
+        "Fait d’écriture : la répétition d’un mot unique.",
+        "Effet : elle peut lasser, mais elle fait sentir une obsession.",
+        "« Le retour incessant de ce mot peut sembler monotone. Il traduit pourtant l’idée fixe de l’exilé, qui ne sait plus parler d’autre chose. »"
+       ]
+      }
+     ]
     }
    ],
    "retenir": [
@@ -4395,6 +6296,19 @@
      "feedback": "C’est l’année de la mort de Léopoldine, fille de Victor Hugo. « Autrefois » précède cette date, « Aujourd’hui » la suit."
     },
     {
+     "id": "fr-oeuvre-poetique-11",
+     "niveau": 2,
+     "kind": "open",
+     "text": "Écris un quatrain, en vers libres ou réguliers, où un objet quotidien représente un pays ou une famille. Explique ensuite ton choix en deux phrases.",
+     "points": 4,
+     "solution": [
+      "L’objet est concret et revient ou se transforme.",
+      "Le lien entre l’objet et l’idée est perceptible.",
+      "Une image au moins : comparaison, métaphore ou personnification.",
+      "L’explication nomme le motif et le thème."
+     ]
+    },
+    {
      "id": "fr-oeuvre-poetique-9",
      "niveau": 3,
      "kind": "choice",
@@ -4421,19 +6335,6 @@
      ],
      "feedback": "Le tambour appelle et rassemble. En lui comparant le bruit du pilon, le poème donne une valeur publique à un geste oublié.",
      "answer": 1
-    },
-    {
-     "id": "fr-oeuvre-poetique-11",
-     "niveau": 2,
-     "kind": "open",
-     "text": "Écris un quatrain, en vers libres ou réguliers, où un objet quotidien représente un pays ou une famille. Explique ensuite ton choix en deux phrases.",
-     "points": 4,
-     "solution": [
-      "L’objet est concret et revient ou se transforme.",
-      "Le lien entre l’objet et l’idée est perceptible.",
-      "Une image au moins : comparaison, métaphore ou personnification.",
-      "L’explication nomme le motif et le thème."
-     ]
     },
     {
      "id": "fr-oeuvre-poetique-12",
@@ -4511,7 +6412,7 @@
    "habiletes": [
     {
      "verbe": "Répondre",
-     "contenu": "avec précision à des questions sur un texte"
+     "contenu": "par des phrases rédigées à des questions sur un texte"
     },
     {
      "verbe": "Expliquer",
@@ -4519,11 +6420,11 @@
     },
     {
      "verbe": "Étayer",
-     "contenu": "ou réfuter une affirmation"
+     "contenu": "ou réfuter une affirmation, selon la consigne"
     },
     {
      "verbe": "Rédiger",
-     "contenu": "une production argumentative organisée"
+     "contenu": "une production de 20 à 30 lignes, avec accroche, arguments et conclusion"
     }
    ],
    "situation": "Une radio scolaire d’Aboisso demande aux élèves : « Faut-il interdire le téléphone au lycée ? » Les premiers messages disent « Oui, c’est mauvais » ou « Non, c’est la liberté ». L’animateur soupire : « Donnez-moi une raison, un exemple et une réponse à celui qui n’est pas d’accord. » Comment passer de l’avis à l’argumentation ?",
@@ -4612,7 +6513,7 @@
          "or, en réalité, au contraire"
         ],
         [
-         "Discuter",
+         "Discuter, surtout en dissertation",
          "Étayer, puis nuancer ou réfuter, et conclure",
          "certes, cependant, finalement"
         ]
@@ -4644,7 +6545,7 @@
      "blocks": [
       {
        "type": "figure",
-       "text": "Le plan d’une production argumentative : introduction, première thèse, transition, seconde thèse, conclusion.",
+       "text": "Le plan d’une production qui étaye ou réfute : introduction, trois arguments, conclusion.",
        "figure": {
         "kind": "etapes",
         "items": [
@@ -4652,13 +6553,13 @@
           "label": "Introduction"
          },
          {
-          "label": "Arguments en faveur"
+          "label": "Argument 1"
          },
          {
-          "label": "Transition"
+          "label": "Argument 2"
          },
          {
-          "label": "Limites et réponse"
+          "label": "Argument 3"
          },
          {
           "label": "Conclusion"
@@ -4671,10 +6572,10 @@
        "type": "methode",
        "title": "Organiser son travail",
        "items": [
-        "Lis la consigne et repère le verbe et la longueur demandée.",
-        "Écris au brouillon trois raisons pour et trois raisons contre.",
-        "Choisis les deux meilleures de chaque côté et trouve un exemple précis.",
-        "Rédige l’introduction, puis un paragraphe par argument.",
+        "Lis la consigne : dois-tu étayer ou réfuter ? Choisis un seul camp, celui qu’elle impose.",
+        "Cherche au brouillon trois arguments pour ce camp, avec un exemple précis pour chacun.",
+        "Classe-les du moins fort au plus fort.",
+        "Rédige l’introduction, puis un paragraphe par argument, en 20 à 30 lignes au total.",
         "Garde du temps pour relire les accords, les temps et la ponctuation."
        ]
       },
@@ -4730,7 +6631,7 @@
      ]
     },
     {
-     "title": "De la lecture à la discussion",
+     "title": "L’introduction et la conclusion",
      "blocks": [
       {
        "type": "p",
@@ -4738,11 +6639,48 @@
       },
       {
        "type": "exemple",
-       "title": "Une introduction et une conclusion",
-       "text": "Sujet : « L’outil n’est ni ami ni ennemi. » Discutez cette opinion.",
+       "title": "Une introduction et une conclusion rédigées",
+       "text": "Sujet : « L’outil n’est ni ami ni ennemi. » Étaye cette opinion.",
        "items": [
-        "Introduction : « On fête chaque nouvel outil comme un sauveur ou on le craint comme un danger. L’auteur du texte refuse ces deux excès : selon lui, l’outil n’est ni ami ni ennemi. Est-il pour autant tout à fait neutre ? Nous verrons que tout dépend d’abord de l’usage, mais que certains outils orientent aussi nos conduites. »",
-        "Conclusion : « Un outil dépend donc de celui qui l’emploie, mais il n’est pas toujours innocent : certaines applications sont conçues pour nous retenir. Il faut éduquer les usagers et aussi demander des comptes aux concepteurs. »"
+        "Introduction : « Dans un texte sur nos soirées, l’auteur écrit que l’outil n’est ni ami ni ennemi. Nous partageons cette idée : un outil ne vaut que par l’usage que l’on en fait. »",
+        "L’accroche renvoie au texte et à l’opinion. La prise de position suit. Deux ou trois lignes suffisent.",
+        "Si l’auteur et le titre du texte sont donnés, on les cite.",
+        "Conclusion : « Un outil dépend donc de celui qui le tient, comme le montrent le marteau, le téléphone ou la voiture. Ne faudrait-il pas, dès lors, enseigner l’usage autant que la technique ? »",
+        "On trouve un bilan, puis une ouverture."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Réfuter la même opinion",
+       "text": "Rédige un argument qui réfute : « L’outil n’est ni ami ni ennemi. »",
+       "items": [
+        "Position : « Un outil n’est pas toujours neutre. »",
+        "Raison : « Certaines applications sont conçues pour retenir l’utilisateur le plus longtemps possible. »",
+        "Exemple : « Une vidéo qui en lance aussitôt une autre décide à notre place. »",
+        "Bilan : « L’outil oriente donc nos gestes avant même que nous ayons choisi. »"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Étayer ou réfuter : la consigne n’en demande qu’un. Tu peux citer brièvement l’avis contraire pour y répondre, mais tu ne changes pas de camp."
+      }
+     ]
+    },
+    {
+     "title": "Pour aller plus loin",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Discuter une opinion, c’est l’étayer, puis la nuancer ou la réfuter. Ce travail plus long est celui de la dissertation. Tu peux t’y exercer à partir des mêmes sujets."
+      },
+      {
+       "type": "exemple",
+       "title": "Discuter une opinion",
+       "text": "« L’outil n’est ni ami ni ennemi. » Propose un plan de discussion.",
+       "items": [
+        "I. L’outil dépend de l’usage : un couteau sert à cuisiner ou à blesser.",
+        "II. Certains outils orientent pourtant nos conduites : une application peut chercher à nous retenir.",
+        "Réponse : il faut éduquer les usagers et demander des comptes aux concepteurs."
        ]
       }
      ]
@@ -4751,7 +6689,7 @@
    "retenir": [
     "Une réponse à une question est rédigée et justifiée par le texte.",
     "Expliquer une expression, c’est donner son sens dans le contexte.",
-    "Étayer soutient, réfuter conteste, discuter examine les deux côtés.",
+    "Étayer soutient, réfuter conteste ; la consigne n’en demande qu’un.",
     "Chaque paragraphe contient une idée, une raison, un exemple et un bilan.",
     "On critique une idée, jamais la personne."
    ],
@@ -4867,6 +6805,33 @@
      "feedback": "C’est la concession. Elle rend la critique plus juste et plus convaincante."
     },
     {
+     "id": "fr-production-11",
+     "niveau": 2,
+     "kind": "open",
+     "text": "Explique en contexte : « Un voleur choisit sa victime, l’écran ne choisit rien. »",
+     "points": 4,
+     "solution": [
+      "Sens : un voleur agit avec une intention.",
+      "Contexte : l’auteur répond à l’accusation selon laquelle l’écran vole notre temps.",
+      "Intention : montrer que l’écran n’a pas de volonté et que nous sommes responsables.",
+      "La réponse est rédigée et ne recopie pas la phrase comme explication."
+     ]
+    },
+    {
+     "id": "fr-production-13",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Consigne : « Étayez cette opinion en 20 à 30 lignes. » Quel plan convient ?",
+     "points": 2,
+     "options": [
+      "Introduction, arguments favorables, arguments contraires, synthèse personnelle",
+      "Résumé du texte, puis avis",
+      "Introduction, trois arguments favorables, conclusion"
+     ],
+     "answer": 2,
+     "feedback": "Étayer, c’est soutenir. Un plan qui consacre une moitié aux arguments contraires répond à la consigne « discutez »."
+    },
+    {
      "id": "fr-production-9",
      "niveau": 3,
      "kind": "choice",
@@ -4895,30 +6860,18 @@
      "answer": 2
     },
     {
-     "id": "fr-production-11",
-     "niveau": 2,
-     "kind": "open",
-     "text": "Explique en contexte : « Un voleur choisit sa victime, l’écran ne choisit rien. »",
-     "points": 4,
-     "solution": [
-      "Sens : un voleur agit avec une intention.",
-      "Contexte : l’auteur répond à l’accusation selon laquelle l’écran vole notre temps.",
-      "Intention : montrer que l’écran n’a pas de volonté et que nous sommes responsables.",
-      "La réponse est rédigée et ne recopie pas la phrase comme explication."
-     ]
-    },
-    {
      "id": "fr-production-12",
      "niveau": 3,
      "kind": "open",
-     "text": "Discute en une vingtaine de lignes : « La publicité nous informe plus qu’elle ne nous trompe. »",
+     "text": "Réfute en 20 à 30 lignes : « La publicité nous informe plus qu’elle ne nous trompe. »",
      "points": 7,
      "solution": [
-      "Introduction : opinion rappelée et question posée.",
-      "Étayer : elle fait connaître un produit, un prix, une campagne de santé.",
-      "Nuancer : elle choisit ce qui plaît et cache les défauts ; elle crée des besoins.",
+      "Introduction : opinion rappelée, puis position claire : la publicité cherche d’abord à vendre.",
+      "Argument 1 : elle choisit ce qui plaît et tait les défauts du produit.",
+      "Argument 2 : elle crée des besoins nouveaux au lieu de répondre aux besoins réels.",
+      "Argument 3 : elle remplace la preuve par l’image d’une vedette heureuse.",
       "Exemples précis et vraisemblables, sans chiffre inventé.",
-      "Conclusion : elle peut informer, à condition que le lecteur garde un esprit critique et compare."
+      "Conclusion : bilan, puis ouverture, par exemple sur l’éducation du consommateur."
      ]
     }
    ],
@@ -4949,13 +6902,13 @@
       ]
      },
      {
-      "text": "Production : « L’échec est une école. » Discute cette opinion dans un développement organisé.",
+      "text": "Production : « L’échec est une école. » Étaye cette opinion en 20 à 30 lignes.",
       "points": 10,
       "solution": [
-       "Introduction avec opinion et question (2 points).",
-       "Arguments en faveur : on corrige sa méthode, on apprend la patience ; exemple précis (3 points).",
-       "Limites : l’échec répété décourage, il faut une aide ; exemple précis (3 points).",
-       "Conclusion et langue (2 points)."
+       "Introduction : renvoi au texte, opinion et prise de position (2 points).",
+       "Arguments : l’échec montre l’erreur à corriger, il apprend la patience, il oblige à changer de méthode (4 points).",
+       "Un exemple précis par argument, comme un apprenti qui recommence une pièce ratée (2 points).",
+       "Conclusion avec bilan et ouverture, langue soignée (2 points)."
       ]
      }
     ]
@@ -4981,11 +6934,15 @@
    "habiletes": [
     {
      "verbe": "Préparer",
-     "contenu": "une explication orale de texte"
+     "contenu": "une lecture méthodique en temps limité"
     },
     {
      "verbe": "Lire",
      "contenu": "un texte à voix haute de façon expressive"
+    },
+    {
+     "verbe": "Formuler",
+     "contenu": "une hypothèse générale et des axes de lecture"
     },
     {
      "verbe": "Présenter",
@@ -5215,6 +7172,42 @@
        "text": "Ne réponds pas « je ne sais pas » trop vite : reviens au texte. Mais n’invente jamais un épisode de l’œuvre."
       }
      ]
+    },
+    {
+     "title": "La lecture méthodique à l’oral",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Ordonner la présentation",
+       "items": [
+        "Présente l’auteur et l’œuvre, puis situe l’extrait.",
+        "Lis l’extrait à voix haute.",
+        "Énonce l’hypothèse générale : genre, type de texte, thème et tonalité.",
+        "Annonce les axes de lecture et justifie leur choix.",
+        "Développe chaque axe avec ses entrées : indice, procédé, sens.",
+        "Conclus : hypothèse vérifiée, portée de l’extrait."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Une hypothèse générale",
+       "text": "Texte original : « Le nouveau maître écrivit son nom au tableau, puis l’effaça. Vous l’apprendrez quand j’aurai appris les vôtres, dit-il. » Formule l’hypothèse et deux axes.",
+       "items": [
+        "Genre et type : récit, texte narratif avec une parole rapportée.",
+        "Thème et tonalité : une première rencontre, sur un ton grave et surprenant.",
+        "Hypothèse : « Cet extrait narratif montre un maître qui gagne le respect en respectant ses élèves. »",
+        "Axes : un geste inattendu ; une relation à égalité."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Pour t’entraîner, prends trente minutes de préparation et dix minutes de parole. Adapte ensuite ces durées à la consigne reçue."
+      },
+      {
+       "type": "attention",
+       "text": "Un axe de lecture donne une direction de sens. « Les verbes » est une entrée, pas un axe."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -5336,6 +7329,33 @@
      "feedback": "On vérifie que l’on a bien compris et l’on gagne un instant pour organiser sa réponse."
     },
     {
+     "id": "fr-oral-11",
+     "niveau": 2,
+     "kind": "open",
+     "text": "Prépare la fiche orale, en mots clés, de ce texte original : « Mon oncle rangeait les lettres sans les ouvrir. Il disait : tant qu’elles sont fermées, tout le monde va bien. »",
+     "points": 4,
+     "solution": [
+      "Question : comment le récit montre-t-il la peur sans la nommer ?",
+      "Citations : « sans les ouvrir », « tant qu’elles sont fermées ».",
+      "Procédés : paroles rapportées, paradoxe de la lettre non lue.",
+      "Conclusion : refuser de savoir protège, mais condamne à l’inquiétude."
+     ]
+    },
+    {
+     "id": "fr-oral-13",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Laquelle de ces propositions est un axe de lecture ?",
+     "points": 2,
+     "options": [
+      "Une fête qui cache une peur",
+      "Les temps des verbes du texte et leurs terminaisons",
+      "Le champ lexical"
+     ],
+     "answer": 0,
+     "feedback": "Un axe énonce un sens à démontrer. Les temps et le lexique sont des entrées qui servent à le prouver."
+    },
+    {
      "id": "fr-oral-9",
      "niveau": 3,
      "kind": "choice",
@@ -5362,19 +7382,6 @@
      ],
      "feedback": "L’entretien permet de préciser et de corriger. Savoir relire et rectifier montre une vraie compréhension.",
      "answer": 0
-    },
-    {
-     "id": "fr-oral-11",
-     "niveau": 2,
-     "kind": "open",
-     "text": "Prépare la fiche orale, en mots clés, de ce texte original : « Mon oncle rangeait les lettres sans les ouvrir. Il disait : tant qu’elles sont fermées, tout le monde va bien. »",
-     "points": 4,
-     "solution": [
-      "Question : comment le récit montre-t-il la peur sans la nommer ?",
-      "Citations : « sans les ouvrir », « tant qu’elles sont fermées ».",
-      "Procédés : paroles rapportées, paradoxe de la lettre non lue.",
-      "Conclusion : refuser de savoir protège, mais condamne à l’inquiétude."
-     ]
     },
     {
      "id": "fr-oral-12",
