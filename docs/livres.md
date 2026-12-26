@@ -54,6 +54,15 @@ Les mêmes exercices alimentent le lecteur, les examens (`book_exam*.dart`) et l
 | Physique-Chimie | Conventions de signe, pH des cultures, cas limites des formules de pH |
 | Mathématiques | Profondeur par série, moindres carrés et loi binomiale en série A |
 
+## Publication
+
+| Version | Livres, examens et jeux tirés des livres |
+| --- | --- |
+| Android, connectée ou hors ligne | Inclus |
+| Site public | Retirés par `ops/web_release.py`, en attente de relecture |
+
+Pour les publier sur le site, retirer `livres` de la liste d’exclusion, adapter le contrôle des fichiers JSON du même script et mettre `booksHeld` à `false` dans `mobile/lib/api_config.dart`.
+
 ## Limites
 
 - La progression embarquée ne cite pas la série E en mathématiques et en physique-chimie. L’application le signale et propose de réviser avec le livre d’une autre série.

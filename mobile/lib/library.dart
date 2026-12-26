@@ -1,6 +1,7 @@
 import 'dart:math' as math;
 import 'dart:ui' show PointerDeviceKind;
 import 'package:flutter/material.dart';
+import 'api_config.dart' show booksHeld;
 import 'book_reader.dart';
 import 'book_reader_blocks.dart' show BookHeading, bookMuted;
 import 'books_data.dart';
@@ -162,7 +163,9 @@ class _LibraryPageState extends State<LibraryPage> {
       if (shelf.isEmpty)
         const _Message(
             Icons.menu_book_outlined,
-            'Aucun livre n’a encore de chapitre pour cette série. Tes leçons sont classées par matière ci-dessous.',
+            booksHeld
+                ? 'Les livres sont en relecture. Tes leçons sont classées par matière ci-dessous.'
+                : 'Aucun livre n’a encore de chapitre pour cette série. Tes leçons sont classées par matière ci-dessous.',
             null),
       if (elsewhere.isNotEmpty) ...[
         const SizedBox(height: 32),
