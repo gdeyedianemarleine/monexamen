@@ -208,8 +208,8 @@
      "text": "« Il faut planter des arbres dans la cour, car les élèves manquent d’ombre. » Quelle est la thèse ?",
      "points": 1,
      "options": [
-      "Les élèves manquent d’ombre",
-      "Les arbres de la cour",
+      "Trop d’élèves manquent d’ombre à midi",
+      "Les arbres et les plantes de la cour du collège",
       "Il faut planter des arbres dans la cour"
      ],
      "answer": 2,
@@ -255,10 +255,10 @@
      "text": "Quelle réplique contient une concession ?",
      "points": 1,
      "options": [
-      "Le sport est utile, car il détend.",
-      "Le sport ne sert à rien.",
+      "Le sport est utile, car il détend avant les épreuves.",
+      "Le sport ne sert à rien quand on a un examen.",
       "Certes, le sport est utile, mais l’examen approche.",
-      "Faisons du sport, puis révisons."
+      "Faisons d’abord du sport, puis révisons ensemble ce soir."
      ],
      "answer": 2,
      "feedback": "« Certes » admet l’utilité du sport, puis « mais » introduit l’avis contraire."
@@ -302,10 +302,10 @@
      "text": "Koffi affirme : « Les téléphones devraient être interdits en classe. » Quelle réponse réfute son avis par un argument ?",
      "points": 1,
      "options": [
-      "Mon téléphone est tout neuf.",
+      "Mon téléphone est tout neuf et il prend de très belles photos.",
       "Ils permettent de chercher un mot quand le dictionnaire manque.",
-      "Tu dis cela parce que tu n’en as pas.",
-      "Je n’aime pas les interdictions."
+      "Tu dis cela parce que tu n’en as pas et que tu es jaloux.",
+      "Je n’aime pas les interdictions, elles me mettent de mauvaise humeur."
      ],
      "answer": 1,
      "feedback": "Seule cette réponse montre une utilité en classe. Les autres parlent d’un objet, d’une personne ou d’un goût."
@@ -687,9 +687,9 @@
      "points": 1,
      "options": [
       "Il fait emprisonner un enfant qui a demandé du pain.",
-      "Il est le personnage que j’aime le moins.",
-      "Il apparaît au chapitre 2.",
-      "Il est très riche."
+      "Il est le personnage que j’aime le moins dans toute l’histoire.",
+      "Il apparaît pour la première fois au chapitre 2.",
+      "Il possède un palais et plusieurs coffres d’or."
      ],
      "answer": 0,
      "feedback": "Un acte précis envers un enfant affamé prouve la cruauté. Les autres phrases donnent un goût, une place ou un état."
@@ -702,9 +702,9 @@
      "points": 1,
      "options": [
       "L’épreuve lui apprend l’humilité.",
-      "Le lièvre est un animal rapide.",
-      "Le lièvre perd tout.",
-      "La tortue marche lentement."
+      "Le lièvre court plus vite que la tortue.",
+      "Le lièvre perd tout ce qu’il avait gagné.",
+      "La tortue marche très lentement."
      ],
      "answer": 0,
      "feedback": "Analyser, c’est dire ce qui change en lui et pourquoi. Les autres phrases décrivent ou racontent."
@@ -986,8 +986,8 @@
      "points": 1,
      "options": [
       "Développons les pistes cyclables.",
-      "Les vélos polluent moins.",
-      "Les voitures rejettent des gaz."
+      "Les vélos polluent moins que les voitures.",
+      "Les voitures rejettent des gaz dans l’air."
      ],
      "answer": 0,
      "feedback": "C’est ce que l’auteur veut faire admettre. Les deux autres idées servent de raisons."
@@ -1079,10 +1079,10 @@
      "text": "Un maire dit : « Un parking aidera les commerçants. » Quelle phrase réfute son argument ?",
      "points": 1,
      "options": [
-      "Le parking sera gris.",
+      "Le parking sera gris et entouré d’un grand mur blanc.",
       "Les clients du marché viennent surtout à pied.",
-      "Les commerçants sont nombreux.",
-      "Je préfère les jardins."
+      "Les commerçants de la ville sont très nombreux.",
+      "Je préfère les jardins, car j’aime beaucoup les fleurs."
      ],
      "answer": 1,
      "feedback": "Si les clients viennent à pied, le parking n’aidera pas beaucoup les commerçants : l’argument perd sa force."
@@ -1972,10 +1972,10 @@
      "text": "Dans quelle phrase « brillant » est-il un participe présent ?",
      "points": 1,
      "options": [
-      "On voit des lampes brillantes.",
-      "On voit un métal brillant et poli.",
+      "On voit des lampes brillantes sur la table.",
+      "On voit un métal brillant et parfaitement poli.",
       "On voit des lampes brillant dans la nuit.",
-      "C’est un élève brillant."
+      "C’est un élève brillant en mathématiques."
      ],
      "answer": 2,
      "feedback": "Il exprime l’action de briller, précisée par « dans la nuit », et reste invariable. Ailleurs, il qualifie un nom."
@@ -3618,9 +3618,9 @@
      "points": 1,
      "options": [
       "La thèse de l’auteur",
-      "Tous les exemples",
-      "Ton avis personnel",
-      "Les comparaisons"
+      "Tous les exemples cités",
+      "Ton avis personnel sur le sujet",
+      "Les comparaisons et les images"
      ],
      "answer": 0,
      "feedback": "La thèse est ce que l’auteur défend. Sans elle, le résumé trahit le texte."
@@ -3659,10 +3659,10 @@
      "text": "Quel résumé garde la thèse de « Gardons les arbres de la cour, car leur ombre atténue la chaleur, comme on le voit à midi » ?",
      "points": 1,
      "options": [
-      "Il fait chaud à midi dans la cour.",
-      "Les arbres de la cour ont de l’ombre.",
+      "Il fait très chaud à midi dans la cour de l’école.",
+      "Les arbres de la cour donnent de l’ombre à midi.",
       "Conservons les arbres, qui protègent de la chaleur.",
-      "L’auteur aime les arbres et il a raison."
+      "L’auteur aime les arbres de la cour et il a raison."
      ],
      "answer": 2,
      "feedback": "Il garde l’action défendue et sa raison, sans l’exemple de midi ni jugement."
@@ -3698,9 +3698,9 @@
      "text": "L’auteur écrit : « La marche peut aider à mieux dormir. » Quelle reformulation est fidèle ?",
      "points": 1,
      "options": [
-      "Marcher guérit l’insomnie.",
-      "Il faut marcher pour dormir.",
-      "La marche empêche de dormir.",
+      "Marcher guérit toujours l’insomnie.",
+      "Il faut marcher chaque jour pour dormir.",
+      "La marche empêche de bien dormir.",
       "Marcher favorise parfois le sommeil."
      ],
      "answer": 3,
@@ -3732,9 +3732,9 @@
      "points": 1,
      "options": [
       "Malgré sa lenteur, le bus est économique et moins polluant.",
-      "Le bus est lent et polluant.",
-      "Le bus est le meilleur des transports.",
-      "Le bus coûte peu, mais il est lent."
+      "Le bus est un moyen de transport lent, coûteux et polluant.",
+      "Le bus est le meilleur de tous les moyens de transport.",
+      "Le bus coûte peu, mais il est lent et donc peu utile aux passagers."
      ],
      "answer": 0,
      "feedback": "Il garde la concession puis les deux arguments. « Il coûte peu, mais il est lent » inverserait l’insistance et oublierait la pollution."
@@ -3746,10 +3746,10 @@
      "text": "Pour ramener un résumé de 70 à 60 mots, que supprime-t-on d’abord ?",
      "points": 1,
      "options": [
-      "Un argument sur deux",
-      "La thèse",
+      "Un argument sur deux dans le texte",
+      "La thèse défendue par l’auteur",
       "Un exemple qui répète un argument",
-      "Les connecteurs logiques"
+      "Les connecteurs logiques entre les idées"
      ],
      "answer": 2,
      "feedback": "L’exemple illustre une idée déjà exprimée. Supprimer thèse, arguments ou liens déformerait le raisonnement."
@@ -4157,9 +4157,9 @@
      "points": 1,
      "options": [
       "Le port de l’uniforme favorise-t-il l’égalité entre élèves ?",
-      "En quelle année le collège a-t-il ouvert ?",
-      "Combien d’élèves portent l’uniforme ?",
-      "Où achète-t-on l’uniforme ?"
+      "En quelle année le collège a-t-il ouvert ses portes ?",
+      "Combien d’élèves de la classe portent l’uniforme chaque jour ?",
+      "Dans quelle boutique du quartier achète-t-on l’uniforme ?"
      ],
      "answer": 0,
      "feedback": "Elle admet plusieurs réponses défendables. Les autres demandent une information vérifiable."
@@ -4204,10 +4204,10 @@
      "text": "Pendant un débat, deux participants se coupent la parole. Quelle intervention du modérateur convient le mieux ?",
      "points": 1,
      "options": [
-      "Awa a raison, passons.",
+      "Awa a raison, passons à la question suivante.",
       "Awa finit en une minute, puis Jean répondra.",
-      "Taisez-vous tous les deux.",
-      "Jean parle mieux, écoutons-le."
+      "Taisez-vous tous les deux, c’est terminé.",
+      "Jean parle mieux qu’Awa, écoutons-le."
      ],
      "answer": 1,
      "feedback": "Cette phrase rappelle la règle, garantit la parole aux deux et ne juge pas leurs idées."
@@ -4958,7 +4958,7 @@
      "points": 1,
      "options": [
       "Entre le titre et le corps",
-      "Après la signature",
+      "Après la signature du journaliste",
       "Dans la marge du bas",
       "Avant le titre"
      ],
@@ -5020,10 +5020,10 @@
      "text": "Personne n’a été blessé dans un incendie de cuisine. Quel titre est le plus juste ?",
      "points": 1,
      "options": [
-      "Horreur en cuisine",
-      "Tout le quartier en feu",
+      "Scènes d’horreur dans une cuisine",
+      "Tout le quartier ravagé par le feu",
       "Une cuisine brûle, aucun blessé",
-      "Un incendie, des victimes ?"
+      "Un incendie, combien de victimes ?"
      ],
      "answer": 2,
      "feedback": "Il donne le fait et la conséquence vérifiée, sans exagérer."
@@ -5062,10 +5062,10 @@
      "text": "Un ami t’écrit : « On m’a dit que trois élèves sont renvoyés. » Que fais-tu pour le journal ?",
      "points": 1,
      "options": [
-      "Je publie leurs noms",
+      "Je publie leurs noms avec leur classe",
       "Je demande une confirmation à l’administration",
       "J’écris « trois élèves au moins »",
-      "Je publie avec un point d’interrogation"
+      "Je publie la nouvelle avec un point d’interrogation"
      ],
      "answer": 1,
      "feedback": "L’ami n’a rien constaté lui-même. Il faut une source directe, et les noms relèvent de la vie privée."

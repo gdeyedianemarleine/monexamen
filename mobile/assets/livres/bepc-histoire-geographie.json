@@ -280,9 +280,9 @@
      "text": "Que signifie le mot « impérialisme » ?",
      "points": 1,
      "options": [
-      "Le commerce libre entre pays égaux",
+      "Le commerce libre entre des États égaux et souverains",
       "La politique d’un État qui veut en dominer d’autres",
-      "La résistance d’un peuple à un envahisseur"
+      "La résistance d’un peuple à un envahisseur étranger"
      ],
      "answer": 1,
      "feedback": "L’impérialisme est une politique de domination, militaire, économique ou culturelle."
@@ -388,9 +388,9 @@
      "text": "Un rapport d’administrateur de 1909 affirme : « Les villages acceptent l’impôt avec joie. » Que fait l’historien ?",
      "points": 1,
      "options": [
-      "Il le croit, car il est daté",
+      "Il le croit, car il est daté et signé par un administrateur",
       "Il compare ce rapport avec d’autres témoignages",
-      "Il le jette, car il est ancien"
+      "Il le jette, car il est trop ancien"
      ],
      "answer": 1,
      "feedback": "L’auteur a intérêt à montrer que sa mission réussit. Seule la confrontation des sources permet de juger."
@@ -403,8 +403,8 @@
      "points": 1,
      "options": [
       "Des combats ont lieu après la signature des traités",
-      "Les traités portent une date",
-      "Les traités sont écrits en français"
+      "Les traités portent une date et plusieurs signatures",
+      "Les traités sont rédigés en langue française"
      ],
      "answer": 0,
      "feedback": "Si la résistance continue, l’autorité affirmée sur le papier n’est pas acceptée ni appliquée partout."
@@ -851,9 +851,9 @@
      "text": "Pourquoi dit-on que 1960 est une rupture politique ?",
      "points": 1,
      "options": [
-      "Le pays change de climat",
-      "Le travail forcé est aboli cette année-là",
-      "Les plantations disparaissent",
+      "Les cultures d’exportation disparaissent du pays",
+      "Le travail forcé est aboli pour la première fois cette année-là",
+      "La métropole nomme un nouveau gouverneur",
       "L’État peut désormais décider seul de sa diplomatie"
      ],
      "answer": 3,
@@ -1227,8 +1227,8 @@
      "points": 1,
      "options": [
       "Le doublement du prix du pain",
-      "Le manque de routes",
-      "L’absence d’hôpital"
+      "Le manque de routes dans le nord",
+      "L’absence d’hôpital dans le nord"
      ],
      "answer": 0,
      "feedback": "C’est l’événement récent qui précède directement les émeutes. Les manques durent depuis quinze ans."
@@ -1272,7 +1272,7 @@
      "text": "Quelle action relève de la médiation ?",
      "points": 1,
      "options": [
-      "Livrer des armes à un camp",
+      "Livrer des armes au camp le plus faible pour l’aider",
       "Réunir les deux camps avec un tiers neutre",
       "Publier une rumeur sur un chef"
      ],
@@ -1286,10 +1286,10 @@
      "text": "Deux journaux racontent différemment la même émeute. Quelle démarche convient ?",
      "points": 1,
      "options": [
-      "Garder celui qui a le plus gros titre",
+      "Garder celui qui a le plus gros titre en première page",
       "Comparer leurs sources et séparer faits et jugements",
-      "Choisir celui que lit ta famille",
-      "Additionner leurs chiffres"
+      "Choisir celui que ta famille lit tous les jours",
+      "Additionner les chiffres donnés par les deux"
      ],
      "answer": 1,
      "feedback": "La taille du titre ou l’habitude ne prouvent rien. Additionner compterait deux fois les mêmes victimes."
@@ -1302,8 +1302,8 @@
      "points": 1,
      "options": [
       "Des inégalités anciennes peuvent rester sans réponse",
-      "Les élections sont toujours inutiles",
-      "Les citoyens ne votent jamais"
+      "Les élections sont inutiles dans tous les pays du monde",
+      "Les citoyens refusent toujours d’aller voter"
      ],
      "answer": 0,
      "feedback": "Le scrutin règle le choix des dirigeants. Il ne supprime pas à lui seul les causes profondes."
@@ -1598,9 +1598,9 @@
      "text": "Quel élément est essentiel dans la définition juridique du génocide ?",
      "points": 1,
      "options": [
-      "La durée des combats",
+      "La durée des combats entre deux armées",
       "Le nombre d’armées engagées",
-      "Le changement de frontière",
+      "Le déplacement d’une frontière",
       "L’intention de détruire un groupe"
      ],
      "answer": 3,
@@ -1622,8 +1622,8 @@
      "text": "Que prévoyaient les accords d’Arusha du 4 août 1993 ?",
      "points": 1,
      "options": [
-      "La création de l’ONU",
-      "L’annexion du Rwanda par l’Ouganda",
+      "La création d’un tribunal international à Arusha",
+      "L’annexion du Rwanda par l’Ouganda voisin",
       "Un partage du pouvoir et le retour des réfugiés"
      ],
      "answer": 2,
@@ -1654,9 +1654,9 @@
      "text": "Quel rôle la radio RTLM a-t-elle joué au Rwanda ?",
      "points": 1,
      "options": [
-      "Elle a dirigé les accords de paix",
+      "Elle a dirigé les négociations de paix",
       "Elle a diffusé des appels à la haine",
-      "Elle a jugé les responsables"
+      "Elle a jugé les responsables des massacres"
      ],
      "answer": 1,
      "feedback": "Ses émissions ont encouragé les massacres. Des responsables de médias ont été jugés plus tard."
@@ -1697,8 +1697,8 @@
      "text": "Un élève écrit : « Au Rwanda, deux camps se sont entretués. » Quelle correction est la plus exacte ?",
      "points": 1,
      "options": [
-      "Il n’y a eu aucune guerre",
-      "Seuls des soldats ont été tués",
+      "Aucune guerre n’a eu lieu au Rwanda entre 1990 et 1994",
+      "Seuls des soldats des deux armées ont été tués dans les combats",
       "Une guerre a eu lieu et des civils tutsi ont été exterminés"
      ],
      "answer": 2,
@@ -2170,8 +2170,8 @@
      "text": "Quelle affirmation relie correctement la guerre et la décolonisation ?",
      "points": 1,
      "options": [
-      "La guerre a donné l’indépendance à toute l’Afrique en 1945.",
-      "La guerre n’a eu aucun effet en Afrique.",
+      "La guerre a donné l’indépendance à toute l’Afrique dès 1945.",
+      "La guerre n’a eu aucun effet sur les peuples d’Afrique.",
       "L’affaiblissement de l’Europe a renforcé les revendications."
      ],
      "answer": 2,
@@ -2185,8 +2185,8 @@
      "points": 1,
      "options": [
       "Mobiliser les travailleurs pour l’effort de guerre",
-      "Annoncer la paix",
-      "Critiquer les usines"
+      "Annoncer aux travailleurs la fin prochaine de la guerre",
+      "Critiquer les conditions de travail dans les usines"
      ],
      "answer": 0,
      "feedback": "Elle met l’usine et le front au même niveau. C’est de la propagande de guerre totale."
@@ -2621,7 +2621,7 @@
       "L’UNICEF",
       "La Cour internationale de justice",
       "Le Conseil économique et social",
-      "L’Assemblée nationale"
+      "L’Organisation mondiale de la santé"
      ],
      "answer": 1,
      "feedback": "Elle juge les litiges entre États qui ont accepté sa compétence."
@@ -2633,8 +2633,8 @@
      "text": "Une résolution obtient 14 voix pour et le vote contre d’un membre permanent. Pourquoi échoue-t-elle ?",
      "points": 1,
      "options": [
-      "Il faut toujours l’unanimité",
-      "14 voix ne suffisent pas",
+      "Le vote doit toujours être unanime pour être valable",
+      "Quatorze voix ne suffisent pas",
       "Un membre permanent a mis son veto"
      ],
      "answer": 2,
@@ -2648,8 +2648,8 @@
      "points": 1,
      "options": [
       "Elle dépend des troupes et de l’argent des États",
-      "Elle n’a jamais aidé personne",
-      "Elle dirige tous les gouvernements"
+      "Elle n’a jamais aidé personne depuis sa création en 1945",
+      "Elle dirige tous les gouvernements du monde"
      ],
      "answer": 0,
      "feedback": "C’est un fait qui explique certains retards. Les autres affirmations sont fausses et générales."
@@ -3030,9 +3030,9 @@
      "text": "Que signifie le principe de non-ingérence ?",
      "points": 1,
      "options": [
-      "Un État refuse tout commerce",
+      "Un État refuse tout commerce avec ses voisins",
       "Un État n’intervient pas dans les affaires d’un autre",
-      "Un État ferme ses frontières"
+      "Un État ferme ses frontières à tous les étrangers du continent"
      ],
      "answer": 1,
      "feedback": "Ce principe protège la souveraineté, mais il a parfois limité l’action de l’OUA."
@@ -3061,7 +3061,7 @@
      "options": [
       "Le Conseil de paix et de sécurité",
       "Le Parlement panafricain",
-      "Le secrétariat de la ZLECAf"
+      "Le secrétariat de la zone de libre-échange (ZLECAf)"
      ],
      "answer": 0,
      "feedback": "Son nom indique sa mission. Le Parlement débat et donne des avis."
@@ -3096,7 +3096,7 @@
      "text": "Pourquoi la ZLECAf peut-elle aider les entreprises africaines ?",
      "points": 1,
      "options": [
-      "Elle supprime tous les impôts",
+      "Elle supprime tous les impôts payés par les entreprises",
       "Elle réduit des obstacles au commerce entre pays",
       "Elle interdit d’exporter hors d’Afrique"
      ],
@@ -3495,9 +3495,9 @@
      "points": 1,
      "options": [
       "Le climat humide du sud",
-      "Le port d’Abidjan",
+      "Le port en eau profonde d’Abidjan",
       "Le barrage de Soubré",
-      "La voie ferrée"
+      "La voie ferrée vers le nord"
      ],
      "answer": 0,
      "feedback": "Le climat ne dépend pas d’un aménagement. Les trois autres ont été construits."
@@ -3597,8 +3597,8 @@
      "points": 1,
      "options": [
       "La transformation ajoute de la valeur",
-      "Le chocolat ne coûte rien à produire",
-      "Le planteur gagne 260 unités"
+      "La fabrication du chocolat ne coûte rien à l’usine",
+      "Le planteur gagne 260 unités par tonne"
      ],
      "answer": 0,
      "feedback": "Le travail de l’usine augmente la valeur du produit. L’écart n’est pas un bénéfice net, car il y a des coûts."
@@ -3611,8 +3611,8 @@
      "points": 1,
      "options": [
       "Un entrepôt froid et une route praticable",
-      "Un nouveau champ de manguiers",
-      "Une plage aménagée"
+      "Un nouveau champ de manguiers plus productifs",
+      "Une seconde saison de plantation"
      ],
      "answer": 0,
      "feedback": "Le problème est la conservation et le transport. Produire davantage augmenterait les pertes."
@@ -3983,9 +3983,9 @@
      "text": "Une planteuse ajoute du maïs et des ruches à son champ de cacao. Quel risque réduit-elle surtout ?",
      "points": 1,
      "options": [
-      "Le besoin de travailler",
+      "Le besoin de travailler chaque jour au champ",
       "La dépendance envers un seul prix",
-      "La concurrence du coton"
+      "La concurrence du coton du nord"
      ],
      "answer": 1,
      "feedback": "Si le cacao se vend mal, elle garde d’autres revenus : c’est la diversification."
@@ -4044,10 +4044,10 @@
      "text": "Quelle proposition est la plus complète pour réduire les pertes de tomates ?",
      "points": 1,
      "options": [
-      "Il faut arrêter les pertes",
-      "Le pays doit être plus riche",
+      "Le pays doit devenir plus riche et produire davantage chaque année",
+      "Il faut que tout le monde arrête les pertes",
       "Une coopérative installe un séchoir et forme ses membres",
-      "Les tomates devraient être solides"
+      "Les tomates devraient être plus solides"
      ],
      "answer": 2,
      "feedback": "Elle indique un acteur, une action et une condition. Les autres sont vagues ou irréalistes."
@@ -4401,8 +4401,8 @@
      "text": "Que mesure le PIB d’un pays ?",
      "points": 1,
      "options": [
-      "Le nombre d’habitants",
-      "La superficie cultivée",
+      "Le nombre total de ses habitants",
+      "La superficie de ses terres cultivées",
       "La dette de l’État",
       "La valeur produite en une année"
      ],
@@ -4495,9 +4495,9 @@
      "text": "Quel obstacle rend le commerce entre pays africains voisins plus coûteux ?",
      "points": 1,
      "options": [
-      "La jeunesse de la population",
+      "La jeunesse de la population des villes",
       "Le manque de routes et de voies ferrées",
-      "La diversité des cultures agricoles"
+      "La diversité des cultures agricoles et des climats"
      ],
      "answer": 1,
      "feedback": "Un transport lent ou difficile augmente le prix des produits échangés."
@@ -4533,8 +4533,8 @@
      "points": 1,
      "options": [
       "Garder plus de valeur ajoutée sur place",
-      "Exporter davantage de minerai brut",
-      "Réduire le nombre d’emplois"
+      "Exporter davantage de minerai brut par bateau",
+      "Réduire le nombre d’emplois industriels"
      ],
      "answer": 0,
      "feedback": "Le minerai est transformé avant la vente. La richesse du travail industriel reste davantage dans le pays."
@@ -4972,8 +4972,8 @@
      "points": 1,
      "options": [
       "En janvier, il a été son premier client.",
-      "Il est toujours son premier client.",
-      "Il est aussi son premier fournisseur."
+      "Chaque année, il reste son premier client.",
+      "En janvier, il a été son premier fournisseur."
      ],
      "answer": 0,
      "feedback": "La donnée ne concerne qu’un mois et ne parle que d’achats."
@@ -4985,8 +4985,8 @@
      "text": "Quelle mesure augmente les gains tirés du coton sans produire plus de coton ?",
      "points": 1,
      "options": [
-      "Exporter la fibre plus vite",
-      "Baisser le prix de la fibre",
+      "Exporter la fibre brute plus rapidement",
+      "Baisser le prix de la fibre brute",
       "Fabriquer du tissu dans le pays"
      ],
      "answer": 2,
