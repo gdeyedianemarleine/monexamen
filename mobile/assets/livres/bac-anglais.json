@@ -37,6 +37,14 @@
     {
      "verbe": "Rédiger",
      "contenu": "un paragraphe organisé sur un changement de société"
+    },
+    {
+     "verbe": "Employer",
+     "contenu": "le suffixe -ness, les mots en -ever et le past perfect"
+    },
+    {
+     "verbe": "Rédiger",
+     "contenu": "une lettre de plainte à un service public"
     }
    ],
    "situation": "Le club d’anglais du lycée classique de Bouaké enquête sur les repas de famille : que mangeait-on à la génération des grands-parents, que mange-t-on aujourd’hui et pourquoi ? Pour rendre compte, il faut opposer le passé révolu à une évolution encore en cours.",
@@ -221,6 +229,142 @@
      ]
     },
     {
+     "title": "Grammaire : -ness, mots en -ever et past perfect",
+     "blocks": [
+      {
+       "type": "propriete",
+       "title": "Le suffixe -ness",
+       "text": "Il transforme un adjectif en nom abstrait : kind → kindness (la gentillesse), polite → politeness, lazy → laziness. Le y final devient i."
+      },
+      {
+       "type": "tableau",
+       "title": "Les mots en -ever",
+       "rows": [
+        [
+         "Mot",
+         "Sens",
+         "Example"
+        ],
+        [
+         "whoever",
+         "quiconque",
+         "Whoever comes will be welcome."
+        ],
+        [
+         "whatever",
+         "quoi que ce soit que",
+         "Whatever you say, stay polite."
+        ],
+        [
+         "whichever",
+         "n’importe lequel, dans un choix limité",
+         "Take whichever of these two seats you prefer."
+        ],
+        [
+         "wherever",
+         "partout où, où que",
+         "She makes friends wherever she goes."
+        ],
+        [
+         "whenever",
+         "chaque fois que",
+         "Whenever I visit him, he smiles."
+        ],
+        [
+         "however + adjectif",
+         "si … que",
+         "However tired he is, he helps us."
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Past simple ou past perfect ?",
+       "text": "Le past perfect (had + participe passé) place une action avant une autre action passée : When I arrived, the office had closed. Le past simple raconte les actions dans leur ordre."
+      },
+      {
+       "type": "exemple",
+       "title": "Choisir le temps",
+       "text": "Put the verb into the correct form: « When I got to the station, the bus (leave). I had to walk. »",
+       "items": [
+        "Le départ du bus précède mon arrivée.",
+        "L’action la plus ancienne se met au past perfect.",
+        "Answer: the bus had left."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "However + adjectif signifie « si … que ». However entre virgules signifie « cependant »."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer et écrire : service public et lettre de plainte",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Le lexique du service public et des valeurs",
+       "rows": [
+        [
+         "English",
+         "Français"
+        ],
+        [
+         "public service / a civil servant",
+         "le service public / un fonctionnaire"
+        ],
+        [
+         "a queue / to queue",
+         "une file / faire la queue"
+        ],
+        [
+         "honesty / fairness",
+         "l’honnêteté / l’équité"
+        ],
+        [
+         "selfishness",
+         "l’égoïsme"
+        ],
+        [
+         "to complain about / a complaint",
+         "se plaindre de / une plainte"
+        ],
+        [
+         "to migrate / a migrant",
+         "migrer / un migrant"
+        ],
+        [
+         "to settle",
+         "s’installer"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Écrire une lettre de plainte",
+       "items": [
+        "Écris ton adresse, la date, puis l’adresse du service.",
+        "Commence par Dear Sir or Madam, puis dis l’objet : I am writing to complain about…",
+        "Raconte les faits dans l’ordre, avec le past simple et le past perfect.",
+        "Demande une solution précise : I would be grateful if you could…",
+        "Termine par Yours faithfully et ton nom. Reste poli."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Complain about a lost file. The names are invented.",
+       "items": [
+        "Dear Sir or Madam, I am writing to complain about the service in your office.",
+        "On 4 May, I came to collect my certificate. I had paid the fee a week before.",
+        "After three hours in the queue, I was told that my file had disappeared.",
+        "I would be grateful if you could look for it and inform me by letter.",
+        "Yours faithfully, Serge Aka"
+       ]
+      }
+     ]
+    },
+    {
      "title": "Écrire : un paragraphe sur un changement",
      "blocks": [
       {
@@ -254,7 +398,9 @@
     "Be used to + -ing ou nom : être habitué à.",
     "Have been + -ing insiste sur la durée d’une activité ; la forme simple, sur le résultat ou l’état.",
     "Because + proposition ; because of + groupe nominal.",
-    "Une idée principale résume le texte ; un détail l’illustre."
+    "Une idée principale résume le texte ; un détail l’illustre.",
+    "Past perfect : had + participe passé, pour l’action antérieure.",
+    "Dear Sir or Madam se termine par Yours faithfully."
    ],
    "glossaire": [
     {
@@ -268,6 +414,10 @@
     {
      "mot": "Sedentary",
      "sens": "Se dit d’une vie où l’on bouge peu."
+    },
+    {
+     "mot": "Civil servant",
+     "sens": "Fonctionnaire."
     }
    ],
    "exercices": [
@@ -423,6 +573,39 @@
       "Nuance : However, we have kept some habits: my cousins and I still play football every Saturday.",
       "Vérifie : used to + base verbale, have / has bien accordé, connecteurs variés."
      ]
+    },
+    {
+     "id": "anglais-lifestyles-14",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Write the noun formed from « kind » with a suffix, in one word: Thank you for your ___.",
+     "answer": "kindness",
+     "feedback": "Kind + -ness = kindness, la gentillesse."
+    },
+    {
+     "id": "anglais-lifestyles-15",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Complete: « ___ you go in this town, people greet you. »",
+     "options": [
+      "Whoever",
+      "Whichever",
+      "However",
+      "Wherever"
+     ],
+     "answer": 3,
+     "feedback": "Un lieu est attendu après go : wherever = où que tu ailles."
+    },
+    {
+     "id": "anglais-lifestyles-16",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Put « leave » into the past perfect, in two words: When we arrived, the clerk ___.",
+     "answer": "had left",
+     "feedback": "Le départ a eu lieu avant notre arrivée : had + left."
     }
    ],
    "evaluation": {
@@ -505,6 +688,22 @@
     {
      "verbe": "Défendre",
      "contenu": "un point de vue avec des arguments"
+    },
+    {
+     "verbe": "Décrire",
+     "contenu": "la famille élargie ou recomposée"
+    },
+    {
+     "verbe": "Former",
+     "contenu": "des noms avec des préfixes et des suffixes"
+    },
+    {
+     "verbe": "Dénoncer",
+     "contenu": "une discrimination ou un préjugé"
+    },
+    {
+     "verbe": "Rédiger",
+     "contenu": "une lettre ou un e-mail familier"
     }
    ],
    "situation": "À Korhogo, un débat oppose deux équipes de terminale : « Voting should be compulsory. » Chaque orateur doit définir les termes, énoncer un droit et reconnaître une limite. Quels modaux et quelles tournures rendent un propos ferme sans être excessif ?",
@@ -710,6 +909,155 @@
      ]
     },
     {
+     "title": "Lexique : famille, préfixes et préjugés",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "La famille élargie et recomposée",
+       "rows": [
+        [
+         "English",
+         "Français"
+        ],
+        [
+         "the extended family / the nuclear family",
+         "la famille élargie / la famille nucléaire"
+        ],
+        [
+         "a stepmother / a stepson",
+         "une belle-mère (épouse du père) / un beau-fils (fils du conjoint)"
+        ],
+        [
+         "a half-brother",
+         "un demi-frère"
+        ],
+        [
+         "a mother-in-law",
+         "une belle-mère (mère du conjoint)"
+        ],
+        [
+         "an only child",
+         "un enfant unique"
+        ],
+        [
+         "a single parent",
+         "un parent seul"
+        ],
+        [
+         "to bring up a child",
+         "élever un enfant"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Préfixes et suffixes des noms",
+       "rows": [
+        [
+         "Élément",
+         "Sens ou emploi",
+         "Example"
+        ],
+        [
+         "dis-, in-, un-",
+         "contraire",
+         "disability, injustice, unemployment"
+        ],
+        [
+         "mis-",
+         "mauvais, erroné",
+         "misunderstanding"
+        ],
+        [
+         "-tion, -ment",
+         "action, résultat",
+         "discrimination, treatment"
+        ],
+        [
+         "-ship, -hood",
+         "état, relation",
+         "citizenship, childhood"
+        ],
+        [
+         "-ity",
+         "qualité",
+         "equality"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Discrimination et préjugés",
+       "rows": [
+        [
+         "English",
+         "Français"
+        ],
+        [
+         "a prejudice (against)",
+         "un préjugé (contre)"
+        ],
+        [
+         "to discriminate against",
+         "discriminer"
+        ],
+        [
+         "a stereotype",
+         "un stéréotype"
+        ],
+        [
+         "to treat someone fairly",
+         "traiter quelqu’un avec équité"
+        ],
+        [
+         "regardless of",
+         "sans distinction de"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Distinguer deux « belle-mère »",
+       "text": "« Paul’s mother died. His father married Rose. Paul married Ama. Ama’s mother is Clara. » Who are Rose and Clara for Paul?",
+       "items": [
+        "Rose a épousé son père : she is his stepmother.",
+        "Clara est la mère de sa femme : she is his mother-in-law."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Écrire : une lettre ou un e-mail familier",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Écrire à un proche",
+       "items": [
+        "Salue simplement : Hi Junior, ou Dear Auntie,",
+        "Prends des nouvelles : How are you getting on?",
+        "Raconte un fait et dis ce que tu ressens. Les formes contractées sont permises.",
+        "Pose une question pour appeler une réponse.",
+        "Termine par Take care, Lots of love ou Best wishes, puis ton prénom."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Write to a cousin about unfair treatment. The people are invented.",
+       "items": [
+        "Hi Junior, how are you getting on?",
+        "Something unfair happened in our football team last week. A new boy couldn’t play because of his accent!",
+        "I was shocked, so I talked to the coach. He listened, and the boy played on Sunday.",
+        "Have you ever seen that at your school? Take care, Awa"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Dans une lettre formelle, évite I’m, can’t et les formules comme Lots of love."
+      }
+     ]
+    },
+    {
      "title": "Écrire : une prise de position",
      "blocks": [
       {
@@ -741,7 +1089,8 @@
     "Should have + participe passé exprime un reproche sur le passé.",
     "Passif : be au bon temps + participe passé.",
     "Après un modal, le passif prend be : must be respected.",
-    "Un débatteur concède une limite puis renforce sa thèse."
+    "Un débatteur concède une limite puis renforce sa thèse.",
+    "Step- : remariage d’un parent ; -in-law : lien par le mariage."
    ],
    "glossaire": [
     {
@@ -755,6 +1104,10 @@
     {
      "mot": "To abstain",
      "sens": "S’abstenir, choisir de ne pas voter."
+    },
+    {
+     "mot": "Prejudice",
+     "sens": "Préjugé : jugement formé avant de connaître."
     }
    ],
    "exercices": [
@@ -841,7 +1194,7 @@
      "niveau": 2,
      "kind": "gap",
      "points": 1,
-     "text": "Complete with one word: It is true that the project is expensive, ___ it will help disabled citizens. (opposition, mot qui commence par b)",
+     "text": "Complete with one word: It is true that the project is expensive, ___ it will help disabled citizens. (opposition, mot de trois lettres qui commence par b)",
      "answer": "but",
      "feedback": "La structure It is true that…, but… concède un point avant de le dépasser."
     },
@@ -911,6 +1264,45 @@
       "To sum up, a free magazine is a responsible magazine.",
       "Vérifie : passifs must be discussed, should be written, should be checked."
      ]
+    },
+    {
+     "id": "anglais-civil-rights-14",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Your father’s new wife is your…",
+     "options": [
+      "mother-in-law",
+      "grandmother",
+      "stepmother",
+      "half-sister"
+     ],
+     "answer": 2,
+     "feedback": "Step- marque un lien créé par le remariage d’un parent. In-law marque un lien créé par ton propre mariage."
+    },
+    {
+     "id": "anglais-civil-rights-15",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Write the noun formed from « citizen », in one word: He applied for Ivorian ___.",
+     "answer": "citizenship",
+     "feedback": "Le suffixe -ship forme un nom d’état : citizenship, la citoyenneté."
+    },
+    {
+     "id": "anglais-civil-rights-16",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Which ending suits an e-mail to a close cousin?",
+     "options": [
+      "Yours faithfully",
+      "Take care",
+      "Yours sincerely",
+      "I look forward to your reply, Sir"
+     ],
+     "answer": 1,
+     "feedback": "Take care est familier. Les autres formules appartiennent à une lettre formelle."
     }
    ],
    "evaluation": {
@@ -992,6 +1384,22 @@
     {
      "verbe": "Rédiger",
      "contenu": "un compte rendu à partir de données"
+    },
+    {
+     "verbe": "Employer",
+     "contenu": "make, let, allow, enable et le causatif have ou get"
+    },
+    {
+     "verbe": "Utiliser",
+     "contenu": "des locutions verbales en trois parties et des déterminants"
+    },
+    {
+     "verbe": "Évoquer",
+     "contenu": "les droits des peuples indigènes"
+    },
+    {
+     "verbe": "Rédiger",
+     "contenu": "un article de journal après un plan au brouillon"
     }
    ],
    "situation": "Un groupe de terminale présente à des visiteurs anglophones les résultats d’une enquête fictive sur l’accès à l’eau dans deux quartiers. Les chiffres montrent une hausse. Comment décrire cette hausse et ses causes sans affirmer plus que les données ?",
@@ -1207,6 +1615,234 @@
      ]
     },
     {
+     "title": "Grammaire : faire faire, permettre et locutions verbales",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Make, let, allow, enable, have, get",
+       "rows": [
+        [
+         "Structure",
+         "Sens",
+         "Example"
+        ],
+        [
+         "make + personne + base verbale",
+         "obliger, provoquer",
+         "The teacher made us work in groups."
+        ],
+        [
+         "let + personne + base verbale",
+         "laisser",
+         "They let the elders speak first."
+        ],
+        [
+         "allow / enable + personne + to",
+         "permettre",
+         "The pump enables girls to go to school."
+        ],
+        [
+         "have + personne + base verbale",
+         "faire faire par",
+         "She had the builder check the roof."
+        ],
+        [
+         "get + personne + to",
+         "amener à",
+         "He got his friends to help."
+        ],
+        [
+         "have / get + chose + participe passé",
+         "faire faire quelque chose",
+         "We had the well repaired."
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Employer le causatif",
+       "text": "« We did not repair the pump ourselves. A technician repaired it. » Begin with « We had… »",
+       "items": [
+        "L’objet the pump suit had.",
+        "Le verbe est au participe passé : repaired.",
+        "Answer: We had the pump repaired."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Locutions verbales en trois parties",
+       "rows": [
+        [
+         "English",
+         "Français",
+         "Example"
+        ],
+        [
+         "look forward to",
+         "attendre avec plaisir",
+         "I look forward to seeing you."
+        ],
+        [
+         "run out of",
+         "être à court de",
+         "We ran out of water."
+        ],
+        [
+         "put up with",
+         "supporter",
+         "They put up with the noise."
+        ],
+        [
+         "catch up with",
+         "rattraper",
+         "We must catch up with them."
+        ],
+        [
+         "do away with",
+         "supprimer",
+         "Let’s do away with this rule."
+        ],
+        [
+         "come up with",
+         "trouver (une idée)",
+         "She came up with a plan."
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Des déterminants pour quantifier",
+       "rows": [
+        [
+         "Déterminant",
+         "Emploi",
+         "Example"
+        ],
+        [
+         "each / every + singulier",
+         "chaque",
+         "Every village has a school."
+        ],
+        [
+         "both / neither",
+         "les deux / aucun des deux",
+         "Both plans are good. Neither plan is cheap."
+        ],
+        [
+         "several / a few + pluriel",
+         "plusieurs / quelques",
+         "A few houses have electricity."
+        ],
+        [
+         "a little / much + indénombrable",
+         "un peu de / beaucoup de",
+         "A little money remains."
+        ],
+        [
+         "few / little",
+         "peu, trop peu",
+         "Few people voted."
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Rappel : comparer",
+       "rows": [
+        [
+         "Adjectif",
+         "Comparatif",
+         "Superlatif"
+        ],
+        [
+         "poor",
+         "poorer than",
+         "the poorest"
+        ],
+        [
+         "useful",
+         "more useful than",
+         "the most useful"
+        ],
+        [
+         "good / bad",
+         "better / worse",
+         "the best / the worst"
+        ],
+        [
+         "far",
+         "farther ou further",
+         "the farthest ou the furthest"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Make et let sont suivis de la base verbale sans to : They let us speak. Allow demande to : They allowed us to speak."
+      }
+     ]
+    },
+    {
+     "title": "Lire et écrire : peuples indigènes et article de journal",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "A project, but with whom?",
+       "text": "In this invented story, a company wants to build a road through a forest. The indigenous people of the forest have lived there for centuries. Their land gives them food, medicine and a language full of names for trees. A road would bring trade, but nobody asked them. After a long meeting, the engineers changed the route."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique des peuples indigènes",
+       "rows": [
+        [
+         "English",
+         "Français"
+        ],
+        [
+         "indigenous people",
+         "les peuples indigènes, autochtones"
+        ],
+        [
+         "ancestral land",
+         "la terre ancestrale"
+        ],
+        [
+         "a way of life",
+         "un mode de vie"
+        ],
+        [
+         "to be consulted",
+         "être consulté"
+        ],
+        [
+         "to preserve a language",
+         "préserver une langue"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Écrire un article de journal",
+       "items": [
+        "Au brouillon, note les réponses à who, what, where, when, why et how.",
+        "Fais un plan : titre court, premier paragraphe avec l’essentiel, puis détails et témoignage.",
+        "Rédige sans donner ton avis comme un fait.",
+        "Relis : temps du passé, accords, ponctuation. Recopie ensuite au propre."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Du plan au début d’article",
+       "text": "Notes: « meeting – Friday – forest – engineers – new route ».",
+       "items": [
+        "Titre : Road will avoid the forest",
+        "First paragraph: On Friday, engineers met forest villagers and agreed to change the route of a new road.",
+        "Detail: The villagers had explained that their medicinal trees stood on the first route."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Écrire : un compte rendu prudent",
      "blocks": [
       {
@@ -1239,7 +1875,9 @@
     "Therefore et consequently annoncent une conséquence.",
     "The + comparatif…, the + comparatif… exprime une variation parallèle.",
     "Rise from … to … donne les bornes ; increase by … donne l’écart.",
-    "Une évolution constatée ne prouve pas sa cause : écris may be due to."
+    "Une évolution constatée ne prouve pas sa cause : écris may be due to.",
+    "Make, let + base verbale ; allow, enable + to.",
+    "Have something done : faire faire quelque chose."
    ],
    "glossaire": [
     {
@@ -1253,6 +1891,10 @@
     {
      "mot": "Literacy",
      "sens": "Capacité de lire et d’écrire."
+    },
+    {
+     "mot": "Indigenous people",
+     "sens": "Peuples autochtones, présents avant d’autres populations."
     }
    ],
    "exercices": [
@@ -1408,6 +2050,56 @@
       "Limit: However, only one hundred adults were interviewed at each date, so the result cannot be extended to the whole country.",
       "Vérifie : 54 − 30 = 24."
      ]
+    },
+    {
+     "id": "anglais-development-14",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Complete: « The new bridge ___ farmers to sell their crops in town. »",
+     "options": [
+      "enables",
+      "lets",
+      "makes",
+      "prevents"
+     ],
+     "answer": 0,
+     "feedback": "Enable + personne + to + verbe. Prevent demande from + -ing. Let et make sont suivis de la base verbale sans to."
+    },
+    {
+     "id": "anglais-development-15",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complete with one word: We had the well (repair) ___ by a technician.",
+     "answer": "repaired",
+     "feedback": "Have + chose + participe passé : faire réparer le puits."
+    },
+    {
+     "id": "anglais-development-16",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complete with one preposition: Our village has run out ___ clean water.",
+     "answer": "of",
+     "feedback": "Run out of = être à court de."
+    },
+    {
+     "id": "anglais-development-17",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Write the beginning of a newspaper article (a title and six sentences) about an invented village which has just opened a health centre.",
+     "solution": [
+      "A health centre at last in Belleville-sur-Bandama",
+      "A small health centre opened on Monday in this invented village of 900 people.",
+      "Before, sick people had to travel 30 kilometres.",
+      "The villagers came up with the plan two years ago.",
+      "They raised money and had the walls built by local workers.",
+      "« This centre will let mothers rest before the birth », a nurse said.",
+      "The village is now looking for an ambulance.",
+      "Vérifie : l’essentiel dans la première phrase, had + objet + participe passé, let + base verbale."
+     ]
     }
    ],
    "evaluation": {
@@ -1489,6 +2181,22 @@
     {
      "verbe": "Rédiger",
      "contenu": "un article sur l’avenir"
+    },
+    {
+     "verbe": "Nuancer",
+     "contenu": "avec des adjectifs simples ou intensifs"
+    },
+    {
+     "verbe": "Employer",
+     "contenu": "be going to et les expressions en it + infinitif ou -ing"
+    },
+    {
+     "verbe": "Parler",
+     "contenu": "de l’urbanisation en Afrique et de l’action humanitaire"
+    },
+    {
+     "verbe": "Rédiger",
+     "contenu": "une dissertation pour ou contre avec des connecteurs"
     }
    ],
    "situation": "Le journal d’un lycée d’Abidjan prépare un numéro intitulé « Côte d’Ivoire 2050 ». Les rédacteurs ne connaissent pas l’avenir : ils doivent doser la certitude de chaque prévision. Quels mots anglais distinguent le certain, le probable et le possible ?",
@@ -1685,6 +2393,188 @@
      ]
     },
     {
+     "title": "Grammaire : adjectifs intensifs et expressions en it",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Adjectifs simples et intensifs",
+       "rows": [
+        [
+         "Simple",
+         "Intensif",
+         "Sens de l’intensif"
+        ],
+        [
+         "tired",
+         "exhausted",
+         "épuisé"
+        ],
+        [
+         "big",
+         "huge",
+         "énorme"
+        ],
+        [
+         "small",
+         "tiny",
+         "minuscule"
+        ],
+        [
+         "hungry",
+         "starving",
+         "affamé"
+        ],
+        [
+         "bad",
+         "awful",
+         "affreux"
+        ],
+        [
+         "surprised",
+         "amazed",
+         "stupéfait"
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Very ou absolutely ?",
+       "text": "Very accompagne l’adjectif simple : very tired. Avec un adjectif intensif, on emploie absolutely : absolutely exhausted, et non « very exhausted » dans la langue scolaire."
+      },
+      {
+       "type": "tableau",
+       "title": "Les expressions impersonnelles en it",
+       "rows": [
+        [
+         "Construction",
+         "Example"
+        ],
+        [
+         "it is + adjectif + to + verbe",
+         "It is important to plan our cities."
+        ],
+        [
+         "it is + adjectif + for + personne + to",
+         "It is hard for them to find a home."
+        ],
+        [
+         "it is no use / it is worth + -ing",
+         "It is no use waiting. It is worth trying."
+        ],
+        [
+         "it takes + temps + to",
+         "It takes years to build a railway."
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Be going to",
+       "text": "On l’emploie pour une intention déjà prise ou un signe visible : Look at those clouds! It is going to rain. Will sert plutôt à prédire ou à décider sur le moment."
+      },
+      {
+       "type": "exemple",
+       "title": "Choisir l’infinitif ou -ing",
+       "text": "Complete: « It is worth (visit) the exhibition, but it is hard (get) a ticket. »",
+       "items": [
+        "Be worth demande -ing : visiting.",
+        "Be hard demande to + verbe : to get.",
+        "Answer: It is worth visiting the exhibition, but it is hard to get a ticket."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Lexique et rédaction : ville, solidarité, pour et contre",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Urbanisation et action humanitaire",
+       "rows": [
+        [
+         "English",
+         "Français"
+        ],
+        [
+         "urban growth / urbanisation",
+         "la croissance urbaine / l’urbanisation"
+        ],
+        [
+         "a shanty town",
+         "un bidonville"
+        ],
+        [
+         "housing / public transport",
+         "le logement / les transports publics"
+        ],
+        [
+         "humanitarian aid",
+         "l’aide humanitaire"
+        ],
+        [
+         "a volunteer",
+         "un ou une bénévole"
+        ],
+        [
+         "to rescue / to provide shelter",
+         "secourir / fournir un abri"
+        ],
+        [
+         "a refugee camp",
+         "un camp de réfugiés"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Les connecteurs du pour et contre",
+       "rows": [
+        [
+         "Fonction",
+         "Connecteurs"
+        ],
+        [
+         "Annoncer les deux côtés",
+         "on the one hand, on the other hand"
+        ],
+        [
+         "Ajouter",
+         "moreover, besides, in addition"
+        ],
+        [
+         "Opposer",
+         "however, nevertheless, although"
+        ],
+        [
+         "Conclure",
+         "to conclude, all things considered"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Construire une dissertation pour ou contre",
+       "items": [
+        "Introduction : présente le sujet et pose la question.",
+        "Premier paragraphe : deux arguments pour, avec un exemple.",
+        "Deuxième paragraphe : deux arguments contre, introduits par however ou on the other hand.",
+        "Conclusion : résume, puis donne ton avis avec I believe that…"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un plan en quatre lignes",
+       "text": "Topic: « Living in a large city is better for young people. Discuss. »",
+       "items": [
+        "Introduction: African cities are growing. Is this good news for young people?",
+        "For: universities and jobs; public libraries.",
+        "Against: expensive housing; traffic and pollution.",
+        "Conclusion: a city offers more choices only if housing and transport follow."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Écrire : un article prospectif",
      "blocks": [
       {
@@ -1718,7 +2608,9 @@
     "Will be + -ing : action en cours dans le futur.",
     "Will have + participe passé : action achevée avant un moment futur, souvent avec by.",
     "Pas de will après when, as soon as, before, until, by the time.",
-    "Actually signifie « en réalité » : méfie-toi des faux amis."
+    "Actually signifie « en réalité » : méfie-toi des faux amis.",
+    "Very + adjectif simple ; absolutely + adjectif intensif.",
+    "It is worth, it is no use + -ing."
    ],
    "glossaire": [
     {
@@ -1732,6 +2624,10 @@
     {
      "mot": "Faux ami",
      "sens": "Mot qui ressemble à un mot français mais dont le sens est différent."
+    },
+    {
+     "mot": "Shanty town",
+     "sens": "Bidonville."
     }
    ],
    "exercices": [
@@ -1883,6 +2779,45 @@
       "Conclusion: The future of transport depends on the choices we make today.",
       "Vérifie : base verbale après might et be likely to ; will have + participe passé."
      ]
+    },
+    {
+     "id": "anglais-future-14",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Which adjective means « very tired »?",
+     "options": [
+      "starving",
+      "amazed",
+      "astonished",
+      "exhausted"
+     ],
+     "answer": 3,
+     "feedback": "Exhausted = épuisé. Starving = affamé ; amazed et astonished = stupéfait."
+    },
+    {
+     "id": "anglais-future-15",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Put the verb into the correct form, in one word: It is no use (complain) ___ about the past.",
+     "answer": "complaining",
+     "feedback": "It is no use est suivi d’un verbe en -ing."
+    },
+    {
+     "id": "anglais-future-16",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Complete the essay: « Cities offer jobs. ___, housing is often too expensive. »",
+     "options": [
+      "Moreover",
+      "Therefore",
+      "However",
+      "In addition"
+     ],
+     "answer": 2,
+     "feedback": "La deuxième phrase s’oppose à la première : however."
     }
    ],
    "evaluation": {
@@ -1964,6 +2899,22 @@
     {
      "verbe": "Rédiger",
      "contenu": "une lettre formelle de proposition"
+    },
+    {
+     "verbe": "Nommer",
+     "contenu": "les ressources de la terre, les cultures vivrières et de rente, l’hygiène"
+    },
+    {
+     "verbe": "Former",
+     "contenu": "des mots avec bio-, mono- et multi-"
+    },
+    {
+     "verbe": "Employer",
+     "contenu": "le passif impersonnel it is said that et be said to"
+    },
+    {
+     "verbe": "Structurer",
+     "contenu": "un exposé"
     }
    ],
    "situation": "La facture d’eau d’un internat de Yamoussoukro a doublé. Les élèves cherchent une fuite, comparent les relevés et veulent écrire à la direction. Que se passera-t-il s’ils agissent ? Que serait-il arrivé s’ils avaient agi plus tôt ?",
@@ -2157,6 +3108,180 @@
      ]
     },
     {
+     "title": "Lexique : terres, cultures et santé",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "La terre et l’hygiène",
+       "rows": [
+        [
+         "English",
+         "Français"
+        ],
+        [
+         "arable land",
+         "les terres cultivables"
+        ],
+        [
+         "food crops / cash crops",
+         "les cultures vivrières / de rente"
+        ],
+        [
+         "soil / fertile",
+         "le sol / fertile"
+        ],
+        [
+         "to irrigate",
+         "irriguer"
+        ],
+        [
+         "a shortage of water",
+         "une pénurie d’eau"
+        ],
+        [
+         "safe drinking water",
+         "l’eau potable"
+        ],
+        [
+         "sanitation",
+         "l’assainissement"
+        ],
+        [
+         "waterborne diseases",
+         "les maladies liées à l’eau"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Trois préfixes",
+       "rows": [
+        [
+         "Préfixe",
+         "Sens",
+         "Example"
+        ],
+        [
+         "bio-",
+         "vie, vivant",
+         "biodiversity, biodegradable"
+        ],
+        [
+         "mono-",
+         "un seul",
+         "monoculture (une seule culture)"
+        ],
+        [
+         "multi-",
+         "plusieurs",
+         "multinational, multipurpose"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "title": "Cocoa or cassava?",
+       "text": "A farmer owns two hectares. Cocoa is a cash crop: it is sold and brings money. Cassava is a food crop: it feeds the family. If the farmer grows only cocoa, a fall in prices becomes a disaster. The more varied the crops are, the safer the family is."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : passif impersonnel, relatives, double comparatif",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Rapporter ce que l’on dit ou croit",
+       "rows": [
+        [
+         "Tournure",
+         "Example"
+        ],
+        [
+         "It is said that + phrase",
+         "It is said that the river is polluted."
+        ],
+        [
+         "It is believed that + phrase",
+         "It is believed that the forest is shrinking."
+        ],
+        [
+         "sujet + be said to + verbe",
+         "The river is said to be polluted."
+        ],
+        [
+         "sujet + be thought to have + participe",
+         "The company is thought to have wasted water."
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Deux façons de transformer",
+       "text": "« People say that this plant cures malaria. »",
+       "items": [
+        "Avec it : It is said that this plant cures malaria.",
+        "Avec le sujet : This plant is said to cure malaria.",
+        "Dans les deux cas, on rapporte une croyance : ce n’est pas une preuve."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Rappel : relatives et double comparatif",
+       "rows": [
+        [
+         "Structure",
+         "Example"
+        ],
+        [
+         "which / that",
+         "The crops which feed us need water."
+        ],
+        [
+         "whose",
+         "A farmer whose land is dry must irrigate."
+        ],
+        [
+         "the more …, the …",
+         "The more we waste, the poorer we become."
+        ],
+        [
+         "-er and -er",
+         "Water is becoming rarer and rarer."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "It is said that + phrase complète ; be said to + base verbale. Ne mélange pas les deux."
+      }
+     ]
+    },
+    {
+     "title": "Écrire et parler : structurer un exposé",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Le plan d’un exposé",
+       "items": [
+        "Accroche ton public par un fait ou une question.",
+        "Annonce le sujet et deux ou trois parties : First, I will… Then… Finally…",
+        "Dans chaque partie, donne une idée et un exemple.",
+        "Résume et propose une action : In short, … We should…",
+        "Remercie et invite aux questions : Any questions?"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Une ouverture",
+       "text": "Prepare the opening of a talk on water at school.",
+       "items": [
+        "Have you ever counted the taps in our school?",
+        "Today, I am going to talk about water. First, I will show where it is lost. Then, I will suggest two solutions."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Écrire : une lettre formelle",
      "blocks": [
       {
@@ -2195,7 +3320,8 @@
     "Ni will ni would juste après if dans ces hypothèses.",
     "If I were you, I would… donne un conseil.",
     "I wish + prétérit exprime le regret d’une situation présente.",
-    "Une proposition convaincante s’appuie sur un fait mesuré."
+    "Une proposition convaincante s’appuie sur un fait mesuré.",
+    "It is said that + phrase ; be said to + verbe."
    ],
    "glossaire": [
     {
@@ -2209,6 +3335,10 @@
     {
      "mot": "Bursar",
      "sens": "Intendant ou économe d’un établissement."
+    },
+    {
+     "mot": "Cash crop",
+     "sens": "Culture de rente, destinée à la vente."
     }
    ],
    "exercices": [
@@ -2231,7 +3361,7 @@
      "niveau": 1,
      "kind": "gap",
      "points": 1,
-     "text": "Complete with one word: If I ___ you, I would fix the tap.",
+     "text": "Complete with the careful written form of « be », in one word: If I ___ you, I would fix the tap.",
      "answer": "were",
      "feedback": "If I were you sert à conseiller. Were s’emploie ici avec tous les sujets."
     },
@@ -2360,6 +3490,39 @@
       "I look forward to hearing from you. Yours faithfully,",
       "Vérifie : if + présent / will ; if + prétérit / would ; formule finale adaptée à Dear Sir or Madam."
      ]
+    },
+    {
+     "id": "anglais-resources-14",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Which one is a food crop when a family grows it to eat?",
+     "options": [
+      "rubber",
+      "cassava",
+      "cotton",
+      "concrete"
+     ],
+     "answer": 1,
+     "feedback": "Le manioc nourrit la famille. Le caoutchouc et le coton sont vendus ; le béton (concrete) n’est pas une culture."
+    },
+    {
+     "id": "anglais-resources-15",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Rewrite with one missing word: « People say that the well is dry. » → It is ___ that the well is dry.",
+     "answer": "said",
+     "feedback": "Passif impersonnel : it is + participe passé + that."
+    },
+    {
+     "id": "anglais-resources-16",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Put the verb into the correct form, in two words: This plant is said ___ fever. (cure)",
+     "answer": "to cure",
+     "feedback": "Sujet + be said + to + base verbale."
     }
    ],
    "evaluation": {
@@ -2442,6 +3605,22 @@
     {
      "verbe": "Critiquer",
      "contenu": "un cliché avec des exemples"
+    },
+    {
+     "verbe": "Parler",
+     "contenu": "de l’économie et des affaires avec des phrasal verbs et des idiomes"
+    },
+    {
+     "verbe": "Employer",
+     "contenu": "les structures négatives et not only … but also"
+    },
+    {
+     "verbe": "Présenter",
+     "contenu": "un exposé oral"
+    },
+    {
+     "verbe": "Rédiger",
+     "contenu": "l’introduction et la conclusion d’une dissertation"
     }
    ],
    "situation": "Un correspondant étranger écrit : « Africa is a poor country. » La classe de terminale d’un lycée de Man veut lui répondre par un dossier d’exemples précis. Comment décrire un continent de plus de cinquante pays sans le réduire à une image ?",
@@ -2656,6 +3835,221 @@
      ]
     },
     {
+     "title": "Lexique : économie, idiomes et phrasal verbs",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "L’économie et les affaires",
+       "rows": [
+        [
+         "English",
+         "Français"
+        ],
+        [
+         "to set up a business",
+         "créer une entreprise"
+        ],
+        [
+         "an entrepreneur",
+         "un entrepreneur, une entrepreneuse"
+        ],
+        [
+         "goods and services",
+         "les biens et services"
+        ],
+        [
+         "to export / to import",
+         "exporter / importer"
+        ],
+        [
+         "raw materials",
+         "les matières premières"
+        ],
+        [
+         "to process cocoa",
+         "transformer le cacao"
+        ],
+        [
+         "a loan / to invest in",
+         "un prêt / investir dans"
+        ],
+        [
+         "a profit / a loss",
+         "un bénéfice / une perte"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Phrasal verbs du travail",
+       "rows": [
+        [
+         "English",
+         "Français",
+         "Example"
+        ],
+        [
+         "carry out",
+         "mener, réaliser",
+         "They carried out a survey."
+        ],
+        [
+         "set up",
+         "créer",
+         "She set up a bakery."
+        ],
+        [
+         "take over",
+         "reprendre, prendre le contrôle",
+         "He took over the shop."
+        ],
+        [
+         "turn down",
+         "refuser",
+         "The bank turned down my request."
+        ],
+        [
+         "break down",
+         "tomber en panne",
+         "The machine broke down."
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Quelques idiomes",
+       "rows": [
+        [
+         "Idiom",
+         "Sens"
+        ],
+        [
+         "to make ends meet",
+         "joindre les deux bouts"
+        ],
+        [
+         "to learn the ropes",
+         "apprendre les ficelles du métier"
+        ],
+        [
+         "a piece of cake",
+         "un jeu d’enfant"
+        ],
+        [
+         "once in a blue moon",
+         "très rarement"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un idiome ne se traduit pas mot à mot. A piece of cake peut désigner une part de gâteau ou une tâche facile : le contexte décide."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : nier et insister",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les structures négatives",
+       "rows": [
+        [
+         "Structure",
+         "Example"
+        ],
+        [
+         "no + nom",
+         "There is no miracle."
+        ],
+        [
+         "not … any",
+         "There aren’t any factories here."
+        ],
+        [
+         "neither … nor",
+         "Neither the road nor the port is ready."
+        ],
+        [
+         "hardly ever",
+         "They hardly ever import rice."
+        ],
+        [
+         "no longer",
+         "We no longer sell raw cocoa."
+        ],
+        [
+         "nobody, nothing + verbe affirmatif",
+         "Nobody came."
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Not only … but also",
+       "text": "Il relie deux éléments de même nature : She not only sells juice but also trains young people. En tête de phrase, on inverse : Not only does she sell juice, but she also trains young people."
+      },
+      {
+       "type": "exemple",
+       "title": "Relier avec not only … but also",
+       "text": "Link: « Ghana exports cocoa. Ghana exports gold. »",
+       "items": [
+        "Les deux objets sont des noms : cocoa et gold.",
+        "Answer: Ghana exports not only cocoa but also gold."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une seule négation par proposition : I don’t know anything ou I know nothing, jamais « I don’t know nothing » en anglais standard."
+      }
+     ]
+    },
+    {
+     "title": "Parler et écrire : exposé, introduction et conclusion",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Présenter à l’oral",
+       "items": [
+        "Parle debout, regarde ton public et ne lis pas tes notes.",
+        "Annonce ton plan, puis marque une pause entre les parties.",
+        "Explique chaque chiffre par une comparaison.",
+        "Termine par une phrase préparée, puis réponds aux questions."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Introduction et conclusion d’une dissertation",
+       "rows": [
+        [
+         "Partie",
+         "Contenu",
+         "Phrase utile"
+        ],
+        [
+         "Introduction",
+         "contexte, question, plan",
+         "Many people think that… But is it true?"
+        ],
+        [
+         "Conclusion",
+         "réponse, sans nouvel argument",
+         "To sum up, … In my view, …"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Ouvrir et fermer",
+       "text": "Topic: « Should African countries process their raw materials? »",
+       "items": [
+        "Introduction: Many African countries sell raw cocoa and buy chocolate. Should they process it at home? We will look at the advantages, then at the difficulties.",
+        "Conclusion: To sum up, processing creates jobs, but it needs energy and training. In my view, both must come first."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Écrire : répondre à un cliché",
      "blocks": [
       {
@@ -2688,7 +4082,9 @@
     "That remplace who ou which dans une relative sans virgule.",
     "Le pronom relatif complément peut être omis, le pronom sujet jamais.",
     "Africa est un continent aux réalités diverses : nomme le pays dont tu parles.",
-    "Pour corriger un cliché, concède puis oppose des exemples précis."
+    "Pour corriger un cliché, concède puis oppose des exemples précis.",
+    "Neither … nor ; not only … but also.",
+    "Une conclusion répond à la question sans ajouter d’argument."
    ],
    "glossaire": [
     {
@@ -2702,6 +4098,10 @@
     {
      "mot": "Brain drain",
      "sens": "Départ de personnes qualifiées vers l’étranger."
+    },
+    {
+     "mot": "Raw materials",
+     "sens": "Matières premières, avant transformation."
     }
    ],
    "exercices": [
@@ -2858,6 +4258,45 @@
       "Of course, difficulties exist: the team lacks batteries. But the programme shows that young people can find useful answers.",
       "Vérifie : whose + nom, which pour une chose, who pour une personne."
      ]
+    },
+    {
+     "id": "anglais-africa-14",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "What does « to make ends meet » mean?",
+     "options": [
+      "joindre les deux bouts",
+      "organiser une réunion de famille",
+      "finir un repas",
+      "fermer une entreprise"
+     ],
+     "answer": 0,
+     "feedback": "Cet idiome signifie avoir juste assez d’argent pour vivre."
+    },
+    {
+     "id": "anglais-africa-15",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complete with one word: The bank turned ___ his request, so he got no loan. (refuser)",
+     "answer": "down",
+     "feedback": "Turn down = refuser, rejeter."
+    },
+    {
+     "id": "anglais-africa-16",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Which sentence is correct in standard English?",
+     "options": [
+      "Not only she sells fish at the market, but she also trains sellers.",
+      "She doesn’t sell nothing in the market on Monday.",
+      "Neither the port or the road is ready this year.",
+      "Not only does she sell fish, but she also trains sellers."
+     ],
+     "answer": 3,
+     "feedback": "Not only en tête impose l’inversion does she sell. Une double négation est fautive, et neither appelle nor."
     }
    ],
    "evaluation": {
@@ -2934,6 +4373,30 @@
     {
      "verbe": "Limiter",
      "contenu": "une conclusion à la population étudiée"
+    },
+    {
+     "verbe": "Nommer",
+     "contenu": "des organisations internationales et parler des langues étrangères"
+    },
+    {
+     "verbe": "Employer",
+     "contenu": "l’infinitif et le gérondif passifs, need et dare"
+    },
+    {
+     "verbe": "Distinguer",
+     "contenu": "pronoms réfléchis et réciproques"
+    },
+    {
+     "verbe": "Formuler",
+     "contenu": "une requête ou un ordre"
+    },
+    {
+     "verbe": "Décrire",
+     "contenu": "une courbe démographique et parler de la surpopulation et du foncier rural"
+    },
+    {
+     "verbe": "Rédiger",
+     "contenu": "le développement d’une dissertation"
     }
    ],
    "situation": "Au concours d’éloquence de Bouaké, une candidate doit résumer en anglais l’entretien d’un responsable d’association sur les migrations, puis commenter une petite enquête. Elle ne doit ni déformer ses paroles, ni faire dire aux chiffres plus qu’ils ne disent.",
@@ -3158,6 +4621,300 @@
      ]
     },
     {
+     "title": "Lexique : organisations, langues et population",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "La coopération et les langues",
+       "rows": [
+        [
+         "English",
+         "Français"
+        ],
+        [
+         "the United Nations (UN)",
+         "les Nations unies (ONU)"
+        ],
+        [
+         "the African Union (AU)",
+         "l’Union africaine"
+        ],
+        [
+         "a non-governmental organisation (NGO)",
+         "une organisation non gouvernementale (ONG)"
+        ],
+        [
+         "peacekeeping",
+         "le maintien de la paix"
+        ],
+        [
+         "a foreign language / a mother tongue",
+         "une langue étrangère / maternelle"
+        ],
+        [
+         "to be fluent in",
+         "parler couramment"
+        ],
+        [
+         "an interpreter",
+         "un interprète, une interprète"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Des mots formés avec préfixe ou suffixe",
+       "rows": [
+        [
+         "Élément",
+         "Sens",
+         "Example"
+        ],
+        [
+         "inter-",
+         "entre",
+         "international"
+        ],
+        [
+         "over-",
+         "trop",
+         "overpopulation"
+        ],
+        [
+         "under-",
+         "pas assez",
+         "underdeveloped"
+        ],
+        [
+         "bi-",
+         "deux",
+         "bilingual"
+        ],
+        [
+         "-er, -or",
+         "personne qui agit",
+         "interpreter, donor"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "La population",
+       "rows": [
+        [
+         "English",
+         "Français"
+        ],
+        [
+         "overpopulation / densely populated",
+         "la surpopulation / densément peuplé"
+        ],
+        [
+         "rural land / a land dispute",
+         "le foncier rural / un conflit foncier"
+        ],
+        [
+         "birth control / family planning",
+         "le contrôle des naissances / la planification familiale"
+        ],
+        [
+         "the birth rate / the death rate",
+         "le taux de natalité / de mortalité"
+        ],
+        [
+         "life expectancy",
+         "l’espérance de vie"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : infinitif, gérondif, pronoms",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Infinitif et gérondif passifs",
+       "rows": [
+        [
+         "Forme",
+         "Example"
+        ],
+        [
+         "to be + participe passé",
+         "Refugees need to be protected."
+        ],
+        [
+         "being + participe passé",
+         "She hates being ignored."
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Need et dare",
+       "text": "Need + -ing a un sens passif : The roof needs repairing (il faut réparer le toit). Dare est suivi de to ou de la base verbale : He didn’t dare (to) speak. À la forme négative courte : I daren’t speak."
+      },
+      {
+       "type": "tableau",
+       "title": "Pronoms réfléchis et réciproques",
+       "rows": [
+        [
+         "Pronom",
+         "Sens",
+         "Example"
+        ],
+        [
+         "myself, yourself, himself, herself, itself",
+         "soi-même",
+         "She taught herself English."
+        ],
+        [
+         "ourselves, yourselves, themselves",
+         "nous-mêmes, etc.",
+         "They introduced themselves."
+        ],
+        [
+         "each other / one another",
+         "l’un l’autre, mutuellement",
+         "They help each other."
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Themselves ou each other ?",
+       "text": "« Ali looks at Ben and Ben looks at Ali. » Complete: They look at ___.",
+       "items": [
+        "Chacun regarde l’autre : l’action est réciproque.",
+        "Answer: They look at each other. They look at themselves voudrait dire que chacun se regarde soi-même."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Des prépositions à retenir",
+       "rows": [
+        [
+         "Expression",
+         "Français"
+        ],
+        [
+         "belong to",
+         "appartenir à"
+        ],
+        [
+         "depend on",
+         "dépendre de"
+        ],
+        [
+         "be interested in",
+         "s’intéresser à"
+        ],
+        [
+         "be responsible for",
+         "être responsable de"
+        ],
+        [
+         "consist of",
+         "se composer de"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Demander et ordonner",
+       "rows": [
+        [
+         "Degré",
+         "Example"
+        ],
+        [
+         "requête très polie",
+         "Would you mind closing the door?"
+        ],
+        [
+         "requête polie",
+         "Could you help me, please?"
+        ],
+        [
+         "ordre rapporté",
+         "He ordered them to leave."
+        ],
+        [
+         "ordre direct",
+         "Fill in this form."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Communiquer et écrire : courbe, exposé, développement",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Décrire une courbe",
+       "rows": [
+        [
+         "Mouvement",
+         "Verbes",
+         "Example"
+        ],
+        [
+         "hausse",
+         "rise (rose, risen), increase",
+         "The population rose slowly."
+        ],
+        [
+         "baisse",
+         "fall (fell, fallen), decrease",
+         "The birth rate fell sharply."
+        ],
+        [
+         "stabilité",
+         "remain stable",
+         "It remained stable for ten years."
+        ],
+        [
+         "sommet",
+         "reach a peak",
+         "It reached a peak in 2010."
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Commenter des données",
+       "text": "Invented town: 10,000 inhabitants in 2000, 16,000 in 2010, 16,000 in 2020.",
+       "items": [
+        "De 2000 à 2010, la hausse est de 6 000, soit 60 % de 10 000.",
+        "De 2010 à 2020, rien ne change.",
+        "Answer: The population rose by 60% between 2000 and 2010. Then it remained stable."
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Exposer un graphique",
+       "items": [
+        "Dis ce que montre le document : This graph shows…",
+        "Précise la période, l’unité et la source.",
+        "Décris le mouvement général, puis un ou deux points remarquables.",
+        "Propose une explication prudente : This may be due to…"
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Écrire un paragraphe de développement",
+       "items": [
+        "Commence par une phrase qui annonce une seule idée.",
+        "Explique cette idée en une ou deux phrases.",
+        "Illustre-la par un exemple précis.",
+        "Relie-la à la question posée avant de changer de paragraphe."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Écrire : le compte rendu d’un entretien",
      "blocks": [
       {
@@ -3188,7 +4945,9 @@
     "Question indirecte : mot interrogatif ou if / whether, puis sujet + verbe.",
     "Tell + personne ; say sans complément de personne direct.",
     "Ordre rapporté : told someone (not) to do something.",
-    "Une enquête ne parle que des personnes interrogées."
+    "Une enquête ne parle que des personnes interrogées.",
+    "Each other : l’un l’autre ; themselves : soi-même.",
+    "To be done, being done : infinitif et gérondif passifs."
    ],
    "glossaire": [
     {
@@ -3202,6 +4961,10 @@
     {
      "mot": "Refugee",
      "sens": "Personne qui a fui son pays à cause d’un danger grave et reconnu."
+    },
+    {
+     "mot": "Life expectancy",
+     "sens": "Espérance de vie."
     }
    ],
    "exercices": [
@@ -3356,6 +5119,54 @@
       "The reporter told her to call them if she needed help.",
       "Vérifie : pas de did dans la question rapportée, can → could, will → would, told + to."
      ]
+    },
+    {
+     "id": "anglais-international-population-14",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Ali helps Ben and Ben helps Ali. Complete: « They help ___. »",
+     "options": [
+      "themselves",
+      "ourselves",
+      "each other",
+      "himself"
+     ],
+     "answer": 2,
+     "feedback": "L’aide va de l’un à l’autre : each other est réciproque."
+    },
+    {
+     "id": "anglais-international-population-15",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Put « protect » into the passive infinitive, in three words: These forests need ___.",
+     "answer": "to be protected",
+     "feedback": "Infinitif passif : to be + participe passé."
+    },
+    {
+     "id": "anglais-international-population-16",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complete with one preposition: The result depends ___ your work.",
+     "answer": "on",
+     "feedback": "Depend on = dépendre de."
+    },
+    {
+     "id": "anglais-international-population-17",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Invented village: 500 people in 2000, 750 in 2010, 700 in 2020. Which sentence is correct?",
+     "options": [
+      "It rose by 25% in the first ten years, then fell slightly.",
+      "It rose by 50% in the first ten years, then fell slightly.",
+      "It rose by 50% in the first ten years, then doubled again.",
+      "It fell in the first ten years, then remained stable."
+     ],
+     "answer": 1,
+     "feedback": "De 500 à 750 : + 250, soit la moitié de 500, donc 50 %. De 750 à 700 : baisse légère."
     }
    ],
    "evaluation": {
@@ -3435,6 +5246,26 @@
     {
      "verbe": "Animer",
      "contenu": "un débat contradictoire"
+    },
+    {
+     "verbe": "Interpréter",
+     "contenu": "des gestes et décrire des qualités pour un stage"
+    },
+    {
+     "verbe": "Distinguer",
+     "contenu": "adjectifs en -ed et en -ing"
+    },
+    {
+     "verbe": "Poser",
+     "contenu": "des questions, avec les tags et les formes interro-négatives"
+    },
+    {
+     "verbe": "Conduire",
+     "contenu": "une conversation : clarifier, résumer, conclure, changer de sujet"
+    },
+    {
+     "verbe": "Rédiger",
+     "contenu": "un dialogue et une lettre de motivation"
     }
    ],
    "situation": "Un site d’information étudiant reçoit deux articles : l’un affirme que « les étrangers ne saluent jamais », l’autre traite de voleur un homme qui n’a pas encore été jugé. Le comité de lecture de Yopougon doit réécrire ces deux textes. Comment rester exact et juste ?",
@@ -3631,6 +5462,284 @@
      ]
     },
     {
+     "title": "Lexique : gestes, stage, personnes de justice",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Le langage du corps",
+       "rows": [
+        [
+         "English",
+         "Français"
+        ],
+        [
+         "a gesture / body language",
+         "un geste / le langage corporel"
+        ],
+        [
+         "to nod / to shake one’s head",
+         "faire oui / non de la tête"
+        ],
+        [
+         "to bow",
+         "s’incliner"
+        ],
+        [
+         "to frown",
+         "froncer les sourcils"
+        ],
+        [
+         "to make eye contact",
+         "regarder dans les yeux"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Les qualités pour un stage",
+       "rows": [
+        [
+         "English",
+         "Français"
+        ],
+        [
+         "an internship / an intern",
+         "un stage / un ou une stagiaire"
+        ],
+        [
+         "reliable",
+         "fiable"
+        ],
+        [
+         "punctual",
+         "ponctuel"
+        ],
+        [
+         "open-minded",
+         "ouvert d’esprit"
+        ],
+        [
+         "a team player",
+         "une personne qui sait travailler en équipe"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "La justice et la police",
+       "rows": [
+        [
+         "English",
+         "Français"
+        ],
+        [
+         "a judge / a lawyer",
+         "un juge / un avocat"
+        ],
+        [
+         "a prosecutor",
+         "un procureur"
+        ],
+        [
+         "a witness",
+         "un témoin"
+        ],
+        [
+         "a police officer",
+         "un policier, une policière"
+        ],
+        [
+         "a prison / a prisoner",
+         "une prison / un détenu"
+        ],
+        [
+         "corruption / a bribe",
+         "la corruption / un pot-de-vin"
+        ],
+        [
+         "to sentence someone to",
+         "condamner quelqu’un à"
+        ],
+        [
+         "to be released",
+         "être libéré"
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Adjectifs en -ed et en -ing",
+       "text": "L’adjectif en -ed dit ce que ressent une personne : I am bored. L’adjectif en -ing décrit ce qui provoque le sentiment : The film is boring."
+      },
+      {
+       "type": "exemple",
+       "title": "Choisir -ed ou -ing",
+       "text": "Complete: « The trial was (shock). The families were (shock). »",
+       "items": [
+        "Le procès provoque le sentiment : shocking.",
+        "Les familles ressentent : shocked."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : questions et structures verbales",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Trois formes interrogatives",
+       "rows": [
+        [
+         "Forme",
+         "Example"
+        ],
+        [
+         "question sur le sujet, sans do",
+         "Who stole the phone?"
+        ],
+        [
+         "question sur l’objet",
+         "Who did you see?"
+        ],
+        [
+         "question indirecte",
+         "Can you tell me where he was?"
+        ],
+        [
+         "interro-négative",
+         "Didn’t you hear the noise?"
+        ],
+        [
+         "question tag",
+         "You were there, weren’t you?"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Former un question tag",
+       "items": [
+        "Phrase affirmative : tag négatif. Phrase négative : tag affirmatif.",
+        "Reprends l’auxiliaire : She can swim, can’t she?",
+        "Sans auxiliaire, emploie do, does ou did : He lied, didn’t he?",
+        "Remplace le sujet par un pronom."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Ajouter un tag",
+       "text": "Add a tag: « The witness saw the thief. »",
+       "items": [
+        "Saw est au past simple, sans auxiliaire : did.",
+        "La phrase est affirmative : le tag est négatif, didn’t.",
+        "The witness est une personne non précisée : they convient.",
+        "Answer: The witness saw the thief, didn’t they?"
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Verbe + to ou verbe + -ing",
+       "rows": [
+        [
+         "Construction",
+         "Verbes",
+         "Example"
+        ],
+        [
+         "verbe + to",
+         "agree, refuse, promise, decide",
+         "He refused to answer."
+        ],
+        [
+         "verbe + -ing",
+         "avoid, admit, deny, enjoy",
+         "She denied taking the money."
+        ],
+        [
+         "verbe + personne + to",
+         "ask, advise, warn",
+         "I advised him to tell the truth."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Communiquer et écrire : débattre, dialoguer, se porter candidat",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Conduire une conversation",
+       "rows": [
+        [
+         "Fonction",
+         "In English"
+        ],
+        [
+         "Être d’accord",
+         "I couldn’t agree more. / You have a point."
+        ],
+        [
+         "Ne pas être d’accord",
+         "I’m afraid I disagree. / I see it differently."
+        ],
+        [
+         "Demander une clarification",
+         "What do you mean by that?"
+        ],
+        [
+         "Vérifier",
+         "So you mean that…, don’t you? / Did you say Friday?"
+        ],
+        [
+         "Résumer",
+         "In a nutshell, …"
+        ],
+        [
+         "Changer de sujet",
+         "By the way, … / Let’s move on to…"
+        ],
+        [
+         "Conclure",
+         "Let’s leave it there. / To conclude, …"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Rédiger un dialogue",
+       "items": [
+        "Choisis deux personnes, un lieu et un désaccord.",
+        "Donne à chacun une voix : réponses courtes, questions, hésitations.",
+        "Emploie au moins un question tag et une demande de clarification.",
+        "Termine par une décision ou un changement de sujet."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un dialogue modèle",
+       "text": "Two friends talk about a bribe.",
+       "items": [
+        "Awa: You gave him money to go first, didn’t you?",
+        "Koffi: What do you mean? It was only a small present.",
+        "Awa: I’m afraid I disagree. It was a bribe. The others had been waiting since six.",
+        "Koffi: You have a point. Next time, I will queue."
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Écrire une lettre de motivation",
+       "items": [
+        "Donne l’objet : I am writing to apply for the internship.",
+        "Présente ta classe et tes langues.",
+        "Prouve deux qualités par un fait : I am reliable: I have run the school library for a year.",
+        "Propose un entretien : I am available for an interview.",
+        "Termine par Yours faithfully après Dear Sir or Madam, ou Yours sincerely après un nom."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Écrire : corriger un article injuste",
      "blocks": [
       {
@@ -3662,7 +5771,9 @@
     "Be said to / be alleged to rapporte une information sans la garantir.",
     "Fait passé rapporté : is said to have + participe passé.",
     "Un suspect est présumé innocent jusqu’au jugement.",
-    "Compare des pratiques précises, jamais des peuples entiers."
+    "Compare des pratiques précises, jamais des peuples entiers.",
+    "Affirmation → tag négatif ; négation → tag affirmatif.",
+    "-ed : ce que l’on ressent ; -ing : ce qui le provoque."
    ],
    "glossaire": [
     {
@@ -3680,6 +5791,10 @@
     {
      "mot": "Bias",
      "sens": "Parti pris qui déforme un jugement."
+    },
+    {
+     "mot": "Bribe",
+     "sens": "Pot-de-vin."
     }
    ],
    "exercices": [
@@ -3835,6 +5950,62 @@
       "Two pupils think that she took it, but there is no evidence.",
       "She denies the accusation, and the teacher is trying to understand what happened.",
       "Vérifie : aucun mot absolu, accusation attribuée, point de vue de la personne accusée."
+     ]
+    },
+    {
+     "id": "anglais-cultures-justice-14",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Who defends an accused person in court?",
+     "options": [
+      "a lawyer",
+      "a witness",
+      "a prisoner",
+      "a thief"
+     ],
+     "answer": 0,
+     "feedback": "Lawyer = avocat. Witness = témoin."
+    },
+    {
+     "id": "anglais-cultures-justice-15",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complete the tag with one contracted word: You were at the meeting, ___ you?",
+     "answer": "weren’t",
+     "feedback": "La phrase est affirmative avec were : le tag est négatif, weren’t you?"
+    },
+    {
+     "id": "anglais-cultures-justice-16",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Complete: « The film was so ___ that I fell asleep. »",
+     "options": [
+      "bored",
+      "exciting",
+      "excited",
+      "boring"
+     ],
+     "answer": 3,
+     "feedback": "Le film provoque l’ennui : boring. Bored qualifierait la personne."
+    },
+    {
+     "id": "anglais-cultures-justice-17",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Write a short application letter (seven sentences) for an internship in an invented hotel, « The Blue Palm ». Show two qualities with facts.",
+     "solution": [
+      "Dear Sir or Madam, I am writing to apply for an internship in your hotel.",
+      "I am a pupil in Terminale and I speak French, English and Dioula.",
+      "I am punctual: I have not missed a class this year.",
+      "I am also a team player, as I organise the school theatre club with ten friends.",
+      "I would like to learn how to welcome foreign visitors.",
+      "I am available for an interview any afternoon.",
+      "Yours faithfully, Ruth Kouamé",
+      "Vérifie : apply for, une preuve pour chaque qualité, formule finale adaptée."
      ]
     }
    ],

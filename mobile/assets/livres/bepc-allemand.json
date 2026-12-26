@@ -2083,6 +2083,14 @@
     {
      "verbe": "Rédiger",
      "contenu": "une carte postale de voyage"
+    },
+    {
+     "verbe": "Préparer",
+     "contenu": "un voyage en Allemagne : papiers, santé, argent, valise"
+    },
+    {
+     "verbe": "Exprimer",
+     "contenu": "son impatience, ses souhaits et ses espoirs"
     }
    ],
    "situation": "Une école de Francfort demande : pourquoi visiter l’ouest de la Côte d’Ivoire ? Les élèves de Man veulent répondre en décrivant leurs hautes montagnes et leur belle cascade. En allemand, « weil » repousse le verbe tout à la fin. Pourquoi, et comment s’y retrouver ?",
@@ -2332,6 +2340,114 @@
      ]
     },
     {
+     "title": "Communiquer : préparer un voyage en Allemagne",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "Bald fliege ich!",
+       "text": "Im Juli fliege ich nach Köln, denn meine Brieffreundin Lea hat mich eingeladen. Ich habe schon einen Reisepass. Gestern war ich beim Arzt und er hat mich geimpft. Nächste Woche beantrage ich das Visum. Dann muss ich noch Geld wechseln und den Koffer packen. Lea schreibt, dass es abends kühl ist. Ich kann es kaum erwarten! Hoffentlich ist das Flugzeug pünktlich. Désiré"
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique des préparatifs",
+       "rows": [
+        [
+         "Deutsch",
+         "Français",
+         "Beispiel"
+        ],
+        [
+         "der Reisepass",
+         "le passeport",
+         "Mein Reisepass ist gültig."
+        ],
+        [
+         "das Visum beantragen",
+         "demander un visa",
+         "Ich beantrage ein Visum."
+        ],
+        [
+         "sich impfen lassen",
+         "se faire vacciner",
+         "Ich lasse mich impfen."
+        ],
+        [
+         "Geld wechseln",
+         "changer de l’argent",
+         "Er wechselt Geld am Flughafen."
+        ],
+        [
+         "den Koffer packen",
+         "faire sa valise",
+         "Heute packe ich den Koffer."
+        ],
+        [
+         "der Flug, das Flugzeug",
+         "le vol, l’avion",
+         "Der Flug dauert sechs Stunden."
+        ],
+        [
+         "warme Kleidung",
+         "des vêtements chauds",
+         "Nimm warme Kleidung mit!"
+        ],
+        [
+         "pünktlich",
+         "à l’heure, ponctuel",
+         "Sei bitte pünktlich!"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Dire son impatience et ses souhaits",
+       "rows": [
+        [
+         "Fonction",
+         "Auf Deutsch"
+        ],
+        [
+         "Impatience",
+         "Ich kann es kaum erwarten!"
+        ],
+        [
+         "Joie d’avance",
+         "Ich freue mich auf die Reise."
+        ],
+        [
+         "Souhait",
+         "Ich möchte den Rhein sehen."
+        ],
+        [
+         "Cadeau ou vœu",
+         "Ich wünsche mir einen neuen Koffer."
+        ],
+        [
+         "Espoir",
+         "Hoffentlich bekomme ich das Visum."
+        ],
+        [
+         "Espoir avec dass",
+         "Ich hoffe, dass das Wetter schön ist."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Sich freuen auf + accusatif : une joie à venir. Sich freuen über + accusatif : une joie présente, par exemple pour un cadeau reçu."
+      },
+      {
+       "type": "exemple",
+       "title": "Relier avec un connecteur",
+       "text": "Verbinde: « Ich lerne Deutsch. Ich fliege nach Köln. » (denn) und « Ich hoffe es. Lea wartet am Flughafen. » (dass)",
+       "items": [
+        "Denn ne change pas l’ordre : Ich lerne Deutsch, denn ich fliege nach Köln.",
+        "Dass envoie le verbe à la fin : Ich hoffe, dass Lea am Flughafen wartet."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Écrire : une carte postale",
      "blocks": [
       {
@@ -2365,7 +2481,8 @@
     "Denn a le sens de « car » et ne déplace pas le verbe.",
     "Subordonnée en tête : le verbe principal suit la virgule.",
     "Adjectif attribut invariable ; adjectif épithète décliné.",
-    "Au datif avec article, l’adjectif prend toujours -en."
+    "Au datif avec article, l’adjectif prend toujours -en.",
+    "Ich freue mich auf + accusatif : joie d’un événement à venir."
    ],
    "glossaire": [
     {
@@ -2379,6 +2496,10 @@
     {
      "mot": "Wasserfall",
      "sens": "Chute d’eau : das Wasser + der Fall."
+    },
+    {
+     "mot": "Reisepass",
+     "sens": "Passeport."
     }
    ],
    "exercices": [
@@ -2529,6 +2650,64 @@
       "Ich glaube, dass euch die Leute gefallen.",
       "Kommt bald!",
       "Vérifie : verbe à la fin après weil, wenn, dass ; terminaisons des adjectifs."
+     ]
+    },
+    {
+     "id": "allemand-reise-man-14",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Du brauchst ein Dokument für die Reise. Was beantragst du?",
+     "options": [
+      "einen Koffer",
+      "ein Flugzeug",
+      "warme Kleidung",
+      "ein Visum"
+     ],
+     "answer": 3,
+     "feedback": "Beantragen = demander, déposer une demande. On demande un visa ; on fait sa valise."
+    },
+    {
+     "id": "allemand-reise-man-15",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec une préposition de trois lettres : Ich freue mich ___ die Reise im Juli.",
+     "answer": "auf",
+     "feedback": "Sich freuen auf + accusatif : se réjouir d’un événement à venir."
+    },
+    {
+     "id": "allemand-reise-man-16",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Wie sagt man das anders? « Ich bin sehr ungeduldig. »",
+     "options": [
+      "Ich bin sehr pünktlich.",
+      "Ich habe keine Lust.",
+      "Ich kann es kaum erwarten.",
+      "Ich komme leider immer zu spät."
+     ],
+     "answer": 2,
+     "feedback": "Ungeduldig = impatient. Ich kann es kaum erwarten = j’ai hâte."
+    },
+    {
+     "id": "allemand-reise-man-17",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Schreib deinem Brieffreund acht Sätze über deine Reise nach Deutschland: Was hast du schon gemacht? Was musst du noch machen? Was wünschst du dir? Benutze « denn » und « dass ».",
+     "solution": [
+      "Lieber Jonas,",
+      "im August komme ich nach Deutschland.",
+      "Ich habe schon einen Reisepass und ein Visum.",
+      "Ich muss noch Geld wechseln, denn ich habe keine Euros.",
+      "Morgen packe ich den Koffer.",
+      "Ich nehme warme Kleidung mit.",
+      "Ich hoffe, dass deine Familie Attiéké mag.",
+      "Ich möchte mit dir Fußball spielen.",
+      "Ich kann es kaum erwarten! Dein Désiré",
+      "Vérifie : denn sans inversion, dass avec le verbe à la fin."
      ]
     }
    ],
@@ -3109,6 +3288,10 @@
     {
      "verbe": "Rédiger",
      "contenu": "une invitation complète"
+    },
+    {
+     "verbe": "Refuser",
+     "contenu": "l’alcool et le tabac et en expliquer les dangers"
     }
    ],
    "situation": "La classe de Bingerville organise une fête pour ses correspondants allemands. L’invitation doit préciser la date, l’heure et le lieu. Mais faut-il écrire « Wir gehen in den Garten » ou « Wir sind im Garten » ? La question « où ? » se divise en deux en allemand.",
@@ -3343,6 +3526,94 @@
      ]
     },
     {
+     "title": "Communiquer : refuser l’alcool et le tabac",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "Eine Party ohne Alkohol",
+       "text": "Auf der Party bietet ein Junge Moussa eine Zigarette an. Moussa sagt: « Nein, danke. Ich rauche nicht. Rauchen ist schlecht für die Lunge. » Der Junge fragt: « Willst du ein Bier? » Moussa antwortet: « Nein, ich trinke keinen Alkohol. Ich möchte morgen gut lernen. Hast du Saft? »"
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique de la prévention",
+       "rows": [
+        [
+         "Deutsch",
+         "Français"
+        ],
+        [
+         "rauchen / die Zigarette",
+         "fumer / la cigarette"
+        ],
+        [
+         "der Alkohol / betrunken",
+         "l’alcool / ivre"
+        ],
+        [
+         "gefährlich / ungesund",
+         "dangereux / mauvais pour la santé"
+        ],
+        [
+         "krank machen",
+         "rendre malade"
+        ],
+        [
+         "süchtig werden",
+         "devenir dépendant"
+        ],
+        [
+         "der Unfall",
+         "l’accident"
+        ],
+        [
+         "Nein sagen",
+         "dire non"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Refuser et conseiller",
+       "rows": [
+        [
+         "Fonction",
+         "Auf Deutsch"
+        ],
+        [
+         "Refuser",
+         "Nein, danke. Ich rauche nicht."
+        ],
+        [
+         "Donner une raison",
+         "Alkohol macht krank."
+        ],
+        [
+         "Conseiller",
+         "Du sollst keinen Alkohol trinken."
+        ],
+        [
+         "Prévenir d’un danger",
+         "Wenn man viel trinkt, kann man einen Unfall haben."
+        ],
+        [
+         "Proposer autre chose",
+         "Trinken wir lieber einen Saft!"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Dire non avec une raison",
+       "text": "Ein Freund sagt: « Trink doch ein Bier! » Antworte mit « weil ».",
+       "items": [
+        "Le nom Alkohol est masculin : keinen Alkohol à l’accusatif.",
+        "Après weil, le verbe va à la fin.",
+        "Antwort: Nein, ich trinke keinen Alkohol, weil er ungesund ist."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Écrire : une invitation",
      "blocks": [
       {
@@ -3375,7 +3646,8 @@
     "Im, am, ins, ans sont des contractions de in ou an + article.",
     "Génitif : des … -(e)s au masculin et au neutre, der au féminin et au pluriel.",
     "Einladen et mitbringen se séparent : Ich lade dich ein. Bring Musik mit!",
-    "Am Samstag, um 16 Uhr, im Juni."
+    "Am Samstag, um 16 Uhr, im Juni.",
+    "Refuser clairement : Nein, danke + une raison."
    ],
    "glossaire": [
     {
@@ -3389,6 +3661,10 @@
     {
      "mot": "Trennbares Verb",
      "sens": "Verbe à préfixe séparable."
+    },
+    {
+     "mot": "Süchtig",
+     "sens": "Dépendant d’un produit."
     }
    ],
    "exercices": [
@@ -3540,6 +3816,24 @@
       "Bringt eine Flasche Wasser mit!",
       "Vérifie : auf dem Hof (wo), unter die Bäume (wohin), das Ende des Schuljahres (génitif)."
      ]
+    },
+    {
+     "id": "allemand-einladung-14",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "Der Satz « Nein, danke. Ich rauche nicht. » ist eine höfliche Ablehnung (un refus poli).",
+     "answer": 0,
+     "feedback": "Nein, danke est poli et Ich rauche nicht donne clairement ta décision."
+    },
+    {
+     "id": "allemand-einladung-15",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec la bonne forme de « kein » : Ich trinke ___ Alkohol. (der Alkohol)",
+     "answer": "keinen",
+     "feedback": "Alkohol est masculin et complément d’objet : accusatif, keinen."
     }
    ],
    "evaluation": {
@@ -3613,6 +3907,18 @@
     {
      "verbe": "Raconter",
      "contenu": "une journée passée avec les verbes irréguliers"
+    },
+    {
+     "verbe": "Présenter",
+     "contenu": "les membres d’une famille d’accueil"
+    },
+    {
+     "verbe": "Comparer",
+     "contenu": "la vie de famille en Allemagne et en Afrique sans généraliser"
+    },
+    {
+     "verbe": "Donner",
+     "contenu": "ses impressions de voyage"
     }
    ],
    "situation": "Deux classes, à Agboville et à Dresde, comparent leurs journées. Qui se lève plus tôt ? Qui a le chemin le plus long ? Et surtout, qu’est-ce qui était différent hier ? Pour répondre, il faut l’heure, le comparatif et les participes irréguliers.",
@@ -3873,6 +4179,120 @@
      ]
     },
     {
+     "title": "Communiquer : un séjour dans une famille allemande",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "Bei Familie Becker",
+       "text": "Ich habe zwei Wochen bei Familie Becker in Bremen gewohnt. Herr Becker ist Ingenieur und kocht gern. Seine Frau arbeitet in einem Krankenhaus. Sie haben eine Tochter, Lea, und einen Sohn, Tim. Meine Familie ist größer als Familie Becker, denn meine Großeltern, mein Onkel und zwei Cousinen wohnen auch bei uns. Beckers essen abends oft Brot mit Käse. Bei uns gibt es abends meistens warmes Essen. Aber am Sonntag sitzen beide Familien zusammen und lachen viel. Es hat mir sehr gut gefallen! Grace"
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique de la famille",
+       "rows": [
+        [
+         "Deutsch",
+         "Français"
+        ],
+        [
+         "die Eltern / die Großeltern",
+         "les parents / les grands-parents"
+        ],
+        [
+         "der Sohn / die Tochter",
+         "le fils / la fille"
+        ],
+        [
+         "der Bruder / die Schwester",
+         "le frère / la sœur"
+        ],
+        [
+         "der Onkel / die Tante",
+         "l’oncle / la tante"
+        ],
+        [
+         "der Cousin / die Cousine",
+         "le cousin / la cousine"
+        ],
+        [
+         "die Kleinfamilie / die Großfamilie",
+         "la famille nucléaire / la famille élargie"
+        ],
+        [
+         "die Gastfamilie",
+         "la famille d’accueil"
+        ],
+        [
+         "im Haushalt helfen",
+         "aider à la maison"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Présenter, comparer, donner ses impressions",
+       "rows": [
+        [
+         "Fonction",
+         "Auf Deutsch"
+        ],
+        [
+         "Présenter",
+         "Das ist mein Gastvater. Er heißt Uwe."
+        ],
+        [
+         "Comparer",
+         "Meine Familie ist größer als deine."
+        ],
+        [
+         "Dire une ressemblance",
+         "Beide Familien essen am Sonntag zusammen."
+        ],
+        [
+         "Dire une différence",
+         "Bei uns isst man später als bei euch."
+        ],
+        [
+         "Impression positive",
+         "Es hat mir sehr gut gefallen."
+        ],
+        [
+         "Surprise",
+         "Ich war überrascht, dass alle im Haushalt helfen."
+        ],
+        [
+         "Impression négative",
+         "Das Wetter war leider zu kalt."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une famille ne représente pas un pays. Dis bei Familie Becker ou viele Familien, plutôt que « die Deutschen ». Il existe de grandes et de petites familles en Allemagne comme en Afrique."
+      },
+      {
+       "type": "exemple",
+       "title": "Comparer deux familles",
+       "text": "Familie Becker: vier Personen. Familie Koné: neun Personen. Vergleiche!",
+       "items": [
+        "Neuf est plus que quatre : groß → größer.",
+        "On relie par als.",
+        "Antwort: Familie Koné ist größer als Familie Becker."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "S’entraîner à traduire",
+       "text": "Übersetze: « J’aide ma mère parce qu’elle travaille beaucoup. »",
+       "items": [
+        "Helfen demande le datif : meiner Mutter.",
+        "Après weil, le verbe va à la fin.",
+        "Antwort: Ich helfe meiner Mutter, weil sie viel arbeitet."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Communiquer et écrire : comparer deux journées",
      "blocks": [
       {
@@ -3936,7 +4356,8 @@
     "Comparatif : -er + als ; égalité : so … wie ; superlatif : am …sten.",
     "Irréguliers : gut, besser, am besten ; viel, mehr, am meisten ; gern, lieber, am liebsten.",
     "Les verbes séparables rejettent leur préfixe : Ich stehe früh auf.",
-    "Participe des verbes forts : ge…en, souvent avec changement de voyelle."
+    "Participe des verbes forts : ge…en, souvent avec changement de voyelle.",
+    "Es hat mir gut gefallen : dire une impression positive."
    ],
    "glossaire": [
     {
@@ -3950,6 +4371,10 @@
     {
      "mot": "Starkes Verb",
      "sens": "Verbe fort, dont la voyelle change et dont le participe finit par -en."
+    },
+    {
+     "mot": "Gastfamilie",
+     "sens": "Famille d’accueil."
     }
    ],
    "exercices": [
@@ -4102,6 +4527,63 @@
       "Wir haben gesungen und Obst gegessen.",
       "Ich mag den Sonntag lieber.",
       "Vérifie : länger, ruhiger, mehr, lieber ; als ; participes à la fin."
+     ]
+    },
+    {
+     "id": "allemand-tagesablauf-14",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Der Bruder meiner Mutter ist mein…",
+     "options": [
+      "Cousin",
+      "Onkel",
+      "Großvater",
+      "Gastvater"
+     ],
+     "answer": 1,
+     "feedback": "Le frère de ma mère est mon oncle : der Onkel."
+    },
+    {
+     "id": "allemand-tagesablauf-15",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec le mot de comparaison : Unsere Familie ist größer ___ eure Familie.",
+     "answer": "als",
+     "feedback": "Après un comparatif, on emploie als."
+    },
+    {
+     "id": "allemand-tagesablauf-16",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Wie sagt man das anders? « Die Reise war sehr schön für mich. »",
+     "options": [
+      "Die Reise hat mir sehr gut gefallen.",
+      "Die Reise hat mir gar nicht gefallen.",
+      "Die Reise war für mich sehr lang.",
+      "Die Reise beginnt für mich sehr früh."
+     ],
+     "answer": 0,
+     "feedback": "Gefallen se construit avec le datif : hat mir gefallen = m’a plu."
+    },
+    {
+     "id": "allemand-tagesablauf-17",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Du hast eine Woche bei einer deutschen Familie gewohnt. Schreib acht Sätze: Stell die Familie vor, vergleiche sie mit deiner Familie und gib deine Eindrücke.",
+     "solution": [
+      "Ich habe eine Woche bei Familie Wolf gewohnt.",
+      "Herr Wolf ist Lehrer und Frau Wolf ist Köchin.",
+      "Sie haben zwei Söhne, Paul und Max.",
+      "Meine Familie ist größer als Familie Wolf, denn meine Großmutter wohnt bei uns.",
+      "Bei Familie Wolf isst man früher als bei uns.",
+      "Beide Familien spielen gern Karten.",
+      "Ich war überrascht, dass Paul jeden Tag kocht.",
+      "Es hat mir sehr gut gefallen.",
+      "Vérifie : comparatif + als, dass avec le verbe à la fin, gefallen avec mir."
      ]
     }
    ],

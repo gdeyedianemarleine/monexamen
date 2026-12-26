@@ -49,6 +49,14 @@
     {
      "verbe": "Proposer",
      "contenu": "des mesures et leurs conséquences"
+    },
+    {
+     "verbe": "Relier",
+     "contenu": "causes, conséquences et solutions à court, moyen et long terme"
+    },
+    {
+     "verbe": "Décrire",
+     "contenu": "un cadre de vie sain"
     }
    ],
    "situation": "Un lycée d’Abidjan et un lycée de Fribourg rédigent ensemble une charte pour réduire leurs émissions de CO₂. Il ne s’agit pas d’accuser quelqu’un, mais de dire ce que l’on peut faire et ce qui arrivera si l’on agit. Quelles tournures allemandes conviennent à ce ton collectif ?",
@@ -339,6 +347,112 @@
      ]
     },
     {
+     "title": "Communiquer : causes, solutions et cadre de vie sain",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Causes et conséquences",
+       "rows": [
+        [
+         "Deutsch",
+         "Français"
+        ],
+        [
+         "die Ursache / die Folge",
+         "la cause / la conséquence"
+        ],
+        [
+         "die Abgase (Plural)",
+         "les gaz d’échappement"
+        ],
+        [
+         "die Abholzung",
+         "la déforestation"
+        ],
+        [
+         "der Müll / der Lärm",
+         "les déchets / le bruit"
+        ],
+        [
+         "die Dürre / die Überschwemmung",
+         "la sécheresse / l’inondation"
+        ],
+        [
+         "verschmutzen",
+         "polluer"
+        ],
+        [
+         "sich auf die Gesundheit auswirken",
+         "avoir un effet sur la santé"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Trois horizons d’action",
+       "rows": [
+        [
+         "Horizont",
+         "Beispiel"
+        ],
+        [
+         "kurzfristig (à court terme)",
+         "Müll sammeln und trennen"
+        ],
+        [
+         "mittelfristig (à moyen terme)",
+         "Bäume pflanzen und Radwege bauen"
+        ],
+        [
+         "langfristig (à long terme)",
+         "auf erneuerbare Energien umsteigen"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Relier cause et solution",
+       "rows": [
+        [
+         "Structure",
+         "Beispiel"
+        ],
+        [
+         "wegen + Genitiv",
+         "Wegen der Abholzung wird der Boden trocken."
+        ],
+        [
+         "führen zu + Dativ",
+         "Abgase führen zu schlechter Luft."
+        ],
+        [
+         "deshalb + Verb",
+         "Der Müll liegt überall, deshalb brauchen wir mehr Tonnen."
+        ],
+        [
+         "damit + Nebensatz",
+         "Wir pflanzen Bäume, damit die Luft sauberer wird."
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "title": "Eine gesunde Umwelt",
+       "text": "Saubere Luft, Trinkwasser, wenig Lärm und grüne Plätze gehören zu einer gesunden Umwelt. Jeder kann sofort etwas tun: Müll trennen, Wasser sparen, zu Fuß gehen. Aber manche Lösungen brauchen viele Jahre und Hilfe vom Staat."
+      },
+      {
+       "type": "exemple",
+       "title": "Classer des solutions",
+       "text": "Ordne zu: « Müll am Strand sammeln », « Solarkraftwerke im ganzen Land bauen ».",
+       "items": [
+        "Ramasser les déchets se fait tout de suite : kurzfristig.",
+        "Construire des centrales dans tout le pays demande des années : langfristig.",
+        "Satz: Kurzfristig sammeln wir den Müll, langfristig bauen wir Solarkraftwerke."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Écrire : une charte commune",
      "blocks": [
       {
@@ -372,7 +486,8 @@
     "Wenn rejette le verbe à la fin ; la principale qui suit commence par son verbe.",
     "Man est toujours sujet et demande la 3e personne du singulier.",
     "Passif : werden conjugué + participe II à la fin.",
-    "Wäre, hätte, könnte s’emploient de préférence à würde + infinitif."
+    "Wäre, hätte, könnte s’emploient de préférence à würde + infinitif.",
+    "Kurzfristig, mittelfristig, langfristig : à court, moyen, long terme."
    ],
    "glossaire": [
     {
@@ -386,6 +501,10 @@
     {
      "mot": "Vorschlag",
      "sens": "Proposition ; ich schlage vor."
+    },
+    {
+     "mot": "Ursache",
+     "sens": "Cause."
     }
    ],
    "exercices": [
@@ -542,6 +661,45 @@
       "Es ist wichtig, dass die Nachbarn und die Stadt zusammenarbeiten.",
       "Vérifie : wird … verbrannt, man könnte, wenn es … gäbe, würden … fahren."
      ]
+    },
+    {
+     "id": "allemand-klimaschutz-14",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Was ist eine Ursache für schlechte Luft in der Stadt?",
+     "options": [
+      "die Radwege",
+      "die Bäume",
+      "die Parks",
+      "die Abgase"
+     ],
+     "answer": 3,
+     "feedback": "Die Abgase = les gaz d’échappement. Vélos, arbres et parcs ne dégradent pas l’air."
+    },
+    {
+     "id": "allemand-klimaschutz-15",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec une préposition de deux lettres : Abgase führen ___ schlechter Luft.",
+     "answer": "zu",
+     "feedback": "Führen zu + datif = mener à, entraîner."
+    },
+    {
+     "id": "allemand-klimaschutz-16",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Welche Lösung ist langfristig?",
+     "options": [
+      "heute das Licht ausmachen",
+      "morgen den Hof der Schule sauber machen",
+      "das Land auf Solarenergie umstellen",
+      "jetzt den Wasserhahn schließen"
+     ],
+     "answer": 2,
+     "feedback": "Transformer l’énergie d’un pays demande des années : langfristig = à long terme."
     }
    ],
    "evaluation": {
@@ -1156,6 +1314,14 @@
     {
      "verbe": "Conduire",
      "contenu": "une médiation entre élèves"
+    },
+    {
+     "verbe": "Analyser",
+     "contenu": "les causes et les conséquences de la drogue et de l’alcool"
+    },
+    {
+     "verbe": "Conseiller",
+     "contenu": "une personne en difficulté et proposer des solutions"
     }
    ],
    "situation": "Au lycée d’Odienné, deux amis ne se parlent plus. Chacun accuse l’autre d’avoir commencé. L’élève médiatrice doit reconstituer l’ordre exact des événements dans un rapport en allemand destiné à l’établissement partenaire. Quel temps montre qu’un fait a précédé un autre ?",
@@ -1407,6 +1573,147 @@
      ]
     },
     {
+     "title": "Communiquer : drogue, alcool et dépendance",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "Ein Freund verändert sich",
+       "text": "Diese Geschichte ist erfunden. Früher war Marc fröhlich und fleißig. Dann starb sein Onkel, und Marc fühlte sich allein. Ältere Jungen boten ihm Alkohol und Tabletten an. Zuerst wollte er nur dazugehören. Nach einigen Monaten konnte er nicht mehr schlafen, stritt mit seinen Eltern und kam nicht mehr zum Unterricht. Seine Freundin Ines sprach mit ihm und begleitete ihn zu einer Ärztin. Heute macht er eine Therapie. « Ich hatte Hilfe », sagt er. « Allein hätte ich es nicht geschafft. »"
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique de la dépendance",
+       "rows": [
+        [
+         "Deutsch",
+         "Français"
+        ],
+        [
+         "die Droge, die Drogen",
+         "la drogue, les drogues"
+        ],
+        [
+         "das Rauschgift",
+         "les stupéfiants"
+        ],
+        [
+         "der Alkohol / der Alkoholismus",
+         "l’alcool / l’alcoolisme"
+        ],
+        [
+         "die Sucht / süchtig nach + Dativ",
+         "la dépendance / dépendant de"
+        ],
+        [
+         "der Gruppenzwang",
+         "la pression du groupe"
+        ],
+        [
+         "die Einsamkeit",
+         "la solitude"
+        ],
+        [
+         "aufhören mit + Dativ",
+         "arrêter"
+        ],
+        [
+         "die Beratungsstelle",
+         "le centre d’écoute et de conseil"
+        ],
+        [
+         "vorbeugen + Dativ",
+         "prévenir"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Causes, conséquences, solutions",
+       "rows": [
+        [
+         "Ursachen",
+         "Folgen",
+         "Lösungen"
+        ],
+        [
+         "Gruppenzwang",
+         "Krankheit, Unfälle",
+         "Nein sagen lernen"
+        ],
+        [
+         "Einsamkeit, Probleme zu Hause",
+         "Streit mit der Familie",
+         "mit einer Vertrauensperson sprechen"
+        ],
+        [
+         "Neugier (la curiosité)",
+         "Schulversagen (l’échec scolaire)",
+         "über die Gefahren informieren"
+        ],
+        [
+         "Stress",
+         "Schulden, Gewalt",
+         "ärztliche Hilfe suchen"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Conseiller et prévenir",
+       "rows": [
+        [
+         "Fonction",
+         "Auf Deutsch"
+        ],
+        [
+         "Conseiller",
+         "Du solltest mit einem Arzt sprechen."
+        ],
+        [
+         "Se mettre à la place",
+         "An deiner Stelle würde ich Hilfe suchen."
+        ],
+        [
+         "Avertir",
+         "Pass auf, das macht süchtig!"
+        ],
+        [
+         "Proposer",
+         "Wie wäre es, wenn wir zusammen Sport machen?"
+        ],
+        [
+         "Déconseiller",
+         "Ich rate dir davon ab."
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Donner un conseil",
+       "text": "Dein Freund trinkt jeden Abend Alkohol. Gib einen Rat mit « an deiner Stelle ».",
+       "items": [
+        "An deiner Stelle occupe la première place : le verbe suit.",
+        "Le conseil se met au subjonctif II : würde + infinitif.",
+        "Antwort: An deiner Stelle würde ich mit einer Ärztin sprechen."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une personne dépendante est malade : elle a besoin de soins, pas d’insultes. Écris ein süchtiger Mensch plutôt qu’un mot blessant."
+      },
+      {
+       "type": "methode",
+       "title": "Écrire un article de prévention",
+       "items": [
+        "Pose le problème avec un exemple fictif.",
+        "Donne deux causes et deux conséquences.",
+        "Propose une solution pour soi, une pour l’école, une pour la famille.",
+        "Finis par un appel : Sprecht darüber! Holt euch Hilfe!"
+       ]
+      }
+     ]
+    },
+    {
      "title": "Écrire : le compte rendu d’un conflit",
      "blocks": [
       {
@@ -1439,7 +1746,9 @@
     "Nachdem + plus-que-parfait, puis prétérit dans la principale.",
     "Als : fait unique du passé ; wenn : répétition, présent ou avenir.",
     "Un message en « ich » exprime un besoin ; un reproche en « du » ferme le dialogue.",
-    "Dans un rapport, ce qui n’est pas prouvé est attribué avec laut ou sagte, dass."
+    "Dans un rapport, ce qui n’est pas prouvé est attribué avec laut ou sagte, dass.",
+    "Süchtig nach + datif ; aufhören mit + datif.",
+    "Conseil : du solltest…, an deiner Stelle würde ich…"
    ],
    "glossaire": [
     {
@@ -1453,6 +1762,10 @@
     {
      "mot": "Vereinbarung",
      "sens": "Accord conclu entre plusieurs personnes."
+    },
+    {
+     "mot": "Sucht",
+     "sens": "Dépendance à un produit ou à une pratique."
     }
    ],
    "exercices": [
@@ -1609,6 +1922,73 @@
       "Nachdem sie sich entschuldigt hatte, löschte sie die Nachricht.",
       "Sie vereinbarten, solche Texte nie mehr ohne Erlaubnis zu teilen.",
       "Vérifie : prétérit pour le récit, hatte + participe pour l’antériorité, als pour le fait unique."
+     ]
+    },
+    {
+     "id": "allemand-konflikte-schule-14",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Was bedeutet « die Sucht »?",
+     "options": [
+      "la recherche",
+      "la dépendance",
+      "la réconciliation",
+      "la solitude"
+     ],
+     "answer": 1,
+     "feedback": "Die Sucht = la dépendance. Die Suche = la recherche ; die Einsamkeit = la solitude."
+    },
+    {
+     "id": "allemand-konflikte-schule-15",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec une préposition de quatre lettres : Er ist süchtig ___ Alkohol.",
+     "answer": "nach",
+     "feedback": "Süchtig nach + datif = dépendant de."
+    },
+    {
+     "id": "allemand-konflikte-schule-16",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Conjugue werden au subjonctif II : An deiner Stelle ___ ich Hilfe suchen.",
+     "answer": "würde",
+     "feedback": "Conseil : würde + infinitif à la fin."
+    },
+    {
+     "id": "allemand-konflikte-schule-17",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Marc trinkt, weil alle in seiner Gruppe trinken und er dazugehören will. Welche Ursache ist das?",
+     "options": [
+      "Gruppenzwang",
+      "Einsamkeit",
+      "Schulversagen",
+      "Krankheit"
+     ],
+     "answer": 0,
+     "feedback": "Il boit pour appartenir au groupe : c’est la pression du groupe."
+    },
+    {
+     "id": "allemand-konflikte-schule-18",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Ein Freund nimmt Drogen. Schreib ihm einen Brief (etwa 100 Wörter): Zeig Verständnis, nenne zwei Folgen und gib drei Ratschläge.",
+     "solution": [
+      "Lieber Marc,",
+      "ich mache mir Sorgen um dich.",
+      "Ich weiß, dass du dich seit einigen Monaten allein fühlst.",
+      "Aber Drogen lösen deine Probleme nicht: Sie machen dich krank und du verlierst deine Freunde.",
+      "Du solltest mit deiner Tante sprechen, denn du vertraust ihr.",
+      "An deiner Stelle würde ich auch zu einer Ärztin gehen.",
+      "Wenn du willst, komme ich mit.",
+      "Am Samstag spielen wir Fußball. Mach doch mit!",
+      "Du bist nicht allein. Dein Freund Yao",
+      "Vérifie : denn sans inversion, würde + infinitif, ton respectueux."
      ]
     }
    ],
@@ -2218,6 +2598,14 @@
     {
      "verbe": "Critiquer",
      "contenu": "un idéal de beauté sans blesser"
+    },
+    {
+     "verbe": "Parler",
+     "contenu": "de l’amour, de l’amitié, des styles et des métiers de la mode"
+    },
+    {
+     "verbe": "Défendre",
+     "contenu": "un point de vue sur la beauté avec deux arguments"
     }
    ],
    "situation": "Dans un magazine, une image retouchée promet « la beauté parfaite ». Au lycée de Dabakala, des élèves préparent un exposé en allemand sur ces modèles et sur ce qu’ils font ressentir. Comment décrire avec précision, critiquer l’image et respecter les personnes ?",
@@ -2478,6 +2866,156 @@
      ]
     },
     {
+     "title": "Communiquer : amour, amitié et mode",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Parler d’amour et d’amitié",
+       "rows": [
+        [
+         "Deutsch",
+         "Français"
+        ],
+        [
+         "sich verlieben in + Akkusativ",
+         "tomber amoureux de"
+        ],
+        [
+         "verliebt sein",
+         "être amoureux"
+        ],
+        [
+         "die Liebe / die Freundschaft",
+         "l’amour / l’amitié"
+        ],
+        [
+         "treu / eifersüchtig",
+         "fidèle / jaloux"
+        ],
+        [
+         "jemandem vertrauen",
+         "faire confiance à quelqu’un"
+        ],
+        [
+         "sich trennen von + Dativ",
+         "se séparer de"
+        ],
+        [
+         "der Liebeskummer",
+         "le chagrin d’amour"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "La mode, ses styles et ses métiers",
+       "rows": [
+        [
+         "Deutsch",
+         "Français"
+        ],
+        [
+         "der Modeschöpfer, die Modeschöpferin",
+         "le créateur, la créatrice de mode"
+        ],
+        [
+         "der Schneider, die Schneiderin",
+         "le tailleur, la couturière"
+        ],
+        [
+         "das Model / die Modenschau",
+         "le mannequin / le défilé"
+        ],
+        [
+         "der Stoff / das Muster",
+         "le tissu / le motif"
+        ],
+        [
+         "sportlich, elegant, traditionell",
+         "sportif, élégant, traditionnel"
+        ],
+        [
+         "Das steht dir gut.",
+         "Cela te va bien."
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Décrire un style",
+       "text": "Beschreib: « ein Kleid — lang, blau — aus Baumwolle — traditionell ».",
+       "items": [
+        "Kleid est neutre : ein langes, blaues Kleid.",
+        "La matière vient après avec aus.",
+        "Antwort: Sie trägt ein langes, blaues Kleid aus Baumwolle. Ihr Stil ist traditionell."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : défendre un point de vue sur la beauté",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases pour argumenter",
+       "rows": [
+        [
+         "Fonction",
+         "Auf Deutsch"
+        ],
+        [
+         "Donner son avis",
+         "Meiner Meinung nach ist Schönheit nicht alles."
+        ],
+        [
+         "Justifier",
+         "Ich denke so, weil jeder Mensch anders ist."
+        ],
+        [
+         "Donner un exemple",
+         "Zum Beispiel…"
+        ],
+        [
+         "Admettre",
+         "Es stimmt, dass Kleidung Freude macht."
+        ],
+        [
+         "Opposer",
+         "Trotzdem soll sie nicht wichtiger als der Charakter sein."
+        ],
+        [
+         "Conclure",
+         "Zum Schluss möchte ich sagen, dass…"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Écrire son point de vue",
+       "items": [
+        "Réponds à la question dès la première phrase.",
+        "Donne deux arguments, chacun avec un exemple.",
+        "Admets un argument contraire avec Es stimmt, dass…",
+        "Réponds-lui avec trotzdem, puis conclus."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un argument complet",
+       "text": "Thema: « Muss man schön sein, um Erfolg zu haben? »",
+       "items": [
+        "Meinung: Meiner Meinung nach ist Arbeit wichtiger als Schönheit.",
+        "Argument: Wer viel übt, wird besser.",
+        "Beispiel: Zum Beispiel fragt niemand eine gute Ärztin nach ihrem Kleid."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Après meiner Meinung nach, le verbe vient tout de suite : Meiner Meinung nach ist das falsch."
+      }
+     ]
+    },
+    {
      "title": "Écrire : décrire et commenter une image",
      "blocks": [
       {
@@ -2510,7 +3048,9 @@
     "Au datif après article : toujours -en ; au datif sans article : -em, -er, -em, -en.",
     "Sich freuen über : ce qui est là ; sich freuen auf : ce qui vient.",
     "Après alles, nichts, etwas : relatif was.",
-    "Un commentaire critique vise l’image, pas la personne."
+    "Un commentaire critique vise l’image, pas la personne.",
+    "Sich verlieben in + accusatif.",
+    "Meiner Meinung nach + verbe."
    ],
    "glossaire": [
     {
@@ -2524,6 +3064,10 @@
     {
      "mot": "Werbung",
      "sens": "Publicité."
+    },
+    {
+     "mot": "Modenschau",
+     "sens": "Défilé de mode."
     }
    ],
    "exercices": [
@@ -2681,6 +3225,45 @@
       "Für mich ist das wahre Schönheit.",
       "Vérifie : meinen alten Nachbarn (accusatif), ein faltiges Gesicht (neutre), relatives au bon cas."
      ]
+    },
+    {
+     "id": "allemand-gefuehle-schoenheit-14",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Wer entwirft neue Kleider?",
+     "options": [
+      "die Zahnärztin",
+      "die Krankenschwester",
+      "die Bürgermeisterin",
+      "die Modeschöpferin"
+     ],
+     "answer": 3,
+     "feedback": "Entwerfen = dessiner, concevoir. La créatrice de mode conçoit des vêtements."
+    },
+    {
+     "id": "allemand-gefuehle-schoenheit-15",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec une préposition de deux lettres : Paul hat sich ___ Awa verliebt.",
+     "answer": "in",
+     "feedback": "Sich verlieben in + accusatif = tomber amoureux de."
+    },
+    {
+     "id": "allemand-gefuehle-schoenheit-16",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Welcher Satz ist richtig?",
+     "options": [
+      "Meiner Meinung nach Mode ist Kunst.",
+      "Meine Meinung nach ist Mode Kunst.",
+      "Meiner Meinung nach ist Mode Kunst.",
+      "Meiner Meinung nach Kunst Mode ist."
+     ],
+     "answer": 2,
+     "feedback": "Meiner Meinung nach est au datif et occupe la première place : le verbe suit immédiatement."
     }
    ],
    "evaluation": {
@@ -2772,6 +3355,10 @@
     {
      "verbe": "Commander",
      "contenu": "et réclamer poliment"
+    },
+    {
+     "verbe": "Repérer",
+     "contenu": "les stratégies d’une publicité et les critiquer"
     }
    ],
    "situation": "Un élève de terminale à Bondoukou économise depuis six mois pour un téléphone neuf, alors que le sien fonctionne encore. Ses amis débattent : achète-t-il par besoin, par plaisir ou pour ressembler aux autres ? Pour discuter des buts en allemand, il faut choisir entre um … zu et damit.",
@@ -2981,6 +3568,114 @@
      ]
     },
     {
+     "title": "Communiquer : comprendre les stratégies publicitaires",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Le lexique de la publicité",
+       "rows": [
+        [
+         "Deutsch",
+         "Français"
+        ],
+        [
+         "die Werbung / werben für",
+         "la publicité / faire de la publicité pour"
+        ],
+        [
+         "der Werbespruch",
+         "le slogan"
+        ],
+        [
+         "der Käufer, die Käuferin",
+         "l’acheteur, l’acheteuse"
+        ],
+        [
+         "das Sonderangebot",
+         "l’offre spéciale"
+        ],
+        [
+         "die Marke",
+         "la marque"
+        ],
+        [
+         "jemanden beeinflussen",
+         "influencer quelqu’un"
+        ],
+        [
+         "versprechen (verspricht)",
+         "promettre"
+        ],
+        [
+         "etwas übertreiben",
+         "exagérer quelque chose"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Cinq stratégies",
+       "rows": [
+        [
+         "Strategie",
+         "Beispiel",
+         "Was wirkt?"
+        ],
+        [
+         "ein Star",
+         "Ein Sänger trägt die Schuhe.",
+         "die Bewunderung (l’admiration)"
+        ],
+        [
+         "die Angst",
+         "Ohne diese Creme altern Sie!",
+         "die Unsicherheit (le manque d’assurance)"
+        ],
+        [
+         "der Zeitdruck",
+         "Nur heute!",
+         "die Eile (la hâte)"
+        ],
+        [
+         "die Gruppe",
+         "Alle haben es schon!",
+         "der Wunsch dazuzugehören"
+        ],
+        [
+         "der Preis",
+         "9 999 statt 10 000 Francs",
+         "Der Preis scheint kleiner."
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Analyser une publicité",
+       "items": [
+        "Nomme le produit et la marque : Die Werbung ist für…",
+        "Décris l’image et le slogan.",
+        "Dis à qui elle s’adresse : Sie richtet sich an…",
+        "Trouve la stratégie, puis ce qui manque : prix réel, qualité, danger.",
+        "Donne ton avis : Ich finde die Werbung…, weil…"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Analyser un slogan inventé",
+       "text": "Analysiere: « Nur heute: Das Handy Sola! Alle deine Freunde haben es schon. »",
+       "items": [
+        "Nur heute crée une hâte : c’est le Zeitdruck.",
+        "Alle deine Freunde joue sur le groupe.",
+        "Satz: Die Werbung will, dass wir schnell kaufen, ohne nachzudenken."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Werben für + accusatif : faire de la publicité pour. Bewerben (sich) um + accusatif : poser sa candidature à."
+      }
+     ]
+    },
+    {
      "title": "Écrire : argumenter sur la consommation",
      "blocks": [
       {
@@ -3013,7 +3708,8 @@
     "Ohne … zu : sans faire ; statt … zu : au lieu de faire.",
     "Zu se glisse dans le verbe séparable : auszugeben, einzukaufen.",
     "Damit et ohne dass rejettent le verbe conjugué à la fin.",
-    "Ich hätte gern + accusatif : commande polie."
+    "Ich hätte gern + accusatif : commande polie.",
+    "Werben für, sich richten an + accusatif."
    ],
    "glossaire": [
     {
@@ -3027,6 +3723,10 @@
     {
      "mot": "Gebraucht",
      "sens": "D’occasion ; ne pas confondre avec brauchen, avoir besoin."
+    },
+    {
+     "mot": "Zielgruppe",
+     "sens": "Public visé par une publicité."
     }
    ],
    "exercices": [
@@ -3182,6 +3882,46 @@
       "Heute vergleiche ich zuerst die Preise.",
       "Statt jede Mode mitzumachen, kaufe ich Dinge, die lange halten.",
       "Vérifie : auszusehen, nachzudenken, mitzumachen ; damit + verbe à la fin."
+     ]
+    },
+    {
+     "id": "allemand-konsum-14",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "« Nur noch zwei Stunden! » Welche Strategie benutzt diese Werbung?",
+     "options": [
+      "einen Star",
+      "den Zeitdruck",
+      "die Qualität",
+      "die Tradition"
+     ],
+     "answer": 1,
+     "feedback": "La publicité presse l’acheteur : Zeitdruck = pression du temps."
+    },
+    {
+     "id": "allemand-konsum-15",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec une préposition de trois lettres : Der Sänger wirbt ___ eine neue Marke.",
+     "answer": "für",
+     "feedback": "Werben für + accusatif = faire de la publicité pour."
+    },
+    {
+     "id": "allemand-konsum-16",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Erfinde eine Werbung für ein Schulheft und analysiere sie in sechs Sätzen: Produkt, Slogan, Zielgruppe, Strategie, fehlende Information, deine Meinung.",
+     "solution": [
+      "Die Werbung ist für das Heft « Baobab ».",
+      "Der Slogan heißt: « Mit Baobab schreibst du Geschichte! »",
+      "Die Werbung richtet sich an Schülerinnen und Schüler.",
+      "Sie benutzt einen Star, denn ein Fußballspieler schreibt in das Heft.",
+      "Der Preis und die Zahl der Seiten fehlen.",
+      "Ich finde den Slogan lustig, aber das Heft macht niemanden berühmt.",
+      "Vérifie : richtet sich an + accusatif, denn sans inversion."
      ]
     }
    ],
