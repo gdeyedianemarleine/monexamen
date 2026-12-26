@@ -89,9 +89,16 @@ class _ExploreState extends State<_Explore> {
               child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
+                    if (widget.kind != 'Jeux')
+                      TextButton.icon(
+                          onPressed: () => widget.open('Bibliothèque'),
+                          style: TextButton.styleFrom(
+                              padding: const EdgeInsets.only(right: 10)),
+                          icon: const Icon(Icons.arrow_back_rounded, size: 20),
+                          label: const Text('Revenir à la bibliothèque')),
                     Row(children: [
                       Expanded(
-                          child: Text('Explorer',
+                          child: Text(widget.kind == 'Cours' ? 'Leçons' : 'Explorer',
                               style:
                                   Theme.of(context).textTheme.headlineSmall)),
                       TextButton.icon(
