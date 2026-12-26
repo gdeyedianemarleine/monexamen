@@ -661,7 +661,8 @@ enum Joker {
 }
 
 class _QuizState extends _BookState<GrandQuiz> with _AskPlay<GrandQuiz> {
-  static const stage = quizLength ~/ 3, needed = 3;
+  late final stage = quizLength(pack.asks.length) ~/ 3;
+  late final needed = stage ~/ 2 + 1;
   final used = <Joker>{};
   Set<String> removed = {};
   bool hinted = false, landing = false;

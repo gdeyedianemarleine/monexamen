@@ -246,9 +246,13 @@ void main() {
     test('Quiz et duel : longueur, niveaux, réserve, équité', () {
       for (int seed = 0; seed < 200; seed++) {
         final (quiz, spare) = dealQuiz(Random(seed), pack.asks);
-        expect(quiz, hasLength(quizLength));
-        expect(quiz.toSet(), hasLength(quizLength));
-        expect(spare, hasLength(pack.asks.length - quizLength));
+        final length = quizLength(pack.asks.length);
+        expect(quiz, hasLength(length));
+        expect(quiz.toSet(), hasLength(length));
+        expect(spare, hasLength(pack.asks.length - length));
+        final (small, extra) =
+            dealQuiz(Random(seed), pack.asks.take(quizLeast).toList());
+        expect([small.length, extra.length], [9, 1]);
         final levels = quiz.map((a) => a.level).toList();
         expect(levels, List.of(levels)..sort());
         final (duel, _) = dealDuel(Random(seed), pack.choices, 6);
@@ -498,7 +502,7 @@ void main() {
       await press(t, 'Commencer');
       final dynamic s = state<GrandQuiz>(t);
       bool half = false, hint = false;
-      for (int i = 0; i < quizLength; i++) {
+      for (int i = 0; i < quizLength(pack.asks.length); i++) {
         Ask a = s.ask;
         if (i == 0) {
           await press(t, 'Passer');
@@ -527,7 +531,11 @@ void main() {
           await reply(t, s, i < 5 || i > 7);
         }
         expect(find.text(a.note), findsOneWidget);
-        await press(t, i == quizLength - 1 ? 'Voir mon bilan' : 'Continuer');
+        await press(
+            t,
+            i == quizLength(pack.asks.length) - 1
+                ? 'Voir mon bilan'
+                : 'Continuer');
         if (i == 4) expect(find.text('Palier 1 franchi !'), findsOneWidget);
         if (i == 9) expect(find.text('Palier 2 à reprendre'), findsOneWidget);
         if (i == 4 || i == 9) await press(t, 'Continuer le quiz');
@@ -735,7 +743,7 @@ void main() {
       final short = BookPack(book, '', chosen);
       expect(
           find.text(
-              'Il faut 17 questions corrigées. Ce chapitre en a ${short.asks.length}.'),
+              'Il faut $quizLeast questions corrigées. Ce chapitre en a ${short.asks.length}.'),
           findsOneWidget);
       expect(find.text('3 méthodes disponibles'), findsOneWidget);
       await tap(t, find.text('Le Grand Quiz'));
@@ -836,10 +844,14 @@ void main() {
         await open(GrandQuiz(pack: pack, random: r));
         await press(t, 'Commencer');
         s = state<GrandQuiz>(t);
-        for (int i = 0; i < quizLength; i++) {
+        for (int i = 0; i < quizLength(pack.asks.length); i++) {
           if (i < 3) await targets();
           await reply(t, s, i.isEven);
-          await press(t, i == quizLength - 1 ? 'Voir mon bilan' : 'Continuer');
+          await press(
+              t,
+              i == quizLength(pack.asks.length) - 1
+                  ? 'Voir mon bilan'
+                  : 'Continuer');
           if (i == 4 || i == 9) await press(t, 'Continuer le quiz');
         }
 

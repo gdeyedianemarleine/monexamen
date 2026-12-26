@@ -37,10 +37,11 @@ class Recipe {
 
 const askLevels = ['Fixation', 'Renforcement', 'Approfondissement'];
 const sprintLeast = 8, termLeast = 4, recipeLeast = 2, duelLeast = 8;
-const quizLength = 15;
 
-/// Deux questions de réserve, pour le joker et une interruption.
-const quizLeast = quizLength + 2;
+/// Quinze questions pour un livre, neuf quand un chapitre en a moins de 17 :
+/// il reste toujours une réserve pour le joker ou une interruption.
+int quizLength(int available) => available >= 17 ? 15 : 9;
+const quizLeast = 10;
 
 List<Book> booksFor(List<Book> books, String level, String series) => [
       for (final b in books)
@@ -202,15 +203,16 @@ List<Ask> dealAsks(math.Random r, List<Ask> bank) {
   return [...first, ...later];
 }
 
-/// Quinze questions de difficulté croissante, cinq par niveau si possible,
+/// Questions de difficulté croissante, autant par niveau si possible,
 /// puis la réserve.
 (List<Ask>, List<Ask>) dealQuiz(math.Random r, List<Ask> bank) {
   final deck = dealAsks(r, bank), chosen = <Ask>[];
+  final length = quizLength(bank.length);
   for (final level in const [1, 2, 3]) {
-    chosen.addAll(deck.where((a) => a.level == level).take(quizLength ~/ 3));
+    chosen.addAll(deck.where((a) => a.level == level).take(length ~/ 3));
   }
   for (final a in deck) {
-    if (chosen.length == quizLength) break;
+    if (chosen.length == length) break;
     if (!chosen.contains(a)) chosen.add(a);
   }
   return (

@@ -110,7 +110,7 @@ class _BookGamesState extends State<BookGames> with _Session<BookGames> {
           art: _Art.steps,
           name: 'Le Grand Quiz',
           goal:
-              '15 questions, 3 paliers et 3 jokers, 30 secondes par question.',
+              '${quizLength(p.asks.length)} questions, 3 paliers et 3 jokers, 30 secondes par question.',
           have: p.asks.length,
           need: quizLeast,
           what: 'question corrigée',
