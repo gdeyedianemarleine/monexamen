@@ -2246,20 +2246,24 @@
      "contenu": "les indices de personne, de lieu et de temps"
     },
     {
-     "verbe": "Distinguer",
-     "contenu": "énoncé ancré et énoncé coupé de la situation"
-    },
-    {
      "verbe": "Repérer",
      "contenu": "modalisateurs, vocabulaire affectif et évaluatif"
     },
     {
      "verbe": "Dégager",
-     "contenu": "l’opinion d’un auteur"
+     "contenu": "et exprimer une opinion"
+    },
+    {
+     "verbe": "Employer",
+     "contenu": "les connecteurs logiques selon leur valeur"
     },
     {
      "verbe": "Expliquer",
      "contenu": "polysémie, sens figuré, connotation, champs lexical et sémantique"
+    },
+    {
+     "verbe": "Utiliser",
+     "contenu": "un vocabulaire précis et varié"
     }
    ],
    "situation": "Deux journaux de Daloa rendent compte du même concert. Le premier écrit : « Le chanteur est monté sur scène à 21 h. » Le second : « Notre idole a enfin daigné paraître ! » Le fait est le même. Quels mots trahissent celui qui écrit ?",
@@ -2477,13 +2481,94 @@
        "text": "Deux synonymes ne sont presque jamais interchangeables. « Demeure » est plus noble que « maison »."
       }
      ]
+    },
+    {
+     "title": "Relier ses idées : les connecteurs logiques",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Connecteur logique",
+       "text": "Mot ou expression qui montre le lien entre deux idées. Il peut être une conjonction, un adverbe ou une locution."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lien et ses connecteurs",
+       "rows": [
+        [
+         "Lien",
+         "Connecteurs",
+         "Valeur"
+        ],
+        [
+         "addition",
+         "de plus, en outre, non seulement… mais encore",
+         "renforcer"
+        ],
+        [
+         "cause",
+         "car, parce que, puisque, en effet",
+         "expliquer, prouver"
+        ],
+        [
+         "conséquence",
+         "donc, c’est pourquoi, si bien que",
+         "montrer un résultat"
+        ],
+        [
+         "opposition",
+         "mais, cependant, en revanche",
+         "contredire, nuancer"
+        ],
+        [
+         "concession",
+         "certes… mais, bien que, quoique",
+         "admettre, puis répondre"
+        ],
+        [
+         "illustration",
+         "par exemple, ainsi, notamment",
+         "rendre concret"
+        ],
+        [
+         "conclusion",
+         "en somme, ainsi, finalement",
+         "faire le bilan"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "« Parce que » ou « puisque » ?",
+       "text": "Compare « Il reste parce qu’il pleut » et « Reste, puisqu’il pleut ».",
+       "items": [
+        "« Parce que » apporte une cause nouvelle : on répond à « pourquoi ? ».",
+        "« Puisque » s’appuie sur une cause déjà connue ou évidente pour les deux personnes.",
+        "Dans un débat, « puisque » présente un argument comme admis : c’est une force, mais aussi un piège."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Relier deux idées",
+       "text": "« Le marché est loin. Les habitantes y vont à pied. » Relie ces phrases de deux façons.",
+       "items": [
+        "Concession : « Bien que le marché soit loin, les habitantes y vont à pied. » On admire leur effort.",
+        "Opposition : « Le marché est loin ; cependant, les habitantes y vont à pied. »",
+        "Attention au mode : « bien que » demande le subjonctif."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un connecteur ne crée pas le lien. Si la seconde idée ne découle pas de la première, « donc » sonne faux."
+      }
+     ]
     }
    ],
    "retenir": [
     "« Je, ici, maintenant » ancrent un énoncé dans la situation.",
     "Une opinion peut se lire dans un seul adjectif ou un seul verbe.",
     "La dénotation est commune à tous ; la connotation dépend du contexte et de la culture.",
-    "Champ lexical : plusieurs mots, un thème. Champ sémantique : un mot, plusieurs sens."
+    "Champ lexical : plusieurs mots, un thème. Champ sémantique : un mot, plusieurs sens.",
+    "Un connecteur se choisit selon le lien réel entre les idées."
    ],
    "glossaire": [
     {
@@ -2591,6 +2676,33 @@
      "points": 1,
      "answer": 1,
      "feedback": "La durée se vérifie. Un jugement apparaîtrait dans « deux longues heures » ou « à peine deux heures »."
+    },
+    {
+     "id": "fr-enonciation-sens-12",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "« … la pluie menace, le match aura lieu. » Quel connecteur convient avec l’indicatif « menace » ?",
+     "points": 2,
+     "options": [
+      "Bien que",
+      "Même si",
+      "Si bien que"
+     ],
+     "answer": 1,
+     "feedback": "« Même si » exprime la concession et se construit ici avec l’indicatif. « Bien que » demanderait le subjonctif et « si bien que » introduit une conséquence."
+    },
+    {
+     "id": "fr-enonciation-sens-13",
+     "niveau": 2,
+     "kind": "open",
+     "text": "Écris trois phrases sur le bruit en ville. Emploie un connecteur de cause, un de concession et un de conséquence.",
+     "points": 6,
+     "solution": [
+      "Exemple : « Le bruit fatigue, car il empêche de dormir. »",
+      "« Certes, une ville vivante fait du bruit, mais la nuit doit rester calme. »",
+      "« C’est pourquoi les chantiers devraient s’arrêter le soir. »",
+      "Vérifie que chaque connecteur correspond au lien voulu."
+     ]
     },
     {
      "id": "fr-enonciation-sens-9",
@@ -2953,6 +3065,32 @@
        ]
       },
       {
+       "type": "tableau",
+       "title": "Construire autrement",
+       "rows": [
+        [
+         "Figure",
+         "Principe",
+         "Exemple"
+        ],
+        [
+         "parallélisme",
+         "même construction répétée",
+         "Le jour fatigue, la nuit repose."
+        ],
+        [
+         "chiasme",
+         "termes disposés en croix, A B B A",
+         "Il faut manger pour vivre, et non vivre pour manger."
+        ],
+        [
+         "énumération",
+         "suite de termes de même nature",
+         "des cris, des pas, des rires"
+        ]
+       ]
+      },
+      {
        "type": "exemple",
        "title": "Distinguer euphémisme et litote",
        "text": "Compare « Il s’est éteint » et « Je ne te déteste pas ».",
@@ -3004,6 +3142,42 @@
          "discours",
          "passé composé, futur",
          "fait passé ou à venir vu d’aujourd’hui"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Modes et aspects",
+       "rows": [
+        [
+         "Notion",
+         "Ce qu’elle montre",
+         "Exemple"
+        ],
+        [
+         "indicatif",
+         "un fait posé comme réel",
+         "Il vient."
+        ],
+        [
+         "subjonctif",
+         "un fait souhaité, craint, douteux",
+         "Je veux qu’il vienne."
+        ],
+        [
+         "conditionnel",
+         "une hypothèse, une information non sûre",
+         "Il viendrait demain."
+        ],
+        [
+         "aspect accompli",
+         "l’action est terminée",
+         "Il a mangé."
+        ],
+        [
+         "aspect inaccompli",
+         "l’action est en cours",
+         "Il mangeait."
         ]
        ]
       },
@@ -3213,6 +3387,19 @@
       "Procédé 1 : la personnification du vélo, « héroïque », en fait un soldat.",
       "Procédé 2 : le vocabulaire de la guerre, « trois guerres », « champ d’honneur », crée un décalage.",
       "Effet : on sourit, mais on sent aussi la tendresse pour le vieux vélo et une critique des routes."
+     ]
+    },
+    {
+     "id": "fr-tonalites-figures-12",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Écris un court récit de quatre phrases sur une panne de courant, dans une tonalité fantastique. Emploie l’imparfait, le passé simple et une figure de style, puis nomme-la.",
+     "points": 6,
+     "solution": [
+      "Exemple : « La cour dormait dans le noir. Soudain, la lampe débranchée s’alluma. Son œil jaune me suivit jusqu’à la porte. Avais-je rêvé ? »",
+      "Imparfait : « dormait », pour le décor. Passé simple : « s’alluma », « suivit », pour les faits.",
+      "Figure : « Son œil jaune » personnifie la lampe.",
+      "Tonalité : un fait inexplicable et le doute final."
      ]
     }
    ],
