@@ -33,6 +33,14 @@
     {
      "verbe": "Proposer",
      "contenu": "des recours et des actions utiles"
+    },
+    {
+     "verbe": "Adopter",
+     "contenu": "une attitude respectueuse envers ses parents"
+    },
+    {
+     "verbe": "Argumenter",
+     "contenu": "en faveur de l’égalité entre filles et garçons dans la famille"
     }
    ],
    "situation": "À Sinfra, Rokia, 13 ans, a cessé d’aller en classe pour vendre de l’eau au carrefour. Son père dit : « Je suis son père, je décide. » Sa tante répond : « Avoir l’autorité, c’est aussi avoir des devoirs. » Que doivent les parents à leur enfant ?",
@@ -228,13 +236,86 @@
        "text": "Un droit ne se perd pas comme une récompense. On ne prive pas un enfant de soins ou de nourriture pour le punir."
       }
      ]
+    },
+    {
+     "title": "Épanouissement et bonnes attitudes en famille",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "L’enfant ne vit pas seulement de nourriture et de soins. Il a besoin d’affection, d’écoute, de jeux et de repos. Le droit au repos et aux loisirs figure dans la Convention relative aux droits de l’enfant."
+      },
+      {
+       "type": "tableau",
+       "title": "Ce que gagne chacun quand les devoirs sont remplis",
+       "rows": [
+        [
+         "Pour",
+         "Effet"
+        ],
+        [
+         "L’enfant",
+         "confiance, santé, réussite scolaire"
+        ],
+        [
+         "La famille",
+         "dialogue, respect, entraide"
+        ],
+        [
+         "La société",
+         "citoyens instruits, moins de violence et de délinquance"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Les attitudes de l’enfant envers ses parents",
+       "rows": [
+        [
+         "Attitude",
+         "Exemple"
+        ],
+        [
+         "Respect",
+         "parler sans insulter, même en cas de désaccord"
+        ],
+        [
+         "Reconnaissance",
+         "remercier pour un effort"
+        ],
+        [
+         "Participation",
+         "aider selon son âge et ses forces"
+        ],
+        [
+         "Dialogue",
+         "expliquer un problème au bon moment"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Filles et garçons ont les mêmes droits. Des parents ne doivent pas réserver l’école aux fils et les tâches aux filles."
+      },
+      {
+       "type": "exemple",
+       "title": "Traiter une situation",
+       "text": "Un père achète un livre à son fils et charge sa fille de toute la vaisselle, alors qu’elle a une composition. Que faire ?",
+       "items": [
+        "La fille perd du temps d’étude : son droit à l’éducation est touché.",
+        "Le partage dépend du sexe, donc il est injuste.",
+        "Solution : répartir la vaisselle entre les deux enfants et prévoir un temps d’étude pour chacun.",
+        "La fille peut en parler calmement, avec l’aide d’un autre adulte si besoin."
+       ]
+      }
+     ]
     }
    ],
    "retenir": [
     "Les parents doivent nourrir, soigner, éduquer, protéger et écouter leur enfant.",
     "À chaque droit de l’enfant correspond un devoir des adultes.",
     "L’autorité parentale s’exerce dans l’intérêt de l’enfant, sans violence.",
-    "L’école, le centre social et le centre de santé peuvent aider une famille."
+    "L’école, le centre social et le centre de santé peuvent aider une famille.",
+    "Des devoirs bien remplis aident l’enfant à s’épanouir et servent toute la société."
    ],
    "glossaire": [
     {
@@ -298,6 +379,20 @@
      "feedback": "Les pesticides peuvent l’empoisonner. Les deux autres tâches sont adaptées et sans danger particulier."
     },
     {
+     "id": "edhc-parents-13",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel geste montre une bonne attitude d’un enfant envers ses parents ?",
+     "points": 1,
+     "options": [
+      "Obéir même si l’ordre met sa vie en danger",
+      "Cacher une convocation de l’école",
+      "Expliquer calmement son désaccord"
+     ],
+     "answer": 2,
+     "feedback": "Le respect n’empêche pas de parler. Un ordre dangereux ne doit pas être suivi."
+    },
+    {
      "id": "edhc-parents-5",
      "niveau": 2,
      "kind": "choice",
@@ -357,6 +452,18 @@
      "points": 1,
      "answer": "16",
      "feedback": "La règle concerne les filles et les garçons de 6 à 16 ans."
+    },
+    {
+     "id": "edhc-parents-14",
+     "niveau": 2,
+     "kind": "open",
+     "text": "Une famille de deux enfants scolarisés, une fille et un garçon, confie toutes les tâches à la fille. Propose une organisation plus juste et justifie-la.",
+     "points": 3,
+     "solution": [
+      "On partage les tâches entre les deux enfants, selon leur âge et leur emploi du temps.",
+      "Chacun garde un temps pour étudier et se reposer.",
+      "Les filles et les garçons ont les mêmes droits, dont celui d’étudier."
+     ]
     },
     {
      "id": "edhc-parents-10",
@@ -473,6 +580,14 @@
     {
      "verbe": "Participer",
      "contenu": "à une action de solidarité sûre"
+    },
+    {
+     "verbe": "Adopter",
+     "contenu": "une attitude respectueuse envers le personnel, l’emblème et les dons"
+    },
+    {
+     "verbe": "Argumenter",
+     "contenu": "en faveur du respect des organisations humanitaires"
     }
    ],
    "situation": "Après une inondation dans un quartier d’Abidjan, des volontaires en gilet distribuent de l’eau et des couvertures. Un habitant demande : « Pour quel parti travaillez-vous ? » Un volontaire répond : « Pour aucun. » Qui sont-ils et quelles règles suivent-ils ?",
@@ -667,6 +782,56 @@
        "text": "Ne te rends pas seul dans une zone dangereuse. Une bonne intention ne remplace ni la formation ni la sécurité."
       }
      ]
+    },
+    {
+     "title": "Bien se conduire face aux organisations humanitaires",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Le Comité international de la Croix-Rouge aide aussi à retrouver des proches séparés par une guerre. Il rappelle aux combattants les règles qui protègent les blessés, les prisonniers et les civils : c’est le droit international humanitaire."
+      },
+      {
+       "type": "tableau",
+       "title": "Les attitudes à adopter",
+       "rows": [
+        [
+         "À faire",
+         "À éviter"
+        ],
+        [
+         "respecter le personnel et le laisser passer",
+         "le menacer ou bloquer son véhicule"
+        ],
+        [
+         "respecter l’emblème de la croix rouge ou du croissant rouge",
+         "l’utiliser pour décorer ou pour tromper"
+        ],
+        [
+         "protéger les dons et le matériel",
+         "voler, revendre ou détourner des vivres"
+        ],
+        [
+         "donner des informations exactes",
+         "s’inscrire deux fois pour recevoir plus"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Convaincre un camarade",
+       "text": "Des élèves veulent prendre des cartons de biscuits qu’une ONG a rangés au collège, pour payer une sortie. Que leur réponds-tu ?",
+       "items": [
+        "Ces biscuits sont destinés à des personnes en détresse.",
+        "Les prendre, c’est un vol, et des enfants resteront sans aide.",
+        "L’ONG peut perdre confiance et quitter le collège.",
+        "Pour la sortie, on peut organiser une vente avec l’accord de l’établissement."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "L’emblème de la Croix-Rouge n’est pas un simple dessin de pharmacie. Il protège des vies dans les conflits : son usage est réglementé."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -674,7 +839,8 @@
     "Une ONG est indépendante des États ; l’UNICEF et le HCR appartiennent aux Nations Unies.",
     "L’impartialité donne la priorité aux besoins les plus urgents.",
     "La neutralité interdit de prendre parti dans un conflit.",
-    "Une collecte sérieuse est autorisée, suivie et expliquée."
+    "Une collecte sérieuse est autorisée, suivie et expliquée.",
+    "Respecter le personnel, l’emblème et les dons, c’est protéger les personnes aidées."
    ],
    "glossaire": [
     {
@@ -741,6 +907,20 @@
      "points": 1,
      "answer": "organisation",
      "feedback": "ONG signifie organisation non gouvernementale."
+    },
+    {
+     "id": "edhc-humanitaire-13",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Que fait le Comité international de la Croix-Rouge pour des familles séparées par une guerre ?",
+     "points": 1,
+     "options": [
+      "Il les aide à retrouver leurs proches",
+      "Il leur choisit un nouveau pays",
+      "Il juge les chefs des armées"
+     ],
+     "answer": 0,
+     "feedback": "Le rétablissement des liens familiaux est l’une de ses missions."
     },
     {
      "id": "edhc-humanitaire-5",
@@ -844,6 +1024,19 @@
       "Photos et informations personnelles seulement avec accord.",
       "Bilan présenté à tous les donateurs."
      ]
+    },
+    {
+     "id": "edhc-humanitaire-14",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Des dons destinés à des sinistrés sont revendus au marché. Donne deux conséquences et deux moyens de l’empêcher.",
+     "points": 4,
+     "solution": [
+      "Conséquence : des sinistrés n’ont ni vivres ni couvertures.",
+      "Conséquence : les donateurs perdent confiance.",
+      "Moyen : tenir une liste des entrées et des sorties, contrôlée par deux personnes.",
+      "Moyen : signaler le détournement à l’organisation ou aux autorités."
+     ]
     }
    ],
    "evaluation": {
@@ -916,6 +1109,18 @@
     {
      "verbe": "Prévenir",
      "contenu": "les violences et les grossesses précoces au collège"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "les causes des violences"
+    },
+    {
+     "verbe": "Citer",
+     "contenu": "des textes qui protègent les personnes vulnérables"
+    },
+    {
+     "verbe": "Utiliser",
+     "contenu": "les mécanismes de recours, de la plainte au tribunal"
     }
    ],
    "situation": "Une élève de 4e confie à son amie qu’un adulte de l’entourage la menace. Elle ajoute : « Ne le dis à personne. » L’amie hésite entre garder le secret et demander de l’aide. Que faire ?",
@@ -1118,6 +1323,121 @@
        "text": "Les numéros d’appel peuvent changer. Utilise ceux qui sont affichés par ton établissement ou un service public."
       }
      ]
+    },
+    {
+     "title": "Les causes, les textes et les recours",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Des causes à combattre",
+       "rows": [
+        [
+         "Cause",
+         "Exemple"
+        ],
+        [
+         "Préjugés",
+         "croire qu’une fille vaut moins qu’un garçon"
+        ],
+        [
+         "Abus de pouvoir",
+         "un adulte profite de son autorité"
+        ],
+        [
+         "Pauvreté et dépendance",
+         "une personne n’ose pas quitter celui qui la nourrit"
+        ],
+        [
+         "Conflits et alcool",
+         "la violence augmente et la victime est isolée"
+        ],
+        [
+         "Impunité",
+         "l’auteur pense que personne ne portera plainte"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Instrument juridique",
+       "text": "Texte qui reconnaît des droits et fixe des obligations : convention entre États, Constitution, loi."
+      },
+      {
+       "type": "tableau",
+       "title": "Quelques instruments de protection",
+       "rows": [
+        [
+         "Texte",
+         "Qui ou quoi ?"
+        ],
+        [
+         "Déclaration universelle des droits de l’homme, 1948",
+         "tous les êtres humains"
+        ],
+        [
+         "Convention relative au statut des réfugiés, 1951",
+         "personnes qui fuient une persécution"
+        ],
+        [
+         "Convention contre les discriminations envers les femmes, 1979",
+         "égalité entre femmes et hommes"
+        ],
+        [
+         "Convention relative aux droits de l’enfant, 1989",
+         "personnes de moins de 18 ans"
+        ],
+        [
+         "Constitution ivoirienne de 2016 et lois nationales",
+         "dignité, interdiction de la torture et des mutilations"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Mécanisme de protection",
+       "text": "Moyen concret de faire respecter un droit : service, procédure ou tribunal."
+      },
+      {
+       "type": "figure",
+       "text": "Le recours devant la justice : protéger, porter plainte, enquêter, juger, faire appel si nécessaire.",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Mettre la victime à l’abri et soigner"
+         },
+         {
+          "label": "Porter plainte"
+         },
+         {
+          "label": "Enquête"
+         },
+         {
+          "label": "Jugement du tribunal"
+         },
+         {
+          "label": "Cour d’appel, si nécessaire"
+         }
+        ],
+        "cycle": false
+       }
+      },
+      {
+       "type": "exemple",
+       "title": "Utiliser un instrument et un mécanisme",
+       "text": "Une personne âgée est accusée de sorcellerie, frappée et chassée de chez elle. Que peut-on invoquer et que faire ?",
+       "items": [
+        "Instrument : la Déclaration de 1948 et la Constitution protègent sa dignité et son intégrité.",
+        "Aucune accusation n’autorise à frapper.",
+        "Mécanisme : la mettre à l’abri, la soigner, puis alerter la police ou la gendarmerie.",
+        "Le tribunal pourra juger les auteurs. Le centre social peut l’accompagner."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un texte ne protège pas tout seul. Il faut que quelqu’un parle, que les services agissent et que la justice décide."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -1125,7 +1445,8 @@
     "La victime n’est jamais coupable.",
     "Écoute, crois, puis préviens un adulte sûr ou un service compétent.",
     "Le danger passe avant la promesse de garder un secret.",
-    "La prévention concerne les filles, les garçons et les adultes."
+    "La prévention concerne les filles, les garçons et les adultes.",
+    "Un texte reconnaît un droit ; un recours permet de le faire respecter."
    ],
    "glossaire": [
     {
@@ -1199,6 +1520,20 @@
      "feedback": "Le silence et la peur ne valent pas accord."
     },
     {
+     "id": "edhc-violences-13",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel texte de 1989 protège les droits des personnes de moins de 18 ans ?",
+     "points": 1,
+     "options": [
+      "La Charte des Nations Unies",
+      "La Convention relative aux droits de l’enfant",
+      "La Convention relative au statut des réfugiés"
+     ],
+     "answer": 1,
+     "feedback": "Elle a été adoptée le 20 novembre 1989 par les Nations Unies."
+    },
+    {
      "id": "edhc-violences-5",
      "niveau": 2,
      "kind": "choice",
@@ -1260,6 +1595,20 @@
      "feedback": "La loi date du 23 décembre 1998."
     },
     {
+     "id": "edhc-violences-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Lequel de ces éléments est un mécanisme de protection et non un texte ?",
+     "points": 1,
+     "options": [
+      "La Constitution de 2016",
+      "La Déclaration de 1948",
+      "Le dépôt d’une plainte"
+     ],
+     "answer": 2,
+     "feedback": "La plainte est une démarche concrète. Les deux autres sont des textes."
+    },
+    {
      "id": "edhc-violences-10",
      "niveau": 3,
      "kind": "choice",
@@ -1299,6 +1648,19 @@
       "Lecture chaque jour de classe.",
       "Informations partagées seulement avec ceux qui doivent aider.",
       "Urgence : ne pas attendre la boîte ; aller voir un adulte ou alerter les secours."
+     ]
+    },
+    {
+     "id": "edhc-violences-15",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Une jeune employée de maison de 14 ans est battue par sa patronne. Nomme un texte qui la protège, puis décris les démarches utiles.",
+     "points": 4,
+     "solution": [
+      "La Convention relative aux droits de l’enfant la protège contre les violences et l’exploitation.",
+      "Il faut d’abord la mettre en sécurité et la faire soigner.",
+      "Un adulte alerte la police, la gendarmerie ou le centre social.",
+      "La justice peut ensuite juger l’auteure des coups."
      ]
     }
    ],
@@ -1375,6 +1737,18 @@
     {
      "verbe": "Adopter",
      "contenu": "un comportement pacifique avant et après le vote"
+    },
+    {
+     "verbe": "Énoncer",
+     "contenu": "les règles et les principes d’un parti en démocratie"
+    },
+    {
+     "verbe": "Décrire",
+     "contenu": "le processus électoral avant, pendant et après le vote"
+    },
+    {
+     "verbe": "Argumenter",
+     "contenu": "en faveur du vote et du respect des règles"
     }
    ],
    "situation": "Ton collège élit ses délégués. Une liste distribue des boissons, une autre crie que l’urne est truquée avant même le vote. Quelques élèves pensent rester chez eux. Comment organiser un choix libre que tous puissent accepter ?",
@@ -1579,6 +1953,107 @@
        "text": "Le score se calcule sur les suffrages exprimés, pas sur les inscrits. Lis toujours la règle donnée pour les bulletins blancs et nuls."
       }
      ]
+    },
+    {
+     "title": "Règles des partis et déroulement d’un scrutin",
+     "blocks": [
+      {
+       "type": "liste",
+       "title": "Des règles pour les partis",
+       "items": [
+        "Respecter la Constitution et les lois.",
+        "S’ouvrir à tous les citoyens, sans distinction d’ethnie, de religion ou de région.",
+        "Avoir des statuts, des dirigeants et des comptes suivis.",
+        "Refuser la violence et les milices.",
+        "Accepter le verdict des urnes et les voies de recours."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Des mots pour situer les partis",
+       "rows": [
+        [
+         "Mot",
+         "Idée souvent défendue"
+        ],
+        [
+         "Gauche",
+         "réduire les inégalités, avec un rôle fort de l’État"
+        ],
+        [
+         "Droite",
+         "initiative privée, ordre et traditions"
+        ],
+        [
+         "Centre",
+         "position intermédiaire, recherche de compromis"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Ce classement simplifie. Un parti peut mélanger plusieurs idées et changer. Lis son programme avant de le juger."
+      },
+      {
+       "type": "tableau",
+       "title": "Se conduire en citoyen face aux partis",
+       "rows": [
+        [
+         "Attitude responsable",
+         "Attitude à refuser"
+        ],
+        [
+         "écouter plusieurs programmes",
+         "suivre un parti pour de l’argent"
+        ],
+        [
+         "accepter que son voisin pense autrement",
+         "déchirer des affiches ou insulter"
+        ],
+        [
+         "vérifier une information",
+         "relayer une rumeur"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Avant, pendant et après le vote",
+       "rows": [
+        [
+         "Moment",
+         "Actions"
+        ],
+        [
+         "Avant",
+         "s’inscrire, vérifier la liste, retirer sa carte, écouter les programmes"
+        ],
+        [
+         "Pendant",
+         "présenter sa pièce, prendre les bulletins, choisir dans l’isoloir, voter, signer, marquer son doigt à l’encre"
+        ],
+        [
+         "Après",
+         "dépouillement public, procès-verbal, annonce, recours éventuels, résultat définitif"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Voter permet de choisir ses dirigeants, de contrôler leur action et de les remplacer dans la paix. Ne pas voter, c’est laisser les autres décider."
+      },
+      {
+       "type": "exemple",
+       "title": "Convaincre de participer",
+       "text": "Des élèves refusent l’élection du président de promotion, car ils craignent la fraude. Que leur proposes-tu ?",
+       "items": [
+        "Demander des règles claires : liste des électeurs, urne vide montrée à tous, vote secret.",
+        "Désigner un observateur pour chaque candidat.",
+        "Compter les bulletins devant tous et signer un procès-verbal.",
+        "Participer et surveiller est plus efficace que s’absenter."
+       ]
+      }
+     ]
     }
    ],
    "retenir": [
@@ -1586,7 +2061,8 @@
     "Le suffrage est universel, libre, égal et secret.",
     "Participation = votants ÷ inscrits × 100.",
     "Le score se calcule sur les suffrages exprimés.",
-    "Un résultat se conteste devant l’autorité compétente, pas dans la rue par la violence."
+    "Un résultat se conteste devant l’autorité compétente, pas dans la rue par la violence.",
+    "Un scrutin crédible se prépare, se déroule et se contrôle selon des règles connues."
    ],
    "glossaire": [
     {
@@ -1655,6 +2131,20 @@
      "feedback": "La richesse, le métier ou le diplôme ne donnent pas une voix supplémentaire."
     },
     {
+     "id": "edhc-partis-scrutin-14",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "À quel moment du scrutin a lieu le dépouillement ?",
+     "points": 1,
+     "options": [
+      "Avant l’ouverture du bureau",
+      "Pendant la campagne",
+      "Après la clôture du vote"
+     ],
+     "answer": 2,
+     "feedback": "On compte publiquement les bulletins quand le vote est terminé."
+    },
+    {
      "id": "edhc-partis-scrutin-5",
      "niveau": 2,
      "kind": "gap",
@@ -1710,6 +2200,15 @@
      "feedback": "Elle a plus de voix que les autres, mais moins de la moitié."
     },
     {
+     "id": "edhc-partis-scrutin-15",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Un parti politique peut réserver ses postes de direction aux fidèles d’une seule religion.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "La Constitution interdit les partis fondés sur une base religieuse, ethnique, tribale ou régionale."
+    },
+    {
      "id": "edhc-partis-scrutin-10",
      "niveau": 3,
      "kind": "choice",
@@ -1763,6 +2262,18 @@
       "Moyens et date indiqués, sans cadeau en échange des voix.",
       "Respect des autres candidats.",
       "Exemple : « Quel que soit le résultat, je félicite l’élu et je participe. »"
+     ]
+    },
+    {
+     "id": "edhc-partis-scrutin-16",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Donne trois règles qui rendent l’élection d’un délégué de classe crédible et explique l’utilité de chacune.",
+     "points": 3,
+     "solution": [
+      "Une liste des électeurs empêche de voter deux fois.",
+      "Le vote secret évite les pressions.",
+      "Le dépouillement public permet à chacun de vérifier le compte."
      ]
     }
    ],
@@ -1838,6 +2349,14 @@
     {
      "verbe": "Refuser",
      "contenu": "la justice privée"
+    },
+    {
+     "verbe": "Décrire",
+     "contenu": "le rôle des institutions juridictionnelles et consultatives"
+    },
+    {
+     "verbe": "Adopter",
+     "contenu": "un comportement responsable face aux institutions"
     }
    ],
    "situation": "Au marché de Bouaflé, un jeune est accusé d’avoir volé un téléphone. Des passants veulent le frapper « pour faire justice ». Un commerçant s’interpose et appelle la police. Pourquoi a-t-il raison, et que doit-il se passer ensuite ?",
@@ -2037,6 +2556,61 @@
        "text": "Faire appel ne veut pas dire se venger ni recommencer sans fin. On demande à une cour de réexaminer l’affaire, dans un délai fixé."
       }
      ]
+    },
+    {
+     "title": "Des institutions de la République à connaître et à respecter",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Trois institutions citées dans le programme",
+       "rows": [
+        [
+         "Institution",
+         "Rôle"
+        ],
+        [
+         "Cour suprême",
+         "jusqu’à la réforme, elle regroupait les plus hautes juridictions ; ses missions reviennent à la Cour de cassation, au Conseil d’État et à la Cour des comptes"
+        ],
+        [
+         "Conseil constitutionnel",
+         "contrôle les lois, l’élection présidentielle et celle des parlementaires"
+        ],
+        [
+         "Conseil économique, social, environnemental et culturel",
+         "donne des avis au pouvoir sur des projets ; il ne juge pas et ne vote pas la loi"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Des livres anciens parlent encore de la Cour suprême et du Conseil économique et social. Vérifie toujours la date : les institutions ont changé avec la Constitution de 2016 et sa révision de 2020."
+      },
+      {
+       "type": "liste",
+       "title": "Se conduire de façon responsable",
+       "items": [
+        "Respecter les personnes qui représentent ces institutions.",
+        "Obéir aux décisions de justice et utiliser les recours prévus.",
+        "Critiquer une décision avec des arguments, sans menace ni insulte.",
+        "Protéger leurs bâtiments et leurs documents."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Juger ou donner un avis ?",
+       "text": "Un gouvernement prépare un projet sur la protection des lacs. Il demande l’avis du Conseil économique, social, environnemental et culturel. L’avis est défavorable. Le projet est-il annulé ?",
+       "items": [
+        "Ce Conseil est consultatif : il éclaire la décision.",
+        "Il ne rend pas un jugement.",
+        "Le gouvernement peut corriger son projet ou le garder, puis le Parlement discute la loi."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Respecter les institutions préserve la paix : les désaccords se règlent par le droit et non par la force."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -2044,7 +2618,8 @@
     "Toute personne accusée est présumée innocente jusqu’à sa condamnation définitive.",
     "La cour d’appel réexamine une affaire ; la Cour de cassation vérifie l’application de la loi.",
     "Le Conseil constitutionnel contrôle les lois, la Cour des comptes l’argent public.",
-    "Nul n’a le droit de se faire justice soi-même."
+    "Nul n’a le droit de se faire justice soi-même.",
+    "Un conseil consultatif donne un avis ; une juridiction rend une décision."
    ],
    "glossaire": [
     {
@@ -2111,6 +2686,21 @@
      "points": 1,
      "answer": "appel",
      "feedback": "La cour d’appel réexamine alors les faits et l’application de la loi."
+    },
+    {
+     "id": "edhc-justice-13",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quelle institution donne des avis sans rendre de jugement ?",
+     "points": 1,
+     "options": [
+      "Le Conseil économique, social, environnemental et culturel",
+      "Le tribunal de première instance",
+      "La cour d’appel",
+      "La Cour de cassation"
+     ],
+     "answer": 0,
+     "feedback": "Il représente différentes activités du pays et il est consultatif."
     },
     {
      "id": "edhc-justice-5",
@@ -2218,6 +2808,18 @@
       "La lenteur est un vrai problème, mais elle ne justifie pas les coups.",
       "Solution : plainte avec preuves, médiation pour un petit litige ou recours au tribunal."
      ]
+    },
+    {
+     "id": "edhc-justice-14",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Des élèves veulent boycotter la visite d’un responsable d’institution parce qu’ils n’aiment pas une décision récente. Propose une réaction plus responsable.",
+     "points": 3,
+     "solution": [
+      "Ils peuvent assister à la visite et poser une question polie.",
+      "Ils peuvent écrire une lettre avec des arguments.",
+      "Critiquer une décision est permis ; insulter une personne ou perturber une cérémonie n’aide pas à dialoguer."
+     ]
     }
    ],
    "evaluation": {
@@ -2293,6 +2895,22 @@
     {
      "verbe": "Suivre",
      "contenu": "un matériel collectif avec un inventaire"
+    },
+    {
+     "verbe": "Distinguer",
+     "contenu": "les modes de recouvrement de l’impôt"
+    },
+    {
+     "verbe": "Associer",
+     "contenu": "une infraction fiscale et le type de sanction"
+    },
+    {
+     "verbe": "Respecter",
+     "contenu": "les délais légaux de paiement"
+    },
+    {
+     "verbe": "Appliquer",
+     "contenu": "des règles de gestion rationnelle des biens publics"
     }
    ],
    "situation": "Au lycée voisin, des robinets neufs ont été arrachés. « Ce n’est à personne », dit un élève. Son camarade répond : « Nos parents les ont payés. » Comment un robinet de l’école peut-il avoir été payé par tout le monde ?",
@@ -2488,6 +3106,161 @@
        "text": "« Public » ne veut pas dire « sans propriétaire ». Un bien public appartient à la collectivité et sa dégradation est punie."
       }
      ]
+    },
+    {
+     "title": "Payer à temps : recouvrement, infractions et sanctions",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Recouvrement",
+       "text": "Ensemble des actions qui permettent à l’administration de percevoir l’impôt."
+      },
+      {
+       "type": "tableau",
+       "title": "Les modes de recouvrement",
+       "rows": [
+        [
+         "Mode",
+         "Ce qui se passe"
+        ],
+        [
+         "Spontané",
+         "le contribuable déclare et paie de lui-même, à la date prévue"
+        ],
+        [
+         "Sur avis",
+         "l’administration calcule et envoie un avis avec un montant et une date"
+        ],
+        [
+         "Amiable",
+         "en cas de retard, elle rappelle et peut accorder un délai"
+        ],
+        [
+         "Forcé",
+         "si la personne refuse encore, la loi permet des saisies"
+        ]
+       ]
+      },
+      {
+       "type": "figure",
+       "text": "Du paiement volontaire à la contrainte.",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Déclarer"
+         },
+         {
+          "label": "Payer dans le délai"
+         },
+         {
+          "label": "Rappel en cas de retard"
+         },
+         {
+          "label": "Recouvrement forcé"
+         }
+        ],
+        "cycle": false
+       }
+      },
+      {
+       "type": "tableau",
+       "title": "Infractions et sanctions",
+       "rows": [
+        [
+         "Infraction",
+         "Sanction possible"
+        ],
+        [
+         "Déclaration ou paiement en retard",
+         "pénalité ajoutée à la somme due"
+        ],
+        [
+         "Fausse déclaration, ventes cachées",
+         "majoration de l’impôt, amende"
+        ],
+        [
+         "Fraude grave et volontaire",
+         "poursuites pénales : amende, voire prison"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une sanction fiscale est une somme décidée par l’administration. Une sanction pénale est prononcée par un tribunal. Les taux et les dates changent : on les vérifie au centre des impôts."
+      },
+      {
+       "type": "liste",
+       "title": "Pourquoi respecter les délais ?",
+       "items": [
+        "On évite les pénalités.",
+        "L’État peut payer à temps les salaires et les travaux.",
+        "Le pays dépend moins des emprunts et décide plus librement."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Conseiller une commerçante",
+       "text": "Taux fictif. Une commerçante doit 60 000 F. Elle paie en retard et la pénalité est de 10 %. Combien paie-t-elle ? Que lui conseiller ?",
+       "items": [
+        "Pénalité : 60 000 × 10 ÷ 100 = 6 000 F.",
+        "Total : 60 000 + 6 000 = 66 000 F.",
+        "Conseil : aller au centre des impôts dès l’avis reçu et demander un délai en cas de difficulté."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Gérer les biens publics avec raison",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Des pratiques qui dégradent",
+       "rows": [
+        [
+         "Pratique",
+         "Conséquence"
+        ],
+        [
+         "laisser un robinet ou une lampe allumés",
+         "facture élevée pour tous"
+        ],
+        [
+         "écrire sur les tables et les murs",
+         "réparations, classes tristes"
+        ],
+        [
+         "brancher un appareil en fraude",
+         "panne, incendie, perte pour le service"
+        ],
+        [
+         "utiliser une ambulance pour un usage privé",
+         "un malade attend"
+        ]
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Des règles de gestion rationnelle",
+       "items": [
+        "Utiliser le bien pour son but, sans gaspiller.",
+        "Entretenir avant la panne.",
+        "Partager selon les besoins et noter qui emprunte.",
+        "Signaler vite un dégât.",
+        "Rendre compte de l’argent et du matériel."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Répondre à une excuse",
+       "text": "« Je laisse couler l’eau de l’école : c’est l’État qui paie. » Que réponds-tu ?",
+       "items": [
+        "L’État paie avec l’argent des contribuables, donc avec celui de nos familles.",
+        "L’argent de cette facture manque pour des livres ou des réparations.",
+        "Fermer le robinet protège l’eau et le budget commun."
+       ]
+      }
+     ]
     }
    ],
    "retenir": [
@@ -2495,7 +3268,8 @@
     "L’impôt indirect est compris dans le prix d’un produit.",
     "Le citoyen paie et peut demander des comptes sur les dépenses.",
     "Un bien public appartient à la collectivité, donc chacun doit le protéger.",
-    "Stock final = stock initial + entrées − sorties."
+    "Stock final = stock initial + entrées − sorties.",
+    "Payer dans le délai évite les pénalités et finance les services communs."
    ],
    "glossaire": [
     {
@@ -2568,6 +3342,20 @@
      "feedback": "Elle est comprise dans le prix payé par l’acheteur, puis reversée par le vendeur."
     },
     {
+     "id": "edhc-impot-biens-14",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Un contribuable déclare et paie son impôt de lui-même, à la bonne date. De quel recouvrement s’agit-il ?",
+     "points": 1,
+     "options": [
+      "Un recouvrement forcé",
+      "Un recouvrement spontané",
+      "Un recouvrement pénal"
+     ],
+     "answer": 1,
+     "feedback": "Il agit sans rappel ni contrainte."
+    },
+    {
      "id": "edhc-impot-biens-5",
      "niveau": 2,
      "kind": "gap",
@@ -2623,6 +3411,35 @@
      "feedback": "Le budget prévoit. Le compte présente ce qui a vraiment été reçu et dépensé."
     },
     {
+     "id": "edhc-impot-biens-15",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Une taxe fictive de 40 000 F est payée en retard, avec une pénalité de 5 %. Quel est le montant total ?",
+     "points": 1,
+     "options": [
+      "40 005 F",
+      "45 000 F",
+      "42 000 F",
+      "60 000 F"
+     ],
+     "answer": 2,
+     "feedback": "40 000 × 5 ÷ 100 = 2 000 F ; 40 000 + 2 000 = 42 000 F."
+    },
+    {
+     "id": "edhc-impot-biens-16",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Qui peut prononcer une peine de prison pour une fraude fiscale grave ?",
+     "points": 1,
+     "options": [
+      "Un tribunal",
+      "Un centre des impôts",
+      "Le maire de la commune"
+     ],
+     "answer": 0,
+     "feedback": "La prison est une sanction pénale : seul un juge peut la prononcer."
+    },
+    {
      "id": "edhc-impot-biens-10",
      "niveau": 3,
      "kind": "choice",
@@ -2670,6 +3487,19 @@
       "Sans recettes, l’entretien devient encore plus difficile.",
       "Payer donne aussi une raison forte de demander des comptes.",
       "Action : consulter le budget, écrire à la mairie, participer aux réunions."
+     ]
+    },
+    {
+     "id": "edhc-impot-biens-17",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Une propriétaire de magasin ne répond pas aux avis d’imposition. Écris un message de six lignes pour la convaincre de payer.",
+     "points": 4,
+     "solution": [
+      "L’impôt finance l’école, la santé et les routes dont elle profite.",
+      "Le retard ajoute des pénalités et peut mener à un recouvrement forcé.",
+      "En cas de difficulté, elle peut demander un délai au centre des impôts.",
+      "Payer son dû est aussi juste envers les commerçants qui respectent la loi."
      ]
     }
    ],
@@ -2744,6 +3574,14 @@
     {
      "verbe": "Répartir",
      "contenu": "les tâches et gérer les risques"
+    },
+    {
+     "verbe": "Ordonner",
+     "contenu": "les étapes de la création d’une entreprise"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "l’importance de l’entreprise pour l’insertion sociale"
     }
    ],
    "situation": "Quatre élèves de Yamoussoukro veulent vendre du jus de bissap à la kermesse. Ils ont 20 000 F et beaucoup d’enthousiasme. Leur professeur demande : « Combien de bouteilles faut-il vendre pour ne pas perdre d’argent ? » Silence. Comment répondre ?",
@@ -2960,6 +3798,90 @@
        "text": "Les invendus coûtent aussi de l’argent. Le coût se calcule sur la quantité produite, pas seulement vendue."
       }
      ]
+    },
+    {
+     "title": "Créer une entreprise et s’insérer dans la société",
+     "blocks": [
+      {
+       "type": "figure",
+       "text": "Les étapes de la création : idée, étude de marché, capital, équipe et local, déclaration, lancement.",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Trouver une idée"
+         },
+         {
+          "label": "Étudier le marché"
+         },
+         {
+          "label": "Réunir le capital"
+         },
+         {
+          "label": "Choisir l’équipe et le local"
+         },
+         {
+          "label": "Déclarer l’entreprise"
+         },
+         {
+          "label": "Lancer et suivre"
+         }
+        ],
+        "cycle": false
+       }
+      },
+      {
+       "type": "definition",
+       "title": "Étude de marché",
+       "text": "Enquête sur les clients, les prix et les concurrents, faite avant de lancer une activité."
+      },
+      {
+       "type": "definition",
+       "title": "Capital de démarrage",
+       "text": "Argent et matériel nécessaires pour commencer : économies, aide de la famille, prêt."
+      },
+      {
+       "type": "exemple",
+       "title": "Calculer un besoin de départ",
+       "text": "Données fictives : matériel 45 000 F, premières matières 20 000 F, transport 5 000 F. Trois associés apportent chacun 15 000 F. Quelle somme manque-t-il ?",
+       "items": [
+        "Besoin : 45 000 + 20 000 + 5 000 = 70 000 F.",
+        "Apports : 3 × 15 000 = 45 000 F.",
+        "Il manque 70 000 − 45 000 = 25 000 F.",
+        "L’équipe peut commencer plus petit, épargner ou chercher un prêt adapté."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Pourquoi créer une entreprise ?",
+       "rows": [
+        [
+         "Pour",
+         "Bienfait"
+        ],
+        [
+         "Le jeune",
+         "un revenu, de l’autonomie, une place reconnue"
+        ],
+        [
+         "La famille",
+         "moins de pauvreté"
+        ],
+        [
+         "La commune",
+         "des emplois, des services, des impôts"
+        ],
+        [
+         "Le pays",
+         "moins de chômage, plus de production"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une entreprise peut échouer. Commencer petit, tenir ses comptes et demander conseil réduit le risque."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -2967,7 +3889,8 @@
     "Recette = quantité vendue × prix.",
     "Résultat = recette − coût total.",
     "Le seuil de rentabilité indique la quantité qui couvre les coûts.",
-    "Des tâches claires et un cahier de caisse évitent bien des disputes."
+    "Des tâches claires et un cahier de caisse évitent bien des disputes.",
+    "Idée, marché, capital, équipe, déclaration, lancement : chaque étape prépare la suivante."
    ],
    "glossaire": [
     {
@@ -3035,6 +3958,20 @@
      "feedback": "Le bénéfice est ce qui reste après avoir retiré tous les coûts de la recette."
     },
     {
+     "id": "edhc-entreprise-14",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quelle étape sert à connaître les clients, les prix et les concurrents ?",
+     "points": 1,
+     "options": [
+      "La déclaration de l’entreprise",
+      "Le recrutement",
+      "L’étude de marché"
+     ],
+     "answer": 2,
+     "feedback": "On la fait avant d’engager beaucoup d’argent."
+    },
+    {
      "id": "edhc-entreprise-5",
      "niveau": 2,
      "kind": "gap",
@@ -3090,6 +4027,20 @@
      "feedback": "Le cahier permet de retrouver l’opération oubliée ou mal écrite."
     },
     {
+     "id": "edhc-entreprise-15",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Un projet fictif demande 90 000 F. Quatre associés apportent chacun 18 000 F. Combien manque-t-il ?",
+     "points": 1,
+     "options": [
+      "18 000 F",
+      "72 000 F",
+      "22 000 F"
+     ],
+     "answer": 0,
+     "feedback": "4 × 18 000 = 72 000 F ; 90 000 − 72 000 = 18 000 F."
+    },
+    {
      "id": "edhc-entreprise-10",
      "niveau": 3,
      "kind": "choice",
@@ -3138,6 +4089,18 @@
       "Moyens humains, matériels et financiers.",
       "Deux risques reliés à une prévention.",
       "Aucun gain promis sans calcul."
+     ]
+    },
+    {
+     "id": "edhc-entreprise-16",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Explique, avec trois arguments, comment une petite entreprise peut aider des jeunes à s’insérer dans la société.",
+     "points": 3,
+     "solution": [
+      "Elle leur procure un revenu honnête.",
+      "Elle leur apprend un métier et le travail en équipe.",
+      "Elle rend service au quartier, ce qui leur donne une place reconnue."
      ]
     }
    ],
@@ -3211,6 +4174,14 @@
     {
      "verbe": "Pratiquer",
      "contenu": "la plaisanterie avec respect et discernement"
+    },
+    {
+     "verbe": "Présenter",
+     "contenu": "des traits culturels de peuples mandé et gour"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "les origines que la tradition donne aux alliances"
     }
    ],
    "situation": "À la gare de Bouaké, un Sénoufo et un Yacouba se disputent une place. En découvrant leurs noms, ils éclatent de rire : « Toi, voleur d’ignames, tu veux ma place ! » La colère tombe. Un voyageur venu d’ailleurs est choqué. Que doit-on lui expliquer ?",
@@ -3430,13 +4401,109 @@
        "text": "La paix ne repose pas seulement sur les alliances. Elle a aussi besoin de justice, de lois égales pour tous et de respect entre personnes non alliées."
       }
      ]
+    },
+    {
+     "title": "Cultures et origines des alliances",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Quelques traits culturels",
+       "rows": [
+        [
+         "Peuple",
+         "Groupe",
+         "Exemple connu"
+        ],
+        [
+         "Yacouba (Dan)",
+         "Mandé du Sud",
+         "masques et danseurs sur échasses"
+        ],
+        [
+         "Gouro",
+         "Mandé du Sud",
+         "Zaouli, danse masquée"
+        ],
+        [
+         "Malinké",
+         "Mandé du Nord",
+         "griots, kora et balafon"
+        ],
+        [
+         "Sénoufo",
+         "Gour",
+         "poro, une institution d’initiation ; balafon ; tissage et sculpture"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "D’autres alliances souvent citées",
+       "rows": [
+        [
+         "Peuples",
+         "Remarque"
+        ],
+        [
+         "Gouro et Yacouba",
+         "tous deux mandé : une alliance peut exister à l’intérieur d’un groupe"
+        ],
+        [
+         "Koulango et Koyaka",
+         "un peuple gour et un peuple mandé"
+        ],
+        [
+         "Wè et Sénoufo",
+         "les Wè appartiennent au groupe krou ; les alliances dépassent donc Mandé et Gour"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Des alliances existent aussi entre noms de famille, comme Ouattara et Diaby."
+      },
+      {
+       "type": "figure",
+       "text": "Origines racontées par la tradition : une rencontre ou un conflit, un serment, des interdits, une transmission.",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Rencontre ou conflit"
+         },
+         {
+          "label": "Serment de paix"
+         },
+         {
+          "label": "Interdits partagés"
+         },
+         {
+          "label": "Transmission aux enfants"
+         }
+        ],
+        "cycle": false
+       }
+      },
+      {
+       "type": "exemple",
+       "title": "Comparer deux récits",
+       "text": "Dans un village, on dit que l’alliance vient d’une guerre arrêtée. Dans un autre, d’un enfant sauvé. Faut-il choisir ?",
+       "items": [
+        "Les deux récits sont des traditions orales.",
+        "On note le lieu, la date de l’enquête et le nom du conteur.",
+        "On cherche le point commun : un geste de paix qui engage les descendants.",
+        "On ne présente pas l’un des récits comme un fait prouvé."
+       ]
+      }
+     ]
     }
    ],
    "retenir": [
     "Les Yacouba, les Gouro et les Koyaka sont des Mandé ; les Sénoufo et les Lobi sont des Gour.",
     "L’alliance est un lien ancien de paix et d’entraide entre peuples.",
     "La plaisanterie entre alliés détend, si chacun connaît et accepte le code.",
-    "L’alliance ne remplace ni la loi, ni les soins, ni la protection."
+    "L’alliance ne remplace ni la loi, ni les soins, ni la protection.",
+    "Les récits d’origine varient, mais ils rappellent un engagement de paix."
    ],
    "glossaire": [
     {
@@ -3569,6 +4636,15 @@
      "feedback": "Le médiateur facilite l’échange, mais ne prend pas parti."
     },
     {
+     "id": "edhc-alliances-13",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Une alliance à plaisanterie peut exister entre deux peuples du même groupe linguistique.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "Les Gouro et les Yacouba sont souvent cités comme alliés, alors qu’ils sont tous deux mandé."
+    },
+    {
      "id": "edhc-alliances-10",
      "niveau": 3,
      "kind": "choice",
@@ -3607,6 +4683,18 @@
       "Plaisanterie réciproque, sans vulgarité.",
       "Écoute des deux versions, puis accord.",
       "Limite : « Tu rends quand même le cahier que tu as pris. »"
+     ]
+    },
+    {
+     "id": "edhc-alliances-14",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Un camarade affirme que les alliances interethniques sont dépassées. Réponds-lui avec deux arguments et une limite.",
+     "points": 3,
+     "solution": [
+      "Elles offrent un moyen simple de calmer une dispute par l’humour.",
+      "Elles rappellent un devoir d’entraide entre peuples.",
+      "Limite : elles ne remplacent ni la loi ni la justice en cas de violence."
      ]
     }
    ],
@@ -3681,6 +4769,22 @@
     {
      "verbe": "Présenter",
      "contenu": "la démarche de dépistage du VIH et lutter contre le rejet"
+    },
+    {
+     "verbe": "Élaborer",
+     "contenu": "une action de sensibilisation aux centres de santé"
+    },
+    {
+     "verbe": "Décrire",
+     "contenu": "les étapes, les résultats et les avantages du test"
+    },
+    {
+     "verbe": "Appliquer",
+     "contenu": "des règles de conduite adaptées au statut"
+    },
+    {
+     "verbe": "Planifier",
+     "contenu": "un objectif en six étapes"
     }
    ],
    "situation": "Depuis deux jours, Serge a de la fièvre. Sa voisine lui propose des comprimés achetés au marché : « C’est sûrement le palu, prends-en quatre. » Son frère préfère le centre de santé, mais craint l’attente. Quelle décision protège vraiment Serge ?",
@@ -3812,6 +4916,63 @@
      ]
     },
     {
+     "title": "Faire connaître le centre de santé",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Maladie parasitaire",
+       "text": "Maladie causée par un parasite, un être vivant qui se nourrit aux dépens du corps. Le paludisme, la bilharziose et les vers intestinaux en sont des exemples."
+      },
+      {
+       "type": "tableau",
+       "title": "Pourquoi des malades n’y vont pas ?",
+       "rows": [
+        [
+         "Obstacle",
+         "Réponse possible"
+        ],
+        [
+         "peur du coût",
+         "se renseigner sur les soins gratuits ou aidés"
+        ],
+        [
+         "distance",
+         "séances de soins dans les villages"
+        ],
+        [
+         "rumeur ou honte",
+         "témoignages, explications d’un soignant"
+        ],
+        [
+         "habitude d’acheter dans la rue",
+         "montrer les dangers des faux médicaments"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Préparer une sensibilisation",
+       "items": [
+        "Choisis un public : élèves, parents, vendeurs.",
+        "Fixe un message court et exact.",
+        "Fais vérifier le message par un infirmier.",
+        "Choisis le moyen : sketch, affiche, causerie, radio.",
+        "Organise l’action, puis mesure le résultat."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Améliorer une affiche",
+       "text": "« Ne vous soignez plus seuls ! » Comment rendre ce message plus utile ?",
+       "items": [
+        "Dire quoi faire : « Fièvre ? Va au centre de santé dès le premier jour. »",
+        "Ajouter le lieu et les horaires du centre.",
+        "Ajouter une raison : « Un test montre la vraie cause. »"
+       ]
+      }
+     ]
+    },
+    {
      "title": "Le VIH et le dépistage",
      "blocks": [
       {
@@ -3889,6 +5050,120 @@
        "text": "On ne devine pas le statut d’une personne à son apparence. Une personne en bonne santé apparente peut porter le virus sans le savoir."
       }
      ]
+    },
+    {
+     "title": "Après le test : résultats, conduite et projets",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les trois étapes du test",
+       "rows": [
+        [
+         "Étape",
+         "Contenu"
+        ],
+        [
+         "1. Entretien avant le test",
+         "informations, questions, accord"
+        ],
+        [
+         "2. Prélèvement et analyse",
+         "une petite quantité de sang est examinée"
+        ],
+        [
+         "3. Annonce et entretien après le test",
+         "résultat confidentiel, conseils, orientation"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Trois résultats possibles",
+       "rows": [
+        [
+         "Résultat",
+         "Sens",
+         "Suite"
+        ],
+        [
+         "Négatif",
+         "pas de trace du VIH trouvée",
+         "rester prudent, refaire le test si une exposition est récente"
+        ],
+        [
+         "Positif, après confirmation",
+         "la personne vit avec le VIH",
+         "commencer le traitement et le suivi"
+        ],
+        [
+         "Indéterminé",
+         "le test ne permet pas de conclure",
+         "refaire un test à la date indiquée"
+        ]
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Les avantages du dépistage",
+       "items": [
+        "Connaître son statut et cesser de douter.",
+        "Être soigné tôt si le test est positif.",
+        "Protéger ses proches et, plus tard, son enfant.",
+        "Se projeter dans l’avenir."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Une conduite responsable",
+       "rows": [
+        [
+         "Situation",
+         "Règles"
+        ],
+        [
+         "Négatif",
+         "éviter les conduites à risque, ne pas partager d’objets tranchants"
+        ],
+        [
+         "Positif",
+         "suivre son traitement, aller aux rendez-vous, se protéger et protéger les autres"
+        ],
+        [
+         "Pour tous",
+         "garder le secret d’autrui, refuser le rejet, avoir une bonne hygiène de vie"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Le test demande l’accord de la personne. Pour un mineur, les règles d’accord dépendent de l’âge : renseigne-toi auprès du centre de santé."
+      },
+      {
+       "type": "methode",
+       "title": "Planifier un objectif en six étapes",
+       "items": [
+        "Écris ton objectif avec précision.",
+        "Note les avantages si tu réussis.",
+        "Repère les obstacles.",
+        "Choisis les actions à mener.",
+        "Trouve les personnes qui peuvent t’aider.",
+        "Établis un plan : quoi, comment, avec qui et quand."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Appliquer la méthode",
+       "text": "Une élève séropositive veut réussir son BEPC tout en suivant son traitement. Aide-la à planifier.",
+       "items": [
+        "Objectif : réussir l’examen de juin sans oublier son traitement.",
+        "Avantages : santé stable, entrée au lycée.",
+        "Obstacles : fatigue, peur du regard des autres.",
+        "Actions : réviser une heure par jour, prendre le médicament à heure fixe.",
+        "Soutiens : un parent, l’infirmière, une amie de confiance.",
+        "Plan : un tableau de la semaine, vérifié chaque dimanche."
+       ]
+      }
+     ]
     }
    ],
    "retenir": [
@@ -3896,7 +5171,8 @@
     "La fièvre a plusieurs causes : consulte avant de prendre un traitement.",
     "Les médicaments de rue et les restes d’ordonnance sont dangereux.",
     "Seul un test permet de connaître son statut pour le VIH.",
-    "Le dépistage demande information, accord, confidentialité et accompagnement."
+    "Le dépistage demande information, accord, confidentialité et accompagnement.",
+    "Le test comprend un entretien, un prélèvement, puis une annonce confidentielle avec conseils."
    ],
    "glossaire": [
     {
@@ -3965,6 +5241,20 @@
      "feedback": "Le paludisme est endémique en Côte d’Ivoire. Une épidémie est une hausse rapide."
     },
     {
+     "id": "edhc-sante-14",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Que signifie un résultat « indéterminé » à un test du VIH ?",
+     "points": 1,
+     "options": [
+      "La personne est guérie",
+      "Le test ne permet pas encore de conclure",
+      "Le virus est présent en grande quantité"
+     ],
+     "answer": 1,
+     "feedback": "Il faut refaire un test à la date donnée par le professionnel."
+    },
+    {
      "id": "edhc-sante-5",
      "niveau": 2,
      "kind": "choice",
@@ -4030,6 +5320,33 @@
      "feedback": "La durée prescrite vise à éliminer l’infection. L’arrêt se décide avec un professionnel."
     },
     {
+     "id": "edhc-sante-15",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Dans la planification d’un objectif, que fait-on juste après avoir noté les avantages ?",
+     "points": 1,
+     "options": [
+      "On repère les obstacles",
+      "On évalue le résultat final",
+      "On change d’objectif"
+     ],
+     "answer": 0,
+     "feedback": "On prévoit les difficultés avant de choisir les actions."
+    },
+    {
+     "id": "edhc-sante-16",
+     "niveau": 2,
+     "kind": "open",
+     "text": "Propose une action de sensibilisation pour amener les élèves malades au centre de santé : public, message, moyen, vérification.",
+     "points": 4,
+     "solution": [
+      "Public : les élèves de 6e et de 5e.",
+      "Message : « Fièvre ? Préviens un adulte et va au centre de santé. »",
+      "Moyen : un sketch de cinq minutes, relu par un infirmier.",
+      "Vérification : poser trois questions aux élèves une semaine plus tard."
+     ]
+    },
+    {
      "id": "edhc-sante-10",
      "niveau": 3,
      "kind": "choice",
@@ -4082,6 +5399,19 @@
       "Deux arguments : cause inconnue, produit peut-être faux ou périmé.",
       "Solution pratique : prévenir un parent et y aller ensemble.",
       "Aucun nom de médicament ni dose conseillés."
+     ]
+    },
+    {
+     "id": "edhc-sante-17",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Un camarade malade refuse le test gratuit du VIH par peur du regard des autres. Donne trois arguments pour le rassurer sans le forcer.",
+     "points": 3,
+     "solution": [
+      "Le résultat est confidentiel : le soignant ne l’annonce pas aux autres.",
+      "Un traitement commencé tôt permet de vivre longtemps.",
+      "Le test peut aussi écarter le doute et orienter vers une autre cause.",
+      "La décision lui appartient : on lui propose de l’accompagner."
      ]
     }
    ],
@@ -4155,6 +5485,14 @@
     {
      "verbe": "Agir",
      "contenu": "pour préserver la forêt et l’eau"
+    },
+    {
+     "verbe": "Élaborer",
+     "contenu": "une stratégie de protection d’un parc ou d’une réserve"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "le lien entre la gestion de l’eau et la paix sociale"
     }
    ],
    "situation": "Au bord du parc national du Banco, à Abidjan, une classe en visite trouve des sachets près d’un ruisseau et la souche fraîche d’un arbre. Le guide dit : « Cette forêt protège aussi l’eau de la ville. » Quel lien y a-t-il entre un arbre coupé et un robinet ?",
@@ -4336,6 +5674,89 @@
      ]
     },
     {
+     "title": "Agir pour les parcs et les réserves",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "D’autres espaces à connaître",
+       "rows": [
+        [
+         "Espace",
+         "Type"
+        ],
+        [
+         "Marahoué, Mont Péko",
+         "parcs nationaux, très touchés par les défrichements"
+        ],
+        [
+         "Mont Nimba",
+         "réserve naturelle intégrale, inscrite au patrimoine mondial"
+        ],
+        [
+         "Haut-Bandama",
+         "réserve de faune"
+        ],
+        [
+         "N’Zo",
+         "réserve de faune voisine du parc de Taï"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Un parc est aussi une école à ciel ouvert. On y observe les espèces et l’on y apprend les savoirs des riverains. Certains lieux y sont sacrés."
+      },
+      {
+       "type": "tableau",
+       "title": "Actions de protection",
+       "rows": [
+        [
+         "Acteur",
+         "Action"
+        ],
+        [
+         "État",
+         "lois, limites, agents de surveillance, contrôles"
+        ],
+        [
+         "Riverains",
+         "comités villageois, alertes, cultures sans défrichement"
+        ],
+        [
+         "ONG et chercheurs",
+         "comptage des animaux, formation"
+        ],
+        [
+         "Élèves",
+         "clubs, affiches, pépinières, visites respectueuses"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Bâtir une stratégie de protection",
+       "items": [
+        "Repère la menace principale et sa cause.",
+        "Écoute ceux qui en vivent.",
+        "Propose une autre source de revenu.",
+        "Fixe une règle et un contrôle.",
+        "Mesure le résultat, par exemple le nombre de feux."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Traiter une situation",
+       "text": "Dans une forêt protégée, des champs s’étendent chaque année. Interdire suffit-il ?",
+       "items": [
+        "La cause est le besoin de terre et de revenu.",
+        "Une interdiction seule crée des conflits et se contourne.",
+        "On marque les limites, on surveille et l’on aide à cultiver mieux hors de la forêt.",
+        "On compare la surface cultivée après un an."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Gérer l’eau",
      "blocks": [
       {
@@ -4413,6 +5834,63 @@
        "text": "Une eau stockée doit rester couverte. Une cuve ouverte attire les moustiques et peut se salir."
       }
      ]
+    },
+    {
+     "title": "L’eau et la paix sociale",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Quand l’eau manque, la colère monte vite. Une pompe unique, une longue coupure ou une facture contestée peuvent créer des disputes. Bien gérer l’eau, c’est aussi préserver la paix."
+      },
+      {
+       "type": "tableau",
+       "title": "À chacun sa part",
+       "rows": [
+        [
+         "Acteur",
+         "Responsabilité"
+        ],
+        [
+         "Usager",
+         "économiser, payer sa facture, signaler une fuite, refuser les branchements frauduleux"
+        ],
+        [
+         "Distributeur",
+         "réparer, informer avant une coupure, répondre aux plaintes"
+        ],
+        [
+         "Commune et État",
+         "contrôler, étendre le réseau"
+        ],
+        [
+         "Comité de quartier",
+         "fixer un ordre de passage, dialoguer"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Réagir à des coupures répétées",
+       "items": [
+        "Note les dates et les durées.",
+        "Demande une explication au distributeur.",
+        "Écris une lettre signée par les habitants.",
+        "Demande une rencontre avec la commune.",
+        "Organise le partage de l’eau en attendant."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Éviter la violence",
+       "text": "Des habitants veulent casser les bureaux du distributeur après une semaine sans eau. Que proposes-tu ?",
+       "items": [
+        "Leur besoin est réel et leur demande est légitime.",
+        "Casser les bureaux retardera les réparations et coûtera à tous.",
+        "Une délégation demande une date de reprise et un camion-citerne.",
+        "Les malades, les enfants et les personnes âgées sont servis d’abord."
+       ]
+      }
+     ]
     }
    ],
    "retenir": [
@@ -4420,7 +5898,8 @@
     "Taï, la Comoé, le Banco et Azagny sont des parcs nationaux ivoiriens.",
     "La forêt retient le sol, favorise l’infiltration et aide à garder l’eau propre.",
     "Volume perdu = débit × durée.",
-    "Associer les populations rend la protection durable."
+    "Associer les populations rend la protection durable.",
+    "Dialoguer, économiser et payer sa part évitent des conflits autour de l’eau."
    ],
    "glossaire": [
     {
@@ -4490,6 +5969,20 @@
      "feedback": "1 m³ correspond à 1 000 L."
     },
     {
+     "id": "edhc-environnement-14",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quelle réserve naturelle est inscrite au patrimoine mondial ?",
+     "points": 1,
+     "options": [
+      "Le Mont Nimba",
+      "Le Haut-Bandama",
+      "Le jardin botanique de Bingerville"
+     ],
+     "answer": 0,
+     "feedback": "La réserve naturelle intégrale du Mont Nimba est partagée avec la Guinée."
+    },
+    {
      "id": "edhc-environnement-5",
      "niveau": 2,
      "kind": "gap",
@@ -4545,6 +6038,15 @@
      "feedback": "Taï est connu pour sa forêt et la Comoé pour la diversité de ses milieux."
     },
     {
+     "id": "edhc-environnement-15",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Un branchement frauduleux sur le réseau d’eau ne gêne personne si le débit est faible.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "Il provoque des fuites, peut salir l’eau et fait payer les autres usagers."
+    },
+    {
      "id": "edhc-environnement-10",
      "niveau": 3,
      "kind": "choice",
@@ -4594,6 +6096,19 @@
       "Remporter ses déchets.",
       "Ne rien verser dans l’eau.",
       "Ne pas allumer de feu et signaler tout danger."
+     ]
+    },
+    {
+     "id": "edhc-environnement-16",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Un quartier subit des coupures d’eau. Propose quatre actions pacifiques pour défendre les habitants.",
+     "points": 4,
+     "solution": [
+      "Noter les dates et les durées des coupures.",
+      "Demander une explication écrite au distributeur.",
+      "Envoyer une délégation à la commune.",
+      "Organiser un partage équitable de l’eau pendant l’attente."
      ]
     }
    ],
