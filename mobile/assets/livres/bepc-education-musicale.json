@@ -1153,9 +1153,9 @@
      "text": "À la flûte à bec, on passe de si à la en ajoutant un doigt. Que fait le son ?",
      "points": 1,
      "options": [
-      "il devient plus aigu",
+      "il devient nettement plus aigu",
       "il devient plus grave",
-      "il devient plus long"
+      "il devient seulement plus fort"
      ],
      "answer": 1,
      "feedback": "En bouchant un trou de plus, on allonge la colonne d’air : le son descend."
@@ -1178,7 +1178,7 @@
      "options": [
       "polyphonie",
       "unisson",
-      "solo"
+      "solo avec accompagnement"
      ],
      "answer": 0,
      "feedback": "Plusieurs lignes mélodiques simultanées forment une polyphonie. Dans un solo, une personne se détache."
@@ -1199,7 +1199,7 @@
      "text": "Dans un chant à deux voix, la seconde voix finit toujours par chanter la mélodie de la première. Quel travail est le plus utile ?",
      "points": 2,
      "options": [
-      "chanter tout de suite ensemble, plus vite et plus fort",
+      "chanter tout de suite ensemble, beaucoup plus vite et plus fort",
       "demander aux deux groupes de chanter la première voix",
       "répéter chaque voix seule, puis les assembler lentement"
      ],
@@ -1502,9 +1502,9 @@
      "text": "Quel peuple pratique le Zaouli ?",
      "points": 1,
      "options": [
-      "les Agni",
+      "les Abidji",
       "les Gouro",
-      "les Lobi"
+      "les Koulango"
      ],
      "answer": 1,
      "feedback": "Le Zaouli est une musique et une danse des communautés gouro, au centre-ouest."
@@ -1573,7 +1573,7 @@
      "options": [
       "à l’unisson",
       "responsorial",
-      "instrumental"
+      "purement instrumental"
      ],
      "answer": 1,
      "feedback": "L’échange entre un soliste et un chœur est un chant responsorial."
@@ -1596,7 +1596,7 @@
      "options": [
       "demander l’accord des responsables et respecter leurs limites",
       "filmer de loin, sans rien dire, pour ne pas déranger",
-      "publier la vidéo d’abord et demander l’accord ensuite"
+      "publier la vidéo d’abord, puis demander l’accord des responsables"
      ],
      "answer": 0,
      "feedback": "L’accord préalable protège les personnes et ce qui est réservé. Filmer en cachette ne supprime pas le problème."
@@ -1608,8 +1608,8 @@
      "text": "Dans une fiche d’écoute, quelle phrase est un fait vérifiable ?",
      "points": 2,
      "options": [
-      "Cette musique est bizarre et trop longue",
-      "Le danseur est sûrement en colère contre le public",
+      "Cette musique est bizarre et beaucoup trop longue à écouter",
+      "Le danseur est sûrement très en colère contre le public",
       "Deux tambours et une flûte jouent pendant la danse"
      ],
      "answer": 2,
@@ -1899,7 +1899,7 @@
      "options": [
       "les fêtes privées de ceux qui le paient",
       "des services publics comme les écoles et les routes",
-      "les bénéfices des commerçants du quartier"
+      "uniquement les bénéfices des commerçants du quartier"
      ],
      "answer": 1,
      "feedback": "L’impôt alimente les ressources publiques, qui servent à des dépenses pour la collectivité."
@@ -1921,7 +1921,7 @@
      "points": 1,
      "options": [
       "je ne touche pas, je reviens sur mes pas et je préviens",
-      "je le déplace avec un bâton pour dégager le chemin",
+      "je le déplace avec un très long bâton pour dégager le chemin",
       "je lance une pierre dessus, de loin, pour vérifier"
      ],
      "answer": 0,
@@ -1943,8 +1943,8 @@
      "text": "Quel refrain donne un conseil précis contre l’alcool au volant ?",
      "points": 1,
      "options": [
-      "La nuit est belle ce soir",
-      "Buvons à notre santé",
+      "La nuit est belle, chantons ce soir",
+      "Buvons ensemble à notre santé",
       "Tu as bu ? Donne tes clés"
      ],
      "answer": 2,

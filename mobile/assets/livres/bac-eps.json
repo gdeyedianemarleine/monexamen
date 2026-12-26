@@ -270,8 +270,8 @@
      "points": 1,
      "options": [
       "la partie spécifique",
-      "le retour au calme",
-      "le bilan"
+      "le retour au calme final",
+      "le bilan avec le professeur"
      ],
      "answer": 0,
      "feedback": "Après une mise en route générale, on prépare les gestes précis de la séance."
@@ -324,7 +324,7 @@
      "text": "Quel changement respecte le mieux la progressivité ?",
      "points": 1,
      "options": [
-      "doubler la durée et l’allure le même jour",
+      "doubler la durée et l’allure de la course le même jour",
       "passer de 20 à 23 min de course, à la même allure",
       "supprimer l’échauffement pour courir plus"
      ],
@@ -349,7 +349,7 @@
      "options": [
       "arrêter, mettre à l’ombre et alerter immédiatement",
       "lui demander de finir l’exercice",
-      "le laisser seul pour qu’il se repose"
+      "le laisser seul, à l’ombre, pour qu’il se repose au calme"
      ],
      "answer": 0,
      "feedback": "La confusion est un signe grave. On ne laisse jamais la personne seule."
@@ -371,7 +371,7 @@
      "points": 2,
      "options": [
       "ajouter deux séances intenses",
-      "changer de chaussures seulement",
+      "changer de chaussures et garder la même charge",
       "alléger la charge et vérifier le repos"
      ],
      "answer": 2,
@@ -745,9 +745,9 @@
      "text": "Que mesure la fréquence en course de vitesse ?",
      "points": 1,
      "options": [
-      "la longueur d’un pas",
+      "la longueur moyenne d’un pas en mètres",
       "le nombre de pas par seconde",
-      "la distance totale"
+      "la distance totale parcourue en mètres"
      ],
      "answer": 1,
      "feedback": "La longueur moyenne d’un pas est l’amplitude."
@@ -769,7 +769,7 @@
      "points": 1,
      "options": [
       "courir 40 min à allure modérée",
-      "sprinter sur 30 m à fond",
+      "sprinter plusieurs fois sur 30 m à fond",
       "lancer un poids trois fois"
      ],
      "answer": 0,
@@ -800,8 +800,8 @@
      "text": "Distances sur trois périodes : X fait 2 000, 2 100, 1 950 m ; Y fait 2 400, 2 000, 1 650 m. Que peut-on dire ?",
      "points": 1,
      "options": [
-      "Y a couru plus loin au total",
-      "X a couru plus loin au total",
+      "Y a couru plus loin, car il part plus vite",
+      "X a couru plus loin, car il ralentit moins",
       "Même total, mais X est plus régulier"
      ],
      "answer": 2,
@@ -1191,9 +1191,9 @@
      "text": "Au judo, que désigne le mot « ippon » ?",
      "points": 1,
      "options": [
-      "le salut avant le combat",
+      "le salut que l’on fait avant le combat",
       "l’avantage qui met fin au combat",
-      "la ceinture du vainqueur"
+      "la ceinture remise au vainqueur du combat"
      ],
      "answer": 1,
      "feedback": "L’ippon donne immédiatement la victoire."
@@ -1247,7 +1247,7 @@
      "points": 1,
      "options": [
       "fermer les yeux pour mieux se concentrer",
-      "se placer sur la pointe du pied d’appui",
+      "se placer sur la pointe du pied d’appui, buste encore plus bas",
       "monter la jambe arrière en même temps que le buste descend"
      ],
      "answer": 2,
@@ -1284,7 +1284,7 @@
      "points": 2,
      "options": [
       "chercher plus souvent un déséquilibre avant",
-      "attaquer directement plus souvent",
+      "attaquer directement, plus vite et plus souvent",
       "attendre toujours l’attaque adverse"
      ],
      "answer": 0,
@@ -1717,7 +1717,7 @@
      "text": "Les écarts à la planche sont −30 cm, +35 cm et −5 cm, « + » voulant dire au-delà. Quelle conclusion est juste ?",
      "points": 2,
      "options": [
-      "l’élan est parfait, car la moyenne est nulle",
+      "l’élan est parfait, car la moyenne des écarts est nulle",
       "il faut reculer la marque de 35 cm",
       "l’élan est irrégulier, il faut stabiliser les foulées"
      ],
@@ -2571,7 +2571,7 @@
      "options": [
       "la table de marque",
       "le gardien",
-      "le public"
+      "le gardien remplaçant"
      ],
      "answer": 0,
      "feedback": "La table de marque tient le chronomètre, le score et les exclusions."
