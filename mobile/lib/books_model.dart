@@ -94,7 +94,11 @@ class Chapter {
           theme: _text(c['theme'], 'theme'),
           series: series,
           refs: _strings(c['refs'], 'refs'),
-          lessons: _strings(c['lessons'] ?? const [], 'lessons'),
+          lessons: [
+            for (final t
+                in _maybe(c['lessons']?.isEmpty ?? true ? null : c['lessons']))
+              _exact(t, 'lessons')
+          ],
           workshops: _strings(c['ateliers'] ?? const [], 'ateliers'),
           skills: [
             for (final h in _list(c['habiletes'], 'habiletes'))
@@ -349,7 +353,12 @@ void _need(bool ok, String what) {
   if (!ok) throw FormatException(what);
 }
 
-String _text(dynamic v, String what) {
+/// Un guillemet ou une ponctuation double ne passe jamais seul à la ligne.
+String _text(dynamic v, String what) => _exact(v, what)
+    .replaceAll('« ', '«\u00a0')
+    .replaceAllMapped(RegExp(r' (?=[»?!:;%])'), (_) => '\u00a0');
+
+String _exact(dynamic v, String what) {
   _need(v is String && v.trim().isNotEmpty && v == v.trim(), what);
   return v;
 }

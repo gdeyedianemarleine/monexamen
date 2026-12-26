@@ -4193,7 +4193,8 @@
             6,
             25
            ]
-          ]
+          ],
+          "nuage": true
          },
          {
           "label": "Droite y = 3x + 7",
@@ -5389,7 +5390,7 @@
       {
        "type": "formule",
        "title": "Coordonnées dans un repère",
-       "text": "x_G = (a x_A + b x_B + c x_C)/(a + b + c), et de même pour y_G"
+       "text": "xɢ = (a xᴀ + b xʙ + c xᴄ)/(a + b + c), et de même pour yɢ"
       },
       {
        "type": "exemple",
@@ -5762,7 +5763,7 @@
       "text": "Calcule les coordonnées de G.",
       "points": 3,
       "solution": [
-       "x_G = (0 + 6 + 0)/4 = 1,5 et y_G = (0 + 0 + 6)/4 = 1,5.",
+       "xɢ = (0 + 6 + 0)/4 = 1,5 et yɢ = (0 + 0 + 6)/4 = 1,5.",
        "G(1,5 ; 1,5)."
       ]
      },
@@ -7789,7 +7790,7 @@
       {
        "type": "formule",
        "title": "Représentation paramétrique d’une droite",
-       "text": "x = x_A + αt, y = y_A + βt, z = z_A + γt, avec t réel",
+       "text": "x = xᴀ + αt, y = yᴀ + βt, z = zᴀ + γt, avec t réel",
        "items": [
         "A est un point de la droite",
         "u⃗(α ; β ; γ) est un vecteur directeur"
@@ -7848,7 +7849,7 @@
       {
        "type": "formule",
        "title": "Distance d’un point A à un plan (P)",
-       "text": "d(A ; P) = |ax_A + by_A + cz_A + d|/√(a² + b² + c²)"
+       "text": "d(A ; P) = |axᴀ + byᴀ + czᴀ + d|/√(a² + b² + c²)"
       },
       {
        "type": "formule",
@@ -10974,7 +10975,7 @@
       {
        "type": "propriete",
        "title": "Racines n-ièmes",
-       "text": "Soit Z = reⁱᶿ avec r > 0. L’équation zⁿ = Z a n solutions : z_k = ⁿ√r × e^(i(θ + 2kπ)/n), avec k = 0, 1, …, n − 1. Pour n ≥ 3, leurs images sont les sommets d’un polygone régulier de centre O."
+       "text": "Soit Z = reⁱᶿ avec r > 0. L’équation zⁿ = Z a n solutions : zₖ = ⁿ√r × e^(i(θ + 2kπ)/n), avec k = 0, 1, …, n − 1. Pour n ≥ 3, leurs images sont les sommets d’un polygone régulier de centre O."
       },
       {
        "type": "exemple",
@@ -10982,7 +10983,7 @@
        "text": "Résous z³ = 8i.",
        "items": [
         "8i = 8e^(iπ/2).",
-        "z_k = 2e^(i(π/6 + 2kπ/3)), avec k = 0, 1, 2.",
+        "zₖ = 2e^(i(π/6 + 2kπ/3)), avec k = 0, 1, 2.",
         "z₀ = 2e^(iπ/6) = √3 + i.",
         "z₁ = 2e^(i5π/6) = −√3 + i et z₂ = 2e^(i3π/2) = −2i."
        ]
@@ -11750,7 +11751,7 @@
       {
        "type": "propriete",
        "title": "Deux symétries centrales",
-       "text": "S_B ∘ S_A est la translation de vecteur 2AB⃗. L’ordre compte : S_A ∘ S_B est la translation de vecteur 2BA⃗."
+       "text": "Sʙ ∘ Sᴀ est la translation de vecteur 2AB⃗. L’ordre compte : Sᴀ ∘ Sʙ est la translation de vecteur 2BA⃗."
       },
       {
        "type": "exemple",
@@ -11890,7 +11891,7 @@
     "Une isométrie conserve les distances.",
     "Déplacements : translations et rotations. Antidéplacements : symétries orthogonales et glissées.",
     "Deux symétries d’axes sécants donnent une rotation d’angle double ; d’axes parallèles, une translation.",
-    "S_B ∘ S_A est la translation de vecteur 2AB⃗.",
+    "Sʙ ∘ Sᴀ est la translation de vecteur 2AB⃗.",
     "Dans une composée de rotations, les angles s’ajoutent."
    ],
    "glossaire": [
@@ -11949,7 +11950,7 @@
      "id": "c-isometries-4",
      "niveau": 1,
      "kind": "choice",
-     "text": "AB = 5 cm. Quelle est la nature de S_B ∘ S_A, composée de deux symétries centrales ?",
+     "text": "AB = 5 cm. Quelle est la nature de Sʙ ∘ Sᴀ, composée de deux symétries centrales ?",
      "points": 1,
      "options": [
       "Une translation de longueur 5 cm",
@@ -11958,7 +11959,7 @@
       "Une translation de longueur 10 cm"
      ],
      "answer": 3,
-     "feedback": "S_B ∘ S_A est la translation de vecteur 2AB⃗, donc de longueur 2 × 5 = 10 cm."
+     "feedback": "Sʙ ∘ Sᴀ est la translation de vecteur 2AB⃗, donc de longueur 2 × 5 = 10 cm."
     },
     {
      "id": "c-isometries-5",
@@ -12047,12 +12048,12 @@
      "id": "c-isometries-12",
      "niveau": 3,
      "kind": "open",
-     "text": "ABC est un triangle. S_A, S_B et S_C sont les symétries centrales de centres A, B et C. Montre que S_C ∘ S_B ∘ S_A est une symétrie centrale et construis son centre D.",
+     "text": "ABC est un triangle. Sᴀ, Sʙ et Sᴄ sont les symétries centrales de centres A, B et C. Montre que Sᴄ ∘ Sʙ ∘ Sᴀ est une symétrie centrale et construis son centre D.",
      "points": 5,
      "solution": [
-      "Les angles s’ajoutent : π + π + π = 3π, égal à π à 2π près. C’est donc une symétrie centrale S_D.",
-      "S_C ∘ S_B ∘ S_A = S_D donne S_C ∘ S_B = S_D ∘ S_A, car S_A est sa propre réciproque.",
-      "S_C ∘ S_B est la translation de vecteur 2BC⃗ et S_D ∘ S_A celle de vecteur 2AD⃗.",
+      "Les angles s’ajoutent : π + π + π = 3π, égal à π à 2π près. C’est donc une symétrie centrale Sᴅ.",
+      "Sᴄ ∘ Sʙ ∘ Sᴀ = Sᴅ donne Sᴄ ∘ Sʙ = Sᴅ ∘ Sᴀ, car Sᴀ est sa propre réciproque.",
+      "Sᴄ ∘ Sʙ est la translation de vecteur 2BC⃗ et Sᴅ ∘ Sᴀ celle de vecteur 2AD⃗.",
       "Donc AD⃗ = BC⃗ : D est le point tel que ABCD soit un parallélogramme."
      ]
     }
@@ -13288,12 +13289,12 @@
       {
        "type": "definition",
        "title": "Probabilité de B sachant A",
-       "text": "Si P(A) ≠ 0, la probabilité de B sachant que A est réalisé est P_A(B) = P(A ∩ B)/P(A). On la note aussi P(B/A)."
+       "text": "Si P(A) ≠ 0, la probabilité de B sachant que A est réalisé est Pᴀ(B) = P(A ∩ B)/P(A). On la note aussi P(B/A)."
       },
       {
        "type": "formule",
        "title": "Probabilités composées",
-       "text": "P(A ∩ B) = P(A) × P_A(B)"
+       "text": "P(A ∩ B) = P(A) × Pᴀ(B)"
       },
       {
        "type": "p",
@@ -13341,11 +13342,11 @@
       {
        "type": "definition",
        "title": "Indépendance",
-       "text": "A et B sont indépendants si P(A ∩ B) = P(A) × P(B). Si P(A) ≠ 0, cela équivaut à P_A(B) = P(B)."
+       "text": "A et B sont indépendants si P(A ∩ B) = P(A) × P(B). Si P(A) ≠ 0, cela équivaut à Pᴀ(B) = P(B)."
       },
       {
        "type": "attention",
-       "text": "P_A(B) et P_B(A) sont en général différentes. Ici, P(interne sachant fille) = 30/80 mais P(fille sachant interne) = 30/75."
+       "text": "Pᴀ(B) et Pʙ(A) sont en général différentes. Ici, P(interne sachant fille) = 30/80 mais P(fille sachant interne) = 30/75."
       }
      ]
     },
@@ -13355,7 +13356,7 @@
       {
        "type": "propriete",
        "title": "Formule des probabilités totales",
-       "text": "Si A₁, A₂, …, Aₙ forment une partition de l’univers, de probabilités non nulles, alors P(B) = P(A₁) × P_A₁(B) + … + P(Aₙ) × P_Aₙ(B)."
+       "text": "Si A₁, A₂, …, Aₙ forment une partition de l’univers, de probabilités non nulles, alors P(B) = P(A₁) × Pᴀ₁(B) + … + P(Aₙ) × Pᴀₙ(B)."
       },
       {
        "type": "methode",
@@ -13514,7 +13515,7 @@
     }
    ],
    "retenir": [
-    "P_A(B) = P(A ∩ B)/P(A).",
+    "Pᴀ(B) = P(A ∩ B)/P(A).",
     "Probabilités totales : on additionne les chemins de l’arbre qui mènent à l’événement.",
     "A et B indépendants : P(A ∩ B) = P(A)P(B).",
     "F(x) = P(X ≤ x) est une fonction en escalier.",
@@ -13542,7 +13543,7 @@
      "text": "P(A) = 0,5 et P(A ∩ B) = 0,2. Combien vaut la probabilité de B sachant A ? Donne un nombre décimal.",
      "points": 1,
      "answer": "0,4",
-     "feedback": "P_A(B) = P(A ∩ B)/P(A) = 0,2/0,5 = 0,4."
+     "feedback": "Pᴀ(B) = P(A ∩ B)/P(A) = 0,2/0,5 = 0,4."
     },
     {
      "id": "cd-probabilites-2",
@@ -13563,10 +13564,10 @@
      "id": "cd-probabilites-3",
      "niveau": 1,
      "kind": "boolean",
-     "text": "Si A et B sont indépendants et P(A) ≠ 0, alors P_A(B) = P(B).",
+     "text": "Si A et B sont indépendants et P(A) ≠ 0, alors Pᴀ(B) = P(B).",
      "points": 1,
      "answer": 0,
-     "feedback": "P_A(B) = P(A)P(B)/P(A) = P(B). Savoir que A est réalisé ne change pas la probabilité de B."
+     "feedback": "Pᴀ(B) = P(A)P(B)/P(A) = P(B). Savoir que A est réalisé ne change pas la probabilité de B."
     },
     {
      "id": "cd-probabilites-4",
@@ -13606,7 +13607,7 @@
       "0,25"
      ],
      "answer": 3,
-     "feedback": "P_B(A) = P(A ∩ B)/P(B) = 0,1/0,4 = 0,25."
+     "feedback": "Pʙ(A) = P(A ∩ B)/P(B) = 0,1/0,4 = 0,25."
     },
     {
      "id": "cd-probabilites-7",
@@ -13687,7 +13688,7 @@
       "points": 3,
       "solution": [
        "P(M) = 0,1 et P(non M) = 0,9.",
-       "P_M(T) = 0,95. Sachant que la personne est saine, la probabilité de T est 0,04.",
+       "Pᴍ(T) = 0,95. Sachant que la personne est saine, la probabilité de T est 0,04.",
        "Les autres branches valent 0,05 et 0,96."
       ]
      },
@@ -13703,7 +13704,7 @@
       "text": "Un patient a un test positif. Calcule la probabilité qu’il soit malade, au millième. Le patient, qui l’estime à 95 %, a-t-il raison ?",
       "points": 5,
       "solution": [
-       "P_T(M) = 0,095/0,131 ≈ 0,725.",
+       "Pᴛ(M) = 0,095/0,131 ≈ 0,725.",
        "Non : il confond « positif sachant malade » (95 %) et « malade sachant positif » (environ 72,5 %)."
       ]
      },
@@ -13777,16 +13778,16 @@
       {
        "type": "formule",
        "title": "Vecteurs et distances",
-       "text": "Le vecteur AB a pour affixe z_B − z_A, et AB = |z_B − z_A|",
+       "text": "Le vecteur AB a pour affixe zʙ − zᴀ, et AB = |zʙ − zᴀ|",
        "items": [
-        "Milieu de [AB] : (z_A + z_B)/2",
-        "Barycentre de (A ; a), (B ; b) : (a z_A + b z_B)/(a + b)"
+        "Milieu de [AB] : (zᴀ + zʙ)/2",
+        "Barycentre de (A ; a), (B ; b) : (a zᴀ + b zʙ)/(a + b)"
        ]
       },
       {
        "type": "formule",
        "title": "Angles orientés",
-       "text": "(AB⃗, AC⃗) = arg[(z_C − z_A)/(z_B − z_A)], à 2π près",
+       "text": "(AB⃗, AC⃗) = arg[(zᴄ − zᴀ)/(zʙ − zᴀ)], à 2π près",
        "items": [
         "A, B, C sont distincts deux à deux",
         "Le quotient a pour module AC/AB"
@@ -13801,7 +13802,7 @@
        "title": "Un triangle rectangle isocèle",
        "text": "A, B et C ont pour affixes 1 + i, 4 + 2i et 4i. Quelle est la nature du triangle ABC ?",
        "items": [
-        "z_B − z_A = 3 + i et z_C − z_A = −1 + 3i.",
+        "zʙ − zᴀ = 3 + i et zᴄ − zᴀ = −1 + 3i.",
         "(−1 + 3i)/(3 + i) = (−1 + 3i)(3 − i)/10 = (−3 + i + 9i + 3)/10 = i.",
         "|i| = 1, donc AC = AB. arg i = π/2, donc l’angle en A est droit.",
         "ABC est rectangle isocèle en A, de sens direct."
@@ -13809,7 +13810,7 @@
       },
       {
        "type": "attention",
-       "text": "Dans le quotient, soustrais toujours l’affixe du sommet de l’angle : z_A pour l’angle en A."
+       "text": "Dans le quotient, soustrais toujours l’affixe du sommet de l’angle : zᴀ pour l’angle en A."
       }
      ]
     },
@@ -13820,7 +13821,7 @@
        "type": "tableau",
        "rows": [
         [
-         "Valeur de Z = (z_C − z_A)/(z_B − z_A)",
+         "Valeur de Z = (zᴄ − zᴀ)/(zʙ − zᴀ)",
          "Conclusion"
         ],
         [
@@ -13878,12 +13879,12 @@
       {
        "type": "propriete",
        "title": "Parallélisme et orthogonalité",
-       "text": "(AB) et (CD) sont parallèles si (z_D − z_C)/(z_B − z_A) est réel. Elles sont perpendiculaires si ce quotient est imaginaire pur. On suppose A ≠ B et C ≠ D."
+       "text": "(AB) et (CD) sont parallèles si (zᴅ − zᴄ)/(zʙ − zᴀ) est réel. Elles sont perpendiculaires si ce quotient est imaginaire pur. On suppose A ≠ B et C ≠ D."
       },
       {
        "type": "propriete",
        "title": "Points cocycliques",
-       "text": "Soit quatre points distincts A, B, C, D, avec A, B, C non alignés. Ils sont sur un même cercle si et seulement si [(z_B − z_C)/(z_A − z_C)] ÷ [(z_B − z_D)/(z_A − z_D)] est un réel."
+       "text": "Soit quatre points distincts A, B, C, D, avec A, B, C non alignés. Ils sont sur un même cercle si et seulement si [(zʙ − zᴄ)/(zᴀ − zᴄ)] ÷ [(zʙ − zᴅ)/(zᴀ − zᴅ)] est un réel."
       },
       {
        "type": "exemple",
@@ -13913,23 +13914,23 @@
          "Ensemble"
         ],
         [
-         "|z − z_A| = r, r > 0",
+         "|z − zᴀ| = r, r > 0",
          "cercle de centre A et de rayon r"
         ],
         [
-         "|z − z_A| = |z − z_B|, A ≠ B",
+         "|z − zᴀ| = |z − zʙ|, A ≠ B",
          "médiatrice de [AB]"
         ],
         [
-         "arg(z − z_A) = θ, à 2π près",
+         "arg(z − zᴀ) = θ, à 2π près",
          "demi-droite d’origine A, privée de A"
         ],
         [
-         "(z − z_A)/(z − z_B) imaginaire pur ou nul",
+         "(z − zᴀ)/(z − zʙ) imaginaire pur ou nul",
          "cercle de diamètre [AB], privé de B"
         ],
         [
-         "(z − z_A)/(z − z_B) réel",
+         "(z − zᴀ)/(z − zʙ) réel",
          "droite (AB), privée de B"
         ]
        ],
@@ -14007,8 +14008,8 @@
        "text": "A, B et C ont pour affixes 1 + i, 4 + 2i et 4i. Trouve D pour que ABDC soit un carré.",
        "items": [
         "ABC est rectangle isocèle en A. Il suffit que ABDC soit un parallélogramme.",
-        "AB⃗ = CD⃗ donne z_D = z_B + z_C − z_A.",
-        "z_D = 4 + 2i + 4i − 1 − i = 3 + 5i."
+        "AB⃗ = CD⃗ donne zᴅ = zʙ + zᴄ − zᴀ.",
+        "zᴅ = 4 + 2i + 4i − 1 − i = 3 + 5i."
        ]
       },
       {
@@ -14019,10 +14020,10 @@
     }
    ],
    "retenir": [
-    "AB = |z_B − z_A|.",
-    "(AB⃗, AC⃗) = arg[(z_C − z_A)/(z_B − z_A)], à 2π près.",
+    "AB = |zʙ − zᴀ|.",
+    "(AB⃗, AC⃗) = arg[(zᴄ − zᴀ)/(zʙ − zᴀ)], à 2π près.",
     "Quotient réel : alignement. Quotient imaginaire pur : angle droit.",
-    "|z − z_A| = r : cercle. |z − z_A| = |z − z_B| : médiatrice.",
+    "|z − zᴀ| = r : cercle. |z − zᴀ| = |z − zʙ| : médiatrice.",
     "Rotation de centre Ω et d’angle θ : z′ − ω = eⁱᶿ(z − ω)."
    ],
    "glossaire": [
@@ -14047,7 +14048,7 @@
      "text": "A et B ont pour affixes 1 + i et 4 + 5i. Combien vaut la distance AB ?",
      "points": 1,
      "answer": "5",
-     "feedback": "z_B − z_A = 3 + 4i, donc AB = √(9 + 16) = 5."
+     "feedback": "zʙ − zᴀ = 3 + 4i, donc AB = √(9 + 16) = 5."
     },
     {
      "id": "cd-complexes-geometrie-2",
@@ -14083,7 +14084,7 @@
      "id": "cd-complexes-geometrie-4",
      "niveau": 1,
      "kind": "boolean",
-     "text": "Si (z_C − z_A)/(z_B − z_A) = 2i, alors le triangle ABC est rectangle en A.",
+     "text": "Si (zᴄ − zᴀ)/(zʙ − zᴀ) = 2i, alors le triangle ABC est rectangle en A.",
      "points": 1,
      "answer": 0,
      "feedback": "Le quotient est imaginaire pur non nul : son argument est π/2, donc l’angle en A est droit. De plus, AC = 2AB."
@@ -14095,7 +14096,7 @@
      "text": "A et B ont pour affixes 1 et 3 + i. ABCD est un parallélogramme et C a pour affixe 5 + 4i. Quelle est la partie imaginaire de l’affixe de D ?",
      "points": 1,
      "answer": "3",
-     "feedback": "AD⃗ = BC⃗ donne z_D = z_A + z_C − z_B = 1 + 5 + 4i − 3 − i = 3 + 3i.",
+     "feedback": "AD⃗ = BC⃗ donne zᴅ = zᴀ + zᴄ − zʙ = 1 + 5 + 4i − 3 − i = 3 + 3i.",
      "indice": "Dans ABCD, les vecteurs AD et BC sont égaux."
     },
     {
@@ -14141,7 +14142,7 @@
      "id": "cd-complexes-geometrie-9",
      "niveau": 2,
      "kind": "choice",
-     "text": "(z_C − z_A)/(z_B − z_A) = e^(iπ/3). Quelle est la nature du triangle ABC ?",
+     "text": "(zᴄ − zᴀ)/(zʙ − zᴀ) = e^(iπ/3). Quelle est la nature du triangle ABC ?",
      "points": 1,
      "options": [
       "Rectangle en A",
@@ -14188,21 +14189,21 @@
    ],
    "evaluation": {
     "minutes": 55,
-    "contexte": "À Yamoussoukro, un géomètre repère trois bornes A, B et C dans le plan complexe rapporté à un repère orthonormé direct d’unité 10 m. Leurs affixes sont z_A = 1 + i, z_B = 5 + 3i et z_C = −1 + 5i.",
+    "contexte": "À Yamoussoukro, un géomètre repère trois bornes A, B et C dans le plan complexe rapporté à un repère orthonormé direct d’unité 10 m. Leurs affixes sont zᴀ = 1 + i, zʙ = 5 + 3i et zᴄ = −1 + 5i.",
     "questions": [
      {
       "text": "Place les trois points, puis calcule la distance réelle entre les bornes A et B, arrondie au mètre.",
       "points": 4,
       "solution": [
-       "z_B − z_A = 4 + 2i, donc AB = √20 = 2√5.",
+       "zʙ − zᴀ = 4 + 2i, donc AB = √20 = 2√5.",
        "2√5 × 10 ≈ 44,7 : la distance est d’environ 45 m."
       ]
      },
      {
-      "text": "Calcule (z_C − z_A)/(z_B − z_A) et déduis-en la nature du triangle ABC.",
+      "text": "Calcule (zᴄ − zᴀ)/(zʙ − zᴀ) et déduis-en la nature du triangle ABC.",
       "points": 5,
       "solution": [
-       "z_C − z_A = −2 + 4i.",
+       "zᴄ − zᴀ = −2 + 4i.",
        "(−2 + 4i)/(4 + 2i) = (−2 + 4i)(4 − 2i)/20 = 20i/20 = i.",
        "AC = AB et (AB⃗, AC⃗) = π/2 : ABC est rectangle isocèle en A."
       ]
@@ -14211,8 +14212,8 @@
       "text": "Trouve l’affixe de la quatrième borne D pour que ABDC soit un carré.",
       "points": 4,
       "solution": [
-       "z_D = z_B + z_C − z_A.",
-       "z_D = 5 + 3i − 1 + 5i − 1 − i = 3 + 7i."
+       "zᴅ = zʙ + zᴄ − zᴀ.",
+       "zᴅ = 5 + 3i − 1 + 5i − 1 − i = 3 + 7i."
       ]
      },
      {
@@ -14431,7 +14432,8 @@
             5,
             12
            ]
-          ]
+          ],
+          "nuage": true
          },
          {
           "label": "Droite de régression",

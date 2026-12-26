@@ -191,8 +191,8 @@ mixin _BookRules<T extends BookGame> on _GameState<T> {
               _action(
                   'Revoir ce chapitre',
                   () => Navigator.of(context).push(MaterialPageRoute<void>(
-                      builder: (_) =>
-                          ChapterRecap(pack.book, origin.chapter!))),
+                      builder: (_) => ChapterRecap(
+                          pack.book, origin.chapter!, pack.series))),
                   icon: Icons.menu_book_rounded,
                   quiet: true)
           ])
@@ -203,8 +203,9 @@ mixin _BookRules<T extends BookGame> on _GameState<T> {
 
 /// L’essentiel d’un chapitre, pour corriger ses erreurs avant de rejouer.
 class ChapterRecap extends StatelessWidget {
-  const ChapterRecap(this.book, this.chapter, {super.key});
+  const ChapterRecap(this.book, this.chapter, this.series, {super.key});
   final Book book;
+  final String series;
   final Chapter chapter;
   @override
   Widget build(BuildContext context) => Theme(
@@ -271,7 +272,19 @@ class ChapterRecap extends StatelessWidget {
                                 Text(g.word, style: _strong),
                                 Text(g.meaning, style: _text)
                               ]
-                            ])
+                            ]),
+                            _action(
+                                'Lire le chapitre entier',
+                                () => Navigator.push(
+                                    context,
+                                    MaterialPageRoute<void>(
+                                        builder: (_) => ChapterReader(
+                                            scope: LibraryScope(
+                                                books: [book],
+                                                exam: book.level,
+                                                series: series),
+                                            book: book,
+                                            chapter: chapter))))
                           ]))))));
 }
 

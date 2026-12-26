@@ -3438,11 +3438,11 @@
           3
          ]
         },
-        "segments": [
+        "fleches": [
          "AB",
-         "BC",
-         "CD",
-         "DA"
+         "DC",
+         "AD",
+         "BC"
         ]
        }
       },
@@ -3499,7 +3499,7 @@
           1
          ]
         },
-        "segments": [
+        "fleches": [
          "AB",
          "BC",
          "AC"

@@ -4022,8 +4022,6 @@
          ]
         },
         "segments": [
-         "AB",
-         "BC",
          "AC"
         ],
         "droits": [
@@ -4038,6 +4036,10 @@
           "segment": "BC",
           "text": "F"
          }
+        ],
+        "fleches": [
+         "AB",
+         "BC"
         ]
        }
       },

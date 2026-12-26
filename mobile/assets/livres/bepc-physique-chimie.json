@@ -1119,14 +1119,14 @@
           0
          ]
         },
-        "segments": [
-         "AB"
-        ],
         "mesures": [
          {
           "segment": "AB",
           "text": "4 cm pour 80 N"
          }
+        ],
+        "fleches": [
+         "AB"
         ]
        }
       },
@@ -1249,9 +1249,7 @@
          ]
         },
         "segments": [
-         "ST",
-         "GP",
-         "CR"
+         "ST"
         ],
         "mesures": [
          {
@@ -1262,6 +1260,10 @@
           "segment": "CR",
           "text": "8 N"
          }
+        ],
+        "fleches": [
+         "GP",
+         "CR"
         ]
        }
       },
@@ -4106,7 +4108,7 @@
       },
       {
        "type": "figure",
-       "text": "Construction d’une image. L’objet [AB], haut de 2 cm, est à 6 cm de la lentille [LM] de centre O. Le foyer image, marqué G, est à 2 cm de O. Le rayon [BI], parallèle à l’axe, ressort par G. Le rayon [BO] n’est pas dévié. Ils se coupent en D. L’image [CD], renversée, est à 3 cm de O et mesure 1 cm.",
+       "text": "Construction d’une image. L’objet [AB], haut de 2 cm, est à 6 cm de la lentille [LM] de centre O. Le foyer image F′ est à 2 cm de O. Le rayon [BI], parallèle à l’axe, ressort par F′. Le rayon [BO] n’est pas dévié. Ils se coupent en D. L’image [CD], renversée, est à 3 cm de O et mesure 1 cm.",
        "figure": {
         "kind": "geometrie",
         "points": {
@@ -4148,13 +4150,11 @@
          ]
         },
         "segments": [
-         "AB",
          "AC",
          "LM",
          "BI",
          "ID",
-         "BD",
-         "CD"
+         "BD"
         ],
         "mesures": [
          {
@@ -4165,6 +4165,13 @@
           "segment": "OC",
           "text": "3 cm"
          }
+        ],
+        "noms": {
+         "G": "F′"
+        },
+        "fleches": [
+         "AB",
+         "CD"
         ]
        }
       },
