@@ -443,7 +443,7 @@
      "text": "Quel est l’ordre correct du message lors d’une réaction à un bruit effrayant ?",
      "points": 1,
      "options": [
-      "Oreille, cœur, nerf auditif, cortex, système limbique",
+      "Oreille, cœur, nerf auditif, cortex, hypothalamus, système limbique",
       "Oreille, nerf auditif, cortex, système limbique, hypothalamus, cœur",
       "Cœur, nerf auditif, hypothalamus, oreille, cortex"
      ],
@@ -892,7 +892,7 @@
      "points": 1,
      "options": [
       "Un trou occipital situé sous le crâne",
-      "Des bras plus longs que les jambes",
+      "Des bras nettement plus longs que les jambes",
       "Des canines très développées"
      ],
      "answer": 0,
@@ -3015,7 +3015,7 @@
      "points": 1,
      "options": [
       "La chute des hormones ovariennes",
-      "La montée des œstrogènes",
+      "La montée des œstrogènes avant l’ovulation",
       "Le pic de LH"
      ],
      "answer": 0,
@@ -3029,7 +3029,7 @@
      "points": 1,
      "options": [
       "Elle provoque un pic de LH permanent",
-      "Elle détruit les ovocytes",
+      "Elle détruit les ovocytes contenus dans les follicules",
       "Elle freine l’hypophyse et supprime le pic de LH"
      ],
      "answer": 2,
@@ -3053,7 +3053,7 @@
      "points": 1,
      "options": [
       "Ils s’arrêtent, car l’ovaire n’est plus stimulé",
-      "Ils continuent, car l’ovaire est autonome",
+      "Ils continuent, car l’ovaire fonctionne de façon autonome",
       "Ils raccourcissent de moitié"
      ],
      "answer": 0,
@@ -3571,7 +3571,7 @@
      "options": [
       "Pour accélérer la méiose",
       "Pour empêcher un pollen étranger d’arriver",
-      "Pour protéger la fleur du soleil"
+      "Pour protéger les étamines du soleil et du vent"
      ],
      "answer": 1,
      "feedback": "Le sachet permet de contrôler l’origine du pollen."
@@ -3616,7 +3616,7 @@
      "points": 1,
      "options": [
       "Le pollen est nécessaire à la formation des graines",
-      "Les étamines nourrissent le pistil",
+      "Les étamines fournissent au pistil les réserves de la graine",
       "Le sachet tue toujours la fleur"
      ],
      "answer": 0,
@@ -4043,9 +4043,9 @@
      "text": "Un homme hémophile et une femme homozygote non hémophile ont des enfants. Que peut-on prévoir ?",
      "points": 1,
      "options": [
-      "La moitié des filles sont hémophiles",
+      "La moitié des filles sont hémophiles, les autres conductrices",
       "Toutes les filles sont conductrices et aucun fils n’est atteint",
-      "Tous les fils sont hémophiles"
+      "Tous les fils sont hémophiles et toutes les filles sont saines, non conductrices"
      ],
      "answer": 1,
      "feedback": "Les filles reçoivent le X du père, les fils reçoivent son Y et un X sain de la mère."
@@ -4494,7 +4494,7 @@
      "points": 1,
      "options": [
       "Gènes liés sans recombinaison observée",
-      "Gènes indépendants",
+      "Gènes indépendants à dominance complète",
       "Gènes situés sur X et Y"
      ],
      "answer": 0,
@@ -5061,7 +5061,7 @@
      "points": 2,
      "options": [
       "Elle augmente, car le dioxygène est économisé",
-      "Elle ne change pas",
+      "Elle ne change pas, car le cycle de Krebs la compense",
       "Elle chute, seule la glycolyse en fournit encore"
      ],
      "answer": 2,
@@ -5606,8 +5606,8 @@
      "points": 1,
      "options": [
       "Il dégrade son glycogène et libère du glucose",
-      "Il sécrète du glucagon",
-      "Il stocke davantage de glucose"
+      "Il sécrète du glucagon dans le sang",
+      "Il capte le glucose sanguin et le met en réserve"
      ],
      "answer": 0,
      "feedback": "Le glucagon, venu du pancréas, stimule la glycogénolyse hépatique."
@@ -5619,7 +5619,7 @@
      "text": "On injecte de l’ADH à un animal bien hydraté. Que devient son urine ?",
      "points": 1,
      "options": [
-      "Riche en glucose",
+      "Normale en volume mais riche en glucose",
       "Plus abondante et plus diluée",
       "Moins abondante et plus concentrée"
      ],
@@ -5653,7 +5653,7 @@
      "options": [
       "Ses cellules β sont toutes détruites",
       "Ses cellules répondent mal à l’insuline",
-      "Son foie ne contient plus de glycogène"
+      "Son foie ne contient plus du tout de glycogène"
      ],
      "answer": 1,
      "feedback": "L’hormone est présente mais agit peu : c’est la résistance à l’insuline, fréquente dans le diabète de type 2."
@@ -6132,7 +6132,7 @@
      "text": "Quelle est la première étape de la phagocytose ?",
      "points": 1,
      "options": [
-      "La digestion par les enzymes",
+      "La digestion du microbe par les enzymes",
       "L’adhésion du microbe à la membrane",
       "Le rejet des débris"
      ],
@@ -6212,7 +6212,7 @@
      "options": [
       "Un antibiotique",
       "Un sérum contenant des anticorps",
-      "Un vaccin"
+      "Un vaccin contenant du venin atténué"
      ],
      "answer": 1,
      "feedback": "Le sérum antivenimeux apporte des anticorps déjà formés, qui neutralisent le venin."
@@ -6749,7 +6749,7 @@
      "options": [
       "La charge virale baisse et les T CD4 remontent",
       "Les anticorps anti-VIH disparaissent aussitôt",
-      "La charge virale monte et les T CD4 baissent"
+      "La charge virale augmente et les T CD4 diminuent"
      ],
      "answer": 0,
      "feedback": "Le virus se multiplie moins, ce qui laisse les lymphocytes se reconstituer."
@@ -6799,7 +6799,7 @@
      "points": 2,
      "options": [
       "Le traitement sert de vaccin",
-      "Les anticorps ont disparu",
+      "Les anticorps fabriqués par le corps ont disparu",
       "Des cellules réservoirs gardent l’ADN viral"
      ],
      "answer": 2,
@@ -7964,7 +7964,7 @@
      "options": [
       "Le réflexe conditionnel au son ne s’établit pas normalement",
       "Le réflexe s’établit plus vite",
-      "La salivation à la nourriture disparaît"
+      "La salivation à la nourriture disparaît définitivement elle aussi"
      ],
      "answer": 0,
      "feedback": "La liaison acquise fait intervenir le cortex. La salivation innée à la nourriture persiste."
@@ -8494,7 +8494,7 @@
      "options": [
       "Il n’a pas de sarcomères",
       "Sa période réfractaire est très longue",
-      "Il ne contient pas de calcium"
+      "Ses fibres ne contiennent pas de calcium"
      ],
      "answer": 1,
      "feedback": "Pendant presque toute la systole, une nouvelle stimulation reste sans effet."
@@ -8517,7 +8517,7 @@
      "options": [
       "Les têtes de myosine restent accrochées à l’actine",
       "La fibre se relâche complètement",
-      "La myosine se raccourcit"
+      "Les filaments de myosine se raccourcissent de moitié"
      ],
      "answer": 0,
      "feedback": "L’ATP est nécessaire au détachement des têtes. C’est l’explication de la rigidité cadavérique."
@@ -9019,7 +9019,7 @@
      "options": [
       "Par fusion de sable dans une rivière",
       "Par altération des roches en climat chaud et humide",
-      "Par dépôt de plancton au fond de la mer"
+      "Par dépôt de plancton au fond d’une mer pauvre en oxygène"
      ],
      "answer": 1,
      "feedback": "L’eau emporte les éléments solubles, les éléments peu solubles se concentrent sur place."
@@ -9041,7 +9041,7 @@
      "points": 2,
      "options": [
       "Elle a surtout produit du gaz",
-      "Elle a perdu toute sa matière organique",
+      "Elle a déjà perdu toute sa matière organique",
       "Elle n’a pas encore produit beaucoup d’huile"
      ],
      "answer": 2,
@@ -9055,7 +9055,7 @@
      "points": 1,
      "options": [
       "Il est transporté par l’eau et s’accumule dans les poissons",
-      "Il disparaît après quelques heures dans l’eau",
+      "Il disparaît de l’eau mais reste dans l’air pendant des années",
       "Il s’évapore et devient de l’or"
      ],
      "answer": 0,
