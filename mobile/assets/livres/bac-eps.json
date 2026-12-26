@@ -1,0 +1,2710 @@
+{
+ "schema": 1,
+ "level": "BAC",
+ "subject": "EPS",
+ "title": "EPS · Terminale",
+ "chapters": [
+  {
+   "id": "bac-eps-planifier",
+   "title": "Planifier sa préparation en sécurité",
+   "theme": "Planifier et se préparer",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "G1",
+    "G2",
+    "GC2"
+   ],
+   "refs": [
+    "D09-P02-01"
+   ],
+   "lessons": [
+    "Révision · Répartir les cycles de terminale"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Lire",
+     "contenu": "une planification annuelle"
+    },
+    {
+     "verbe": "Régler",
+     "contenu": "la charge d’une séance"
+    },
+    {
+     "verbe": "Construire",
+     "contenu": "un échauffement général et spécifique"
+    },
+    {
+     "verbe": "Prévenir",
+     "contenu": "les accidents et la fatigue"
+    }
+   ],
+   "situation": "En octobre, Désiré, élève de terminale à Bouaké, découvre que l’épreuve pratique arrive dans quelques mois. Il veut s’entraîner tous les jours au maximum. Son amie Mireille propose trois séances par semaine et un carnet. Quel plan a le plus de chances de fonctionner sans blessure ?",
+   "sections": [
+    {
+     "title": "Lire l’année",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Un exemple de progression de terminale place la gymnastique au sol en première et en quatrième période. Entre les deux viennent le lancer de poids et le saut en hauteur. La vitesse et le football suivent. L’ordre réel dépend de ton lycée."
+      },
+      {
+       "type": "figure",
+       "text": "Exemple d’ordre des cycles : gymnastique au sol, poids, hauteur, gymnastique au sol, vitesse, football.",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Gymnastique au sol"
+         },
+         {
+          "label": "Poids"
+         },
+         {
+          "label": "Hauteur"
+         },
+         {
+          "label": "Gymnastique au sol"
+         },
+         {
+          "label": "Vitesse"
+         },
+         {
+          "label": "Football"
+         }
+        ],
+        "cycle": false
+       }
+      },
+      {
+       "type": "tableau",
+       "title": "Ce que chaque cycle sollicite",
+       "rows": [
+        [
+         "Activité",
+         "Qualités dominantes"
+        ],
+        [
+         "gymnastique",
+         "coordination, gainage, souplesse"
+        ],
+        [
+         "poids",
+         "force et explosivité"
+        ],
+        [
+         "hauteur",
+         "impulsion, placement"
+        ],
+        [
+         "vitesse",
+         "réaction, fréquence, puissance"
+        ],
+        [
+         "football",
+         "endurance, vitesse, prise de décision"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Explosivité",
+       "text": "Capacité à produire une grande force en très peu de temps."
+      },
+      {
+       "type": "attention",
+       "text": "Revenir à une activité déjà vue n’est pas perdre son temps. Le second cycle permet de stabiliser et d’enrichir."
+      }
+     ]
+    },
+    {
+     "title": "Régler la charge",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Charge d’entraînement",
+       "text": "Quantité et difficulté du travail : durée, nombre de répétitions, intensité, temps de repos."
+      },
+      {
+       "type": "propriete",
+       "title": "Progressivité et récupération",
+       "text": "Le corps s’adapte quand l’effort augmente peu à peu et que le repos est suffisant. Sans repos, la fatigue s’accumule et la performance baisse."
+      },
+      {
+       "type": "formule",
+       "title": "Fréquence cardiaque maximale estimée",
+       "text": "FCmax ≈ 220 − âge",
+       "items": [
+        "Résultat en battements par minute. C’est une estimation moyenne, pas une limite personnelle mesurée."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Estimer une zone d’effort",
+       "text": "Pour un élève de 18 ans, calcule FCmax estimée, puis 70 % de cette valeur.",
+       "items": [
+        "220 − 18 = 202 battements par minute.",
+        "202 × 70 ÷ 100 = 141,4, soit environ 141 battements par minute.",
+        "Ce repère aide à régler un effort modéré ; les sensations et l’avis du professeur ou du médecin passent avant."
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Tenir un carnet",
+       "items": [
+        "Note la date, l’activité, la durée et ce que tu as réussi.",
+        "Note ta fatigue de 1 à 10.",
+        "Change une seule chose à la fois.",
+        "Prévois au moins un jour sans séance entre deux efforts intenses."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une douleur n’est pas une preuve de progrès. Elle demande d’arrêter et d’en parler."
+      }
+     ]
+    },
+    {
+     "title": "Échauffement et sécurité",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Deux parties",
+       "rows": [
+        [
+         "Partie",
+         "Contenu",
+         "Exemple pour le saut en hauteur"
+        ],
+        [
+         "générale",
+         "course lente, mobilité, gainage",
+         "5 min de trot, chevilles et hanches"
+        ],
+        [
+         "spécifique",
+         "gestes de l’activité, de plus en plus vifs",
+         "foulées bondissantes, élans sans barre, petits sauts"
+        ]
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Prévenir la chaleur",
+       "items": [
+        "boire avant, pendant et après, par petites quantités",
+        "choisir les heures les moins chaudes",
+        "se protéger du soleil",
+        "arrêter en cas de vertige, de nausée ou de confusion et alerter"
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Dopage",
+       "text": "Usage de substances ou de méthodes interdites pour améliorer la performance. Il met la santé en danger et fausse l’équité."
+      },
+      {
+       "type": "p",
+       "text": "Le sommeil, l’eau, une alimentation variée et la régularité sont les bases d’une préparation saine. Aucun comprimé ne remplace ces bases."
+      },
+      {
+       "type": "exemple",
+       "title": "Répondre à une situation",
+       "text": "Pendant une séance au soleil, une élève a des nausées et répond de façon confuse. Que faire ?",
+       "items": [
+        "On arrête l’effort et on l’installe à l’ombre.",
+        "On alerte tout de suite le professeur et les secours, car la confusion est un signe grave.",
+        "On reste près d’elle et on la rafraîchit avec de l’eau en attendant."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Ne donne pas à boire à une personne qui perd connaissance : elle pourrait s’étouffer."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Une planification répartit les activités et prévoit des retours.",
+    "On augmente la charge peu à peu, avec de la récupération.",
+    "FCmax ≈ 220 − âge n’est qu’une estimation.",
+    "L’échauffement devient de plus en plus spécifique.",
+    "Vertige, douleur ou confusion : on arrête et on alerte.",
+    "Le dopage menace la santé et l’équité."
+   ],
+   "glossaire": [
+    {
+     "mot": "Récupération",
+     "sens": "Retour progressif du corps à un état de repos."
+    },
+    {
+     "mot": "Fréquence cardiaque",
+     "sens": "Nombre de battements du cœur par minute."
+    },
+    {
+     "mot": "Spécifique",
+     "sens": "Propre à une activité donnée."
+    },
+    {
+     "mot": "Équité",
+     "sens": "Égalité des conditions entre concurrents."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "bac-eps-planifier-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quelle partie de l’échauffement reprend les gestes de l’activité du jour ?",
+     "points": 1,
+     "options": [
+      "la partie spécifique",
+      "le retour au calme",
+      "le bilan"
+     ],
+     "answer": 0,
+     "feedback": "Après une mise en route générale, on prépare les gestes précis de la séance."
+    },
+    {
+     "id": "bac-eps-planifier-2",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Avec la formule FCmax ≈ 220 − âge, quelle est la fréquence cardiaque maximale estimée d’une personne de 20 ans, en battements par minute ?",
+     "points": 1,
+     "answer": "200",
+     "feedback": "220 − 20 = 200. C’est une estimation moyenne."
+    },
+    {
+     "id": "bac-eps-planifier-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "S’entraîner chaque jour au maximum, sans repos, garantit de progresser.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "Sans récupération, la fatigue s’accumule. Le risque de blessure augmente et la performance baisse."
+    },
+    {
+     "id": "bac-eps-planifier-4",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quelle qualité domine dans le lancer de poids ?",
+     "points": 1,
+     "options": [
+      "l’endurance de longue durée",
+      "la souplesse des doigts",
+      "la force explosive"
+     ],
+     "answer": 2,
+     "feedback": "Le geste est très bref et demande une grande force."
+    },
+    {
+     "id": "bac-eps-planifier-5",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Un élève s’entraîne 3 fois par semaine pendant 45 min. Combien de minutes cela fait-il en 4 semaines ?",
+     "points": 1,
+     "answer": "540",
+     "feedback": "3 × 45 = 135 min par semaine, puis 135 × 4 = 540 min."
+    },
+    {
+     "id": "bac-eps-planifier-6",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel changement respecte le mieux la progressivité ?",
+     "points": 1,
+     "options": [
+      "doubler la durée et l’allure le même jour",
+      "passer de 20 à 23 min de course, à la même allure",
+      "supprimer l’échauffement pour courir plus"
+     ],
+     "answer": 1,
+     "feedback": "Une seule variable augmente, et de peu."
+    },
+    {
+     "id": "bac-eps-planifier-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Le dopage pose seulement un problème de règlement, pas de santé.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "Il fausse l’équité et peut provoquer des troubles graves."
+    },
+    {
+     "id": "bac-eps-planifier-8",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Pendant un effort en plein soleil, un camarade devient confus. Quelle est la bonne réaction ?",
+     "points": 1,
+     "options": [
+      "arrêter, mettre à l’ombre et alerter immédiatement",
+      "lui demander de finir l’exercice",
+      "le laisser seul pour qu’il se repose"
+     ],
+     "answer": 0,
+     "feedback": "La confusion est un signe grave. On ne laisse jamais la personne seule."
+    },
+    {
+     "id": "bac-eps-planifier-9",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Une séance dure 1 h 30 min. L’échauffement prend 20 % du temps. Combien de minutes dure-t-il ?",
+     "points": 2,
+     "answer": "18",
+     "feedback": "1 h 30 min = 90 min. 90 × 20 ÷ 100 = 18 min."
+    },
+    {
+     "id": "bac-eps-planifier-10",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Un carnet montre des sprints de plus en plus lents depuis trois semaines et une fatigue notée 9 sur 10. Quelle décision est la plus logique ?",
+     "points": 2,
+     "options": [
+      "ajouter deux séances intenses",
+      "changer de chaussures seulement",
+      "alléger la charge et vérifier le repos"
+     ],
+     "answer": 2,
+     "feedback": "La fatigue élevée et la baisse de performance vont ensemble. On réduit d’abord la charge."
+    },
+    {
+     "id": "bac-eps-planifier-11",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Construis une semaine de préparation pour une élève qui a cours d’EPS le mardi et vise le saut en hauteur. Prévois deux séances personnelles et justifie le repos.",
+     "points": 6,
+     "solution": [
+      "Mardi : cours d’EPS.",
+      "Jeudi : 30 min, trot, gainage et mobilité, effort modéré.",
+      "Samedi : 40 min, échauffement, élans et impulsions sans barre, sur sol plat.",
+      "Lundi, mercredi, vendredi, dimanche : repos ou marche.",
+      "Au moins un jour sépare les efforts, pour récupérer et progresser.",
+      "Les sauts avec barre se font seulement avec un tapis adapté et un professeur."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 45,
+    "contexte": "Mathias, 19 ans, prépare l’épreuve de vitesse et de gymnastique à Dimbokro. Sa semaine fictive : lundi, mardi et mercredi sprint maximal ; jeudi gymnastique ; vendredi sprint ; samedi match. Il dort peu et sa cuisse tire depuis deux jours.",
+    "questions": [
+     {
+      "text": "Calcule sa FCmax estimée et 80 % de cette valeur.",
+      "points": 4,
+      "solution": [
+       "220 − 19 = 201 battements par minute (2 points).",
+       "201 × 0,8 = 160,8, soit environ 161 (2 points)."
+      ]
+     },
+     {
+      "text": "Relève trois erreurs dans son organisation.",
+      "points": 6,
+      "solution": [
+       "Quatre séances de sprint maximal, dont trois de suite ; pas de jour de repos prévu ; manque de sommeil ; il continue malgré une douleur (2 points par erreur, 6 au maximum)."
+      ]
+     },
+     {
+      "text": "Que doit-il faire pour sa cuisse ?",
+      "points": 4,
+      "solution": [
+       "Arrêter les efforts et prévenir le professeur (2 points).",
+       "Demander un avis médical si la douleur persiste, sans forcer d’étirement (2 points)."
+      ]
+     },
+     {
+      "text": "Propose une semaine améliorée et justifie-la.",
+      "points": 6,
+      "solution": [
+       "Exemple, après avis : lundi sprint court, mercredi gymnastique, samedi séance modérée (3 points).",
+       "Les efforts intenses sont séparés par du repos et variés (3 points)."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bac-eps-courses",
+   "title": "Endurance et vitesse : analyser une performance",
+   "theme": "Courir et enchaîner",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "G1",
+    "G2",
+    "GC2"
+   ],
+   "refs": [
+    "D09-P03-01",
+    "D09-P04-01"
+   ],
+   "lessons": [
+    "Révision · Comparer deux profils d’endurance",
+    "Révision · Fréquence et amplitude des foulées",
+    "Vitesse moyenne et allure"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Calculer",
+     "contenu": "vitesse moyenne, allure, étendue"
+    },
+    {
+     "verbe": "Analyser",
+     "contenu": "la régularité d’une course"
+    },
+    {
+     "verbe": "Relier",
+     "contenu": "fréquence, amplitude et vitesse"
+    },
+    {
+     "verbe": "Conseiller",
+     "contenu": "un coureur à partir de données"
+    }
+   ],
+   "situation": "Deux élèves du lycée de Tiassalé courent 45 minutes et parcourent exactement la même distance. L’une finit en souriant, l’autre s’écroule sur l’herbe. Sur 60 m, deux autres ont le même temps, mais l’un fait 30 pas et l’autre 36. Que révèlent les chiffres que le chronomètre cache ?",
+   "sections": [
+    {
+     "title": "Vitesse et allure",
+     "blocks": [
+      {
+       "type": "formule",
+       "title": "Vitesse moyenne",
+       "text": "v = d ÷ t",
+       "items": [
+        "En m/s si d est en mètres et t en secondes ; × 3,6 pour passer en km/h."
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Allure",
+       "text": "Temps mis pour parcourir un kilomètre. Elle s’exprime en minutes par kilomètre."
+      },
+      {
+       "type": "formule",
+       "title": "De la vitesse à l’allure",
+       "text": "allure (min/km) = 60 ÷ vitesse (km/h)",
+       "items": [
+        "À 12 km/h, l’allure est de 5 min par kilomètre."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Passer de l’une à l’autre",
+       "text": "Une élève court 3 km en 16 min 30 s. Donne son allure et sa vitesse.",
+       "items": [
+        "16 min 30 s = 16,5 min.",
+        "Allure : 16,5 ÷ 3 = 5,5 min/km, soit 5 min 30 s par kilomètre.",
+        "Vitesse : 60 ÷ 5,5 ≈ 10,9 km/h."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "5,5 min n’est pas 5 min 50 s. Une demi-minute vaut 30 secondes."
+      }
+     ]
+    },
+    {
+     "title": "Lire un profil d’endurance",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Étendue",
+       "text": "Écart entre la plus grande et la plus petite valeur d’une série."
+      },
+      {
+       "type": "tableau",
+       "title": "Distances fictives par période de 15 min",
+       "rows": [
+        [
+         "Période",
+         "Awa",
+         "Boris"
+        ],
+        [
+         "1re",
+         "2 700 m",
+         "3 100 m"
+        ],
+        [
+         "2e",
+         "2 700 m",
+         "2 700 m"
+        ],
+        [
+         "3e",
+         "2 700 m",
+         "2 300 m"
+        ],
+        [
+         "Total",
+         "8 100 m",
+         "8 100 m"
+        ]
+       ]
+      },
+      {
+       "type": "figure",
+       "text": "Distance cumulée sur 45 minutes. Awa avance de 2 700 m toutes les 15 minutes : la courbe est une droite. Boris parcourt 3 100 m, puis 2 700 m, puis 2 300 m : sa courbe s’aplatit. Les deux atteignent 8 100 m.",
+       "figure": {
+        "kind": "courbe",
+        "x": "temps (min)",
+        "y": "distance (m)",
+        "curves": [
+         {
+          "label": "Awa",
+          "points": [
+           [
+            0,
+            0
+           ],
+           [
+            15,
+            2700
+           ],
+           [
+            30,
+            5400
+           ],
+           [
+            45,
+            8100
+           ]
+          ]
+         },
+         {
+          "label": "Boris",
+          "points": [
+           [
+            0,
+            0
+           ],
+           [
+            15,
+            3100
+           ],
+           [
+            30,
+            5800
+           ],
+           [
+            45,
+            8100
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "type": "exemple",
+       "title": "Comparer la régularité",
+       "text": "Calcule l’étendue pour chaque élève.",
+       "items": [
+        "Awa : 2 700 − 2 700 = 0 m.",
+        "Boris : 3 100 − 2 300 = 800 m.",
+        "Les moyennes sont égales, mais Awa est parfaitement régulière."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Un effort modéré et long utilise surtout la filière aérobie : l’organisme produit l’énergie avec l’oxygène. Quand l’effort devient très intense, d’autres voies interviennent davantage et l’on ne tient pas longtemps."
+      },
+      {
+       "type": "methode",
+       "title": "Régler son allure",
+       "items": [
+        "Fixe un objectif réaliste à partir d’une course récente.",
+        "Calcule le temps de passage par tour.",
+        "Contrôle-le aux deux premiers tours.",
+        "Ralentis de peu si tu es en avance, sans t’arrêter."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une baisse de distance ne permet pas de diagnostiquer une maladie. Elle montre un ralentissement, dont on cherche la cause avec l’élève."
+      }
+     ]
+    },
+    {
+     "title": "Fréquence et amplitude",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Amplitude et fréquence",
+       "text": "L’amplitude est la longueur moyenne d’un pas. La fréquence est le nombre de pas par seconde."
+      },
+      {
+       "type": "formule",
+       "title": "Vitesse de course",
+       "text": "vitesse = fréquence × amplitude",
+       "items": [
+        "pas/s × m/pas = m/s"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Analyser un sprint",
+       "text": "Un élève parcourt 30 m lancés en 4 s avec 16 pas. Calcule fréquence, amplitude et vitesse.",
+       "items": [
+        "Fréquence : 16 ÷ 4 = 4 pas/s.",
+        "Amplitude : 30 ÷ 16 = 1,875 m.",
+        "Vitesse : 4 × 1,875 = 7,5 m/s. On vérifie : 30 ÷ 4 = 7,5 m/s."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Un défaut, une piste",
+       "rows": [
+        [
+         "Observation",
+         "Piste de travail"
+        ],
+        [
+         "pas très courts et rapides",
+         "pousser plus fort vers l’arrière, monter les genoux"
+        ],
+        [
+         "pas très longs, pied loin devant",
+         "reposer le pied sous le bassin, augmenter la fréquence"
+        ],
+        [
+         "buste qui se redresse dès le départ",
+         "garder l’inclinaison pendant les premiers appuis"
+        ],
+        [
+         "ralentissement avant la ligne",
+         "viser un repère après l’arrivée"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Allonger le pas en lançant le pied loin devant freine la course. L’amplitude utile vient de la poussée."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "v = d ÷ t ; allure en min/km = 60 ÷ vitesse en km/h.",
+    "Deux moyennes égales peuvent cacher des gestions opposées.",
+    "L’étendue mesure simplement l’irrégularité.",
+    "Vitesse = fréquence × amplitude.",
+    "L’amplitude vient de la poussée, pas du pied lancé loin devant."
+   ],
+   "glossaire": [
+    {
+     "mot": "Filière aérobie",
+     "sens": "Production d’énergie qui utilise l’oxygène."
+    },
+    {
+     "mot": "Temps de passage",
+     "sens": "Temps relevé à un point de la course."
+    },
+    {
+     "mot": "Foulée",
+     "sens": "Cycle de course ; dans ce chapitre, on compte les pas, d’un pied à l’autre."
+    },
+    {
+     "mot": "Départ lancé",
+     "sens": "Mesure faite quand le coureur est déjà en vitesse."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "bac-eps-courses-1",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Quelle vitesse en m/s obtient-on en courant 100 m en 12,5 s ?",
+     "points": 1,
+     "answer": "8",
+     "feedback": "100 ÷ 12,5 = 8 m/s."
+    },
+    {
+     "id": "bac-eps-courses-2",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Que mesure la fréquence en course de vitesse ?",
+     "points": 1,
+     "options": [
+      "la longueur d’un pas",
+      "le nombre de pas par seconde",
+      "la distance totale"
+     ],
+     "answer": 1,
+     "feedback": "La longueur moyenne d’un pas est l’amplitude."
+    },
+    {
+     "id": "bac-eps-courses-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Deux élèves qui ont la même vitesse moyenne ont forcément couru avec la même régularité.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "L’un peut partir vite puis ralentir. Il faut comparer les temps ou les distances par période."
+    },
+    {
+     "id": "bac-eps-courses-4",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel effort sollicite surtout la filière aérobie ?",
+     "points": 1,
+     "options": [
+      "courir 40 min à allure modérée",
+      "sprinter sur 30 m à fond",
+      "lancer un poids trois fois"
+     ],
+     "answer": 0,
+     "feedback": "Un effort long et modéré utilise principalement l’oxygène. Les autres sont brefs et explosifs."
+    },
+    {
+     "id": "bac-eps-courses-5",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Un coureur va à 10 km/h. Combien de minutes met-il pour parcourir un kilomètre ?",
+     "points": 1,
+     "answer": "6",
+     "feedback": "60 ÷ 10 = 6 min par kilomètre."
+    },
+    {
+     "id": "bac-eps-courses-6",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Un sprinteur fait 4,5 pas par seconde de 1,80 m chacun. Quelle est sa vitesse en m/s ?",
+     "points": 1,
+     "answer": "8,1",
+     "feedback": "4,5 × 1,80 = 8,1 m/s."
+    },
+    {
+     "id": "bac-eps-courses-7",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Distances sur trois périodes : X fait 2 000, 2 100, 1 950 m ; Y fait 2 400, 2 000, 1 650 m. Que peut-on dire ?",
+     "points": 1,
+     "options": [
+      "Y a couru plus loin au total",
+      "X a couru plus loin au total",
+      "Même total, mais X est plus régulier"
+     ],
+     "answer": 2,
+     "feedback": "Totaux : 6 050 m pour chacun. Étendues : 150 m pour X et 750 m pour Y."
+    },
+    {
+     "id": "bac-eps-courses-8",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Poser le pied très loin devant soi aide toujours à courir plus vite.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "Un appui trop en avant freine le corps. Il vaut mieux pousser et reposer le pied sous le bassin."
+    },
+    {
+     "id": "bac-eps-courses-9",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Une élève veut courir 5 km en 30 min sur une piste de 400 m. Combien de secondes doit durer chaque tour ?",
+     "points": 2,
+     "answer": "144",
+     "feedback": "30 min = 1 800 s. 5 000 ÷ 400 = 12,5 tours. 1 800 ÷ 12,5 = 144 s.",
+     "indice": "Cherche d’abord le nombre de tours."
+    },
+    {
+     "id": "bac-eps-courses-10",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Sur 40 m lancés, un coureur fait 20 pas en 5 s. Quelle amplitude moyenne a-t-il, en mètres ?",
+     "points": 2,
+     "answer": "2",
+     "feedback": "40 ÷ 20 = 2 m par pas. La durée sert à calculer la fréquence, 4 pas/s."
+    },
+    {
+     "id": "bac-eps-courses-11",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Deux sprinteurs courent 60 m en 8 s. A fait 32 pas, B en fait 40. Compare fréquence et amplitude, puis donne un conseil à chacun.",
+     "points": 6,
+     "solution": [
+      "Même vitesse : 60 ÷ 8 = 7,5 m/s.",
+      "A : 32 ÷ 8 = 4 pas/s et 60 ÷ 32 = 1,875 m.",
+      "B : 40 ÷ 8 = 5 pas/s et 60 ÷ 40 = 1,5 m.",
+      "A peut travailler la fréquence sans perdre sa poussée.",
+      "B peut travailler la poussée et la montée des genoux pour gagner en amplitude."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 50,
+    "contexte": "Évaluation fictive au lycée d’Adzopé. Course de 30 min : Nadia parcourt 1 900, 1 850 et 1 850 m par période de 10 min ; Hervé parcourt 2 200, 1 850 et 1 550 m. Sprint lancé de Nadia : 30 m en 5 s avec 20 pas.",
+    "questions": [
+     {
+      "text": "Calcule la distance totale et la vitesse moyenne en km/h de chacun.",
+      "points": 6,
+      "solution": [
+       "Nadia : 5 600 m. Hervé : 5 600 m (2 points).",
+       "5,6 km en 0,5 h, soit 11,2 km/h pour les deux (4 points)."
+      ]
+     },
+     {
+      "text": "Compare leur régularité avec l’étendue.",
+      "points": 4,
+      "solution": [
+       "Nadia : 50 m (1 point). Hervé : 650 m (1 point).",
+       "Nadia est nettement plus régulière (2 points)."
+      ]
+     },
+     {
+      "text": "Calcule la vitesse, la fréquence et l’amplitude de Nadia au sprint.",
+      "points": 6,
+      "solution": [
+       "Vitesse : 30 ÷ 5 = 6 m/s (2 points).",
+       "Fréquence : 20 ÷ 5 = 4 pas/s (2 points).",
+       "Amplitude : 30 ÷ 20 = 1,5 m (2 points)."
+      ]
+     },
+     {
+      "text": "Donne un conseil fondé sur un chiffre à chaque élève.",
+      "points": 4,
+      "solution": [
+       "Hervé : partir plus près de 1 870 m par période, car il perd 650 m (2 points).",
+       "Nadia : au sprint, travailler la poussée, car son amplitude n’est que de 1,5 m (2 points)."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bac-eps-gym-duel",
+   "title": "Gymnastique au sol et activités de duel",
+   "theme": "Courir et enchaîner",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "G1",
+    "G2",
+    "GC2"
+   ],
+   "refs": [
+    "D09-P04-01",
+    "D09-P05-01"
+   ],
+   "lessons": [
+    "Évaluer la continuité d’un enchaînement au sol",
+    "Révision · Construire une grille pour le duel et la hauteur"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Composer",
+     "contenu": "un enchaînement évaluable"
+    },
+    {
+     "verbe": "Justifier",
+     "contenu": "une correction par l’équilibre et les appuis"
+    },
+    {
+     "verbe": "Analyser",
+     "contenu": "un duel de lutte ou de judo"
+    },
+    {
+     "verbe": "Construire",
+     "contenu": "une grille d’observation"
+    }
+   ],
+   "situation": "Au lycée de Boundiali, le jury fictif d’une rencontre dispose de deux fiches vides. Pour la gymnastique, un juge écrit « joli ». Pour la lutte, un autre écrit « il en voulait plus ». Les élèves protestent : ces mots ne les aident pas. Que devraient écrire les juges ?",
+   "sections": [
+    {
+     "title": "Un enchaînement au sol de qualité",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les critères",
+       "rows": [
+        [
+         "Critère",
+         "Ce que l’on observe"
+        ],
+        [
+         "composition",
+         "variété des familles, ordre, utilisation de l’espace"
+        ],
+        [
+         "exécution",
+         "corps gainé, jambes tendues quand il le faut, équilibres tenus"
+        ],
+        [
+         "continuité",
+         "liaisons sans arrêt inutile"
+        ],
+        [
+         "présentation",
+         "début et fin nets"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Centre de gravité",
+       "text": "Point où l’on peut considérer que s’applique le poids du corps."
+      },
+      {
+       "type": "propriete",
+       "title": "Stabilité",
+       "text": "Un équilibre tient quand la verticale du centre de gravité tombe dans la surface d’appui. Plus cette surface est grande et le centre de gravité bas, plus on est stable."
+      },
+      {
+       "type": "exemple",
+       "title": "Expliquer une chute",
+       "text": "En planche, une élève bascule vers l’avant dès qu’elle baisse le buste. Pourquoi ?",
+       "items": [
+        "Son buste avance et déplace son centre de gravité.",
+        "La verticale sort de la surface du pied d’appui.",
+        "Elle doit monter la jambe arrière en même temps que le buste descend, pour compenser."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Deux corrections utiles",
+       "rows": [
+        [
+         "Défaut",
+         "Correction"
+        ],
+        [
+         "ATR en arc, dos creux",
+         "serrer le ventre et les fessiers, repousser le sol, regarder entre les mains"
+        ],
+        [
+         "roue de travers",
+         "poser les mains l’une après l’autre sur la ligne, passer les jambes par la verticale"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "L’ATR et les rotations aériennes ne se travaillent pas seul. Il faut un tapis, une progression et un pareur formé par le professeur."
+      }
+     ]
+    },
+    {
+     "title": "Le duel : créer et exploiter un déséquilibre",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "En lutte africaine comme au judo, l’attaque commence avant la projection : on bouge, on saisit, on crée une réaction, puis on place son action."
+      },
+      {
+       "type": "figure",
+       "text": "Suite d’une attaque : déplacement, saisie, déséquilibre, placement, projection contrôlée.",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Déplacement"
+         },
+         {
+          "label": "Saisie"
+         },
+         {
+          "label": "Déséquilibre"
+         },
+         {
+          "label": "Placement"
+         },
+         {
+          "label": "Projection contrôlée"
+         }
+        ],
+        "cycle": false
+       }
+      },
+      {
+       "type": "tableau",
+       "title": "Quelques repères du judo",
+       "rows": [
+        [
+         "Terme",
+         "Sens"
+        ],
+        [
+         "tori / uke",
+         "celui qui exécute / celui qui subit"
+        ],
+        [
+         "ippon",
+         "avantage qui met fin au combat"
+        ],
+        [
+         "waza-ari",
+         "avantage inférieur à l’ippon ; deux waza-ari donnent la victoire"
+        ],
+        [
+         "immobilisation",
+         "contrôle de l’adversaire sur le dos ; 20 secondes donnent ippon dans les règles internationales"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "En lutte africaine, la règle de victoire dépend de la tradition ou du tournoi. On l’annonce avant de commencer. Les catégories rapprochent les gabarits et protègent les lutteurs."
+      },
+      {
+       "type": "liste",
+       "title": "Sécurité et respect",
+       "items": [
+        "salut avant et après",
+        "ni coup, ni étranglement, ni torsion en milieu scolaire",
+        "arrêt immédiat à l’abandon, exprimé en tapant le sol ou le partenaire",
+        "contrôle de la chute de l’autre jusqu’au sol"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Gagner en blessant son partenaire est une faute. La projection doit rester contrôlée."
+      }
+     ]
+    },
+    {
+     "title": "Construire une grille d’observation",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Indicateur",
+       "text": "Signe précis que l’on peut voir, compter ou mesurer."
+      },
+      {
+       "type": "tableau",
+       "title": "Exemple de grille",
+       "rows": [
+        [
+         "Activité",
+         "Mauvais indicateur",
+         "Bon indicateur"
+        ],
+        [
+         "gymnastique",
+         "c’est beau",
+         "nombre d’arrêts de plus de 2 s"
+        ],
+        [
+         "gymnastique",
+         "il a peur",
+         "équilibre tenu : oui ou non, durée"
+        ],
+        [
+         "duel",
+         "elle est agressive",
+         "nombre d’attaques engagées"
+        ],
+        [
+         "duel",
+         "il est malin",
+         "nombre d’attaques lancées après un déplacement adverse"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Observer et conseiller",
+       "items": [
+        "Choisis trois indicateurs au plus.",
+        "Place-toi pour bien voir, hors de la zone.",
+        "Coche en direct, sans commenter.",
+        "Calcule ou compare après l’action.",
+        "Formule un point réussi, puis un seul conseil."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Exploiter un relevé",
+       "text": "Relevé fictif : Salif engage 12 attaques, 3 réussissent. Sur ces 12 attaques, 4 suivent un déséquilibre, et 3 de ces 4 réussissent. Que conclure ?",
+       "items": [
+        "Taux global : 3 ÷ 12 = 25 %.",
+        "Après déséquilibre : 3 ÷ 4 = 75 %.",
+        "Salif doit préparer plus d’attaques par un déséquilibre."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un petit nombre d’essais ne prouve pas tout. Quatre attaques donnent une piste, pas une loi."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Un enchaînement se juge sur la composition, l’exécution et la continuité.",
+    "L’équilibre tient quand la verticale du centre de gravité reste dans la surface d’appui.",
+    "En duel, on déséquilibre avant de projeter.",
+    "Au judo, l’ippon met fin au combat.",
+    "Un bon indicateur se voit, se compte ou se mesure."
+   ],
+   "glossaire": [
+    {
+     "mot": "Tori",
+     "sens": "Au judo, celui qui exécute la technique."
+    },
+    {
+     "mot": "Uke",
+     "sens": "Au judo, celui qui la reçoit."
+    },
+    {
+     "mot": "Surface d’appui",
+     "sens": "Zone délimitée par les parties du corps en contact avec le sol."
+    },
+    {
+     "mot": "Amplitude",
+     "sens": "Étendue d’un mouvement."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "bac-eps-gym-duel-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Au judo, que désigne le mot « ippon » ?",
+     "points": 1,
+     "options": [
+      "le salut avant le combat",
+      "l’avantage qui met fin au combat",
+      "la ceinture du vainqueur"
+     ],
+     "answer": 1,
+     "feedback": "L’ippon donne immédiatement la victoire."
+    },
+    {
+     "id": "bac-eps-gym-duel-2",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Plus la surface d’appui est petite, plus un équilibre est facile à tenir.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "Avec une petite surface, la verticale du centre de gravité en sort plus vite."
+    },
+    {
+     "id": "bac-eps-gym-duel-3",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel indicateur mesure la continuité d’un enchaînement au sol ?",
+     "points": 1,
+     "options": [
+      "le nombre d’arrêts inutiles",
+      "la couleur de la tenue",
+      "le nombre de spectateurs"
+     ],
+     "answer": 0,
+     "feedback": "Les arrêts entre deux éléments montrent une mauvaise liaison."
+    },
+    {
+     "id": "bac-eps-gym-duel-4",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Au judo, comment appelle-t-on celui qui exécute la technique ?",
+     "points": 1,
+     "answer": "tori",
+     "feedback": "Tori exécute, uke reçoit."
+    },
+    {
+     "id": "bac-eps-gym-duel-5",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Relevé fictif : 15 attaques engagées, 6 réussies. Quel est le taux de réussite, en % ?",
+     "points": 1,
+     "answer": "40",
+     "feedback": "6 ÷ 15 = 0,4, soit 40 %."
+    },
+    {
+     "id": "bac-eps-gym-duel-6",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "En planche, le buste descend et l’élève bascule en avant. Quelle correction convient ?",
+     "points": 1,
+     "options": [
+      "fermer les yeux pour mieux se concentrer",
+      "se placer sur la pointe du pied d’appui",
+      "monter la jambe arrière en même temps que le buste descend"
+     ],
+     "answer": 2,
+     "feedback": "La jambe levée fait contrepoids et garde le centre de gravité au-dessus du pied."
+    },
+    {
+     "id": "bac-eps-gym-duel-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Un combattant qui tape plusieurs fois le sol avec la main signale son abandon.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "L’adversaire doit relâcher son contrôle immédiatement."
+    },
+    {
+     "id": "bac-eps-gym-duel-8",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quelle suite décrit le mieux une attaque construite ?",
+     "points": 1,
+     "options": [
+      "projection contrôlée, salut, saisie, déplacement",
+      "déplacement, saisie, déséquilibre, projection contrôlée",
+      "saisie, attente, recul, sortie de zone"
+     ],
+     "answer": 1,
+     "feedback": "Le déséquilibre prépare la projection. Sans lui, l’adversaire résiste facilement."
+    },
+    {
+     "id": "bac-eps-gym-duel-9",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Relevé fictif : attaques directes, 2 réussies sur 10 ; attaques après déséquilibre, 3 réussies sur 5. Quel conseil en tirer ?",
+     "points": 2,
+     "options": [
+      "chercher plus souvent un déséquilibre avant",
+      "attaquer directement plus souvent",
+      "attendre toujours l’attaque adverse"
+     ],
+     "answer": 0,
+     "feedback": "20 % contre 60 % de réussite : la préparation semble efficace, même si l’échantillon est petit."
+    },
+    {
+     "id": "bac-eps-gym-duel-10",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Barème fictif au sol : départ à 10 points. On retire 0,5 point par arrêt et 1 point par chute. Un élève fait 3 arrêts et 1 chute. Quelle est sa note ?",
+     "points": 2,
+     "answer": "7,5",
+     "feedback": "3 × 0,5 = 1,5 et 1 × 1 = 1. 10 − 1,5 − 1 = 7,5."
+    },
+    {
+     "id": "bac-eps-gym-duel-11",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Construis une grille de quatre indicateurs, deux pour la gymnastique, deux pour un duel. Explique ton choix.",
+     "points": 5,
+     "solution": [
+      "Gymnastique : durée de chaque équilibre, car une position doit être tenue.",
+      "Gymnastique : nombre d’arrêts inutiles, pour juger les liaisons.",
+      "Duel : nombre d’attaques précédées d’un déséquilibre, pour juger la préparation.",
+      "Duel : nombre de sorties de zone, pour juger la gestion de l’espace.",
+      "Chaque indicateur peut être vu ou compté."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 50,
+    "contexte": "Rencontre fictive à Katiola. Au sol, Inès présente : roulade avant, planche tenue 1 s, arrêt de 3 s, roue, saut demi-tour, position finale. En judo, Yann engage 10 attaques, 2 réussies, et sort 4 fois ; Karim en engage 6, 3 réussies, et sort 1 fois.",
+    "questions": [
+     {
+      "text": "Donne deux qualités et deux défauts de l’enchaînement d’Inès.",
+      "points": 4,
+      "solution": [
+       "Qualités : familles variées, position finale (2 points).",
+       "Défauts : planche trop courte, arrêt de 3 s (2 points)."
+      ]
+     },
+     {
+      "text": "Explique, avec le centre de gravité, comment stabiliser sa planche.",
+      "points": 5,
+      "solution": [
+       "La verticale du centre de gravité doit rester au-dessus du pied d’appui (3 points).",
+       "Elle lève la jambe pendant que le buste s’abaisse, se gaine et fixe un point (2 points)."
+      ]
+     },
+     {
+      "text": "Calcule les taux de réussite de Yann et de Karim, puis compare leurs combats.",
+      "points": 6,
+      "solution": [
+       "Yann : 20 %. Karim : 50 % (4 points).",
+       "Yann attaque plus mais réussit moins et sort plus souvent (2 points)."
+      ]
+     },
+     {
+      "text": "Rédige pour Yann un conseil technique et une règle de sécurité.",
+      "points": 5,
+      "solution": [
+       "Préparer l’attaque par un déplacement et un déséquilibre, en restant vers le centre (3 points).",
+       "Contrôler la chute du partenaire et relâcher à l’abandon (2 points)."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bac-eps-sauts",
+   "title": "Hauteur, longueur et triple saut",
+   "theme": "S’opposer et sauter",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "G1",
+    "G2",
+    "GC2"
+   ],
+   "refs": [
+    "D09-P05-01",
+    "D09-P06-01"
+   ],
+   "lessons": [
+    "Révision · Construire une grille pour le duel et la hauteur",
+    "Révision · Comparer les longueurs des trois bonds",
+    "Étalonner la course d’élan sur papier"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Analyser",
+     "contenu": "les phases d’un saut"
+    },
+    {
+     "verbe": "Étalonner",
+     "contenu": "une course d’élan"
+    },
+    {
+     "verbe": "Exploiter",
+     "contenu": "les longueurs des trois bonds"
+    },
+    {
+     "verbe": "Départager",
+     "contenu": "des concurrents en hauteur"
+    }
+   ],
+   "situation": "Trois élèves du lycée de Toumodi franchissent 1,45 m en hauteur, mais pas avec le même nombre d’essais. Au triple saut, Ornella saute 9 m avec un premier bond énorme et un deuxième minuscule. Comment lire ces résultats pour classer et pour conseiller ?",
+   "sections": [
+    {
+     "title": "De l’élan à la réception",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Ce que l’on cherche",
+       "rows": [
+        [
+         "Phase",
+         "Longueur et triple saut",
+         "Hauteur"
+        ],
+        [
+         "élan",
+         "vitesse contrôlée et croissante",
+         "course souvent en courbe pour le fosbury"
+        ],
+        [
+         "appel",
+         "poussée vers l’avant et vers le haut",
+         "poussée surtout verticale, sur un pied"
+        ],
+        [
+         "envol",
+         "équilibre, jambes ramenées devant",
+         "franchissement de la barre"
+        ],
+        [
+         "réception",
+         "dans le sable, jambes fléchies",
+         "sur un gros tapis adapté"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Étalonnage",
+       "text": "Réglage du point de départ et du nombre de foulées pour que le pied d’appel tombe toujours au bon endroit."
+      },
+      {
+       "type": "methode",
+       "title": "Étalonner son élan",
+       "items": [
+        "Pars d’une marque et cours sans sauter, cinq fois.",
+        "Mesure l’écart entre le pied d’appel et la planche à chaque passage.",
+        "Calcule l’écart moyen.",
+        "Déplace la marque de cet écart, en sens inverse de l’erreur.",
+        "Recommence sur la vraie vitesse de concours."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Calculer une correction",
+       "text": "Écarts relevés, « + » au-delà de la ligne : +12 cm, +18 cm, +15 cm. Que faire ?",
+       "items": [
+        "Moyenne : (12 + 18 + 15) ÷ 3 = 15 cm.",
+        "Le pied arrive 15 cm trop loin.",
+        "On recule la marque de départ de 15 cm."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une moyenne n’a de sens que si les écarts sont proches. Avec −40, 0 et +40 cm, la moyenne est nulle, mais la course n’est pas réglée."
+      }
+     ]
+    },
+    {
+     "title": "Le triple saut en chiffres",
+     "blocks": [
+      {
+       "type": "propriete",
+       "title": "L’ordre des appuis",
+       "text": "Cloche-pied : on retombe sur le pied d’appel. Foulée bondissante : on retombe sur l’autre pied. Saut : on se reçoit dans le bac."
+      },
+      {
+       "type": "formule",
+       "title": "Part d’un bond",
+       "text": "part en % = longueur du bond ÷ distance totale × 100",
+       "items": [
+        "La somme des trois parts vaut 100 %."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Analyser trois bonds",
+       "text": "Positions cumulées : 3,60 m, 5,85 m et 9,00 m. Calcule chaque bond et sa part.",
+       "items": [
+        "Bond 1 : 3,60 m, soit 40 %.",
+        "Bond 2 : 5,85 − 3,60 = 2,25 m, soit 25 %.",
+        "Bond 3 : 9,00 − 5,85 = 3,15 m, soit 35 %.",
+        "Le deuxième bond est court : le premier, trop haut ou trop long, a sans doute déséquilibré la suite."
+       ]
+      },
+      {
+       "type": "figure",
+       "text": "Longueurs des trois bonds : 3,60 m, 2,25 m et 3,15 m.",
+       "figure": {
+        "kind": "barres",
+        "unit": "m",
+        "items": [
+         {
+          "label": "Cloche-pied",
+          "value": 3.6
+         },
+         {
+          "label": "Foulée bondissante",
+          "value": 2.25
+         },
+         {
+          "label": "Saut",
+          "value": 3.15
+         }
+        ]
+       }
+      },
+      {
+       "type": "attention",
+       "text": "Le meilleur triple saut n’est pas celui qui a le premier bond le plus long. Il faut garder de la vitesse jusqu’au troisième."
+      }
+     ]
+    },
+    {
+     "title": "Lire un concours de hauteur",
+     "blocks": [
+      {
+       "type": "liste",
+       "title": "Règles essentielles",
+       "items": [
+        "appel sur un seul pied",
+        "trois échecs consécutifs éliminent le concurrent, même s’ils ont lieu à des hauteurs différentes",
+        "la performance est la dernière hauteur franchie"
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Départager deux sauteurs à égalité",
+       "items": [
+        "Compare d’abord le nombre d’essais ratés à la dernière hauteur franchie : le plus petit gagne.",
+        "S’il y a encore égalité, compare le total des échecs jusqu’à cette hauteur incluse.",
+        "Si l’égalité persiste, applique la règle annoncée par le jury."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Concours fictif (O réussi, X manqué)",
+       "rows": [
+        [
+         "Élève",
+         "1,35 m",
+         "1,40 m",
+         "1,45 m",
+         "1,50 m"
+        ],
+        [
+         "Koné",
+         "O",
+         "O",
+         "XO",
+         "XXX"
+        ],
+        [
+         "Linda",
+         "O",
+         "XO",
+         "O",
+         "XXX"
+        ],
+        [
+         "Sery",
+         "XO",
+         "O",
+         "XO",
+         "XXX"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Classer",
+       "text": "Qui gagne ce concours ?",
+       "items": [
+        "Tous ont franchi 1,45 m.",
+        "À 1,45 m : Linda n’a aucun échec, Koné et Sery en ont un. Linda est première.",
+        "Total des échecs jusqu’à 1,45 m : Koné 1, Sery 2. Koné est deuxième, Sery troisième."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Le fosbury ne se pratique que sur un tapis de saut en hauteur suffisant et avec un professeur. Une réception sur la nuque est dangereuse."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "L’étalonnage règle l’élan à partir de plusieurs essais proches.",
+    "On déplace la marque en sens inverse de l’erreur.",
+    "Les trois bonds du triple saut doivent rester équilibrés.",
+    "Un bond se calcule par différence de positions cumulées.",
+    "En hauteur, on départage par les échecs à la dernière hauteur, puis par le total."
+   ],
+   "glossaire": [
+    {
+     "mot": "Fosbury",
+     "sens": "Technique de saut en hauteur avec passage de dos."
+    },
+    {
+     "mot": "Planche d’appel",
+     "sens": "Repère enterré au ras du sol, d’où l’on prend l’appel."
+    },
+    {
+     "mot": "Position cumulée",
+     "sens": "Distance mesurée depuis le même point de départ."
+    },
+    {
+     "mot": "Concours",
+     "sens": "Épreuve où les participants essaient tour à tour."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "bac-eps-sauts-1",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "En saut en hauteur, comment se fait l’appel ?",
+     "points": 1,
+     "options": [
+      "sur les deux pieds",
+      "sur les mains",
+      "sur un seul pied"
+     ],
+     "answer": 2,
+     "feedback": "C’est la règle : la poussée finale vient d’un seul pied."
+    },
+    {
+     "id": "bac-eps-sauts-2",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Au triple saut, comment nomme-t-on le premier bond ?",
+     "points": 1,
+     "options": [
+      "foulée bondissante",
+      "cloche-pied",
+      "ciseau"
+     ],
+     "answer": 1,
+     "feedback": "On retombe sur le pied d’appel. La foulée bondissante est le deuxième bond."
+    },
+    {
+     "id": "bac-eps-sauts-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Trois échecs consécutifs éliminent un sauteur en hauteur.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "Le concurrent garde la dernière hauteur qu’il a franchie."
+    },
+    {
+     "id": "bac-eps-sauts-4",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "À quelle distance de la ligne, en cm, se situe en moyenne un pied d’appel relevé à 10 cm, 14 cm et 12 cm au-delà de cette ligne ?",
+     "points": 1,
+     "answer": "12",
+     "feedback": "(10 + 14 + 12) ÷ 3 = 12 cm."
+    },
+    {
+     "id": "bac-eps-sauts-5",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Au triple saut, les positions cumulées sont 3,40 m, 6,00 m et 9,10 m. Combien mesure le deuxième bond, en mètres ?",
+     "points": 1,
+     "answer": "2,60",
+     "feedback": "6,00 − 3,40 = 2,60 m."
+    },
+    {
+     "id": "bac-eps-sauts-6",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Le pied d’appel tombe en moyenne 20 cm avant la planche. Que faire de la marque de départ ?",
+     "points": 1,
+     "options": [
+      "l’avancer de 20 cm",
+      "la reculer de 20 cm",
+      "ne rien changer"
+     ],
+     "answer": 0,
+     "feedback": "Toute la course est trop courte. En partant 20 cm plus près, le pied arrive sur la planche."
+    },
+    {
+     "id": "bac-eps-sauts-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "En hauteur, deux sauteurs ont franchi 1,40 m. Celui qui a réussi cette barre au premier essai passe devant celui qui l’a réussie au troisième.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "On compare d’abord les échecs à la dernière hauteur franchie : 0 contre 2."
+    },
+    {
+     "id": "bac-eps-sauts-8",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Un premier bond de 3,50 m appartient à un triple saut de 10 m. Quelle part du total représente-t-il, en % ?",
+     "points": 1,
+     "answer": "35",
+     "feedback": "3,50 ÷ 10 = 0,35, soit 35 %."
+    },
+    {
+     "id": "bac-eps-sauts-9",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Les écarts à la planche sont −30 cm, +35 cm et −5 cm, « + » voulant dire au-delà. Quelle conclusion est juste ?",
+     "points": 2,
+     "options": [
+      "l’élan est parfait, car la moyenne est nulle",
+      "il faut reculer la marque de 35 cm",
+      "l’élan est irrégulier, il faut stabiliser les foulées"
+     ],
+     "answer": 2,
+     "feedback": "La moyenne est nulle mais les écarts sont très dispersés. Déplacer la marque ne réglerait pas le problème."
+    },
+    {
+     "id": "bac-eps-sauts-10",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Au triple saut, un élève réalise 9,60 m. Le premier bond fait 3,60 m et le troisième 3,30 m. Combien mesure le deuxième, en mètres ?",
+     "points": 2,
+     "answer": "2,70",
+     "feedback": "9,60 − 3,60 − 3,30 = 2,70 m."
+    },
+    {
+     "id": "bac-eps-sauts-11",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Triple saut fictif : 4,00 m, 1,80 m, 3,20 m. Calcule le total et les parts, au pour cent près, puis donne un conseil.",
+     "points": 5,
+     "solution": [
+      "Total : 4,00 + 1,80 + 3,20 = 9,00 m.",
+      "Parts : environ 44 %, 20 % et 36 %.",
+      "Le premier bond est trop long par rapport au deuxième.",
+      "Conseil : faire un premier bond plus rasant et préparer l’appui suivant, pour garder la vitesse."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 50,
+    "contexte": "Concours fictif à Oumé. Hauteur, 1,30 m / 1,35 m / 1,40 m / 1,45 m. Dje : O / XO / XO / XXX. Prisca : O / O / XO / XXX. Aïcha : XO / O / O / XXX. Triple saut de Dje, positions cumulées : 3,30 m ; 5,80 m ; 8,80 m.",
+    "questions": [
+     {
+      "text": "Donne la performance de chacun en hauteur, puis le classement justifié.",
+      "points": 7,
+      "solution": [
+       "Tous ont franchi 1,40 m (2 points).",
+       "Aïcha est première : aucun échec à 1,40 m (2 points).",
+       "Prisca a 1 échec au total et Dje en a 2 : Prisca deuxième, Dje troisième (3 points)."
+      ]
+     },
+     {
+      "text": "Calcule les trois bonds de Dje.",
+      "points": 5,
+      "solution": [
+       "3,30 m (1 point).",
+       "5,80 − 3,30 = 2,50 m (2 points).",
+       "8,80 − 5,80 = 3,00 m (2 points)."
+      ]
+     },
+     {
+      "text": "Dje fait son appel du pied gauche. Écris ses appuis.",
+      "points": 3,
+      "solution": [
+       "Gauche, gauche, droit, puis réception dans le bac (3 points)."
+      ]
+     },
+     {
+      "text": "Son élan arrive à +8, +12 et +10 cm. Propose la correction et une règle de sécurité.",
+      "points": 5,
+      "solution": [
+       "Moyenne : 10 cm au-delà, donc reculer la marque de 10 cm (3 points).",
+       "Bac ratissé et vide, un seul sauteur au signal (2 points)."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bac-eps-poids-handball",
+   "title": "Lancer de poids et handball",
+   "theme": "Lancer, jouer et organiser",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "G1",
+    "G2",
+    "GC2"
+   ],
+   "refs": [
+    "D09-P07-01"
+   ],
+   "lessons": [
+    "Révision · Choisir un indicateur en handball et au poids",
+    "Lire le surnombre au handball",
+    "Distinguer appui et soutien au handball"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Expliquer",
+     "contenu": "la chaîne du geste au poids"
+    },
+    {
+     "verbe": "Contrôler",
+     "contenu": "la validité d’un essai"
+    },
+    {
+     "verbe": "Appliquer",
+     "contenu": "les règles de base du handball"
+    },
+    {
+     "verbe": "Exploiter",
+     "contenu": "un surnombre et choisir un indicateur"
+    }
+   ],
+   "situation": "Au gymnase de Gagnoa, l’équipe de Clarisse récupère le ballon : elles sont trois attaquantes contre deux défenseuses. Clarisse tire seule de loin, au-dessus du but. À côté, un lanceur très fort réalise moins qu’un camarade plus léger mais mieux coordonné. Force, choix, technique : qu’est-ce qui fait la différence ?",
+   "sections": [
+    {
+     "title": "Le poids : pousser avec tout le corps",
+     "blocks": [
+      {
+       "type": "figure",
+       "text": "Ordre de la poussée : jambes, bassin, tronc, épaule, bras, poignet.",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Jambes"
+         },
+         {
+          "label": "Bassin"
+         },
+         {
+          "label": "Tronc"
+         },
+         {
+          "label": "Épaule"
+         },
+         {
+          "label": "Bras"
+         },
+         {
+          "label": "Poignet"
+         }
+        ],
+        "cycle": false
+       }
+      },
+      {
+       "type": "propriete",
+       "title": "Chaîne d’actions",
+       "text": "La poussée part du sol et remonte. Chaque segment ajoute sa vitesse à celle du précédent. Si le bras part trop tôt, la force des jambes est perdue."
+      },
+      {
+       "type": "liste",
+       "title": "Conditions d’un essai valable",
+       "items": [
+        "engin poussé d’une seule main, depuis le cou",
+        "chute dans le secteur",
+        "le lanceur ne touche ni le haut du butoir ni le sol à l’extérieur du cercle",
+        "sortie par la moitié arrière, après la chute de l’engin"
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Un défaut, une correction",
+       "rows": [
+        [
+         "Défaut",
+         "Conséquence",
+         "Correction"
+        ],
+        [
+         "coude collé au corps",
+         "le poids glisse et part comme une balle",
+         "garder le coude écarté"
+        ],
+        [
+         "jambes tendues dès le départ",
+         "poussée faible",
+         "fléchir puis étendre les jambes"
+        ],
+        [
+         "trajectoire très basse",
+         "distance réduite",
+         "terminer vers l’avant et vers le haut"
+        ],
+        [
+         "déséquilibre vers l’avant",
+         "sortie du cercle, essai nul",
+         "freiner en changeant d’appui"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Moyenne ou performance ?",
+       "text": "Essais : 8,10 m ; nul ; 8,50 m ; 8,30 m. Donne la performance et la moyenne des essais valables.",
+       "items": [
+        "Performance : 8,50 m, meilleur essai valable.",
+        "Moyenne : (8,10 + 8,50 + 8,30) ÷ 3 = 8,30 m.",
+        "La performance classe, la moyenne renseigne sur la régularité."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Personne n’entre dans le secteur avant l’autorisation. On ne pousse jamais un poids vers un camarade, même doucement."
+      }
+     ]
+    },
+    {
+     "title": "Le handball : règles de base",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Repères du jeu à sept",
+       "rows": [
+        [
+         "Règle",
+         "Contenu"
+        ],
+        [
+         "joueurs",
+         "7 sur le terrain : 6 joueurs de champ et 1 gardien"
+        ],
+        [
+         "terrain",
+         "40 m sur 20 m"
+        ],
+        [
+         "but",
+         "3 m de large, 2 m de haut"
+        ],
+        [
+         "surface de but",
+         "délimitée par la ligne des 6 m, réservée au gardien"
+        ],
+        [
+         "ligne des 9 m",
+         "repère discontinu pour les jets francs"
+        ],
+        [
+         "jet de 7 m",
+         "face au gardien, après une occasion nette de but annulée irrégulièrement"
+        ],
+        [
+         "durée chez les adultes",
+         "2 × 30 min"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Que peut faire le porteur du ballon ?",
+       "rows": [
+        [
+         "Autorisé",
+         "Interdit"
+        ],
+        [
+         "faire 3 pas au plus avec le ballon en main",
+         "en faire 4"
+        ],
+        [
+         "le garder 3 secondes au plus sans bouger ni dribbler",
+         "le bloquer plus longtemps"
+        ],
+        [
+         "dribbler, puis le reprendre",
+         "dribbler de nouveau après l’avoir repris en main"
+        ],
+        [
+         "sauter au-dessus de la surface et tirer avant de retomber",
+         "prendre appui dans la surface pour tirer"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Une exclusion dure 2 minutes : l’équipe joue avec un joueur de moins. Les compétitions scolaires peuvent adapter la durée, le terrain et l’effectif."
+      },
+      {
+       "type": "attention",
+       "text": "Défendre, c’est fermer le chemin avec le corps et les bras, sans pousser, accrocher ni tirer par derrière."
+      }
+     ]
+    },
+    {
+     "title": "Surnombre, appui, soutien",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Surnombre",
+       "text": "Situation où une équipe a plus de joueurs que l’autre dans une zone et à un moment donnés."
+      },
+      {
+       "type": "definition",
+       "title": "Appui et soutien",
+       "text": "Un partenaire en appui se place vers le but adverse. Un partenaire en soutien reste en arrière ou sur le côté, pour offrir une passe sûre."
+      },
+      {
+       "type": "methode",
+       "title": "Jouer un 3 contre 2",
+       "items": [
+        "Écartez-vous sur toute la largeur.",
+        "Le porteur avance vers le but pour fixer une défenseuse.",
+        "Quand elle s’engage sur lui, il passe au partenaire libéré.",
+        "La joueuse libre tire ou fixe à son tour.",
+        "Replie-toi dès la perte du ballon."
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Fixer",
+       "text": "Obliger un défenseur à s’occuper de soi, pour libérer un partenaire."
+      },
+      {
+       "type": "exemple",
+       "title": "Lire la situation",
+       "text": "Clarisse avance au centre. La défenseuse de droite vient sur elle, celle de gauche reste sur son attaquante. Vers qui passer ?",
+       "items": [
+        "La défenseuse de droite a quitté son côté.",
+        "L’attaquante de ce côté est libre.",
+        "Clarisse lui passe le ballon."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Choisir un indicateur",
+       "rows": [
+        [
+         "Question",
+         "Indicateur"
+        ],
+        [
+         "nos passes sont-elles sûres ?",
+         "passes réussies ÷ passes tentées"
+        ],
+        [
+         "tirons-nous bien ?",
+         "buts ÷ tirs"
+        ],
+        [
+         "perdons-nous trop de ballons ?",
+         "pertes de balle ÷ possessions"
+        ],
+        [
+         "exploitons-nous le surnombre ?",
+         "buts ou tirs ouverts ÷ surnombres"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un joueur qui marque 6 buts sur 20 tirs n’est pas plus efficace qu’un joueur qui en marque 5 sur 8 : 30 % contre 62,5 %."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Au poids, la poussée part des jambes et finit par la main.",
+    "La performance est le meilleur essai valable, la moyenne montre la régularité.",
+    "Au handball, 3 pas et 3 secondes au plus avec le ballon.",
+    "La surface de but est réservée au gardien.",
+    "En surnombre, on s’écarte, on fixe, puis on passe au joueur libre.",
+    "Un indicateur répond à une question précise."
+   ],
+   "glossaire": [
+    {
+     "mot": "Possession",
+     "sens": "Période où une équipe a le ballon."
+    },
+    {
+     "mot": "Repli défensif",
+     "sens": "Retour rapide de l’équipe vers son but après la perte du ballon."
+    },
+    {
+     "mot": "Jet franc",
+     "sens": "Remise en jeu après une faute au handball."
+    },
+    {
+     "mot": "Butoir",
+     "sens": "Pièce fixée à l’avant du cercle du lancer de poids."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "bac-eps-poids-handball-1",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Au handball, combien de joueurs une équipe a-t-elle sur le terrain, gardien compris, au début d’un match à sept ?",
+     "points": 1,
+     "answer": "7",
+     "feedback": "Six joueurs de champ et un gardien."
+    },
+    {
+     "id": "bac-eps-poids-handball-2",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Combien de pas au maximum un joueur de handball peut-il faire avec le ballon en main ?",
+     "points": 1,
+     "options": [
+      "2",
+      "3",
+      "5"
+     ],
+     "answer": 1,
+     "feedback": "Au quatrième pas, il y a une faute de marcher."
+    },
+    {
+     "id": "bac-eps-poids-handball-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Au lancer de poids, on peut pousser l’engin avec les deux mains.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "Le règlement impose une seule main."
+    },
+    {
+     "id": "bac-eps-poids-handball-4",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Par quoi commence la poussée au lancer de poids ?",
+     "points": 1,
+     "options": [
+      "les jambes",
+      "le poignet",
+      "la tête"
+     ],
+     "answer": 0,
+     "feedback": "La force part du sol, passe par le bassin et le tronc, puis finit dans le bras."
+    },
+    {
+     "id": "bac-eps-poids-handball-5",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Une équipe de handball marque 12 buts sur 30 tirs. Quel est son taux de réussite, en % ?",
+     "points": 1,
+     "answer": "40",
+     "feedback": "12 ÷ 30 = 0,4, soit 40 %."
+    },
+    {
+     "id": "bac-eps-poids-handball-6",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "À trois contre deux, la défenseuse la plus proche vient sur la porteuse du ballon. Que doit faire celle-ci ?",
+     "points": 1,
+     "options": [
+      "dribbler vers la touche",
+      "s’arrêter et garder le ballon",
+      "passer à la partenaire libérée"
+     ],
+     "answer": 2,
+     "feedback": "La défenseuse est fixée. Quelqu’un est donc libre de son côté."
+    },
+    {
+     "id": "bac-eps-poids-handball-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Un attaquant de handball peut prendre appui dans la surface de but pour tirer.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "La surface est réservée au gardien. L’attaquant peut sauter au-dessus, mais doit lâcher le ballon avant de retomber."
+    },
+    {
+     "id": "bac-eps-poids-handball-8",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Au poids, trois essais valables mesurent 7,80 m, 8,20 m et 8,30 m. Quelle est leur moyenne, en mètres ?",
+     "points": 1,
+     "answer": "8,10",
+     "feedback": "(7,80 + 8,20 + 8,30) ÷ 3 = 24,30 ÷ 3 = 8,10 m."
+    },
+    {
+     "id": "bac-eps-poids-handball-9",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Joueuse A : 9 buts sur 15 tirs. Joueuse B : 10 buts sur 25 tirs. Qui est la plus efficace au tir ?",
+     "points": 2,
+     "options": [
+      "B, avec 10 buts",
+      "A, avec 60 %",
+      "elles sont à égalité"
+     ],
+     "answer": 1,
+     "feedback": "A : 9 ÷ 15 = 60 %. B : 10 ÷ 25 = 40 %. L’efficacité compare les buts aux tirs tentés."
+    },
+    {
+     "id": "bac-eps-poids-handball-10",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Au handball, une équipe a 50 possessions, perd 12 ballons et marque 19 buts. Quel est le pourcentage de possessions terminées par une perte de balle ?",
+     "points": 2,
+     "answer": "24",
+     "feedback": "12 ÷ 50 = 0,24, soit 24 %. Le nombre de buts n’est pas utile ici."
+    },
+    {
+     "id": "bac-eps-poids-handball-11",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Explique en six lignes comment jouer un 3 contre 2 au handball. Emploie « largeur », « fixer », « appui » et « soutien ».",
+     "points": 5,
+     "solution": [
+      "Les attaquants occupent toute la largeur pour séparer les défenseurs.",
+      "Le porteur avance vers le but afin de fixer un défenseur.",
+      "Un partenaire se propose en appui, vers le but.",
+      "Un autre reste en soutien pour une passe sûre.",
+      "Dès qu’un défenseur s’engage, le ballon va au joueur libéré, qui tire."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 50,
+    "contexte": "Rencontre fictive à Soubré. Handball, équipe bleue : 60 passes, 51 réussies ; 24 tirs, 9 buts. Équipe orange : 40 passes, 30 réussies ; 20 tirs, 10 buts. Poids, Franck : 9,10 m ; nul ; 8,70 m ; 9,20 m.",
+    "questions": [
+     {
+      "text": "Calcule les taux de passes réussies et de tirs réussis des deux équipes.",
+      "points": 8,
+      "solution": [
+       "Bleue : 51 ÷ 60 = 85 % et 9 ÷ 24 = 37,5 % (4 points).",
+       "Orange : 30 ÷ 40 = 75 % et 10 ÷ 20 = 50 % (4 points)."
+      ]
+     },
+     {
+      "text": "Donne un conseil prioritaire à chaque équipe, fondé sur un chiffre.",
+      "points": 4,
+      "solution": [
+       "Bleue : créer de meilleures positions de tir, car elle réussit 37,5 % de ses tirs (2 points).",
+       "Orange : sécuriser les passes avec un soutien, car une sur quatre est manquée (2 points)."
+      ]
+     },
+     {
+      "text": "Donne la performance de Franck et la moyenne de ses essais valables.",
+      "points": 4,
+      "solution": [
+       "Performance : 9,20 m (2 points).",
+       "Moyenne : (9,10 + 8,70 + 9,20) ÷ 3 = 9,00 m (2 points)."
+      ]
+     },
+     {
+      "text": "Son essai nul vient d’une sortie par l’avant. Explique la règle et donne une correction.",
+      "points": 4,
+      "solution": [
+       "On sort par la moitié arrière, après la chute de l’engin (2 points).",
+       "Il peut changer d’appui à la fin du geste pour se freiner dans le cercle (2 points)."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bac-eps-tournoi",
+   "title": "Organiser un tournoi de handball",
+   "theme": "Lancer, jouer et organiser",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "G1",
+    "G2",
+    "GC2"
+   ],
+   "refs": [
+    "D09-P08-01"
+   ],
+   "lessons": [
+    "Révision · Organiser un tournoi de handball",
+    "Analyser une stratégie de jeu"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Choisir",
+     "contenu": "une formule de tournoi"
+    },
+    {
+     "verbe": "Calculer",
+     "contenu": "matchs, durées et classements"
+    },
+    {
+     "verbe": "Répartir",
+     "contenu": "les rôles d’organisation"
+    },
+    {
+     "verbe": "Garantir",
+     "contenu": "la sécurité et l’esprit sportif"
+    }
+   ],
+   "situation": "Le bureau des élèves du lycée de Bondoukou dispose d’un terrain, d’un samedi matin et de six équipes. Chacune veut jouer « contre tout le monde ». Est-ce possible en quatre heures, avec des arbitres, de l’eau et du repos ?",
+   "sections": [
+    {
+     "title": "Choisir la formule",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Trois formules",
+       "rows": [
+        [
+         "Formule",
+         "Principe",
+         "Avantage",
+         "Limite"
+        ],
+        [
+         "poule unique",
+         "chaque équipe rencontre toutes les autres",
+         "classement juste, beaucoup de jeu",
+         "nombre de matchs élevé"
+        ],
+        [
+         "élimination directe",
+         "le perdant sort",
+         "rapide",
+         "une équipe peut jouer une seule fois"
+        ],
+        [
+         "poules puis finales",
+         "petites poules, puis demi-finales et finale",
+         "bon compromis",
+         "planning plus complexe"
+        ]
+       ]
+      },
+      {
+       "type": "formule",
+       "title": "Matchs en poule unique",
+       "text": "n × (n − 1) ÷ 2",
+       "items": [
+        "n est le nombre d’équipes. On divise par 2, car A contre B et B contre A désignent le même match."
+       ]
+      },
+      {
+       "type": "formule",
+       "title": "Matchs en élimination directe",
+       "text": "n − 1",
+       "items": [
+        "Chaque match élimine une équipe, et il ne doit en rester qu’une."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Comparer pour six équipes",
+       "text": "Combien de matchs faut-il dans chaque formule ?",
+       "items": [
+        "Poule unique : 6 × 5 ÷ 2 = 15 matchs.",
+        "Élimination directe : 6 − 1 = 5 matchs.",
+        "Deux poules de 3, puis demi-finales et finale : 3 + 3 + 2 + 1 = 9 matchs."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "n × (n − 1) sans diviser par 2 compte chaque rencontre deux fois. C’est le calcul d’un championnat aller-retour."
+      }
+     ]
+    },
+    {
+     "title": "Construire le planning",
+     "blocks": [
+      {
+       "type": "formule",
+       "title": "Durée sur un seul terrain",
+       "text": "durée = matchs × durée d’un match + (matchs − 1) × battement",
+       "items": [
+        "Le battement est le temps entre deux matchs : changement d’équipes, eau, feuille de match."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Tenir dans la matinée",
+       "text": "Neuf matchs de 20 min avec 5 min de battement : combien de temps faut-il ?",
+       "items": [
+        "Jeu : 9 × 20 = 180 min.",
+        "Battements : 8 × 5 = 40 min.",
+        "Total : 220 min, soit 3 h 40 min. Cela tient en 4 heures, avec 20 min de réserve."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Poule de 4 équipes en trois tours",
+       "rows": [
+        [
+         "Tour",
+         "Match 1",
+         "Match 2"
+        ],
+        [
+         "1",
+         "A – B",
+         "C – D"
+        ],
+        [
+         "2",
+         "A – C",
+         "B – D"
+        ],
+        [
+         "3",
+         "A – D",
+         "B – C"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Préparer un planning",
+       "items": [
+        "Fixe le nombre d’équipes, de terrains et d’heures disponibles.",
+        "Choisis la formule et calcule les matchs.",
+        "Évite qu’une équipe joue deux matchs de suite.",
+        "Attribue à chaque match un horaire, un terrain et des arbitres.",
+        "Garde une réserve pour les retards et la remise des prix."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un planning plein à la minute près échoue au premier retard."
+      }
+     ]
+    },
+    {
+     "title": "Rôles, classement et sécurité",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Qui fait quoi ?",
+       "rows": [
+        [
+         "Rôle",
+         "Mission"
+        ],
+        [
+         "directeur du tournoi",
+         "coordonne, tranche les problèmes"
+        ],
+        [
+         "arbitres",
+         "font respecter les règles"
+        ],
+        [
+         "table de marque",
+         "chronomètre, score, exclusions"
+        ],
+        [
+         "responsable matériel",
+         "ballons, chasubles, buts fixés au sol"
+        ],
+        [
+         "responsable santé",
+         "eau, ombre, trousse, numéros d’urgence"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Le barème de points est annoncé avant le premier match. Dans les exemples de ce chapitre : 2 points pour une victoire, 1 point pour un nul, 0 pour une défaite."
+      },
+      {
+       "type": "definition",
+       "title": "Différence de buts",
+       "text": "Buts marqués moins buts encaissés. Elle peut servir à départager deux équipes si le règlement du tournoi le prévoit."
+      },
+      {
+       "type": "exemple",
+       "title": "Calculer un classement",
+       "text": "Une équipe gagne 21-18, fait 15-15 et perd 12-16. Donne ses points et sa différence de buts.",
+       "items": [
+        "Points : 2 + 1 + 0 = 3.",
+        "Buts marqués : 21 + 15 + 12 = 48. Encaissés : 18 + 15 + 16 = 49.",
+        "Différence : 48 − 49 = −1."
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Sécurité et esprit sportif",
+       "items": [
+        "buts solidement fixés, terrain dégagé",
+        "tenue adaptée, sans bijoux",
+        "eau et temps de repos pour tous",
+        "respect de l’arbitre, salut avant et après",
+        "arrêt du match en cas de blessure sérieuse ou d’orage"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un but mobile non fixé peut basculer et tuer. On vérifie sa fixation avant d’autoriser le jeu."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Poule unique : n × (n − 1) ÷ 2 matchs.",
+    "Élimination directe : n − 1 matchs.",
+    "Il y a un battement de moins que de matchs sur un même terrain.",
+    "Le barème et les critères de départage s’annoncent avant le début.",
+    "Buts fixés, eau, repos et secours font partie de l’organisation."
+   ],
+   "glossaire": [
+    {
+     "mot": "Poule",
+     "sens": "Groupe d’équipes qui se rencontrent entre elles."
+    },
+    {
+     "mot": "Battement",
+     "sens": "Temps prévu entre deux matchs."
+    },
+    {
+     "mot": "Table de marque",
+     "sens": "Personnes qui tiennent le temps et le score."
+    },
+    {
+     "mot": "Chasuble",
+     "sens": "Maillot léger qui distingue les équipes."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "bac-eps-tournoi-1",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Combien de matchs faut-il pour que 4 équipes se rencontrent toutes une fois ?",
+     "points": 1,
+     "answer": "6",
+     "feedback": "4 × 3 ÷ 2 = 6 matchs."
+    },
+    {
+     "id": "bac-eps-tournoi-2",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Dans un tournoi à élimination directe avec 8 équipes, sans match pour la troisième place, combien de matchs joue-t-on ?",
+     "points": 1,
+     "answer": "7",
+     "feedback": "Chaque match élimine une équipe : 8 − 1 = 7. On vérifie : 4 + 2 + 1 = 7."
+    },
+    {
+     "id": "bac-eps-tournoi-3",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Qui note le score et les exclusions pendant un match de handball ?",
+     "points": 1,
+     "options": [
+      "la table de marque",
+      "le gardien",
+      "le public"
+     ],
+     "answer": 0,
+     "feedback": "La table de marque tient le chronomètre, le score et les exclusions."
+    },
+    {
+     "id": "bac-eps-tournoi-4",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Dans une poule unique, chaque équipe rencontre toutes les autres.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "C’est ce qui rend le classement complet, mais le nombre de matchs augmente vite."
+    },
+    {
+     "id": "bac-eps-tournoi-5",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Barème fictif : victoire 2 points, nul 1, défaite 0. Une équipe a 3 victoires, 1 nul et 1 défaite. Combien de points a-t-elle ?",
+     "points": 1,
+     "answer": "7",
+     "feedback": "3 × 2 + 1 × 1 + 0 = 7 points."
+    },
+    {
+     "id": "bac-eps-tournoi-6",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Pour 10 équipes et une seule matinée sur un terrain, quelle formule est la moins adaptée ?",
+     "points": 1,
+     "options": [
+      "l’élimination directe",
+      "des petites poules à matchs courts",
+      "la poule unique"
+     ],
+     "answer": 2,
+     "feedback": "La poule unique demande 10 × 9 ÷ 2 = 45 matchs."
+    },
+    {
+     "id": "bac-eps-tournoi-7",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Six matchs de 15 min se suivent sur un terrain avec 5 min de battement entre deux matchs. Quelle est la durée totale en minutes ?",
+     "points": 1,
+     "answer": "115",
+     "feedback": "6 × 15 = 90 et 5 battements × 5 = 25. Total : 115 min.",
+     "indice": "Entre 6 matchs, il y a 5 battements."
+    },
+    {
+     "id": "bac-eps-tournoi-8",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Le critère de départage peut être choisi après la fin des matchs, selon les résultats.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "Il doit être annoncé avant, sinon le choix peut favoriser une équipe."
+    },
+    {
+     "id": "bac-eps-tournoi-9",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Une équipe de handball marque 18, 14 et 20 buts, et en encaisse 15, 16 et 17. Quelle est sa différence de buts ?",
+     "points": 2,
+     "answer": "4",
+     "feedback": "Marqués : 52. Encaissés : 48. Différence : 52 − 48 = 4."
+    },
+    {
+     "id": "bac-eps-tournoi-10",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Huit équipes sont réparties en 2 poules de 4, suivies de 2 demi-finales et d’une finale. Combien de matchs sont prévus ?",
+     "points": 2,
+     "options": [
+      "28",
+      "7",
+      "12",
+      "15"
+     ],
+     "answer": 3,
+     "feedback": "Chaque poule compte 6 matchs, donc 12. On ajoute 2 demi-finales et 1 finale : 15."
+    },
+    {
+     "id": "bac-eps-tournoi-11",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Trois équipes A, B, C jouent une poule fictive : A bat B 12-10, B bat C 14-9, C bat A 11-10. Barème 2-1-0. Établis le classement avec la différence de buts.",
+     "points": 6,
+     "solution": [
+      "Chaque équipe a une victoire et une défaite : 2 points chacune.",
+      "A : marqués 22, encaissés 21, différence +1.",
+      "B : marqués 24, encaissés 21, différence +3.",
+      "C : marqués 20, encaissés 24, différence −4.",
+      "Classement : B, A, C, si la différence de buts est le critère annoncé."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 60,
+    "contexte": "Le lycée de Séguéla organise un tournoi de handball à cinq équipes en poule unique, sur un terrain. Un match dure 16 min et le battement 4 min. Début à 8 h. Barème : victoire 2, nul 1, défaite 0.",
+    "questions": [
+     {
+      "text": "Calcule le nombre de matchs, puis le nombre de matchs joués par chaque équipe.",
+      "points": 4,
+      "solution": [
+       "5 × 4 ÷ 2 = 10 matchs (2 points).",
+       "Chaque équipe en joue 4 (2 points)."
+      ]
+     },
+     {
+      "text": "Calcule la durée totale et l’heure de fin.",
+      "points": 6,
+      "solution": [
+       "10 × 16 = 160 min et 9 × 4 = 36 min (3 points).",
+       "Total : 196 min, soit 3 h 16 min (2 points).",
+       "Fin à 11 h 16 (1 point)."
+      ]
+     },
+     {
+      "text": "L’équipe des Aigles gagne 13-9, perd 8-10, fait 11-11 et gagne 12-7. Calcule ses points et sa différence de buts.",
+      "points": 5,
+      "solution": [
+       "Points : 2 + 0 + 1 + 2 = 5 (2 points).",
+       "Buts : 44 marqués, 37 encaissés, soit +7 (3 points)."
+      ]
+     },
+     {
+      "text": "Cite trois rôles à attribuer et deux mesures de sécurité indispensables.",
+      "points": 5,
+      "solution": [
+       "Arbitres, table de marque, responsable santé (3 points).",
+       "Buts fixés au sol, eau et temps de repos (2 points)."
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -22,9 +22,13 @@ class Book {
         _text(d['title'], 'title'), List.unmodifiable(chapters));
   }
 
+  /// Un élève inscrit en « A » sans précision voit les chapitres A1 et A2.
   List<Chapter> chaptersFor(String series) => [
         for (final c in chapters)
-          if (level == 'BEPC' || c.series.contains(series)) c
+          if (level == 'BEPC' ||
+              c.series.contains(series) ||
+              series == 'A' && c.series.any(const {'A1', 'A2'}.contains))
+            c
       ];
 }
 
