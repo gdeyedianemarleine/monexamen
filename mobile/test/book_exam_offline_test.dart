@@ -1,4 +1,5 @@
 import 'dart:convert';
+import 'dart:io';
 import 'dart:math';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -7,6 +8,8 @@ import 'package:http/testing.dart';
 import 'package:mission_reader/account.dart';
 import 'package:mission_reader/api_config.dart' show offline;
 import 'package:mission_reader/book_exam.dart';
+import 'package:mission_reader/book_exam_engine.dart';
+import 'package:mission_reader/book_exam_formats.dart';
 import 'package:mission_reader/books_model.dart';
 import 'package:mission_reader/design.dart';
 import 'package:mission_reader/practice.dart';
@@ -437,6 +440,122 @@ void main() {
     expect(find.text('Coche au moins un chapitre.'), findsOneWidget);
     await close(t);
   });
+
+  Book realBook(PublishedFormat f) => Directory('assets/livres')
+      .listSync()
+      .whereType<File>()
+      .where((file) => file.path.endsWith('.json'))
+      .map((file) => Book.parse(file.readAsStringSync()))
+      .firstWhere((b) => b.level == f.level && b.subject == f.subject);
+
+  for (final f in publishedFormats) {
+    testWidgets(
+        'Format ${f.level} ${f.series} ${f.subject} : structure lisible, 320 x1,6',
+        (t) async {
+      await open(t,
+          size: const Size(320, 568),
+          scale: 1.6,
+          level: f.level,
+          series: f.series,
+          subject: f.subject,
+          books: [realBook(f)]);
+      expect(find.text('Examen blanc · ${formatMinutes(f.minutes)}'),
+          findsOneWidget);
+      await tap(t, 'Examen blanc');
+      await tap(t, 'Composer mon épreuve');
+      expect(
+          find.text(
+              'Inspiré du format publié par la DPFC. Ce sujet n’est pas un sujet officiel.'),
+          findsOneWidget);
+      expect(find.text(formatMinutes(f.minutes)), findsNWidgets(2));
+      expect(
+          find.text(f.coefficient == null ? 'non précisé' : '${f.coefficient}'),
+          findsOneWidget);
+      for (final part in f.parts) {
+        expect(find.text('${part.nature}, ${part.points} points'), findsWidgets,
+            reason: part.name);
+      }
+      expect(find.textContaining('Ton sujet suit ces exercices'),
+          f.followable ? findsOneWidget : findsNothing);
+      if (f.missing.isNotEmpty) expect(find.text(f.missing), findsOneWidget);
+      await tap(t, 'Commencer l’épreuve');
+      if (f.followable) {
+        expect(find.text(f.parts.first.tasks.first.label), findsOneWidget);
+      }
+      await tap(t, 'Voir le plan');
+      for (final task in [for (final p in f.parts) ...p.tasks]) {
+        expect(find.text(task.label), findsOneWidget);
+      }
+      await tap(t, 'Remettre ma copie');
+      await tap(t, 'Remettre ma copie');
+      expect(find.text('Copie remise'), findsOneWidget);
+      await close(t);
+    });
+  }
+
+  testWidgets('La durée suit la matière, une autre durée quitte la structure',
+      (t) async {
+    final svt =
+        publishedFormat('BEPC', '', 'Sciences de la Vie et de la Terre')!;
+    await open(t,
+        books: [sampleBook(), realBook(svt), sampleBook(subject: 'EPS')]);
+    await tap(t, 'Examen blanc');
+    expect(find.text('Examen blanc · 2 h'), findsOneWidget);
+    await tap(t, svt.subject);
+    expect(find.text('Examen blanc · 1 h 30'), findsOneWidget);
+    await tap(t, '3 h');
+    await tap(t, 'Composer mon épreuve');
+    expect(find.textContaining('ne permettent pas de suivre cette structure'),
+        findsOneWidget);
+    await tap(t, 'Modifier la composition');
+    // Aucun format trouvé : durée et page d’avant.
+    await tap(t, 'EPS');
+    expect(find.text('Examen blanc · 2 h'), findsOneWidget);
+    await tap(t, 'Composer mon épreuve');
+    expect(find.text('Structure de l’épreuve'), findsNothing);
+    expect(find.text('Ce sujet n’est pas un sujet officiel.'), findsOneWidget);
+    await tap(t, 'Modifier la composition');
+    await tap(t, 'Devoir');
+    await tap(t, svt.subject);
+    await tap(t, 'Composer mon épreuve');
+    expect(find.text('Structure de l’épreuve'), findsNothing);
+    await close(t);
+  });
+
+  for (final old in [true, false]) {
+    testWidgets(
+        old
+            ? 'Une copie d’avant les formats reprend et se corrige'
+            : 'Une copie au format publié reprend et se corrige', (t) async {
+      final f = publishedFormat('BEPC', '', 'Mathématiques')!;
+      final book = realBook(f);
+      final paper =
+          ExamPool(book: book, series: '', chapters: book.chapters, all: true)
+              .compose(
+                  book: book,
+                  series: '',
+                  scope: 'Tout le livre',
+                  format: ExamFormat.mock,
+                  random: Random(2));
+      final data = jsonDecode(jsonEncode(ExamCopy(paper, clock).toJson()));
+      for (final q in data['paper']['questions']) {
+        if (old) (q as Map).remove('part');
+      }
+      SharedPreferences.setMockInitialValues(
+          {...consent, draftKey: jsonEncode(data)});
+      clock = clock.add(const Duration(minutes: 30));
+      await open(t, books: [book]);
+      expect(find.textContaining('Temps restant : 1 h 30'), findsOneWidget);
+      await tap(t, 'Reprendre l’épreuve');
+      expect(find.text('Exercice 1 · Test objectif'),
+          old ? findsNothing : findsOneWidget);
+      await tap(t, 'Voir le plan');
+      await tap(t, 'Remettre ma copie');
+      await tap(t, 'Remettre ma copie');
+      expect(find.text('Copie remise'), findsOneWidget);
+      await close(t);
+    });
+  }
 
   for (final (size, scale) in const [
     (Size(320, 568), 1.6),

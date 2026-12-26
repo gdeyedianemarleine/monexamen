@@ -67,4 +67,5 @@ Pour les publier sur le site, retirer `livres` de la liste d’exclusion, adapte
 
 - La progression embarquée ne cite pas la série E en mathématiques et en physique-chimie. L’application le signale et propose de réviser avec le livre d’une autre série.
 - Les matières techniques gardent leurs leçons, sans livre.
-- Les durées d’examen sont des choix d’entraînement. La partie rédigée est auto-évaluée et n’entre pas dans le résultat enregistré.
+- L’examen blanc prend par défaut la durée du format publié par la DPFC quand il existe (`mobile/lib/book_exam_formats.dart`) : matières du BEPC sauf EPS, et mathématiques au BAC en séries A1, A2, C et D. Il en suit les exercices et les points en mathématiques, et au BEPC en physique-chimie et en SVT. Ailleurs, il garde la composition habituelle et dit ce qui manque. Les autres durées sont des choix d’entraînement. Ce ne sont pas des sujets officiels.
+- La partie rédigée est auto-évaluée et n’entre pas dans le résultat enregistré.
