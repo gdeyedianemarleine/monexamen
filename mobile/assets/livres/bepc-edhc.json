@@ -290,9 +290,9 @@
      "text": "Laquelle de ces tâches est un travail dangereux pour un enfant ?",
      "points": 1,
      "options": [
-      "Ranger son cartable",
+      "Ranger son cartable le soir",
       "Pulvériser des pesticides",
-      "Mettre la table"
+      "Mettre la table avant le repas"
      ],
      "answer": 1,
      "feedback": "Les pesticides peuvent l’empoisonner. Les deux autres tâches sont adaptées et sans danger particulier."
@@ -318,10 +318,10 @@
      "text": "Quelle sanction respecte le mieux l’enfant qui a cassé une vitre en jouant ?",
      "points": 1,
      "options": [
-      "Le priver de repas",
+      "Le priver de repas jusqu’au lendemain",
       "L’aider à réparer et lui rappeler la règle",
-      "Le frapper devant ses amis",
-      "Le retirer de l’école"
+      "Le frapper devant ses amis pour l’exemple",
+      "Le retirer de l’école pendant une semaine"
      ],
      "answer": 1,
      "feedback": "Elle est liée à la faute et l’aide à prendre ses responsabilités, sans atteinte à sa santé ni à sa dignité."
@@ -342,9 +342,9 @@
      "text": "Une famille ne peut plus acheter les fournitures scolaires. Quelle première démarche est la plus utile ?",
      "points": 1,
      "options": [
-      "Retirer l’enfant du collège",
+      "Retirer l’enfant du collège pendant un an",
       "Rencontrer l’école et le centre social",
-      "Cacher la situation"
+      "Cacher la situation aux professeurs"
      ],
      "answer": 1,
      "feedback": "Ces interlocuteurs peuvent chercher une solution pendant que l’enfant continue d’apprendre."
@@ -365,8 +365,8 @@
      "text": "Un oncle dit : « Mon neveu m’aide au champ chaque samedi matin, puis il révise. » Que faut-il examiner pour juger ?",
      "points": 1,
      "options": [
-      "Le prix du champ",
-      "Le nom du village",
+      "Le prix du champ et la quantité de la récolte vendue",
+      "Le nom du village et la date de sa création",
       "La durée, la difficulté et le danger des tâches"
      ],
      "answer": 2,
@@ -380,8 +380,8 @@
      "points": 1,
      "options": [
       "Son autorité doit servir l’intérêt de l’enfant.",
-      "Un père n’a aucune autorité.",
-      "Seul l’enfant décide de tout."
+      "Un père n’a aucune autorité sur ses enfants.",
+      "L’enfant doit décider seul de tout ce qui le concerne."
      ],
      "answer": 0,
      "feedback": "L’autorité existe, mais elle est limitée par les droits de l’enfant et par la loi."
@@ -702,8 +702,8 @@
      "text": "Quel est le but premier d’une organisation humanitaire ?",
      "points": 1,
      "options": [
-      "Gagner des élections",
-      "Vendre des médicaments",
+      "Aider un parti à gagner des élections",
+      "Vendre des médicaments à bas prix",
       "Soulager des personnes en détresse"
      ],
      "answer": 2,
@@ -764,7 +764,7 @@
      "points": 1,
      "options": [
       "Soigner les blessés des deux camps",
-      "Soigner un seul camp",
+      "Soigner seulement les blessés de son camp",
       "Porter l’insigne d’un combattant"
      ],
      "answer": 0,
@@ -823,8 +823,8 @@
      "text": "Dix familles ont besoin d’eau et une seule d’un médicament urgent. Le véhicule ne peut faire qu’un trajet immédiat vers le malade, puis revenir. Quelle décision est la mieux justifiée ?",
      "points": 1,
      "options": [
-      "Tirer au sort",
-      "Ne rien faire pour rester égal",
+      "Tirer au sort entre l’eau et le médicament",
+      "Ne livrer personne pour rester égal envers tous",
       "Porter d’abord le médicament vital, puis l’eau"
      ],
      "answer": 2,
@@ -1206,9 +1206,9 @@
      "points": 1,
      "options": [
       "L’écouter et prévenir un adulte sûr",
-      "Publier la photo pour alerter",
-      "Aller menacer l’auteur",
-      "Lui conseiller d’oublier"
+      "Publier la photo des traces pour alerter",
+      "Aller menacer l’auteur des coups",
+      "Lui conseiller d’oublier et de se taire"
      ],
      "answer": 0,
      "feedback": "Un adulte peut organiser la protection. Publier ou menacer augmente le danger."
@@ -1243,8 +1243,8 @@
      "text": "Après une violence sexuelle, pourquoi consulter rapidement un service de santé ?",
      "points": 1,
      "options": [
-      "Pour éviter de porter plainte",
-      "Parce que les blessures se voient toujours",
+      "La plainte devient impossible après le premier jour",
+      "Les blessures internes disparaissent toujours dès le lendemain",
       "Certains soins sont efficaces seulement s’ils sont précoces"
      ],
      "answer": 2,
@@ -1280,9 +1280,9 @@
      "text": "Une famille propose de l’argent pour qu’une victime ne parle pas. Que montre cette proposition ?",
      "points": 1,
      "options": [
-      "Le problème est réglé",
+      "Le problème est réglé, puisque les deux familles sont d’accord",
       "On cherche à étouffer les faits sans protéger la victime",
-      "La victime a menti"
+      "La victime a sans doute menti sur les faits"
      ],
      "answer": 1,
      "feedback": "L’argent n’apporte ni soins, ni sécurité, ni décision de justice."
@@ -1731,9 +1731,9 @@
      "text": "Avant toute annonce, un message affirme : « Notre candidat a gagné, sortez ! » Quelle réaction protège la paix ?",
      "points": 1,
      "options": [
-      "Relayer avec un point d’interrogation",
+      "Relayer le message avec un point d’interrogation",
       "Attendre le résultat vérifié et ne pas relayer",
-      "Aller défier l’autre camp"
+      "Aller défier l’autre camp dans la rue"
      ],
      "answer": 1,
      "feedback": "Une rumeur peut provoquer des violences. Même avec un doute, la relayer la répand."
@@ -1746,8 +1746,8 @@
      "points": 1,
      "options": [
       "Elle contrôle et propose d’autres solutions",
-      "Elle empêche toute décision",
-      "Elle remplace les juges"
+      "Elle empêche le gouvernement de prendre toute décision",
+      "Elle remplace les juges et les tribunaux"
      ],
      "answer": 0,
      "feedback": "La critique légale oblige le pouvoir à s’expliquer et offre un choix aux électeurs."
@@ -2172,7 +2172,7 @@
      "points": 1,
      "options": [
       "Le droit à la défense",
-      "Le secret du vote",
+      "Le secret du vote dans l’isoloir",
       "Le droit de grève"
      ],
      "answer": 0,
@@ -2186,7 +2186,7 @@
      "points": 1,
      "options": [
       "L’indépendance de la justice",
-      "Le secret bancaire",
+      "La publicité des débats au tribunal",
       "La liberté du commerce"
      ],
      "answer": 0,
@@ -2523,9 +2523,9 @@
      "text": "À quoi servent surtout les impôts ?",
      "points": 1,
      "options": [
-      "À punir les commerçants",
+      "À punir les commerçants trop riches",
       "À financer les dépenses communes",
-      "À remplacer les salaires"
+      "À payer les salaires des entreprises privées"
      ],
      "answer": 1,
      "feedback": "Ils participent au financement des écoles, des routes, de la santé et de la sécurité."
@@ -2593,7 +2593,7 @@
      "points": 1,
      "options": [
       "Signaler le lieu et l’heure au responsable",
-      "Démonter le robinet seul",
+      "Démonter le robinet pour essayer de le réparer seul",
       "Attendre que quelqu’un d’autre parle"
      ],
      "answer": 0,
@@ -2652,7 +2652,7 @@
      "text": "Trois ordinateurs manquent à l’inventaire. Quelle est la première démarche juste ?",
      "points": 1,
      "options": [
-      "Accuser le dernier utilisateur",
+      "Accuser le dernier utilisateur de la salle",
       "Vérifier les prêts et recompter",
       "Effacer l’écart du registre"
      ],
@@ -3059,9 +3059,9 @@
      "text": "Quel test renseigne le mieux sur la demande avant une grande production ?",
      "points": 1,
      "options": [
-      "Demander l’avis de sa mère",
+      "Demander l’avis de sa famille et de ses amis",
       "Vendre une petite quantité au prix prévu",
-      "Produire le maximum"
+      "Produire le maximum dès le premier jour"
      ],
      "answer": 1,
      "feedback": "Un achat réel au bon prix prouve davantage qu’un encouragement."
@@ -3082,9 +3082,9 @@
      "text": "Deux élèves gèrent la caisse et leurs totaux diffèrent. Que faire ?",
      "points": 1,
      "options": [
-      "Ajouter la différence de sa poche",
+      "Ajouter la différence avec son propre argent",
       "Recompter et vérifier chaque ligne notée",
-      "Effacer les deux totaux"
+      "Effacer les deux totaux du cahier"
      ],
      "answer": 1,
      "feedback": "Le cahier permet de retrouver l’opération oubliée ou mal écrite."
@@ -3119,8 +3119,8 @@
      "text": "Pour vendre plus, un camarade veut écrire « Ce jus guérit le paludisme ». Que faut-il décider ?",
      "points": 1,
      "options": [
-      "L’écrire en petit",
-      "L’écrire seulement à l’oral",
+      "L’écrire en petits caractères au bas de l’affiche",
+      "Le dire seulement à l’oral",
       "Refuser cette promesse fausse et dangereuse"
      ],
      "answer": 2,
@@ -3552,9 +3552,9 @@
      "text": "Deux anciens racontent différemment l’origine d’un pacte. Que fait un bon enquêteur ?",
      "points": 1,
      "options": [
-      "Il garde le plus drôle",
+      "Il garde le récit le plus drôle des deux",
       "Il note les deux récits et leurs auteurs",
-      "Il invente un récit moyen"
+      "Il invente un récit qui mélange les deux versions"
      ],
      "answer": 1,
      "feedback": "La tradition orale peut varier. Indiquer la source permet de comparer sans déformer."
@@ -3575,7 +3575,7 @@
      "text": "Deux alliés se menacent avec un couteau. Quelle est la première priorité ?",
      "points": 1,
      "options": [
-      "Lancer une plaisanterie",
+      "Lancer une plaisanterie pour les faire rire",
       "Raconter l’origine du pacte",
       "S’éloigner et appeler des secours adultes"
      ],
@@ -3590,8 +3590,8 @@
      "points": 1,
      "options": [
       "Elle exclut les autres citoyens",
-      "Elle parle d’entraide",
-      "Elle rappelle une tradition"
+      "Elle encourage l’entraide entre alliés",
+      "Elle rappelle une tradition ancienne"
      ],
      "answer": 0,
      "feedback": "Une alliance doit créer un lien supplémentaire, pas supprimer le respect dû à tous."
@@ -3939,9 +3939,9 @@
      "text": "Que signifie « automédication » ?",
      "points": 1,
      "options": [
-      "Se faire vacciner au centre",
+      "Se faire vacciner au centre de santé",
       "Prendre un médicament sans avis médical",
-      "Suivre une ordonnance"
+      "Prendre un médicament prescrit par un médecin"
      ],
      "answer": 1,
      "feedback": "La personne choisit seule le produit ou la dose, avec un risque d’erreur."
@@ -3985,9 +3985,9 @@
      "text": "Quelle action réduit les lieux de ponte des moustiques ?",
      "points": 1,
      "options": [
-      "Boire de l’eau filtrée",
+      "Filtrer l’eau avant de la boire",
       "Vider les récipients d’eau stagnante",
-      "Porter des gants"
+      "Porter des gants pour faire le ménage"
      ],
      "answer": 1,
      "feedback": "Les larves se développent dans l’eau. L’eau filtrée évite d’autres maladies."
@@ -4023,8 +4023,8 @@
      "points": 1,
      "options": [
       "Des microbes peuvent survivre et devenir résistants",
-      "Le médicament perd sa couleur",
-      "La fièvre est contagieuse"
+      "Le médicament devient dangereux s’il reste dans sa boîte",
+      "La fièvre devient contagieuse"
      ],
      "answer": 0,
      "feedback": "La durée prescrite vise à éliminer l’infection. L’arrêt se décide avec un professionnel."
@@ -4050,7 +4050,7 @@
      "text": "Un test du VIH est négatif trois jours après une prise de risque. Que faut-il en penser ?",
      "points": 1,
      "options": [
-      "Le risque est totalement écarté",
+      "Le risque est totalement et définitivement écarté",
       "Le test est faux dans tous les cas",
       "Il faut demander quand refaire le test"
      ],
@@ -4064,9 +4064,9 @@
      "text": "Quelle phrase d’affiche informe sans rejeter ?",
      "points": 1,
      "options": [
-      "Méfie-toi des malades.",
+      "Éloigne-toi des malades pour rester en bonne santé.",
       "Le dépistage permet d’être informé et accompagné.",
-      "On reconnaît le sida au visage."
+      "On reconnaît le sida au visage des personnes."
      ],
      "answer": 1,
      "feedback": "Elle encourage un geste utile. Les autres phrases répandent la peur et une erreur."
@@ -4551,7 +4551,7 @@
      "text": "Un village vit de la chasse près d’un parc. Quelle solution a le plus de chances de durer ?",
      "points": 1,
      "options": [
-      "Interdire sans explication",
+      "Interdire l’accès au parc sans donner d’explication",
       "Déplacer les animaux du parc",
       "Créer d’autres revenus et associer les habitants"
      ],
@@ -4565,7 +4565,7 @@
      "text": "Des sachets jetés en ville bouchent un ruisseau en aval. Quelle action traite la cause ?",
      "points": 1,
      "options": [
-      "Nettoyer une fois le ruisseau",
+      "Nettoyer une seule fois les bords du ruisseau",
       "Organiser la collecte des déchets en ville",
       "Mettre une clôture autour de l’eau"
      ],
