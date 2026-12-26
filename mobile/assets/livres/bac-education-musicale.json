@@ -37,16 +37,20 @@
    "ateliers": [],
    "habiletes": [
     {
-     "verbe": "Lire",
-     "contenu": "croche et deux doubles croches, deux doubles croches et croche"
+     "verbe": "Identifier",
+     "contenu": "et lire croche et deux doubles croches, deux doubles croches et croche"
     },
     {
      "verbe": "Expliquer",
-     "contenu": "la mesure à 6/8"
+     "contenu": "la mesure à 6/8 et la comparer à une mesure simple"
     },
     {
-     "verbe": "Comparer",
-     "contenu": "mesure simple et mesure composée"
+     "verbe": "Écrire",
+     "contenu": "des formules rythmiques exactes"
+    },
+    {
+     "verbe": "Chanter",
+     "contenu": "ou jouer un air qui les contient"
     },
     {
      "verbe": "Calculer",
@@ -254,6 +258,45 @@
        "text": "Un tempo rapide ne prouve pas que la mesure est composée. C’est la division du temps qui compte."
       }
      ]
+    },
+    {
+     "title": "Écrire, chanter et jouer un air",
+     "blocks": [
+      {
+       "type": "exemple",
+       "title": "Un air à 6/8",
+       "text": "Écris quatre mesures en la mineur et vérifie en croches.",
+       "items": [
+        "Mesure 1 : la noire pointée, si do ré croches : 3 + 3 = 6.",
+        "Mesure 2 : mi noire pointée, ré do si croches : 3 + 3 = 6.",
+        "Mesure 3 : do noire, la croche, sol♯ noire, si croche : 2 + 1 + 2 + 1 = 6.",
+        "Mesure 4 : la blanche pointée : 6."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un air avec les deux rythmes en miroir",
+       "text": "Écris deux mesures à 2/4 en la mineur.",
+       "items": [
+        "Mesure 1 : la croche, si do doubles croches, puis mi noire : 1 + 1 = 2 temps.",
+        "Mesure 2 : ré do doubles croches, si croche, puis la noire : 1 + 1 = 2 temps."
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Passer de l’écrit au chant",
+       "items": [
+        "Frappe le rythme seul en battant la mesure.",
+        "Dis le nom des notes en rythme.",
+        "Chante phrase par phrase, puis d’un seul souffle.",
+        "Joue lentement à la flûte ou au clavier."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "À 6/8, une noire suivie d’une croche remplit un temps : 2 + 1 = 3 croches. Ne la joue pas comme deux notes égales."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -371,6 +414,18 @@
      "feedback": "1 + 1/4 + 1/4 = 1,5 temps. Il manque 0,5 temps, soit 2 doubles croches."
     },
     {
+     "id": "bac-mus-rythmes-68-12",
+     "niveau": 2,
+     "kind": "open",
+     "text": "Écris une mesure à 6/8 qui commence par une noire et une croche. Vérifie le total, puis donne des notes de la mineur.",
+     "points": 4,
+     "solution": [
+      "Premier temps : 2 + 1 = 3 croches.",
+      "Second temps possible : une noire pointée, soit 3 croches. Total : 6.",
+      "Exemple : la noire, si croche, do noire pointée."
+     ]
+    },
+    {
      "id": "bac-mus-rythmes-68-9",
      "niveau": 3,
      "kind": "gap",
@@ -476,16 +531,20 @@
    "ateliers": [],
    "habiletes": [
     {
+     "verbe": "Identifier",
+     "contenu": "les caractéristiques de la mineur et de ré mineur"
+    },
+    {
      "verbe": "Construire",
-     "contenu": "les gammes de la mineur et de ré mineur"
+     "contenu": "leurs gammes, en montant et en descendant"
+    },
+    {
+     "verbe": "Écrire",
+     "contenu": "un air simple dans ces tonalités et le chanter"
     },
     {
      "verbe": "Former",
      "contenu": "les accords principaux"
-    },
-    {
-     "verbe": "Nommer",
-     "contenu": "les quatre voix d’un chœur mixte"
     },
     {
      "verbe": "Préparer",
@@ -556,6 +615,34 @@
       {
        "type": "attention",
        "text": "La gamme mineure mélodique se descend habituellement comme la gamme naturelle. En la mineur : la, sol, fa, mi, ré, do, si, la."
+      },
+      {
+       "type": "tableau",
+       "title": "Les gammes harmoniques en descendant",
+       "rows": [
+        [
+         "Gamme",
+         "Notes"
+        ],
+        [
+         "la mineur",
+         "la sol♯ fa mi ré do si la"
+        ],
+        [
+         "ré mineur",
+         "ré do♯ si♭ la sol fa mi ré"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Écrire un air en ré mineur",
+       "text": "Compose quatre mesures à 3/4 avec si♭ à la clé.",
+       "items": [
+        "Mesure 1 : ré, mi, fa en noires. Mesure 2 : la blanche, si♭ noire.",
+        "Mesure 3 : la, sol, mi en noires. Mesure 4 : do♯ noire, ré blanche.",
+        "Chaque mesure vaut 3 temps. Do♯, la sensible, conduit au repos sur ré."
+       ]
       }
      ]
     },
@@ -699,6 +786,34 @@
        "text": "Quatre voix ne signifie pas quatre notes différentes. Un accord parfait n’a que trois notes : l’une est doublée."
       }
      ]
+    },
+    {
+     "title": "Pour aller plus loin",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Mi mineur suit la même logique. Sa relative est sol majeur et son armure porte un fa♯."
+      },
+      {
+       "type": "formule",
+       "title": "Mi mineur harmonique",
+       "text": "mi – fa♯ – sol – la – si – do – ré♯ – mi",
+       "items": [
+        "En descendant : mi – ré♯ – do – si – la – sol – fa♯ – mi.",
+        "Accords : I mi – sol – si ; IV la – do – mi ; V si – ré♯ – fa♯."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Une fin en mi mineur",
+       "text": "Écris deux mesures à 4/4 qui concluent en mi mineur.",
+       "items": [
+        "Mesure 1 : sol, la, si, do en noires : 4 temps.",
+        "Mesure 2 : si noire, ré♯ noire, mi blanche : 1 + 1 + 2 = 4 temps.",
+        "Ré♯ est la sensible, mi la tonique."
+       ]
+      }
+     ]
     }
    ],
    "retenir": [
@@ -822,6 +937,20 @@
      "feedback": "L’armure laisse le choix entre fa majeur et ré mineur. Do♯ et la fin sur ré désignent ré mineur."
     },
     {
+     "id": "bac-mus-tonalites-choeur-12",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quelle suite descend la gamme de ré mineur harmonique ?",
+     "points": 2,
+     "options": [
+      "ré do si♭ la sol fa mi ré",
+      "ré do♯ si♭ la sol fa mi ré",
+      "ré do♯ si la sol fa mi ré"
+     ],
+     "answer": 1,
+     "feedback": "La sensible do♯ est conservée et le si reste bémol, à cause de l’armure."
+    },
+    {
      "id": "bac-mus-tonalites-choeur-9",
      "niveau": 3,
      "kind": "gap",
@@ -930,20 +1059,28 @@
    "ateliers": [],
    "habiletes": [
     {
-     "verbe": "Définir",
-     "contenu": "le lied et le poème symphonique"
-    },
-    {
      "verbe": "Situer",
-     "contenu": "Schubert et Berlioz dans le romantisme"
+     "contenu": "la période romantique et expliquer son avènement"
     },
     {
-     "verbe": "Analyser",
-     "contenu": "le lien entre texte et musique"
+     "verbe": "Identifier",
+     "contenu": "ses formes musicales"
     },
     {
-     "verbe": "Distinguer",
-     "contenu": "musique à programme et musique vocale"
+     "verbe": "Comparer",
+     "contenu": "le romantisme aux périodes précédentes"
+    },
+    {
+     "verbe": "Comparer",
+     "contenu": "Schubert et Berlioz : vie, inspiration, œuvres"
+    },
+    {
+     "verbe": "Déterminer",
+     "contenu": "circonstances, fonctions et valeurs"
+    },
+    {
+     "verbe": "Commenter",
+     "contenu": "un extrait de l’époque romantique"
     }
    ],
    "situation": "À la radio, tu entends un homme chanter en allemand. Le piano répète des notes très rapides, comme un galop. Plus tard, un orchestre entier raconte un bal, sans une seule parole. Comment la musique peut-elle raconter une histoire, avec ou sans texte ?",
@@ -1141,6 +1278,126 @@
        "text": "« C’est triste » n’est pas encore une analyse. Écris : « Le mode mineur, le tempo lent et la nuance piano donnent une impression de tristesse. »"
       }
      ]
+    },
+    {
+     "title": "Le romantisme dans l’histoire de la musique",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Le romantisme musical couvre surtout le XIXe siècle. Après la Révolution française, l’artiste dépend moins des princes et de l’Église. Il joue dans des salons et des salles de concert. Il veut exprimer sa personnalité."
+      },
+      {
+       "type": "tableau",
+       "title": "Comparer trois périodes",
+       "rows": [
+        [
+         "Période",
+         "Traits",
+         "Compositeurs"
+        ],
+        [
+         "baroque, vers 1600-1750",
+         "ornements, basse continue, contrastes",
+         "Bach, Vivaldi"
+        ],
+        [
+         "classique, vers 1750-1820",
+         "clarté, équilibre, phrases régulières",
+         "Haydn, Mozart"
+        ],
+        [
+         "romantique, XIXe siècle",
+         "émotion, liberté des formes, grand orchestre",
+         "Schubert, Berlioz, Chopin, Liszt"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Des formes de l’époque",
+       "rows": [
+        [
+         "Forme",
+         "Description"
+        ],
+        [
+         "lied",
+         "poème allemand chanté avec piano"
+        ],
+        [
+         "nocturne, prélude, valse",
+         "pièces brèves pour piano"
+        ],
+        [
+         "symphonie à programme",
+         "orchestre et récit"
+        ],
+        [
+         "poème symphonique",
+         "orchestre, en général un mouvement"
+        ],
+        [
+         "opéra",
+         "drame chanté, avec orchestre et mise en scène"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Schubert et Berlioz",
+       "rows": [
+        [
+         "Critère",
+         "Schubert",
+         "Berlioz"
+        ],
+        [
+         "cadre",
+         "Vienne, réunions d’amis",
+         "Paris, salles de concert"
+        ],
+        [
+         "moyen préféré",
+         "voix et piano",
+         "grand orchestre"
+        ],
+        [
+         "sources d’inspiration",
+         "poèmes, nature, solitude",
+         "littérature, amour, fantastique"
+        ],
+        [
+         "contemporains",
+         "Beethoven, Weber",
+         "Chopin, Liszt, Mendelssohn"
+        ]
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Fonctions et valeurs",
+       "items": [
+        "exprimer un sentiment personnel",
+        "faire rêver, raconter",
+        "affirmer la liberté de l’artiste",
+        "rassembler un peuple autour de chants et de légendes"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Situer une œuvre inconnue",
+       "text": "Un piano seul joue une pièce brève, libre, pleine de changements de nuance, évoquant la nuit. À quelle période et à quelle forme la rattacher ?",
+       "items": [
+        "La liberté et l’expression d’une atmosphère évoquent le romantisme.",
+        "La pièce est brève, pour piano, et évoque la nuit : c’est sans doute un nocturne.",
+        "On écrit « sans doute » : une date ou un nom d’auteur le confirmerait."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Les dates de périodes sont des repères. Beethoven, mort en 1827, relie le classicisme et le romantisme."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -1216,6 +1473,15 @@
      "feedback": "Cette mélodie accompagne l’image de la femme aimée tout au long de l’œuvre."
     },
     {
+     "id": "bac-mus-romantisme-13",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Le romantisme musical se développe surtout au cours de quel siècle ? Écris le nombre en chiffres arabes.",
+     "points": 1,
+     "answer": "19",
+     "feedback": "Le Roi des aulnes date de 1815 et la Symphonie fantastique de 1830 : ces œuvres appartiennent au 19e siècle."
+    },
+    {
      "id": "bac-mus-romantisme-5",
      "niveau": 2,
      "kind": "gap",
@@ -1255,6 +1521,20 @@
      "points": 1,
      "answer": "31",
      "feedback": "1828 − 1797 = 31 ans. Malgré cette vie brève, son œuvre est immense."
+    },
+    {
+     "id": "bac-mus-romantisme-12",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel trait distingue surtout le romantisme du classicisme ?",
+     "points": 2,
+     "options": [
+      "l’équilibre de phrases régulières et une forme toujours claire",
+      "la basse continue",
+      "l’expression libre du sentiment personnel"
+     ],
+     "answer": 2,
+     "feedback": "Le classicisme recherche l’équilibre. La basse continue est un trait baroque."
     },
     {
      "id": "bac-mus-romantisme-9",
@@ -1367,20 +1647,28 @@
    "ateliers": [],
    "habiletes": [
     {
-     "verbe": "Définir",
-     "contenu": "la drummologie"
+     "verbe": "Présenter",
+     "contenu": "la drummologie, son auteur et son objet"
+    },
+    {
+     "verbe": "Commenter",
+     "contenu": "un langage tambouriné : instruments, forme, fonctions, valeurs"
     },
     {
      "verbe": "Expliquer",
-     "contenu": "comment un tambour peut transmettre un texte"
+     "contenu": "l’effet du VIH sur la population"
     },
     {
-     "verbe": "Vérifier",
-     "contenu": "les informations d’une chanson sur le VIH ou l’impôt"
+     "verbe": "Identifier",
+     "contenu": "les natures d’impôts"
     },
     {
-     "verbe": "Écrire",
-     "contenu": "une chanson de sensibilisation"
+     "verbe": "Argumenter",
+     "contenu": "en faveur d’un changement de comportement"
+    },
+    {
+     "verbe": "Améliorer",
+     "contenu": "une chanson et relever ses éléments"
     }
    ],
    "situation": "Chez son grand-père, à Agnibilékrou, Koffi entend deux grands tambours jouer sans danseur. « Ils ne font pas de la musique pour danser, ils parlent », dit le vieil homme. Le soir, la radio diffuse un chant sur le VIH. Deux façons de confier un message au son : comment fonctionnent-elles ?",
@@ -1445,6 +1733,39 @@
       {
        "type": "attention",
        "text": "Tous les tambours ne parlent pas, et tout le monde ne peut pas les jouer. Certains sont réservés à des personnes ou à des occasions précises."
+      },
+      {
+       "type": "tableau",
+       "title": "Valeurs portées par les tambours",
+       "rows": [
+        [
+         "Type de message",
+         "Valeur"
+        ],
+        [
+         "devise d’un chef",
+         "respect de l’autorité et des ancêtres"
+        ],
+        [
+         "proverbe",
+         "sagesse, honnêteté"
+        ],
+        [
+         "appel au rassemblement",
+         "solidarité, devoir civique"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Commenter un extrait tambouriné",
+       "text": "Extrait fictif : deux tambours, sans voix. Un motif d’appel, trois phrases longues, puis le motif d’appel revient. Commente-le.",
+       "items": [
+        "Instruments : une paire de membranophones, l’un aigu, l’autre grave. Aucune voix humaine.",
+        "Forme et structure : A – B – A, l’appel encadre le message.",
+        "Fonction : attirer l’attention, puis dire une devise.",
+        "Origine et sens : à confirmer avec un maître tambourinaire."
+       ]
       }
      ]
     },
@@ -1495,6 +1816,42 @@
       {
        "type": "attention",
        "text": "Une chanson peut faire peur sans informer. Donne toujours un geste possible et respecte les personnes malades."
+      },
+      {
+       "type": "tableau",
+       "title": "L’effet du VIH sur la population",
+       "rows": [
+        [
+         "Domaine",
+         "Conséquence possible"
+        ],
+        [
+         "famille",
+         "deuils, enfants orphelins, dépenses de santé"
+        ],
+        [
+         "économie",
+         "absences, perte de travailleurs formés"
+        ],
+        [
+         "école",
+         "enfants qui arrêtent les cours pour aider"
+        ],
+        [
+         "société",
+         "rejet et silence, qui éloignent du dépistage"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Argumenter pour un changement",
+       "text": "Écris un argument qui encourage un ami à se faire dépister.",
+       "items": [
+        "Fait : « Le test est la seule manière de savoir. »",
+        "Avantage : « Si le résultat est positif, un traitement précoce protège ta santé et celle de l’autre. »",
+        "Appel : « Je t’accompagne samedi. »"
+       ]
       }
      ]
     },
@@ -1556,6 +1913,67 @@
       {
        "type": "attention",
        "text": "Un beau vers ne justifie pas une erreur. « L’impôt, c’est pour les riches seulement » est faux : selon les cas, tout le monde contribue, par exemple avec la TVA comprise dans certains prix."
+      },
+      {
+       "type": "tableau",
+       "title": "Les natures d’impôts",
+       "rows": [
+        [
+         "Nature",
+         "Qui verse à l’État ?",
+         "Exemples"
+        ],
+        [
+         "impôt direct",
+         "la personne ou l’entreprise qui le supporte",
+         "impôt sur les salaires, sur les bénéfices, impôt foncier"
+        ],
+        [
+         "impôt indirect",
+         "un intermédiaire, mais le consommateur le paie dans le prix",
+         "TVA, droits de douane"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "L’impôt sur les salaires peut être retenu par l’employeur. Il reste direct, car il porte sur le revenu du salarié."
+      },
+      {
+       "type": "exemple",
+       "title": "Argumenter en faveur de l’impôt",
+       "text": "Un personnage de chanson dit : « Je ne paie rien, l’État est riche. » Réponds en trois phrases.",
+       "items": [
+        "« L’État n’a pas de trésor caché : une grande part de ses moyens vient de nous. »",
+        "« Ton école et ton centre de santé en dépendent. »",
+        "« Paie ta part, puis demande des comptes : c’est aussi ton droit. »"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Améliorer et présenter une chanson",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Du premier jet à la scène",
+       "items": [
+        "Relève les mots clés et définis-les.",
+        "Repère tonalité, mesure, tempo et forme.",
+        "Nomme les valeurs morales, sociales ou civiques.",
+        "Corrige le souffle, l’articulation et la justesse.",
+        "Ajoute une seconde voix, une nuance ou un instrument.",
+        "Présente la chanson en trois phrases avant de la chanter."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Une amélioration justifiée",
+       "text": "Un refrain sur l’impôt est chanté à l’unisson, toujours fort. Propose deux améliorations.",
+       "items": [
+        "Commencer doucement, puis faire un crescendo : l’idée de rassemblement grandit.",
+        "Ajouter une seconde voix à la dernière reprise : plusieurs voix, un même effort."
+       ]
       }
      ]
     }
@@ -1566,7 +1984,8 @@
     "Son message suppose un code partagé.",
     "Une chanson sur le VIH informe sans rejeter les personnes.",
     "L’impôt est obligatoire et finance des dépenses publiques.",
-    "On écrit d’abord un refrain vrai, court et utile."
+    "On écrit d’abord un refrain vrai, court et utile.",
+    "Impôt direct : il porte sur un revenu ou un bien. Impôt indirect : il est compris dans un prix."
    ],
    "glossaire": [
     {
@@ -1584,6 +2003,10 @@
     {
      "mot": "Contribuable",
      "sens": "Personne qui paie des impôts."
+    },
+    {
+     "mot": "Impôt indirect",
+     "sens": "Impôt compris dans le prix d’un bien et reversé à l’État par un intermédiaire."
     }
    ],
    "exercices": [
@@ -1678,6 +2101,34 @@
      "points": 1,
      "answer": "52",
      "feedback": "4 + 3 × 8 + 3 × 8 = 52 mesures."
+    },
+    {
+     "id": "bac-mus-drummologie-messages-12",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Tu achètes un cahier dont le prix comprend la TVA. De quelle nature est cet impôt ?",
+     "points": 2,
+     "options": [
+      "indirect",
+      "direct",
+      "foncier"
+     ],
+     "answer": 0,
+     "feedback": "Le client supporte la taxe dans le prix, mais c’est le commerçant qui la reverse. L’impôt foncier porte sur un terrain ou un bâtiment."
+    },
+    {
+     "id": "bac-mus-drummologie-messages-13",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Lequel est un impôt direct ?",
+     "points": 2,
+     "options": [
+      "les droits de douane",
+      "l’impôt sur les bénéfices",
+      "la TVA"
+     ],
+     "answer": 1,
+     "feedback": "Il porte sur le revenu de l’entreprise. Les deux autres s’ajoutent au prix de produits."
     },
     {
      "id": "bac-mus-drummologie-messages-9",
@@ -1788,8 +2239,12 @@
    "ateliers": [],
    "habiletes": [
     {
-     "verbe": "Situer",
-     "contenu": "la naissance du jazz"
+     "verbe": "Présenter",
+     "contenu": "les formes et les étapes du jazz, avec des musiciens"
+    },
+    {
+     "verbe": "Déterminer",
+     "contenu": "circonstances, thèmes, fonctions et valeurs du jazz"
     },
     {
      "verbe": "Reconnaître",
@@ -1800,8 +2255,12 @@
      "contenu": "la production électronique du son"
     },
     {
-     "verbe": "Comparer",
-     "contenu": "timbre et rythme de deux versions"
+     "verbe": "Citer",
+     "contenu": "des compositeurs de musique électronique"
+    },
+    {
+     "verbe": "Commenter",
+     "contenu": "un extrait de jazz ou de musique électronique"
     }
    ],
    "situation": "Au studio de la maison des jeunes, un saxophoniste joue un thème, puis invente une suite sans partition. Un producteur enregistre trois secondes de ce solo, les découpe et les répète sous un rythme de boîte à rythmes. L’œuvre a-t-elle changé de rythme, de timbre ou de genre ?",
@@ -1859,6 +2318,97 @@
       {
        "type": "attention",
        "text": "Improviser ne veut pas dire jouer au hasard. Le musicien connaît la grille, écoute les autres et construit son discours."
+      },
+      {
+       "type": "tableau",
+       "title": "Les étapes du jazz",
+       "rows": [
+        [
+         "Style",
+         "Époque",
+         "Traits",
+         "Musiciens"
+        ],
+        [
+         "ragtime, précurseur",
+         "fin du XIXe siècle",
+         "piano syncopé, écrit",
+         "Scott Joplin"
+        ],
+        [
+         "Nouvelle-Orléans",
+         "années 1910-1920",
+         "improvisation collective",
+         "Louis Armstrong"
+        ],
+        [
+         "swing",
+         "années 1930",
+         "grands orchestres, danse",
+         "Duke Ellington, Count Basie"
+        ],
+        [
+         "bebop",
+         "années 1940",
+         "petits groupes, tempo rapide, virtuosité",
+         "Charlie Parker, Dizzy Gillespie"
+        ],
+        [
+         "cool",
+         "vers 1950",
+         "jeu plus calme",
+         "Miles Davis"
+        ],
+        [
+         "free jazz",
+         "années 1960",
+         "grande liberté, grille abandonnée",
+         "Ornette Coleman"
+        ],
+        [
+         "fusion",
+         "vers 1970",
+         "rock, funk, instruments électriques",
+         "Herbie Hancock"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Thèmes, fonctions et valeurs",
+       "rows": [
+        [
+         "Thèmes",
+         "Fonctions",
+         "Valeurs"
+        ],
+        [
+         "travail, foi, exil",
+         "soutenir, prier, consoler",
+         "courage, espérance"
+        ],
+        [
+         "amour, vie en ville",
+         "danser, se réunir",
+         "partage, écoute de l’autre"
+        ],
+        [
+         "ségrégation, droits civiques",
+         "dénoncer, revendiquer",
+         "dignité, égalité"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Commenter un extrait de jazz",
+       "text": "Extrait fictif : quinze musiciens, une section de saxophones qui répond aux trompettes, un tempo dansant, un solo de clarinette. Commente-le.",
+       "items": [
+        "Formation : grand orchestre, avec section rythmique.",
+        "Style probable : swing, années 1930.",
+        "Structure : thème, dialogue des sections, solo, retour du thème.",
+        "Fonction : faire danser. Valeurs : l’individu s’exprime dans un groupe qui l’écoute."
+       ]
       }
      ]
     },
@@ -2017,6 +2567,69 @@
       {
        "type": "attention",
        "text": "Échantillonner l’œuvre d’un autre demande une autorisation. Un extrait court n’est pas automatiquement libre de droits."
+      },
+      {
+       "type": "tableau",
+       "title": "Des compositeurs et leur démarche",
+       "rows": [
+        [
+         "Musicien",
+         "Démarche"
+        ],
+        [
+         "Pierre Schaeffer",
+         "musique concrète : sons enregistrés, « Études de bruits » (1948)"
+        ],
+        [
+         "Pierre Henry",
+         "« Symphonie pour un homme seul » avec Schaeffer (1950)"
+        ],
+        [
+         "Karlheinz Stockhausen",
+         "sons produits par des générateurs, puis mêlés à une voix"
+        ],
+        [
+         "Kraftwerk",
+         "chansons pour synthétiseurs et rythmes de machines, à partir des années 1970"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Circonstances, thèmes et rôles",
+       "rows": [
+        [
+         "Aspect",
+         "Exemples"
+        ],
+        [
+         "circonstances",
+         "studio de radio, concert, film, piste de danse"
+        ],
+        [
+         "thèmes",
+         "ville, machine, voyage, espace, fête"
+        ],
+        [
+         "voix",
+         "naturelle, découpée ou transformée"
+        ],
+        [
+         "acteurs",
+         "compositeur, technicien du son, producteur, DJ"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Commenter un extrait électronique",
+       "text": "Extrait fictif : une porte grince, le son est ralenti, puis répété en boucle. Une voix découpée s’y ajoute. Commente-le.",
+       "items": [
+        "Origine des sons : enregistrements, comme dans la musique concrète.",
+        "Transformations : ralenti, boucle, découpage.",
+        "Structure : une couche, puis deux couches superposées.",
+        "Effet : un objet banal devient étrange. Le thème pourrait être la peur ou la mémoire."
+       ]
       }
      ]
     }
@@ -2140,6 +2753,34 @@
      "feedback": "Ce sont les accords du premier, du quatrième et du cinquième degré."
     },
     {
+     "id": "bac-mus-jazz-electronique-12",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Un petit groupe des années 1940 joue très vite des thèmes complexes. Quel style de jazz reconnais-tu ?",
+     "points": 2,
+     "options": [
+      "swing",
+      "cool",
+      "bebop"
+     ],
+     "answer": 2,
+     "feedback": "Le bebop réunit petits groupes, tempo rapide et virtuosité. Le swing des années 1930 privilégie les grands orchestres de danse."
+    },
+    {
+     "id": "bac-mus-jazz-electronique-13",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel compositeur crée en 1948 des études à partir de bruits enregistrés ?",
+     "points": 2,
+     "options": [
+      "Pierre Schaeffer",
+      "Scott Joplin",
+      "Miles Davis"
+     ],
+     "answer": 0,
+     "feedback": "Les « Études de bruits » fondent la musique concrète. Les deux autres musiciens sont liés au ragtime et au jazz."
+    },
+    {
      "id": "bac-mus-jazz-electronique-9",
      "niveau": 3,
      "kind": "gap",
@@ -2243,20 +2884,24 @@
    "ateliers": [],
    "habiletes": [
     {
-     "verbe": "Nommer",
-     "contenu": "des instruments chinois et japonais"
+     "verbe": "Identifier",
+     "contenu": "des instruments, des voix et des genres chinois et japonais"
     },
     {
      "verbe": "Expliquer",
      "contenu": "une échelle pentatonique"
     },
     {
-     "verbe": "Situer",
-     "contenu": "des genres : opéra de Pékin, gagaku, nô, kabuki"
+     "verbe": "Expliquer",
+     "contenu": "le rôle des voix, des instruments et des acteurs"
     },
     {
-     "verbe": "Comparer",
-     "contenu": "deux traditions sans les confondre"
+     "verbe": "Déterminer",
+     "contenu": "circonstances de production et valeurs"
+    },
+    {
+     "verbe": "Commenter",
+     "contenu": "et comparer deux extraits"
     }
    ],
    "situation": "Pendant une semaine culturelle au lycée de Yopougon, deux extraits sont diffusés. Dans l’un, une vièle glisse d’une note à l’autre comme une voix. Dans l’autre, une flûte de bambou laisse entendre le souffle, puis un long silence. Un élève dit : « C’est la même musique asiatique. » Que lui répondre ?",
@@ -2454,6 +3099,74 @@
       {
        "type": "attention",
        "text": "Le masque du nô et les masques ivoiriens n’ont pas la même fonction. On peut comparer leur lien avec la musique, pas les confondre."
+      },
+      {
+       "type": "tableau",
+       "title": "Circonstances et valeurs",
+       "rows": [
+        [
+         "Musique",
+         "Circonstance",
+         "Valeurs"
+        ],
+        [
+         "opéra de Pékin",
+         "théâtre, fêtes",
+         "loyauté, courage, mémoire de l’histoire"
+        ],
+        [
+         "qin",
+         "jeu intime entre lettrés",
+         "maîtrise de soi, harmonie"
+        ],
+        [
+         "gagaku",
+         "cour, sanctuaires",
+         "respect, solennité"
+        ],
+        [
+         "nô, kabuki",
+         "scène théâtrale",
+         "discipline, transmission"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Qui fait quoi ?",
+       "rows": [
+        [
+         "Élément",
+         "Rôle"
+        ],
+        [
+         "voix",
+         "chanter, déclamer, porter le caractère du personnage"
+        ],
+        [
+         "instruments à cordes",
+         "soutenir ou suivre la voix"
+        ],
+        [
+         "percussions",
+         "annoncer une entrée, ponctuer un geste"
+        ],
+        [
+         "acteurs",
+         "unir chant, parole, geste et costume"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Commenter un extrait",
+       "text": "Extrait fictif : des gongs éclatent, une vièle aiguë suit une voix très haute, un acteur maquillé s’arrête dans une pose. Commente-le.",
+       "items": [
+        "Voix et instruments : voix aiguë, vièle, gongs.",
+        "Rôle : les gongs soulignent l’entrée et la pose.",
+        "Origine probable : opéra de Pékin, en Chine.",
+        "Forme : alternance de chant et de percussions. Valeur : le jeu met en scène un héros ou un caractère."
+       ]
       }
      ]
     }
@@ -2576,6 +3289,20 @@
      ],
      "answer": 0,
      "feedback": "L’opéra de Pékin est chinois, le lied est germanique et le jazz est né aux États-Unis."
+    },
+    {
+     "id": "bac-mus-chine-japon-12",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Dans l’opéra de Pékin, un coup de gong retentit quand un général entre et se fige. Quel est son rôle ?",
+     "points": 2,
+     "options": [
+      "accorder les instruments à cordes avant le début du chant",
+      "souligner l’entrée du personnage",
+      "remplacer la mélodie"
+     ],
+     "answer": 1,
+     "feedback": "La percussion ponctue les gestes et guide l’attention du public. Elle ne donne pas la mélodie."
     },
     {
      "id": "bac-mus-chine-japon-9",
