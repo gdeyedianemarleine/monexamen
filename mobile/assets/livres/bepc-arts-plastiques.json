@@ -673,7 +673,7 @@
      "points": 1,
      "options": [
       "ancrage, car il nomme le taxi",
-      "onomatopée, car il imite un bruit",
+      "onomatopée, car il imite un bruit de moteur",
       "relais, car la durée ne se voit pas"
      ],
      "answer": 2,
@@ -719,8 +719,8 @@
      "points": 2,
      "options": [
       "Le bus est parti avant son arrivée : c’est une ellipse",
-      "Rien, les deux cases montrent le même instant",
-      "Le garçon a conduit le bus"
+      "Rien, les deux cases montrent exactement le même instant",
+      "Le garçon a conduit le bus jusqu’à l’arrêt"
      ],
      "answer": 0,
      "feedback": "Le départ du bus n’est pas dessiné. Le lecteur le reconstitue dans la gouttière."
@@ -1024,7 +1024,7 @@
      "points": 1,
      "options": [
       "tous les détails du texte",
-      "la liste des sources uniquement",
+      "la liste complète des sources utilisées",
       "un titre court et une image forte"
      ],
      "answer": 2,
@@ -1089,7 +1089,7 @@
      "points": 1,
      "options": [
       "vérifier l’ordre de lecture et la place des éléments",
-      "éviter de faire relire le texte par quelqu’un",
+      "éviter de faire relire le texte par une autre personne",
       "calculer le prix de vente du papier"
      ],
      "answer": 0,
@@ -1480,7 +1480,7 @@
      "points": 1,
      "options": [
       "potière",
-      "apprentie potière",
+      "apprentie potière de l’atelier",
       "transporteur de pots"
      ],
      "answer": 2,
@@ -1502,7 +1502,7 @@
      "text": "Quelle légende présente le mieux un masque dans une exposition ?",
      "points": 2,
      "options": [
-      "Objet primitif très étrange, venu d’une tribu inconnue",
+      "Objet primitif et étrange, venu d’une tribu très ancienne",
       "Masque en bois, région et usage indiqués par la notice",
       "Masque africain en bois, comme il y en a partout"
      ],
@@ -1818,7 +1818,7 @@
      "options": [
       "une maison des jeunes",
       "une station-service",
-      "un entrepôt"
+      "un entrepôt de marchandises"
      ],
      "answer": 0,
      "feedback": "La maison des jeunes accueille des activités de rencontre et de création."
@@ -1848,7 +1848,7 @@
      "text": "Quel slogan demande un geste précis ?",
      "points": 1,
      "options": [
-      "L’eau, c’est la vie de tous",
+      "L’eau, c’est la vie de tous les habitants",
       "Pensons à l’eau de demain",
       "Ferme le robinet après usage"
      ],
@@ -1919,7 +1919,7 @@
      "points": 2,
      "options": [
       "demander aux élèves si l’affiche est jolie",
-      "compter les affiches collées dans l’établissement",
+      "compter les affiches collées dans tout l’établissement",
       "compter les robinets laissés ouverts avant et après"
      ],
      "answer": 2,
@@ -2211,7 +2211,7 @@
      "points": 1,
      "options": [
       "la simplifier en la gardant reconnaissable",
-      "la copier dans tous ses détails",
+      "la copier dans tous ses détails, même les plus petits",
       "l’effacer complètement"
      ],
      "answer": 0,
@@ -2225,7 +2225,7 @@
      "points": 1,
      "options": [
       "le dégradé de couleur",
-      "la perspective à un point de fuite",
+      "la perspective à un seul point de fuite",
       "la réunion de plusieurs points de vue"
      ],
      "answer": 2,
@@ -2258,7 +2258,7 @@
      "options": [
       "une guitare découpée en facettes",
       "une toile de bandes et de carrés sans objet",
-      "un paysage de lagune au lever du jour"
+      "un paysage de lagune brumeuse au lever du jour"
      ],
      "answer": 1,
      "feedback": "Les bandes et les carrés ne représentent rien de précis. La guitare et la lagune restent des sujets identifiables."
@@ -2272,7 +2272,7 @@
      "options": [
       "Des sculptures africaines ont compté parmi les sources de Picasso",
       "Le cubisme vient d’un seul masque copié par Picasso",
-      "Les arts africains n’ont eu aucun rapport avec l’art moderne"
+      "Les arts africains n’ont eu aucun rapport avec l’art moderne d’Europe"
      ],
      "answer": 0,
      "feedback": "Les historiens retiennent plusieurs sources. Réduire le cubisme à une seule, ou nier la rencontre, serait faux."

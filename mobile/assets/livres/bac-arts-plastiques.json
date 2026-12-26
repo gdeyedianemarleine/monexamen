@@ -332,9 +332,9 @@
      "text": "Une barque orange se détache sur une lagune bleue. Quels contrastes reconnaît-on ?",
      "points": 1,
      "options": [
-      "camaïeu et valeur unique",
+      "camaïeu et absence de contraste",
       "chaud-froid et complémentaires",
-      "ton rabattu et cadrage"
+      "ton rabattu et cadrage très serré"
      ],
      "answer": 1,
      "feedback": "L’orange est chaud, le bleu est froid, et ces deux couleurs sont opposées sur le cercle."
@@ -357,7 +357,7 @@
      "options": [
       "jaune, jaune orangé, orangé",
       "rouge, vert, noir",
-      "bleu, orangé, blanc"
+      "bleu, orangé, blanc, gris foncé"
      ],
      "answer": 0,
      "feedback": "Les trois premières couleurs se suivent sur le cercle chromatique. Rouge et vert, bleu et orangé sont opposés."
@@ -701,9 +701,9 @@
      "text": "À quelle hauteur place-t-on la ligne d’horizon ?",
      "points": 1,
      "options": [
-      "toujours au milieu de la feuille",
+      "toujours au milieu de la feuille de dessin",
       "à la hauteur des yeux de l’observateur",
-      "au pied des bâtiments"
+      "au pied des bâtiments les plus éloignés"
      ],
      "answer": 1,
      "feedback": "L’horizon dépend du regard. Il peut être placé haut ou bas sur la feuille."
@@ -804,7 +804,7 @@
      "points": 2,
      "options": [
       "envoyer ces fuyantes vers un même point, à hauteur d’œil",
-      "rendre les bords du trottoir parallèles sur la feuille",
+      "rendre les bords du trottoir bien parallèles sur la feuille",
       "incliner les murs vers le milieu de la feuille"
      ],
      "answer": 0,
@@ -1557,7 +1557,7 @@
      "text": "Quel exemple est un produit manufacturé ?",
      "points": 1,
      "options": [
-      "une calebasse cueillie dans un champ",
+      "une calebasse cueillie et séchée dans un champ",
       "une chaise en plastique moulée en série",
       "un rocher au bord de la mer"
      ],
@@ -1612,8 +1612,8 @@
      "text": "Quelle accroche publicitaire s’appuie sur un avantage vérifiable ?",
      "points": 1,
      "options": [
-      "La lampe solaire la plus aimée de l’univers",
-      "La lampe solaire qui rend plus intelligent",
+      "La lampe solaire la plus aimée de tout l’univers",
+      "La lampe solaire qui rend les élèves plus intelligents",
       "Une lampe solaire testée : 6 heures d’éclairage"
      ],
      "answer": 2,
@@ -1635,7 +1635,7 @@
      "text": "Dans l’étude d’une bouteille, « tient bien en main » relève de quel critère ?",
      "points": 1,
      "options": [
-      "la couleur",
+      "la couleur du produit",
       "l’ergonomie",
       "le prix"
      ],
@@ -1660,7 +1660,7 @@
      "points": 2,
      "options": [
       "le placer à l’ombre ou changer sa matière",
-      "le peindre d’un motif plus joli",
+      "le peindre d’un motif plus joli et plus coloré",
       "augmenter sa longueur"
      ],
      "answer": 0,
@@ -1967,7 +1967,7 @@
      "points": 1,
      "options": [
       "un bas-relief",
-      "un camaïeu",
+      "une peinture murale",
       "une ronde-bosse"
      ],
      "answer": 2,
@@ -2000,7 +2000,7 @@
      "options": [
       "un poids à peser l’or",
       "l’épouse de l’au-delà",
-      "un oiseau calao"
+      "un oiseau calao sculpté"
      ],
      "answer": 1,
      "feedback": "Blolo désigne l’au-delà. La blolo bla est l’épouse de l’au-delà, le blolo bian l’époux."
@@ -2022,8 +2022,8 @@
      "points": 1,
      "options": [
       "Les deux bras sont collés au corps",
-      "Cette femme attend son mari",
-      "Le sculpteur était triste"
+      "Cette femme attend le retour de son mari",
+      "Le sculpteur était triste ce jour-là"
      ],
      "answer": 0,
      "feedback": "La position des bras se voit. Les deux autres phrases supposent une histoire ou un sentiment."
@@ -2399,8 +2399,8 @@
      "text": "À quoi servaient les poids akan en laiton ?",
      "points": 1,
      "options": [
-      "à battre le métal",
-      "à lester les filets",
+      "à battre le métal encore chaud",
+      "à lester les filets de pêche",
       "à peser la poudre d’or"
      ],
      "answer": 2,

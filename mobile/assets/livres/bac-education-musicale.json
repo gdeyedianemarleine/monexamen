@@ -301,7 +301,7 @@
       "la noire pointée",
       "la noire",
       "la croche",
-      "la blanche"
+      "la blanche pointée"
      ],
      "answer": 0,
      "feedback": "Les six croches forment deux groupes de trois. Trois croches égalent une noire pointée."
@@ -345,9 +345,9 @@
      "text": "Quelle différence y a-t-il entre 3/4 et 6/8 ?",
      "points": 1,
      "options": [
-      "6/8 contient deux fois plus de croches que 3/4",
+      "6/8 contient deux fois plus de croches que la mesure à 3/4",
       "3/4 a trois temps binaires, 6/8 a deux temps ternaires",
-      "3/4 est toujours joué plus lentement que 6/8"
+      "3/4 est toujours joué plus lentement que la mesure à 6/8"
      ],
      "answer": 1,
      "feedback": "Les deux mesures contiennent l’équivalent de six croches. C’est le groupement qui change."
@@ -389,7 +389,7 @@
      "options": [
       "noire, noire, deux doubles croches",
       "noire pointée, croche, deux doubles croches",
-      "blanche, noire, deux doubles croches",
+      "blanche, croche, deux doubles croches, deux doubles croches",
       "noire pointée, croche, deux doubles croches, croche"
      ],
      "answer": 3,
@@ -839,7 +839,7 @@
      "options": [
       "naturelle",
       "mélodique ascendante",
-      "harmonique"
+      "harmonique descendante"
      ],
      "answer": 1,
      "feedback": "La forme harmonique garde fa naturel. La forme mélodique ascendante hausse le sixième et le septième degré."
@@ -1177,8 +1177,8 @@
      "points": 1,
      "options": [
       "une voix et un piano",
-      "un orchestre seul",
-      "quatre tambours"
+      "un orchestre symphonique seul",
+      "quatre tambours et une flûte"
      ],
      "answer": 0,
      "feedback": "Le lied romantique associe la voix, qui porte le poème, et le piano."
@@ -1231,9 +1231,9 @@
      "text": "Qu’est-ce qui distingue un poème symphonique d’un lied ?",
      "points": 1,
      "options": [
-      "il est toujours plus gai",
+      "il est toujours plus gai et plus rapide que le lied",
       "il est joué par un orchestre, sans poème chanté",
-      "il est écrit pour deux voix d’enfants"
+      "il est écrit pour deux voix d’enfants et un tambour"
      ],
      "answer": 1,
      "feedback": "Dans le poème symphonique, l’orchestre évoque le sujet. Dans le lied, la voix chante le texte."
@@ -1264,8 +1264,8 @@
      "points": 2,
      "options": [
       "Le rythme répété évoque le galop et installe l’inquiétude",
-      "Le piano accompagne sans aucun rapport avec le texte",
-      "Les notes répétées prouvent que l’œuvre est africaine"
+      "Le piano accompagne le chant sans aucun rapport avec le texte",
+      "Les notes répétées prouvent que l’œuvre vient d’Afrique de l’Ouest"
      ],
      "answer": 0,
      "feedback": "On relie un fait musical précis au récit. Les deux autres phrases ignorent le texte ou affirment sans preuve."
@@ -1278,7 +1278,7 @@
      "points": 2,
      "options": [
       "lied",
-      "hymne national",
+      "chant choral a cappella",
       "poème symphonique"
      ],
      "answer": 2,
@@ -1594,9 +1594,9 @@
      "text": "Que désigne la drummologie ?",
      "points": 1,
      "options": [
-      "la fabrication des tambours et batteries",
+      "la fabrication des tambours et des batteries",
       "l’étude des textes des tambours parleurs",
-      "un style de jazz fondé sur la batterie"
+      "un style de jazz fondé sur le jeu de batterie"
      ],
      "answer": 1,
      "feedback": "On étudie ces textes comme des sources pour l’histoire et la pensée d’une société."
@@ -1618,8 +1618,8 @@
      "points": 1,
      "options": [
       "les hauteurs et le rythme des mots",
-      "les accents du danseur seulement",
-      "la durée des gestes du public"
+      "les accents et les sauts du danseur seulement",
+      "la durée des gestes et des cris du public"
      ],
      "answer": 0,
      "feedback": "Le tambour aigu et le tambour grave reproduisent la mélodie de la parole."
@@ -1640,8 +1640,8 @@
      "text": "Pourquoi les messages tambourinés emploient-ils souvent de longues formules connues ?",
      "points": 1,
      "options": [
-      "pour montrer la résistance du musicien",
-      "pour que personne ne comprenne le message",
+      "pour montrer la force et la résistance du musicien",
+      "pour que personne ne comprenne jamais le message envoyé",
       "pour éviter de confondre des mots de même mélodie"
      ],
      "answer": 2,
@@ -2054,8 +2054,8 @@
      "text": "Dans quelle ville du sud des États-Unis le jazz s’est-il notamment développé au début du XXe siècle ?",
      "points": 1,
      "options": [
-      "Vienne",
-      "Tokyo",
+      "New York",
+      "Chicago",
       "La Nouvelle-Orléans"
      ],
      "answer": 2,
@@ -2132,8 +2132,8 @@
      "text": "En do, quels sont les trois accords de base d’une grille de blues ?",
      "points": 1,
      "options": [
-      "do, ré, mi",
-      "do, la, si",
+      "do, ré, mi bémol",
+      "do, ré bémol, si",
       "do, fa, sol"
      ],
      "answer": 2,
@@ -2155,9 +2155,9 @@
      "text": "Un producteur ralentit un échantillon, ajoute de l’écho et garde la même mélodie. Quelle description est exacte ?",
      "points": 2,
      "options": [
-      "seule la mélodie change, le tempo reste le même",
+      "rien ne change, sauf le volume du son",
       "le tempo et le son changent, la mélodie reste reconnaissable",
-      "le timbre et le tempo restent exactement les mêmes"
+      "le timbre et le tempo restent les mêmes, seule la mélodie change"
      ],
      "answer": 1,
      "feedback": "Ralentir agit sur la vitesse, l’écho agit sur le son. L’ordre des notes demeure."
@@ -2600,7 +2600,7 @@
      "options": [
       "On entend cinq notes, donc la musique est chinoise",
       "La vièle et l’échelle évoquent la Chine, à vérifier avec la source",
-      "C’est une musique d’Asie, elles se ressemblent toutes"
+      "C’est forcément une musique d’Asie, car elles se ressemblent toutes"
      ],
      "answer": 1,
      "feedback": "Elle cite des indices, reste limitée à l’extrait et prévoit une vérification."

@@ -345,7 +345,7 @@
      "points": 1,
      "options": [
       "protéger la zone pour éviter un autre accident",
-      "le relever aussitôt et le faire marcher",
+      "le relever aussitôt et le faire marcher un peu pour voir",
       "courir chercher de l’eau sans prévenir"
      ],
      "answer": 0,
@@ -368,7 +368,7 @@
      "points": 2,
      "options": [
       "40 min dès la deuxième semaine",
-      "10 min en accélérant jusqu’à la douleur",
+      "10 min encore, mais en accélérant jusqu’à la douleur",
       "12 min, puis 14 min, avec des jours de repos"
      ],
      "answer": 2,
@@ -719,9 +719,9 @@
      "text": "Quelle partie du corps compte pour l’arrivée d’une course de vitesse ?",
      "points": 1,
      "options": [
-      "la main",
+      "la main tendue",
       "le torse",
-      "le pied"
+      "le pied avant"
      ],
      "answer": 1,
      "feedback": "Le chronomètre s’arrête quand le torse atteint le plan vertical de la ligne."
@@ -816,7 +816,7 @@
      "text": "Un sprinteur atteint 8 m/s à 40 m, puis passe la ligne à 6 m/s. Quel conseil est le plus juste ?",
      "points": 2,
      "options": [
-      "freiner pour s’arrêter sur la ligne",
+      "freiner pour s’arrêter juste sur la ligne",
       "viser un repère placé après la ligne",
       "partir plus lentement"
      ],
@@ -1164,9 +1164,9 @@
      "text": "Après un saut, comment se réceptionner ?",
      "points": 1,
      "options": [
-      "jambes raides",
+      "sur un seul pied, jambe raide",
       "sur les deux pieds, genoux fléchis",
-      "sur les talons, buste en arrière"
+      "sur les talons, le buste penché en arrière"
      ],
      "answer": 1,
      "feedback": "Fléchir les genoux amortit le choc et aide à garder l’équilibre."
@@ -1526,7 +1526,7 @@
      "text": "Que fait-on au signal « matte » en judo ?",
      "points": 1,
      "options": [
-      "on commence le combat",
+      "on commence aussitôt le combat",
       "on arrête immédiatement",
       "on salue le public"
      ],
@@ -1572,7 +1572,7 @@
      "text": "Que fait-on pour bien se protéger dans une chute arrière ?",
      "points": 1,
      "options": [
-      "tendre une main derrière soi",
+      "tendre une main derrière soi pour se retenir",
       "regarder le plafond, tête en arrière",
       "rentrer le menton et arrondir le dos"
      ],
@@ -1620,7 +1620,7 @@
      "options": [
       "Il est sorti trois fois de la zone",
       "Il n’aime sûrement pas la lutte",
-      "Il est moins courageux que l’autre"
+      "Il est bien moins courageux que l’autre"
      ],
      "answer": 0,
      "feedback": "On peut compter les sorties. Les deux autres phrases jugent la personne."
@@ -2332,9 +2332,9 @@
      "text": "Où place-t-on le poids avant de pousser ?",
      "points": 1,
      "options": [
-      "derrière la tête, bras tendu",
+      "derrière la tête, bras complètement tendu",
       "contre le cou, sous la mâchoire",
-      "sur l’avant-bras"
+      "posé sur l’avant-bras, coude serré"
      ],
      "answer": 1,
      "feedback": "L’engin part du cou et se pousse d’une seule main. Derrière l’épaule, le geste devient dangereux et l’essai est nul."
@@ -2365,7 +2365,7 @@
      "points": 1,
      "options": [
       "au signal du professeur, lancers terminés",
-      "dès que son propre poids a touché le sol",
+      "dès que son propre poids s’est immobilisé au sol",
       "entre deux lancers, en courant"
      ],
      "answer": 0,
