@@ -1060,7 +1060,7 @@
      "text": "« Me quedaré hasta que termine el curso. » Que comprend-on ?",
      "options": [
       "Le cours est déjà terminé.",
-      "La personne part avant la fin.",
+      "La personne partira avant la fin du cours.",
       "La personne partira après la fin du cours."
      ],
      "feedback": "Hasta que + subjonctif fixe une limite encore à venir.",
@@ -1551,7 +1551,7 @@
      "options": [
       "En algunas familias de Cartagena se cocina con coco.",
       "Todos los colombianos cocinan con coco.",
-      "Los latinos comen coco siempre."
+      "Los latinos siempre cocinan el arroz y el pescado con coco."
      ],
      "feedback": "Algunas et le nom d’une ville limitent l’affirmation à un groupe précis.",
      "answer": 0
@@ -1586,7 +1586,7 @@
      "points": 2,
      "text": "Un viajero dice: « No comprendía aquella costumbre, así que pregunté su significado. » ¿Qué actitud muestra?",
      "options": [
-      "indiferencia",
+      "indiferencia y cansancio",
       "desprecio",
       "curiosidad y respeto"
      ],
@@ -2070,7 +2070,7 @@
      "options": [
       "al día siguiente",
       "el día anterior",
-      "aquel día"
+      "la semana siguiente"
      ],
      "feedback": "Le lendemain d’un moment passé se dit al día siguiente.",
      "answer": 0
@@ -2562,7 +2562,7 @@
      "options": [
       "Entiendo su idea, pero no estoy de acuerdo en ese punto.",
       "Usted no sabe nada.",
-      "Eso es una tontería."
+      "Eso es una tontería y usted habla sin pensar en nada."
      ],
      "feedback": "La phrase reconnaît l’interlocuteur et limite le désaccord à un point.",
      "answer": 0
@@ -2597,7 +2597,7 @@
      "points": 2,
      "text": "« Es verdad que el tren es lento. Sin embargo, contamina menos. » Quelle est la position de l’auteur ?",
      "options": [
-      "Il rejette le train.",
+      "Il rejette le train parce qu’il est trop lent.",
       "Il pense que le train est rapide.",
       "Il reconnaît un défaut, puis défend le train."
      ],
@@ -3553,7 +3553,7 @@
      "text": "Quelle phrase est la plus douce ?",
      "options": [
       "¡Descansa ahora mismo!",
-      "Tienes que descansar.",
+      "Tienes que descansar ahora mismo.",
       "¿Por qué no descansas un poco?"
      ],
      "feedback": "La question suggère sans imposer.",
@@ -4034,7 +4034,7 @@
      "options": [
       "L’idée principale et les arguments, reformulés",
       "Mon opinion sur le texte",
-      "Les phrases du texte recopiées"
+      "Les phrases du texte, recopiées l’une après l’autre"
      ],
      "feedback": "Un résumé est fidèle mais reformulé, et il ne juge pas le texte.",
      "answer": 0
@@ -4088,7 +4088,7 @@
      "text": "Tu te trompes pendant un exposé. Que dis-tu ?",
      "options": [
       "¡Enhorabuena!",
-      "Lo siento, adiós.",
+      "Lo siento mucho, adiós a todos.",
       "Perdón, quería decir que…"
      ],
      "feedback": "Cette formule permet de corriger et de poursuivre calmement.",
@@ -4112,7 +4112,7 @@
      "options": [
       "La autora sostiene que el ruido es peligroso.",
       "Yo creo que la autora se equivoca.",
-      "Me encanta este texto."
+      "Me encanta este texto porque defiende el silencio."
      ],
      "feedback": "Sostiene que attribue l’idée à l’autrice. Les deux autres phrases expriment un avis personnel.",
      "answer": 0
@@ -4135,7 +4135,7 @@
      "options": [
       "Los ancianos son tercos.",
       "Hay que preguntar antes de juzgar.",
-      "Las recetas son inútiles."
+      "Las recetas de los médicos son inútiles."
      ],
      "feedback": "Pero renverse le jugement : la cause réelle n’était pas l’entêtement.",
      "answer": 1
