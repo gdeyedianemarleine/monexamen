@@ -1,0 +1,4154 @@
+{
+ "schema": 1,
+ "level": "BEPC",
+ "subject": "Allemand",
+ "title": "Allemand · Troisième",
+ "chapters": [
+  {
+   "id": "bepc-allemand-sich-vorstellen",
+   "title": "Sich vorstellen: se présenter, présent et accusatif",
+   "theme": "Se présenter et rencontrer",
+   "series": [],
+   "refs": [
+    "D01-P06-01"
+   ],
+   "lessons": [
+    "Ich bin, du bist",
+    "Un objet à l’accusatif",
+    "Révision · Begrüßen und sich bedanken"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Saluer",
+     "contenu": "remercier et prendre congé"
+    },
+    {
+     "verbe": "Conjuguer",
+     "contenu": "les verbes au présent, y compris sein et haben"
+    },
+    {
+     "verbe": "Employer",
+     "contenu": "l’accusatif pour le complément d’objet direct"
+    },
+    {
+     "verbe": "Se présenter",
+     "contenu": "en six phrases"
+    }
+   ],
+   "situation": "Une classe de Dabou commence un échange de messages avec des élèves de Leipzig. Le premier message doit dire qui l’on est, ce que l’on a et ce que l’on aime. En allemand, la place du verbe et la forme de l’article donnent déjà beaucoup d’informations. Lesquelles ?",
+   "sections": [
+    {
+     "title": "Lire un texte : Hallo aus Dabou!",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "Hallo aus Dabou!",
+       "text": "Hallo! Ich heiße Mireille und bin fünfzehn Jahre alt. Ich komme aus der Elfenbeinküste und wohne in Dabou. Ich habe einen Bruder und zwei Schwestern. Mein Bruder heißt Yves. Er spielt gern Fußball. Meine Schwestern sind noch klein. Wir haben einen Hund und eine Katze. Der Hund ist sehr lustig, aber die Katze schläft den ganzen Tag. In der Schule lerne ich Deutsch und Englisch. Ich lese gern, und am Samstag besuche ich meine Freundin. Wie heißt du? Hast du Geschwister? Vielen Dank für deine Antwort! Tschüss, Mireille"
+      },
+      {
+       "type": "p",
+       "text": "Observe deux règles visibles : tous les noms prennent une majuscule (der Hund, die Schule), et le verbe conjugué occupe la deuxième place (Am Samstag besuche ich…)."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique de la présentation",
+       "rows": [
+        [
+         "Deutsch",
+         "Français",
+         "Beispiel"
+        ],
+        [
+         "der Bruder, die Brüder",
+         "le frère, les frères",
+         "Mein Bruder heißt Yves."
+        ],
+        [
+         "die Schwester, die Schwestern",
+         "la sœur, les sœurs",
+         "Ich habe eine Schwester."
+        ],
+        [
+         "die Geschwister (pluriel)",
+         "les frères et sœurs",
+         "Hast du Geschwister?"
+        ],
+        [
+         "wohnen",
+         "habiter",
+         "Ich wohne in Dabou."
+        ],
+        [
+         "kommen aus",
+         "venir de",
+         "Er kommt aus Leipzig."
+        ],
+        [
+         "der Freund, die Freundin",
+         "l’ami, l’amie",
+         "Das ist meine Freundin."
+        ],
+        [
+         "gern",
+         "volontiers ; avec un verbe : aimer faire",
+         "Ich lese gern."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Dis Ich bin fünfzehn Jahre alt, avec sein. « Ich habe fünfzehn Jahre » est un calque du français."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : le présent et la phrase",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Le présent",
+       "rows": [
+        [
+         "Personne",
+         "kommen",
+         "heißen",
+         "sein",
+         "haben"
+        ],
+        [
+         "ich",
+         "komme",
+         "heiße",
+         "bin",
+         "habe"
+        ],
+        [
+         "du",
+         "kommst",
+         "heißt",
+         "bist",
+         "hast"
+        ],
+        [
+         "er, sie, es",
+         "kommt",
+         "heißt",
+         "ist",
+         "hat"
+        ],
+        [
+         "wir",
+         "kommen",
+         "heißen",
+         "sind",
+         "haben"
+        ],
+        [
+         "ihr",
+         "kommt",
+         "heißt",
+         "seid",
+         "habt"
+        ],
+        [
+         "sie, Sie",
+         "kommen",
+         "heißen",
+         "sind",
+         "haben"
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Verbes à voyelle changeante",
+       "text": "Avec du et er, sie, es seulement : lesen → du liest, er liest ; sprechen → er spricht ; schlafen → er schläft ; fahren → er fährt."
+      },
+      {
+       "type": "propriete",
+       "title": "La place du verbe",
+       "text": "Phrase déclarative : verbe conjugué en deuxième position. Question avec W : W + verbe + sujet (Wo wohnst du?). Question fermée : verbe en première position (Hast du einen Hund?)."
+      },
+      {
+       "type": "tableau",
+       "title": "Nominatif et accusatif",
+       "rows": [
+        [
+         "Article",
+         "Masculin",
+         "Féminin",
+         "Neutre",
+         "Pluriel"
+        ],
+        [
+         "Nominatif (sujet)",
+         "der / ein",
+         "die / eine",
+         "das / ein",
+         "die / —"
+        ],
+        [
+         "Accusatif (COD)",
+         "den / einen",
+         "die / eine",
+         "das / ein",
+         "die / —"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Choisir l’article à l’accusatif",
+       "items": [
+        "Trouve le verbe, puis demande « qui ? quoi ? » après lui : tu obtiens le complément d’objet direct.",
+        "Cherche le genre du nom : der, die ou das.",
+        "Change seulement le masculin singulier : der → den, ein → einen.",
+        "Laisse le féminin, le neutre et le pluriel sans changement."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Compléter une phrase",
+       "text": "Ergänze: « Ich habe ___ Hund und ___ Katze. » (ein)",
+       "items": [
+        "Haben + quoi ? Hund et Katze sont compléments d’objet direct.",
+        "Der Hund est masculin : einen.",
+        "Die Katze est féminin : eine.",
+        "Antwort: Ich habe einen Hund und eine Katze."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Après sein, le nom reste au nominatif : Das ist ein Hund, et non « einen Hund ». Sein n’a pas de complément d’objet."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : saluer et remercier",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "Auf Deutsch"
+        ],
+        [
+         "Saluer",
+         "Hallo! Guten Morgen! Guten Tag! Guten Abend!"
+        ],
+        [
+         "Demander le nom (ami)",
+         "Wie heißt du?"
+        ],
+        [
+         "Demander le nom (vouvoiement)",
+         "Wie heißen Sie?"
+        ],
+        [
+         "Demander des nouvelles",
+         "Wie geht es dir? — Gut, danke."
+        ],
+        [
+         "Remercier et répondre",
+         "Vielen Dank! — Bitte. / Gern geschehen."
+        ],
+        [
+         "Prendre congé",
+         "Tschüss! Auf Wiedersehen!"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un premier dialogue",
+       "text": "Jonas ruft Mireille an.",
+       "items": [
+        "Jonas: Hallo, ich bin Jonas. Wie geht es dir?",
+        "Mireille: Danke, gut. Und dir?",
+        "Jonas: Auch gut. Wohnst du in Abidjan?",
+        "Mireille: Nein, ich wohne in Dabou. Und du? Woher kommst du?",
+        "Jonas: Ich komme aus Leipzig."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Sie (« vous » de politesse) prend toujours une majuscule ; sie (« elle, ils, elles ») n’en prend qu’en début de phrase."
+      }
+     ]
+    },
+    {
+     "title": "Écrire : son premier message",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Rédiger une présentation",
+       "items": [
+        "Salue et donne ton nom : Ich heiße…",
+        "Donne ton âge, ta ville et ton pays.",
+        "Présente ta famille avec Ich habe einen / eine…",
+        "Dis ce que tu fais volontiers avec gern.",
+        "Pose une question et remercie."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Stell dich vor!",
+       "items": [
+        "Guten Tag! Ich heiße Didier und bin vierzehn Jahre alt.",
+        "Ich komme aus der Elfenbeinküste und wohne in Man.",
+        "Ich habe eine Schwester. Sie heißt Rose.",
+        "Ich spiele gern Gitarre. Und du? Was machst du gern?"
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Tous les noms allemands prennent une majuscule.",
+    "Dans une phrase déclarative, le verbe conjugué est à la deuxième place.",
+    "À l’accusatif, seul le masculin singulier change : der → den, ein → einen.",
+    "L’âge se dit avec sein : Ich bin fünfzehn Jahre alt.",
+    "Verbe + gern exprime ce que l’on aime faire."
+   ],
+   "glossaire": [
+    {
+     "mot": "Akkusativ",
+     "sens": "Cas du complément d’objet direct."
+    },
+    {
+     "mot": "Nominativ",
+     "sens": "Cas du sujet."
+    },
+    {
+     "mot": "Geschwister",
+     "sens": "Frères et sœurs, mot employé au pluriel."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "allemand-sich-vorstellen-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Ergänze: « Wie ___ du? »",
+     "options": [
+      "heißt",
+      "heiße",
+      "heißen"
+     ],
+     "feedback": "Avec du, heißen donne du heißt.",
+     "answer": 0
+    },
+    {
+     "id": "allemand-sich-vorstellen-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Conjugue sein au présent : Ich ___ fünfzehn Jahre alt.",
+     "answer": "bin",
+     "feedback": "Ich bin. L’âge s’exprime avec sein."
+    },
+    {
+     "id": "allemand-sich-vorstellen-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "En allemand, tous les noms communs prennent une majuscule.",
+     "answer": 0,
+     "feedback": "On écrit der Hund, die Schule, das Buch, même au milieu de la phrase."
+    },
+    {
+     "id": "allemand-sich-vorstellen-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Tu quittes un camarade. Que dis-tu ?",
+     "options": [
+      "Guten Morgen!",
+      "Tschüss!",
+      "Wie geht es dir?"
+     ],
+     "feedback": "Tschüss sert à prendre congé d’une personne que l’on tutoie. Guten Morgen salue le matin.",
+     "answer": 1
+    },
+    {
+     "id": "allemand-sich-vorstellen-5",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec la bonne forme de « ein » : Ich habe ___ Bruder.",
+     "answer": "einen",
+     "feedback": "Bruder est masculin et complément d’objet direct : ein devient einen."
+    },
+    {
+     "id": "allemand-sich-vorstellen-6",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Quelle phrase respecte la place du verbe ?",
+     "options": [
+      "Am Samstag ich besuche meine Freundin.",
+      "Am Samstag ich meine Freundin besuche.",
+      "Am Samstag besuche ich meine Freundin."
+     ],
+     "feedback": "Am Samstag occupe la première place ; le verbe conjugué vient en deuxième, puis le sujet.",
+     "answer": 2
+    },
+    {
+     "id": "allemand-sich-vorstellen-7",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Conjugue au présent : Mein Bruder (lesen) ___ ein Buch.",
+     "answer": "liest",
+     "feedback": "Le e de lesen devient ie à la troisième personne : er liest."
+    },
+    {
+     "id": "allemand-sich-vorstellen-8",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« Das ist einen Hund » est une phrase correcte.",
+     "answer": 1,
+     "feedback": "Après sein, on emploie le nominatif : Das ist ein Hund."
+    },
+    {
+     "id": "allemand-sich-vorstellen-9",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Tu demandes son nom à une dame inconnue. Que dis-tu ?",
+     "options": [
+      "Wie heißen Sie?",
+      "Wie heißt du?",
+      "Wie heißen sie?"
+     ],
+     "feedback": "Le vouvoiement demande Sie avec majuscule et le verbe au pluriel.",
+     "answer": 0
+    },
+    {
+     "id": "allemand-sich-vorstellen-10",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Welche Frage passt? « ___ — Aus Leipzig. »",
+     "options": [
+      "Wo wohnst du?",
+      "Woher kommst du?",
+      "Wie heißt du?"
+     ],
+     "feedback": "Aus Leipzig indique l’origine : woher. Wo demanderait un lieu avec in : In Leipzig.",
+     "answer": 1
+    },
+    {
+     "id": "allemand-sich-vorstellen-11",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Lies: « Mireille hat einen Bruder und zwei Schwestern. » Wie viele Geschwister hat sie? Écris le nombre en lettres, en allemand.",
+     "answer": "drei",
+     "feedback": "Un frère et deux sœurs : 1 + 2 = 3, drei Geschwister."
+    },
+    {
+     "id": "allemand-sich-vorstellen-12",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Complète avec la bonne forme de l’article défini : Ich suche ___ Lehrer. (un homme précis : der Lehrer)",
+     "answer": "den",
+     "feedback": "Lehrer est masculin et complément d’objet de suchen : der devient den."
+    },
+    {
+     "id": "allemand-sich-vorstellen-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Schreib einen Dialog von acht Zeilen: Zwei Jugendliche lernen sich kennen. (salutations, nom, origine, famille, loisir, au revoir)",
+     "solution": [
+      "—Guten Tag! Ich heiße Awa. Und du?",
+      "—Ich bin Paul. Woher kommst du?",
+      "—Ich komme aus Bouaké. Hast du Geschwister?",
+      "—Ja, ich habe einen Bruder. Und du?",
+      "—Ich habe eine Schwester. Was machst du gern?",
+      "—Ich spiele gern Fußball und ich höre gern Musik.",
+      "—Ich lese gern. Bis morgen, Paul!",
+      "—Tschüss, Awa!",
+      "Vérifie : verbe en deuxième position, einen Bruder, eine Schwester."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 40,
+    "contexte": "Lies den Text. « Hallo Mireille! Danke für deine Nachricht. Ich heiße Jonas und bin sechzehn Jahre alt. Ich wohne in Leipzig. Leipzig ist eine Stadt in Deutschland. Ich habe eine Schwester, sie heißt Lena. Wir haben keinen Hund, aber wir haben einen Papagei. Er spricht sogar! Ich spiele gern Schach und fahre gern Rad. Meine Mutter ist Ärztin und mein Vater ist Koch. Schreib mir bald! Jonas » (der Papagei : le perroquet ; Schach : les échecs)",
+    "questions": [
+     {
+      "text": "Antworte in ganzen Sätzen: a) Wie alt ist Jonas? b) Wo wohnt er? c) Wie heißt seine Schwester? d) Was spielt er gern? e) Was ist sein Vater von Beruf?",
+      "points": 5,
+      "solution": [
+       "a) Jonas (Er) ist sechzehn Jahre alt.",
+       "b) Er wohnt in Leipzig.",
+       "c) Seine Schwester heißt Lena.",
+       "d) Er spielt gern Schach.",
+       "e) Sein Vater ist Koch."
+      ]
+     },
+     {
+      "text": "Richtig oder falsch? Korrigiere die falschen Sätze: a) Jonas hat einen Bruder. b) Der Papagei spricht. c) Jonas hat einen Hund.",
+      "points": 3,
+      "solution": [
+       "a) Falsch: Er hat eine Schwester.",
+       "b) Richtig.",
+       "c) Falsch: Er hat keinen Hund, er hat einen Papagei."
+      ]
+     },
+     {
+      "text": "Ergänze: a) Ich habe (ein) ___ Freund in Leipzig. b) Wir (sein) ___ Schüler. c) Du (sprechen) ___ gut Deutsch. d) Sie kauft (der) ___ Ball.",
+      "points": 4,
+      "solution": [
+       "a) einen",
+       "b) sind",
+       "c) sprichst",
+       "d) den"
+      ]
+     },
+     {
+      "text": "Schreib Jonas eine Antwort (etwa 60 Wörter): Stell deine Familie vor, sag, was du gern machst, und stell zwei Fragen.",
+      "points": 8,
+      "solution": [
+       "Exemple : Hallo Jonas! Vielen Dank für deinen Brief. Ich wohne mit meinen Eltern in Dabou. Mein Vater ist Lehrer und meine Mutter ist Händlerin. Ich habe einen Bruder und zwei Schwestern. Wir haben einen Hund. Er heißt Bobi. Ich lese gern und tanze gern. Am Sonntag koche ich mit meiner Mutter. Was machst du am Sonntag? Spricht dein Papagei Deutsch oder Englisch? Tschüss, Mireille",
+       "Barème : consignes respectées 3, verbes et accusatif 3, majuscules et orthographe 2."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-allemand-erster-kontakt",
+   "title": "Erster Kontakt: aider, demander et répondre au datif",
+   "theme": "Se présenter et rencontrer",
+   "series": [],
+   "refs": [
+    "D01-P06-01"
+   ],
+   "lessons": [
+    "Erster Kontakt • aider au datif"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Accueillir",
+     "contenu": "une personne et lui proposer de l’aide"
+    },
+    {
+     "verbe": "Employer",
+     "contenu": "le datif après certains verbes et prépositions"
+    },
+    {
+     "verbe": "Remplacer",
+     "contenu": "un nom par un pronom personnel"
+    },
+    {
+     "verbe": "Demander",
+     "contenu": "et indiquer un chemin simple"
+    }
+   ],
+   "situation": "À l’arrivée d’un groupe allemand à Grand-Bassam, une élève voit un visiteur chercher son hôtel. Elle veut lui proposer son aide. « Ich helfe dich » ou « Ich helfe dir » ? Un petit mot fait toute la différence.",
+   "sections": [
+    {
+     "title": "Lire un texte : Kann ich Ihnen helfen?",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "Kann ich Ihnen helfen?",
+       "text": "Ein Mann steht mit einem Koffer vor dem Bahnhof. Er sucht sein Hotel. Clarisse geht zu ihm. « Guten Tag! Kann ich Ihnen helfen? » « Ja, gern. Ich suche das Hotel am Meer. » « Das ist nicht weit. Gehen Sie mit mir! Ich wohne bei meiner Tante, das Haus ist neben dem Hotel. » « Du bist sehr nett. Wem gehört dieses schöne Haus? » « Es gehört dem Bürgermeister. » Nach zehn Minuten sind sie am Hotel. Der Mann dankt dem Mädchen und gibt ihr eine Postkarte aus Hamburg. « Die Stadt gefällt mir », sagt er. « Danke für deine Hilfe! »"
+      },
+      {
+       "type": "p",
+       "text": "Clarisse vouvoie l’homme (Ihnen, Gehen Sie). Lui la tutoie (Du bist sehr nett), car elle est jeune. Relève les verbes helfen, gehören, danken, geben et gefallen : tous appellent ici un datif."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique de la rencontre",
+       "rows": [
+        [
+         "Deutsch",
+         "Français",
+         "Beispiel"
+        ],
+        [
+         "helfen + Dativ",
+         "aider",
+         "Ich helfe dem Mann."
+        ],
+        [
+         "danken + Dativ",
+         "remercier",
+         "Er dankt mir."
+        ],
+        [
+         "gefallen + Dativ",
+         "plaire",
+         "Das Haus gefällt mir."
+        ],
+        [
+         "gehören + Dativ",
+         "appartenir à",
+         "Das Buch gehört ihr."
+        ],
+        [
+         "der Koffer",
+         "la valise",
+         "Der Koffer ist schwer."
+        ],
+        [
+         "weit / nah",
+         "loin / près",
+         "Das ist nicht weit."
+        ],
+        [
+         "die Hilfe",
+         "l’aide",
+         "Danke für deine Hilfe!"
+        ],
+        [
+         "nett",
+         "gentil",
+         "Du bist nett."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "En français, on aide quelqu’un (objet direct). En allemand, helfen demande le datif : Ich helfe dir, jamais « Ich helfe dich »."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : le datif",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les articles au datif",
+       "rows": [
+        [
+         "Cas",
+         "Masculin",
+         "Féminin",
+         "Neutre",
+         "Pluriel"
+        ],
+        [
+         "Nominatif",
+         "der, ein",
+         "die, eine",
+         "das, ein",
+         "die"
+        ],
+        [
+         "Accusatif",
+         "den, einen",
+         "die, eine",
+         "das, ein",
+         "die"
+        ],
+        [
+         "Datif",
+         "dem, einem",
+         "der, einer",
+         "dem, einem",
+         "den (+ -n au nom)"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Les pronoms personnels",
+       "rows": [
+        [
+         "Nominatif",
+         "Accusatif",
+         "Datif"
+        ],
+        [
+         "ich",
+         "mich",
+         "mir"
+        ],
+        [
+         "du",
+         "dich",
+         "dir"
+        ],
+        [
+         "er",
+         "ihn",
+         "ihm"
+        ],
+        [
+         "sie (elle)",
+         "sie",
+         "ihr"
+        ],
+        [
+         "es",
+         "es",
+         "ihm"
+        ],
+        [
+         "wir",
+         "uns",
+         "uns"
+        ],
+        [
+         "ihr",
+         "euch",
+         "euch"
+        ],
+        [
+         "sie (ils, elles) / Sie",
+         "sie / Sie",
+         "ihnen / Ihnen"
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Prépositions toujours suivies du datif",
+       "text": "aus, bei, mit, nach, seit, von, zu, gegenüber. Contractions : bei dem → beim, von dem → vom, zu dem → zum, zu der → zur."
+      },
+      {
+       "type": "methode",
+       "title": "Reconnaître le datif",
+       "items": [
+        "Regarde le verbe : helfen, danken, gefallen, gehören, antworten demandent le datif.",
+        "Regarde la préposition : aus, bei, mit, nach, seit, von, zu → datif.",
+        "Avec geben, zeigen, schenken : la chose est à l’accusatif, la personne qui reçoit au datif.",
+        "Choisis dem, der, dem ou den selon le genre et le nombre.",
+        "Au datif pluriel, ajoute -n au nom s’il ne finit pas déjà par -n ou -s : mit den Kindern."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Compléter deux groupes",
+       "text": "Ergänze: « Ich gebe ___ Mutter ___ Koffer. » (die Mutter, der Koffer)",
+       "items": [
+        "La mère reçoit : datif féminin → der.",
+        "La valise est donnée : accusatif masculin → den.",
+        "Antwort: Ich gebe der Mutter den Koffer."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Der n’est pas toujours masculin : au datif féminin, on dit mit der Schwester. Regarde le cas avant de juger le genre."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : proposer et indiquer",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "Auf Deutsch"
+        ],
+        [
+         "Proposer son aide",
+         "Kann ich dir helfen? / Kann ich Ihnen helfen?"
+        ],
+        [
+         "Accepter",
+         "Ja, gern. Das ist nett von dir."
+        ],
+        [
+         "Refuser",
+         "Nein, danke. Es geht schon."
+        ],
+        [
+         "Demander un chemin",
+         "Entschuldigung, wie komme ich zum Bahnhof?"
+        ],
+        [
+         "Indiquer un chemin",
+         "Gehen Sie geradeaus, dann links."
+        ],
+        [
+         "Exprimer un goût",
+         "Die Stadt gefällt mir."
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un dialogue dans la rue",
+       "text": "Eine Touristin fragt Moussa.",
+       "items": [
+        "Touristin: Entschuldigung, wie komme ich zum Museum?",
+        "Moussa: Gehen Sie geradeaus und dann rechts. Es ist neben der Kirche.",
+        "Touristin: Ist das weit?",
+        "Moussa: Nein, fünf Minuten zu Fuß.",
+        "Touristin: Ich danke dir!",
+        "Moussa: Bitte. Gefällt Ihnen die Stadt?",
+        "Touristin: Ja, sie gefällt mir sehr."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Le verbe gefallen s’accorde avec ce qui plaît : Die Häuser gefallen mir (les maisons me plaisent)."
+      }
+     ]
+    },
+    {
+     "title": "Écrire : remercier après un accueil",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Écrire un message de remerciement",
+       "items": [
+        "Commence par Liebe + prénom féminin ou Lieber + prénom masculin.",
+        "Remercie : Ich danke dir für… (accusatif après für).",
+        "Rappelle une aide précise avec mit, bei ou zu.",
+        "Dis ce qui t’a plu : … gefällt mir.",
+        "Termine par Viele Grüße et ton prénom."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Schreib an Clarisse.",
+       "items": [
+        "Liebe Clarisse,",
+        "ich danke dir für deine Hilfe.",
+        "Das Hotel ist schön und das Meer gefällt mir sehr.",
+        "Morgen fahre ich mit meinen Freunden zum Markt.",
+        "Viele Grüße, Herr Weber"
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Helfen, danken, gefallen, gehören + datif.",
+    "Aus, bei, mit, nach, seit, von, zu + datif.",
+    "Datif : dem (masculin, neutre), der (féminin), den + -n (pluriel).",
+    "Geben : quelqu’un au datif, quelque chose à l’accusatif.",
+    "Mir, dir, ihm, ihr, uns, euch, ihnen, Ihnen sont les pronoms au datif."
+   ],
+   "glossaire": [
+    {
+     "mot": "Dativ",
+     "sens": "Cas du complément d’attribution et de nombreux compléments prépositionnels."
+    },
+    {
+     "mot": "Wem?",
+     "sens": "À qui ? Question qui permet de trouver le datif."
+    },
+    {
+     "mot": "Präposition",
+     "sens": "Mot invariable qui impose souvent un cas."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "allemand-erster-kontakt-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Ergänze: « Kann ich ___ helfen, Paul? »",
+     "options": [
+      "dich",
+      "du",
+      "dir"
+     ],
+     "feedback": "Helfen demande le datif : du devient dir.",
+     "answer": 2
+    },
+    {
+     "id": "allemand-erster-kontakt-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec le pronom de la première personne du singulier au datif : Die Stadt gefällt ___.",
+     "answer": "mir",
+     "feedback": "Gefallen + datif : ich devient mir."
+    },
+    {
+     "id": "allemand-erster-kontakt-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "La préposition « mit » est suivie de l’accusatif.",
+     "answer": 1,
+     "feedback": "Mit est toujours suivi du datif : mit dem Bus, mit der Schwester."
+    },
+    {
+     "id": "allemand-erster-kontakt-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Ergänze: « Ich fahre mit ___ Bus. » (der Bus)",
+     "options": [
+      "dem",
+      "den",
+      "der"
+     ],
+     "feedback": "Mit + datif ; der Bus est masculin : dem.",
+     "answer": 0
+    },
+    {
+     "id": "allemand-erster-kontakt-5",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec la bonne forme de l’article défini : Er dankt ___ Frau. (die Frau)",
+     "answer": "der",
+     "feedback": "Danken demande le datif ; au féminin, die devient der."
+    },
+    {
+     "id": "allemand-erster-kontakt-6",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "« Zu dem » se contracte en…",
+     "options": [
+      "zur",
+      "zum",
+      "zem"
+     ],
+     "feedback": "Zu + dem donne zum ; zu + der donne zur.",
+     "answer": 1
+    },
+    {
+     "id": "allemand-erster-kontakt-7",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec l’article défini : Ich gebe dem Kind ___ Ball. (der Ball)",
+     "answer": "den",
+     "feedback": "Le ballon est la chose donnée : accusatif masculin, den. L’enfant est au datif, dem Kind."
+    },
+    {
+     "id": "allemand-erster-kontakt-8",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "Dans « mit den Kindern », le nom prend un -n parce qu’il est au datif pluriel.",
+     "answer": 0,
+     "feedback": "Le pluriel est die Kinder ; au datif, on ajoute -n : den Kindern."
+    },
+    {
+     "id": "allemand-erster-kontakt-9",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Une dame âgée porte un sac lourd. Que lui dis-tu ?",
+     "options": [
+      "Kann ich Sie helfen?",
+      "Kann ich dich helfen?",
+      "Kann ich Ihnen helfen?"
+     ],
+     "feedback": "Vouvoiement et datif : Ihnen. Sie serait l’accusatif de politesse.",
+     "answer": 2
+    },
+    {
+     "id": "allemand-erster-kontakt-10",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Welcher Satz ist richtig?",
+     "options": [
+      "Die Häuser gefallen mir.",
+      "Die Häuser gefällt mir.",
+      "Ich gefalle die Häuser."
+     ],
+     "feedback": "Le sujet est die Häuser, pluriel : gefallen. La personne est au datif : mir.",
+     "answer": 0
+    },
+    {
+     "id": "allemand-erster-kontakt-11",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Lies: « Clarisse wohnt bei ihrer Tante. Das Haus der Tante ist neben dem Hotel. » Wer wohnt neben dem Hotel: Clarisse oder der Bürgermeister? Écris le nom.",
+     "answer": "Clarisse",
+     "feedback": "La maison de la tante est à côté de l’hôtel et Clarisse habite chez elle."
+    },
+    {
+     "id": "allemand-erster-kontakt-12",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Remplace « dem Mann » par un pronom : Ich antworte dem Mann. → Ich antworte ___.",
+     "answer": "ihm",
+     "feedback": "Antworten demande le datif ; er devient ihm."
+    },
+    {
+     "id": "allemand-erster-kontakt-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Un élève allemand arrive dans ta classe. Écris un dialogue de huit répliques : propose ton aide, présente un lieu, demande ce qui lui plaît. Emploie quatre datifs.",
+     "solution": [
+      "—Hallo! Kann ich dir helfen?",
+      "—Ja, gern. Ich suche die Bibliothek.",
+      "—Komm mit mir! Sie ist neben dem Büro.",
+      "—Danke, das ist nett von dir.",
+      "—Woher kommst du?",
+      "—Aus Bremen. Ich wohne jetzt bei einem Freund.",
+      "—Gefällt dir unsere Schule?",
+      "—Ja, sie gefällt mir sehr.",
+      "Vérifie : dir, mit mir, dem Büro, bei einem Freund, gefällt mir."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 45,
+    "contexte": "Lies den Text. « Herr Bauer ist seit einer Woche in Grand-Bassam. Er wohnt bei einer Familie. Jeden Morgen geht er mit dem Vater zum Markt. Er kauft Fisch und Ananas. Die Verkäuferin hilft ihm: Sie zeigt ihm die Früchte und sagt ihre Namen auf Französisch. Am Abend kocht er mit den Kindern. Das Essen gefällt allen. Am Ende schenkt er der Mutter ein Buch über Hamburg. Sie dankt ihm. »",
+    "questions": [
+     {
+      "text": "Antworte: a) Bei wem wohnt Herr Bauer? b) Mit wem geht er zum Markt? c) Wer hilft ihm? d) Was schenkt er der Mutter?",
+      "points": 4,
+      "solution": [
+       "a) Er wohnt bei einer Familie.",
+       "b) Er geht mit dem Vater zum Markt.",
+       "c) Die Verkäuferin hilft ihm.",
+       "d) Er schenkt ihr ein Buch über Hamburg."
+      ]
+     },
+     {
+      "text": "Relève dans le texte trois groupes au datif et explique pourquoi ils sont à ce cas.",
+      "points": 3,
+      "solution": [
+       "Exemples : seit einer Woche (préposition seit), bei einer Familie (préposition bei), mit dem Vater (préposition mit), der Mutter (personne qui reçoit), ihm (après hilft ou dankt).",
+       "1 point par groupe expliqué."
+      ]
+     },
+     {
+      "text": "Ergänze: a) Das Buch gehört (die Lehrerin) ___. b) Wir fahren mit (das Auto) ___. c) Kannst du (ich) ___ antworten? d) Er kommt aus (die Schule) ___. e) Ich helfe (die Kinder) ___.",
+      "points": 5,
+      "solution": [
+       "a) der Lehrerin",
+       "b) dem Auto",
+       "c) mir",
+       "d) der Schule",
+       "e) den Kindern"
+      ]
+     },
+     {
+      "text": "Schreib einen Brief an die Familie (etwa 60 Wörter) für Herrn Bauer: Er dankt, erzählt, was ihm gefällt, und lädt die Familie nach Hamburg ein.",
+      "points": 8,
+      "solution": [
+       "Exemple : Liebe Familie Kouadio, ich danke Ihnen für die schöne Woche. Ihr Haus und Ihr Garten gefallen mir sehr. Ich koche jetzt auch in Hamburg mit Ananas und denke an Sie. Ich danke auch der Verkäuferin auf dem Markt: Sie hilft allen Touristen. Kommen Sie im Sommer zu mir nach Hamburg! Ich zeige Ihnen den Hafen. Viele Grüße, Peter Bauer",
+       "Barème : consignes respectées 3, datif et pronoms 3, majuscules et orthographe 2."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-allemand-vergangenheit",
+   "title": "Wie war dein Tag? Saluer et raconter au passé",
+   "theme": "Se présenter et rencontrer",
+   "series": [],
+   "refs": [
+    "D01-P06-01"
+   ],
+   "lessons": [],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Prendre",
+     "contenu": "des nouvelles après une absence"
+    },
+    {
+     "verbe": "Former",
+     "contenu": "le parfait avec haben ou sein"
+    },
+    {
+     "verbe": "Employer",
+     "contenu": "war et hatte"
+    },
+    {
+     "verbe": "Raconter",
+     "contenu": "une journée ou un week-end passé"
+    }
+   ],
+   "situation": "Lundi matin, dans la cour du collège d’Aboisso, deux amis se retrouvent après un long week-end. L’un demande en allemand : « Was hast du gemacht? » L’autre veut répondre, mais le participe se cache à la fin de la phrase. Comment le construire ?",
+   "sections": [
+    {
+     "title": "Lire un texte : Montagmorgen",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "Montagmorgen",
+       "text": "Lena: Guten Morgen, Brice! Lange nicht gesehen! Wie war dein Wochenende? Brice: Hallo, Lena! Es war super, danke. Am Samstag habe ich mit meinem Onkel gearbeitet. Wir haben den Zaun repariert. Am Sonntag sind wir zum Fluss gefahren. Dort habe ich drei Fische gefangen! Lena: Toll! Und bist du auch geschwommen? Brice: Nein, das Wasser war zu kalt und ich hatte keine Badehose. Und du? Was hast du gemacht? Lena: Ich war krank. Ich hatte Fieber und bin zu Hause geblieben. Ich habe viel geschlafen und ein Buch gelesen. Brice: Schade! Geht es dir jetzt besser? Lena: Ja, danke."
+      },
+      {
+       "type": "p",
+       "text": "À l’oral, les Allemands racontent surtout au parfait (ich habe gearbeitet). Avec sein et haben, ils emploient plus souvent le prétérit : es war, ich hatte."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique du week-end",
+       "rows": [
+        [
+         "Deutsch",
+         "Français",
+         "Beispiel"
+        ],
+        [
+         "das Wochenende",
+         "le week-end",
+         "Das Wochenende war kurz."
+        ],
+        [
+         "gestern / vorgestern",
+         "hier / avant-hier",
+         "Gestern war Sonntag."
+        ],
+        [
+         "letzte Woche",
+         "la semaine dernière",
+         "Letzte Woche war ich krank."
+        ],
+        [
+         "der Fluss",
+         "la rivière, le fleuve",
+         "Wir sind zum Fluss gefahren."
+        ],
+        [
+         "krank / gesund",
+         "malade / en bonne santé",
+         "Ich war krank."
+        ],
+        [
+         "das Fieber",
+         "la fièvre",
+         "Er hatte Fieber."
+        ],
+        [
+         "bleiben (ist geblieben)",
+         "rester",
+         "Ich bin zu Hause geblieben."
+        ],
+        [
+         "schade",
+         "dommage",
+         "Das ist schade!"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Zu Hause signifie « à la maison » (on y est) ; nach Hause, « vers la maison » (on y va) : Ich bin zu Hause. Ich gehe nach Hause."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : le parfait",
+     "blocks": [
+      {
+       "type": "formule",
+       "title": "Le parfait",
+       "text": "haben ou sein au présent (2e position) + participe II (fin de phrase)",
+       "items": [
+        "Ich habe gestern Deutsch gelernt.",
+        "Wir sind zum Fluss gefahren."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Former le participe II",
+       "rows": [
+        [
+         "Type",
+         "Construction",
+         "Exemples"
+        ],
+        [
+         "Faible (régulier)",
+         "ge- + radical + -t",
+         "machen → gemacht, lernen → gelernt"
+        ],
+        [
+         "Radical en -t ou -d",
+         "ge- + radical + -et",
+         "arbeiten → gearbeitet"
+        ],
+        [
+         "Fort (irrégulier)",
+         "ge- + … + -en",
+         "fahren → gefahren, lesen → gelesen"
+        ],
+        [
+         "Verbe en -ieren",
+         "radical + -t, sans ge-",
+         "reparieren → repariert"
+        ],
+        [
+         "Préfixe inséparable (be-, ver-, er-…)",
+         "sans ge-",
+         "besuchen → besucht"
+        ],
+        [
+         "Préfixe séparable",
+         "préfixe + ge + …",
+         "anrufen → angerufen"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Choisir haben ou sein",
+       "items": [
+        "Le verbe exprime-t-il un déplacement d’un lieu à un autre (gehen, fahren, kommen) ? → sein.",
+        "Exprime-t-il un changement d’état (aufwachen, einschlafen, sterben) ? → sein.",
+        "S’agit-il de sein, bleiben ou werden ? → sein.",
+        "Dans la plupart des autres cas, notamment avec un complément d’objet direct → haben."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Mettre au parfait",
+       "text": "Setz ins Perfekt: « Ich besuche meine Oma » und « Er geht nach Hause ».",
+       "items": [
+        "Besuchen a un complément d’objet direct : haben. Préfixe be- : pas de ge-.",
+        "Ich habe meine Oma besucht.",
+        "Gehen est un déplacement : sein. Participe : gegangen.",
+        "Er ist nach Hause gegangen."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Le prétérit de sein et haben",
+       "rows": [
+        [
+         "Personne",
+         "sein",
+         "haben"
+        ],
+        [
+         "ich, er, sie, es",
+         "war",
+         "hatte"
+        ],
+        [
+         "du",
+         "warst",
+         "hattest"
+        ],
+        [
+         "wir, sie, Sie",
+         "waren",
+         "hatten"
+        ],
+        [
+         "ihr",
+         "wart",
+         "hattet"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Le participe va à la fin : Ich habe gestern mit meinem Bruder Fußball gespielt, et non « Ich habe gespielt gestern Fußball »."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : prendre des nouvelles",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "Auf Deutsch"
+        ],
+        [
+         "Retrouver quelqu’un",
+         "Lange nicht gesehen! Schön, dich zu sehen!"
+        ],
+        [
+         "Demander des nouvelles",
+         "Wie geht es dir? Wie geht es Ihnen?"
+        ],
+        [
+         "Interroger sur le passé",
+         "Was hast du gestern gemacht? Wo warst du?"
+        ],
+        [
+         "Réagir avec joie",
+         "Toll! Super! Das freut mich."
+        ],
+        [
+         "Réagir avec regret",
+         "Schade! Das tut mir leid."
+        ],
+        [
+         "Souhaiter la guérison",
+         "Gute Besserung!"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un dialogue",
+       "text": "Frau Meier trifft Herrn Yao.",
+       "items": [
+        "Frau Meier: Guten Tag, Herr Yao! Wie geht es Ihnen?",
+        "Herr Yao: Danke, gut. Und Ihnen?",
+        "Frau Meier: Auch gut. Wo waren Sie letzte Woche?",
+        "Herr Yao: Ich war in Accra. Ich habe meinen Sohn besucht.",
+        "Frau Meier: Sind Sie geflogen?",
+        "Herr Yao: Nein, ich bin mit dem Bus gefahren."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Dis Es geht mir gut ou Mir geht es gut. « Ich bin gut » signifie plutôt « je suis bon, compétent »."
+      }
+     ]
+    },
+    {
+     "title": "Écrire : raconter son week-end",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Écrire un petit récit au passé",
+       "items": [
+        "Place d’abord le repère de temps : Am Samstag, Am Sonntag.",
+        "Mets l’auxiliaire en deuxième position, puis le sujet.",
+        "Range le participe à la fin.",
+        "Donne une impression avec war : Es war schön.",
+        "Varie : zuerst, dann, danach, am Abend."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Erzähl von deinem Samstag!",
+       "items": [
+        "Am Samstag bin ich früh aufgestanden.",
+        "Zuerst habe ich meiner Mutter geholfen.",
+        "Dann habe ich mit meinen Freunden Fußball gespielt.",
+        "Am Abend haben wir zusammen gegessen. Es war sehr lustig."
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Parfait = haben ou sein en deuxième position + participe II à la fin.",
+    "Déplacement, changement d’état, bleiben, sein, werden → auxiliaire sein.",
+    "Participe faible : ge…t ; participe fort : ge…en ; -ieren et préfixes inséparables : pas de ge-.",
+    "À l’oral aussi, on dit ich war et ich hatte.",
+    "Zu Hause = à la maison ; nach Hause = vers la maison."
+   ],
+   "glossaire": [
+    {
+     "mot": "Partizip II",
+     "sens": "Participe passé, employé pour former le parfait."
+    },
+    {
+     "mot": "Perfekt",
+     "sens": "Temps du passé le plus courant à l’oral."
+    },
+    {
+     "mot": "Gute Besserung",
+     "sens": "Bon rétablissement."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "allemand-vergangenheit-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Ergänze: « Ich ___ gestern Deutsch gelernt. »",
+     "options": [
+      "bin",
+      "habe",
+      "war"
+     ],
+     "feedback": "Lernen n’exprime ni déplacement ni changement d’état : haben.",
+     "answer": 1
+    },
+    {
+     "id": "allemand-vergangenheit-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Écris le participe II de « machen » : Was hast du ___?",
+     "answer": "gemacht",
+     "feedback": "Verbe faible : ge- + mach + -t."
+    },
+    {
+     "id": "allemand-vergangenheit-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "Le participe II se place à la fin de la phrase simple.",
+     "answer": 0,
+     "feedback": "L’auxiliaire est en deuxième position et le participe ferme la phrase."
+    },
+    {
+     "id": "allemand-vergangenheit-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Ton amie est malade. Que lui dis-tu ?",
+     "options": [
+      "Guten Appetit!",
+      "Herzlichen Glückwunsch!",
+      "Gute Besserung!"
+     ],
+     "feedback": "Gute Besserung souhaite un bon rétablissement. Les autres formules accompagnent un repas ou une félicitation.",
+     "answer": 2
+    },
+    {
+     "id": "allemand-vergangenheit-5",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Conjugue sein au prétérit : Ich ___ gestern krank.",
+     "answer": "war",
+     "feedback": "Au prétérit, ich war, du warst, er war."
+    },
+    {
+     "id": "allemand-vergangenheit-6",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Welcher Satz ist richtig?",
+     "options": [
+      "Wir sind zum Markt gegangen.",
+      "Wir haben zum Markt gegangen.",
+      "Wir sind gegangen zum Markt."
+     ],
+     "feedback": "Gehen est un déplacement : sein. Le participe se place à la fin.",
+     "answer": 0
+    },
+    {
+     "id": "allemand-vergangenheit-7",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Écris le participe II de « lesen » : Er hat das Buch ___.",
+     "answer": "gelesen",
+     "feedback": "Lesen est un verbe fort : gelesen, avec la terminaison -en."
+    },
+    {
+     "id": "allemand-vergangenheit-8",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "Le participe II de « reparieren » est « gerepariert ».",
+     "answer": 1,
+     "feedback": "Les verbes en -ieren ne prennent pas ge- : repariert."
+    },
+    {
+     "id": "allemand-vergangenheit-9",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Ergänze: « Lena ___ zu Hause geblieben. »",
+     "options": [
+      "hat",
+      "ist",
+      "war"
+     ],
+     "feedback": "Bleiben forme son parfait avec sein, même sans déplacement.",
+     "answer": 1
+    },
+    {
+     "id": "allemand-vergangenheit-10",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Conjugue haben au prétérit : Die Kinder ___ Hunger und haben alles gegessen.",
+     "answer": "hatten",
+     "feedback": "Die Kinder = sie, pluriel : hatten."
+    },
+    {
+     "id": "allemand-vergangenheit-11",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Pourquoi dit-on « Er hat seine Oma besucht » et non « gebesucht » ?",
+     "options": [
+      "Parce que besuchen se conjugue avec sein.",
+      "Parce que besuchen finit par -ieren.",
+      "Parce que besuchen a un préfixe inséparable."
+     ],
+     "feedback": "Les verbes qui commencent par be-, ver-, er-, ent- ne prennent pas ge- au participe.",
+     "answer": 2
+    },
+    {
+     "id": "allemand-vergangenheit-12",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Lies: « Am Freitag war Mia in Bonn. Zwei Tage später ist sie nach Hause gefahren. » An welchem Tag ist sie nach Hause gefahren? Écris le jour en allemand.",
+     "answer": "Sonntag",
+     "feedback": "Freitag, puis Samstag, puis Sonntag : deux jours plus tard."
+    },
+    {
+     "id": "allemand-vergangenheit-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Schreib acht Sätze über dein letztes Wochenende. Benutze viermal « haben », zweimal « sein » im Perfekt und einmal « war ».",
+     "solution": [
+      "Am Samstag habe ich lange geschlafen.",
+      "Dann habe ich mein Zimmer aufgeräumt.",
+      "Am Nachmittag bin ich zum Stadion gegangen.",
+      "Unsere Mannschaft hat zwei Tore geschossen.",
+      "Am Sonntag bin ich mit meiner Familie in die Kirche gegangen.",
+      "Danach haben wir Reis mit Fisch gegessen.",
+      "Am Abend habe ich meine Hausaufgaben gemacht.",
+      "Das Wochenende war schön, aber zu kurz.",
+      "Vérifie : auxiliaire en deuxième position, participe à la fin."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 45,
+    "contexte": "Lies den Text. « Liebe Oma, wie geht es dir? Letzte Woche haben wir eine Klassenfahrt gemacht. Wir sind mit dem Bus nach Yamoussoukro gefahren. Zuerst haben wir die große Basilika besucht. Dann haben wir am See gegessen. Dort haben wir auch Krokodile gesehen! Ich hatte ein bisschen Angst. Am Abend waren alle müde. Mein Freund Eric ist im Bus eingeschlafen. Viele Grüße, dein Karim »",
+    "questions": [
+     {
+      "text": "Antworte in ganzen Sätzen: a) Wann war die Klassenfahrt? b) Wohin ist die Klasse gefahren? c) Was haben die Schüler zuerst besucht? d) Welche Tiere haben sie gesehen? e) Wer ist im Bus eingeschlafen?",
+      "points": 5,
+      "solution": [
+       "a) Die Klassenfahrt war letzte Woche.",
+       "b) Sie ist nach Yamoussoukro gefahren.",
+       "c) Sie haben zuerst die Basilika besucht.",
+       "d) Sie haben Krokodile gesehen.",
+       "e) Eric ist im Bus eingeschlafen."
+      ]
+     },
+     {
+      "text": "Trouve dans le texte : a) deux verbes au parfait avec sein b) un verbe au prétérit de haben.",
+      "points": 3,
+      "solution": [
+       "a) sind … gefahren ; ist … eingeschlafen",
+       "b) hatte (Ich hatte ein bisschen Angst)"
+      ]
+     },
+     {
+      "text": "Setz ins Perfekt: a) Ich spiele Gitarre. b) Wir kommen spät nach Hause. c) Du telefonierst mit Eric. d) Sie (elle) trinkt Wasser.",
+      "points": 4,
+      "solution": [
+       "a) Ich habe Gitarre gespielt.",
+       "b) Wir sind spät nach Hause gekommen.",
+       "c) Du hast mit Eric telefoniert.",
+       "d) Sie hat Wasser getrunken."
+      ]
+     },
+     {
+      "text": "Schreib deinem Freund einen Brief (etwa 70 Wörter) über einen Ausflug: Wann? Wohin? Mit wem? Was hast du gemacht? Wie war es?",
+      "points": 8,
+      "solution": [
+       "Exemple : Lieber Tim, wie geht es dir? Am Samstag habe ich mit meiner Klasse einen Ausflug gemacht. Wir sind mit dem Bus nach Assinie gefahren. Zuerst haben wir am Strand gespielt. Dann bin ich mit Awa geschwommen. Mittags haben wir Fisch gegessen und Musik gehört. Am Nachmittag hat es geregnet, aber wir haben viel gelacht. Ich habe auch Fotos gemacht. Es war ein toller Tag! Was hast du am Wochenende gemacht? Viele Grüße, Karim",
+       "Barème : contenu 3, parfait et place du verbe 3, majuscules et orthographe 2."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-allemand-markt",
+   "title": "Auf dem Markt: acheter, nier et dire ce que l’on a pu faire",
+   "theme": "Échanger au marché, en voyage et à l’école",
+   "series": [],
+   "refs": [
+    "D01-P07-01"
+   ],
+   "lessons": [
+    "Auf dem Markt • demander le prix",
+    "Kein oder nicht • former une négation"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Demander",
+     "contenu": "un prix, une quantité et payer"
+    },
+    {
+     "verbe": "Nier",
+     "contenu": "avec nicht ou kein"
+    },
+    {
+     "verbe": "Employer",
+     "contenu": "les verbes de modalité au présent"
+    },
+    {
+     "verbe": "Exprimer",
+     "contenu": "au parfait ou au prétérit ce que l’on a pu, dû ou voulu faire"
+    }
+   ],
+   "situation": "Pour préparer un repas, Awa accompagne une amie autrichienne au marché de Yopougon. Il n’y a plus de tomates, le poisson est trop cher et elles n’ont pas assez d’argent. Comment négocier, refuser et expliquer que l’on n’a pas pu acheter ?",
+   "sections": [
+    {
+     "title": "Lire un texte : Kein Geld, kein Fisch",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "Kein Geld, kein Fisch",
+       "text": "Verkäufer: Guten Tag! Was möchten Sie? Sophie: Ich möchte ein Kilo Tomaten, bitte. Verkäufer: Tut mir leid, ich habe keine Tomaten mehr. Aber die Zwiebeln sind frisch. Sophie: Was kostet ein Kilo Zwiebeln? Verkäufer: Fünfhundert Francs. Sophie: Gut, ich nehme zwei Kilo. Und der Fisch? Verkäufer: Dreitausend Francs. Awa: Das ist zu teuer! Können Sie uns einen besseren Preis machen? Verkäufer: Nein, heute nicht. Am Abend fragt die Mutter: « Wo ist der Fisch? » Awa antwortet: « Wir haben ihn nicht kaufen können. Wir hatten nicht genug Geld! » « Das macht nichts », lacht die Mutter. « Heute essen wir Reis mit Zwiebeln. »"
+      },
+      {
+       "type": "p",
+       "text": "Kein nie un nom (keine Tomaten), nicht nie ici un adverbe ou une action (heute nicht, nicht kaufen). Dans haben kaufen können, deux infinitifs se suivent : c’est le parfait d’un verbe de modalité."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique du marché et de l’argent",
+       "rows": [
+        [
+         "Deutsch",
+         "Français",
+         "Beispiel"
+        ],
+        [
+         "der Markt",
+         "le marché",
+         "Wir gehen auf den Markt."
+        ],
+        [
+         "das Geld",
+         "l’argent",
+         "Ich habe kein Geld."
+        ],
+        [
+         "teuer / billig",
+         "cher / bon marché",
+         "Der Fisch ist teuer."
+        ],
+        [
+         "kosten",
+         "coûter",
+         "Was kostet das?"
+        ],
+        [
+         "bezahlen (hat bezahlt)",
+         "payer",
+         "Ich habe schon bezahlt."
+        ],
+        [
+         "die Zwiebel, die Zwiebeln",
+         "l’oignon",
+         "Die Zwiebeln sind frisch."
+        ],
+        [
+         "das Gemüse",
+         "les légumes",
+         "Das Gemüse ist gesund."
+        ],
+        [
+         "sparen",
+         "économiser",
+         "Ich spare Geld."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Après une quantité, pas de « de » en allemand : ein Kilo Tomaten, ein Liter Milch, eine Flasche Wasser."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : négation et verbes de modalité",
+     "blocks": [
+      {
+       "type": "propriete",
+       "title": "Kein",
+       "text": "Kein remplace ein ou l’absence d’article devant un nom. Il se décline comme ein et prend un pluriel : kein Geld, keine Zeit, keinen Hund, keine Tomaten."
+      },
+      {
+       "type": "propriete",
+       "title": "Nicht",
+       "text": "Nicht nie le verbe ou toute la phrase, un adjectif, un adverbe, un nom avec article défini ou possessif : Ich komme nicht. Das ist nicht teuer. Das ist nicht mein Buch."
+      },
+      {
+       "type": "methode",
+       "title": "Choisir entre nicht et kein",
+       "items": [
+        "Cherche ce qui est nié.",
+        "C’est un nom précédé de ein ou sans article ? → kein, avec la bonne terminaison.",
+        "C’est autre chose ? → nicht.",
+        "Place nicht devant l’élément nié (nicht teuer) ; s’il nie toute l’action, place-le vers la fin, avant l’infinitif ou le participe."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Nier deux phrases",
+       "text": "Verneine: « Ich habe einen Bruder. » und « Der Markt ist groß. »",
+       "items": [
+        "Einen Bruder est un nom avec article indéfini : kein, accusatif masculin.",
+        "Ich habe keinen Bruder.",
+        "Groß est un adjectif : nicht.",
+        "Der Markt ist nicht groß."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Les verbes de modalité au présent",
+       "rows": [
+        [
+         "Personne",
+         "können (pouvoir)",
+         "müssen (devoir)",
+         "wollen (vouloir)",
+         "dürfen (avoir le droit)"
+        ],
+        [
+         "ich, er, sie, es",
+         "kann",
+         "muss",
+         "will",
+         "darf"
+        ],
+        [
+         "du",
+         "kannst",
+         "musst",
+         "willst",
+         "darfst"
+        ],
+        [
+         "wir, sie, Sie",
+         "können",
+         "müssen",
+         "wollen",
+         "dürfen"
+        ],
+        [
+         "ihr",
+         "könnt",
+         "müsst",
+         "wollt",
+         "dürft"
+        ]
+       ]
+      },
+      {
+       "type": "formule",
+       "title": "Modalité au passé",
+       "text": "Parfait : haben + infinitif + infinitif du verbe de modalité",
+       "items": [
+        "Wir haben den Fisch nicht kaufen können.",
+        "À l’oral, on préfère souvent le prétérit : Wir konnten den Fisch nicht kaufen.",
+        "Prétérit : ich konnte, musste, wollte, durfte."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Sans autre infinitif, le verbe de modalité a un vrai participe : Ich habe es nicht gekonnt. Avec un autre infinitif, on emploie können, müssen… et non gekonnt, gemusst."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : faire ses achats",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "Auf Deutsch"
+        ],
+        [
+         "Demander poliment",
+         "Ich möchte ein Kilo Reis, bitte."
+        ],
+        [
+         "Demander le prix",
+         "Was kostet das? / Wie viel kosten die Bananen?"
+        ],
+        [
+         "Discuter le prix",
+         "Das ist zu teuer. Geht es auch billiger?"
+        ],
+        [
+         "Accepter",
+         "Gut, das nehme ich."
+        ],
+        [
+         "Refuser",
+         "Nein, danke. Das ist alles."
+        ],
+        [
+         "Payer",
+         "Hier, bitte. — Danke, stimmt so."
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Calculer et payer",
+       "text": "Ein Kilo Bananen kostet 400 Francs. Kevin kauft drei Kilo und gibt 2000 Francs.",
+       "items": [
+        "3 × 400 = 1200 Francs.",
+        "2000 − 1200 = 800 Francs zurück.",
+        "Verkäuferin: Das macht zwölfhundert Francs. Sie bekommen achthundert zurück."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Was kostet…? avec un singulier, Was kosten…? avec un pluriel : Was kosten die Mangos?"
+      }
+     ]
+    },
+    {
+     "title": "Écrire : un message sur un achat manqué",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Expliquer un problème d’achat",
+       "items": [
+        "Dis où tu es allé et ce que tu voulais acheter : Ich wollte … kaufen.",
+        "Explique le problème avec kein ou nicht.",
+        "Dis ce que tu n’as pas pu faire : Ich konnte nicht…",
+        "Propose une solution avec können ou müssen."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Schreib deiner Schwester eine Nachricht.",
+       "items": [
+        "Hallo Rita, ich war auf dem Markt.",
+        "Ich wollte Milch kaufen, aber es gab keine Milch mehr.",
+        "Das Brot konnte ich auch nicht kaufen: Ich hatte nicht genug Geld.",
+        "Kannst du am Abend in den Supermarkt gehen? Danke!"
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Kein nie un nom avec ein ou sans article ; nicht nie le reste.",
+    "Kein se décline comme ein : keinen Bruder, keine Zeit, kein Geld.",
+    "Verbe de modalité en deuxième position, infinitif à la fin.",
+    "Parfait avec un autre verbe : habe … kaufen können ; plus simple à l’oral : konnte … kaufen.",
+    "Pas de mot pour « de » après une quantité : ein Kilo Reis."
+   ],
+   "glossaire": [
+    {
+     "mot": "Modalverb",
+     "sens": "Verbe qui exprime la possibilité, l’obligation, la volonté ou la permission."
+    },
+    {
+     "mot": "Verneinung",
+     "sens": "Négation."
+    },
+    {
+     "mot": "Stimmt so",
+     "sens": "« Gardez la monnaie », formule employée en payant."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "allemand-markt-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Ergänze: « Ich habe ___ Zeit. »",
+     "options": [
+      "keine",
+      "nicht",
+      "kein"
+     ],
+     "feedback": "Zeit est un nom féminin sans article : keine Zeit.",
+     "answer": 0
+    },
+    {
+     "id": "allemand-markt-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec nicht ou kein : Das ist ___ teuer.",
+     "answer": "nicht",
+     "feedback": "Teuer est un adjectif : on le nie avec nicht."
+    },
+    {
+     "id": "allemand-markt-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« Was kosten die Mangos? » est une question correcte.",
+     "answer": 0,
+     "feedback": "Le sujet die Mangos est au pluriel : kosten."
+    },
+    {
+     "id": "allemand-markt-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Tu veux acheter du riz poliment. Que dis-tu ?",
+     "options": [
+      "Ich will ein Kilo von Reis!",
+      "Ich möchte ein Kilo Reis, bitte.",
+      "Ich möchte ein Kilo des Reis, bitte."
+     ],
+     "feedback": "Ich möchte est poli, et la quantité est suivie directement du nom : ein Kilo Reis.",
+     "answer": 1
+    },
+    {
+     "id": "allemand-markt-5",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Conjugue können au présent : Er ___ gut schwimmen.",
+     "answer": "kann",
+     "feedback": "Les verbes de modalité n’ont pas de -t à la troisième personne : er kann."
+    },
+    {
+     "id": "allemand-markt-6",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Verneine: « Ich habe einen Hund. »",
+     "options": [
+      "Ich habe nicht einen Hund.",
+      "Ich habe kein Hund.",
+      "Ich habe keinen Hund."
+     ],
+     "feedback": "Einen Hund est nié par kein à l’accusatif masculin : keinen.",
+     "answer": 2
+    },
+    {
+     "id": "allemand-markt-7",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Conjugue müssen au prétérit : Gestern ___ ich lange warten.",
+     "answer": "musste",
+     "feedback": "Müssen perd son tréma au prétérit : ich musste."
+    },
+    {
+     "id": "allemand-markt-8",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "Dans « Wir haben den Fisch nicht kaufen können », le verbe können devrait être remplacé par gekonnt.",
+     "answer": 1,
+     "feedback": "Avec un autre infinitif, le verbe de modalité reste à l’infinitif au parfait : kaufen können."
+    },
+    {
+     "id": "allemand-markt-9",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Welcher Satz ist richtig?",
+     "options": [
+      "Du musst das Brot bezahlen.",
+      "Du musst bezahlen das Brot.",
+      "Du bezahlen musst das Brot."
+     ],
+     "feedback": "Le verbe de modalité est en deuxième position et l’infinitif ferme la phrase.",
+     "answer": 0
+    },
+    {
+     "id": "allemand-markt-10",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Ein Kilo Orangen kostet 600 Francs. Wie viele Francs kosten zwei Kilo und ein halbes Kilo zusammen? Écris le nombre en chiffres.",
+     "answer": "1500",
+     "feedback": "2,5 × 600 = 1 500. Ein halbes Kilo signifie un demi-kilo."
+    },
+    {
+     "id": "allemand-markt-11",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "« Ich konnte das Handy nicht kaufen, denn ich hatte nicht genug Geld. » Warum hat die Person das Handy nicht gekauft?",
+     "options": [
+      "Das Handy war kaputt.",
+      "Das Geld hat nicht gereicht.",
+      "Der Laden war geschlossen."
+     ],
+     "feedback": "Nicht genug Geld signifie « pas assez d’argent » ; reichen, suffire.",
+     "answer": 1
+    },
+    {
+     "id": "allemand-markt-12",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Complète avec la bonne forme de « kein » : Wir haben ___ Tomaten mehr.",
+     "answer": "keine",
+     "feedback": "Tomaten est au pluriel : keine."
+    },
+    {
+     "id": "allemand-markt-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Schreib einen Dialog auf dem Markt (acht Sätze). Eine Ware ist zu teuer, eine andere gibt es nicht. Benutze « kein », « nicht » und zwei Modalverben.",
+     "solution": [
+      "—Guten Morgen! Ich möchte eine Ananas und ein Kilo Mangos.",
+      "—Mangos habe ich heute nicht. Die Saison ist vorbei.",
+      "—Schade. Was kostet die Ananas?",
+      "—Sie kostet tausend Francs.",
+      "—Das ist zu teuer. Können Sie mir einen besseren Preis machen?",
+      "—Ich habe keine kleinen Ananas mehr. Sagen wir achthundert.",
+      "—Gut, ich nehme sie. Ich muss auch noch Reis kaufen.",
+      "—Den Reis finden Sie dort links. Auf Wiedersehen!",
+      "Vérifie : infinitif à la fin après können et müssen, kein accordé."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 45,
+    "contexte": "Lies den Text. « Paula ist vierzehn und bekommt jeden Monat 5000 Francs Taschengeld. Sie kauft keine Süßigkeiten, denn sie spart. Sie will ein Fahrrad kaufen. Ein neues Fahrrad ist teuer, aber ihr Nachbar verkauft ein altes für 30 000 Francs. Letzten Samstag wollte sie es bezahlen. Doch sie hatte erst 20 000 Francs. Der Nachbar hat gelacht: „Du musst nicht alles heute bezahlen. Du kannst mir das Geld später geben.“ Paula war glücklich. » (das Taschengeld : l’argent de poche ; die Süßigkeiten : les sucreries ; erst : seulement, pour l’instant)",
+    "questions": [
+     {
+      "text": "Antworte: a) Wie viel Geld bekommt Paula jeden Monat? b) Warum kauft sie keine Süßigkeiten? c) Was will sie kaufen? d) Wie viel Geld fehlt ihr am Samstag? e) Wann kann sie den Rest bezahlen?",
+      "points": 5,
+      "solution": [
+       "a) Sie bekommt 5000 Francs.",
+       "b) Sie spart Geld.",
+       "c) Sie will ein Fahrrad kaufen.",
+       "d) Ihr fehlen 10 000 Francs (30 000 − 20 000).",
+       "e) Sie kann den Rest später bezahlen."
+      ]
+     },
+     {
+      "text": "Verneine die Sätze: a) Paula hat ein Auto. b) Das Fahrrad ist neu. c) Der Nachbar hat Zeit. d) Ich kaufe das Fahrrad.",
+      "points": 4,
+      "solution": [
+       "a) Paula hat kein Auto.",
+       "b) Das Fahrrad ist nicht neu.",
+       "c) Der Nachbar hat keine Zeit.",
+       "d) Ich kaufe das Fahrrad nicht."
+      ]
+     },
+     {
+      "text": "Setz ins Präteritum: a) Ich kann nicht kommen. b) Wir müssen sparen. c) Er will bezahlen.",
+      "points": 3,
+      "solution": [
+       "a) Ich konnte nicht kommen.",
+       "b) Wir mussten sparen.",
+       "c) Er wollte bezahlen."
+      ]
+     },
+     {
+      "text": "Schreib etwa 70 Wörter: Was machst du mit deinem Geld? Was kaufst du nicht? Was wolltest du einmal kaufen und konntest es nicht?",
+      "points": 8,
+      "solution": [
+       "Exemple : Ich bekomme kein Taschengeld, aber ich helfe am Samstag meiner Tante im Laden. Sie gibt mir manchmal 1000 Francs. Ich kaufe Hefte und Stifte. Den Rest spare ich. Ich kaufe keine Süßigkeiten, denn sie sind nicht gesund. Letztes Jahr wollte ich einen Fußball kaufen, aber er war zu teuer. Ich konnte ihn nicht bezahlen. Dann hat mein Bruder mir geholfen. Jetzt spielen wir zusammen. Man muss warten können!",
+       "Barème : consignes respectées 3, négation et modalité 3, majuscules et orthographe 2."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-allemand-reise-man",
+   "title": "Eine Reise nach Man: justifier et décrire un voyage",
+   "theme": "Échanger au marché, en voyage et à l’école",
+   "series": [],
+   "refs": [
+    "D01-P07-01"
+   ],
+   "lessons": [
+    "Révision · Eine Reise nach Man begründen"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Justifier",
+     "contenu": "un choix avec weil et denn"
+    },
+    {
+     "verbe": "Construire",
+     "contenu": "une subordonnée avec weil, dass, wenn"
+    },
+    {
+     "verbe": "Décliner",
+     "contenu": "l’adjectif épithète après der et ein"
+    },
+    {
+     "verbe": "Rédiger",
+     "contenu": "une carte postale de voyage"
+    }
+   ],
+   "situation": "Une école de Francfort demande : pourquoi visiter l’ouest de la Côte d’Ivoire ? Les élèves de Man veulent répondre en décrivant leurs hautes montagnes et leur belle cascade. En allemand, « weil » repousse le verbe tout à la fin. Pourquoi, et comment s’y retrouver ?",
+   "sections": [
+    {
+     "title": "Lire un texte : Eine Postkarte aus Man",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "Eine Postkarte aus Man",
+       "text": "Liebe Hannah, viele Grüße aus Man! Ich bin hier, weil meine Tante in dieser Stadt wohnt. Man liegt im Westen der Elfenbeinküste. Die Reise war lang: Wir sind mit einem alten Bus gefahren. Aber ich bin glücklich, denn die Landschaft ist wunderbar. Gestern haben wir den berühmten Wasserfall gesehen. Wenn es morgen nicht regnet, wandern wir auf einen hohen Berg. Meine Tante sagt, dass man dort oben gute Schuhe braucht. Auf dem Markt habe ich eine schöne Maske und einen kleinen Korb gekauft. Der Korb ist für dich! Ich weiß, dass du kleine Dinge magst. Bis bald! Dein Fabrice"
+      },
+      {
+       "type": "p",
+       "text": "Weil, wenn et dass rejettent le verbe conjugué à la fin : weil meine Tante in dieser Stadt wohnt. Denn, lui, ne change rien : denn die Landschaft ist wunderbar."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique du voyage",
+       "rows": [
+        [
+         "Deutsch",
+         "Français",
+         "Beispiel"
+        ],
+        [
+         "die Reise",
+         "le voyage",
+         "Die Reise war lang."
+        ],
+        [
+         "der Berg, die Berge",
+         "la montagne",
+         "Der Berg ist hoch."
+        ],
+        [
+         "der Wasserfall",
+         "la cascade, la chute d’eau",
+         "Der Wasserfall ist schön."
+        ],
+        [
+         "die Landschaft",
+         "le paysage",
+         "Die Landschaft ist grün."
+        ],
+        [
+         "wandern (ist gewandert)",
+         "faire de la randonnée",
+         "Wir wandern gern."
+        ],
+        [
+         "der Korb",
+         "le panier",
+         "Ich kaufe einen Korb."
+        ],
+        [
+         "im Westen, im Süden",
+         "à l’ouest, au sud",
+         "Man liegt im Westen."
+        ],
+        [
+         "berühmt",
+         "célèbre",
+         "Die Stadt ist berühmt."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Hoch perd son c quand il est décliné : Der Berg ist hoch, mais ein hoher Berg, auf einen hohen Berg."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : la subordonnée",
+     "blocks": [
+      {
+       "type": "propriete",
+       "title": "Place du verbe",
+       "text": "Après weil, dass, wenn, le verbe conjugué se place à la fin de la subordonnée. Une virgule sépare toujours les deux propositions."
+      },
+      {
+       "type": "methode",
+       "title": "Transformer denn en weil",
+       "items": [
+        "Garde la première proposition et la virgule.",
+        "Remplace denn par weil.",
+        "Déplace le verbe conjugué tout à la fin.",
+        "Au parfait, l’auxiliaire passe après le participe : weil ich krank gewesen bin."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Justifier une visite",
+       "text": "Verbinde mit « weil »: « Ich besuche Man. Die Stadt gefällt mir. »",
+       "items": [
+        "La cause est la seconde phrase.",
+        "Verbe conjugué : gefällt. Il va à la fin.",
+        "Antwort: Ich besuche Man, weil mir die Stadt gefällt."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Si la subordonnée est en tête, le verbe principal vient immédiatement après la virgule : Wenn es regnet, bleiben wir zu Hause."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : l’adjectif épithète",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Après l’article défini (der, die, das)",
+       "rows": [
+        [
+         "Cas",
+         "Masculin",
+         "Féminin",
+         "Neutre",
+         "Pluriel"
+        ],
+        [
+         "Nominatif",
+         "der hohe Berg",
+         "die schöne Stadt",
+         "das alte Haus",
+         "die hohen Berge"
+        ],
+        [
+         "Accusatif",
+         "den hohen Berg",
+         "die schöne Stadt",
+         "das alte Haus",
+         "die hohen Berge"
+        ],
+        [
+         "Datif",
+         "dem hohen Berg",
+         "der schönen Stadt",
+         "dem alten Haus",
+         "den hohen Bergen"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Après l’article indéfini (ein, eine)",
+       "rows": [
+        [
+         "Cas",
+         "Masculin",
+         "Féminin",
+         "Neutre"
+        ],
+        [
+         "Nominatif",
+         "ein hoher Berg",
+         "eine schöne Stadt",
+         "ein altes Haus"
+        ],
+        [
+         "Accusatif",
+         "einen hohen Berg",
+         "eine schöne Stadt",
+         "ein altes Haus"
+        ],
+        [
+         "Datif",
+         "einem hohen Berg",
+         "einer schönen Stadt",
+         "einem alten Haus"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Trouver la terminaison",
+       "items": [
+        "Après sein ou werden, l’adjectif attribut reste invariable : Der Berg ist hoch.",
+        "Devant un nom, trouve le genre, le nombre et le cas.",
+        "Au datif et au pluriel avec article, mets -en.",
+        "Si ein ne montre pas le genre, l’adjectif le montre : ein hoher Berg, ein altes Haus."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Décliner",
+       "text": "Ergänze: « Ich habe ein (klein) ___ Haus mit einem (schön) ___ Garten gesehen. »",
+       "items": [
+        "Ein Haus : neutre, accusatif ; l’adjectif montre le neutre : kleines.",
+        "Mit + datif : einem Garten → schönen.",
+        "Antwort: Ich habe ein kleines Haus mit einem schönen Garten gesehen."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : justifier un choix",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "Auf Deutsch"
+        ],
+        [
+         "Demander la raison",
+         "Warum fährst du nach Man?"
+        ],
+        [
+         "Justifier",
+         "Weil ich die Berge sehen will."
+        ],
+        [
+         "Situer",
+         "Man liegt im Westen der Elfenbeinküste."
+        ],
+        [
+         "Donner un avis",
+         "Ich finde, dass die Stadt interessant ist."
+        ],
+        [
+         "Poser une condition",
+         "Wenn ich Zeit habe, besuche ich dich."
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un dialogue",
+       "text": "Hannah fragt Fabrice.",
+       "items": [
+        "Hannah: Warum bist du nach Man gefahren?",
+        "Fabrice: Weil meine Tante dort wohnt.",
+        "Hannah: Wie findest du die Stadt?",
+        "Fabrice: Ich finde, dass sie sehr schön ist. Man sieht überall grüne Berge.",
+        "Hannah: Was machst du, wenn es regnet?",
+        "Fabrice: Dann spiele ich Karten mit meinen Cousins."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Man (la ville) et man (« on ») s’écrivent presque pareil : In Man sieht man grüne Berge. Le contexte et la majuscule t’aident."
+      }
+     ]
+    },
+    {
+     "title": "Écrire : une carte postale",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Rédiger une carte postale",
+       "items": [
+        "Salue : Liebe… ou Lieber…, puis une virgule et une minuscule à la ligne suivante, sauf devant un nom.",
+        "Dis où tu es et pourquoi avec weil.",
+        "Décris deux choses avec un adjectif décliné.",
+        "Annonce un projet avec wenn.",
+        "Termine par Viele Grüße ou Bis bald."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Schreib eine Postkarte aus Assinie.",
+       "items": [
+        "Lieber Leon, viele Grüße aus Assinie!",
+        "Ich bin hier, weil ich das Meer liebe.",
+        "Wir wohnen in einem kleinen Haus am Strand.",
+        "Wenn das Wetter gut ist, fahren wir morgen mit einem großen Boot.",
+        "Bis bald! Deine Ruth"
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Weil, dass, wenn : verbe conjugué à la fin.",
+    "Denn a le sens de « car » et ne déplace pas le verbe.",
+    "Subordonnée en tête : le verbe principal suit la virgule.",
+    "Adjectif attribut invariable ; adjectif épithète décliné.",
+    "Au datif avec article, l’adjectif prend toujours -en."
+   ],
+   "glossaire": [
+    {
+     "mot": "Nebensatz",
+     "sens": "Proposition subordonnée, avec le verbe à la fin."
+    },
+    {
+     "mot": "Attributives Adjektiv",
+     "sens": "Adjectif placé devant le nom (épithète), qui se décline."
+    },
+    {
+     "mot": "Wasserfall",
+     "sens": "Chute d’eau : das Wasser + der Fall."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "allemand-reise-man-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Ergänze: « Ich bleibe zu Hause, weil ich krank ___. »",
+     "options": [
+      "habe",
+      "sein",
+      "bin"
+     ],
+     "feedback": "Après weil, le verbe conjugué va à la fin : ich … bin.",
+     "answer": 2
+    },
+    {
+     "id": "allemand-reise-man-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec weil ou denn : Ich lerne Deutsch, ___ ich in Berlin studieren will.",
+     "answer": "weil",
+     "feedback": "Le verbe conjugué will est à la fin : c’est une subordonnée introduite par weil."
+    },
+    {
+     "id": "allemand-reise-man-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "Après « denn », le verbe conjugué se place à la fin.",
+     "answer": 1,
+     "feedback": "Denn relie deux propositions indépendantes : denn ich bin krank. C’est weil qui rejette le verbe à la fin."
+    },
+    {
+     "id": "allemand-reise-man-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "In welchem Teil der Elfenbeinküste liegt die Stadt Man?",
+     "options": [
+      "im Westen",
+      "im Osten",
+      "im Süden am Meer"
+     ],
+     "feedback": "Man se trouve dans l’ouest montagneux du pays.",
+     "answer": 0
+    },
+    {
+     "id": "allemand-reise-man-5",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec la bonne terminaison de « klein » : Das ist ein ___ Hund. (der Hund, nominatif)",
+     "answer": "kleiner",
+     "feedback": "Ein ne montre pas le masculin ; l’adjectif le montre : ein kleiner Hund."
+    },
+    {
+     "id": "allemand-reise-man-6",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Welcher Satz ist richtig?",
+     "options": [
+      "Wenn es regnet, wir bleiben hier.",
+      "Wenn es regnet, bleiben wir hier.",
+      "Wenn regnet es, bleiben wir hier."
+     ],
+     "feedback": "Après la subordonnée, le verbe principal vient tout de suite ; dans la subordonnée, il est à la fin.",
+     "answer": 1
+    },
+    {
+     "id": "allemand-reise-man-7",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec la forme déclinée de « alt » : Wir fahren mit einem ___ Bus.",
+     "answer": "alten",
+     "feedback": "Mit + datif ; après einem, l’adjectif prend -en."
+    },
+    {
+     "id": "allemand-reise-man-8",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "Dans « Die Stadt ist schön », l’adjectif « schön » ne prend pas de terminaison.",
+     "answer": 0,
+     "feedback": "Attribut après sein, l’adjectif reste invariable."
+    },
+    {
+     "id": "allemand-reise-man-9",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Ergänze: « Ich sehe den ___ Berg. »",
+     "options": [
+      "hoher",
+      "hoch",
+      "hohen"
+     ],
+     "feedback": "Accusatif masculin après den : hohen, sans c.",
+     "answer": 2
+    },
+    {
+     "id": "allemand-reise-man-10",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Verbinde: « Er ist müde. Er hat viel gearbeitet. »",
+     "options": [
+      "Er ist müde, weil er viel gearbeitet hat.",
+      "Er ist müde, weil er hat viel gearbeitet.",
+      "Er ist müde, weil hat er viel gearbeitet."
+     ],
+     "feedback": "Au parfait, l’auxiliaire conjugué se place après le participe dans la subordonnée.",
+     "answer": 0
+    },
+    {
+     "id": "allemand-reise-man-11",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Complète avec la forme déclinée de « schön » : Ich habe ein ___ Haus gesehen. (das Haus)",
+     "answer": "schönes",
+     "feedback": "Haus est neutre, accusatif ; ein ne montre pas le genre, l’adjectif prend -es."
+    },
+    {
+     "id": "allemand-reise-man-12",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Remets le verbe : « Ich glaube, dass Hannah morgen ___ » (kommen, présent, à la troisième personne).",
+     "answer": "kommt",
+     "feedback": "Dass rejette le verbe conjugué à la fin : dass Hannah morgen kommt."
+    },
+    {
+     "id": "allemand-reise-man-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Begründe in sechs Sätzen eine Reise in deine Region. Benutze « weil », « denn », « wenn », « dass » und drei deklinierte Adjektive.",
+     "solution": [
+      "Besucht meine Region, weil sie eine schöne Natur hat!",
+      "Man isst hier gut, denn der Fisch ist frisch.",
+      "Ihr könnt einen großen Wald und einen alten Markt sehen.",
+      "Wenn ihr im Dezember kommt, regnet es selten.",
+      "Ich glaube, dass euch die Leute gefallen.",
+      "Kommt bald!",
+      "Vérifie : verbe à la fin après weil, wenn, dass ; terminaisons des adjectifs."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 45,
+    "contexte": "Lies den Text. « Lieber Fabrice, danke für die schöne Karte und den kleinen Korb! Ich lerne gerade viel, weil wir nächste Woche einen schweren Test schreiben. Aber im Sommer habe ich eine große Überraschung: Ich besuche dich! Mein Vater sagt, dass ich fliegen darf, wenn meine Noten gut sind. Ich möchte die hohen Berge sehen, denn in meiner Region gibt es nur flaches Land. Brauche ich warme Kleidung? Deine Hannah » (die Note : la note ; flach : plat)",
+    "questions": [
+     {
+      "text": "Antworte in ganzen Sätzen: a) Warum lernt Hannah viel? b) Was ist die Überraschung? c) Wann darf Hannah fliegen? (condition) d) Warum möchte sie die Berge sehen?",
+      "points": 5,
+      "solution": [
+       "a) Sie lernt viel, weil sie nächste Woche einen schweren Test schreibt. (2 points)",
+       "b) Sie besucht Fabrice im Sommer.",
+       "c) Sie darf fliegen, wenn ihre Noten gut sind.",
+       "d) Weil es in ihrer Region nur flaches Land gibt."
+      ]
+     },
+     {
+      "text": "Verbinde die Sätze: a) Ich nehme einen Pullover mit. Es ist abends kühl. (weil) b) Ich weiß. Du kommst. (dass) c) Ich habe Zeit. Ich rufe dich an. (Wenn…)",
+      "points": 3,
+      "solution": [
+       "a) Ich nehme einen Pullover mit, weil es abends kühl ist.",
+       "b) Ich weiß, dass du kommst.",
+       "c) Wenn ich Zeit habe, rufe ich dich an."
+      ]
+     },
+     {
+      "text": "Ergänze die Endungen: a) der groß__ Markt b) mit einer neu__ Tasche c) ein klein__ Kind (das) d) Ich kaufe einen rot__ Hut.",
+      "points": 4,
+      "solution": [
+       "a) große",
+       "b) neuen",
+       "c) kleines",
+       "d) roten"
+      ]
+     },
+     {
+      "text": "Schreib Fabrices Antwort (etwa 70 Wörter): Er freut sich, gibt Hannah zwei Tipps und macht einen Vorschlag für die Reise.",
+      "points": 8,
+      "solution": [
+       "Exemple : Liebe Hannah, das ist eine tolle Nachricht! Ich freue mich, dass du kommst. Bring bitte einen warmen Pullover mit, weil es am Morgen in den Bergen kühl ist. Du brauchst auch gute Schuhe, denn wir wandern viel. Wenn du im Juli kommst, können wir zusammen den großen Wasserfall besuchen. Meine Tante hat ein kleines Zimmer für dich. Viel Glück für deinen Test! Dein Fabrice",
+       "Barème : consignes respectées 3, subordonnées et adjectifs 3, majuscules et orthographe 2."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-allemand-fach-beruf",
+   "title": "Mein Lieblingsfach und mein Beruf: noms composés, féminin et futur",
+   "theme": "Échanger au marché, en voyage et à l’école",
+   "series": [],
+   "refs": [
+    "D01-P07-01",
+    "D01-P08-01"
+   ],
+   "lessons": [
+    "Mein Lieblingsfach · Décoder les noms composés",
+    "Pläne mit werden • annoncer un projet"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Parler",
+     "contenu": "de sa matière préférée et de son emploi du temps"
+    },
+    {
+     "verbe": "Décoder",
+     "contenu": "un nom composé et trouver son genre"
+    },
+    {
+     "verbe": "Former",
+     "contenu": "le féminin des noms de métiers"
+    },
+    {
+     "verbe": "Annoncer",
+     "contenu": "un projet avec werden + infinitif"
+    }
+   ],
+   "situation": "Au collège de Ferkessédougou, une journée des métiers réunit élèves et professionnels. Une affiche en allemand annonce : « Krankenhausapothekerin ». Le mot paraît immense, mais chaque morceau est connu. Comment le découper et dire à son tour ce que l’on fera plus tard ?",
+   "sections": [
+    {
+     "title": "Lire un texte : Was wirst du später machen?",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "Was wirst du später machen?",
+       "text": "Mein Lieblingsfach ist Biologie. Wir haben dreimal pro Woche Biologieunterricht, und unsere Biologielehrerin, Frau Touré, erklärt sehr gut. Mathematik finde ich schwieriger, aber ich mache jeden Tag meine Hausaufgaben. Mein Schreibtisch steht neben dem Fenster. Nach der Schule werde ich Medizin studieren. Meine ältere Schwester ist schon Krankenschwester, und mein Onkel ist Zahnarzt. Ich werde Kinderärztin werden, denn ich arbeite gern mit Kindern. Mein Freund Ali wird die Werkstatt von seinem Vater übernehmen: Er wird Automechaniker. Und du? Was ist dein Lieblingsfach? Was wirst du später machen? Nadia"
+      },
+      {
+       "type": "p",
+       "text": "Découpe Biologielehrerin : Biologie + Lehrerin = professeure de biologie. Le dernier élément donne le sens principal et le genre."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique de l’école et des métiers",
+       "rows": [
+        [
+         "Deutsch",
+         "Français",
+         "Beispiel"
+        ],
+        [
+         "das Fach, die Fächer",
+         "la matière, les matières",
+         "Mein Lieblingsfach ist Kunst."
+        ],
+        [
+         "der Unterricht",
+         "le cours, l’enseignement",
+         "Der Unterricht beginnt um acht."
+        ],
+        [
+         "der Stundenplan",
+         "l’emploi du temps",
+         "Hier ist mein Stundenplan."
+        ],
+        [
+         "die Hausaufgaben (pluriel)",
+         "les devoirs",
+         "Ich mache meine Hausaufgaben."
+        ],
+        [
+         "der Arzt, die Ärztin",
+         "le médecin, la médecin",
+         "Die Ärztin hilft mir."
+        ],
+        [
+         "der Beruf",
+         "le métier",
+         "Mein Beruf gefällt mir."
+        ],
+        [
+         "die Werkstatt",
+         "l’atelier, le garage",
+         "Er arbeitet in einer Werkstatt."
+        ],
+        [
+         "später",
+         "plus tard",
+         "Später werde ich Lehrer."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Pas d’article devant un métier après sein ou werden : Sie ist Ärztin. Er wird Mechaniker. « Er ist ein Lehrer » s’emploie surtout avec un adjectif : Er ist ein guter Lehrer."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : les noms composés et le féminin",
+     "blocks": [
+      {
+       "type": "propriete",
+       "title": "Le nom composé",
+       "text": "Le dernier élément est la base : il donne le genre et le pluriel. Les éléments qui le précèdent précisent son sens. Die Hand + der Schuh = der Handschuh (le gant)."
+      },
+      {
+       "type": "tableau",
+       "title": "Quelques composés à décoder",
+       "rows": [
+        [
+         "Composé",
+         "Éléments",
+         "Sens"
+        ],
+        [
+         "der Schreibtisch",
+         "schreiben + der Tisch",
+         "le bureau (meuble)"
+        ],
+        [
+         "das Wörterbuch",
+         "die Wörter + das Buch",
+         "le dictionnaire"
+        ],
+        [
+         "die Schultasche",
+         "die Schule + die Tasche",
+         "le cartable"
+        ],
+        [
+         "der Zahnarzt",
+         "der Zahn + der Arzt",
+         "le dentiste"
+        ],
+        [
+         "das Lieblingsfach",
+         "der Liebling + s + das Fach",
+         "la matière préférée"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Lire un long mot",
+       "items": [
+        "Commence par la fin : trouve le dernier nom connu.",
+        "Prends son genre et son sens général.",
+        "Remonte vers la gauche pour préciser.",
+        "Repère une lettre de liaison : -s-, -n-, -en-. Elle n’a pas de sens propre."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Trouver l’article",
+       "text": "Welcher Artikel? « ___ Schulbus », « ___ Bushaltestelle ».",
+       "items": [
+        "Schule + der Bus : le dernier élément est masculin → der Schulbus.",
+        "Der Bus + die Haltestelle : le dernier est féminin → die Bushaltestelle (l’arrêt de bus)."
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Le féminin en -in",
+       "text": "On ajoute souvent -in au masculin : der Lehrer → die Lehrerin ; der Schüler → die Schülerin. Parfois la voyelle prend un tréma : der Arzt → die Ärztin ; der Koch → die Köchin. Au pluriel : -innen, die Lehrerinnen."
+      },
+      {
+       "type": "attention",
+       "text": "Certains métiers changent de mot : der Krankenpfleger ou die Krankenschwester ; der Kaufmann → die Kauffrau."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : le futur",
+     "blocks": [
+      {
+       "type": "formule",
+       "title": "Le futur",
+       "text": "werden au présent (2e position) + infinitif (fin de phrase)",
+       "items": [
+        "ich werde, du wirst, er / sie / es wird",
+        "wir werden, ihr werdet, sie / Sie werden"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Former le futur",
+       "text": "Setz ins Futur: « Mein Bruder besucht mich im August. »",
+       "items": [
+        "Mein Bruder = er : wird.",
+        "L’infinitif besuchen va à la fin.",
+        "Antwort: Mein Bruder wird mich im August besuchen."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Werden a deux emplois : avec un infinitif, il forme le futur (Ich werde lernen) ; avec un nom ou un adjectif, il signifie « devenir » (Ich werde Arzt. Es wird kalt)."
+      },
+      {
+       "type": "propriete",
+       "title": "Présent à valeur de futur",
+       "text": "Avec un repère comme morgen, le présent suffit souvent : Morgen fahre ich nach Bouaké."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : parler de ses matières et projets",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "Auf Deutsch"
+        ],
+        [
+         "Donner sa matière préférée",
+         "Mein Lieblingsfach ist Chemie."
+        ],
+        [
+         "Justifier",
+         "Ich mag Kunst, weil ich gern zeichne."
+        ],
+        [
+         "Parler d’une difficulté",
+         "Physik fällt mir schwer."
+        ],
+        [
+         "Interroger sur l’avenir",
+         "Was möchtest du später werden?"
+        ],
+        [
+         "Annoncer un projet",
+         "Ich werde Informatik studieren."
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un dialogue",
+       "text": "Zwei Schüler sprechen über die Zukunft.",
+       "items": [
+        "—Was ist dein Lieblingsfach?",
+        "—Geografie. Und deins?",
+        "—Sport! Ich werde Sportlehrerin.",
+        "—Toll! Wirst du in Korhogo arbeiten?",
+        "—Vielleicht. Zuerst werde ich studieren."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Écrire : présenter son projet",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Rédiger un texte sur son avenir",
+       "items": [
+        "Donne ta matière préférée et une raison avec weil ou denn.",
+        "Dis combien de fois tu l’as par semaine : zweimal pro Woche.",
+        "Annonce tes études avec werden + infinitif.",
+        "Nomme le métier, au masculin ou au féminin, sans article.",
+        "Explique pourquoi ce métier est utile."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Stell deinen Zukunftsplan vor!",
+       "items": [
+        "Mein Lieblingsfach ist Informatik, weil ich gern Probleme löse.",
+        "Wir haben einmal pro Woche Informatik.",
+        "Nach der Schule werde ich in Abidjan studieren.",
+        "Ich möchte Programmierer werden.",
+        "Ich werde Apps für Bauern schreiben."
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Le dernier élément d’un nom composé donne le genre et le sens principal.",
+    "Féminin des métiers : souvent -in, parfois avec tréma ; pluriel -innen.",
+    "Pas d’article devant un métier après sein et werden.",
+    "Futur : werden en deuxième position, infinitif à la fin.",
+    "Werden + nom ou adjectif = devenir."
+   ],
+   "glossaire": [
+    {
+     "mot": "Kompositum",
+     "sens": "Nom composé de plusieurs mots."
+    },
+    {
+     "mot": "Lieblingsfach",
+     "sens": "Matière préférée : Liebling (favori) + Fach (matière)."
+    },
+    {
+     "mot": "Umlaut",
+     "sens": "Tréma sur a, o ou u, qui change la voyelle."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "allemand-fach-beruf-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Welcher Artikel ist richtig? « ___ Schultasche » (die Schule, die Tasche)",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "feedback": "Le dernier élément, die Tasche, est féminin.",
+     "answer": 1
+    },
+    {
+     "id": "allemand-fach-beruf-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Écris le féminin de « der Lehrer » : die ___.",
+     "answer": "Lehrerin",
+     "feedback": "On ajoute -in au masculin : die Lehrerin."
+    },
+    {
+     "id": "allemand-fach-beruf-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "Dans « Zahnarzt », le mot principal est « Arzt ».",
+     "answer": 0,
+     "feedback": "Le dernier élément porte le sens principal : un médecin, spécialiste des dents."
+    },
+    {
+     "id": "allemand-fach-beruf-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Ergänze: « Ich ___ später Medizin studieren. »",
+     "options": [
+      "wird",
+      "bin",
+      "werde"
+     ],
+     "feedback": "Futur : ich werde + infinitif.",
+     "answer": 2
+    },
+    {
+     "id": "allemand-fach-beruf-5",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Écris l’article défini du mot « Schulbus » (die Schule + der Bus) : ___ Schulbus.",
+     "answer": "der",
+     "feedback": "Bus est le dernier élément et il est masculin."
+    },
+    {
+     "id": "allemand-fach-beruf-6",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Wie heißt die weibliche Form von « der Arzt »?",
+     "options": [
+      "die Ärztin",
+      "die Arztin",
+      "die Arzterin"
+     ],
+     "feedback": "Le a prend un tréma et on ajoute -in : Ärztin.",
+     "answer": 0
+    },
+    {
+     "id": "allemand-fach-beruf-7",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Conjugue werden au présent : Ali ___ Automechaniker.",
+     "answer": "wird",
+     "feedback": "Er wird : troisième personne irrégulière. Ici, werden signifie devenir."
+    },
+    {
+     "id": "allemand-fach-beruf-8",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "On dit « Sie ist eine Ärztin » plutôt que « Sie ist Ärztin » pour indiquer simplement son métier.",
+     "answer": 1,
+     "feedback": "Un métier simple s’emploie sans article après sein : Sie ist Ärztin."
+    },
+    {
+     "id": "allemand-fach-beruf-9",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Was ist ein « Wörterbuch »?",
+     "options": [
+      "un livre de mathématiques",
+      "un dictionnaire",
+      "un cahier de texte"
+     ],
+     "feedback": "Wörter signifie « mots », Buch « livre » : un livre de mots.",
+     "answer": 1
+    },
+    {
+     "id": "allemand-fach-beruf-10",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Welcher Satz steht im Futur?",
+     "options": [
+      "Es wird dunkel.",
+      "Er wird Koch.",
+      "Wir werden Deutsch lernen."
+     ],
+     "feedback": "Werden + infinitif exprime le futur. Avec dunkel ou Koch, werden signifie devenir.",
+     "answer": 2
+    },
+    {
+     "id": "allemand-fach-beruf-11",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Écris le pluriel de « die Schülerin » : die ___.",
+     "answer": "Schülerinnen",
+     "feedback": "Les féminins en -in doublent le n et prennent -en : -innen."
+    },
+    {
+     "id": "allemand-fach-beruf-12",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Der Unterricht beginnt um acht Uhr. Er dauert vier Stunden. Um wie viel Uhr ist er zu Ende? Écris le nombre en allemand, en lettres : um ___ Uhr.",
+     "answer": "zwölf",
+     "feedback": "Acht + vier = zwölf : le cours finit à midi."
+    },
+    {
+     "id": "allemand-fach-beruf-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Schreib acht Sätze: Stell dein Lieblingsfach, deinen Stundenplan und deinen Traumberuf vor. Benutze drei Komposita und zweimal das Futur.",
+     "solution": [
+      "Mein Lieblingsfach ist Englisch.",
+      "Ich habe viermal pro Woche Englischunterricht.",
+      "Mein Englischlehrer ist streng, aber nett.",
+      "Am Abend lerne ich mit einem Wörterbuch.",
+      "Nach dem Abitur werde ich Sprachen studieren.",
+      "Ich möchte Reiseleiterin werden.",
+      "Ich werde Touristen unsere Berge zeigen.",
+      "Dieser Beruf ist interessant, weil man viele Menschen trifft.",
+      "Vérifie : Lieblingsfach, Englischunterricht, Wörterbuch ; werde … studieren, werde … zeigen."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 45,
+    "contexte": "Lies den Text. « Heute besucht Frau Koffi unsere Klasse. Sie ist Krankenhausapothekerin. Sie erzählt: „In der Schule war Chemie mein Lieblingsfach. Mathematik war schwer für mich, aber meine Banknachbarin hat mir geholfen. Heute kontrolliere ich Medikamente. Nächstes Jahr werde ich zwei Studentinnen ausbilden.“ Am Ende fragt sie uns: „Und ihr? Was werdet ihr machen?“ Rita will Busfahrerin werden. Paul weiß es noch nicht. » (die Apotheke : la pharmacie ; ausbilden : former)",
+    "questions": [
+     {
+      "text": "Antworte: a) Wo arbeitet Frau Koffi? b) Was war ihr Lieblingsfach? c) Wer hat ihr in Mathematik geholfen? d) Was wird sie nächstes Jahr machen? e) Was möchte Rita werden?",
+      "points": 5,
+      "solution": [
+       "a) Sie arbeitet in einem Krankenhaus, in der Apotheke.",
+       "b) Ihr Lieblingsfach war Chemie.",
+       "c) Ihre Banknachbarin hat ihr geholfen.",
+       "d) Sie wird zwei Studentinnen ausbilden.",
+       "e) Rita möchte Busfahrerin werden."
+      ]
+     },
+     {
+      "text": "Découpe et traduis : a) die Krankenhausapothekerin b) die Busfahrerin c) die Banknachbarin.",
+      "points": 3,
+      "solution": [
+       "a) Krankenhaus (hôpital) + Apothekerin (pharmacienne) : pharmacienne d’hôpital.",
+       "b) Bus + Fahrerin (conductrice) : conductrice de bus.",
+       "c) Bank (banc) + Nachbarin (voisine) : voisine de banc."
+      ]
+     },
+     {
+      "text": "Setz ins Futur: a) Ich lerne Chemie. b) Du arbeitest in Man. c) Wir besuchen das Krankenhaus. d) Paul findet einen Beruf.",
+      "points": 4,
+      "solution": [
+       "a) Ich werde Chemie lernen.",
+       "b) Du wirst in Man arbeiten.",
+       "c) Wir werden das Krankenhaus besuchen.",
+       "d) Paul wird einen Beruf finden."
+      ]
+     },
+     {
+      "text": "Schreib etwa 70 Wörter für die Schülerzeitung: Welcher Beruf interessiert dich? Warum? Was wirst du dafür tun?",
+      "points": 8,
+      "solution": [
+       "Exemple : Ich möchte Landwirtin werden. Mein Lieblingsfach ist Biologie, weil ich Pflanzen liebe. Zu Hause habe ich schon einen kleinen Gemüsegarten. Nach der Schule werde ich an einer Landwirtschaftsschule lernen. Dann werde ich mit meiner Mutter arbeiten und neue Tomatensorten pflanzen. Viele Jugendliche denken, dass dieser Beruf altmodisch ist. Das stimmt nicht! Alle Menschen brauchen Essen. Ich werde meine Produkte auf dem Markt und im Internet verkaufen.",
+       "Barème : contenu 3, futur et subordonnées 3, majuscules et orthographe 2."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-allemand-einladung",
+   "title": "Eine Einladung: inviter et situer",
+   "theme": "Décrire et inviter",
+   "series": [],
+   "refs": [
+    "D01-P08-01"
+   ],
+   "lessons": [
+    "Révision · Zur Feier einladen und den Ort angeben"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Inviter",
+     "contenu": "quelqu’un, accepter ou refuser"
+    },
+    {
+     "verbe": "Situer",
+     "contenu": "avec les prépositions mixtes"
+    },
+    {
+     "verbe": "Exprimer",
+     "contenu": "l’appartenance avec le génitif et von"
+    },
+    {
+     "verbe": "Rédiger",
+     "contenu": "une invitation complète"
+    }
+   ],
+   "situation": "La classe de Bingerville organise une fête pour ses correspondants allemands. L’invitation doit préciser la date, l’heure et le lieu. Mais faut-il écrire « Wir gehen in den Garten » ou « Wir sind im Garten » ? La question « où ? » se divise en deux en allemand.",
+   "sections": [
+    {
+     "title": "Lire un texte : Die Einladung",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "Die Einladung",
+       "text": "Liebe Freundinnen und Freunde, am Samstag, dem 14. Juni, feiern wir den Geburtstag unserer Lehrerin. Wir laden euch herzlich ein! Die Feier beginnt um 16 Uhr im Garten der Schule. Der Garten ist hinter dem Hauptgebäude. Geht durch das große Tor und dann über den Hof! Die Tische stehen unter den Bäumen. Bitte stellt eure Taschen in die Klasse, denn im Garten ist wenig Platz. Den Kuchen von Frau Aka stellen wir in die Mitte des Tisches. Bringt gute Laune mit! Könnt ihr kommen? Antwortet bitte bis Mittwoch. Eure Klasse 3e"
+      },
+      {
+       "type": "p",
+       "text": "Deux génitifs apparaissent : den Geburtstag unserer Lehrerin (de notre professeure), im Garten der Schule (de l’école). Compare aussi unter den Bäumen (où sont les tables) et in die Klasse (vers où porter les sacs)."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique de la fête",
+       "rows": [
+        [
+         "Deutsch",
+         "Français",
+         "Beispiel"
+        ],
+        [
+         "die Einladung",
+         "l’invitation",
+         "Danke für die Einladung!"
+        ],
+        [
+         "einladen (lädt ein, hat eingeladen)",
+         "inviter",
+         "Ich lade dich ein."
+        ],
+        [
+         "feiern",
+         "fêter",
+         "Wir feiern am Samstag."
+        ],
+        [
+         "der Geburtstag",
+         "l’anniversaire",
+         "Ich habe heute Geburtstag."
+        ],
+        [
+         "das Geschenk",
+         "le cadeau",
+         "Das Geschenk ist für dich."
+        ],
+        [
+         "der Hof",
+         "la cour",
+         "Der Hof ist groß."
+        ],
+        [
+         "mitbringen",
+         "apporter",
+         "Bringt Musik mit!"
+        ],
+        [
+         "der Kuchen",
+         "le gâteau",
+         "Der Kuchen schmeckt gut."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Einladen est séparable : le préfixe ein part à la fin. Ich lade dich zu meiner Party ein."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : les prépositions mixtes",
+     "blocks": [
+      {
+       "type": "propriete",
+       "title": "Neuf prépositions, deux cas",
+       "text": "An, auf, hinter, in, neben, über, unter, vor, zwischen. Wohin? (vers où, déplacement vers un lieu) → accusatif. Wo? (où, position ou activité dans ce lieu) → datif."
+      },
+      {
+       "type": "tableau",
+       "title": "Comparer les deux cas",
+       "rows": [
+        [
+         "Wohin? + Akkusativ",
+         "Wo? + Dativ"
+        ],
+        [
+         "Ich gehe in den Garten.",
+         "Ich bin im Garten."
+        ],
+        [
+         "Er stellt den Kuchen auf den Tisch.",
+         "Der Kuchen steht auf dem Tisch."
+        ],
+        [
+         "Sie hängt das Bild an die Wand.",
+         "Das Bild hängt an der Wand."
+        ],
+        [
+         "Wir setzen uns unter die Bäume.",
+         "Wir sitzen unter den Bäumen."
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Choisir le cas",
+       "items": [
+        "Vérifie que la préposition est mixte.",
+        "Demande-toi si l’élément change de lieu vers la destination : Wohin? → accusatif.",
+        "S’il se trouve ou agit à l’intérieur du lieu : Wo? → datif.",
+        "Pense aux contractions : in dem → im, an dem → am, in das → ins, an das → ans."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Compléter",
+       "text": "Ergänze: « Leg das Buch auf ___ Stuhl! Es liegt jetzt auf ___ Stuhl. » (der Stuhl)",
+       "items": [
+        "Legen indique une destination : wohin? → accusatif, den.",
+        "Liegen indique une position : wo? → datif, dem.",
+        "Antwort: Leg das Buch auf den Stuhl! Es liegt jetzt auf dem Stuhl."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Le mouvement ne suffit pas : Ich laufe im Park (je cours dans le parc, sans changer de lieu) prend le datif. Ich laufe in den Park (je cours vers le parc) prend l’accusatif."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : le génitif",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Le génitif",
+       "rows": [
+        [
+         "Masculin",
+         "Féminin",
+         "Neutre",
+         "Pluriel"
+        ],
+        [
+         "des Tisches",
+         "der Schule",
+         "des Kindes",
+         "der Freunde"
+        ],
+        [
+         "eines Tisches",
+         "einer Schule",
+         "eines Kindes",
+         "—"
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Emploi",
+       "text": "Le génitif indique l’appartenance ou la relation : die Tür des Hauses (la porte de la maison). Le masculin et le neutre prennent -s ou -es. Un nom propre prend -s sans apostrophe : Marias Haus."
+      },
+      {
+       "type": "propriete",
+       "title": "Von + datif",
+       "text": "À l’oral, on remplace souvent le génitif par von : das Auto von meinem Vater. Les deux formes se comprennent."
+      },
+      {
+       "type": "attention",
+       "text": "« Maria’s Haus » avec apostrophe n’est pas la forme recommandée à l’école : écris Marias Haus."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : inviter et répondre",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "Auf Deutsch"
+        ],
+        [
+         "Inviter",
+         "Ich lade dich zu meinem Geburtstag ein. / Hast du Lust, … zu kommen?"
+        ],
+        [
+         "Accepter",
+         "Ja, sehr gern! Ich komme bestimmt."
+        ],
+        [
+         "Refuser",
+         "Leider kann ich nicht kommen."
+        ],
+        [
+         "Se justifier",
+         "Ich muss meiner Mutter helfen."
+        ],
+        [
+         "Féliciter",
+         "Herzlichen Glückwunsch zum Geburtstag!"
+        ],
+        [
+         "Demander le lieu",
+         "Wo findet die Feier statt?"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un appel",
+       "text": "Ella ruft Simon an.",
+       "items": [
+        "Ella: Hallo Simon! Ich lade dich zu meiner Party ein.",
+        "Simon: Danke! Wann ist sie?",
+        "Ella: Am Freitag um 17 Uhr.",
+        "Simon: Und wo findet sie statt?",
+        "Ella: Bei uns im Hof, neben der Kirche.",
+        "Simon: Super, ich komme gern. Soll ich etwas mitbringen?",
+        "Ella: Ja, bring bitte Musik mit!"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Am + jour (am Samstag), um + heure (um 16 Uhr), im + mois (im Juni). La date complète prend le datif après am : am 14. Juni."
+      }
+     ]
+    },
+    {
+     "title": "Écrire : une invitation",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Rédiger une invitation complète",
+       "items": [
+        "Nomme les invités : Liebe Awa, lieber Tom,",
+        "Annonce l’occasion : Ich feiere meinen Geburtstag.",
+        "Donne le jour, la date et l’heure avec am et um.",
+        "Situe le lieu avec une préposition mixte au datif.",
+        "Demande une réponse : Antwortet bitte bis…"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Lade deine Freunde zum Fußballspiel ein!",
+       "items": [
+        "Liebe Freunde, ich lade euch zu einem Fußballspiel ein.",
+        "Wir spielen am Sonntag um 15 Uhr auf dem Sportplatz der Schule.",
+        "Der Sportplatz ist hinter der Bibliothek.",
+        "Bringt bitte Wasser mit! Antwortet bis Freitag!"
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Prépositions mixtes : wohin → accusatif ; wo → datif.",
+    "Im, am, ins, ans sont des contractions de in ou an + article.",
+    "Génitif : des … -(e)s au masculin et au neutre, der au féminin et au pluriel.",
+    "Einladen et mitbringen se séparent : Ich lade dich ein. Bring Musik mit!",
+    "Am Samstag, um 16 Uhr, im Juni."
+   ],
+   "glossaire": [
+    {
+     "mot": "Wechselpräposition",
+     "sens": "Préposition mixte, suivie de l’accusatif ou du datif selon le sens."
+    },
+    {
+     "mot": "Genitiv",
+     "sens": "Cas de l’appartenance ou du complément du nom."
+    },
+    {
+     "mot": "Trennbares Verb",
+     "sens": "Verbe à préfixe séparable."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "allemand-einladung-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Ergänze: « Ich gehe in ___ Garten. » (der Garten)",
+     "options": [
+      "den",
+      "dem",
+      "der"
+     ],
+     "feedback": "Wohin? Déplacement vers le jardin : accusatif masculin, den.",
+     "answer": 0
+    },
+    {
+     "id": "allemand-einladung-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec am, um ou im : Die Feier beginnt ___ 16 Uhr.",
+     "answer": "um",
+     "feedback": "L’heure est introduite par um."
+    },
+    {
+     "id": "allemand-einladung-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« Im » est la contraction de « in dem ».",
+     "answer": 0,
+     "feedback": "In + dem donne im, au masculin et au neutre du datif : im Garten, im Haus."
+    },
+    {
+     "id": "allemand-einladung-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Quelqu’un fête son anniversaire. Que dis-tu ?",
+     "options": [
+      "Gute Besserung!",
+      "Herzlichen Glückwunsch!",
+      "Leider nicht!"
+     ],
+     "feedback": "Herzlichen Glückwunsch félicite. Gute Besserung s’adresse à un malade.",
+     "answer": 1
+    },
+    {
+     "id": "allemand-einladung-5",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec le préfixe séparable : Ich lade dich zu meiner Party ___.",
+     "answer": "ein",
+     "feedback": "Einladen se sépare : le préfixe ein va à la fin."
+    },
+    {
+     "id": "allemand-einladung-6",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Ergänze: « Das Bild hängt an ___ Wand. » (die Wand)",
+     "options": [
+      "die",
+      "den",
+      "der"
+     ],
+     "feedback": "Wo? Le tableau est déjà au mur : datif féminin, der.",
+     "answer": 2
+    },
+    {
+     "id": "allemand-einladung-7",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec l’article défini au génitif : die Tür ___ Hauses. (das Haus)",
+     "answer": "des",
+     "feedback": "Haus est neutre : des Hauses, avec -es au nom."
+    },
+    {
+     "id": "allemand-einladung-8",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« Ich laufe im Park » signifie que je cours vers le parc.",
+     "answer": 1,
+     "feedback": "Im Park est au datif : je cours à l’intérieur du parc. Vers le parc se dit in den Park."
+    },
+    {
+     "id": "allemand-einladung-9",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Comment refuses-tu poliment une invitation ?",
+     "options": [
+      "Leider kann ich nicht kommen.",
+      "Ich komme bestimmt.",
+      "Ich habe keine Einladung."
+     ],
+     "feedback": "Leider exprime le regret, et la phrase indique que l’on ne peut pas venir.",
+     "answer": 0
+    },
+    {
+     "id": "allemand-einladung-10",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Welcher Satz ist richtig?",
+     "options": [
+      "Er stellt die Flasche auf dem Tisch.",
+      "Er stellt die Flasche auf den Tisch.",
+      "Er stellt die Flasche auf der Tisch."
+     ],
+     "feedback": "Stellen indique une destination : accusatif masculin, den Tisch.",
+     "answer": 1
+    },
+    {
+     "id": "allemand-einladung-11",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Complète avec l’article défini : Die Flasche steht auf ___ Tisch. (der Tisch)",
+     "answer": "dem",
+     "feedback": "Stehen indique une position : wo?, datif masculin."
+    },
+    {
+     "id": "allemand-einladung-12",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Écris correctement le nom au génitif : la maison de Maria = ___ Haus.",
+     "answer": "Marias",
+     "feedback": "Un prénom prend un -s sans apostrophe et précède le nom."
+    },
+    {
+     "id": "allemand-einladung-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Écris une invitation en allemand à la fête de fin d’année : occasion, date, heure, lieu précis avec deux prépositions mixtes, un génitif et une chose à apporter.",
+     "solution": [
+      "Liebe Eltern, liebe Freunde,",
+      "am Freitag, dem 27. Juni, feiern wir das Ende des Schuljahres.",
+      "Die Feier beginnt um 18 Uhr auf dem Hof der Schule.",
+      "Der Eingang ist neben der Bibliothek.",
+      "Setzt euch bitte unter die großen Bäume!",
+      "Bringt eine Flasche Wasser mit!",
+      "Vérifie : auf dem Hof (wo), unter die Bäume (wohin), das Ende des Schuljahres (génitif)."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 45,
+    "contexte": "Lies den Text. « Hallo Ella! Vielen Dank für deine Einladung. Leider kann ich am Freitag nicht kommen, weil meine Oma krank ist. Sie liegt im Krankenhaus der Stadt und ich fahre mit meinen Eltern zu ihr. Dein Geschenk steht schon auf meinem Schreibtisch. Meine Schwester bringt es dir am Freitag mit. Darf sie auch auf die Party kommen? Können wir uns am Sonntag im Park treffen? Dann essen wir den Rest des Kuchens! Viele Grüße, Simon »",
+    "questions": [
+     {
+      "text": "Antworte: a) Warum kann Simon nicht kommen? b) Wo ist die Oma? c) Wo steht das Geschenk? d) Was schlägt Simon für Sonntag vor?",
+      "points": 4,
+      "solution": [
+       "a) Weil seine Oma krank ist (und er sie besucht).",
+       "b) Sie ist im Krankenhaus der Stadt.",
+       "c) Es steht auf seinem Schreibtisch.",
+       "d) Er möchte Ella im Park treffen."
+      ]
+     },
+     {
+      "text": "Trouve dans le texte : a) un groupe au génitif b) une préposition mixte avec le datif c) une préposition mixte avec l’accusatif.",
+      "points": 3,
+      "solution": [
+       "a) der Stadt ou des Kuchens",
+       "b) im Krankenhaus, auf meinem Schreibtisch ou im Park",
+       "c) auf die Party"
+      ]
+     },
+     {
+      "text": "Ergänze: a) Wir gehen in (die) ___ Schule. b) Die Kinder spielen auf (der) ___ Hof. c) Häng das Foto an (die) ___ Wand! d) Das ist der Ball (das Kind) ___. e) Die Katze schläft unter (das) ___ Bett.",
+      "points": 5,
+      "solution": [
+       "a) die",
+       "b) dem",
+       "c) die",
+       "d) des Kindes",
+       "e) dem"
+      ]
+     },
+     {
+      "text": "Schreib Ellas Antwort (etwa 70 Wörter): Sie zeigt Verständnis, antwortet auf die zwei Fragen und erklärt, wie Simon zum Treffpunkt im Park kommt.",
+      "points": 8,
+      "solution": [
+       "Exemple : Lieber Simon, es tut mir leid, dass deine Oma krank ist. Gute Besserung! Natürlich darf deine Schwester kommen. Wir feiern im Hof, neben der Kirche. Am Sonntag habe ich Zeit. Treffen wir uns um 16 Uhr im Park! Geh durch das Tor und dann zum See. Ich warte auf der Bank unter dem großen Baum. Den Kuchen bringe ich mit. Grüß bitte deine Eltern und deine Oma! Deine Ella",
+       "Barème : consignes respectées 3, prépositions et cas 3, majuscules et orthographe 2."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-allemand-tagesablauf",
+   "title": "Mein Tagesablauf: raconter sa journée et comparer",
+   "theme": "Décrire et inviter",
+   "series": [],
+   "refs": [
+    "D01-P08-01"
+   ],
+   "lessons": [],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Décrire",
+     "contenu": "une journée type avec l’heure"
+    },
+    {
+     "verbe": "Employer",
+     "contenu": "les verbes pronominaux et séparables"
+    },
+    {
+     "verbe": "Comparer",
+     "contenu": "avec le comparatif et le superlatif"
+    },
+    {
+     "verbe": "Raconter",
+     "contenu": "une journée passée avec les verbes irréguliers"
+    }
+   ],
+   "situation": "Deux classes, à Agboville et à Dresde, comparent leurs journées. Qui se lève plus tôt ? Qui a le chemin le plus long ? Et surtout, qu’est-ce qui était différent hier ? Pour répondre, il faut l’heure, le comparatif et les participes irréguliers.",
+   "sections": [
+    {
+     "title": "Lire un texte : Zwei Tage, zwei Länder",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "Zwei Tage, zwei Länder",
+       "text": "Aya wohnt in Agboville. Sie steht um halb sechs auf, wäscht sich und hilft ihrer Mutter. Um Viertel vor sieben geht sie zu Fuß zur Schule. Felix wohnt in Dresden. Er schläft länger als Aya: Er steht erst um halb sieben auf. Sein Schulweg ist kürzer, denn die Haltestelle ist näher. Am Nachmittag macht Aya mehr Hausaufgaben als Felix, aber Felix sieht mehr fern. Gestern war alles anders. Felix ist zu spät aufgestanden, hat den Bus nicht genommen und ist gelaufen. Aya hat mit ihren Freundinnen gegessen und gesungen. Am Abend haben beide geschrieben: « Heute war mein schönster Tag! »"
+      },
+      {
+       "type": "p",
+       "text": "Halb sechs signifie 5 h 30 : l’allemand compte la demi-heure vers l’heure suivante. Relève aussi länger als, kürzer, mehr … als et le superlatif mein schönster Tag."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique de la journée",
+       "rows": [
+        [
+         "Deutsch",
+         "Français",
+         "Beispiel"
+        ],
+        [
+         "aufstehen (ist aufgestanden)",
+         "se lever",
+         "Ich stehe um sechs auf."
+        ],
+        [
+         "sich waschen (wäscht sich)",
+         "se laver",
+         "Ich wasche mich."
+        ],
+        [
+         "frühstücken",
+         "prendre le petit déjeuner",
+         "Wir frühstücken zusammen."
+        ],
+        [
+         "der Schulweg",
+         "le chemin de l’école",
+         "Mein Schulweg ist lang."
+        ],
+        [
+         "fernsehen (sieht fern)",
+         "regarder la télévision",
+         "Er sieht abends fern."
+        ],
+        [
+         "ins Bett gehen",
+         "aller au lit",
+         "Sie geht um neun ins Bett."
+        ],
+        [
+         "immer, oft, manchmal, nie",
+         "toujours, souvent, parfois, jamais",
+         "Ich komme nie zu spät."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Ne confonds pas früh (tôt) et spät (tard), ni Viertel vor (moins le quart) et Viertel nach (et quart)."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : l’heure et les verbes pronominaux",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Dire l’heure",
+       "rows": [
+        [
+         "Heure",
+         "À l’oral"
+        ],
+        [
+         "7.00",
+         "sieben Uhr"
+        ],
+        [
+         "7.15",
+         "Viertel nach sieben"
+        ],
+        [
+         "7.30",
+         "halb acht"
+        ],
+        [
+         "7.45",
+         "Viertel vor acht"
+        ],
+        [
+         "7.50",
+         "zehn vor acht"
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Le pronom réfléchi",
+       "text": "ich wasche mich, du wäschst dich, er wäscht sich, wir waschen uns, ihr wascht euch, sie waschen sich."
+      },
+      {
+       "type": "exemple",
+       "title": "Décrire un moment",
+       "text": "Bilde einen Satz: « Aya — um 5.30 Uhr — aufstehen ».",
+       "items": [
+        "5 h 30 = halb sechs.",
+        "Aufstehen est séparable : steht … auf.",
+        "Antwort: Aya steht um halb sechs auf."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : comparer",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Comparatif et superlatif",
+       "rows": [
+        [
+         "Adjectif",
+         "Comparatif",
+         "Superlatif"
+        ],
+        [
+         "schnell",
+         "schneller",
+         "am schnellsten"
+        ],
+        [
+         "lang",
+         "länger",
+         "am längsten"
+        ],
+        [
+         "alt",
+         "älter",
+         "am ältesten"
+        ],
+        [
+         "kurz",
+         "kürzer",
+         "am kürzesten"
+        ],
+        [
+         "gut",
+         "besser",
+         "am besten"
+        ],
+        [
+         "viel",
+         "mehr",
+         "am meisten"
+        ],
+        [
+         "gern",
+         "lieber",
+         "am liebsten"
+        ],
+        [
+         "hoch",
+         "höher",
+         "am höchsten"
+        ],
+        [
+         "nah",
+         "näher",
+         "am nächsten"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Comparer deux éléments",
+       "items": [
+        "Ajoute -er à l’adjectif, quelle que soit sa longueur : interessant → interessanter.",
+        "Vérifie le tréma des adjectifs courts en a, o, u : alt → älter, groß → größer.",
+        "Relie par als pour la différence : älter als.",
+        "Emploie so … wie pour l’égalité : so alt wie."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Comparer deux âges",
+       "text": "Felix ist 15, Aya ist 16, Paul ist 15. Bilde zwei Sätze.",
+       "items": [
+        "Aya a un an de plus que Felix : Aya ist älter als Felix.",
+        "Felix et Paul ont le même âge : Felix ist so alt wie Paul."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Jamais « mehr alt » : l’allemand ne construit pas ce comparatif avec mehr. Et on dit älter als, pas « älter wie » dans la langue scolaire."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : le parfait des verbes irréguliers",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Des participes à apprendre",
+       "rows": [
+        [
+         "Infinitif",
+         "Parfait",
+         "Infinitif",
+         "Parfait"
+        ],
+        [
+         "essen",
+         "hat gegessen",
+         "nehmen",
+         "hat genommen"
+        ],
+        [
+         "trinken",
+         "hat getrunken",
+         "schreiben",
+         "hat geschrieben"
+        ],
+        [
+         "singen",
+         "hat gesungen",
+         "finden",
+         "hat gefunden"
+        ],
+        [
+         "helfen",
+         "hat geholfen",
+         "sprechen",
+         "hat gesprochen"
+        ],
+        [
+         "gehen",
+         "ist gegangen",
+         "kommen",
+         "ist gekommen"
+        ],
+        [
+         "laufen",
+         "ist gelaufen",
+         "aufstehen",
+         "ist aufgestanden"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un verbe irrégulier change souvent de voyelle et finit par -en au participe : getrunken, et non « getrinkt »."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer et écrire : comparer deux journées",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "Auf Deutsch"
+        ],
+        [
+         "Demander l’heure",
+         "Wie spät ist es? / Um wie viel Uhr…?"
+        ],
+        [
+         "Interroger sur les habitudes",
+         "Was machst du nach der Schule?"
+        ],
+        [
+         "Comparer",
+         "Mein Schulweg ist länger als deiner."
+        ],
+        [
+         "Exprimer une préférence",
+         "Ich lese lieber, als fernzusehen."
+        ],
+        [
+         "Dire ce qui était différent",
+         "Gestern war alles anders."
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Rédiger deux paragraphes",
+       "items": [
+        "Premier paragraphe : ta journée habituelle au présent, avec quatre heures.",
+        "Relie avec zuerst, dann, danach, am Abend.",
+        "Deuxième paragraphe : une journée différente au parfait.",
+        "Compare les deux avec als.",
+        "Relis la place du verbe et du participe."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Normalerweise und gestern",
+       "items": [
+        "Normalerweise stehe ich um sechs Uhr auf und frühstücke mit meinem Bruder.",
+        "Um Viertel nach sieben beginnt der Unterricht.",
+        "Gestern bin ich später aufgestanden, weil Sonntag war.",
+        "Ich habe mit meiner Oma gesprochen und wir haben Kuchen gegessen.",
+        "Der Sonntag war ruhiger als der Montag."
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Halb acht = 7 h 30 : on nomme l’heure qui vient.",
+    "Comparatif : -er + als ; égalité : so … wie ; superlatif : am …sten.",
+    "Irréguliers : gut, besser, am besten ; viel, mehr, am meisten ; gern, lieber, am liebsten.",
+    "Les verbes séparables rejettent leur préfixe : Ich stehe früh auf.",
+    "Participe des verbes forts : ge…en, souvent avec changement de voyelle."
+   ],
+   "glossaire": [
+    {
+     "mot": "Tagesablauf",
+     "sens": "Déroulement de la journée."
+    },
+    {
+     "mot": "Komparativ",
+     "sens": "Forme de l’adjectif ou de l’adverbe qui compare."
+    },
+    {
+     "mot": "Starkes Verb",
+     "sens": "Verbe fort, dont la voyelle change et dont le participe finit par -en."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "allemand-tagesablauf-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "« Halb acht » bedeutet…",
+     "options": [
+      "8 h 30",
+      "7 h 45",
+      "7 h 30"
+     ],
+     "feedback": "Halb acht est la moitié du chemin vers huit heures : 7 h 30.",
+     "answer": 2
+    },
+    {
+     "id": "allemand-tagesablauf-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Écris le comparatif de « alt » : Mein Bruder ist ___ als ich.",
+     "answer": "älter",
+     "feedback": "Alt prend un tréma et -er : älter."
+    },
+    {
+     "id": "allemand-tagesablauf-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "Le comparatif de « gut » est « guter ».",
+     "answer": 1,
+     "feedback": "Gut est irrégulier : besser, am besten."
+    },
+    {
+     "id": "allemand-tagesablauf-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Ergänze: « Aya ist größer ___ Felix. »",
+     "options": [
+      "als",
+      "wie",
+      "dass"
+     ],
+     "feedback": "Après un comparatif, le deuxième élément est introduit par als.",
+     "answer": 0
+    },
+    {
+     "id": "allemand-tagesablauf-5",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec le préfixe séparable : Ich stehe um sechs Uhr ___. (se lever)",
+     "answer": "auf",
+     "feedback": "Aufstehen se sépare : stehe … auf."
+    },
+    {
+     "id": "allemand-tagesablauf-6",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Wie spät ist es? 8 h 45.",
+     "options": [
+      "Viertel nach neun",
+      "Viertel vor neun",
+      "Viertel vor acht"
+     ],
+     "feedback": "Il manque un quart d’heure pour neuf heures : Viertel vor neun.",
+     "answer": 1
+    },
+    {
+     "id": "allemand-tagesablauf-7",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Écris le participe II de « trinken » : Er hat Wasser ___.",
+     "answer": "getrunken",
+     "feedback": "Trinken est un verbe fort : i devient u, getrunken."
+    },
+    {
+     "id": "allemand-tagesablauf-8",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« Felix ist so alt wie Paul » signifie que les deux garçons ont le même âge.",
+     "answer": 0,
+     "feedback": "So … wie exprime l’égalité."
+    },
+    {
+     "id": "allemand-tagesablauf-9",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Ergänze: « Ich wasche ___ jeden Morgen. »",
+     "options": [
+      "sich",
+      "dich",
+      "mich"
+     ],
+     "feedback": "Le pronom réfléchi de ich est mich quand il n’y a pas d’autre complément d’objet.",
+     "answer": 2
+    },
+    {
+     "id": "allemand-tagesablauf-10",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Mia läuft 5 km, Tom 7 km und Eva 6 km. Welcher Satz ist richtig?",
+     "options": [
+      "Tom läuft am weitesten.",
+      "Mia läuft weiter als Eva.",
+      "Eva läuft so weit wie Tom."
+     ],
+     "feedback": "Sept kilomètres est la plus longue distance : am weitesten.",
+     "answer": 0
+    },
+    {
+     "id": "allemand-tagesablauf-11",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Écris le participe II de « aufstehen » : Gestern bin ich spät ___.",
+     "answer": "aufgestanden",
+     "feedback": "Verbe fort séparable : auf + ge + standen."
+    },
+    {
+     "id": "allemand-tagesablauf-12",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Aya geht um 6.45 Uhr los und kommt um 7.10 Uhr in der Schule an. Wie viele Minuten dauert ihr Schulweg? Écris le nombre en chiffres.",
+     "answer": "25",
+     "feedback": "De 6 h 45 à 7 h, il y a 15 minutes, puis 10 minutes : 15 + 10 = 25."
+    },
+    {
+     "id": "allemand-tagesablauf-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Vergleiche in acht Sätzen deinen Montag mit deinem Sonntag. Benutze drei Komparative, zwei Uhrzeiten und zwei Sätze im Perfekt.",
+     "solution": [
+      "Am Montag stehe ich um halb sechs auf.",
+      "Am Sonntag schlafe ich länger als am Montag.",
+      "Ich frühstücke erst um neun Uhr.",
+      "Der Sonntag ist ruhiger als der Montag, aber auch kürzer!",
+      "Am Montag habe ich mehr Hausaufgaben.",
+      "Letzten Sonntag bin ich mit meiner Schwester zum Fluss gegangen.",
+      "Wir haben gesungen und Obst gegessen.",
+      "Ich mag den Sonntag lieber.",
+      "Vérifie : länger, ruhiger, mehr, lieber ; als ; participes à la fin."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 45,
+    "contexte": "Lies den Text. « Mein Bruder Koffi ist Bäcker. Sein Tag beginnt früher als mein Tag: Er steht um zwei Uhr auf! Um halb drei ist er schon in der Bäckerei. Er arbeitet bis zehn Uhr. Danach schläft er. Gestern habe ich ihm geholfen, weil sein Kollege krank war. Wir haben zweihundert Brote gebacken. Ich habe viel Wasser getrunken, denn in der Bäckerei war es heißer als draußen. Am Ende hat Koffi gesagt: „Du bist heute mein bester Kollege!“ Ich bin sofort eingeschlafen. »",
+    "questions": [
+     {
+      "text": "Antworte: a) Was ist Koffi von Beruf? b) Um wie viel Uhr steht er auf? c) Warum hat der Erzähler gestern geholfen? d) Wie viele Brote haben sie gebacken? e) Warum hat der Erzähler viel getrunken?",
+      "points": 5,
+      "solution": [
+       "a) Er ist Bäcker.",
+       "b) Er steht um zwei Uhr auf.",
+       "c) Weil der Kollege krank war.",
+       "d) Sie haben zweihundert Brote gebacken.",
+       "e) Weil es in der Bäckerei sehr heiß war."
+      ]
+     },
+     {
+      "text": "Schreib die Uhrzeit in Worten (à l’oral, sur douze heures) : a) 2.30 b) 9.15 c) 11.45",
+      "points": 3,
+      "solution": [
+       "a) halb drei",
+       "b) Viertel nach neun",
+       "c) Viertel vor zwölf"
+      ]
+     },
+     {
+      "text": "Ergänze: a) Der Zug ist (schnell) ___ als der Bus. b) Ich lese (gern) ___ als mein Bruder. c) Setz ins Perfekt: Wir singen. d) Setz ins Perfekt: Sie (elle) kommt spät.",
+      "points": 4,
+      "solution": [
+       "a) schneller",
+       "b) lieber",
+       "c) Wir haben gesungen.",
+       "d) Sie ist spät gekommen."
+      ]
+     },
+     {
+      "text": "Schreib etwa 70 Wörter: Beschreib deinen normalen Schultag und erzähl dann, was gestern anders war.",
+      "points": 8,
+      "solution": [
+       "Exemple : Normalerweise stehe ich um halb sechs auf. Ich wasche mich, frühstücke und gehe um halb sieben zur Schule. Der Unterricht beginnt um sieben Uhr. Nach der Schule helfe ich meinem Vater und mache meine Hausaufgaben. Gestern war alles anders: Es hat stark geregnet, und ich bin zu Hause geblieben. Ich habe länger geschlafen, einen Brief geschrieben und mit meiner Schwester gekocht. Der Tag war ruhiger als sonst, aber ich habe meine Freunde vermisst.",
+       "Barème : deux moments distincts 3, verbes et comparatif 3, majuscules et orthographe 2."
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
