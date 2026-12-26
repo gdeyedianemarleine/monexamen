@@ -607,7 +607,7 @@ class _FurtherState extends State<_Further> {
             builder: (context, snap) {
               final all = {
                 for (final r in [...?snap.data, ...scope.rows])
-                  if (matchesSeries(r, scope.exam, scope.series)) r['id']: r
+                  if (matchesSeries(r, scope.exam, scope.pupil)) r['id']: r
               };
               final found = [
                 for (final id in c.workshops)

@@ -11,6 +11,7 @@ import 'package:mission_reader/design.dart';
 import 'package:mission_reader/library.dart';
 import 'package:mission_reader/library_covers.dart';
 import 'package:mission_reader/library_progress.dart';
+import 'package:mission_reader/library_scope.dart' show seriesNames, seriesOf;
 import 'package:mission_reader/library_search.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -114,9 +115,31 @@ void main() {
     await tap(t, find.text('Comptabilité'));
     expect(calls.last, 'matière Comptabilité');
     await show(t, page(scope('BAC', 'F4')));
-    expect(find.byType(BookCover), findsNothing);
+    expect(find.byType(BookCover), findsOneWidget, reason: 'autres séries');
+    expect(find.textContaining('Aucun livre n’a encore'), findsOneWidget);
+  });
+
+  testWidgets('Série sans chapitre : leçons, ou livre d’une autre série',
+      (t) async {
+    expect(seriesOf(essai).map((g) => (seriesNames(g.series), g.chapters)),
+        [('la série C', 10), ('la série D', 9)]);
+    await show(t, page(scope('BAC', 'E')),
+        size: const Size(320, 568), scale: 1.6);
+    await tap(t, find.widgetWithText(ListTile, 'Physique-Chimie').first);
+    expect(t.takeException(), isNull);
+    expect(find.textContaining('pas encore de chapitre écrit pour la série E'),
+        findsOneWidget);
+    await tap(t, find.text('Voir ma leçon'));
+    expect(calls.last, 'matière Physique-Chimie');
+    await tap(t, find.widgetWithText(ListTile, 'Physique-Chimie').first);
+    await tap(t, find.text('Réviser avec la série D'));
+    expect(t.takeException(), isNull);
+    final book = t.widget<BookPage>(find.byType(BookPage));
+    expect((book.scope.series, book.scope.pupil), ('D', 'E'));
     expect(
-        find.textContaining('Aucun livre n’est encore prêt'), findsOneWidget);
+        find.textContaining(
+            'ne suivent pas forcément le programme de la série E'),
+        findsOneWidget);
   });
 
   testWidgets('Une lecture impossible des livres laisse les leçons', (t) async {

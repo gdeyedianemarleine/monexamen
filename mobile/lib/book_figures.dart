@@ -61,7 +61,7 @@ String describeFigure(BookFigure f) {
     case 'courbe':
       return 'Graphique. Axe horizontal : ${d['x']}. Axe vertical : ${d['y']}. ${[
         for (final (i, c) in _items(f, 'curves').indexed)
-          '${c['label'] ?? 'Courbe ${i + 1}'} passe par ${[
+          '${c['label'] ?? 'Courbe ${i + 1}'} ${c['nuage'] == true ? 'a pour points non reliés' : 'passe par'} ${[
             for (final p in c['points']) //
               '(${frenchNumber(p[0])} ; ${frenchNumber(p[1])})'
           ].join(', ')}'
@@ -323,13 +323,14 @@ class _Curves extends StatelessWidget {
               padding: const EdgeInsets.only(top: 3),
               child: Row(children: [
                 CustomPaint(
-                    size: const Size(38, 14), painter: _SamplePainter(i)),
+                    size: const Size(38, 14),
+                    painter: _SamplePainter(i, c['nuage'] == true)),
                 const SizedBox(width: 9),
                 Expanded(
                     child: Text(
                         curves.length == 1
                             ? '${c['label']}'
-                            : '${c['label'] ?? 'Courbe ${i + 1}'} (${_curveNames[i % 4]})',
+                            : '${c['label'] ?? 'Courbe ${i + 1}'} (${c['nuage'] == true ? 'points' : _curveNames[i % 4]})',
                         style: const TextStyle(
                             color: ink, fontSize: 14, height: 1.3)))
               ]))
@@ -337,6 +338,9 @@ class _Curves extends StatelessWidget {
     ]);
   }
 }
+
+void _dot(Canvas canvas, Offset at, int index) =>
+    canvas.drawCircle(at, 4.6, Paint()..color = _curveColors[index % 4]);
 
 void _stroke(Canvas canvas, Path path, int index) {
   final paint = Paint()
@@ -364,17 +368,29 @@ void _stroke(Canvas canvas, Path path, int index) {
 }
 
 class _SamplePainter extends CustomPainter {
-  const _SamplePainter(this.index);
+  const _SamplePainter(this.index, this.cloud);
   final int index;
+  final bool cloud;
   @override
-  void paint(Canvas canvas, Size size) => _stroke(
-      canvas,
-      Path()
-        ..moveTo(2, size.height / 2)
-        ..lineTo(size.width - 2, size.height / 2),
-      index);
+  void paint(Canvas canvas, Size size) {
+    final y = size.height / 2;
+    if (cloud) {
+      for (final x in [7.0, 19.0, 31.0]) {
+        _dot(canvas, Offset(x, y), index);
+      }
+      return;
+    }
+    _stroke(
+        canvas,
+        Path()
+          ..moveTo(2, y)
+          ..lineTo(size.width - 2, y),
+        index);
+  }
+
   @override
-  bool shouldRepaint(_SamplePainter old) => old.index != index;
+  bool shouldRepaint(_SamplePainter old) =>
+      old.index != index || old.cloud != cloud;
 }
 
 class _CurvePainter extends CustomPainter {
@@ -438,6 +454,12 @@ class _CurvePainter extends CustomPainter {
     canvas.drawLine(at(xs.first, zeroY), at(xs.last, zeroY), axis);
     canvas.drawLine(at(zeroX, ys.first), at(zeroX, ys.last), axis);
     for (final (i, points) in data.indexed) {
+      if (curves[i]['nuage'] == true) {
+        for (final p in points) {
+          _dot(canvas, at(p.dx, p.dy), i);
+        }
+        continue;
+      }
       final path = Path();
       for (final (n, p) in points.indexed) {
         final o = at(p.dx, p.dy);

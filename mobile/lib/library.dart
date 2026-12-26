@@ -145,9 +145,12 @@ class _LibraryPageState extends State<LibraryPage> {
       for (final b in shelf)
         if (!known.contains(b.subject)) b
     ];
+    final elsewhere = scope.elsewhere;
     final without = [
       for (final e in scope.lessonsBySubject.entries)
-        if (scope.bookOf(e.key) == null) e
+        if (scope.bookOf(e.key) == null &&
+            !elsewhere.any((b) => b.subject == e.key))
+          e
     ]..sort((a, b) => plainText(a.key).compareTo(plainText(b.key)));
     return [
       if (shelf.isNotEmpty) _Resume(scope),
@@ -159,8 +162,31 @@ class _LibraryPageState extends State<LibraryPage> {
       if (shelf.isEmpty)
         const _Message(
             Icons.menu_book_outlined,
-            'Aucun livre n’est encore prêt pour cette série. Tes leçons sont classées par matière ci-dessous.',
+            'Aucun livre n’a encore de chapitre pour cette série. Tes leçons sont classées par matière ci-dessous.',
             null),
+      if (elsewhere.isNotEmpty) ...[
+        const SizedBox(height: 32),
+        const BookHeading('Livres d’autres séries', size: 20),
+        const SizedBox(height: 5),
+        Text(
+            'Ces livres n’ont pas encore de chapitre pour la série ${scope.series}. Ouvre tes leçons, ou révise avec le livre d’une autre série.',
+            style:
+                const TextStyle(color: bookMuted, fontSize: 15, height: 1.4)),
+        const SizedBox(height: 6),
+        for (final b in elsewhere)
+          ListTile(
+              minTileHeight: 64,
+              contentPadding: const EdgeInsets.symmetric(horizontal: 6),
+              leading: BookCover(b, width: 36),
+              title: Text(b.subject),
+              subtitle: Text(switch (scope.lessonsBySubject[b.subject] ?? 0) {
+                0 => 'Pas de leçon pour ta série',
+                1 => '1 leçon ou atelier pour ta série',
+                final n => '$n leçons et ateliers pour ta série'
+              }),
+              trailing: const Icon(Icons.chevron_right_rounded),
+              onTap: () => chooseSeries(context, scope, b)),
+      ],
       if (without.isNotEmpty) ...[
         const SizedBox(height: 32),
         const BookHeading('Matières sans livre', size: 20),

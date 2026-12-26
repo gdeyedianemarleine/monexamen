@@ -178,7 +178,8 @@ class BookBlock {
 
 /// Figures décrites par des données et dessinées par le lecteur.
 /// frise : items [{date, label}] · barres : items [{label, value}], unit
-/// courbe : curves [{label, points [[x, y]…]}], x, y (noms des axes)
+/// courbe : curves [{label, points [[x, y]…], nuage}], x, y (noms des axes) ;
+/// nuage (booléen) : les points ne sont pas reliés
 /// etapes : items [{label}] reliés par des flèches, cycle (booléen)
 /// geometrie : points {A: [x, y]}, segments ["AB"], droits ["ABC"] (angle
 /// droit en B), mesures [{segment, text}], cercles [{centre, rayon}],
@@ -216,6 +217,7 @@ class BookFigure {
                   points.every((p) =>
                       p is List && p.length == 2 && p.every((v) => v is num)),
               'points');
+          _need(c['nuage'] == null || c['nuage'] is bool, 'nuage');
         }
       case 'geometrie':
         final points = f['points'];

@@ -81,6 +81,25 @@ void main() {
     }
   });
 
+  test('Un nuage de points n’est pas décrit comme une courbe', () {
+    final cloud = BookFigure('courbe', {
+      'x': 'rang',
+      'y': 'valeur',
+      'curves': [
+        {
+          'label': 'Points de la série',
+          'nuage': true,
+          'points': [
+            [1, 2],
+            [3, 5]
+          ]
+        }
+      ]
+    });
+    expect(describeFigure(cloud),
+        contains('Points de la série a pour points non reliés (1 ; 2)'));
+  });
+
   test('Les angles codés droits le sont dans tous les livres', () {
     for (final f in Directory('assets/livres')
         .listSync()

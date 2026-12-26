@@ -160,9 +160,22 @@ class _BookPageState extends State<BookPage> {
             label: const Text('Jouer'))
       ]),
     ]);
+    final notice = !scope.borrowed
+        ? null
+        : Container(
+            margin: const EdgeInsets.only(bottom: 18),
+            padding: const EdgeInsets.all(14),
+            decoration: BoxDecoration(
+                color: const Color(0xfffff6e0),
+                borderRadius: BorderRadius.circular(16)),
+            child: Text(
+                'Chapitres écrits pour la série ${scope.series}. Ils t’aident à réviser, mais ils ne suivent pas forcément le programme de la série ${scope.pupil}.',
+                style:
+                    const TextStyle(color: ink, fontSize: 15.5, height: 1.45)));
     final cover = BookCover(book, width: wide ? 190 : 118);
     if (tall) {
       return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+        if (notice != null) notice,
         Align(alignment: Alignment.centerLeft, child: cover),
         const SizedBox(height: 16),
         titles,
@@ -171,6 +184,7 @@ class _BookPageState extends State<BookPage> {
       ]);
     }
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+      if (notice != null) notice,
       Row(
           crossAxisAlignment:
               wide ? CrossAxisAlignment.start : CrossAxisAlignment.center,
@@ -223,6 +237,68 @@ class _BookPageState extends State<BookPage> {
                                     fontWeight: FontWeight.w800))))
                   }))
     ];
+  }
+}
+
+/// Choix proposé quand un livre n’a aucun chapitre pour la série de l’élève.
+Future<void> chooseSeries(
+    BuildContext context, LibraryScope scope, Book book) async {
+  final lessons = scope.lessonsBySubject[book.subject] ?? 0;
+  final choice = await showModalBottomSheet<String>(
+      context: context,
+      isScrollControlled: true,
+      sheetAnimationStyle: MediaQuery.disableAnimationsOf(context)
+          ? AnimationStyle.noAnimation
+          : null,
+      builder: (ctx) => SafeArea(
+          child: ConstrainedBox(
+              constraints: BoxConstraints(
+                  maxHeight: MediaQuery.sizeOf(ctx).height * .85),
+              child: SingleChildScrollView(
+                  padding: const EdgeInsets.fromLTRB(20, 0, 20, 24),
+                  child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        BookHeading(book.subject),
+                        const SizedBox(height: 8),
+                        Text(
+                            'Ce livre n’a pas encore de chapitre écrit pour la série ${scope.series}.',
+                            style: const TextStyle(
+                                color: ink, fontSize: 16, height: 1.45)),
+                        if (lessons > 0 && scope.onSubject != null) ...[
+                          const SizedBox(height: 14),
+                          FilledButton.icon(
+                              onPressed: () => Navigator.pop(ctx, ''),
+                              icon: const Icon(Icons.menu_book_outlined),
+                              label: Text(lessons > 1
+                                  ? 'Voir mes $lessons leçons et ateliers'
+                                  : 'Voir ma leçon')),
+                        ],
+                        const SizedBox(height: 22),
+                        const BookHeading('Réviser avec une autre série',
+                            size: 18),
+                        const SizedBox(height: 4),
+                        const Text(
+                            'Le contenu ne suit pas forcément ton programme.',
+                            style: TextStyle(
+                                color: bookMuted, fontSize: 15, height: 1.4)),
+                        for (final g in seriesOf(book))
+                          ListTile(
+                              minTileHeight: 56,
+                              contentPadding: EdgeInsets.zero,
+                              leading: const Icon(Icons.auto_stories_outlined),
+                              title:
+                                  Text('Réviser avec ${seriesNames(g.series)}'),
+                              subtitle: Text(chapterCount(g.chapters)),
+                              trailing: const Icon(Icons.chevron_right_rounded),
+                              onTap: () => Navigator.pop(ctx, g.series.first))
+                      ])))));
+  if (choice == null || !context.mounted) return;
+  if (choice.isEmpty) {
+    scope.onSubject!(book.subject);
+  } else {
+    openPage(context, BookPage(scope.withSeries(choice), book));
   }
 }
 
