@@ -1,15 +1,21 @@
 import 'dart:async';
+import 'dart:convert';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 import 'account.dart' show account;
-import 'answers.dart' show stripAccents;
-import 'api_config.dart' show offline;
+import 'answers.dart' show acceptsAnswer, stripAccents;
+import 'api_config.dart' show endpoint, offline;
+import 'books_data.dart';
+import 'books_model.dart';
 import 'design.dart';
+import 'main.dart' show remembersLessons;
 import 'practice.dart' show Practice, PracticeQuestion, pairGame;
 import 'study.dart' show study;
+import 'workshops.dart' show inClass, workshopRows;
 
 part 'games_data.dart';
 part 'games_art.dart';
@@ -18,6 +24,12 @@ part 'games_word.dart';
 part 'games_flash.dart';
 part 'games_order.dart';
 part 'games_balance.dart';
+part 'book_games_data.dart';
+part 'book_games_hub.dart';
+part 'book_games_play.dart';
+part 'book_games_words.dart';
+part 'book_games_method.dart';
+part 'book_games_duel.dart';
 
 const _berry = Color(0xffb81f50);
 const _quiet = Color(0xff57546a);
@@ -164,6 +176,26 @@ abstract class _GameState<T extends GameWidget> extends State<T>
 
   /// Le temps ne court pas pendant la lecture d’une correction.
   bool get reading => false;
+
+  /// Fin du temps : la manche s’arrête, ou seulement la question en cours.
+  void timeUp() => finish();
+  void rewind() => leftMs = (seconds ?? 0) * 1000;
+  String get timing =>
+      '$seconds secondes. Le temps s’arrête pendant les corrections.';
+
+  /// Vrai si demander à quitter cache aussi la question.
+  bool get strict => false;
+
+  /// Appelé une fois à chaque arrêt du chronomètre.
+  void interrupted() {}
+  String get pauseText =>
+      'Le chronomètre est arrêté. Reprends quand tu es prêt.';
+
+  /// Compléments du bilan.
+  Widget? crown(BuildContext context) => null;
+  Widget? debrief(BuildContext context) => null;
+  String? get closing => null;
+  void onFinished() {}
   void deal();
   Widget board(BuildContext context);
   (int, int) get result;
@@ -198,8 +230,16 @@ abstract class _GameState<T extends GameWidget> extends State<T>
         phase == _Phase.playing &&
         counting &&
         !ended) {
-      setState(() => paused = true);
+      pause();
     }
+  }
+
+  void pause() {
+    if (paused) return;
+    setState(() {
+      paused = true;
+      interrupted();
+    });
   }
 
   void top() {
@@ -217,11 +257,11 @@ abstract class _GameState<T extends GameWidget> extends State<T>
     });
     _clock?.cancel();
     if (!counting) return;
-    leftMs = seconds! * 1000;
+    rewind();
     _clock = Timer.periodic(const Duration(milliseconds: 250), (_) {
       if (!mounted || paused || _asking || reading) return;
       setState(() => leftMs = math.max(0, leftMs - 250));
-      if (leftMs == 0) finish();
+      if (leftMs == 0) timeUp();
     });
   }
 
@@ -237,6 +277,7 @@ abstract class _GameState<T extends GameWidget> extends State<T>
       save = total > 0 ? _Save.pending : _Save.nothing;
     });
     if (total <= 0) return;
+    onFinished();
     try {
       await study.record('Jeux', recordSubject, score.clamp(0, total), total);
       if (mounted && !ended) setState(() => save = _Save.done);
@@ -247,6 +288,7 @@ abstract class _GameState<T extends GameWidget> extends State<T>
 
   Future<void> _askLeave() async {
     if (_asking) return;
+    if (strict && counting) pause();
     setState(() => _asking = true);
     final leave = await showDialog<bool>(
         context: context,
@@ -289,7 +331,8 @@ abstract class _GameState<T extends GameWidget> extends State<T>
                     if (phase == _Phase.playing && counting && !ended)
                       IconButton(
                           tooltip: paused ? 'Reprendre' : 'Mettre en pause',
-                          onPressed: () => setState(() => paused = !paused),
+                          onPressed: () =>
+                              paused ? setState(() => paused = false) : pause(),
                           icon: Icon(paused
                               ? Icons.play_arrow_rounded
                               : Icons.pause_rounded))
@@ -318,8 +361,7 @@ abstract class _GameState<T extends GameWidget> extends State<T>
   Widget _pause() => _panel([
         const Text('Partie en pause', style: _title),
         const SizedBox(height: 6),
-        const Text('Le chronomètre est arrêté. Reprends quand tu es prêt.',
-            style: _text),
+        Text(pauseText, style: _text),
         _action('Reprendre la partie', () => setState(() => paused = false),
             icon: Icons.play_arrow_rounded)
       ]);
@@ -341,9 +383,7 @@ abstract class _GameState<T extends GameWidget> extends State<T>
                 value: timed,
                 onChanged: (v) => setState(() => timed = v),
                 title: const Text('Jouer contre la montre'),
-                subtitle: Text(timed
-                    ? '$seconds secondes. Le temps s’arrête pendant les corrections.'
-                    : 'Sans limite de temps.'))),
+                subtitle: Text(timed ? timing : 'Sans limite de temps.'))),
       if (!ready)
         _panel([
           const Text(
@@ -383,32 +423,34 @@ abstract class _GameState<T extends GameWidget> extends State<T>
     final good = all.where((e) => e.ok).toList();
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
       _panel([
-        Center(
-            child: TweenAnimationBuilder<double>(
-                tween: Tween(begin: 0, end: total == 0 ? 0 : score / total),
-                duration: _ms(context, 800),
-                curve: Curves.easeOutCubic,
-                builder: (_, v, child) =>
-                    CustomPaint(painter: _RingPainter(v), child: child),
-                child: SizedBox.square(
-                    dimension: 118,
-                    child: Center(
-                        child: FittedBox(
-                            child: Padding(
-                                padding: const EdgeInsets.all(22),
-                                child: Text('$score / $total',
-                                    style: _title))))))),
+        crown(context) ??
+            Center(
+                child: TweenAnimationBuilder<double>(
+                    tween: Tween(begin: 0, end: total == 0 ? 0 : score / total),
+                    duration: _ms(context, 800),
+                    curve: Curves.easeOutCubic,
+                    builder: (_, v, child) =>
+                        CustomPaint(painter: _RingPainter(v), child: child),
+                    child: SizedBox.square(
+                        dimension: 118,
+                        child: Center(
+                            child: FittedBox(
+                                child: Padding(
+                                    padding: const EdgeInsets.all(22),
+                                    child: Text('$score / $total',
+                                        style: _title))))))),
         const SizedBox(height: 12),
         Semantics(
             header: true,
             child: Text(
-                total == 0
-                    ? 'Aucune réponse donnée'
-                    : score == total
-                        ? 'Sans faute !'
-                        : score * 2 >= total
-                            ? 'Tu progresses !'
-                            : 'Reprends les corrections, puis rejoue.',
+                closing ??
+                    (total == 0
+                        ? 'Aucune réponse donnée'
+                        : score == total
+                            ? 'Sans faute !'
+                            : score * 2 >= total
+                                ? 'Tu progresses !'
+                                : 'Reprends les corrections, puis rejoue.'),
                 style: _title)),
         const SizedBox(height: 6),
         Semantics(
@@ -434,6 +476,7 @@ abstract class _GameState<T extends GameWidget> extends State<T>
         const SizedBox(height: 6),
         Text(advice, style: _text)
       ], color: const Color(0xfff4f1ff)),
+      if (debrief(context) case final Widget extra) extra,
       for (final (heading, items) in [
         ('Erreurs corrigées', errors),
         ('Réussi', good)
@@ -513,6 +556,52 @@ class GamesHub extends StatefulWidget {
   State<GamesHub> createState() => _GamesHubState();
 }
 
+/// Vignette d’un jeu, inactive si [onTap] est nul.
+Widget _gameTile(_Art art, Widget words, VoidCallback? onTap,
+        {Color color = Colors.white}) =>
+    Material(
+        color: onTap != null ? color : const Color(0xfff2f2f6),
+        clipBehavior: Clip.antiAlias,
+        shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(22),
+            side: const BorderSide(color: edge)),
+        child: InkWell(
+            onTap: onTap,
+            child: Padding(
+                padding: const EdgeInsets.all(12),
+                child: Row(children: [
+                  SizedBox(
+                      width: 84,
+                      height: 84,
+                      child: Opacity(
+                          opacity: onTap != null ? 1 : .45,
+                          child: _GameArt(art, radius: 18))),
+                  const SizedBox(width: 14),
+                  Expanded(child: words)
+                ]))));
+
+List<Widget> _tileRows(List<Widget> tiles, bool wide) {
+  final step = wide ? 2 : 1;
+  return [
+    for (int i = 0; i < tiles.length; i += step)
+      Padding(
+          padding: const EdgeInsets.only(bottom: 12),
+          child: wide
+              ? IntrinsicHeight(
+                  child: Row(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                      Expanded(child: tiles[i]),
+                      const SizedBox(width: 12),
+                      Expanded(
+                          child: i + 1 < tiles.length
+                              ? tiles[i + 1]
+                              : const SizedBox())
+                    ]))
+              : tiles[i])
+  ];
+}
+
 typedef _Entry = ({
   _Art art,
   String name,
@@ -524,6 +613,27 @@ typedef _Entry = ({
 class _GamesHubState extends State<GamesHub> with _Session<GamesHub> {
   late final List<_Entry> course = _course();
   late final List<_Entry> maths = _maths();
+  List<Book> books = const [];
+
+  @override
+  void initState() {
+    super.initState();
+    _shelve();
+  }
+
+  /// La carte des livres n’apparaît que si un livre du niveau existe.
+  Future<void> _shelve() async {
+    final exam = study.exam, series = study.series;
+    if (exam.isEmpty) return;
+    try {
+      final all = await loadLibrary();
+      if (!mounted || ended) return;
+      setState(() => books = booksFor(all, exam, series));
+    } catch (_) {
+      // Sans livre lisible, les autres jeux restent proposés.
+    }
+  }
+
   bool get everything => widget.subject == 'Toutes les matières';
 
   List<_Entry> _course() {
@@ -630,27 +740,28 @@ class _GamesHubState extends State<GamesHub> with _Session<GamesHub> {
                 onPressed: () => play(fallback),
                 child: Text('Jouer plutôt à ${fallback.name}'))
         ]);
-    return Material(
-        color: open ? Colors.white : const Color(0xfff2f2f6),
-        clipBehavior: Clip.antiAlias,
-        shape: RoundedRectangleBorder(
-            borderRadius: BorderRadius.circular(22),
-            side: const BorderSide(color: edge)),
-        child: InkWell(
-            onTap: open ? () => play(e) : null,
-            child: Padding(
-                padding: const EdgeInsets.all(12),
-                child: Row(children: [
-                  SizedBox(
-                      width: 84,
-                      height: 84,
-                      child: Opacity(
-                          opacity: open ? 1 : .45,
-                          child: _GameArt(e.art, radius: 18))),
-                  const SizedBox(width: 14),
-                  Expanded(child: words)
-                ]))));
+    return _gameTile(e.art, words, open ? () => play(e) : null);
   }
+
+  Widget _shelf() => Padding(
+      padding: const EdgeInsets.only(top: 12),
+      child: _gameTile(
+          _Art.books,
+          Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text('Jouer avec les livres', style: _title.copyWith(fontSize: 18)),
+            const SizedBox(height: 4),
+            const Text(
+                'Cinq jeux chronométrés avec les questions, les méthodes et le vocabulaire de tes livres.',
+                style: _text)
+          ]), () {
+        if (ended) return;
+        Navigator.of(context).push(MaterialPageRoute<void>(
+            builder: (_) => BookGames(
+                books: books,
+                level: study.exam,
+                series: study.series,
+                subject: everything ? null : widget.subject)));
+      }, color: const Color(0xfff4f1ff)));
 
   Widget section(String heading, List<_Entry> entries, bool wide) {
     final fallback = [...course, ...maths].firstWhere((e) => e.missing == null);
@@ -658,27 +769,11 @@ class _GamesHubState extends State<GamesHub> with _Session<GamesHub> {
       ...entries.where((e) => e.missing == null),
       ...entries.where((e) => e.missing != null)
     ];
-    final step = wide ? 2 : 1;
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
       Padding(
           padding: const EdgeInsets.fromLTRB(2, 20, 2, 10),
           child: Semantics(header: true, child: Text(heading, style: _title))),
-      for (int i = 0; i < list.length; i += step)
-        Padding(
-            padding: const EdgeInsets.only(bottom: 12),
-            child: wide
-                ? IntrinsicHeight(
-                    child: Row(
-                        crossAxisAlignment: CrossAxisAlignment.stretch,
-                        children: [
-                        Expanded(child: tile(list[i], fallback)),
-                        const SizedBox(width: 12),
-                        Expanded(
-                            child: i + 1 < list.length
-                                ? tile(list[i + 1], fallback)
-                                : const SizedBox())
-                      ]))
-                : tile(list[i], fallback))
+      ..._tileRows([for (final e in list) tile(e, fallback)], wide)
     ]);
   }
 
@@ -701,6 +796,7 @@ class _GamesHubState extends State<GamesHub> with _Session<GamesHub> {
                                       crossAxisAlignment:
                                           CrossAxisAlignment.stretch,
                                       children: [
+                                        if (books.isNotEmpty) _shelf(),
                                         section(
                                             'Avec tes cours · ${widget.subject}',
                                             course,
