@@ -358,9 +358,9 @@
      "text": "Quel est le rôle d’une problématique ?",
      "points": 1,
      "options": [
-      "Donner la liste des dates",
+      "Donner la liste des dates à retenir",
       "Poser la question à laquelle le devoir répond",
-      "Résumer tout le cours"
+      "Résumer tout le cours avant de commencer le devoir"
      ],
      "answer": 1,
      "feedback": "Elle guide le plan : chaque partie apporte un élément de réponse."
@@ -436,7 +436,7 @@
      "text": "Que faire d’une statistique dont on ne connaît ni la source ni la date ?",
      "points": 1,
      "options": [
-      "La remplacer par un chiffre inventé",
+      "La remplacer par un chiffre plus récent, estimé de mémoire",
       "L’utiliser avec prudence en signalant ce manque",
       "La présenter comme certaine"
      ],
@@ -474,8 +474,8 @@
      "points": 2,
      "options": [
       "L’auteur a intérêt à montrer l’unanimité, il faut croiser avec d’autres sources",
-      "Le discours est forcément exact, car il est officiel",
-      "Le discours est forcément faux"
+      "Le discours est forcément exact, car un auteur officiel ne peut pas se tromper",
+      "Le discours est forcément faux, car il vient du pouvoir"
      ],
      "answer": 0,
      "feedback": "On n’écarte pas un document et on ne le croit pas aveuglément : on examine l’intérêt de son auteur."
@@ -988,8 +988,8 @@
      "text": "Pourquoi le Conseil de sécurité a-t-il souvent été bloqué pendant la guerre froide ?",
      "points": 1,
      "options": [
-      "L’ONU ne se réunissait plus",
-      "Les États africains disposaient du veto",
+      "L’ONU ne se réunissait plus depuis le blocus de Berlin",
+      "Les États africains y disposaient du veto",
       "Les États-Unis et l’URSS disposaient chacun du veto"
      ],
      "answer": 2,
@@ -1003,7 +1003,7 @@
      "points": 2,
      "options": [
       "Elle demande l’accord des membres permanents",
-      "Elle demande l’unanimité de tous les États",
+      "Elle demande l’unanimité de tous les États membres",
       "La Charte interdit toute révision"
      ],
      "answer": 0,
@@ -1017,8 +1017,8 @@
      "points": 1,
      "options": [
       "Des personnels fournis par des États pour une opération de l’ONU",
-      "Une armée permanente recrutée par l’ONU",
-      "Les soldats des seuls membres permanents"
+      "Une armée permanente recrutée et entraînée par l’ONU elle-même",
+      "Les soldats des seuls membres permanents du Conseil"
      ],
      "answer": 0,
      "feedback": "L’ONU n’a pas d’armée. Elle dépend des contributions de ses membres."
@@ -1478,7 +1478,7 @@
      "text": "Que propose le plan Marshall annoncé en 1947 ?",
      "points": 1,
      "options": [
-      "Le partage de l’Allemagne",
+      "Le partage de l’Allemagne en zones",
       "Une alliance militaire",
       "Une aide économique à l’Europe"
      ],
@@ -1538,7 +1538,7 @@
      "text": "Pourquoi parle-t-on de « l’équilibre de la terreur » ?",
      "points": 1,
      "options": [
-      "Un seul camp possède l’arme atomique",
+      "Un seul camp possède l’arme atomique et en menace l’autre",
       "Les deux camps ont supprimé leurs armes nucléaires",
       "Chaque camp peut détruire l’autre même après une attaque"
      ],
@@ -1554,7 +1554,7 @@
      "options": [
       "Le refus d’y intervenir par la force",
       "La construction du mur de Berlin",
-      "L’envoi de missiles à Cuba"
+      "L’envoi de missiles soviétiques à Cuba"
      ],
      "answer": 0,
      "feedback": "Sans la menace d’une intervention soviétique, ces régimes ne tiennent pas face aux contestations de 1989."
@@ -1566,9 +1566,9 @@
      "text": "Une source soviétique de 1962 présente les missiles de Cuba comme une aide défensive à un allié. Comment l’utiliser ?",
      "points": 1,
      "options": [
-      "Comme un document sans intérêt",
+      "Comme un document sans intérêt, car il est soviétique",
       "Comme un point de vue, à confronter à d’autres sources",
-      "Comme une preuve suffisante"
+      "Comme une preuve suffisante, puisqu’elle date de l’époque"
      ],
      "answer": 1,
      "feedback": "Une source officielle renseigne sur la justification avancée par un camp, pas sur l’ensemble des faits."
@@ -1973,7 +1973,7 @@
      "points": 1,
      "options": [
       "La création de l’OTAN",
-      "La création de l’OMC",
+      "La chute du mur de Berlin et l’unité allemande",
       "La disparition de l’URSS"
      ],
      "answer": 2,
@@ -1987,8 +1987,8 @@
      "points": 1,
      "options": [
       "La capacité d’influencer par l’attraction et la culture",
-      "Le montant de la dette",
-      "La puissance de l’armée"
+      "Le montant de la dette qu’un État peut rembourser",
+      "La capacité de contraindre un autre État par la force armée"
      ],
      "answer": 0,
      "feedback": "Cinéma, langue, universités ou valeurs peuvent convaincre sans contraindre."
@@ -2041,9 +2041,9 @@
      "text": "Que montre l’intervention américaine en Irak en 2003 ?",
      "points": 1,
      "options": [
-      "L’accord unanime du Conseil de sécurité",
+      "L’accord unanime du Conseil de sécurité sur l’emploi de la force",
       "Une grande force militaire, mais une forte contestation",
-      "La disparition de l’OTAN"
+      "La disparition de l’OTAN après la guerre"
      ],
      "answer": 1,
      "feedback": "Plusieurs grands États s’y opposent et l’instabilité persiste après la victoire militaire."
@@ -2066,7 +2066,7 @@
      "options": [
       "La CEDEAO",
       "L’Union africaine",
-      "L’UEMOA"
+      "La Ligue des États arabes"
      ],
      "answer": 1,
      "feedback": "L’Union africaine obtient un siège au sommet de New Delhi, en septembre 2023."
@@ -2078,8 +2078,8 @@
      "text": "Un tableau classe les pays selon leur seule production. Quelle critique est justifiée ?",
      "points": 1,
      "options": [
-      "Un tableau ne peut jamais servir en géographie",
-      "La production n’a aucun lien avec la puissance",
+      "Un tableau n’est jamais une preuve en géographie",
+      "La production d’un pays n’a aucun lien avec la puissance qu’il exerce ailleurs",
       "Il ignore la force militaire, la diplomatie et l’influence culturelle"
      ],
      "answer": 2,
@@ -2103,7 +2103,7 @@
      "options": [
       "Un réseau de bases et d’alliances militaires sans équivalent",
       "L’absence de toute autre puissance nucléaire",
-      "Un droit de vote double à l’Assemblée générale"
+      "Un droit de vote double à l’Assemblée générale des Nations unies"
      ],
      "answer": 0,
      "feedback": "D’autres États ont l’arme nucléaire, et chaque pays n’a qu’une voix à l’Assemblée générale."
@@ -2616,7 +2616,7 @@
      "text": "Pourquoi la Seconde Guerre mondiale renforce-t-elle les revendications ?",
      "points": 1,
      "options": [
-      "Les métropoles en sortent enrichies",
+      "Les métropoles en sortent plus riches et mieux armées qu’avant",
       "Des Africains ont combattu pour une liberté qu’on leur refusait",
       "Elle met fin aussitôt à l’indigénat et au travail forcé"
      ],
@@ -2644,7 +2644,7 @@
      "text": "Un rapport administratif de 1949 parle d’« agitateurs » pour désigner des militants. Que révèle ce mot ?",
      "points": 1,
      "options": [
-      "L’absence de revendication politique",
+      "L’absence de toute revendication politique chez eux",
       "Le nombre exact de militants",
       "Le point de vue hostile de l’administration"
      ],
@@ -3111,7 +3111,7 @@
      "points": 1,
      "options": [
       "Elle a voté « non » au référendum sur la Communauté",
-      "Elle a gagné une guerre contre la France",
+      "Elle a gagné une guerre de libération contre la France",
       "Elle a signé les accords d’Évian"
      ],
      "answer": 0,
@@ -3124,9 +3124,9 @@
      "text": "Quel critère distingue le mieux l’Algérie de la Côte d’Ivoire à l’époque coloniale ?",
      "points": 1,
      "options": [
-      "La puissance coloniale",
+      "La nationalité du colonisateur",
       "L’importance du peuplement européen",
-      "Le continent"
+      "Leur appartenance au continent africain"
      ],
      "answer": 1,
      "feedback": "Les deux territoires dépendent de la France et sont africains. Le nombre d’Européens est très différent."
@@ -3161,8 +3161,8 @@
      "text": "En 1959, la défense de la Côte d’Ivoire relève de la Communauté. Que peut-on en déduire ?",
      "points": 2,
      "options": [
-      "L’État est redevenu une colonie de 1893",
-      "L’État est totalement indépendant",
+      "L’État est redevenu une colonie, comme en 1893",
+      "L’État est totalement indépendant, car il a une constitution",
       "L’État est autonome mais sa souveraineté est incomplète"
      ],
      "answer": 2,
@@ -3175,9 +3175,9 @@
      "text": "Quelle phrase est la plus nuancée ?",
      "points": 1,
      "options": [
-      "L’Algérie n’a jamais négocié",
+      "L’Algérie a obtenu son indépendance par les armes, sans jamais négocier",
       "La voie ivoirienne est surtout négociée, malgré la répression de 1949-1950",
-      "La Côte d’Ivoire n’a connu aucune violence"
+      "La Côte d’Ivoire n’a connu aucune violence avant 1960"
      ],
      "answer": 1,
      "feedback": "Elle retient la tendance principale sans cacher les faits qui la compliquent."
@@ -3665,7 +3665,7 @@
      "text": "Que décide l’OUA au Caire en juillet 1964 ?",
      "points": 1,
      "options": [
-      "La fusion de tous les États",
+      "La fusion de tous les États en une fédération unique",
       "La création d’une monnaie unique",
       "Le respect des frontières héritées de la colonisation"
      ],
@@ -3679,8 +3679,8 @@
      "text": "Quel est l’objectif principal de la ZLECAf ?",
      "points": 1,
      "options": [
-      "Supprimer les langues nationales",
-      "Créer une armée unique",
+      "Remplacer les langues nationales",
+      "Créer une armée commune à tous les États africains",
       "Faciliter le commerce entre pays africains"
      ],
      "answer": 2,
@@ -3703,7 +3703,7 @@
      "points": 1,
      "options": [
       "Le respect durable du cessez-le-feu",
-      "Le nombre de discours prononcés",
+      "Le nombre de discours prononcés au sommet",
       "La photo de la signature"
      ],
      "answer": 0,
@@ -3718,7 +3718,7 @@
      "options": [
       "La suppression de la souveraineté des États",
       "Un droit d’intervention en cas de crimes graves",
-      "L’interdiction des organisations régionales"
+      "L’interdiction des organisations régionales comme la CEDEAO"
      ],
      "answer": 1,
      "feedback": "Génocide, crimes de guerre et crimes contre l’humanité peuvent justifier une intervention décidée par la Conférence."
@@ -3732,7 +3732,7 @@
      "options": [
       "Il réduit son autonomie de décision et d’action",
       "Il augmente le nombre de ses membres",
-      "Il supprime tous ses organes"
+      "Il oblige à supprimer une partie de ses organes"
      ],
      "answer": 0,
      "feedback": "Une mission qui dépend d’autres bailleurs peut s’arrêter ou être orientée par leurs choix."
@@ -4179,9 +4179,9 @@
      "text": "Que désigne la sécularisation ?",
      "points": 1,
      "options": [
-      "L’interdiction de toutes les religions",
+      "L’interdiction par l’État de toutes les religions et de leurs fêtes",
       "Le recul de l’influence des institutions religieuses sur la société",
-      "L’obligation d’avoir une religion"
+      "L’obligation pour chacun d’avoir une religion"
      ],
      "answer": 1,
      "feedback": "Les croyances peuvent rester vivantes alors que leur rôle dans l’organisation sociale diminue."
@@ -4235,7 +4235,7 @@
      "points": 1,
      "options": [
       "Un principe peut être appliqué longtemps après sa proclamation",
-      "Les femmes votaient avant 1789",
+      "Les femmes votaient avant 1789 et ont ensuite perdu ce droit",
       "Le principe d’égalité date de 1944"
      ],
      "answer": 0,
@@ -4271,7 +4271,7 @@
      "text": "Un conte en langue sénoufo est enregistré puis diffusé en ligne. Qu’est-ce qui change ?",
      "points": 1,
      "options": [
-      "La langue du conte",
+      "La langue employée par le conteur",
       "L’existence du conteur",
       "Le support et le public"
      ],
@@ -4300,7 +4300,7 @@
      "points": 2,
      "options": [
       "Prendre sa propre culture comme norme",
-      "Classer les cultures de la meilleure à la pire",
+      "Classer les cultures de la plus avancée à la plus en retard",
       "Comparer une même pratique avec des critères explicites"
      ],
      "answer": 2,
@@ -4774,7 +4774,7 @@
      "text": "Pourquoi l’État a-t-il créé le port de San-Pédro ?",
      "points": 1,
      "options": [
-      "Pour exporter le coton du Nord uniquement",
+      "Pour exporter uniquement le coton des régions du Nord",
       "Pour remplacer le port d’Abidjan, fermé",
       "Pour développer le Sud-Ouest et soulager Abidjan"
      ],
@@ -4826,9 +4826,9 @@
      "text": "Le tertiaire domine la production, mais une grande partie des actifs est agricole. Comment l’expliquer ?",
      "points": 1,
      "options": [
-      "L’agriculture ne produit rien",
+      "L’agriculture produit seulement pour la famille, sans rien vendre",
       "La valeur produite par actif est plus faible dans l’agriculture",
-      "Le tertiaire n’emploie personne"
+      "Le tertiaire n’emploie presque personne"
      ],
      "answer": 1,
      "feedback": "Part de la production et part de l’emploi sont deux mesures différentes."
@@ -5203,8 +5203,8 @@
      "text": "Que mesure la croissance économique ?",
      "points": 1,
      "options": [
-      "Le nombre d’écoles",
-      "Le niveau de bonheur",
+      "Le nombre d’écoles et d’hôpitaux ouverts",
+      "L’amélioration du bien-être",
       "L’augmentation de la production"
      ],
      "answer": 2,
@@ -5313,7 +5313,7 @@
      "text": "Quel indicateur vérifie le mieux une politique de transformation locale de l’anacarde ?",
      "points": 1,
      "options": [
-      "La superficie totale du pays",
+      "La superficie totale des plantations d’anacardiers",
       "Le nombre de discours sur l’industrie",
       "La part des noix transformées dans le pays"
      ],
@@ -5327,9 +5327,9 @@
      "text": "Pourquoi la diversification des exportations réduit-elle un risque ?",
      "points": 2,
      "options": [
-      "Elle fixe les prix mondiaux",
+      "Elle permet au pays de fixer lui-même les prix sur le marché mondial",
       "La baisse d’un prix peut être compensée par d’autres produits",
-      "Elle supprime toute concurrence"
+      "Elle supprime toute concurrence étrangère"
      ],
      "answer": 1,
      "feedback": "Les recettes ne dépendent plus d’un seul marché."
@@ -5844,7 +5844,7 @@
      "points": 1,
      "options": [
       "Des emplois passent de l’industrie au tertiaire",
-      "Des emplois passent du tertiaire au primaire",
+      "Des emplois passent du tertiaire au secteur primaire",
       "Aucun changement de classement"
      ],
      "answer": 0,
@@ -5871,9 +5871,9 @@
      "text": "Pourquoi le parc nucléaire ne supprime-t-il pas la dépendance énergétique de la France ?",
      "points": 2,
      "options": [
-      "La France exporte tout son pétrole",
+      "La France exporte tout le pétrole qu’elle extrait de son sous-sol et doit donc en racheter",
       "Il produit de l’électricité, mais les transports utilisent encore beaucoup de pétrole importé",
-      "Il ne produit aucune électricité"
+      "Il ne produit qu’une électricité destinée aux pays voisins"
      ],
      "answer": 1,
      "feedback": "L’électricité n’est qu’une partie de l’énergie consommée, et l’uranium est lui aussi importé."
@@ -6375,7 +6375,7 @@
      "options": [
       "Une union de huit pays utilisant le franc CFA",
       "La banque centrale du Nigeria",
-      "La force militaire de la CEDEAO"
+      "La force militaire d’interposition de la CEDEAO"
      ],
      "answer": 0,
      "feedback": "Elle est créée en 1994 et coexiste avec la CEDEAO."
@@ -6389,7 +6389,7 @@
      "options": [
       "Une armée commune",
       "Un tarif extérieur commun",
-      "Une langue commune"
+      "Une langue officielle commune"
      ],
      "answer": 1,
      "feedback": "Les membres appliquent alors les mêmes droits aux produits venus de l’extérieur."
@@ -6419,8 +6419,8 @@
      "text": "Pourquoi des économies qui exportent surtout des produits bruts semblables échangent-elles peu entre elles ?",
      "points": 1,
      "options": [
-      "Elles n’ont pas de frontière commune",
-      "Elles interdisent le commerce",
+      "Elles n’ont pas de frontière commune ni de port",
+      "Elles interdisent par la loi tout commerce entre voisins",
       "Elles ont peu de produits complémentaires à se vendre"
      ],
      "answer": 2,
@@ -6433,7 +6433,7 @@
      "text": "Les droits de douane sont supprimés, mais le prix d’un produit baisse peu. Quelle cause est la plus plausible ?",
      "points": 2,
      "options": [
-      "Le produit a changé de nom",
+      "Le produit est devenu plus rare en changeant de nom",
       "Le transport et les délais restent coûteux",
       "Le tarif extérieur a disparu"
      ],
@@ -6456,8 +6456,8 @@
      "text": "Pourquoi une organisation économique intervient-elle dans des crises politiques ?",
      "points": 1,
      "options": [
-      "Le traité lui interdit de parler d’économie",
-      "Elle remplace les gouvernements",
+      "Le traité de Lagos lui interdit de s’occuper d’économie en temps de crise",
+      "Elle remplace les gouvernements élus",
       "L’insécurité bloque les échanges et déplace des populations"
      ],
      "answer": 2,
@@ -6842,7 +6842,7 @@
      "points": 1,
      "options": [
       "Afrique, Caraïbes, Pacifique",
-      "Accord commercial permanent",
+      "Association commerciale permanente",
       "Afrique, Chine, Pacifique"
      ],
      "answer": 0,
@@ -6888,7 +6888,7 @@
      "points": 1,
      "options": [
       "Aucun produit n’est taxé dans le monde",
-      "Les pays ACP ouvrent leur marché sans contrepartie",
+      "Les pays ACP ouvrent leur marché sans aucune contrepartie",
       "L’Europe ouvre son marché sans exiger la même ouverture"
      ],
      "answer": 2,
@@ -6911,8 +6911,8 @@
      "points": 1,
      "options": [
       "Elles désavantageaient d’autres pays en développement",
-      "Elles interdisaient tout commerce",
-      "Elles profitaient seulement aux États-Unis"
+      "Elles interdisaient tout commerce avec l’Europe",
+      "Elles profitaient seulement aux entreprises des États-Unis"
      ],
      "answer": 0,
      "feedback": "Des producteurs d’Amérique latine, par exemple de bananes, contestaient ce traitement différent."
@@ -6958,8 +6958,8 @@
      "points": 1,
      "options": [
       "Elle a financé des projets et ouvert un marché, sans transformer assez les économies",
-      "Elle a résolu tous les problèmes du Sud",
-      "Elle n’a eu aucun effet"
+      "Elle a résolu tous les problèmes du Sud grâce aux conventions et aux fonds européens",
+      "Elle n’a eu aucun effet, ni commercial ni politique"
      ],
      "answer": 0,
      "feedback": "Un bilan nuancé présente des résultats et leurs limites."
