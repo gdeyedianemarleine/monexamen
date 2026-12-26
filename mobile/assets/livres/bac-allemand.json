@@ -1,0 +1,3780 @@
+{
+ "schema": 1,
+ "level": "BAC",
+ "subject": "Allemand",
+ "title": "Allemand · Terminale",
+ "chapters": [
+  {
+   "id": "bac-allemand-klimaschutz",
+   "title": "Klima und CO₂: proposer et poser une condition",
+   "theme": "S’engager et discuter de l’environnement",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "G1",
+    "G2",
+    "GC2"
+   ],
+   "refs": [
+    "D01-P15-01"
+   ],
+   "lessons": [
+    "Révision · Klimaschutz als Bedingung formulieren",
+    "Klimaschutz • proposer une mesure avec man"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Expliquer",
+     "contenu": "en allemand le lien entre émissions de CO₂ et climat"
+    },
+    {
+     "verbe": "Formuler",
+     "contenu": "une condition réelle ou irréelle avec wenn"
+    },
+    {
+     "verbe": "Employer",
+     "contenu": "man, es et le passif pour une formulation impersonnelle"
+    },
+    {
+     "verbe": "Proposer",
+     "contenu": "des mesures et leurs conséquences"
+    }
+   ],
+   "situation": "Un lycée d’Abidjan et un lycée de Fribourg rédigent ensemble une charte pour réduire leurs émissions de CO₂. Il ne s’agit pas d’accuser quelqu’un, mais de dire ce que l’on peut faire et ce qui arrivera si l’on agit. Quelles tournures allemandes conviennent à ce ton collectif ?",
+   "sections": [
+    {
+     "title": "Lire un texte : Was kann man tun?",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "Was kann man tun?",
+       "text": "Autos, Fabriken und viele Kraftwerke stoßen CO₂ aus. Dieses Gas bleibt lange in der Atmosphäre und trägt dazu bei, dass die Erde wärmer wird. Auch in Westafrika spürt man die Folgen: An manchen Küsten geht der Strand zurück, und Bauern klagen über unregelmäßigen Regen. In unserer Schule wurde deshalb eine Umweltgruppe gegründet. Es wird viel diskutiert, aber es wird auch gehandelt. Wenn man das Licht ausschaltet, spart man Strom. Wenn wir gemeinsam mit dem Bus fahren, brauchen wir weniger Benzin. « Wenn ich Bürgermeisterin wäre, würde ich mehr Bäume pflanzen und sichere Radwege bauen », sagt Aminata. Es ist wichtig, dass jeder mitmacht."
+      },
+      {
+       "type": "p",
+       "text": "Le texte emploie trois tournures sans agent précis : man (on), es ist wichtig, dass… (il est important que) et le passif (wurde gegründet, es wird diskutiert). Aminata, elle, imagine une situation irréelle : wenn ich … wäre, würde ich…"
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique du climat",
+       "rows": [
+        [
+         "Deutsch",
+         "Français",
+         "Beispiel"
+        ],
+        [
+         "der Klimawandel",
+         "le changement climatique",
+         "Der Klimawandel betrifft uns alle."
+        ],
+        [
+         "ausstoßen (stößt aus)",
+         "émettre, rejeter",
+         "Autos stoßen CO₂ aus."
+        ],
+        [
+         "die Folge, die Folgen",
+         "la conséquence",
+         "Die Folgen sind schwer."
+        ],
+        [
+         "der Strom",
+         "l’électricité ; le courant",
+         "Wir sparen Strom."
+        ],
+        [
+         "verbrauchen",
+         "consommer (une ressource)",
+         "Man verbraucht viel Wasser."
+        ],
+        [
+         "erneuerbare Energien",
+         "les énergies renouvelables",
+         "Die Sonne liefert erneuerbare Energie."
+        ],
+        [
+         "der Müll",
+         "les déchets",
+         "Man trennt den Müll."
+        ],
+        [
+         "die Umwelt schützen",
+         "protéger l’environnement",
+         "Wir schützen die Umwelt."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Verbrauchen s’emploie pour une ressource que l’on consomme (Strom, Wasser) ; brauchen signifie « avoir besoin de ». Un préfixe change le sens."
+      },
+      {
+       "type": "figure",
+       "text": "Des émissions aux conséquences, dans l’ordre du texte.",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Man verbrennt Öl, Gas oder Kohle"
+         },
+         {
+          "label": "CO₂ gelangt in die Atmosphäre"
+         },
+         {
+          "label": "Die Erde wird wärmer"
+         },
+         {
+          "label": "Das Klima verändert sich"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : la condition",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Condition réelle et condition irréelle",
+       "rows": [
+        [
+         "Type",
+         "Avec wenn",
+         "Proposition principale"
+        ],
+        [
+         "Réelle",
+         "présent : Wenn man Strom spart,",
+         "présent ou futur : schützt man das Klima."
+        ],
+        [
+         "Irréelle au présent",
+         "subjonctif II : Wenn ich Zeit hätte,",
+         "würde + infinitif : würde ich mitmachen."
+        ],
+        [
+         "Irréelle au passé",
+         "hätte / wäre + participe II : Wenn wir gespart hätten,",
+         "hätte / wäre + participe II : hätten wir weniger bezahlt."
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Les formes utiles du subjonctif II",
+       "rows": [
+        [
+         "Infinitif",
+         "ich, er, sie, es",
+         "wir, sie, Sie"
+        ],
+        [
+         "sein",
+         "wäre",
+         "wären"
+        ],
+        [
+         "haben",
+         "hätte",
+         "hätten"
+        ],
+        [
+         "werden",
+         "würde",
+         "würden"
+        ],
+        [
+         "können",
+         "könnte",
+         "könnten"
+        ],
+        [
+         "müssen",
+         "müsste",
+         "müssten"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Construire une phrase avec wenn",
+       "items": [
+        "Décide si la condition est réelle (indicatif) ou imaginaire (subjonctif II).",
+        "Dans la proposition avec wenn, place le verbe conjugué à la fin.",
+        "Mets une virgule.",
+        "Si wenn ouvre la phrase, commence la principale par son verbe conjugué.",
+        "À l’irréel, emploie würde + infinitif, sauf avec sein, haben et les verbes de modalité."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Imaginer une situation",
+       "text": "Bilde einen irrealen Satz: « Ich habe kein Geld. Ich kaufe keine Solarlampe. »",
+       "items": [
+        "La situation réelle est négative ; l’hypothèse la renverse.",
+        "Avoir au subjonctif II : hätte. Il se place à la fin.",
+        "La principale commence par würde, l’infinitif ferme la phrase.",
+        "Antwort: Wenn ich Geld hätte, würde ich eine Solarlampe kaufen."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Wenn … würde est lourd avec sein et haben : écris Wenn ich reich wäre, plutôt que « Wenn ich reich sein würde »."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : parler sans désigner personne",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Trois tournures",
+       "rows": [
+        [
+         "Tournure",
+         "Construction",
+         "Exemple"
+        ],
+        [
+         "man",
+         "verbe à la 3e personne du singulier",
+         "Man kann Wasser sparen."
+        ],
+        [
+         "es + verbe ou adjectif",
+         "Es ist nötig, … zu / dass…",
+         "Es ist nötig, Strom zu sparen."
+        ],
+        [
+         "passif",
+         "werden + participe II",
+         "Der Müll wird getrennt."
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Transformer une phrase avec man au passif",
+       "items": [
+        "L’accusatif de la phrase active devient sujet au nominatif.",
+        "Conjugue werden avec ce nouveau sujet et au même temps.",
+        "Mets le verbe au participe II, à la fin.",
+        "Man disparaît ; ne le remplace pas par « von man »."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Transformer",
+       "text": "Setz ins Passiv: « Man trennt den Müll. »",
+       "items": [
+        "Den Müll (accusatif) devient der Müll (nominatif).",
+        "Trennt est au présent : wird … getrennt.",
+        "Antwort: Der Müll wird getrennt."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Man est toujours sujet. À l’accusatif, on emploie einen, au datif einem : Das hilft einem."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : proposer une mesure",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "Auf Deutsch"
+        ],
+        [
+         "Proposer",
+         "Man könnte Bäume pflanzen. / Ich schlage vor, dass wir…"
+        ],
+        [
+         "Souligner une nécessité",
+         "Es ist notwendig, dass…"
+        ],
+        [
+         "Exprimer une conséquence",
+         "Dadurch spart man Energie. / Deshalb…"
+        ],
+        [
+         "Approuver",
+         "Das ist ein guter Vorschlag."
+        ],
+        [
+         "Émettre une réserve",
+         "Das wäre schön, aber es kostet viel Geld."
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Une réunion",
+       "text": "Die Umweltgruppe diskutiert.",
+       "items": [
+        "Aminata: Ich schlage vor, dass wir den Müll trennen.",
+        "Jonas: Das ist ein guter Vorschlag. Wer holt den Müll ab?",
+        "Aminata: Man könnte die Stadt fragen.",
+        "Jonas: Und wenn die Stadt nein sagt?",
+        "Aminata: Dann machen wir aus den Bioabfällen Kompost für den Schulgarten."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Écrire : une charte commune",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Rédiger une proposition argumentée",
+       "items": [
+        "Présente le problème en une ou deux phrases.",
+        "Propose deux mesures avec man kann ou man könnte.",
+        "Montre une conséquence avec wenn ou dadurch.",
+        "Formule un souhait avec wäre ou würde.",
+        "Conclus avec Es ist wichtig, dass…"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Schreib einen Vorschlag für deine Schule.",
+       "items": [
+        "In unserer Schule wird zu viel Papier weggeworfen.",
+        "Man könnte beide Seiten benutzen und alte Hefte sammeln.",
+        "Wenn jede Klasse einen Karton hätte, wäre das ganz einfach.",
+        "Dadurch würde man Papier und Geld sparen.",
+        "Es ist wichtig, dass alle mitmachen."
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Condition réelle : présent de l’indicatif ; condition irréelle : subjonctif II.",
+    "Wenn rejette le verbe à la fin ; la principale qui suit commence par son verbe.",
+    "Man est toujours sujet et demande la 3e personne du singulier.",
+    "Passif : werden conjugué + participe II à la fin.",
+    "Wäre, hätte, könnte s’emploient de préférence à würde + infinitif."
+   ],
+   "glossaire": [
+    {
+     "mot": "Klimawandel",
+     "sens": "Changement climatique."
+    },
+    {
+     "mot": "Konjunktiv II",
+     "sens": "Mode de l’irréel, du souhait et de la politesse."
+    },
+    {
+     "mot": "Vorschlag",
+     "sens": "Proposition ; ich schlage vor."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "allemand-klimaschutz-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Ergänze: « Wenn ich Zeit ___, würde ich mitmachen. »",
+     "options": [
+      "hätte",
+      "habe",
+      "hatte"
+     ],
+     "feedback": "Würde annonce l’irréel : subjonctif II de haben, avec tréma. Hatte est le prétérit.",
+     "answer": 0
+    },
+    {
+     "id": "allemand-klimaschutz-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Conjugue können au présent : In der Schule ___ man Papier sparen.",
+     "answer": "kann",
+     "feedback": "Man demande la troisième personne du singulier : man kann."
+    },
+    {
+     "id": "allemand-klimaschutz-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "Dans « Man trennt den Müll », « man » désigne un homme précis.",
+     "answer": 1,
+     "feedback": "Man signifie « on ». L’homme se dit der Mann, avec majuscule et deux n."
+    },
+    {
+     "id": "allemand-klimaschutz-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Was bedeutet « der Klimawandel »?",
+     "options": [
+      "la protection de l’environnement",
+      "le changement climatique",
+      "la météo de la semaine"
+     ],
+     "feedback": "Wandel signifie « changement ». La protection de l’environnement se dit der Umweltschutz.",
+     "answer": 1
+    },
+    {
+     "id": "allemand-klimaschutz-5",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Setz ins Passiv: « Man pflanzt den Baum. »",
+     "options": [
+      "Den Baum wird gepflanzt.",
+      "Der Baum ist gepflanzt werden.",
+      "Der Baum wird gepflanzt."
+     ],
+     "feedback": "L’accusatif den Baum devient le sujet der Baum ; werden + participe II.",
+     "answer": 2
+    },
+    {
+     "id": "allemand-klimaschutz-6",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec werden au présent : Hier ___ viele Bäume gepflanzt.",
+     "answer": "werden",
+     "feedback": "Le sujet viele Bäume est au pluriel : werden."
+    },
+    {
+     "id": "allemand-klimaschutz-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "Dans « Wenn es regnet, bleiben wir hier », le verbe « bleiben » vient juste après la virgule.",
+     "answer": 0,
+     "feedback": "La subordonnée occupe la première place ; le verbe conjugué de la principale suit immédiatement."
+    },
+    {
+     "id": "allemand-klimaschutz-8",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Welche Maßnahme spart Strom?",
+     "options": [
+      "das Licht ausschalten",
+      "das Fenster putzen",
+      "mehr Lampen für das Haus kaufen"
+     ],
+     "feedback": "Das Licht ausschalten signifie « éteindre la lumière ». Strom désigne ici l’électricité.",
+     "answer": 0
+    },
+    {
+     "id": "allemand-klimaschutz-9",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Conjugue sein au subjonctif II : Wenn ich Bürgermeister ___, würde ich Radwege bauen.",
+     "answer": "wäre",
+     "feedback": "Hypothèse irréelle : ich wäre, avec tréma."
+    },
+    {
+     "id": "allemand-klimaschutz-10",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Welcher Satz drückt eine irreale Bedingung in der Vergangenheit aus?",
+     "options": [
+      "Wenn wir sparen, bezahlen wir weniger.",
+      "Wenn wir früher gespart hätten, hätten wir weniger bezahlt.",
+      "Wenn wir mehr sparen würden, würden wir viel weniger bezahlen."
+     ],
+     "feedback": "Hätten + participe II dans les deux propositions renvoie à un passé qui ne peut plus changer.",
+     "answer": 1
+    },
+    {
+     "id": "allemand-klimaschutz-11",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Eine Schule verbraucht 800 Kilowattstunden im Monat. Sie will 25 % sparen. Wie viele Kilowattstunden spart sie im Monat? Écris le nombre en chiffres.",
+     "answer": "200",
+     "feedback": "25 % de 800 = 800 ÷ 4 = 200 kWh."
+    },
+    {
+     "id": "allemand-klimaschutz-12",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Verbinde: « Es ist wichtig. Alle machen mit. »",
+     "options": [
+      "Es ist wichtig, dass alle machen mit.",
+      "Es ist wichtig, dass mitmachen alle.",
+      "Es ist wichtig, dass alle mitmachen."
+     ],
+     "feedback": "Dass rejette le verbe à la fin ; le verbe séparable se réunit alors : mitmachen.",
+     "answer": 2
+    },
+    {
+     "id": "allemand-klimaschutz-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Schreib etwa 100 Wörter: Schlage drei Maßnahmen für den Klimaschutz in deinem Viertel vor. Benutze « man », einen Passivsatz und einen irrealen Wenn-Satz.",
+     "solution": [
+      "In meinem Viertel wird viel Müll verbrannt. Das ist schlecht für die Luft und für das Klima.",
+      "Man könnte den Müll trennen und aus Bioabfällen Kompost machen.",
+      "Außerdem könnte man neben der Straße Bäume pflanzen.",
+      "Wenn es mehr Busse gäbe, würden weniger Leute mit dem Auto fahren.",
+      "Dadurch würde man Benzin sparen.",
+      "Es ist wichtig, dass die Nachbarn und die Stadt zusammenarbeiten.",
+      "Vérifie : wird … verbrannt, man könnte, wenn es … gäbe, würden … fahren."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 60,
+    "contexte": "Lies den Text. Die Schule und die Zahlen sind erfunden. « Am Gymnasium Sankt Anna wurde im Januar ein Projekt gestartet. Vorher verbrauchte die Schule jeden Monat 1000 Kilowattstunden Strom. In jeder Klasse gibt es jetzt eine Person, die in der Pause das Licht ausschaltet. Alte Lampen wurden ersetzt. Im März wurden nur noch 700 Kilowattstunden verbraucht. „Wenn wir mehr Geld hätten, würden wir Solarzellen kaufen“, sagt der Direktor. Einige Schüler finden das Projekt langweilig. Aber die meisten sind stolz. »",
+    "questions": [
+     {
+      "text": "Antworte in ganzen Sätzen: a) Wann wurde das Projekt gestartet? b) Was macht die verantwortliche Person in jeder Klasse? c) Um wie viel Prozent ist der Verbrauch gesunken?",
+      "points": 5,
+      "solution": [
+       "a) Es wurde im Januar gestartet.",
+       "b) Sie schaltet in der Pause das Licht aus.",
+       "c) 1000 − 700 = 300 ; 300 ÷ 1000 = 30 %. Der Verbrauch ist um 30 Prozent gesunken.",
+       "Barème : 1 point pour a, 2 pour b, 2 pour c."
+      ]
+     },
+     {
+      "text": "Hat die Schule schon Solarzellen? Begründe mit der Form des Verbs.",
+      "points": 3,
+      "solution": [
+       "Nein. Der Direktor sagt « Wenn wir mehr Geld hätten, würden wir … kaufen ».",
+       "Hätten et würden sont au subjonctif II : la situation est irréelle."
+      ]
+     },
+     {
+      "text": "Forme um: a) Man ersetzt die Lampen. (Passiv) b) Ich bin nicht reich. Ich kaufe kein Elektroauto. (Wenn…) c) Man spart Wasser. (Es ist wichtig, … zu …) d) Es regnet nicht. Die Bauern sind nicht froh. (Wenn…)",
+      "points": 4,
+      "solution": [
+       "a) Die Lampen werden ersetzt.",
+       "b) Wenn ich reich wäre, würde ich ein Elektroauto kaufen.",
+       "c) Es ist wichtig, Wasser zu sparen.",
+       "d) Wenn es regnen würde, wären die Bauern froh."
+      ]
+     },
+     {
+      "text": "Schreib etwa 130 Wörter: « Der Klimaschutz ist die Aufgabe der Politiker, nicht der Jugendlichen. » Was meinst du?",
+      "points": 8,
+      "solution": [
+       "Exemple : Viele Leute sagen, dass nur Politiker das Klima schützen können. Ich bin nicht ganz dieser Meinung. Natürlich haben Politiker mehr Macht. Sie können Gesetze machen und erneuerbare Energien fördern. Wenn es überall gute Busse gäbe, würden viele Menschen ihr Auto zu Hause lassen. Aber auch Jugendliche können etwas tun. In unserer Schule wird zum Beispiel das Licht in jeder Pause ausgeschaltet. Das ist nur ein kleiner Schritt, aber er zeigt, dass Veränderung möglich ist. Außerdem lernen Kinder von ihren älteren Geschwistern. Man darf den Jugendlichen jedoch nicht die ganze Verantwortung geben, denn sie besitzen keine Fabriken. Meiner Meinung nach müssen alle zusammenarbeiten. Es ist wichtig, dass Politiker handeln und dass Bürger mitmachen. Wenn jeder nur auf die anderen wartet, passiert nichts.",
+       "Barème : argumentation 3, grammaire et place du verbe 3, lexique et orthographe 2."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bac-allemand-umwelt-mediation",
+   "title": "Umweltgespräch: relatives et premiers pas de médiation",
+   "theme": "S’engager et discuter de l’environnement",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "G1",
+    "G2",
+    "GC2"
+   ],
+   "refs": [
+    "D01-P15-01"
+   ],
+   "lessons": [
+    "Wer, wen, wem • identifier le rôle dans une relative"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Préciser",
+     "contenu": "un nom avec une proposition relative"
+    },
+    {
+     "verbe": "Choisir",
+     "contenu": "le pronom relatif selon le genre, le nombre et le cas"
+    },
+    {
+     "verbe": "Transmettre",
+     "contenu": "l’essentiel d’un message d’une langue à l’autre"
+    },
+    {
+     "verbe": "Écouter",
+     "contenu": "deux points de vue et formuler un compromis"
+    }
+   ],
+   "situation": "Un entrepreneur germanophone veut construire un hôtel près d’une lagune. Des pêcheurs, qui parlent français, s’inquiètent. Un élève du lycée de Jacqueville sert d’intermédiaire entre les deux. Son rôle : transmettre fidèlement, sans donner raison à l’un ni à l’autre. Comment fait-on ?",
+   "sections": [
+    {
+     "title": "Lire un texte : Das Hotel an der Lagune",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "Das Hotel an der Lagune",
+       "text": "Herr Vogt ist ein Unternehmer, der ein Hotel bauen möchte. Der Platz, den er gewählt hat, liegt direkt an der Lagune. Die Fischer, denen das Ufer wichtig ist, machen sich Sorgen. Djibril, dessen Vater Fischer ist, spricht Deutsch und Französisch. Er übersetzt und vermittelt. « Die Fischer sagen, dass sie Angst um ihre Arbeit haben », erklärt er. « Sie haben nichts gegen Gäste, die die Natur respektieren. » Herr Vogt antwortet: « Ich verstehe das. Das Ufer, an dem die Boote liegen, bleibt frei. Und ich suche Leute, mit denen ich zusammenarbeiten kann. » Am Ende wird ein Plan gezeichnet, dem alle zustimmen."
+      },
+      {
+       "type": "p",
+       "text": "Djibril ne dit pas ce qu’il pense. Il commence par « Die Fischer sagen, dass… » : le destinataire sait toujours à qui appartient l’opinion. C’est la première règle de la médiation."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique de la médiation et de l’environnement",
+       "rows": [
+        [
+         "Deutsch",
+         "Français",
+         "Beispiel"
+        ],
+        [
+         "vermitteln",
+         "servir d’intermédiaire",
+         "Djibril vermittelt zwischen den Gruppen."
+        ],
+        [
+         "der Vermittler, die Vermittlerin",
+         "le médiateur, la médiatrice",
+         "Der Vermittler bleibt neutral."
+        ],
+        [
+         "das Ufer",
+         "la rive",
+         "Das Ufer ist schmutzig."
+        ],
+        [
+         "sich Sorgen machen um",
+         "s’inquiéter pour",
+         "Sie machen sich Sorgen um die Fische."
+        ],
+        [
+         "zustimmen + Dativ",
+         "approuver",
+         "Ich stimme dem Plan zu."
+        ],
+        [
+         "der Kompromiss",
+         "le compromis",
+         "Wir finden einen Kompromiss."
+        ],
+        [
+         "die Lösung",
+         "la solution",
+         "Das ist eine gute Lösung."
+        ],
+        [
+         "übersetzen",
+         "traduire",
+         "Er übersetzt den Satz."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Übersetzen, c’est traduire les mots ; vermitteln, c’est rendre le message compréhensible, en gardant l’essentiel et en l’adaptant au destinataire."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : la proposition relative",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les pronoms relatifs",
+       "rows": [
+        [
+         "Cas",
+         "Masculin",
+         "Féminin",
+         "Neutre",
+         "Pluriel"
+        ],
+        [
+         "Nominatif",
+         "der",
+         "die",
+         "das",
+         "die"
+        ],
+        [
+         "Accusatif",
+         "den",
+         "die",
+         "das",
+         "die"
+        ],
+        [
+         "Datif",
+         "dem",
+         "der",
+         "dem",
+         "denen"
+        ],
+        [
+         "Génitif",
+         "dessen",
+         "deren",
+         "dessen",
+         "deren"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Choisir le pronom relatif",
+       "items": [
+        "Trouve l’antécédent : il donne le genre et le nombre.",
+        "Trouve la fonction du pronom dans la relative : sujet, objet, datif, possession.",
+        "Combine les deux dans le tableau.",
+        "Après une préposition, garde le cas qu’elle demande : mit denen, für den.",
+        "Place une virgule avant la relative et le verbe conjugué à la fin."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Relier deux phrases",
+       "text": "Verbinde: « Das ist der Fischer. Ich habe ihm geholfen. »",
+       "items": [
+        "Antécédent : der Fischer, masculin singulier.",
+        "Ihm est au datif, car helfen demande le datif.",
+        "Masculin + datif : dem. Le verbe conjugué va à la fin.",
+        "Antwort: Das ist der Fischer, dem ich geholfen habe."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Le genre vient de l’antécédent, mais le cas vient de la relative. Dans « der Platz, den er gewählt hat », Platz est sujet de la principale, mais den est objet de gewählt."
+      },
+      {
+       "type": "tableau",
+       "title": "Wer, wen, wem en tête de phrase",
+       "rows": [
+        [
+         "Mot",
+         "Cas",
+         "Exemple"
+        ],
+        [
+         "wer",
+         "nominatif",
+         "Wer zuhört, versteht besser."
+        ],
+        [
+         "wen",
+         "accusatif",
+         "Wen man einlädt, den begrüßt man."
+        ],
+        [
+         "wem",
+         "datif",
+         "Wem man hilft, der ist dankbar."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : servir d’intermédiaire",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Transmettre un message en cinq gestes",
+       "items": [
+        "Écoute ou lis pour repérer qui parle, à qui et dans quel but.",
+        "Garde l’information utile au destinataire, laisse les détails.",
+        "Reformule simplement, sans traduire mot à mot.",
+        "Attribue chaque idée : Herr Vogt meint, dass… / Les pêcheurs disent que…",
+        "Vérifie la compréhension : Habe ich das richtig verstanden?"
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Les phrases du médiateur",
+       "rows": [
+        [
+         "Fonction",
+         "Auf Deutsch"
+        ],
+        [
+         "Attribuer un propos",
+         "Er sagt, dass… / Ihrer Meinung nach…"
+        ],
+        [
+         "Reformuler",
+         "Das bedeutet, dass… / Mit anderen Worten, …"
+        ],
+        [
+         "Vérifier",
+         "Meinen Sie, dass…?"
+        ],
+        [
+         "Chercher un accord",
+         "Könnten Sie sich vorstellen, …?"
+        ],
+        [
+         "Résumer l’accord",
+         "Wir sind uns einig, dass…"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "De français en allemand",
+       "text": "Un pêcheur dit : « On n’est pas contre l’hôtel, mais si les moteurs font du bruit la nuit, le poisson s’en va. » Rends l’essentiel à Herr Vogt.",
+       "items": [
+        "Qui parle ? Les pêcheurs. But : demander le calme la nuit.",
+        "Position : ils ne sont pas opposés à l’hôtel.",
+        "Raison : le bruit fait fuir les poissons.",
+        "Antwort: Die Fischer sind nicht gegen das Hotel. Sie bitten aber um Ruhe in der Nacht, weil der Lärm der Motoren die Fische vertreibt."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un médiateur n’ajoute ni menace ni promesse. Si une phrase est blessante, il transmet le problème, pas l’insulte."
+      }
+     ]
+    },
+    {
+     "title": "Écrire : résumer dans l’autre langue",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Écrire une note de médiation",
+       "items": [
+        "Indique la source et le sujet : In dem Text geht es um…",
+        "Donne deux ou trois informations utiles au lecteur.",
+        "Précise un mot propre au pays avec une relative : Attiéké ist ein Gericht, das…",
+        "Reste neutre et bref."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Expliquer un mot culturel",
+       "text": "Erkläre einer deutschen Freundin das Wort « attiéké ».",
+       "items": [
+        "Attiéké ist ein Gericht, das man aus Maniok macht.",
+        "Es ist eine Beilage, die gut zu Fisch passt.",
+        "Viele Menschen in der Elfenbeinküste, denen es schmeckt, essen es oft."
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Le pronom relatif prend le genre et le nombre de l’antécédent, mais le cas de sa fonction.",
+    "Datif pluriel : denen ; génitif : dessen, deren.",
+    "Dans la relative, le verbe conjugué est à la fin, après une virgule obligatoire.",
+    "Faire une médiation, c’est transmettre l’essentiel, attribuer les propos et rester neutre.",
+    "Un mot propre à une culture s’explique avec une relative simple."
+   ],
+   "glossaire": [
+    {
+     "mot": "Relativsatz",
+     "sens": "Proposition relative."
+    },
+    {
+     "mot": "Sprachmittlung",
+     "sens": "Médiation linguistique : transmettre un message dans une autre langue."
+    },
+    {
+     "mot": "Antécédent",
+     "sens": "Nom que reprend le pronom relatif."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "allemand-umwelt-mediation-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Ergänze: « Der Mann, ___ dort steht, ist Fischer. »",
+     "options": [
+      "der",
+      "den",
+      "dem"
+     ],
+     "feedback": "Le pronom est masculin et sujet de steht : nominatif, der.",
+     "answer": 0
+    },
+    {
+     "id": "allemand-umwelt-mediation-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec le pronom relatif : Das Boot, ___ dort liegt, ist alt. (das Boot)",
+     "answer": "das",
+     "feedback": "Boot est neutre singulier et le pronom est sujet de liegt."
+    },
+    {
+     "id": "allemand-umwelt-mediation-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "Dans une relative allemande, le verbe conjugué se place à la fin.",
+     "answer": 0,
+     "feedback": "La relative est une subordonnée : der Mann, der dort steht."
+    },
+    {
+     "id": "allemand-umwelt-mediation-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Was macht ein guter Vermittler?",
+     "options": [
+      "Er sagt nur seine eigene Meinung.",
+      "Er bleibt neutral.",
+      "Er verschweigt eine Seite."
+     ],
+     "feedback": "Le médiateur transmet les deux points de vue sans prendre parti.",
+     "answer": 1
+    },
+    {
+     "id": "allemand-umwelt-mediation-5",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec le pronom relatif : Der Platz, ___ er gewählt hat, liegt an der Lagune. (der Platz)",
+     "answer": "den",
+     "feedback": "Platz est masculin et le pronom est complément d’objet direct de gewählt : accusatif."
+    },
+    {
+     "id": "allemand-umwelt-mediation-6",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Ergänze: « Die Leute, mit ___ ich arbeite, sind nett. »",
+     "options": [
+      "den",
+      "die",
+      "denen"
+     ],
+     "feedback": "Mit + datif ; pluriel : denen. Den est l’article, pas le pronom relatif au datif pluriel.",
+     "answer": 2
+    },
+    {
+     "id": "allemand-umwelt-mediation-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "Le pronom relatif prend toujours le même cas que son antécédent.",
+     "answer": 1,
+     "feedback": "Il en prend le genre et le nombre. Le cas dépend de sa fonction dans la relative."
+    },
+    {
+     "id": "allemand-umwelt-mediation-8",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Verbinde: « Das ist die Frau. Ihr Sohn spricht Deutsch. »",
+     "options": [
+      "Das ist die Frau, deren Sohn Deutsch spricht.",
+      "Das ist die Frau, dessen Sohn Deutsch spricht.",
+      "Das ist die Frau, die Sohn Deutsch spricht."
+     ],
+     "feedback": "Possession avec un antécédent féminin : deren. Dessen vaut pour le masculin et le neutre.",
+     "answer": 0
+    },
+    {
+     "id": "allemand-umwelt-mediation-9",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec le pronom relatif : Das ist der Freund, ___ ich geholfen habe.",
+     "answer": "dem",
+     "feedback": "Helfen demande le datif ; antécédent masculin singulier : dem."
+    },
+    {
+     "id": "allemand-umwelt-mediation-10",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Ein Fischer sagt: « On veut bien discuter, mais pas le matin, on est en mer. » Welche Übertragung passt?",
+     "options": [
+      "Die Fischer wollen weder am Morgen noch am Abend sprechen, sie sind müde.",
+      "Die Fischer sind zu einem Gespräch bereit, aber nicht am Morgen.",
+      "Die Fischer sprechen jeden Morgen am Meer."
+     ],
+     "feedback": "Le message contient un accord et une contrainte d’horaire. Il faut garder les deux.",
+     "answer": 1
+    },
+    {
+     "id": "allemand-umwelt-mediation-11",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Complète avec wer, wen ou wem : ___ zuhört, versteht den Konflikt besser.",
+     "answer": "Wer",
+     "feedback": "Le pronom est sujet de zuhört : nominatif, wer."
+    },
+    {
+     "id": "allemand-umwelt-mediation-12",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Welche Erklärung für « le pagne » ist für eine deutsche Leserin am klarsten?",
+     "options": [
+      "Das ist ein Pagne, den man Pagne nennt.",
+      "Das ist ein Wort, das ich seit meiner Kindheit kenne.",
+      "Das ist ein bunter Stoff, aus dem man Kleider macht."
+     ],
+     "feedback": "Une bonne explication donne une catégorie connue (Stoff) et un usage. Aus demande le datif : aus dem.",
+     "answer": 2
+    },
+    {
+     "id": "allemand-umwelt-mediation-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Lis ce message français et résume-le en allemand pour Herr Vogt en 60 à 80 mots : « Nous acceptons l’hôtel si le chemin vers la rive reste ouvert. Nos enfants l’empruntent pour aller à l’école. Nous voudrions aussi que des jeunes du village soient embauchés. Pouvez-vous venir nous voir samedi ? »",
+     "solution": [
+      "Sehr geehrter Herr Vogt,",
+      "die Bewohner des Dorfes akzeptieren das Hotel unter einer Bedingung.",
+      "Der Weg, der zum Ufer führt, soll offen bleiben, weil ihn die Kinder als Schulweg benutzen.",
+      "Außerdem wünschen sich die Bewohner, dass junge Leute aus dem Dorf im Hotel arbeiten können.",
+      "Sie möchten Sie am Samstag treffen. Hätten Sie Zeit?",
+      "Mit freundlichen Grüßen",
+      "Vérifie : les quatre informations sont présentes, aucune opinion personnelle n’est ajoutée."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 60,
+    "contexte": "Lies den Text. Personen und Ort sind erfunden. « In Kobé gibt es einen Streit, der schon zwei Monate dauert. Die Jugendlichen, die seit Jahren auf dem alten Fußballplatz spielen, wollen dort weiterspielen. Eine Umweltgruppe möchte auf dem Platz Bäume pflanzen. Frau Bamba, deren Söhne Fußball lieben und die selbst in der Umweltgruppe ist, vermittelt. Sie hört beiden Seiten zu und fragt: „Was braucht ihr wirklich?“ Die Jugendlichen brauchen Platz, die Umweltgruppe braucht Schatten für die Kinder. Der Plan, den man jetzt gemeinsam zeichnet, sieht Bäume rund um das Spielfeld vor. »",
+    "questions": [
+     {
+      "text": "Antworte: a) Wie lange dauert der Streit schon? b) Was wollen die beiden Gruppen? c) Welche Lösung wird gefunden?",
+      "points": 5,
+      "solution": [
+       "a) Er dauert schon zwei Monate.",
+       "b) Die Jugendlichen wollen Fußball spielen; die Umweltgruppe möchte Bäume pflanzen.",
+       "c) Man pflanzt Bäume rund um das Spielfeld.",
+       "Barème : 1 point pour a, 2 pour b, 2 pour c."
+      ]
+     },
+     {
+      "text": "Verbinde mit einem Relativpronomen: a) Das ist der Platz. Er gehört der Stadt. b) Der Plan ist gut. Wir haben ihn gezeichnet. c) Die Kinder sind klein. Ich spiele mit ihnen. d) Frau Bamba hat eine Idee. Die Idee gefällt allen.",
+      "points": 4,
+      "solution": [
+       "a) Das ist der Platz, der der Stadt gehört.",
+       "b) Der Plan, den wir gezeichnet haben, ist gut.",
+       "c) Die Kinder, mit denen ich spiele, sind klein.",
+       "d) Frau Bamba hat eine Idee, die allen gefällt."
+      ]
+     },
+     {
+      "text": "Résume ce conflit en français, en trois phrases, pour un ami qui ne lit pas l’allemand.",
+      "points": 3,
+      "solution": [
+       "À Kobé, des jeunes et un groupe écologiste se disputent un terrain de football depuis deux mois.",
+       "Les uns veulent jouer, les autres veulent planter des arbres pour donner de l’ombre aux enfants.",
+       "Grâce à la médiation de Mme Bamba, ils prévoient de planter les arbres autour du terrain."
+      ]
+     },
+     {
+      "text": "Schreib einen Dialog (etwa 130 Wörter): Frau Bamba vermittelt zwischen Ali (Fußball) und Sarah (Umweltgruppe). Benutze drei Relativsätze.",
+      "points": 8,
+      "solution": [
+       "Exemple : Frau Bamba: Danke, dass ihr gekommen seid. Ali, was ist dein Problem? — Ali: Das ist der einzige Platz, auf dem wir spielen können. Die Straße ist zu gefährlich. — Frau Bamba: Du meinst also, dass ihr einen sicheren Ort braucht. Und du, Sarah? — Sarah: Die Kinder, die hier zuschauen, sitzen immer in der Sonne. Bäume würden Schatten geben. — Frau Bamba: Habe ich das richtig verstanden? Du brauchst nicht den ganzen Platz? — Sarah: Nein, nur den Rand. — Ali: Den Rand benutzen wir gar nicht! — Frau Bamba: Könntet ihr euch vorstellen, zusammen einen Plan zu machen? — Ali: Ja, wir helfen auch beim Pflanzen. — Sarah: Und wir suchen Bäume, die wenig Wasser brauchen. — Frau Bamba: Wir sind uns also einig. Am Samstag fangen wir an.",
+       "Barème : médiation neutre et progression 3, relatives et cas 3, lexique et orthographe 2."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bac-allemand-konflikte-schule",
+   "title": "Konflikte in der Schule: ordonner les faits au plus-que-parfait",
+   "theme": "Analyser des conflits puis des représentations sociales",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "G1",
+    "G2",
+    "GC2"
+   ],
+   "refs": [
+    "D01-P16-01"
+   ],
+   "lessons": [
+    "Konflikte in der Schule • proposer une médiation",
+    "Vor dem Gespräch • ordonner deux faits passés",
+    "Révision · Einen Konflikt zeitlich ordnen"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Analyser",
+     "contenu": "les causes et les étapes d’un conflit scolaire"
+    },
+    {
+     "verbe": "Former",
+     "contenu": "le prétérit et le plus-que-parfait"
+    },
+    {
+     "verbe": "Ordonner",
+     "contenu": "deux faits passés avec nachdem, bevor, als"
+    },
+    {
+     "verbe": "Conduire",
+     "contenu": "une médiation entre élèves"
+    }
+   ],
+   "situation": "Au lycée d’Odienné, deux amis ne se parlent plus. Chacun accuse l’autre d’avoir commencé. L’élève médiatrice doit reconstituer l’ordre exact des événements dans un rapport en allemand destiné à l’établissement partenaire. Quel temps montre qu’un fait a précédé un autre ?",
+   "sections": [
+    {
+     "title": "Lire un texte : Das verschwundene Heft",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "Das verschwundene Heft",
+       "text": "Am Montag kam es in der Klasse 12 zu einem Streit. Tarek warf Luc vor, sein Heft gestohlen zu haben. Luc wurde wütend und schrie ihn an. Danach sprachen die beiden drei Tage lang nicht miteinander. Am Donnerstag lud Mariam, die Streitschlichterin, beide zu einem Gespräch ein. Zuerst erzählte Tarek, was er gesehen hatte: Luc hatte in der Pause an seinem Tisch gestanden. Dann erklärte Luc, dass er dort nur seinen Stift gesucht hatte. Nachdem beide ihre Sicht dargestellt hatten, wurde es ruhig. Plötzlich klopfte es: Die Putzfrau hatte das Heft unter einem Schrank gefunden. Tarek entschuldigte sich. Er hatte Luc beschuldigt, bevor er ihn gefragt hatte."
+      },
+      {
+       "type": "p",
+       "text": "Le récit avance au prétérit (warf, wurde, sprachen, lud). Les faits antérieurs sont au plus-que-parfait (hatte gesehen, hatte gestanden, hatte gefunden). Sans ce décalage, on ne comprendrait plus qui a fait quoi en premier."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique du conflit",
+       "rows": [
+        [
+         "Deutsch",
+         "Français",
+         "Beispiel"
+        ],
+        [
+         "der Streit",
+         "la dispute",
+         "Der Streit dauert schon lange."
+        ],
+        [
+         "sich streiten",
+         "se disputer",
+         "Sie streiten sich oft."
+        ],
+        [
+         "beschuldigen",
+         "accuser",
+         "Er beschuldigt seinen Freund."
+        ],
+        [
+         "sich entschuldigen bei",
+         "s’excuser auprès de",
+         "Er entschuldigt sich bei Luc."
+        ],
+        [
+         "die Streitschlichterin",
+         "la médiatrice (scolaire)",
+         "Die Streitschlichterin hört zu."
+        ],
+        [
+         "wütend",
+         "furieux",
+         "Luc war wütend."
+        ],
+        [
+         "das Missverständnis",
+         "le malentendu",
+         "Es war ein Missverständnis."
+        ],
+        [
+         "sich versöhnen",
+         "se réconcilier",
+         "Am Ende versöhnen sie sich."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Beschuldigen (accuser) et sich entschuldigen (s’excuser) contiennent tous deux Schuld, la faute. Le préfixe et le pronom changent tout."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : prétérit et plus-que-parfait",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Le prétérit",
+       "rows": [
+        [
+         "Type",
+         "Formation",
+         "Exemples"
+        ],
+        [
+         "Faible",
+         "radical + -te",
+         "sagen → sagte, erzählen → erzählte"
+        ],
+        [
+         "Fort",
+         "changement de voyelle, sans -te",
+         "kommen → kam, sprechen → sprach, werfen → warf"
+        ],
+        [
+         "Mixte",
+         "changement + -te",
+         "denken → dachte, bringen → brachte"
+        ],
+        [
+         "Auxiliaires",
+         "à apprendre",
+         "sein → war, haben → hatte, werden → wurde"
+        ]
+       ]
+      },
+      {
+       "type": "formule",
+       "title": "Plus-que-parfait",
+       "text": "hatte ou war (prétérit) + participe II",
+       "items": [
+        "Er hatte das Heft gesucht.",
+        "Sie war nach Hause gegangen."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Situer deux faits",
+       "rows": [
+        [
+         "Conjonction",
+         "Sens",
+         "Temps habituels"
+        ],
+        [
+         "nachdem",
+         "après que",
+         "plus-que-parfait, puis prétérit"
+        ],
+        [
+         "bevor",
+         "avant que",
+         "prétérit dans les deux propositions, en général"
+        ],
+        [
+         "als",
+         "quand (fait unique du passé)",
+         "prétérit"
+        ],
+        [
+         "während",
+         "pendant que",
+         "même temps dans les deux propositions"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Ordonner deux faits passés",
+       "items": [
+        "Numérote les faits : 1 pour le plus ancien, 2 pour le suivant.",
+        "Mets le fait 1 au plus-que-parfait : hatte ou war selon le verbe.",
+        "Mets le fait 2 au prétérit.",
+        "Relie avec nachdem devant le fait 1 ; le verbe conjugué va à la fin de la subordonnée."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Relier deux événements",
+       "text": "Verbinde mit « nachdem »: « Die Schüler sprachen miteinander. Danach gingen sie nach Hause. »",
+       "items": [
+        "Fait 1 : parler. Sprechen forme son parfait avec haben : gesprochen hatten.",
+        "Fait 2 : rentrer, au prétérit : gingen.",
+        "Antwort: Nachdem die Schüler miteinander gesprochen hatten, gingen sie nach Hause."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Als et wenn : als pour un événement unique du passé (Als ich ankam, regnete es), wenn pour une répétition ou le présent et l’avenir (Immer wenn ich kam, …)."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : mener une médiation",
+     "blocks": [
+      {
+       "type": "figure",
+       "text": "Les étapes d’une médiation entre élèves.",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Regeln erklären"
+         },
+         {
+          "label": "Beide Seiten anhören"
+         },
+         {
+          "label": "Gefühle und Bedürfnisse nennen"
+         },
+         {
+          "label": "Lösungen sammeln"
+         },
+         {
+          "label": "Eine Vereinbarung schreiben"
+         }
+        ]
+       }
+      },
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "Auf Deutsch"
+        ],
+        [
+         "Poser une règle",
+         "Jeder darf ausreden. Niemand wird beleidigt."
+        ],
+        [
+         "Faire raconter",
+         "Was ist passiert? Wie hast du das erlebt?"
+        ],
+        [
+         "Parler de soi sans accuser",
+         "Ich war verletzt, weil…"
+        ],
+        [
+         "Reformuler",
+         "Du hast dich also ungerecht behandelt gefühlt?"
+        ],
+        [
+         "Chercher une issue",
+         "Was wünschst du dir von ihm?"
+        ],
+        [
+         "Conclure",
+         "Seid ihr mit dieser Lösung einverstanden?"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Du « tu » accusateur au « je »",
+       "text": "Forme um: « Du bist ein Lügner! Du hast mein Heft gestohlen! »",
+       "items": [
+        "Le reproche attaque la personne et affirme un fait non prouvé.",
+        "On exprime son sentiment et sa cause vérifiable.",
+        "Antwort: Ich war wütend, weil mein Heft nicht mehr da war und ich dich an meinem Tisch gesehen hatte."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Le médiateur ne juge pas et ne choisit pas la solution. Ce sont les deux élèves qui la proposent."
+      }
+     ]
+    },
+    {
+     "title": "Écrire : le compte rendu d’un conflit",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Rédiger un rapport neutre",
+       "items": [
+        "Présente les personnes, le lieu et la date.",
+        "Raconte les faits dans l’ordre au prétérit.",
+        "Marque l’antériorité au plus-que-parfait.",
+        "Attribue ce qui n’est pas vérifié : Laut Tarek… / Tarek sagte, dass…",
+        "Termine par l’accord trouvé."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Schreib einen Bericht über einen Streit im Sportunterricht.",
+       "items": [
+        "Am 3. März stritten sich zwei Schülerinnen in der Sporthalle.",
+        "Laut Eva hatte Ruth sie absichtlich gestoßen. Ruth sagte, dass sie ausgerutscht war.",
+        "Nachdem beide erzählt hatten, was passiert war, entschuldigte sich Ruth.",
+        "Sie vereinbarten, in Zukunft sofort miteinander zu sprechen."
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Plus-que-parfait : hatte ou war + participe II.",
+    "Nachdem + plus-que-parfait, puis prétérit dans la principale.",
+    "Als : fait unique du passé ; wenn : répétition, présent ou avenir.",
+    "Un message en « ich » exprime un besoin ; un reproche en « du » ferme le dialogue.",
+    "Dans un rapport, ce qui n’est pas prouvé est attribué avec laut ou sagte, dass."
+   ],
+   "glossaire": [
+    {
+     "mot": "Plusquamperfekt",
+     "sens": "Plus-que-parfait, temps de l’antériorité dans le passé."
+    },
+    {
+     "mot": "Streitschlichter",
+     "sens": "Élève ou adulte qui aide à régler une dispute."
+    },
+    {
+     "mot": "Vereinbarung",
+     "sens": "Accord conclu entre plusieurs personnes."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "allemand-konflikte-schule-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Ergänze: « Nachdem sie gegessen ___, gingen sie in die Schule. »",
+     "options": [
+      "hatten",
+      "haben",
+      "waren"
+     ],
+     "feedback": "Fait antérieur : plus-que-parfait. Essen se construit avec haben : gegessen hatten.",
+     "answer": 0
+    },
+    {
+     "id": "allemand-konflikte-schule-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Écris le prétérit de « kommen » : Gestern ___ er zu spät.",
+     "answer": "kam",
+     "feedback": "Kommen est un verbe fort : ich kam, er kam."
+    },
+    {
+     "id": "allemand-konflikte-schule-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« Als ich ankam, regnete es » raconte un événement unique du passé.",
+     "answer": 0,
+     "feedback": "Als s’emploie pour un fait qui s’est produit une seule fois dans le passé."
+    },
+    {
+     "id": "allemand-konflikte-schule-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Was bedeutet « das Missverständnis »?",
+     "options": [
+      "le mensonge",
+      "le malentendu",
+      "la réconciliation"
+     ],
+     "feedback": "Verständnis signifie compréhension ; miss- indique qu’elle est manquée.",
+     "answer": 1
+    },
+    {
+     "id": "allemand-konflikte-schule-5",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec hatte ou war : Sie ___ schon nach Hause gegangen, als ich anrief.",
+     "answer": "war",
+     "feedback": "Gehen se construit avec sein : plus-que-parfait war gegangen."
+    },
+    {
+     "id": "allemand-konflikte-schule-6",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Was passierte zuerst? « Tarek beschuldigte Luc, bevor er ihn gefragt hatte. »",
+     "options": [
+      "Tarek fragte Luc.",
+      "Luc beschuldigte Tarek.",
+      "Tarek beschuldigte Luc."
+     ],
+     "feedback": "Bevor signifie « avant que » : l’accusation vient avant la question.",
+     "answer": 2
+    },
+    {
+     "id": "allemand-konflikte-schule-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "Au prétérit, un verbe faible change de voyelle et ne prend pas -te.",
+     "answer": 1,
+     "feedback": "C’est le verbe fort qui change souvent de voyelle. Le verbe faible prend -te : sagte, machte."
+    },
+    {
+     "id": "allemand-konflikte-schule-8",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Écris le prétérit de « sprechen » : Die zwei Freunde ___ drei Tage nicht miteinander.",
+     "answer": "sprachen",
+     "feedback": "Sprechen → sprach ; pluriel : sprachen."
+    },
+    {
+     "id": "allemand-konflikte-schule-9",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Welcher Satz ist eine gute Ich-Botschaft?",
+     "options": [
+      "Ich war traurig, weil du mir nicht geantwortet hast.",
+      "Du antwortest mir nie, du bist wirklich unmöglich!",
+      "Ich finde, dass du ein Egoist bist."
+     ],
+     "feedback": "La phrase exprime un sentiment et une cause précise. « Ich finde, dass du… » reste un jugement sur la personne.",
+     "answer": 0
+    },
+    {
+     "id": "allemand-konflikte-schule-10",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Verbinde: « Ich hatte den Text gelesen. Dann schrieb ich die Antwort. »",
+     "options": [
+      "Nachdem ich hatte den Text gelesen, schrieb ich die Antwort.",
+      "Nachdem ich den Text gelesen hatte, schrieb ich die Antwort.",
+      "Nachdem ich den Text gelesen hatte, ich schrieb die Antwort."
+     ],
+     "feedback": "Hatte va à la fin de la subordonnée, puis le verbe principal suit la virgule.",
+     "answer": 1
+    },
+    {
+     "id": "allemand-konflikte-schule-11",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Complète avec als ou wenn : ___ ich sechs Jahre alt war, kam ich in die Schule.",
+     "answer": "Als",
+     "feedback": "Avoir six ans est une période unique du passé : als."
+    },
+    {
+     "id": "allemand-konflikte-schule-12",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Laut Tarek hatte Luc das Heft gestohlen. Später fand die Putzfrau das Heft unter einem Schrank. Was ist bewiesen?",
+     "options": [
+      "Luc hatte das Heft gestohlen.",
+      "Tarek hatte absichtlich gelogen, um Luc zu schaden.",
+      "Das Heft lag unter einem Schrank."
+     ],
+     "feedback": "Seule la découverte est établie. Tarek s’est trompé, ce qui n’est pas la même chose que mentir.",
+     "answer": 2
+    },
+    {
+     "id": "allemand-konflikte-schule-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Schreib einen Bericht (etwa 100 Wörter) über einen Konflikt zwischen zwei Freundinnen: Eine hat ein Geheimnis im Internet veröffentlicht. Benutze « nachdem », « als » und dreimal das Plusquamperfekt.",
+     "solution": [
+      "Am Freitag sprach Nora nicht mehr mit ihrer Freundin Linda.",
+      "Linda hatte im Internet ein Geheimnis veröffentlicht, das Nora ihr erzählt hatte.",
+      "Als Nora die Nachricht las, weinte sie.",
+      "Am Montag trafen sich die beiden mit einer Lehrerin.",
+      "Linda erklärte, dass sie nicht nachgedacht hatte.",
+      "Nachdem sie sich entschuldigt hatte, löschte sie die Nachricht.",
+      "Sie vereinbarten, solche Texte nie mehr ohne Erlaubnis zu teilen.",
+      "Vérifie : prétérit pour le récit, hatte + participe pour l’antériorité, als pour le fait unique."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 60,
+    "contexte": "Lies den Text. Die Geschichte ist erfunden. « Als Hamed neu in die Klasse kam, setzte sich niemand neben ihn. Er hatte vorher in einem kleinen Dorf gelebt und sprach mit einem anderen Akzent. Einige Schüler lachten. Hamed sagte nichts, aber er kam immer seltener zum Unterricht. Nachdem die Klassensprecherin das bemerkt hatte, besuchte sie ihn zu Hause. Dort erfuhr sie, dass Hamed in seinem Dorf Schachmeister gewesen war. Sie gründete einen Schachclub und bat Hamed, ihn zu leiten. Zwei Monate später hatten sich die Schüler, die gelacht hatten, bei ihm entschuldigt. »",
+    "questions": [
+     {
+      "text": "Antworte: a) Warum lachten einige Schüler? b) Wie reagierte Hamed? c) Was tat die Klassensprecherin? Nenne zwei Handlungen.",
+      "points": 5,
+      "solution": [
+       "a) Hamed sprach mit einem anderen Akzent.",
+       "b) Er sagte nichts und kam immer seltener zum Unterricht.",
+       "c) Sie besuchte ihn und gründete einen Schachclub.",
+       "Barème : 1 point pour a, 2 pour b, 2 pour c."
+      ]
+     },
+     {
+      "text": "Bringe die Ereignisse in die richtige Reihenfolge: (1) Besuch bei Hamed (2) Leben im Dorf (3) Entschuldigung der Schüler (4) Ankunft in der Klasse (5) Gründung des Clubs.",
+      "points": 3,
+      "solution": [
+       "2 – 4 – 1 – 5 – 3"
+      ]
+     },
+     {
+      "text": "Ergänze: a) Nachdem er (ankommen) ___, rief er mich an. b) Gestern (bringen) ___ sie mir das Buch. c) Als wir (essen, Präteritum) ___, klingelte das Telefon. d) Wir waren müde, weil wir lange (arbeiten, Plusquamperfekt) ___.",
+      "points": 4,
+      "solution": [
+       "a) angekommen war",
+       "b) brachte",
+       "c) aßen",
+       "d) gearbeitet hatten"
+      ]
+     },
+     {
+      "text": "Schreib etwa 130 Wörter: Wie kann eine Schule Konflikte friedlich lösen? Gib zwei Vorschläge und erzähl ein Beispiel im Präteritum.",
+      "points": 8,
+      "solution": [
+       "Exemple : In jeder Schule gibt es Konflikte. Meiner Meinung nach sind sie nicht das Problem, sondern die Gewalt. Erstens sollte es in jeder Klasse Streitschlichter geben. Sie hören beide Seiten an und bleiben neutral. Letztes Jahr stritten sich zwei Jungen in unserer Klasse. Einer hatte den anderen beleidigt, weil er ein Tor nicht gehalten hatte. Eine Mitschülerin lud beide zu einem Gespräch ein. Nachdem jeder seine Gefühle erklärt hatte, gaben sie sich die Hand. Zweitens sollte man lernen, Ich-Botschaften zu benutzen. Wer sagt: „Ich war verletzt“, wird besser verstanden als jemand, der schreit. Natürlich kann Mediation nicht alles lösen. Bei Gewalt müssen Erwachsene sofort helfen. Aber viele Streitigkeiten beginnen mit einem Missverständnis. Wenn man früh miteinander spricht, bleibt aus einem kleinen Streit kein großer Hass.",
+       "Barème : argumentation et exemple 3, temps du passé 3, lexique et orthographe 2."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bac-allemand-indirekte-rede",
+   "title": "Wer hat was gesagt? Rapporter des paroles au discours indirect",
+   "theme": "Analyser des conflits puis des représentations sociales",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "G1",
+    "G2",
+    "GC2"
+   ],
+   "refs": [
+    "D01-P16-01"
+   ],
+   "lessons": [
+    "Medien und Kultur • distinguer fait et opinion"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Rapporter",
+     "contenu": "une affirmation, une question et un ordre"
+    },
+    {
+     "verbe": "Employer",
+     "contenu": "le subjonctif I et ses remplaçants"
+    },
+    {
+     "verbe": "Distinguer",
+     "contenu": "un fait, une opinion et un propos rapporté"
+    },
+    {
+     "verbe": "Rédiger",
+     "contenu": "un article sans prendre parti"
+    }
+   ],
+   "situation": "Le journal scolaire de Bouna relate une dispute née d’une photo publiée sans autorisation. Le rédacteur n’a rien vu : il ne peut que rapporter ce que chacun affirme. En allemand, un mode verbal entier signale cette distance. Lequel ?",
+   "sections": [
+    {
+     "title": "Lire un texte : Ein Foto und drei Versionen",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "Ein Foto und drei Versionen",
+       "text": "Letzte Woche gab es an unserem Gymnasium Streit um ein Foto. Eine Schülerin erklärte, sie habe das Bild nur an zwei Freundinnen geschickt. Ihr Mitschüler behauptete dagegen, das Foto sei von ihr im Internet veröffentlicht worden. Er sagte, er sei sehr verletzt und könne nicht mehr ruhig zur Schule gehen. Die Klassenlehrerin fragte beide, ob sie zu einem Gespräch bereit seien. Der Direktor betonte, niemand dürfe Bilder von anderen ohne Erlaubnis zeigen. Er bat alle Schüler, das Foto zu löschen. Wer das Bild zuerst ins Netz gestellt hat, wissen wir nicht. Wir haben nur die Aussagen der Beteiligten."
+      },
+      {
+       "type": "p",
+       "text": "Le journaliste emploie habe, sei, könne, dürfe : ce sont des formes du subjonctif I. Elles signifient « voilà ce que dit la personne », sans garantir que c’est vrai. La dernière phrase, à l’indicatif, donne le seul constat du journal."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique de la parole et des médias",
+       "rows": [
+        [
+         "Deutsch",
+         "Français",
+         "Beispiel"
+        ],
+        [
+         "behaupten",
+         "affirmer, prétendre",
+         "Er behauptet das Gegenteil."
+        ],
+        [
+         "erklären",
+         "expliquer, déclarer",
+         "Sie erklärt ihre Sicht."
+        ],
+        [
+         "betonen",
+         "souligner",
+         "Der Direktor betont die Regel."
+        ],
+        [
+         "zugeben (gibt zu)",
+         "admettre, avouer",
+         "Er gibt seinen Fehler zu."
+        ],
+        [
+         "veröffentlichen",
+         "publier",
+         "Sie veröffentlicht ein Bild."
+        ],
+        [
+         "die Aussage",
+         "la déclaration, le témoignage",
+         "Die Aussage ist unklar."
+        ],
+        [
+         "die Meinung",
+         "l’opinion",
+         "Das ist nur eine Meinung."
+        ],
+        [
+         "die Tatsache",
+         "le fait",
+         "Das ist eine Tatsache."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Behaupten signale que l’affirmation n’est pas prouvée. Pour rester neutre, préfère sagen ou erklären."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : le discours indirect",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Le subjonctif I à la troisième personne",
+       "rows": [
+        [
+         "Infinitif",
+         "Indicatif présent",
+         "Subjonctif I"
+        ],
+        [
+         "sein",
+         "er ist, sie sind",
+         "er sei, sie seien"
+        ],
+        [
+         "haben",
+         "er hat",
+         "er habe"
+        ],
+        [
+         "werden",
+         "er wird",
+         "er werde"
+        ],
+        [
+         "können",
+         "er kann",
+         "er könne"
+        ],
+        [
+         "müssen",
+         "er muss",
+         "er müsse"
+        ],
+        [
+         "kommen",
+         "er kommt",
+         "er komme"
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Quand le remplacer ?",
+       "text": "Si le subjonctif I est identique à l’indicatif, on emploie le subjonctif II ou würde + infinitif : « Wir haben Angst » → Sie sagen, sie hätten Angst (car sie haben ne se distingue pas)."
+      },
+      {
+       "type": "tableau",
+       "title": "Rapporter selon le temps d’origine",
+       "rows": [
+        [
+         "Paroles directes",
+         "Discours indirect"
+        ],
+        [
+         "Présent : « Ich bin krank. »",
+         "Er sagt, er sei krank."
+        ],
+        [
+         "Tout passé : « Ich war krank. » « Ich bin krank gewesen. »",
+         "Er sagt, er sei krank gewesen."
+        ],
+        [
+         "Futur : « Ich werde kommen. »",
+         "Er sagt, er werde kommen."
+        ],
+        [
+         "Question fermée : « Kommst du? »",
+         "Er fragt, ob ich käme."
+        ],
+        [
+         "Question ouverte : « Wo wohnt sie? »",
+         "Er fragt, wo sie wohne."
+        ],
+        [
+         "Ordre : « Geh nach Hause! »",
+         "Er sagt, ich solle nach Hause gehen."
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Passer au discours indirect",
+       "items": [
+        "Choisis le verbe introducteur : sagen, erklären, behaupten, fragen.",
+        "Change les personnes : ich devient er ou sie, mein devient sein ou ihr.",
+        "Mets le verbe au subjonctif I, ou au subjonctif II s’il ressemble à l’indicatif.",
+        "Avec dass, place le verbe à la fin ; sans dass, garde-le en deuxième position.",
+        "Adapte les repères : heute → an diesem Tag, morgen → am nächsten Tag, hier → dort."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Rapporter une déclaration",
+       "text": "Setz in die indirekte Rede: Paul: « Ich habe das Heft nicht genommen. »",
+       "items": [
+        "Ich devient er.",
+        "C’est un passé : haben au subjonctif I + participe : habe genommen.",
+        "Antwort 1: Paul sagt, er habe das Heft nicht genommen.",
+        "Antwort 2: Paul sagt, dass er das Heft nicht genommen habe."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "À l’oral, les Allemands disent souvent Er sagt, dass er krank ist. C’est courant, mais dans un article ou un rapport, le subjonctif I est attendu."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : fait ou opinion ?",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Repérer la nature d’une phrase",
+       "rows": [
+        [
+         "Nature",
+         "Indice",
+         "Exemple"
+        ],
+        [
+         "Fait",
+         "vérifiable, chiffre, date",
+         "Die Ausstellung zeigt zwölf Fotos."
+        ],
+        [
+         "Opinion",
+         "adjectif de jugement, ich finde, meiner Meinung nach",
+         "Meiner Meinung nach sind die Bilder schön."
+        ],
+        [
+         "Propos rapporté",
+         "verbe introducteur, subjonctif I, laut + datif",
+         "Laut dem Direktor ist das Foto gelöscht."
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Une interview",
+       "text": "Die Schülerzeitung befragt die Klassensprecherin.",
+       "items": [
+        "Reporter: Was hältst du von dem neuen Handyverbot?",
+        "Ama: Ich finde es übertrieben. Aber ich verstehe die Gründe.",
+        "Reporter: Welche Gründe hat der Direktor genannt?",
+        "Ama: Er hat gesagt, das Handy störe den Unterricht.",
+        "Reporter: Stimmt das?",
+        "Ama: In meiner Klasse gab es letzte Woche drei Unterbrechungen. Das ist eine Tatsache."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une phrase introduite par ich finde reste une opinion, même si beaucoup la partagent."
+      }
+     ]
+    },
+    {
+     "title": "Écrire : un article équilibré",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Rédiger un article sur un conflit",
+       "items": [
+        "Commence par le fait établi : quand, où, quoi.",
+        "Donne la parole aux deux parties, avec une longueur comparable.",
+        "Rapporte au subjonctif I et varie les verbes.",
+        "Sépare clairement l’opinion : Meiner Meinung nach…",
+        "Dis ce qui reste inconnu : Es ist noch nicht klar, ob…"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Schreib über eine umstrittene Entscheidung.",
+       "items": [
+        "Seit Montag ist die Bibliothek am Nachmittag geschlossen.",
+        "Der Direktor erklärte, es fehle an Personal.",
+        "Eine Schülerin sagte, sie könne zu Hause nicht lernen.",
+        "Es ist noch nicht klar, wann die Bibliothek wieder öffnet."
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Le subjonctif I marque la distance : on rapporte sans garantir.",
+    "Sein : er sei, sie seien ; haben : er habe ; können : er könne.",
+    "Si le subjonctif I se confond avec l’indicatif, prends le subjonctif II.",
+    "Tout passé direct devient habe ou sei + participe II.",
+    "Question fermée : ob ; ordre : solle + infinitif."
+   ],
+   "glossaire": [
+    {
+     "mot": "Indirekte Rede",
+     "sens": "Discours indirect."
+    },
+    {
+     "mot": "Konjunktiv I",
+     "sens": "Mode du propos rapporté dans la langue écrite."
+    },
+    {
+     "mot": "Tatsache",
+     "sens": "Fait vérifiable, par opposition à Meinung, opinion."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "allemand-indirekte-rede-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Ergänze: Er sagt, er ___ krank. (Konjunktiv I)",
+     "options": [
+      "sei",
+      "ist",
+      "war"
+     ],
+     "feedback": "Sein au subjonctif I : er sei. Ist est l’indicatif.",
+     "answer": 0
+    },
+    {
+     "id": "allemand-indirekte-rede-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec un seul mot : « Kommst du morgen? » → Er fragt, ___ ich morgen komme.",
+     "answer": "ob",
+     "feedback": "Une question fermée est introduite par ob."
+    },
+    {
+     "id": "allemand-indirekte-rede-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« Die Ausstellung zeigt zwölf Fotos » est un fait vérifiable.",
+     "answer": 0,
+     "feedback": "On peut compter les photos : aucun jugement n’est exprimé."
+    },
+    {
+     "id": "allemand-indirekte-rede-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Welcher Satz ist eine Meinung?",
+     "options": [
+      "Das Museum öffnet um zehn Uhr.",
+      "Die Bilder sind wunderbar.",
+      "Es gibt zwölf Bilder."
+     ],
+     "feedback": "Wunderbar est un jugement. L’horaire et le nombre se vérifient.",
+     "answer": 1
+    },
+    {
+     "id": "allemand-indirekte-rede-5",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Mets haben au subjonctif I : Luc sagt, er ___ keine Zeit.",
+     "answer": "habe",
+     "feedback": "Troisième personne du subjonctif I : er habe."
+    },
+    {
+     "id": "allemand-indirekte-rede-6",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "« Ich war zu Hause », sagt Eva. → Eva sagt, …",
+     "options": [
+      "sie sei zu Hause.",
+      "ich sei zu Hause gewesen.",
+      "sie sei zu Hause gewesen."
+     ],
+     "feedback": "Un passé direct devient sei + gewesen, et ich devient sie.",
+     "answer": 2
+    },
+    {
+     "id": "allemand-indirekte-rede-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« Behaupten » indique que l’affirmation est prouvée.",
+     "answer": 1,
+     "feedback": "Behaupten signifie prétendre : le rapporteur laisse entendre que la preuve manque."
+    },
+    {
+     "id": "allemand-indirekte-rede-8",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Mets können au subjonctif I : Er sagt, er ___ nicht schlafen.",
+     "answer": "könne",
+     "feedback": "Radical könn- + -e : er könne."
+    },
+    {
+     "id": "allemand-indirekte-rede-9",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "« Mach die Tür zu! » → Der Lehrer sagt, ich…",
+     "options": [
+      "solle die Tür zumachen.",
+      "mache die Tür zu.",
+      "habe die Tür zugemacht."
+     ],
+     "feedback": "Un ordre se rapporte avec sollen au subjonctif I + infinitif.",
+     "answer": 0
+    },
+    {
+     "id": "allemand-indirekte-rede-10",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Warum sagt man « Sie sagen, sie hätten Angst » und nicht « sie haben Angst »?",
+     "options": [
+      "Weil der Satz in der Vergangenheit steht.",
+      "Weil Konjunktiv I und Indikativ hier gleich sind.",
+      "Weil das Wort « Angst » hier im Plural stehen muss."
+     ],
+     "feedback": "Au pluriel, sie haben est à la fois indicatif et subjonctif I. Le subjonctif II hätten rend la distance visible.",
+     "answer": 1
+    },
+    {
+     "id": "allemand-indirekte-rede-11",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "« Wo wohnt Lena? » → Er fragt, wo Lena ___. (Konjunktiv I)",
+     "answer": "wohne",
+     "feedback": "Le verbe va à la fin de la question indirecte, au subjonctif I : wohne."
+    },
+    {
+     "id": "allemand-indirekte-rede-12",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "In einem Artikel steht: « Der Schüler sagte, er habe das Foto gelöscht. » Was wissen wir sicher?",
+     "options": [
+      "Das Foto ist wirklich gelöscht worden.",
+      "Der Schüler hat gelogen.",
+      "Der Schüler hat das gesagt."
+     ],
+     "feedback": "Le subjonctif I rapporte la déclaration sans la confirmer ni la démentir.",
+     "answer": 2
+    },
+    {
+     "id": "allemand-indirekte-rede-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Setz das Gespräch in die indirekte Rede (ein Absatz). Lehrerin: « Warum bist du zu spät gekommen? » Karim: « Mein Bus ist nicht gefahren. Ich habe eine Stunde gewartet. » Lehrerin: « Ruf nächstes Mal an! »",
+     "solution": [
+      "Die Lehrerin fragte Karim, warum er zu spät gekommen sei.",
+      "Karim erklärte, sein Bus sei nicht gefahren und er habe eine Stunde gewartet.",
+      "Die Lehrerin sagte, er solle nächstes Mal anrufen.",
+      "Vérifie : verbe à la fin après warum, sei ou habe selon l’auxiliaire du participe, solle pour l’ordre."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 60,
+    "contexte": "Lies den Text. Personen und Ereignisse sind erfunden. « Am Dienstag fiel in der Schulküche das Mittagessen aus. Die Köchin sagte, es habe kein Gas gegeben. Ein Schüler behauptete, die Küche sei zu spät informiert worden. Die Schulleiterin erklärte, sie werde eine zweite Gasflasche kaufen. Etwa hundert Schüler gingen nach Hause. Viele fanden die Situation ärgerlich. Ein Vater brachte Brot für die jüngeren Kinder mit. »",
+    "questions": [
+     {
+      "text": "Notiere: a) zwei Tatsachen b) eine Meinung c) eine Aussage, die nicht bewiesen ist.",
+      "points": 4,
+      "solution": [
+       "a) Exemples : Das Mittagessen fiel aus ; etwa hundert Schüler gingen nach Hause ; ein Vater brachte Brot mit.",
+       "b) Viele fanden die Situation ärgerlich.",
+       "c) Die Küche sei zu spät informiert worden."
+      ]
+     },
+     {
+      "text": "Schreib in direkter Rede, was die drei Personen gesagt haben.",
+      "points": 3,
+      "solution": [
+       "Köchin: « Es hat kein Gas gegeben. » (ou « Es gab kein Gas. »)",
+       "Schüler: « Die Küche ist zu spät informiert worden. »",
+       "Schulleiterin: « Ich werde eine zweite Gasflasche kaufen. »"
+      ]
+     },
+     {
+      "text": "Setz in die indirekte Rede: a) Ali: « Ich bin müde. » b) Rita: « Ich habe nichts gegessen. » c) Die Schüler: « Wir haben Hunger. » d) Der Lehrer fragt: « Wer kommt mit? » e) Die Mutter sagt zu Paul: « Iss das Brot! »",
+      "points": 5,
+      "solution": [
+       "a) Ali sagt, er sei müde.",
+       "b) Rita sagt, sie habe nichts gegessen.",
+       "c) Die Schüler sagen, sie hätten Hunger.",
+       "d) Der Lehrer fragt, wer mitkomme.",
+       "e) Die Mutter sagt, Paul solle das Brot essen."
+      ]
+     },
+     {
+      "text": "Schreib einen Artikel (etwa 130 Wörter) über einen Streit um die Farbe der neuen Schuluniform. Gib zwei Aussagen in indirekter Rede wieder und trenne Tatsache und Meinung.",
+      "points": 8,
+      "solution": [
+       "Exemple : Neue Uniform, alter Streit. Seit letzter Woche wird an unserer Schule über die neue Uniform diskutiert. Die Verwaltung hat zwei Farben vorgeschlagen: Blau und Beige. Am Mittwoch trafen sich zwanzig Schüler mit der Direktorin. Die Klassensprecherin erklärte, Blau sei praktischer, weil man Flecken nicht so schnell sehe. Ein Schüler aus der Theatergruppe sagte dagegen, Beige passe besser zum heißen Wetter. Die Direktorin betonte, die Entscheidung sei noch nicht gefallen. Sie bat die Schüler, bis Freitag abzustimmen. Wie viele Schüler für jede Farbe sind, ist noch nicht bekannt. Meiner Meinung nach ist der Preis wichtiger als die Farbe. Manche Familien haben mehrere Kinder an der Schule. Über die Kosten wurde aber kaum gesprochen. Das sollte beim nächsten Treffen ein Thema sein.",
+       "Barème : article équilibré 3, discours indirect 3, lexique et orthographe 2."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bac-allemand-gefuehle-schoenheit",
+   "title": "Gefühle und Schönheitsideale: exprimer, décrire, critiquer",
+   "theme": "Analyser des conflits puis des représentations sociales",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "G1",
+    "G2",
+    "GC2"
+   ],
+   "refs": [
+    "D01-P16-01"
+   ],
+   "lessons": [],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Exprimer",
+     "contenu": "des sentiments et leurs causes"
+    },
+    {
+     "verbe": "Décliner",
+     "contenu": "l’adjectif dans tous les cas, avec ou sans article"
+    },
+    {
+     "verbe": "Combiner",
+     "contenu": "adjectifs et relatives pour décrire"
+    },
+    {
+     "verbe": "Critiquer",
+     "contenu": "un idéal de beauté sans blesser"
+    }
+   ],
+   "situation": "Dans un magazine, une image retouchée promet « la beauté parfaite ». Au lycée de Dabakala, des élèves préparent un exposé en allemand sur ces modèles et sur ce qu’ils font ressentir. Comment décrire avec précision, critiquer l’image et respecter les personnes ?",
+   "sections": [
+    {
+     "title": "Lire un texte : Der Spiegel und das Handy",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "Der Spiegel und das Handy",
+       "text": "Früher habe ich mich jeden Morgen über mein Gesicht geärgert. Auf meinem Handy sah ich junge Frauen mit glatter Haut und langen, glänzenden Haaren. Ich hatte das Gefühl, dass ich nicht schön genug war. Dann hat uns ein Fotograf, der früher für eine große Zeitschrift gearbeitet hatte, in der Schule besucht. Er zeigte uns ein Porträt, das er am Computer verändert hatte. Die Augen waren größer, die Haut war heller, der Hals war länger. « Diese Frau gibt es nicht », sagte er. Ich war überrascht und auch erleichtert. Heute freue ich mich über mein Lachen, das ich von meiner Großmutter habe. Schönheit hat viele Gesichter. Ella, 18"
+      },
+      {
+       "type": "p",
+       "text": "Ella passe de sich ärgern über (se fâcher de) à sich freuen über (se réjouir de). L’argument décisif est un fait : le portrait a été modifié à l’ordinateur."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique des sentiments et de l’apparence",
+       "rows": [
+        [
+         "Deutsch",
+         "Français",
+         "Beispiel"
+        ],
+        [
+         "das Gefühl",
+         "le sentiment",
+         "Ich habe ein gutes Gefühl."
+        ],
+        [
+         "sich freuen über + Akk.",
+         "se réjouir de (fait présent ou passé)",
+         "Ich freue mich über den Brief."
+        ],
+        [
+         "sich freuen auf + Akk.",
+         "se réjouir à l’avance de",
+         "Ich freue mich auf die Ferien."
+        ],
+        [
+         "sich ärgern über + Akk.",
+         "se fâcher de, s’énerver de",
+         "Er ärgert sich über das Foto."
+        ],
+        [
+         "erleichtert",
+         "soulagé",
+         "Sie ist erleichtert."
+        ],
+        [
+         "neidisch auf + Akk.",
+         "envieux de",
+         "Er ist neidisch auf seinen Bruder."
+        ],
+        [
+         "die Haut",
+         "la peau",
+         "Sie hat dunkle Haut."
+        ],
+        [
+         "das Aussehen",
+         "l’apparence",
+         "Das Aussehen ist nicht alles."
+        ],
+        [
+         "das Selbstvertrauen",
+         "la confiance en soi",
+         "Er hat viel Selbstvertrauen."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Sich freuen über regarde ce qui est là ; sich freuen auf regarde ce qui vient. La préposition change le sens."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : la déclinaison de l’adjectif",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Après der, die, das, dieser, jeder",
+       "rows": [
+        [
+         "Cas",
+         "Masculin",
+         "Féminin",
+         "Neutre",
+         "Pluriel"
+        ],
+        [
+         "Nominatif",
+         "der junge Mann",
+         "die junge Frau",
+         "das junge Kind",
+         "die jungen Leute"
+        ],
+        [
+         "Accusatif",
+         "den jungen Mann",
+         "die junge Frau",
+         "das junge Kind",
+         "die jungen Leute"
+        ],
+        [
+         "Datif",
+         "dem jungen Mann",
+         "der jungen Frau",
+         "dem jungen Kind",
+         "den jungen Leuten"
+        ],
+        [
+         "Génitif",
+         "des jungen Mannes",
+         "der jungen Frau",
+         "des jungen Kindes",
+         "der jungen Leute"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Sans article",
+       "rows": [
+        [
+         "Cas",
+         "Masculin",
+         "Féminin",
+         "Neutre",
+         "Pluriel"
+        ],
+        [
+         "Nominatif",
+         "großer Mut",
+         "glatte Haut",
+         "langes Haar",
+         "schöne Augen"
+        ],
+        [
+         "Accusatif",
+         "großen Mut",
+         "glatte Haut",
+         "langes Haar",
+         "schöne Augen"
+        ],
+        [
+         "Datif",
+         "großem Mut",
+         "glatter Haut",
+         "langem Haar",
+         "schönen Augen"
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Après ein, kein, mein",
+       "text": "Comme après der, sauf aux trois endroits où ein ne porte pas de terminaison : ein junger Mann (nominatif masculin), ein junges Kind (nominatif et accusatif neutres). Au pluriel, après keine et meine : -en : meine jungen Freunde."
+      },
+      {
+       "type": "methode",
+       "title": "Trouver la bonne terminaison",
+       "items": [
+        "Trouve le genre, le nombre et le cas du groupe nominal.",
+        "L’article montre-t-il déjà le cas ou le genre ? Alors l’adjectif prend -e ou -en.",
+        "Pas d’article, ou ein sans terminaison ? L’adjectif prend la terminaison de l’article défini.",
+        "Datif et génitif après article, pluriel après article défini : toujours -en.",
+        "Deux adjectifs juxtaposés portent la même terminaison : mit langen, glänzenden Haaren."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Décliner sans article",
+       "text": "Ergänze: « eine Frau mit (dunkel) ___ Haut und (kurz) ___ Haaren ».",
+       "items": [
+        "Mit + datif. Die Haut : féminin → der → dunkler (le e de dunkel tombe).",
+        "Die Haare : pluriel, datif → den → kurzen.",
+        "Antwort: eine Frau mit dunkler Haut und kurzen Haaren."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Dunkel, teuer et hoch changent de radical quand ils sont déclinés : dunkler, teurer, hoher."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : enrichir avec une relative",
+     "blocks": [
+      {
+       "type": "exemple",
+       "title": "Remplacer une suite de phrases",
+       "text": "Verbinde: « Ich habe eine alte Tante. Sie lacht immer. Ich bewundere sie. »",
+       "items": [
+        "Antécédent : eine alte Tante, féminin.",
+        "Sie lacht : sujet → die. Ich bewundere sie : objet → die.",
+        "Antwort: Ich habe eine alte Tante, die immer lacht und die ich bewundere."
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Was comme relatif",
+       "text": "Après alles, nichts, etwas et vieles, on emploie was : Ich glaube nicht alles, was ich sehe. (Je ne crois pas tout ce que je vois.)"
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : parler de soi et de l’image",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "Auf Deutsch"
+        ],
+        [
+         "Exprimer un sentiment",
+         "Ich fühle mich wohl. / Das macht mich traurig."
+        ],
+        [
+         "Demander un ressenti",
+         "Wie fühlst du dich, wenn…?"
+        ],
+        [
+         "Décrire une image",
+         "Auf dem Bild sieht man… / Im Vordergrund steht…"
+        ],
+        [
+         "Critiquer une image",
+         "Dieses Bild zeigt nicht die Wirklichkeit."
+        ],
+        [
+         "Valoriser",
+         "Mir gefällt, dass du du selbst bist."
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Deux amis devant une publicité",
+       "text": "Ella und Joël sprechen über ein Plakat.",
+       "items": [
+        "Ella: Auf dem Plakat sieht man einen starken Mann mit weißen Zähnen.",
+        "Joël: Wenn ich so etwas sehe, fühle ich mich klein.",
+        "Ella: Solche Bilder werden oft am Computer verändert.",
+        "Joël: Ich weiß. Aber die Werbung sagt mir, dass ich etwas kaufen muss.",
+        "Ella: Genau. Sie verkauft zuerst ein Gefühl und dann ein Produkt."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Critique l’image et ses procédés, jamais le corps d’une personne. Schönheit désigne un idéal qui change selon les époques et les lieux."
+      }
+     ]
+    },
+    {
+     "title": "Écrire : décrire et commenter une image",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Commenter une image publicitaire",
+       "items": [
+        "Décris ce que l’on voit, avec des adjectifs déclinés.",
+        "Dis à qui l’image s’adresse et ce qu’elle promet.",
+        "Exprime ce qu’elle fait ressentir.",
+        "Montre ce qu’elle cache ou transforme.",
+        "Conclus par ton propre idéal, sans donner de leçon."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Beschreib ein Plakat für eine Creme.",
+       "items": [
+        "Auf dem Plakat sieht man eine junge Frau mit heller, glatter Haut.",
+        "Das Produkt, das sie in der Hand hält, soll alle Probleme lösen.",
+        "Das Bild macht mich wütend, weil es dunkle Haut als Fehler darstellt.",
+        "Gesunde Haut hat viele Farben."
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "L’adjectif montre le cas et le genre quand l’article ne les montre pas.",
+    "Au datif après article : toujours -en ; au datif sans article : -em, -er, -em, -en.",
+    "Sich freuen über : ce qui est là ; sich freuen auf : ce qui vient.",
+    "Après alles, nichts, etwas : relatif was.",
+    "Un commentaire critique vise l’image, pas la personne."
+   ],
+   "glossaire": [
+    {
+     "mot": "Schönheitsideal",
+     "sens": "Idéal de beauté propre à une époque ou à un groupe."
+    },
+    {
+     "mot": "Selbstvertrauen",
+     "sens": "Confiance en soi."
+    },
+    {
+     "mot": "Werbung",
+     "sens": "Publicité."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "allemand-gefuehle-schoenheit-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Ergänze: « Ich freue mich ___ die Ferien im nächsten Monat. »",
+     "options": [
+      "auf",
+      "über",
+      "für"
+     ],
+     "feedback": "Les vacances sont à venir : sich freuen auf + accusatif.",
+     "answer": 0
+    },
+    {
+     "id": "allemand-gefuehle-schoenheit-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec la forme déclinée de « jung » : Der ___ Mann lacht.",
+     "answer": "junge",
+     "feedback": "Nominatif masculin après der : -e."
+    },
+    {
+     "id": "allemand-gefuehle-schoenheit-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« Das Aussehen » signifie « le caractère ».",
+     "answer": 1,
+     "feedback": "Aussehen désigne l’apparence. Le caractère se dit der Charakter."
+    },
+    {
+     "id": "allemand-gefuehle-schoenheit-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Welches Wort bedeutet « la confiance en soi »?",
+     "options": [
+      "der Spiegel",
+      "das Selbstvertrauen",
+      "der Neid"
+     ],
+     "feedback": "Selbst (soi-même) + Vertrauen (confiance). Der Neid est l’envie.",
+     "answer": 1
+    },
+    {
+     "id": "allemand-gefuehle-schoenheit-5",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec la forme déclinée de « lang » : eine Frau mit ___ Haaren (Plural, ohne Artikel)",
+     "answer": "langen",
+     "feedback": "Mit + datif pluriel sans article : langen, comme den."
+    },
+    {
+     "id": "allemand-gefuehle-schoenheit-6",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Ergänze: « Das ist ein ___ Kind. » (das Kind)",
+     "options": [
+      "fröhliche",
+      "fröhlicher",
+      "fröhliches"
+     ],
+     "feedback": "Ein ne montre pas le neutre : l’adjectif prend -es.",
+     "answer": 2
+    },
+    {
+     "id": "allemand-gefuehle-schoenheit-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "Après « alles », on emploie le relatif « was ».",
+     "answer": 0,
+     "feedback": "On dit alles, was du sagst. Was reprend un indéfini neutre."
+    },
+    {
+     "id": "allemand-gefuehle-schoenheit-8",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec le pronom relatif : Mein Lachen, ___ ich von meiner Oma habe, gefällt mir. (das Lachen)",
+     "answer": "das",
+     "feedback": "Neutre, complément d’objet de habe : accusatif, das."
+    },
+    {
+     "id": "allemand-gefuehle-schoenheit-9",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Welcher Satz kritisiert das Bild und nicht die Person?",
+     "options": [
+      "Dieses Foto wurde stark verändert.",
+      "Diese Frau ist hässlich.",
+      "Solche Leute sind einfach dumm und eitel."
+     ],
+     "feedback": "La phrase porte sur un procédé vérifiable. Les deux autres insultent des personnes.",
+     "answer": 0
+    },
+    {
+     "id": "allemand-gefuehle-schoenheit-10",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Complète avec la forme déclinée de « glatt » : ein Mann mit ___ Haut (die Haut, ohne Artikel)",
+     "answer": "glatter",
+     "feedback": "Mit + datif féminin sans article : l’adjectif prend la terminaison de der, donc glatter."
+    },
+    {
+     "id": "allemand-gefuehle-schoenheit-11",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Ella sagt: « Der Fotograf hat das Porträt verändert. Ich war erleichtert. » Warum war sie erleichtert?",
+     "options": [
+      "Sie wollte Fotografin werden.",
+      "Sie verstand, dass das Ideal nicht echt war.",
+      "Das Porträt zeigte sie selbst in einem neuen Kleid."
+     ],
+     "feedback": "Savoir que l’image est fabriquée la libère de la comparaison. Rien n’indique les deux autres raisons.",
+     "answer": 1
+    },
+    {
+     "id": "allemand-gefuehle-schoenheit-12",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Ergänze: « Wir helfen den ___ Leuten. »",
+     "options": [
+      "alte",
+      "alter",
+      "alten"
+     ],
+     "feedback": "Helfen + datif pluriel, après article : -en.",
+     "answer": 2
+    },
+    {
+     "id": "allemand-gefuehle-schoenheit-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Schreib etwa 100 Wörter: Beschreib einen Menschen, den du schön findest, ohne nur über das Aussehen zu sprechen. Benutze fünf deklinierte Adjektive und zwei Relativsätze.",
+     "solution": [
+      "Ich möchte meinen alten Nachbarn beschreiben, der jeden Abend vor seinem Haus sitzt.",
+      "Er hat ein faltiges Gesicht und ruhige Augen.",
+      "Seine starken Hände haben viele Jahre auf dem Feld gearbeitet.",
+      "Er erzählt lustige Geschichten, die alle Kinder lieben.",
+      "Wenn ich traurig bin, hört er mir zu.",
+      "Seine tiefe Stimme gibt mir ein gutes Gefühl.",
+      "Für mich ist das wahre Schönheit.",
+      "Vérifie : meinen alten Nachbarn (accusatif), ein faltiges Gesicht (neutre), relatives au bon cas."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 60,
+    "contexte": "Lies den Text. Die Personen sind erfunden. « Marlène, 17, ist ein großes Mädchen mit breiten Schultern. In der siebten Klasse wurde sie oft ausgelacht. „Ich habe immer weite Pullover getragen, die alles versteckten“, erzählt sie. Dann lernte sie eine junge Trainerin kennen, der ihre Kraft sofort auffiel. Heute gehört Marlène zu einer bekannten Judomannschaft. Sie freut sich auf den nächsten Wettkampf. „Mein Körper ist nicht für die Blicke der anderen da“, sagt sie. „Er ist stark, und er gehört mir.“ »",
+    "questions": [
+     {
+      "text": "Antworte: a) Warum trug Marlène weite Pullover? b) Wer hat ihr geholfen und wie? c) Erkläre ihren letzten Satz mit deinen Worten.",
+      "points": 5,
+      "solution": [
+       "a) Sie wollte ihren Körper verstecken, weil sie oft ausgelacht wurde.",
+       "b) Eine Trainerin hat ihre Kraft bemerkt und sie zum Judo gebracht.",
+       "c) Sie lebt nicht mehr für die Meinung der anderen, sondern akzeptiert ihren Körper.",
+       "Barème : 1 point pour a, 2 pour b, 2 pour c."
+      ]
+     },
+     {
+      "text": "Ergänze die Endungen: a) ein klug__ Mädchen b) mit einem freundlich__ Lächeln c) die alt__ Fotos (Plural) d) kalt__ Wasser (Nominativ, ohne Artikel, das Wasser)",
+      "points": 4,
+      "solution": [
+       "a) kluges",
+       "b) freundlichen",
+       "c) alten",
+       "d) kaltes"
+      ]
+     },
+     {
+      "text": "Verbinde mit einem Relativpronomen: a) Das ist die Trainerin. Marlène dankt ihr. b) Sie trägt einen Anzug. Er ist weiß. c) Es gibt nichts. Es macht ihr Angst.",
+      "points": 3,
+      "solution": [
+       "a) Das ist die Trainerin, der Marlène dankt.",
+       "b) Sie trägt einen Anzug, der weiß ist.",
+       "c) Es gibt nichts, was ihr Angst macht."
+      ]
+     },
+     {
+      "text": "Schreib etwa 130 Wörter: « Die sozialen Netzwerke machen Jugendliche unglücklich, weil sie nur perfekte Bilder zeigen. » Was denkst du?",
+      "points": 8,
+      "solution": [
+       "Exemple : Auf dem Handy sieht man jeden Tag perfekte Körper, teure Kleidung und lachende Gesichter. Machen uns diese Bilder unglücklich? Manchmal ja. Eine gute Freundin, die sich immer mit bekannten Sängerinnen verglich, wollte nicht mehr fotografiert werden. Sie hatte das Gefühl, dass ihre dunkle Haut ein Fehler war. Viele Bilder, die wir sehen, sind aber verändert. Wer das weiß, kann sich besser schützen. Die sozialen Netzwerke haben auch eine positive Seite. Dort findet man Menschen, die stolz auf ihr Aussehen sind und anderen Mut machen. Meiner Meinung nach ist nicht das Handy das Problem, sondern der ständige Vergleich. In der Schule sollten wir lernen, Bilder kritisch zu lesen. Und zu Hause brauchen wir ehrliche Freunde, die uns so mögen, wie wir sind.",
+       "Barème : argumentation 3, adjectifs et relatives 3, lexique et orthographe 2."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bac-allemand-konsum",
+   "title": "Konsum der Jugendlichen: dire un but et une absence",
+   "theme": "Argumenter et réviser",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "G1",
+    "G2",
+    "GC2"
+   ],
+   "refs": [
+    "D01-P17-01"
+   ],
+   "lessons": [
+    "Révision · Konsum begründen mit um und ohne",
+    "Im Restaurant • commander poliment"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Analyser",
+     "contenu": "les habitudes de consommation des jeunes"
+    },
+    {
+     "verbe": "Exprimer",
+     "contenu": "un but avec um … zu et damit"
+    },
+    {
+     "verbe": "Exprimer",
+     "contenu": "une absence ou un remplacement avec ohne … zu et statt … zu"
+    },
+    {
+     "verbe": "Commander",
+     "contenu": "et réclamer poliment"
+    }
+   ],
+   "situation": "Un élève de terminale à Bondoukou économise depuis six mois pour un téléphone neuf, alors que le sien fonctionne encore. Ses amis débattent : achète-t-il par besoin, par plaisir ou pour ressembler aux autres ? Pour discuter des buts en allemand, il faut choisir entre um … zu et damit.",
+   "sections": [
+    {
+     "title": "Lire un texte : Brauche ich das wirklich?",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "Brauche ich das wirklich?",
+       "text": "Mein altes Handy ist langsam, aber es funktioniert. Trotzdem wollte ich ein neues kaufen, um schönere Fotos zu machen. Ein halbes Jahr lang arbeitete ich am Wochenende in einer Bäckerei. Meine Schwester fragte: « Kaufst du es für dich oder damit die anderen dich bewundern? » Diese Frage hat mich geärgert, ohne dass ich eine Antwort hatte. Dann ging ich in ein Geschäft, um die Preise zu vergleichen. Der Verkäufer sprach nur von Vorteilen, ohne die Kosten der Reparatur zu nennen. Ich ging hinaus, ohne etwas zu kaufen. Statt ein neues Gerät zu bezahlen, ließ ich mein altes reparieren. Mit dem Rest habe ich ein gebrauchtes Fahrrad gekauft. Junior, 18"
+      },
+      {
+       "type": "p",
+       "text": "Um … zu quand Junior est sujet des deux actions ; damit quand le sujet change (die anderen). Même logique : ohne … zu avec un même sujet, ohne dass avec une proposition complète."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique de la consommation",
+       "rows": [
+        [
+         "Deutsch",
+         "Français",
+         "Beispiel"
+        ],
+        [
+         "der Verbraucher, die Verbraucherin",
+         "le consommateur, la consommatrice",
+         "Der Verbraucher hat Rechte."
+        ],
+        [
+         "die Werbung",
+         "la publicité",
+         "Die Werbung ist laut."
+        ],
+        [
+         "die Marke",
+         "la marque",
+         "Diese Marke ist teuer."
+        ],
+        [
+         "gebraucht",
+         "d’occasion",
+         "Er kauft ein gebrauchtes Rad."
+        ],
+        [
+         "sich leisten können",
+         "pouvoir s’offrir",
+         "Ich kann mir das nicht leisten."
+        ],
+        [
+         "vergleichen (verglichen)",
+         "comparer",
+         "Man vergleicht die Preise."
+        ],
+        [
+         "ausgeben (gibt aus)",
+         "dépenser",
+         "Sie gibt viel Geld aus."
+        ],
+        [
+         "verzichten auf + Akk.",
+         "renoncer à",
+         "Ich verzichte auf Limonade."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Sparen signifie économiser, ausgeben dépenser. Dans sich etwas leisten, le pronom est au datif : Ich leiste mir ein Buch."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : but, absence, remplacement",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Même sujet ou sujets différents ?",
+       "rows": [
+        [
+         "Idée",
+         "Même sujet : infinitif",
+         "Sujets différents : subordonnée"
+        ],
+        [
+         "But",
+         "um … zu",
+         "damit"
+        ],
+        [
+         "Absence",
+         "ohne … zu",
+         "ohne dass"
+        ],
+        [
+         "Remplacement",
+         "statt … zu",
+         "statt dass (plus rare)"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Choisir entre um … zu et damit",
+       "items": [
+        "Trouve le sujet de l’action principale.",
+        "Trouve le sujet du but.",
+        "Même sujet : um + compléments + zu + infinitif, sans répéter le sujet.",
+        "Sujets différents : damit + sujet + … + verbe conjugué à la fin.",
+        "Avec un verbe séparable, zu se glisse après le préfixe : um das Licht auszuschalten."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Relier deux phrases",
+       "text": "Verbinde: a) « Ich spare. Ich will reisen. » b) « Ich spare. Mein Bruder kann studieren. »",
+       "items": [
+        "a) Même sujet, ich : um … zu. Will disparaît, car um exprime déjà le but.",
+        "Ich spare, um zu reisen.",
+        "b) Sujets différents : damit, verbe à la fin.",
+        "Ich spare, damit mein Bruder studieren kann."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "N’écris pas « um zu reisen wollen » : la volonté est déjà dans um … zu. « Pour + infinitif » ne se traduit pas par für : « für zu sparen » est faux."
+      },
+      {
+       "type": "tableau",
+       "title": "Trois exemples à mémoriser",
+       "rows": [
+        [
+         "Phrase",
+         "Sens"
+        ],
+        [
+         "Er geht vorbei, ohne zu grüßen.",
+         "Il passe sans saluer."
+        ],
+        [
+         "Sie leiht Bücher, statt sie zu kaufen.",
+         "Elle emprunte des livres au lieu de les acheter."
+        ],
+        [
+         "Er kam herein, ohne dass ich ihn hörte.",
+         "Il est entré sans que je l’entende."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : commander, comparer, réclamer",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "Auf Deutsch"
+        ],
+        [
+         "Commander",
+         "Ich hätte gern einen Salat und ein Wasser."
+        ],
+        [
+         "Demander un conseil",
+         "Was können Sie mir empfehlen?"
+        ],
+        [
+         "Réclamer",
+         "Entschuldigung, das habe ich nicht bestellt."
+        ],
+        [
+         "Demander l’addition",
+         "Zahlen, bitte! / Die Rechnung, bitte!"
+        ],
+        [
+         "Échanger un article",
+         "Ich möchte diese Hose umtauschen."
+        ],
+        [
+         "Justifier",
+         "Sie ist mir zu klein."
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Au restaurant",
+       "text": "Eine Schülerin bestellt.",
+       "items": [
+        "Kellner: Guten Tag! Was möchten Sie bestellen?",
+        "Schülerin: Ich hätte gern eine Suppe und einen Orangensaft.",
+        "Kellner: Mit Fleisch oder ohne?",
+        "Schülerin: Ohne Fleisch, bitte. … Entschuldigung, in der Suppe ist Fleisch.",
+        "Kellner: Oh, das tut mir leid. Ich bringe Ihnen sofort eine andere.",
+        "Schülerin: Vielen Dank. Und dann die Rechnung, bitte."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Ich hätte gern et ich möchte sont polis ; ich will sonne comme une exigence. Einen Salat, einen Saft : le masculin change à l’accusatif."
+      }
+     ]
+    },
+    {
+     "title": "Écrire : argumenter sur la consommation",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Bâtir un paragraphe argumenté",
+       "items": [
+        "Énonce une idée : Viele Jugendliche kaufen Marken, um dazuzugehören.",
+        "Explique-la avec denn ou weil.",
+        "Donne un exemple précis.",
+        "Oppose une limite avec aber, jedoch ou trotzdem.",
+        "Propose une alternative avec statt … zu."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Sollte man gebrauchte Kleidung kaufen?",
+       "items": [
+        "Viele Menschen kaufen gebrauchte Kleidung, um Geld zu sparen.",
+        "Außerdem schützt man die Umwelt, weil weniger neue Stoffe produziert werden.",
+        "Manche Hosen gehen jedoch schnell kaputt.",
+        "Statt jede Woche etwas Neues zu suchen, sollte man lieber gute Stücke lange tragen."
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Um … zu : but avec le même sujet ; damit : but avec un autre sujet.",
+    "Ohne … zu : sans faire ; statt … zu : au lieu de faire.",
+    "Zu se glisse dans le verbe séparable : auszugeben, einzukaufen.",
+    "Damit et ohne dass rejettent le verbe conjugué à la fin.",
+    "Ich hätte gern + accusatif : commande polie."
+   ],
+   "glossaire": [
+    {
+     "mot": "Verbraucher",
+     "sens": "Consommateur."
+    },
+    {
+     "mot": "Finalsatz",
+     "sens": "Proposition de but : um … zu ou damit."
+    },
+    {
+     "mot": "Gebraucht",
+     "sens": "D’occasion ; ne pas confondre avec brauchen, avoir besoin."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "allemand-konsum-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Ergänze: « Ich lerne, ___ die Prüfung zu bestehen. »",
+     "options": [
+      "um",
+      "damit",
+      "weil"
+     ],
+     "feedback": "Même sujet et infinitif avec zu : um … zu. Damit demanderait un sujet et un verbe conjugué.",
+     "answer": 0
+    },
+    {
+     "id": "allemand-konsum-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec un seul mot : Er geht vorbei, ___ zu grüßen. (sans)",
+     "answer": "ohne",
+     "feedback": "Ohne … zu + infinitif exprime une action qui n’a pas lieu."
+    },
+    {
+     "id": "allemand-konsum-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« Gebrauchte Bücher » signifie « des livres d’occasion ».",
+     "answer": 0,
+     "feedback": "Gebraucht qualifie un objet qui a déjà servi."
+    },
+    {
+     "id": "allemand-konsum-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Wie bestellst du höflich?",
+     "options": [
+      "Ich will ein Saft!",
+      "Ich hätte gern einen Saft.",
+      "Ich habe gern einen Saft bestellen."
+     ],
+     "feedback": "Hätte gern est poli, et Saft est masculin accusatif : einen.",
+     "answer": 1
+    },
+    {
+     "id": "allemand-konsum-5",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec un seul mot : Meine Eltern arbeiten viel, ___ ich studieren kann. (but)",
+     "answer": "damit",
+     "feedback": "Les sujets diffèrent (meine Eltern, ich) et le verbe conjugué est à la fin : damit."
+    },
+    {
+     "id": "allemand-konsum-6",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Verbinde: « Sie kauft nichts Neues. Sie repariert ihre Tasche. »",
+     "options": [
+      "Um etwas Neues zu kaufen, repariert sie ihre Tasche.",
+      "Ohne dass sie repariert ihre Tasche, kauft sie.",
+      "Statt etwas Neues zu kaufen, repariert sie ihre Tasche."
+     ],
+     "feedback": "Une action remplace l’autre : statt … zu.",
+     "answer": 2
+    },
+    {
+     "id": "allemand-konsum-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "Dans « um das Licht auszuschalten », il faudrait écrire « um das Licht zu ausschalten ».",
+     "answer": 1,
+     "feedback": "Avec un verbe séparable, zu se place entre le préfixe et le verbe : auszuschalten."
+    },
+    {
+     "id": "allemand-konsum-8",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Écris en un mot l’infinitif avec zu : Er hat keine Lust, viel Geld ___. (ausgeben)",
+     "answer": "auszugeben",
+     "feedback": "Ausgeben est séparable : aus + zu + geben."
+    },
+    {
+     "id": "allemand-konsum-9",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Was bedeutet « Ich kann mir das nicht leisten »?",
+     "options": [
+      "Es ist zu teuer für mich.",
+      "Ich habe es schon gekauft.",
+      "Es gefällt mir nicht."
+     ],
+     "feedback": "Sich etwas leisten können signifie avoir les moyens de l’acheter.",
+     "answer": 0
+    },
+    {
+     "id": "allemand-konsum-10",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Ein Handy kostet 90 000 Francs. Awa spart 15 000 Francs im Monat. Nach wie vielen Monaten kann sie es bezahlen? Écris le nombre en chiffres.",
+     "answer": "6",
+     "feedback": "90 000 ÷ 15 000 = 6 mois."
+    },
+    {
+     "id": "allemand-konsum-11",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Der Verkäufer spricht von Vorteilen, ohne die Kosten der Reparatur zu nennen. Was sollte man tun?",
+     "options": [
+      "sofort bezahlen",
+      "nach diesen Kosten fragen",
+      "glauben, dass die Reparatur kostenlos ist"
+     ],
+     "feedback": "L’information manque : il faut la demander avant de décider. Une omission ne prouve pas la gratuité.",
+     "answer": 1
+    },
+    {
+     "id": "allemand-konsum-12",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Welcher Satz ist grammatisch richtig?",
+     "options": [
+      "Ich gebe ihm Geld, um er Brot kauft.",
+      "Ich gebe ihm Geld, damit er kauft Brot.",
+      "Ich gebe ihm Geld, damit er Brot kauft."
+     ],
+     "feedback": "Sujets différents : damit, et le verbe conjugué se place à la fin.",
+     "answer": 2
+    },
+    {
+     "id": "allemand-konsum-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Schreib etwa 100 Wörter: Was hast du einmal gekauft, ohne es wirklich zu brauchen? Benutze « um … zu », « ohne … zu », « damit » und « statt … zu ».",
+     "solution": [
+      "Letztes Jahr habe ich teure Schuhe gekauft, um wie meine Freunde auszusehen.",
+      "Ich habe das Geld ausgegeben, ohne lange nachzudenken.",
+      "Nach zwei Wochen taten mir die Füße weh.",
+      "Meine Mutter lachte und gab mir Creme, damit die Schmerzen aufhörten.",
+      "Heute vergleiche ich zuerst die Preise.",
+      "Statt jede Mode mitzumachen, kaufe ich Dinge, die lange halten.",
+      "Vérifie : auszusehen, nachzudenken, mitzumachen ; damit + verbe à la fin."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 60,
+    "contexte": "Lies den Text. Die Umfrage ist erfunden. « Unsere Klasse hat 50 Schüler gefragt: Wofür gebt ihr euer Geld aus? 20 antworteten: für das Handy und das Internet. 15 kaufen vor allem Kleidung, 10 sparen, und 5 helfen ihrer Familie. Sonia, 17, spart, um später eine Schneiderei zu eröffnen. Marc gibt sein Geld aus, ohne es zu zählen: „Man lebt nur einmal!“ Seine Mutter hat ihm ein Heft geschenkt, damit er seine Ausgaben notiert. Bis heute ist das Heft leer. »",
+    "questions": [
+     {
+      "text": "Antworte: a) Wie viel Prozent der befragten Schüler sparen? b) Warum spart Sonia? c) Wozu hat Marcs Mutter ihm ein Heft geschenkt? Hat es funktioniert?",
+      "points": 5,
+      "solution": [
+       "a) 10 ÷ 50 = 20 % : Zwanzig Prozent sparen.",
+       "b) Sie spart, um später eine Schneiderei zu eröffnen.",
+       "c) Er soll seine Ausgaben notieren. Es hat nicht funktioniert: Das Heft ist leer.",
+       "Barème : 1 point pour a, 2 pour b, 2 pour c."
+      ]
+     },
+     {
+      "text": "Darf man sagen: « Die meisten Schüler geben ihr Geld für das Handy aus »? Begründe.",
+      "points": 2,
+      "solution": [
+       "Nein. 20 von 50 sind 40 %, also weniger als die Hälfte. Es ist nur die größte Gruppe."
+      ]
+     },
+     {
+      "text": "Verbinde: a) Er arbeitet. Er will ein Rad kaufen. (um … zu) b) Sie erklärt langsam. Alle verstehen sie. (damit) c) Er geht. Er bezahlt nicht. (ohne … zu) d) Ich spiele nicht. Ich lerne. (statt … zu) e) Wir stehen früh auf. Wir wollen auf dem Markt einkaufen. (um … zu)",
+      "points": 5,
+      "solution": [
+       "a) Er arbeitet, um ein Rad zu kaufen.",
+       "b) Sie erklärt langsam, damit alle sie verstehen.",
+       "c) Er geht, ohne zu bezahlen.",
+       "d) Statt zu spielen, lerne ich.",
+       "e) Wir stehen früh auf, um auf dem Markt einzukaufen."
+      ]
+     },
+     {
+      "text": "Schreib etwa 130 Wörter: « Jugendliche kaufen nur, um anderen zu gefallen. » Bist du einverstanden?",
+      "points": 8,
+      "solution": [
+       "Exemple : Man hört oft, dass Jugendliche nur kaufen, um anderen zu gefallen. Das ist teilweise richtig. In der Schule schaut man auf Schuhe und Handys. Wer keine bekannte Marke trägt, wird manchmal ausgelacht. Die Werbung nutzt diese Angst, damit wir uns immer neue Produkte wünschen. Trotzdem ist das Wort „nur“ übertrieben. Viele Jugendliche müssen genau rechnen. Mein Cousin zum Beispiel hat einen gebrauchten Computer gekauft, um programmieren zu lernen. Er hat Preise verglichen, statt der Mode zu folgen. Andere geben ihr Geld aus, um ihren Eltern zu helfen. Außerdem kaufen auch Erwachsene Dinge, ohne sie zu brauchen. Meiner Meinung nach sollte man in der Schule lernen, Werbung zu verstehen und einen Plan für das eigene Geld zu machen. So kann man frei entscheiden.",
+       "Barème : argumentation 3, but et infinitif avec zu 3, lexique et orthographe 2."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bac-allemand-diskussion",
+   "title": "Diskutieren und argumentieren: environnement, conflits et révision générale",
+   "theme": "Argumenter et réviser",
+   "series": [
+    "A",
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "G1",
+    "G2",
+    "GC2"
+   ],
+   "refs": [
+    "D01-P17-01"
+   ],
+   "lessons": [],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Construire",
+     "contenu": "un plan pour et contre"
+    },
+    {
+     "verbe": "Employer",
+     "contenu": "les connecteurs de concession et d’opposition"
+    },
+    {
+     "verbe": "Participer",
+     "contenu": "à une discussion et réagir"
+    },
+    {
+     "verbe": "Réviser",
+     "contenu": "les structures essentielles de terminale"
+    }
+   ],
+   "situation": "Le lycée de Tanda organise un débat final : « Faut-il interdire les voitures devant l’école ? » Les parents, les commerçants et les élèves ne sont pas d’accord. Le sujet mêle environnement et conflit. Comment défendre une position en allemand tout en répondant aux arguments des autres ?",
+   "sections": [
+    {
+     "title": "Lire un texte : Autofrei vor der Schule?",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "Autofrei vor der Schule?",
+       "text": "Moderator: Unser Thema heute: Soll die Straße vor der Schule autofrei werden? Frau Diabaté, Sie sind dafür. Frau Diabaté: Ja. Jeden Morgen ist die Luft schlecht, und die Kinder müssen zwischen den Autos laufen. Obwohl es ein Schild gibt, fahren viele zu schnell. Herr Sanogo: Einerseits verstehe ich Ihre Sorge. Andererseits kommen meine Kunden mit dem Auto. Wenn die Straße gesperrt wird, verliere ich vielleicht meinen Laden. Schülerin: Darf ich etwas dazu sagen? Man könnte die Straße nur eine Stunde am Morgen und eine Stunde am Nachmittag sperren. Herr Sanogo: Das wäre möglich. Trotzdem brauche ich einen Platz für die Lieferungen. Frau Diabaté: Damit bin ich einverstanden."
+      },
+      {
+       "type": "p",
+       "text": "Personne ne « gagne » ce débat : les participants passent d’une opposition à une mesure limitée. L’argument devient plus fort quand il reconnaît le besoin de l’autre."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique de la discussion",
+       "rows": [
+        [
+         "Deutsch",
+         "Français",
+         "Beispiel"
+        ],
+        [
+         "der Vorteil / der Nachteil",
+         "l’avantage / l’inconvénient",
+         "Ein Vorteil ist die saubere Luft."
+        ],
+        [
+         "dafür / dagegen sein",
+         "être pour / contre",
+         "Ich bin dafür."
+        ],
+        [
+         "einverstanden sein mit + Dat.",
+         "être d’accord avec",
+         "Ich bin mit dir einverstanden."
+        ],
+        [
+         "der Grund, die Gründe",
+         "la raison",
+         "Es gibt zwei Gründe."
+        ],
+        [
+         "überzeugen",
+         "convaincre",
+         "Das überzeugt mich nicht."
+        ],
+        [
+         "verbieten (verboten)",
+         "interdire",
+         "Das Rauchen ist verboten."
+        ],
+        [
+         "sperren",
+         "fermer à la circulation",
+         "Man sperrt die Straße."
+        ],
+        [
+         "die Maßnahme",
+         "la mesure",
+         "Diese Maßnahme hilft."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Bekommen signifie « recevoir », et non « devenir ». Aktuell signifie « d’actualité, actuel ». Méfie-toi des mots familiers."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : concéder et opposer",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Le connecteur décide de la place du verbe",
+       "rows": [
+        [
+         "Connecteur",
+         "Sens",
+         "Place du verbe",
+         "Exemple"
+        ],
+        [
+         "aber, denn, sondern",
+         "mais, car, mais plutôt",
+         "pas de changement",
+         "Er ist müde, aber er lernt."
+        ],
+        [
+         "obwohl",
+         "bien que",
+         "verbe à la fin",
+         "Obwohl er müde ist, lernt er."
+        ],
+        [
+         "während",
+         "tandis que",
+         "verbe à la fin",
+         "Sie liest, während er kocht."
+        ],
+        [
+         "trotzdem",
+         "malgré cela",
+         "verbe juste après",
+         "Er ist müde. Trotzdem lernt er."
+        ],
+        [
+         "deshalb",
+         "c’est pourquoi",
+         "verbe juste après",
+         "Er ist krank. Deshalb bleibt er hier."
+        ],
+        [
+         "einerseits … andererseits",
+         "d’une part … d’autre part",
+         "verbe juste après",
+         "Einerseits ist es billig, andererseits ist es laut."
+        ],
+        [
+         "trotz + génitif",
+         "malgré",
+         "groupe nominal",
+         "Trotz des Regens spielen sie."
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Passer de trotzdem à obwohl",
+       "items": [
+        "Repère le fait qui aurait dû empêcher l’action.",
+        "Place obwohl devant ce fait, avec le verbe à la fin.",
+        "Mets une virgule, puis le verbe de l’action principale.",
+        "Supprime trotzdem : une seule marque de concession suffit."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Transformer",
+       "text": "Forme um mit « obwohl »: « Der Bus ist langsam. Trotzdem nehme ich ihn. »",
+       "items": [
+        "Fait contraire : der Bus ist langsam → Obwohl der Bus langsam ist,",
+        "Le verbe principal suit la virgule : nehme ich ihn.",
+        "Antwort: Obwohl der Bus langsam ist, nehme ich ihn."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Sondern corrige une négation : Er kommt nicht heute, sondern morgen. Aber ajoute une réserve : Er kommt, aber spät."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : participer à une discussion",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "Auf Deutsch"
+        ],
+        [
+         "Demander la parole",
+         "Darf ich etwas dazu sagen?"
+        ],
+        [
+         "Donner son avis",
+         "Meiner Meinung nach ist das falsch. / Ich bin der Meinung, dass…"
+        ],
+        [
+         "Approuver",
+         "Da haben Sie recht."
+        ],
+        [
+         "Contredire poliment",
+         "Das sehe ich anders. / Da bin ich nicht Ihrer Meinung."
+        ],
+        [
+         "Demander un exemple",
+         "Können Sie ein Beispiel nennen?"
+        ],
+        [
+         "Recentrer",
+         "Kommen wir zum Thema zurück."
+        ],
+        [
+         "Conclure",
+         "Zusammenfassend kann man sagen, dass…"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Répondre à un argument",
+       "text": "Argument: « Schulgärten kosten nur Zeit. » Antworte in drei Schritten.",
+       "items": [
+        "Reconnaître : Es stimmt, dass man für einen Garten Zeit braucht.",
+        "Opposer : Trotzdem lernen die Schüler dort viel über Pflanzen und Wasser.",
+        "Prouver : In unserer Schule bekommt zum Beispiel die Kantine Tomaten aus dem Garten."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Après meiner Meinung nach, le verbe vient immédiatement : Meiner Meinung nach ist das richtig, et non « Meiner Meinung nach, das ist richtig »."
+      }
+     ]
+    },
+    {
+     "title": "Écrire et réviser : le texte argumentatif",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Construire un texte pour et contre",
+       "items": [
+        "Einleitung : présente le sujet et la question.",
+        "Erster Teil : deux arguments pour, avec un exemple.",
+        "Zweiter Teil : un ou deux arguments contre, reliés par andererseits ou jedoch.",
+        "Schluss : ta position et une proposition réaliste.",
+        "Relecture : verbe, cas, terminaisons, majuscules, virgules."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "La grille de révision de terminale",
+       "rows": [
+        [
+         "Structure",
+         "À vérifier",
+         "Modèle"
+        ],
+        [
+         "Condition",
+         "verbe à la fin, subjonctif II à l’irréel",
+         "Wenn ich Zeit hätte, käme ich."
+        ],
+        [
+         "Relative",
+         "genre de l’antécédent, cas de la fonction",
+         "der Mann, dem ich helfe"
+        ],
+        [
+         "Antériorité",
+         "hatte ou war + participe II",
+         "Er war schon gegangen."
+        ],
+        [
+         "Propos rapporté",
+         "subjonctif I",
+         "Sie sagt, sie sei krank."
+        ],
+        [
+         "But",
+         "um … zu ou damit",
+         "Ich lerne, um zu verstehen."
+        ],
+        [
+         "Passif",
+         "werden + participe II",
+         "Das Fenster wird geöffnet."
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Une conclusion modèle",
+       "text": "Schreib den Schluss zum Thema « autofreie Straße ».",
+       "items": [
+        "Zusammenfassend kann man sagen, dass beide Seiten gute Gründe haben.",
+        "Obwohl die Geschäfte ihre Kunden brauchen, ist die Sicherheit der Kinder wichtiger.",
+        "Ich schlage deshalb vor, die Straße nur zu bestimmten Zeiten zu sperren.",
+        "So könnte man nach drei Monaten sehen, ob die Maßnahme hilft."
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Obwohl : verbe à la fin ; trotzdem et deshalb : verbe juste après.",
+    "Sondern corrige une négation ; aber ajoute une réserve.",
+    "Trotz + génitif : trotz des Regens.",
+    "Reconnaître, opposer, prouver : trois gestes pour répondre à un argument.",
+    "Meiner Meinung nach est suivi directement du verbe conjugué."
+   ],
+   "glossaire": [
+    {
+     "mot": "Einerseits … andererseits",
+     "sens": "D’une part … d’autre part."
+    },
+    {
+     "mot": "Zusammenfassend",
+     "sens": "En résumé."
+    },
+    {
+     "mot": "Maßnahme",
+     "sens": "Mesure prise pour résoudre un problème."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "allemand-diskussion-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Ergänze: « ___ es regnet, spielen sie Fußball. »",
+     "options": [
+      "Obwohl",
+      "Trotzdem",
+      "Deshalb"
+     ],
+     "feedback": "Regnet est à la fin d’une subordonnée : obwohl. Trotzdem et deshalb seraient suivis du verbe.",
+     "answer": 0
+    },
+    {
+     "id": "allemand-diskussion-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec sondern ou aber : Er kommt nicht heute, ___ morgen.",
+     "answer": "sondern",
+     "feedback": "On corrige l’élément nié (nicht heute) : sondern."
+    },
+    {
+     "id": "allemand-diskussion-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« Bekommen » signifie « devenir ».",
+     "answer": 1,
+     "feedback": "Bekommen signifie recevoir. Devenir se dit werden."
+    },
+    {
+     "id": "allemand-diskussion-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Wie widersprichst du höflich?",
+     "options": [
+      "Du hast keine Ahnung.",
+      "Das sehe ich anders.",
+      "Sei still!"
+     ],
+     "feedback": "La phrase exprime un désaccord sans attaquer la personne.",
+     "answer": 1
+    },
+    {
+     "id": "allemand-diskussion-5",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec trotzdem ou deshalb : Er ist krank. ___ bleibt er im Bett.",
+     "answer": "Deshalb",
+     "feedback": "Rester au lit est la conséquence attendue de la maladie : deshalb."
+    },
+    {
+     "id": "allemand-diskussion-6",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Forme um mit « obwohl »: « Es ist teuer. Trotzdem kaufe ich es. »",
+     "options": [
+      "Obwohl es ist teuer, kaufe ich es.",
+      "Obwohl es teuer ist, ich kaufe es.",
+      "Obwohl es teuer ist, kaufe ich es."
+     ],
+     "feedback": "Ist va à la fin de la subordonnée, et kaufe suit la virgule.",
+     "answer": 2
+    },
+    {
+     "id": "allemand-diskussion-7",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "Après « trotzdem » placé en tête, le verbe conjugué vient tout de suite.",
+     "answer": 0,
+     "feedback": "Trotzdem occupe la première place : Trotzdem lernt er."
+    },
+    {
+     "id": "allemand-diskussion-8",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec l’article défini au génitif : Trotz ___ Regens gehen wir hinaus. (der Regen)",
+     "answer": "des",
+     "feedback": "Trotz demande le génitif ; masculin : des Regens."
+    },
+    {
+     "id": "allemand-diskussion-9",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Welcher Satz ist korrekt?",
+     "options": [
+      "Meiner Meinung nach ist das Projekt gut.",
+      "Meiner Meinung nach das Projekt ist gut.",
+      "Meine Meinung nach ist das Projekt gut."
+     ],
+     "feedback": "Le groupe meiner Meinung nach (datif) occupe la première place ; le verbe vient ensuite.",
+     "answer": 0
+    },
+    {
+     "id": "allemand-diskussion-10",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Herr Sanogo sagt: « Ich verstehe Ihre Sorge, aber meine Kunden kommen mit dem Auto. » Was macht er?",
+     "options": [
+      "Er stimmt ohne Bedingung zu.",
+      "Er erkennt ein Argument an und nennt ein Problem.",
+      "Er beleidigt seine Partnerin und beendet das Gespräch."
+     ],
+     "feedback": "Ich verstehe reconnaît l’inquiétude ; aber introduit sa propre difficulté.",
+     "answer": 1
+    },
+    {
+     "id": "allemand-diskussion-11",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Complète avec sein au subjonctif I : Die Direktorin erklärt, die Straße ___ zu gefährlich.",
+     "answer": "sei",
+     "feedback": "Propos rapporté dans la langue écrite : sie sei."
+    },
+    {
+     "id": "allemand-diskussion-12",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Welches Argument passt gegen ein Autoverbot vor der Schule?",
+     "options": [
+      "Die Luft wird sauberer.",
+      "Die Kinder können sicherer zur Schule gehen.",
+      "Die Geschäfte könnten Kunden verlieren."
+     ],
+     "feedback": "La perte de clients est un inconvénient. L’air plus propre et la sécurité soutiennent l’interdiction.",
+     "answer": 2
+    },
+    {
+     "id": "allemand-diskussion-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Schreib eine Diskussion (zehn Sätze) zum Thema « Handyverbot in der Pause ». Drei Personen: ein Schüler, eine Lehrerin, ein Vater. Benutze « obwohl », « trotzdem », « einerseits … andererseits » und finde einen Kompromiss.",
+     "solution": [
+      "Schüler: Ich bin gegen das Verbot. In der Pause schreibe ich meiner Mutter.",
+      "Lehrerin: Das verstehe ich. Trotzdem sprechen viele Schüler nicht mehr miteinander.",
+      "Vater: Einerseits stört das Handy, andererseits brauche ich Kontakt zu meinem Sohn.",
+      "Schüler: Obwohl ich ein Handy habe, spiele ich oft Fußball.",
+      "Lehrerin: Das ist gut. Aber letzte Woche gab es Streit wegen eines Videos.",
+      "Vater: Können Sie sich eine andere Lösung vorstellen?",
+      "Lehrerin: Man könnte das Handy nur in einer Ecke des Hofes erlauben.",
+      "Schüler: Und Filmen wäre verboten?",
+      "Lehrerin: Ja, genau.",
+      "Vater: Damit bin ich einverstanden.",
+      "Vérifie : verbe à la fin après obwohl, juste après trotzdem, einerseits et andererseits."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 70,
+    "contexte": "Lies den Text. Ort und Personen sind erfunden. « In Seydou-Stadt wird über einen neuen Parkplatz gestritten. Die Stadt will dafür dreißig alte Bäume fällen. Der Bürgermeister erklärt, der Parkplatz sei nötig, weil immer mehr Leute mit dem Auto zum Krankenhaus kämen. Eine Gruppe von Schülern ist dagegen. Obwohl die meisten von ihnen selbst nie im Krankenhaus waren, haben sie mit Patienten gesprochen. Eine alte Frau sagte ihnen: „Unter diesen Bäumen warte ich auf meine Tochter. Ohne Schatten könnte ich hier nicht sitzen.“ Die Schüler schlagen vor, statt eines Parkplatzes eine Buslinie zum Krankenhaus einzurichten. Der Bürgermeister hat versprochen, den Vorschlag zu prüfen. »",
+    "questions": [
+     {
+      "text": "Antworte: a) Warum will die Stadt Bäume fällen? b) Welches Argument hat die alte Frau? c) Was schlagen die Schüler vor?",
+      "points": 5,
+      "solution": [
+       "a) Sie will einen Parkplatz für das Krankenhaus bauen.",
+       "b) Die Bäume geben Schatten; ohne sie könnte sie dort nicht warten.",
+       "c) Sie schlagen eine Buslinie zum Krankenhaus vor.",
+       "Barème : 1 point pour a, 2 pour b, 2 pour c."
+      ]
+     },
+     {
+      "text": "Hat der Bürgermeister den Vorschlag angenommen? Begründe.",
+      "points": 2,
+      "solution": [
+       "Nein. Er hat nur versprochen, ihn zu prüfen."
+      ]
+     },
+     {
+      "text": "Forme um: a) Es ist heiß. Trotzdem warten sie. (obwohl) b) Man fällt die Bäume. (Passiv) c) Ich habe kein Auto. Ich fahre nicht. (Wenn…, irreal) d) Das ist die Frau. Ich habe mit ihr gesprochen. (Relativsatz) e) Die Schüler sammeln Unterschriften. Sie wollen die Bäume retten. (um … zu)",
+      "points": 5,
+      "solution": [
+       "a) Obwohl es heiß ist, warten sie.",
+       "b) Die Bäume werden gefällt.",
+       "c) Wenn ich ein Auto hätte, würde ich fahren.",
+       "d) Das ist die Frau, mit der ich gesprochen habe.",
+       "e) Die Schüler sammeln Unterschriften, um die Bäume zu retten."
+      ]
+     },
+     {
+      "text": "Schreib etwa 150 Wörter: Parkplatz oder Bäume? Nenne Argumente für beide Seiten und erkläre deine Meinung.",
+      "points": 8,
+      "solution": [
+       "Exemple : In vielen Städten gibt es zu wenig Platz. Soll man alte Bäume fällen, um einen Parkplatz zu bauen? Einerseits braucht ein Krankenhaus gute Zufahrten und Parkplätze. Wer einen kranken Menschen bringt, hat keine Zeit, lange einen Platz zu suchen. Außerdem kommen manche Familien aus Dörfern, in denen kein Bus fährt. Andererseits geben Bäume Schatten und machen die Luft angenehmer. Wenn man sie fällt, dauert es viele Jahre, bis neue Bäume so groß sind. Patienten, die draußen warten, brauchen diesen Schatten. Obwohl ich das Problem des Bürgermeisters verstehe, bin ich gegen seinen Plan. Ein großer Parkplatz löst das Verkehrsproblem nicht, sondern lockt noch mehr Autos an. Ich schlage deshalb einen Kompromiss vor: Man könnte wenige Plätze für Notfälle reservieren und gleichzeitig eine Buslinie einrichten. So würden die Bäume bleiben, und niemand müsste zu Fuß zum Krankenhaus gehen.",
+       "Barème : plan pour et contre 3, structures et connecteurs 3, lexique et orthographe 2."
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

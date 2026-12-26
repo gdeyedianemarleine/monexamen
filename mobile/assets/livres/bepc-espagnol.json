@@ -1,0 +1,4068 @@
+{
+ "schema": 1,
+ "level": "BEPC",
+ "subject": "Espagnol",
+ "title": "Espagnol · Troisième",
+ "chapters": [
+  {
+   "id": "bepc-espagnol-reperes",
+   "title": "Repères de base: l’alphabet, les nombres, l’heure et le nom",
+   "theme": "Présenter, situer et échanger",
+   "series": [],
+   "refs": [
+    "D10-P04-01"
+   ],
+   "lessons": [
+    "Presentarse en clase"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Prononcer",
+     "contenu": "les sons propres à l’espagnol et placer l’accent écrit"
+    },
+    {
+     "verbe": "Compter",
+     "contenu": "et dire la date et l’heure"
+    },
+    {
+     "verbe": "Accorder",
+     "contenu": "l’article, le nom et l’adjectif"
+    },
+    {
+     "verbe": "Écrire",
+     "contenu": "une fiche de présentation"
+    }
+   ],
+   "situation": "Le club d’espagnol du collège de Dimbokro accueille de nouveaux membres. Chacun doit remplir une fiche en espagnol, épeler son nom et donner l’heure du rendez-vous. Quels repères faut-il maîtriser avant de tenir une conversation ?",
+   "sections": [
+    {
+     "title": "Lire un texte : El primer día del club",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "El primer día del club",
+       "text": "¡Hola! Me llamo Aminata Koné y tengo quince años. Vivo en Dimbokro, una ciudad de Costa de Marfil. Soy alumna del colegio y me gusta mucho el español. Hoy es miércoles, siete de octubre. La reunión del club empieza a las tres y media de la tarde. En la sala hay veinte sillas, una pizarra blanca y dos mapas grandes. El profesor es simpático y habla despacio. Mi compañera Rosa escribe los nombres nuevos en un cuaderno rojo. ¿Cómo te llamas tú? ¿Cuántos años tienes?"
+      },
+      {
+       "type": "p",
+       "text": "Observe la ponctuation : une question commence par ¿ et finit par ?. Une exclamation commence par ¡ et finit par !. Ce double signe est obligatoire en espagnol."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique de la classe et du temps",
+       "rows": [
+        [
+         "Español",
+         "Français",
+         "Exemple"
+        ],
+        [
+         "el colegio",
+         "le collège, l’école",
+         "El colegio es grande."
+        ],
+        [
+         "la pizarra",
+         "le tableau de la classe",
+         "La pizarra es blanca."
+        ],
+        [
+         "el cuaderno",
+         "le cahier",
+         "El cuaderno es rojo."
+        ],
+        [
+         "la silla",
+         "la chaise",
+         "Hay veinte sillas."
+        ],
+        [
+         "el compañero, la compañera",
+         "le camarade, la camarade",
+         "Mi compañera es Rosa."
+        ],
+        [
+         "hoy, mañana, ayer",
+         "aujourd’hui, demain, hier",
+         "Hoy es lunes."
+        ],
+        [
+         "la semana",
+         "la semaine",
+         "La semana tiene siete días."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Le tilde de ñ change la lettre et donc le mot. Sans tilde, « anos » a un sens gênant qui n’a rien à voir avec l’âge : écris toujours Tengo quince años."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : le genre, le nombre et l’accent",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Articles et noms",
+       "rows": [
+        [
+         "Article",
+         "Masculin",
+         "Féminin"
+        ],
+        [
+         "Défini singulier",
+         "el libro",
+         "la mesa"
+        ],
+        [
+         "Défini pluriel",
+         "los libros",
+         "las mesas"
+        ],
+        [
+         "Indéfini singulier",
+         "un libro",
+         "una mesa"
+        ],
+        [
+         "Indéfini pluriel",
+         "unos libros",
+         "unas mesas"
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Le pluriel",
+       "text": "Voyelle finale non accentuée : ajoute -s (libro → libros). Consonne finale : ajoute -es (profesor → profesores). Le -z devient -c- : lápiz → lápices."
+      },
+      {
+       "type": "methode",
+       "title": "Accorder un groupe nominal",
+       "items": [
+        "Trouve le genre du nom : beaucoup de noms en -o sont masculins et en -a féminins, avec des exceptions comme la mano, el día, el problema, el mapa.",
+        "Choisis l’article de même genre et de même nombre.",
+        "Accorde l’adjectif : blanco, blanca, blancos, blancas.",
+        "Un adjectif en -e ou en consonne change souvent seulement au pluriel : grande, grandes ; azul, azules."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Mettre au pluriel",
+       "text": "Pon en plural: « el lápiz azul ».",
+       "items": [
+        "El devient los.",
+        "Lápiz finit par z : lápices.",
+        "Azul finit par une consonne : azules.",
+        "Réponse : los lápices azules."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Où tombe l’accent tonique ?",
+       "rows": [
+        [
+         "Le mot finit par…",
+         "Syllabe forte",
+         "Exemples"
+        ],
+        [
+         "une voyelle, -n ou -s",
+         "l’avant-dernière",
+         "casa, hablan, libros"
+        ],
+        [
+         "une autre consonne",
+         "la dernière",
+         "español, profesor, ciudad"
+        ],
+        [
+         "exception aux deux règles",
+         "celle qui porte l’accent écrit",
+         "café, lápiz, miércoles"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "L’accent écrit n’est jamais décoratif. Il distingue aussi des mots : tú (toi, tu) et tu (ton, ta) ; él (lui, il) et el (le) ; sí (oui) et si (si)."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : compter, dater, donner l’heure",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les nombres utiles",
+       "rows": [
+        [
+         "Chiffre",
+         "Español",
+         "Chiffre",
+         "Español"
+        ],
+        [
+         "11",
+         "once",
+         "20",
+         "veinte"
+        ],
+        [
+         "12",
+         "doce",
+         "21",
+         "veintiuno"
+        ],
+        [
+         "13",
+         "trece",
+         "30",
+         "treinta"
+        ],
+        [
+         "14",
+         "catorce",
+         "31",
+         "treinta y uno"
+        ],
+        [
+         "15",
+         "quince",
+         "50",
+         "cincuenta"
+        ],
+        [
+         "16",
+         "dieciséis",
+         "100",
+         "cien"
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "L’heure",
+       "text": "On dit es la una mais son las dos, son las tres… Ajoute y cuarto, y media ou menos cuarto. Pour situer un événement : a las ocho."
+      },
+      {
+       "type": "exemple",
+       "title": "Dire l’heure et la date",
+       "text": "Écris en espagnol : « Il est 4 h 30 » et « Aujourd’hui, c’est le 2 mai ».",
+       "items": [
+        "Quatre est pluriel : son las cuatro.",
+        "La demi-heure : y media. Son las cuatro y media.",
+        "La date se dit avec le nombre et de : Hoy es dos de mayo."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "En español"
+        ],
+        [
+         "Épeler",
+         "¿Cómo se escribe? Se escribe con ce."
+        ],
+        [
+         "Demander l’heure",
+         "¿Qué hora es?"
+        ],
+        [
+         "Demander l’âge",
+         "¿Cuántos años tienes?"
+        ],
+        [
+         "Demander de répéter",
+         "¿Puedes repetir, por favor?"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "L’âge se dit avec tener, comme en français avec « avoir » : Tengo quince años. N’emploie pas ser : « soy quince años » est faux."
+      }
+     ]
+    },
+    {
+     "title": "Écrire : sa fiche de présentation",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Rédiger une fiche en six phrases",
+       "items": [
+        "Nom : Me llamo…",
+        "Âge : Tengo… años.",
+        "Ville : Vivo en…",
+        "Classe : Soy alumno ou Soy alumna de tercero.",
+        "Goût : Me gusta…",
+        "Question au lecteur, entre ¿ et ?."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Preséntate en un mensaje corto.",
+       "items": [
+        "¡Hola! Me llamo Didier y tengo dieciséis años.",
+        "Vivo en Daloa con mi familia.",
+        "Soy alumno y me gusta la música.",
+        "Mi clase de español es el martes a las diez.",
+        "¿Y tú? ¿Dónde vives?"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Les jours, les mois et les langues s’écrivent sans majuscule en espagnol : lunes, octubre, el español."
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Une question s’écrit entre ¿ et ?, une exclamation entre ¡ et !.",
+    "L’article et l’adjectif s’accordent avec le nom : las sillas blancas.",
+    "Pluriel : -s après voyelle, -es après consonne, z devient c.",
+    "Es la una, mais son las dos ; un événement a lieu a las dos.",
+    "L’âge se dit avec tener : Tengo quince años."
+   ],
+   "glossaire": [
+    {
+     "mot": "Tilde",
+     "sens": "Signe placé sur le n pour former ñ ; en espagnol, ce mot désigne aussi l’accent écrit."
+    },
+    {
+     "mot": "Accent tonique",
+     "sens": "Syllabe prononcée avec plus de force."
+    },
+    {
+     "mot": "Article défini",
+     "sens": "El, la, los, las : il désigne un nom précis."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "espagnol-reperes-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "¿Cuál es el artículo correcto? « ___ mano »",
+     "options": [
+      "la",
+      "el",
+      "los"
+     ],
+     "feedback": "Mano finit par -o mais il est féminin : la mano.",
+     "answer": 0
+    },
+    {
+     "id": "espagnol-reperes-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Écris en toutes lettres le nombre 15 en espagnol : ___ años.",
+     "answer": "quince",
+     "feedback": "Onze à quinze ont une forme propre : once, doce, trece, catorce, quince."
+    },
+    {
+     "id": "espagnol-reperes-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "En espagnol, une question écrite commence par le signe ¿.",
+     "answer": 0,
+     "feedback": "Le signe inversé ouvre la question et le signe ? la ferme."
+    },
+    {
+     "id": "espagnol-reperes-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Quelle phrase donne correctement l’âge ?",
+     "options": [
+      "Soy quince años.",
+      "Tengo quince años.",
+      "Tengo quince anos."
+     ],
+     "feedback": "L’âge se dit avec tener, et años prend un tilde sur le n.",
+     "answer": 1
+    },
+    {
+     "id": "espagnol-reperes-5",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Écris au pluriel, en un seul mot : profesor → los ___.",
+     "answer": "profesores",
+     "feedback": "Profesor finit par une consonne : on ajoute -es."
+    },
+    {
+     "id": "espagnol-reperes-6",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "¿Qué hora es? Il est 1 h 15.",
+     "options": [
+      "Son las una y cuarto.",
+      "Es la una y media.",
+      "Es la una y cuarto."
+     ],
+     "feedback": "Avec une heure, le verbe est au singulier : es la una. Un quart se dit y cuarto.",
+     "answer": 2
+    },
+    {
+     "id": "espagnol-reperes-7",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Écris au pluriel, avec l’accent : un lápiz, dos ___.",
+     "answer": "lápices",
+     "feedback": "Le z devient c devant -es, et l’accent reste sur la même syllabe : lápices."
+    },
+    {
+     "id": "espagnol-reperes-8",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "Dans « el problema », le mot problema est féminin parce qu’il finit par -a.",
+     "answer": 1,
+     "feedback": "Problema est masculin malgré son -a, comme el mapa, el día et el programa."
+    },
+    {
+     "id": "espagnol-reperes-9",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Quelle date est correctement écrite ?",
+     "options": [
+      "Hoy es siete de octubre.",
+      "Hoy es siete Octubre.",
+      "Hoy es el siete en octubre."
+     ],
+     "feedback": "La date se construit avec de, et le mois s’écrit sans majuscule.",
+     "answer": 0
+    },
+    {
+     "id": "espagnol-reperes-10",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Lee: « La clase empieza a las nueve y dura dos horas. » ¿A qué hora termina? Escribe la hora con letras: a las ___.",
+     "answer": "once",
+     "feedback": "Neuf heures plus deux heures font onze heures : a las once."
+    },
+    {
+     "id": "espagnol-reperes-11",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Choisis la phrase où tous les accords sont corrects.",
+     "options": [
+      "Las sillas blancos son grandes.",
+      "Las sillas blancas son grandes.",
+      "Los sillas blancas son grande."
+     ],
+     "feedback": "Sillas est féminin pluriel : las, blancas. Grande prend seulement -s au pluriel.",
+     "answer": 1
+    },
+    {
+     "id": "espagnol-reperes-12",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Quel mot porte un accent écrit parce qu’il fait exception à la règle générale ?",
+     "options": [
+      "ciudad",
+      "libros",
+      "café"
+     ],
+     "feedback": "Café finit par une voyelle : sans accent écrit, la force tomberait sur ca. L’accent indique qu’elle tombe sur fé.",
+     "answer": 2
+    },
+    {
+     "id": "espagnol-reperes-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Escribe la presentación de un compañero en seis frases: nombre, edad, ciudad, día y hora de una clase, objeto y color. Termina con una pregunta.",
+     "solution": [
+      "Mi compañero se llama Yao.",
+      "Tiene catorce años y vive en Bouaké.",
+      "Es alumno del colegio.",
+      "Su clase de español es el jueves a las ocho y media.",
+      "Tiene un cuaderno verde.",
+      "¿Cuántos años tienes tú?",
+      "Vérifie : verbes à la troisième personne, jour sans majuscule, question entre ¿ et ?."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 40,
+    "contexte": "Lee el texto. « ¡Buenos días! Me llamo Carlos Mba. Tengo dieciséis años y vivo en Bata, en Guinea Ecuatorial. Soy alumno. Mi colegio tiene doce aulas y un patio grande. Los lunes, la clase empieza a las ocho menos cuarto. En mi mochila hay tres cuadernos azules y una regla. Mi amiga Ana tiene catorce años. » (Personajes inventados. Un aula es una sala de clase.)",
+    "questions": [
+     {
+      "text": "Contesta con frases completas: a) ¿Cuántos años tiene Carlos? b) ¿Dónde vive? c) ¿Cuántas aulas tiene el colegio? d) ¿A qué hora empieza la clase los lunes? e) ¿Quién tiene catorce años?",
+      "points": 5,
+      "solution": [
+       "a) Carlos tiene dieciséis años.",
+       "b) Vive en Bata, en Guinea Ecuatorial.",
+       "c) El colegio tiene doce aulas.",
+       "d) La clase empieza a las ocho menos cuarto (7 h 45).",
+       "e) Ana tiene catorce años."
+      ]
+     },
+     {
+      "text": "Pon en plural: a) el cuaderno azul b) la regla blanca c) un profesor simpático d) el lápiz rojo.",
+      "points": 4,
+      "solution": [
+       "a) los cuadernos azules",
+       "b) las reglas blancas",
+       "c) unos profesores simpáticos",
+       "d) los lápices rojos"
+      ]
+     },
+     {
+      "text": "Escribe con letras: a) 14 b) Il est 2 h 30. c) Aujourd’hui, c’est vendredi 3 mars.",
+      "points": 3,
+      "solution": [
+       "a) catorce",
+       "b) Son las dos y media.",
+       "c) Hoy es viernes, tres de marzo."
+      ]
+     },
+     {
+      "text": "Escribe a Carlos un mensaje de unas 60 palabras. Preséntate, describe tu clase y tu mochila, di la hora de una clase y haz dos preguntas.",
+      "points": 8,
+      "solution": [
+       "Exemple : ¡Hola, Carlos! Me llamo Mariam y tengo quince años. Vivo en Bondoukou, en Costa de Marfil. Soy alumna de tercero. En mi clase hay cuarenta alumnos, una pizarra negra y dos ventanas grandes. En mi mochila hay cinco cuadernos y un libro de español. La clase de español empieza a las diez y cuarto. ¿Te gusta el fútbol? ¿Cómo se llama tu profesor? ¡Hasta pronto! Mariam",
+       "Barème : consignes respectées 3, accords et verbes 3, accents, ponctuation et orthographe 2."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-espagnol-mundo-hispanico",
+   "title": "El mundo hispánico: situer avec ser, estar et hay",
+   "theme": "Présenter, situer et échanger",
+   "series": [],
+   "refs": [
+    "D10-P04-01"
+   ],
+   "lessons": [
+    "Ser et estar en ville",
+    "Hay • décrire une carte",
+    "Révision · Identificar y localizar una ciudad"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Situer",
+     "contenu": "des pays où l’on parle espagnol"
+    },
+    {
+     "verbe": "Choisir",
+     "contenu": "entre ser, estar et hay"
+    },
+    {
+     "verbe": "Localiser",
+     "contenu": "un lieu avec des prépositions"
+    },
+    {
+     "verbe": "Décrire",
+     "contenu": "une ville à partir d’une carte"
+    }
+   ],
+   "situation": "Pour la fête des langues, une classe de Bouaflé affiche une carte du monde hispanique. Les visiteurs demandent : où se trouve ce pays ? Comment est cette ville ? Qu’y a-t-il à voir ? Trois questions, trois verbes : estar, ser, haber.",
+   "sections": [
+    {
+     "title": "Lire un texte : Un paseo por el mapa",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "Un paseo por el mapa",
+       "text": "El español es la lengua oficial de una veintena de países. España está en Europa. México, Cuba, Colombia, Perú y Argentina están en América. En África, el español es lengua oficial en Guinea Ecuatorial. En nuestra pared hay un mapa muy grande. Aquí está Madrid, la capital de España: está en el centro del país. En Madrid hay museos famosos y parques bonitos. La ciudad de Malabo está en la isla de Bioko. En Perú hay montañas muy altas: los Andes. Todos estos países son diferentes, pero nosotros podemos hablar con sus habitantes en la misma lengua."
+      },
+      {
+       "type": "p",
+       "text": "Relève les trois verbes. « Es la lengua oficial » définit. « Está en Europa » situe. « Hay un mapa » signale l’existence de quelque chose."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique de la géographie et de la ville",
+       "rows": [
+        [
+         "Español",
+         "Français",
+         "Exemple"
+        ],
+        [
+         "el país",
+         "le pays",
+         "Cuba es un país."
+        ],
+        [
+         "la isla",
+         "l’île",
+         "Bioko es una isla."
+        ],
+        [
+         "la ciudad",
+         "la ville",
+         "La ciudad es grande."
+        ],
+        [
+         "el puerto",
+         "le port",
+         "Abiyán tiene un puerto."
+        ],
+        [
+         "la calle",
+         "la rue",
+         "La calle está limpia."
+        ],
+        [
+         "la montaña",
+         "la montagne",
+         "La montaña es alta."
+        ],
+        [
+         "el mercado",
+         "le marché",
+         "El mercado está cerca."
+        ],
+        [
+         "la frontera",
+         "la frontière",
+         "Está cerca de la frontera."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Le Brésil est en Amérique du Sud, mais on y parle portugais. Amérique latine et monde hispanique ne sont pas synonymes."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : ser, estar ou hay ?",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Le présent de ser et estar",
+       "rows": [
+        [
+         "Persona",
+         "Ser",
+         "Estar"
+        ],
+        [
+         "yo",
+         "soy",
+         "estoy"
+        ],
+        [
+         "tú",
+         "eres",
+         "estás"
+        ],
+        [
+         "él, ella, usted",
+         "es",
+         "está"
+        ],
+        [
+         "nosotros, nosotras",
+         "somos",
+         "estamos"
+        ],
+        [
+         "vosotros, vosotras",
+         "sois",
+         "estáis"
+        ],
+        [
+         "ellos, ellas, ustedes",
+         "son",
+         "están"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Le bon verbe pour la bonne idée",
+       "rows": [
+        [
+         "Idée",
+         "Verbe",
+         "Exemple"
+        ],
+        [
+         "Identité, nationalité, métier",
+         "ser",
+         "Ana es peruana."
+        ],
+        [
+         "Caractéristique",
+         "ser",
+         "La ciudad es bonita."
+        ],
+        [
+         "Heure, date",
+         "ser",
+         "Son las dos."
+        ],
+        [
+         "Lieu où se trouve quelqu’un ou quelque chose",
+         "estar",
+         "Lima está en Perú."
+        ],
+        [
+         "État, résultat",
+         "estar",
+         "La puerta está cerrada."
+        ],
+        [
+         "Existence : « il y a »",
+         "hay",
+         "Hay un puerto."
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Choisir le verbe",
+       "items": [
+        "Demande-toi : est-ce que je présente l’existence d’une chose non précisée ? → hay.",
+        "Est-ce que je situe une chose précise, avec el, la, mi ou un nom propre ? → estar.",
+        "Est-ce que je définis ou décris une qualité ? → ser.",
+        "Est-ce que j’indique un état du moment ou un résultat ? → estar."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Compléter trois phrases",
+       "text": "Completa: « En la plaza ___ un hospital. El hospital ___ al lado del banco. ___ nuevo. »",
+       "items": [
+        "Un hospital : existence d’une chose non précisée → hay.",
+        "El hospital est précis et on le situe → está.",
+        "Nuevo décrit une qualité → es.",
+        "Réponse : hay, está, Es."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Hay est invariable : hay un parque, hay dos parques. Il ne se construit pas avec el, la, los, las pour situer : « Hay el banco aquí » → El banco está aquí."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : demander et indiquer un lieu",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Se repérer dans l’espace",
+       "rows": [
+        [
+         "Español",
+         "Français"
+        ],
+        [
+         "al lado de",
+         "à côté de"
+        ],
+        [
+         "cerca de / lejos de",
+         "près de / loin de"
+        ],
+        [
+         "delante de / detrás de",
+         "devant / derrière"
+        ],
+        [
+         "entre … y …",
+         "entre … et …"
+        ],
+        [
+         "a la derecha / a la izquierda",
+         "à droite / à gauche"
+        ],
+        [
+         "al norte / al sur de",
+         "au nord / au sud de"
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Contractions",
+       "text": "A + el devient al ; de + el devient del : al lado del mercado. Avec la, los et las, rien ne change : cerca de la plaza."
+      },
+      {
+       "type": "exemple",
+       "title": "Demander son chemin",
+       "text": "Una turista habla con un alumno.",
+       "items": [
+        "Turista: Perdone, ¿dónde está el museo?",
+        "Alumno: Está cerca de la plaza, al lado del hotel.",
+        "Turista: ¿Hay un restaurante por aquí?",
+        "Alumno: Sí, hay uno detrás del mercado.",
+        "Turista: Muchas gracias.",
+        "Alumno: De nada."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Pour demander l’existence : ¿Hay un banco? Pour demander l’emplacement d’une chose précise : ¿Dónde está el banco?"
+      }
+     ]
+    },
+    {
+     "title": "Écrire : décrire sa ville",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Rédiger une description",
+       "items": [
+        "Présente la ville avec ser : Bouaké es una ciudad…",
+        "Situe-la avec estar : Está en el centro de…",
+        "Dis ce qu’on y trouve avec hay.",
+        "Situe deux lieux l’un par rapport à l’autre.",
+        "Donne ton avis avec un adjectif accordé."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Describe Grand-Bassam en cinco frases.",
+       "items": [
+        "Grand-Bassam es una ciudad de Costa de Marfil.",
+        "Está al este de Abiyán, cerca del mar.",
+        "Hay casas antiguas, una playa y un mercado.",
+        "El mercado está lejos de la playa.",
+        "Es una ciudad tranquila y bonita."
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Ser définit et décrit ; estar situe et indique un état ; hay signale l’existence.",
+    "Hay reste invariable au singulier et au pluriel.",
+    "A + el = al ; de + el = del.",
+    "La Guinée équatoriale est un pays d’Afrique où l’espagnol est langue officielle.",
+    "Une chose précise se situe avec estar : El puerto está aquí."
+   ],
+   "glossaire": [
+    {
+     "mot": "Mundo hispánico",
+     "sens": "Ensemble des pays et des cultures liés à la langue espagnole."
+    },
+    {
+     "mot": "Capital",
+     "sens": "La ciudad où siègent les principales institutions d’un pays."
+    },
+    {
+     "mot": "Hay",
+     "sens": "Il y a ; forme du verbe haber."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "espagnol-mundo-hispanico-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Completa: « Madrid ___ la capital de España. »",
+     "options": [
+      "es",
+      "está",
+      "hay"
+     ],
+     "feedback": "La phrase donne une définition, une identité : ser.",
+     "answer": 0
+    },
+    {
+     "id": "espagnol-mundo-hispanico-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec ser ou estar au présent : Lima ___ en Perú.",
+     "answer": "está",
+     "feedback": "On situe une ville : estar, à la troisième personne, avec un accent."
+    },
+    {
+     "id": "espagnol-mundo-hispanico-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "Au Brésil, la langue officielle est l’espagnol.",
+     "answer": 1,
+     "feedback": "On parle portugais au Brésil. Ce pays d’Amérique du Sud ne fait pas partie des pays hispanophones."
+    },
+    {
+     "id": "espagnol-mundo-hispanico-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Completa: « En mi barrio ___ dos mercados. »",
+     "options": [
+      "están",
+      "hay",
+      "son"
+     ],
+     "feedback": "Dos mercados sont présentés pour la première fois : hay, invariable.",
+     "answer": 1
+    },
+    {
+     "id": "espagnol-mundo-hispanico-5",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec la contraction correcte de « de + el » : El banco está al lado ___ hotel.",
+     "answer": "del",
+     "feedback": "De + el se contracte en del."
+    },
+    {
+     "id": "espagnol-mundo-hispanico-6",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Quelle phrase est correcte ?",
+     "options": [
+      "El hospital es cerca de la plaza.",
+      "Hay el hospital cerca de la plaza.",
+      "El hospital está cerca de la plaza."
+     ],
+     "feedback": "El hospital est précis et on le situe : estar.",
+     "answer": 2
+    },
+    {
+     "id": "espagnol-mundo-hispanico-7",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec ser ou estar au présent : Nosotros ___ en clase ahora.",
+     "answer": "estamos",
+     "feedback": "On dit où nous sommes en ce moment : estar, première personne du pluriel."
+    },
+    {
+     "id": "espagnol-mundo-hispanico-8",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« La puerta está cerrada » indique l’état de la porte.",
+     "answer": 0,
+     "feedback": "Estar + participe accordé présente un état, un résultat."
+    },
+    {
+     "id": "espagnol-mundo-hispanico-9",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Une personne cherche une pharmacie, n’importe laquelle. Que demande-t-elle ?",
+     "options": [
+      "¿Hay una farmacia por aquí?",
+      "¿Dónde es una farmacia por aquí?",
+      "¿Está una farmacia por aquí?"
+     ],
+     "feedback": "Elle demande s’il en existe une : hay + una. Estar demanderait une pharmacie précise.",
+     "answer": 0
+    },
+    {
+     "id": "espagnol-mundo-hispanico-10",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Dans quel pays africain l’espagnol est-il langue officielle ?",
+     "options": [
+      "Senegal",
+      "Guinea Ecuatorial",
+      "Nigeria"
+     ],
+     "feedback": "La Guinée équatoriale, avec Bata sur le continent et Malabo sur l’île de Bioko, a l’espagnol comme langue officielle.",
+     "answer": 1
+    },
+    {
+     "id": "espagnol-mundo-hispanico-11",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Lee: « El banco está entre el hotel y la escuela. El hotel está a la izquierda del banco. » ¿Qué está a la derecha del banco? Escribe una palabra: la ___.",
+     "answer": "escuela",
+     "feedback": "La banque est entre les deux. L’hôtel est à gauche, donc l’école est à droite."
+    },
+    {
+     "id": "espagnol-mundo-hispanico-12",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Complète avec ser ou estar au présent : Mis amigas ___ peruanas.",
+     "answer": "son",
+     "feedback": "Une nationalité s’exprime avec ser ; mis amigas demande la troisième personne du pluriel."
+    },
+    {
+     "id": "espagnol-mundo-hispanico-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Describe el plano de un barrio imaginario en seis frases. Emplea hay dos veces, estar dos veces y ser dos veces, con tres expresiones de lugar.",
+     "solution": [
+      "Mi barrio es tranquilo.",
+      "Hay un mercado y una escuela.",
+      "La escuela está al lado del mercado.",
+      "Detrás de la escuela hay un parque.",
+      "El parque está lejos de la carretera.",
+      "Las casas son pequeñas y bonitas.",
+      "Vérifie : hay sans article défini, está avec un lieu précis, son accordé avec las casas."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 45,
+    "contexte": "Lee el texto. « San Lucas es un pueblo inventado de la costa. No es muy grande: hay mil habitantes. El puerto está al sur, delante del mercado. Por la mañana, los pescadores están contentos porque hay mucho pescado. En la plaza hay una iglesia y una biblioteca. La biblioteca está cerrada los domingos. La escuela está entre la plaza y el puerto. Las calles son estrechas, pero están limpias. »",
+    "questions": [
+     {
+      "text": "Contesta con frases completas: a) ¿Dónde está el puerto? b) ¿Qué hay en la plaza? c) ¿Cuándo está cerrada la biblioteca? d) ¿Cómo son las calles?",
+      "points": 4,
+      "solution": [
+       "a) El puerto está al sur, delante del mercado.",
+       "b) En la plaza hay una iglesia y una biblioteca.",
+       "c) Está cerrada los domingos.",
+       "d) Las calles son estrechas y están limpias. (On accepte : son estrechas.)"
+      ]
+     },
+     {
+      "text": "¿Verdadero o falso? Justifica con el texto: a) San Lucas es una gran ciudad. b) La escuela está cerca de la plaza. c) Los pescadores están tristes.",
+      "points": 3,
+      "solution": [
+       "a) Falso: « No es muy grande ».",
+       "b) Verdadero: « La escuela está entre la plaza y el puerto. »",
+       "c) Falso: « los pescadores están contentos »."
+      ]
+     },
+     {
+      "text": "Completa con ser, estar o hay: a) Mi ciudad ___ grande. b) En el centro ___ tres hoteles. c) Los hoteles ___ cerca del puerto. d) Yo ___ marfileño. e) Hoy tú ___ cansado.",
+      "points": 5,
+      "solution": [
+       "a) es",
+       "b) hay",
+       "c) están",
+       "d) soy",
+       "e) estás"
+      ]
+     },
+     {
+      "text": "Escribe un texto de unas 60 palabras para presentar tu ciudad o tu pueblo a un amigo de Lima. Sitúa el lugar, di qué hay y cómo es.",
+      "points": 8,
+      "solution": [
+       "Exemple : Querido Luis: Vivo en Man, una ciudad de Costa de Marfil. Man está en el oeste del país, cerca de las montañas. Es una ciudad verde y muy bonita. En el centro hay un mercado grande y muchas tiendas. Mi colegio está al lado de una iglesia. Lejos del centro hay una cascada famosa. Las personas son amables. ¿Cómo es tu ciudad? Un saludo, Serge",
+       "Barème : lieu situé et décrit 3, emploi de ser, estar, hay 3, accents et accords 2."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-espagnol-saludos-presente",
+   "title": "Saludos y vida diaria: civilités et présent de l’indicatif",
+   "theme": "Présenter, situer et échanger",
+   "series": [],
+   "refs": [
+    "D10-P04-01"
+   ],
+   "lessons": [],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Saluer",
+     "contenu": "remercier et prendre congé selon la situation"
+    },
+    {
+     "verbe": "Choisir",
+     "contenu": "entre tú et usted"
+    },
+    {
+     "verbe": "Conjuguer",
+     "contenu": "les verbes réguliers et irréguliers au présent"
+    },
+    {
+     "verbe": "Raconter",
+     "contenu": "une journée ordinaire"
+    }
+   ],
+   "situation": "Une professeure de Malabo visite le collège de Tiassalé. Les élèves veulent l’accueillir poliment, puis lui raconter leur journée. Faut-il lui dire tú ou usted ? Et comment conjuguer les verbes de la vie quotidienne ?",
+   "sections": [
+    {
+     "title": "Lire un texte : Un día con Ismael",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "Un día con Ismael",
+       "text": "—Buenos días, señora. ¿Cómo está usted? —Muy bien, gracias. ¿Y tú, Ismael? ¿Qué haces todos los días? —Pues me despierto a las cinco y media y me lavo con agua fría. Desayuno pan y café con mi hermana. Salimos de casa a las seis y media. Vamos al colegio a pie porque vivimos cerca. Las clases empiezan a las siete y cuarto. Por la tarde vuelvo a casa, como con mi familia y ayudo a mi madre. Después hago los deberes. A veces juego al fútbol con mis amigos. Me acuesto a las nueve. —¡Trabajas mucho! Encantada de conocerte. —Encantado, señora. ¡Hasta luego!"
+      },
+      {
+       "type": "p",
+       "text": "Ismaël vouvoie la professeure avec usted ; elle le tutoie. Observe : usted se conjugue comme él ou ella, à la troisième personne du singulier."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique de la journée",
+       "rows": [
+        [
+         "Español",
+         "Français",
+         "Exemple"
+        ],
+        [
+         "despertarse",
+         "se réveiller",
+         "Me despierto a las seis."
+        ],
+        [
+         "levantarse",
+         "se lever",
+         "Se levanta temprano."
+        ],
+        [
+         "lavarse",
+         "se laver",
+         "Nos lavamos."
+        ],
+        [
+         "desayunar",
+         "prendre le petit déjeuner",
+         "Desayuno pan."
+        ],
+        [
+         "los deberes",
+         "les devoirs",
+         "Hago los deberes."
+        ],
+        [
+         "acostarse",
+         "se coucher",
+         "Me acuesto tarde."
+        ],
+        [
+         "temprano / tarde",
+         "tôt / tard",
+         "Es muy tarde."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Salir signifie « sortir, partir » et non « salir ». Subir signifie « monter ». Méfie-toi des mots qui ressemblent au français."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : le présent de l’indicatif",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les trois conjugaisons régulières",
+       "rows": [
+        [
+         "Persona",
+         "hablar",
+         "comer",
+         "vivir"
+        ],
+        [
+         "yo",
+         "hablo",
+         "como",
+         "vivo"
+        ],
+        [
+         "tú",
+         "hablas",
+         "comes",
+         "vives"
+        ],
+        [
+         "él, ella, usted",
+         "habla",
+         "come",
+         "vive"
+        ],
+        [
+         "nosotros",
+         "hablamos",
+         "comemos",
+         "vivimos"
+        ],
+        [
+         "vosotros",
+         "habláis",
+         "coméis",
+         "vivís"
+        ],
+        [
+         "ellos, ustedes",
+         "hablan",
+         "comen",
+         "viven"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Des verbes irréguliers fréquents",
+       "rows": [
+        [
+         "Verbo",
+         "Formes à retenir"
+        ],
+        [
+         "tener",
+         "tengo, tienes, tiene, tenemos, tenéis, tienen"
+        ],
+        [
+         "hacer",
+         "hago, haces, hace, hacemos, hacéis, hacen"
+        ],
+        [
+         "ir",
+         "voy, vas, va, vamos, vais, van"
+        ],
+        [
+         "volver (o → ue)",
+         "vuelvo, vuelves, vuelve, volvemos, volvéis, vuelven"
+        ],
+        [
+         "empezar (e → ie)",
+         "empiezo, empiezas, empieza, empezamos, empezáis, empiezan"
+        ],
+        [
+         "pedir (e → i)",
+         "pido, pides, pide, pedimos, pedís, piden"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Conjuguer un verbe au présent",
+       "items": [
+        "Enlève la terminaison -ar, -er ou -ir.",
+        "Ajoute la terminaison de la personne.",
+        "Vérifie si la voyelle change : e → ie, o → ue, e → i. Elle ne change pas avec nosotros et vosotros.",
+        "Pour un verbe pronominal, ajoute me, te, se, nos, os, se devant le verbe."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Conjuguer un verbe pronominal",
+       "text": "Conjuga « acostarse » con yo y con nosotros.",
+       "items": [
+        "Le radical est acost- ; o devient ue avec yo.",
+        "Pronom de yo : me. Donc me acuesto.",
+        "Avec nosotros, le radical ne change pas : nos acostamos."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Le pronom sujet s’emploie peu : Vivo en Man suffit. On ajoute yo, tú, él pour insister ou éviter une confusion."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : saluer et vouvoyer",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les civilités",
+       "rows": [
+        [
+         "Fonction",
+         "En español"
+        ],
+        [
+         "Saluer le matin",
+         "Buenos días"
+        ],
+        [
+         "Saluer l’après-midi",
+         "Buenas tardes"
+        ],
+        [
+         "Saluer le soir",
+         "Buenas noches"
+        ],
+        [
+         "Demander des nouvelles (tú)",
+         "¿Qué tal? ¿Cómo estás?"
+        ],
+        [
+         "Demander des nouvelles (usted)",
+         "¿Cómo está usted?"
+        ],
+        [
+         "Remercier et répondre",
+         "Muchas gracias. — De nada."
+        ],
+        [
+         "Prendre congé",
+         "Hasta luego. Hasta mañana. Adiós."
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Tú ou usted",
+       "text": "Tú s’emploie avec un ami ou un proche ; usted avec une personne à qui l’on marque du respect ou de la distance. Au pluriel de politesse, on emploie ustedes. En Amérique et souvent en Guinée équatoriale, ustedes s’emploie aussi pour plusieurs amis."
+      },
+      {
+       "type": "exemple",
+       "title": "Passer de tú à usted",
+       "text": "Transforma: « ¿Cómo te llamas? ¿Dónde vives? »",
+       "items": [
+        "Usted prend la troisième personne : te devient se.",
+        "Llamas devient llama ; vives devient vive.",
+        "Réponse : ¿Cómo se llama usted? ¿Dónde vive?"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Buenos días, mais buenas tardes et buenas noches : día est masculin, tarde et noche sont féminins."
+      }
+     ]
+    },
+    {
+     "title": "Écrire : raconter sa journée",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Organiser le récit d’une journée",
+       "items": [
+        "Commence par l’heure du réveil.",
+        "Range les actions avec primero, después, luego, por la tarde.",
+        "Conjugue chaque verbe à la première personne.",
+        "Ajoute une fréquence : siempre, a veces, nunca.",
+        "Termine par l’heure du coucher."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Cuenta el domingo de Clara.",
+       "items": [
+        "El domingo, Clara se levanta a las siete.",
+        "Primero se lava y después desayuna con sus padres.",
+        "Luego va a la iglesia con su abuela.",
+        "Por la tarde lee o juega con sus primos.",
+        "Siempre se acuesta temprano."
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Terminaisons de yo : -o pour les verbes réguliers.",
+    "Voyelle qui change : e → ie, o → ue, e → i, sauf avec nosotros et vosotros.",
+    "Usted se conjugue comme él ou ella.",
+    "Verbe pronominal : me, te, se, nos, os, se.",
+    "Buenos días, buenas tardes, buenas noches."
+   ],
+   "glossaire": [
+    {
+     "mot": "Usted",
+     "sens": "« Vous » de politesse adressé à une seule personne."
+    },
+    {
+     "mot": "Verbo pronominal",
+     "sens": "Verbe accompagné d’un pronom du même sujet : lavarse."
+    },
+    {
+     "mot": "Diptongación",
+     "sens": "Changement d’une voyelle en deux sons : volver, vuelvo."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "espagnol-saludos-presente-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Tu entres en classe à 8 h du matin. Que dis-tu ?",
+     "options": [
+      "Buenas días.",
+      "Buenas noches.",
+      "Buenos días."
+     ],
+     "feedback": "Día est masculin : buenos días. Buenas noches s’emploie le soir ou la nuit.",
+     "answer": 2
+    },
+    {
+     "id": "espagnol-saludos-presente-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Conjugue au présent, en un mot : Yo (hablar) ___ español.",
+     "answer": "hablo",
+     "feedback": "Avec yo, un verbe régulier prend -o."
+    },
+    {
+     "id": "espagnol-saludos-presente-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "Usted se conjugue comme tú.",
+     "answer": 1,
+     "feedback": "Usted prend la troisième personne du singulier : usted habla, tú hablas."
+    },
+    {
+     "id": "espagnol-saludos-presente-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Completa: « Nosotros ___ en Bouaké. » (vivir)",
+     "options": [
+      "vivimos",
+      "vivemos",
+      "viven"
+     ],
+     "feedback": "Les verbes en -ir donnent -imos avec nosotros. La terminaison -emos appartient aux verbes en -er.",
+     "answer": 0
+    },
+    {
+     "id": "espagnol-saludos-presente-5",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Conjugue au présent, en un mot : Yo (tener) ___ una hermana.",
+     "answer": "tengo",
+     "feedback": "Tener est irrégulier à la première personne : tengo."
+    },
+    {
+     "id": "espagnol-saludos-presente-6",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Quelle phrase vouvoie correctement une personne âgée ?",
+     "options": [
+      "¿Cómo estás usted, señor?",
+      "¿Cómo está usted, señor?",
+      "¿Cómo está tú, señor?"
+     ],
+     "feedback": "Usted va avec está ; tú va avec estás.",
+     "answer": 1
+    },
+    {
+     "id": "espagnol-saludos-presente-7",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Conjugue au présent, en un mot : Las clases (empezar) ___ a las siete.",
+     "answer": "empiezan",
+     "feedback": "Le e devient ie et le sujet est pluriel : empiezan."
+    },
+    {
+     "id": "espagnol-saludos-presente-8",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec le pronom correct : Mi hermana ___ levanta a las cinco.",
+     "answer": "se",
+     "feedback": "À la troisième personne, le pronom réfléchi est se."
+    },
+    {
+     "id": "espagnol-saludos-presente-9",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "Dans « volvemos », la voyelle o ne change pas, alors qu’on dit « vuelvo ».",
+     "answer": 0,
+     "feedback": "Le changement o → ue ne touche pas nosotros ni vosotros."
+    },
+    {
+     "id": "espagnol-saludos-presente-10",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Traduis : « Je sors de la maison à sept heures. »",
+     "options": [
+      "Salo de casa a las siete.",
+      "Subo de casa a las siete.",
+      "Salgo de casa a las siete."
+     ],
+     "feedback": "Salir donne salgo avec yo. Subir signifie « monter ».",
+     "answer": 2
+    },
+    {
+     "id": "espagnol-saludos-presente-11",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Conjugue au présent, en un mot : Mis amigos (jugar) ___ al fútbol los sábados.",
+     "answer": "juegan",
+     "feedback": "Le u de jugar devient ue : juego, juegas, juega, jugamos, jugáis, juegan."
+    },
+    {
+     "id": "espagnol-saludos-presente-12",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Mets dans l’ordre logique de la journée : me acuesto / desayuno / me despierto.",
+     "options": [
+      "me despierto, desayuno, me acuesto",
+      "desayuno, me acuesto, me despierto",
+      "me acuesto, me despierto, desayuno"
+     ],
+     "feedback": "Despertarse, c’est se réveiller ; desayunar, prendre le petit déjeuner ; acostarse, se coucher.",
+     "answer": 0
+    },
+    {
+     "id": "espagnol-saludos-presente-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Escribe un diálogo de ocho frases entre un alumno y una directora. El alumno saluda, trata de usted a la directora, habla de su día y se despide.",
+     "solution": [
+      "—Buenas tardes, señora directora. ¿Cómo está usted?",
+      "—Muy bien, gracias. ¿Cómo te llamas?",
+      "—Me llamo Kevin y soy alumno de tercero.",
+      "—¿A qué hora te levantas, Kevin?",
+      "—Me levanto a las cinco y vuelvo a casa a las cuatro.",
+      "—¿Trabajas también por la noche?",
+      "—Sí, siempre hago los deberes después de cenar. Muchas gracias, señora.",
+      "—De nada. ¡Hasta mañana!",
+      "Vérifie : está usted, te levantas pour l’élève, ponctuation double."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 45,
+    "contexte": "Lee el texto. « Lucía tiene quince años y vive en un pueblo de Colombia. Se levanta a las cinco porque su colegio está lejos. Primero ayuda a su abuelo: da agua a los animales. Después se lava y desayuna fruta. Sale de casa a las seis y va al colegio en bicicleta. Vuelve a las dos y come con su familia. Por la tarde hace los deberes y nunca ve la televisión antes de terminar. Se acuesta a las nueve y media. »",
+    "questions": [
+     {
+      "text": "Contesta con frases completas: a) ¿Por qué se levanta Lucía a las cinco? b) ¿Cómo va al colegio? c) ¿Con quién come? d) ¿Cuándo hace los deberes?",
+      "points": 4,
+      "solution": [
+       "a) Se levanta a las cinco porque su colegio está lejos.",
+       "b) Va al colegio en bicicleta.",
+       "c) Come con su familia.",
+       "d) Hace los deberes por la tarde."
+      ]
+     },
+     {
+      "text": "Pon las frases en primera persona (yo): a) Se levanta a las cinco. b) Vive en un pueblo. c) Sale de casa. d) Vuelve a las dos. e) Hace los deberes.",
+      "points": 5,
+      "solution": [
+       "a) Me levanto a las cinco.",
+       "b) Vivo en un pueblo.",
+       "c) Salgo de casa.",
+       "d) Vuelvo a las dos.",
+       "e) Hago los deberes."
+      ]
+     },
+     {
+      "text": "Transforma de tú a usted: a) ¿Tienes hermanos? b) ¿A qué hora te acuestas? c) ¿Hablas francés?",
+      "points": 3,
+      "solution": [
+       "a) ¿Tiene (usted) hermanos?",
+       "b) ¿A qué hora se acuesta (usted)?",
+       "c) ¿Habla (usted) francés?"
+      ]
+     },
+     {
+      "text": "Escribe un texto de unas 60 palabras: cuenta un día de clase. Emplea cuatro horas, dos verbos pronominales y tres palabras de orden.",
+      "points": 8,
+      "solution": [
+       "Exemple : Durante la semana me despierto a las cinco y media. Primero me lavo y desayuno con mis hermanos. Después salgo de casa a las seis y cuarto y voy al colegio a pie. Las clases empiezan a las siete. A mediodía como con mis amigos. Por la tarde vuelvo a casa, ayudo a mi padre y hago los deberes. Luego hablo con mi familia y me acuesto a las diez.",
+       "Barème : ordre et heures 3, conjugaisons et pronoms 3, accents et orthographe 2."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-espagnol-informacion",
+   "title": "Intercambiar información: interroger et répondre",
+   "theme": "Présenter, situer et échanger",
+   "series": [],
+   "refs": [
+    "D10-P04-01"
+   ],
+   "lessons": [
+    "¿Dónde, cuándo o quién? Préparer une rencontre"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Interroger",
+     "contenu": "avec les mots interrogatifs accentués"
+    },
+    {
+     "verbe": "Répondre",
+     "contenu": "à une demande de renseignements"
+    },
+    {
+     "verbe": "Exprimer",
+     "contenu": "un projet avec ir a + infinitif"
+    },
+    {
+     "verbe": "Rédiger",
+     "contenu": "un message pour organiser une rencontre"
+    }
+   ],
+   "situation": "Le collège d’Adzopé prépare une rencontre par téléphone avec des élèves de Valencia. Il manque des informations : la date, l’heure, le nombre de participants et la raison du changement de salle. Quelle question poser pour obtenir chaque réponse ?",
+   "sections": [
+    {
+     "title": "Lire un texte : Una llamada importante",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "Una llamada importante",
+       "text": "—¿Diga? —Hola, soy Esther, de Costa de Marfil. ¿Puedo hablar con Pablo? —Sí, soy yo. ¿Cómo estás, Esther? —Bien. Te llamo para organizar el encuentro. ¿Cuándo vais a conectaros? —El viernes por la tarde. —¿A qué hora? —A las cuatro. ¿Cuántos alumnos van a participar? —Doce. ¿Quién va a presentar vuestra ciudad? —Mi amiga Carmen. ¿Qué vais a hacer vosotros? —Vamos a cantar una canción. ¿Por qué no preparáis una receta? —¡Qué buena idea! Vamos a explicar cómo se hace la paella. —Perfecto. Hasta el viernes, entonces."
+      },
+      {
+       "type": "p",
+       "text": "Dans ce dialogue, chaque mot interrogatif attend une information : cuándo une date, a qué hora une heure, cuántos un nombre, quién une personne."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique des échanges",
+       "rows": [
+        [
+         "Español",
+         "Français",
+         "Exemple"
+        ],
+        [
+         "una llamada",
+         "un appel",
+         "Es una llamada importante."
+        ],
+        [
+         "llamar",
+         "appeler",
+         "Te llamo mañana."
+        ],
+        [
+         "un encuentro",
+         "une rencontre",
+         "El encuentro es el viernes."
+        ],
+        [
+         "una receta",
+         "une recette",
+         "Explica la receta."
+        ],
+        [
+         "el correo electrónico",
+         "le courriel",
+         "Escribe un correo electrónico."
+        ],
+        [
+         "la respuesta",
+         "la réponse",
+         "Espero tu respuesta."
+        ],
+        [
+         "la pregunta",
+         "la question",
+         "Tengo una pregunta."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Pregunta, c’est la question ; respuesta, la réponse. Preguntar signifie « demander un renseignement », pedir « demander quelque chose à obtenir »."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : les mots interrogatifs et le futur proche",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les mots interrogatifs",
+       "rows": [
+        [
+         "Mot",
+         "Il demande",
+         "Exemple"
+        ],
+        [
+         "¿Quién? ¿Quiénes?",
+         "une ou des personnes",
+         "¿Quién habla?"
+        ],
+        [
+         "¿Qué?",
+         "une chose, une action",
+         "¿Qué haces?"
+        ],
+        [
+         "¿Dónde?",
+         "un lieu",
+         "¿Dónde vives?"
+        ],
+        [
+         "¿Cuándo?",
+         "un moment",
+         "¿Cuándo llegas?"
+        ],
+        [
+         "¿Cómo?",
+         "une manière, un état",
+         "¿Cómo vienes?"
+        ],
+        [
+         "¿Cuánto, -a, -os, -as?",
+         "une quantité (accord)",
+         "¿Cuántas chicas hay?"
+        ],
+        [
+         "¿Por qué?",
+         "une cause",
+         "¿Por qué lloras?"
+        ],
+        [
+         "¿Cuál? ¿Cuáles?",
+         "un choix, une identification",
+         "¿Cuál es tu nombre?"
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "L’accent écrit",
+       "text": "Tous les mots interrogatifs portent un accent dans une question. Por qué (pourquoi) s’écrit en deux mots avec accent ; porque (parce que), en un mot sans accent."
+      },
+      {
+       "type": "formule",
+       "title": "Le futur proche",
+       "text": "ir au présent + a + infinitif",
+       "items": [
+        "voy, vas, va, vamos, vais, van",
+        "Vamos a cantar = Nous allons chanter."
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Trouver la question qui correspond à une réponse",
+       "items": [
+        "Repère l’information demandée dans la réponse : lieu, date, nombre, cause…",
+        "Choisis le mot interrogatif, avec son accent.",
+        "Accorde cuánto avec le nom qui suit.",
+        "Place le verbe juste après, puis le sujet : ¿Cuándo llega Pablo?",
+        "Encadre la phrase avec ¿ et ?."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Interroger sur un nombre",
+       "text": "La respuesta es: « Doce chicas participan ». Haz la pregunta.",
+       "items": [
+        "L’information est un nombre de personnes.",
+        "Chicas est féminin pluriel : cuántas.",
+        "Réponse : ¿Cuántas chicas participan?"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "N’oublie pas le a du futur proche : « Voy cantar » est faux. On dit Voy a cantar."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : téléphoner et fixer un rendez-vous",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "En español"
+        ],
+        [
+         "Répondre au téléphone",
+         "¿Diga? / ¿Sí?"
+        ],
+        [
+         "Se présenter",
+         "Hola, soy Esther."
+        ],
+        [
+         "Demander quelqu’un",
+         "¿Puedo hablar con Pablo?"
+        ],
+        [
+         "Proposer",
+         "¿Por qué no quedamos el sábado?"
+        ],
+        [
+         "Accepter",
+         "De acuerdo. / ¡Buena idea!"
+        ],
+        [
+         "Refuser poliment",
+         "Lo siento, no puedo."
+        ],
+        [
+         "Expliquer",
+         "Es que tengo un examen."
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Fixer un rendez-vous",
+       "text": "Marcos llama a Fanta.",
+       "items": [
+        "—Hola, Fanta. ¿Qué vas a hacer mañana?",
+        "—Voy a estudiar en la biblioteca. ¿Por qué?",
+        "—¿Por qué no hacemos los deberes juntos?",
+        "—De acuerdo. ¿A qué hora quedamos?",
+        "—A las tres, delante de la biblioteca.",
+        "—Perfecto. ¡Hasta mañana!"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Quedar signifie ici « se donner rendez-vous » ; quedarse signifie « rester »."
+      }
+     ]
+    },
+    {
+     "title": "Écrire : organiser une rencontre par message",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Écrire un message complet",
+       "items": [
+        "Salue et présente-toi.",
+        "Donne l’objet du message avec para + infinitif.",
+        "Indique qui, quand, où et à quelle heure.",
+        "Pose deux questions utiles.",
+        "Demande une réponse : Espero tu respuesta."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Invita a una amiga a ver un partido.",
+       "items": [
+        "Hola, Inés: Te escribo para invitarte a ver un partido.",
+        "Vamos a jugar contra otro colegio el sábado a las cuatro.",
+        "El partido es en el estadio, cerca del mercado.",
+        "¿Puedes venir? ¿Con quién vas a venir?",
+        "Espero tu respuesta. Un abrazo, Rita"
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Les mots interrogatifs prennent un accent : qué, quién, dónde, cuándo, cómo.",
+    "¿Por qué? pose la question ; porque donne la réponse.",
+    "Cuánto s’accorde : cuántos chicos, cuántas chicas.",
+    "Futur proche : ir conjugué + a + infinitif.",
+    "Un message utile dit qui, quoi, quand et où."
+   ],
+   "glossaire": [
+    {
+     "mot": "Palabra interrogativa",
+     "sens": "Mot qui introduit une question et précise l’information cherchée."
+    },
+    {
+     "mot": "Quedar",
+     "sens": "Se donner rendez-vous."
+    },
+    {
+     "mot": "Respuesta",
+     "sens": "Réponse."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "espagnol-informacion-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "« ___ vives? — En Agboville. »",
+     "options": [
+      "¿Cuándo",
+      "¿Dónde",
+      "¿Quién"
+     ],
+     "feedback": "La réponse donne un lieu : dónde.",
+     "answer": 1
+    },
+    {
+     "id": "espagnol-informacion-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec le mot interrogatif qui demande une personne : ¿___ habla? — Pablo.",
+     "answer": "Quién",
+     "feedback": "Quién interroge sur une seule personne et porte un accent."
+    },
+    {
+     "id": "espagnol-informacion-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« Porque », en un seul mot et sans accent, sert à donner une cause.",
+     "answer": 0,
+     "feedback": "¿Por qué? demande la cause, porque la donne."
+    },
+    {
+     "id": "espagnol-informacion-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Completa: « ¿___ años tienes? »",
+     "options": [
+      "Cuántas",
+      "Cuánto",
+      "Cuántos"
+     ],
+     "feedback": "Años est masculin pluriel : cuántos.",
+     "answer": 2
+    },
+    {
+     "id": "espagnol-informacion-5",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec un seul mot : Mañana vamos ___ cantar en el colegio.",
+     "answer": "a",
+     "feedback": "Le futur proche se forme avec ir + a + infinitif."
+    },
+    {
+     "id": "espagnol-informacion-6",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "« Llego el lunes. » Quelle question correspond à cette réponse ?",
+     "options": [
+      "¿Cuándo llegas?",
+      "¿Cómo llegas?",
+      "¿De dónde llegas?"
+     ],
+     "feedback": "El lunes indique un moment : cuándo.",
+     "answer": 0
+    },
+    {
+     "id": "espagnol-informacion-7",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec ir au présent : Mis primas ___ a viajar a Accra.",
+     "answer": "van",
+     "feedback": "Mis primas = ellas : van a + infinitif."
+    },
+    {
+     "id": "espagnol-informacion-8",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "La question « ¿Donde esta el mapa? » est écrite sans faute d’accent.",
+     "answer": 1,
+     "feedback": "Il manque deux accents : ¿Dónde está el mapa?"
+    },
+    {
+     "id": "espagnol-informacion-9",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Un ami te propose une sortie, mais tu ne peux pas. Que réponds-tu poliment ?",
+     "options": [
+      "De acuerdo, buena idea.",
+      "Lo siento, no puedo. Tengo un examen.",
+      "¿Diga? Soy yo."
+     ],
+     "feedback": "Lo siento exprime le regret, et une raison rend le refus poli.",
+     "answer": 1
+    },
+    {
+     "id": "espagnol-informacion-10",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Quelle phrase demande un renseignement et non un objet ?",
+     "options": [
+      "Le pido un bolígrafo al profesor.",
+      "Le pido dinero al profesor.",
+      "Le pregunto la hora al profesor."
+     ],
+     "feedback": "Preguntar sert à demander une information ; pedir sert à demander quelque chose que l’on veut obtenir.",
+     "answer": 2
+    },
+    {
+     "id": "espagnol-informacion-11",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Lee: « El tren llega a las cinco. Voy a la estación media hora antes. » ¿A qué hora voy? Completa: a las cuatro y ___.",
+     "answer": "media",
+     "feedback": "Une demi-heure avant cinq heures : quatre heures et demie, las cuatro y media."
+    },
+    {
+     "id": "espagnol-informacion-12",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Complète avec le mot interrogatif accordé : ¿___ sillas necesitamos? — Doce.",
+     "answer": "Cuántas",
+     "feedback": "Sillas est féminin pluriel : cuántas."
+    },
+    {
+     "id": "espagnol-informacion-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Un alumno mexicano va a visitar tu clase. Escribe cinco preguntas con cinco palabras interrogativas diferentes y sus respuestas.",
+     "solution": [
+      "¿Cómo te llamas? — Me llamo Diego.",
+      "¿De dónde eres? — Soy de Puebla.",
+      "¿Cuándo vas a volver a México? — Voy a volver en julio.",
+      "¿Cuántos hermanos tienes? — Tengo dos hermanos.",
+      "¿Por qué estudias francés? — Porque quiero trabajar en África.",
+      "Vérifie : accent sur chaque mot interrogatif, porque en un mot dans la réponse."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 45,
+    "contexte": "Lee el mensaje. « Hola, Pablo: Te escribo porque tenemos un problema. El viernes no hay electricidad en nuestro colegio. ¿Podemos cambiar el día? Proponemos el sábado a las diez de la mañana. Vamos a conectarnos desde la casa del profesor. Ocho alumnos van a participar. Mi hermana Grace va a tocar la guitarra. ¿Cuántos sois vosotros? ¿Vais a presentar la receta? Espero tu respuesta. Un saludo, Esther »",
+    "questions": [
+     {
+      "text": "Contesta: a) ¿Por qué escribe Esther? b) ¿Qué día propone? c) ¿Desde dónde van a conectarse? d) ¿Cuántos alumnos van a participar? e) ¿Quién va a tocar la guitarra?",
+      "points": 5,
+      "solution": [
+       "a) Porque el viernes no hay electricidad en su colegio.",
+       "b) Propone el sábado.",
+       "c) Van a conectarse desde la casa del profesor.",
+       "d) Van a participar ocho alumnos.",
+       "e) Grace, la hermana de Esther, va a tocar la guitarra."
+      ]
+     },
+     {
+      "text": "Haz la pregunta: a) Vivo en Valencia. b) Mi profesora se llama Ana. c) Estudio porque quiero ser médico. d) Tenemos tres clases hoy.",
+      "points": 4,
+      "solution": [
+       "a) ¿Dónde vives?",
+       "b) ¿Cómo se llama tu profesora?",
+       "c) ¿Por qué estudias?",
+       "d) ¿Cuántas clases tenéis hoy?"
+      ]
+     },
+     {
+      "text": "Pon en futuro próximo (ir a + infinitivo): a) Presento mi ciudad. b) Cantamos una canción. c) Ellos preparan una receta.",
+      "points": 3,
+      "solution": [
+       "a) Voy a presentar mi ciudad.",
+       "b) Vamos a cantar una canción.",
+       "c) Ellos van a preparar una receta."
+      ]
+     },
+     {
+      "text": "Escribe la respuesta de Pablo (unas 60 palabras): acepta el nuevo día, da el número de alumnos, di qué vais a hacer y haz dos preguntas.",
+      "points": 8,
+      "solution": [
+       "Exemple : Hola, Esther: Gracias por tu mensaje. De acuerdo, el sábado a las diez es perfecto. Somos quince alumnos. Carmen va a presentar nuestra ciudad y yo voy a explicar la receta de la paella. También vamos a enseñar fotos del mar. ¿Qué canción vais a cantar? ¿Por qué no nos mandáis la letra antes? Así vamos a cantar con vosotros. ¡Hasta el sábado! Un abrazo, Pablo",
+       "Barème : consignes respectées 3, questions et futur proche 3, accents et orthographe 2."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-espagnol-opinion",
+   "title": "Dar una opinión: exprimer et justifier un point de vue",
+   "theme": "Exprimer une position et agir sur l’interlocuteur",
+   "series": [],
+   "refs": [
+    "D10-P05-01"
+   ],
+   "lessons": [
+    "Dar una opinión • appuyer son point de vue",
+    "Révision · Dar una opinión y justificar un consejo"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Exprimer",
+     "contenu": "une opinion avec creo que, pienso que, en mi opinión"
+    },
+    {
+     "verbe": "Justifier",
+     "contenu": "un avis par une cause, un exemple et une conséquence"
+    },
+    {
+     "verbe": "Comparer",
+     "contenu": "avec más, menos, tan"
+    },
+    {
+     "verbe": "Organiser",
+     "contenu": "un petit texte argumentatif"
+    }
+   ],
+   "situation": "Le téléphone doit-il entrer en classe ? Au collège de Soubré, les avis s’opposent. L’enseignante d’espagnol n’accepte que les opinions appuyées par une raison et un exemple. Comment passer de « me gusta » à un véritable argument ?",
+   "sections": [
+    {
+     "title": "Lire un texte : ¿El móvil en clase?",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "¿El móvil en clase?",
+       "text": "Profesora: ¿Qué pensáis del móvil en clase? Moussa: Creo que es útil, porque podemos buscar palabras en un diccionario. Por ejemplo, ayer encontré tres palabras nuevas. Laura: No estoy de acuerdo. En mi opinión, el móvil es más peligroso que útil: muchos alumnos miran vídeos y no escuchan. Moussa: Tienes razón, pero un cuaderno también puede distraer. Laura: Sí, pero el móvil distrae más que un cuaderno. Profesora: ¿Y qué proponéis? Laura: Pienso que podemos usarlo solo diez minutos, con permiso. Moussa: Me parece bien. Así todos vamos a aprender mejor."
+      },
+      {
+       "type": "p",
+       "text": "Moussa donne une opinion (creo que), une cause (porque) et un exemple (por ejemplo). Laura contredit, compare, puis propose un compromis."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique de l’opinion",
+       "rows": [
+        [
+         "Español",
+         "Français",
+         "Exemple"
+        ],
+        [
+         "el móvil, el celular (América)",
+         "le téléphone portable",
+         "Apaga el móvil."
+        ],
+        [
+         "útil / inútil",
+         "utile / inutile",
+         "El libro es útil."
+        ],
+        [
+         "peligroso",
+         "dangereux",
+         "Es un juego peligroso."
+        ],
+        [
+         "tener razón",
+         "avoir raison",
+         "Tienes razón."
+        ],
+        [
+         "estar de acuerdo",
+         "être d’accord",
+         "Estoy de acuerdo contigo."
+        ],
+        [
+         "una ventaja / un inconveniente",
+         "un avantage / un inconvénient",
+         "Es una gran ventaja."
+        ],
+        [
+         "proponer",
+         "proposer",
+         "Propongo una solución."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "« Je suis d’accord » se dit Estoy de acuerdo, avec estar. « Soy de acuerdo » est une erreur fréquente."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : opinion, cause et comparaison",
+     "blocks": [
+      {
+       "type": "propriete",
+       "title": "Donner son avis",
+       "text": "Creo que, pienso que, me parece que + indicatif : Creo que es importante. En mi opinión, suivi d’une virgule, introduit aussi un avis."
+      },
+      {
+       "type": "tableau",
+       "title": "Les connecteurs utiles",
+       "rows": [
+        [
+         "Rôle",
+         "Connecteurs"
+        ],
+        [
+         "Cause",
+         "porque, como"
+        ],
+        [
+         "Conséquence",
+         "por eso, así que"
+        ],
+        [
+         "Exemple",
+         "por ejemplo"
+        ],
+        [
+         "Opposition",
+         "pero, sin embargo"
+        ],
+        [
+         "Ajout",
+         "además, también"
+        ],
+        [
+         "Ordre",
+         "primero, luego, por último"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Comparer",
+       "rows": [
+        [
+         "Relation",
+         "Structure",
+         "Exemple"
+        ],
+        [
+         "Plus … que",
+         "más + adjectif + que",
+         "El tren es más rápido que el coche."
+        ],
+        [
+         "Moins … que",
+         "menos + adjectif + que",
+         "Es menos caro que el otro."
+        ],
+        [
+         "Aussi … que",
+         "tan + adjectif + como",
+         "Ana es tan alta como Luis."
+        ],
+        [
+         "Irréguliers",
+         "mejor, peor, mayor, menor",
+         "Este libro es mejor que ese."
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Transformer une opinion en argument",
+       "items": [
+        "Écris l’opinion : Creo que…",
+        "Donne une cause précise : porque…",
+        "Ajoute un exemple vrai ou possible : por ejemplo…",
+        "Tire une conséquence : por eso…"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Construire un argument",
+       "text": "Tema: ¿Es importante leer?",
+       "items": [
+        "Opinion : Creo que leer es muy importante,",
+        "Cause : porque aprendemos palabras nuevas.",
+        "Exemple : Por ejemplo, mi hermana lee cuentos y escribe mejor.",
+        "Conséquence : Por eso, quiero leer un libro cada mes."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "On dit tan … como, et non « tan … que », pour l’égalité. De plus, le comparatif de bueno est mejor : Este libro es mejor."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : réagir dans une discussion",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "En español"
+        ],
+        [
+         "Demander un avis",
+         "¿Qué te parece? ¿Qué piensas de…?"
+        ],
+        [
+         "Approuver",
+         "Estoy de acuerdo. Tienes razón."
+        ],
+        [
+         "Désapprouver poliment",
+         "No estoy de acuerdo. Lo veo de otra manera."
+        ],
+        [
+         "Nuancer",
+         "Depende. Sí, pero…"
+        ],
+        [
+         "Conclure",
+         "En conclusión, …"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Une discussion sur l’uniforme",
+       "text": "Dos alumnos hablan del uniforme.",
+       "items": [
+        "—¿Qué te parece el uniforme?",
+        "—Creo que es una buena idea, porque todos somos iguales en clase.",
+        "—Tienes razón, pero a veces es caro.",
+        "—Sí, pero comprar mucha ropa es más caro.",
+        "—Entonces, estoy de acuerdo contigo."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "« No estoy de acuerdo » critique une idée. « Eres tonto » attaque une personne : ce n’est pas un argument."
+      }
+     ]
+    },
+    {
+     "title": "Écrire : un petit texte argumentatif",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Rédiger en trois parties",
+       "items": [
+        "Introduction : présente le thème par une question ou une phrase.",
+        "Développement : donne deux arguments avec primero et además.",
+        "Nuance : reconnais un inconvénient avec sin embargo.",
+        "Conclusion : reformule ton opinion avec en conclusión."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "¿Es mejor vivir en la ciudad?",
+       "items": [
+        "Muchos jóvenes quieren vivir en la ciudad.",
+        "Primero, creo que hay más escuelas y más trabajo. Además, los hospitales están cerca.",
+        "Sin embargo, la vida es más cara y hay mucho ruido.",
+        "En conclusión, la ciudad tiene ventajas, pero no es perfecta."
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Creo que, pienso que + indicatif expriment une opinion.",
+    "Estoy de acuerdo, avec estar.",
+    "Un argument = opinion + cause + exemple.",
+    "Más … que, menos … que, tan … como.",
+    "Pero et sin embargo opposent ; por eso conclut."
+   ],
+   "glossaire": [
+    {
+     "mot": "Argumento",
+     "sens": "Raison donnée pour défendre une idée."
+    },
+    {
+     "mot": "Conector",
+     "sens": "Mot de liaison entre deux idées."
+    },
+    {
+     "mot": "Ventaja",
+     "sens": "Avantage."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "espagnol-opinion-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Completa: « ___ de acuerdo contigo. »",
+     "options": [
+      "Estoy",
+      "Soy",
+      "Tengo"
+     ],
+     "feedback": "L’expression est estar de acuerdo. Tener s’emploie dans tener razón.",
+     "answer": 0
+    },
+    {
+     "id": "espagnol-opinion-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec un seul mot : Creo ___ el deporte es bueno para la salud.",
+     "answer": "que",
+     "feedback": "Creer introduit une opinion avec que + verbe à l’indicatif."
+    },
+    {
+     "id": "espagnol-opinion-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« Por ejemplo » sert à introduire une illustration.",
+     "answer": 0,
+     "feedback": "Por ejemplo signifie « par exemple »."
+    },
+    {
+     "id": "espagnol-opinion-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Quel mot exprime une opposition ?",
+     "options": [
+      "además",
+      "sin embargo",
+      "porque"
+     ],
+     "feedback": "Sin embargo signifie « cependant ». Además ajoute une idée, porque donne une cause.",
+     "answer": 1
+    },
+    {
+     "id": "espagnol-opinion-5",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec le comparatif irrégulier de « bueno » : Este libro es ___ que el otro.",
+     "answer": "mejor",
+     "feedback": "Bueno a pour comparatif mejor, sans más."
+    },
+    {
+     "id": "espagnol-opinion-6",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Quelle phrase exprime l’égalité ?",
+     "options": [
+      "Mi hermana es tan alta que yo.",
+      "Mi hermana es más alta como yo.",
+      "Mi hermana es tan alta como yo."
+     ],
+     "feedback": "L’égalité se construit avec tan + adjectif + como.",
+     "answer": 2
+    },
+    {
+     "id": "espagnol-opinion-7",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec un seul mot : El avión es más rápido ___ el autobús.",
+     "answer": "que",
+     "feedback": "La supériorité se construit avec más … que."
+    },
+    {
+     "id": "espagnol-opinion-8",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« Tienes razón » signifie « Tu as une raison ».",
+     "answer": 1,
+     "feedback": "Tener razón signifie « avoir raison ». Une raison se dit una razón ou un motivo."
+    },
+    {
+     "id": "espagnol-opinion-9",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Quelle phrase est un argument complet, avec opinion et cause ?",
+     "options": [
+      "Creo que el agua es importante porque sin ella no podemos vivir.",
+      "El agua, el río y el mar.",
+      "¿Te gusta el agua?"
+     ],
+     "feedback": "Creo que annonce l’avis et porque donne la cause.",
+     "answer": 0
+    },
+    {
+     "id": "espagnol-opinion-10",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "« El móvil es útil. ___, puede distraer a los alumnos. » Quel connecteur convient ?",
+     "options": [
+      "Por ejemplo",
+      "Sin embargo",
+      "Por eso"
+     ],
+     "feedback": "La deuxième phrase nuance la première : il faut une opposition.",
+     "answer": 1
+    },
+    {
+     "id": "espagnol-opinion-11",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Lee: « Luis cree que el tren es caro. Ana cree que es barato, pero lento. » ¿Quién ve una ventaja en el tren? Escribe el nombre.",
+     "answer": "Ana",
+     "feedback": "Barato (bon marché) est un avantage. Luis ne cite qu’un inconvénient : caro."
+    },
+    {
+     "id": "espagnol-opinion-12",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Complète avec le connecteur de conséquence en deux mots : Hay mucho ruido; ___ no puedo estudiar. (c’est pourquoi, commence par « por »)",
+     "answer": "por eso",
+     "feedback": "Por eso introduit la conséquence du bruit."
+    },
+    {
+     "id": "espagnol-opinion-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "¿Es bueno trabajar durante las vacaciones? Da tu opinión en seis frases con dos argumentos, un ejemplo, una oposición y una conclusión.",
+     "solution": [
+      "Muchos alumnos trabajan durante las vacaciones.",
+      "Creo que es bueno, porque aprendemos a ser responsables.",
+      "Además, podemos ganar un poco de dinero. Por ejemplo, mi primo compra sus cuadernos.",
+      "Sin embargo, un trabajo peligroso no es bueno para un niño.",
+      "También necesitamos descansar.",
+      "En conclusión, un trabajo corto y seguro puede ser útil.",
+      "Vérifie : creo que + indicatif, connecteurs variés, accents."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 45,
+    "contexte": "Lee el texto. « En nuestro colegio, algunos alumnos quieren hacer deporte por la mañana y otros prefieren la tarde. Awa piensa que la mañana es mejor, porque no hace mucho calor. Además, después del deporte ella trabaja con más energía. Koffi no está de acuerdo. En su opinión, los alumnos llegan cansados a clase. Sin embargo, reconoce que por la tarde hace demasiado calor. El director propone una solución: deporte a las siete, pero solo dos días por semana. »",
+    "questions": [
+     {
+      "text": "Contesta: a) ¿Por qué prefiere Awa la mañana? Da dos razones. b) ¿Qué piensa Koffi? c) ¿Qué propone el director?",
+      "points": 4,
+      "solution": [
+       "a) Porque no hace mucho calor y porque después trabaja con más energía. (2 puntos)",
+       "b) Piensa que los alumnos llegan cansados a clase.",
+       "c) Propone deporte a las siete, solo dos días por semana."
+      ]
+     },
+     {
+      "text": "Busca en el texto: a) un conector de oposición b) un conector que añade una idea c) una expresión para dar una opinión.",
+      "points": 3,
+      "solution": [
+       "a) Sin embargo (o pero)",
+       "b) Además",
+       "c) En su opinión (o piensa que)"
+      ]
+     },
+     {
+      "text": "Completa: a) Tu idea es (+) interesante ___ la mía. b) El fútbol es ___ popular como el baloncesto. c) No voy ___ estoy enfermo. d) Estoy ___ acuerdo. e) Mi nota es (comparativo de malo) ___ que la tuya.",
+      "points": 5,
+      "solution": [
+       "a) más … que",
+       "b) tan",
+       "c) porque",
+       "d) de",
+       "e) peor"
+      ]
+     },
+     {
+      "text": "Escribe un texto de unas 70 palabras: « ¿Son necesarios los deberes en casa? » Da tu opinión, dos argumentos, un ejemplo y una conclusión.",
+      "points": 8,
+      "solution": [
+       "Exemple : Muchos alumnos piensan que los deberes son inútiles. No estoy de acuerdo. Primero, creo que los deberes son necesarios porque repasamos la lección. Por ejemplo, después de hacer ejercicios comprendo mejor las matemáticas. Además, aprendemos a trabajar solos. Sin embargo, demasiados deberes son un problema: algunos alumnos ayudan a sus padres y se acuestan tarde. En conclusión, los deberes son buenos, pero deben ser cortos.",
+       "Barème : opinion et arguments 3, connecteurs et grammaire 3, accents et orthographe 2."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-espagnol-gustos",
+   "title": "Gustos y preferencias: parler de ses goûts",
+   "theme": "Exprimer une position et agir sur l’interlocuteur",
+   "series": [],
+   "refs": [
+    "D10-P05-01"
+   ],
+   "lessons": [
+    "Gustar • partager ses goûts"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Exprimer",
+     "contenu": "des goûts avec gustar et encantar"
+    },
+    {
+     "verbe": "Accorder",
+     "contenu": "gusta ou gustan avec ce qui plaît"
+    },
+    {
+     "verbe": "Exprimer",
+     "contenu": "une préférence avec preferir"
+    },
+    {
+     "verbe": "Comparer",
+     "contenu": "ses goûts avec ceux d’un camarade"
+    }
+   ],
+   "situation": "Les élèves d’Issia composent le menu et le programme musical d’une fête pour leurs correspondants. Il faut savoir ce que chacun aime. En espagnol, « j’aime le riz » se dit « le riz me plaît » : la phrase est construite à l’envers du français.",
+   "sections": [
+    {
+     "title": "Lire un texte : El menú de la fiesta",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "El menú de la fiesta",
+       "text": "Para la fiesta del sábado, preguntamos los gustos de todos. A Fatou le gusta el pescado con attiéké, pero no le gustan las cebollas. A mí me encantan los plátanos fritos. A Jean y a Marie les gusta mucho el zumo de piña. ¿Y la música? A nosotros nos gusta bailar. Serge prefiere escuchar. « A mí no me gusta bailar », dice. « A mí tampoco », responde Marie. « ¡A mí sí! », grita Fatou. Al final elegimos un menú sencillo: pescado, arroz, plátanos y mucha fruta. La salsa con cebolla está en otro plato. Así todos están contentos."
+      },
+      {
+       "type": "p",
+       "text": "Compare « le gusta el pescado » et « no le gustan las cebollas ». Le verbe s’accorde avec ce qui plaît : un aliment au singulier, puis au pluriel."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique des goûts",
+       "rows": [
+        [
+         "Español",
+         "Français",
+         "Exemple"
+        ],
+        [
+         "el pescado",
+         "le poisson (aliment)",
+         "Me gusta el pescado."
+        ],
+        [
+         "el arroz",
+         "le riz",
+         "El arroz está caliente."
+        ],
+        [
+         "el pollo",
+         "le poulet",
+         "Prefiero el pollo."
+        ],
+        [
+         "la fruta",
+         "les fruits",
+         "Como mucha fruta."
+        ],
+        [
+         "el zumo, el jugo (América)",
+         "le jus",
+         "Quiero un zumo de piña."
+        ],
+        [
+         "la canción",
+         "la chanson",
+         "Es una canción alegre."
+        ],
+        [
+         "bailar / cantar",
+         "danser / chanter",
+         "Nos gusta cantar."
+        ],
+        [
+         "sencillo",
+         "simple",
+         "Es un plato sencillo."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Le poisson vivant se dit el pez, le poisson à manger el pescado. Fruta au singulier désigne souvent les fruits en général."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : gustar et preferir",
+     "blocks": [
+      {
+       "type": "formule",
+       "title": "Construction de gustar",
+       "text": "(A + personne) + pronom + gusta / gustan + ce qui plaît",
+       "items": [
+        "gusta + nom singulier ou infinitif",
+        "gustan + nom pluriel"
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Les pronoms",
+       "rows": [
+        [
+         "Personne",
+         "Pronom",
+         "Renforcement"
+        ],
+        [
+         "moi",
+         "me gusta",
+         "a mí"
+        ],
+        [
+         "toi",
+         "te gusta",
+         "a ti"
+        ],
+        [
+         "lui, elle, vous (politesse)",
+         "le gusta",
+         "a él, a ella, a usted"
+        ],
+        [
+         "nous",
+         "nos gusta",
+         "a nosotros, a nosotras"
+        ],
+        [
+         "vous (plusieurs amis)",
+         "os gusta",
+         "a vosotros, a vosotras"
+        ],
+        [
+         "eux, elles, vous",
+         "les gusta",
+         "a ellos, a ellas, a ustedes"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Construire une phrase avec gustar",
+       "items": [
+        "Trouve la personne et choisis son pronom : me, te, le, nos, os, les.",
+        "Trouve ce qui plaît : singulier, pluriel ou infinitif ?",
+        "Écris gusta ou gustan.",
+        "Pour la négation, place no devant le pronom.",
+        "Avec un nom de personne, ajoute a au début : A Fatou le gusta…"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Traduire",
+       "text": "Traduis : « Mes frères aiment les films. »",
+       "items": [
+        "Personne : mes frères = eux → a mis hermanos les.",
+        "Ce qui plaît : las películas, pluriel → gustan.",
+        "Réponse : A mis hermanos les gustan las películas."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "« Yo gusto el arroz » est faux pour dire « j’aime le riz ». Dis Me gusta el arroz."
+      },
+      {
+       "type": "propriete",
+       "title": "Preferir",
+       "text": "Preferir change e en ie : prefiero, prefieres, prefiere, preferimos, preferís, prefieren. Pour comparer : Prefiero el arroz a la pasta."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : être ou non du même avis",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Réagir à un goût",
+       "rows": [
+        [
+         "L’autre dit…",
+         "Même goût",
+         "Goût différent"
+        ],
+        [
+         "Me gusta el té.",
+         "A mí también.",
+         "A mí no."
+        ],
+        [
+         "No me gusta el té.",
+         "A mí tampoco.",
+         "A mí sí."
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Du plus fort au plus faible",
+       "rows": [
+        [
+         "Intensité",
+         "En español"
+        ],
+        [
+         "adorer",
+         "Me encanta la música."
+        ],
+        [
+         "aimer beaucoup",
+         "Me gusta mucho leer."
+        ],
+        [
+         "aimer un peu",
+         "Me gusta un poco el café."
+        ],
+        [
+         "ne pas aimer du tout",
+         "No me gusta nada el ruido."
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Dialogue",
+       "text": "Ana y Boris hablan de sus gustos.",
+       "items": [
+        "—¿Qué te gusta hacer el domingo?",
+        "—Me gusta leer. ¿Y a ti?",
+        "—A mí también, pero prefiero nadar.",
+        "—No me gustan las serpientes del río…",
+        "—¡A mí tampoco!"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "También confirme une phrase affirmative, tampoco une phrase négative. « A mí también no » n’existe pas."
+      }
+     ]
+    },
+    {
+     "title": "Écrire : présenter ses goûts à un correspondant",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Organiser un message sur les goûts",
+       "items": [
+        "Commence par ce que tu adores avec me encanta ou me encantan.",
+        "Ajoute deux goûts dans des domaines différents.",
+        "Dis ce que tu n’aimes pas et pourquoi.",
+        "Compare avec un ami : a él también, a ella no.",
+        "Pose une question avec ¿Te gusta…? ou ¿Te gustan…?"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Habla de tus gustos en cinco frases.",
+       "items": [
+        "Me encanta el fútbol y juego todos los sábados.",
+        "También me gustan las canciones de mi país.",
+        "No me gusta nada el ruido de los coches porque no puedo leer.",
+        "A mi hermano le gusta cocinar; a mí no.",
+        "¿Te gustan los deportes?"
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Gusta + singulier ou infinitif ; gustan + pluriel.",
+    "Le pronom change avec la personne : me, te, le, nos, os, les.",
+    "No se place avant le pronom : No me gusta.",
+    "A mí también confirme un goût ; a mí tampoco confirme une absence de goût.",
+    "Preferir : prefiero, mais preferimos."
+   ],
+   "glossaire": [
+    {
+     "mot": "Encantar",
+     "sens": "Adorer, plaire énormément ; se construit comme gustar."
+    },
+    {
+     "mot": "Tampoco",
+     "sens": "Non plus."
+    },
+    {
+     "mot": "Pescado",
+     "sens": "Poisson pêché, destiné à être mangé ; pez désigne le poisson vivant."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "espagnol-gustos-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Completa: « Me ___ los plátanos. »",
+     "options": [
+      "gusta",
+      "gusto",
+      "gustan"
+     ],
+     "feedback": "Los plátanos est pluriel : gustan.",
+     "answer": 2
+    },
+    {
+     "id": "espagnol-gustos-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec gusta ou gustan : Nos ___ bailar.",
+     "answer": "gusta",
+     "feedback": "Devant un infinitif, on emploie toujours le singulier gusta."
+    },
+    {
+     "id": "espagnol-gustos-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« Yo gusto el arroz » signifie « J’aime le riz ».",
+     "answer": 1,
+     "feedback": "Gustar signifie « plaire » : Me gusta el arroz."
+    },
+    {
+     "id": "espagnol-gustos-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "« A mi madre ___ gusta el café. » Quel pronom convient ?",
+     "options": [
+      "le",
+      "la",
+      "me"
+     ],
+     "feedback": "A mi madre correspond à elle : pronom indirect le, au masculin comme au féminin.",
+     "answer": 0
+    },
+    {
+     "id": "espagnol-gustos-5",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Conjugue au présent, en un mot : Yo (preferir) ___ el pescado.",
+     "answer": "prefiero",
+     "feedback": "Le e devient ie à la première personne : prefiero."
+    },
+    {
+     "id": "espagnol-gustos-6",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "« No me gusta el ruido. » Tu es du même avis. Que dis-tu ?",
+     "options": [
+      "A mí también.",
+      "A mí tampoco.",
+      "A mí sí."
+     ],
+     "feedback": "Après une phrase négative, l’accord se dit tampoco.",
+     "answer": 1
+    },
+    {
+     "id": "espagnol-gustos-7",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec le pronom correct : A mis padres ___ gusta el teatro.",
+     "answer": "les",
+     "feedback": "Mis padres = ellos : les."
+    },
+    {
+     "id": "espagnol-gustos-8",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "Dans « A Fatou le gustan las cebollas », le verbe est au pluriel à cause de « las cebollas ».",
+     "answer": 0,
+     "feedback": "Le verbe s’accorde avec ce qui plaît, et non avec la personne."
+    },
+    {
+     "id": "espagnol-gustos-9",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Quelle phrase négative est correcte ?",
+     "options": [
+      "Me no gustan las serpientes.",
+      "Me gustan no las serpientes.",
+      "No me gustan las serpientes."
+     ],
+     "feedback": "No se place avant le pronom.",
+     "answer": 2
+    },
+    {
+     "id": "espagnol-gustos-10",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Traduis : « Mon ami adore les chansons tristes. »",
+     "options": [
+      "A mi amigo le encantan las canciones tristes.",
+      "Mi amigo encanta las canciones tristes.",
+      "A mi amigo le encanta las canciones tristes."
+     ],
+     "feedback": "Encantar fonctionne comme gustar. Las canciones est pluriel : encantan, avec le pronom le.",
+     "answer": 0
+    },
+    {
+     "id": "espagnol-gustos-11",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Lee: « A Ana le gusta el té. A Luis no le gusta. A Eva tampoco. » ¿A cuántas personas les gusta el té? Escribe el número en letras.",
+     "answer": "una",
+     "feedback": "Seule Ana aime le thé : una persona. Tampoco confirme la négation pour Eva."
+    },
+    {
+     "id": "espagnol-gustos-12",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Conjugue au présent, en un mot : Mi hermana y yo (preferir) ___ la fruta.",
+     "answer": "preferimos",
+     "feedback": "Mi hermana y yo = nosotros. La voyelle ne change pas : preferimos."
+    },
+    {
+     "id": "espagnol-gustos-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Entrevista a un compañero sobre la comida, la música y el deporte. Escribe tres preguntas, sus respuestas y dos frases para comparar vuestros gustos.",
+     "solution": [
+      "—¿Te gusta el pollo? —Sí, me gusta mucho.",
+      "—¿Qué música prefieres? —Prefiero la música tradicional.",
+      "—¿Te gustan los deportes de equipo? —No, no me gustan.",
+      "A mi compañero le gusta el pollo y a mí también.",
+      "A él no le gustan los deportes de equipo, pero a mí sí.",
+      "Vérifie : gusta ou gustan selon ce qui plaît, pronom le pour le camarade."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 45,
+    "contexte": "Lee el texto. « Me llamo Nuria y soy de Sevilla. Me encanta el flamenco, pero no bailo muy bien. A mis hermanos les gustan los videojuegos; a mí no. Prefiero pasear con mi perro. En casa cocina mi padre. Le gusta preparar sopas frías en verano. A mi madre no le gustan las sopas y a mí tampoco. Los sábados comemos en casa de mi abuela: ¡nos gustan mucho sus pasteles! »",
+    "questions": [
+     {
+      "text": "Contesta: a) ¿De dónde es Nuria? b) ¿A quién le gustan los videojuegos? c) ¿Qué prefiere hacer Nuria? d) ¿Por qué comen con alegría en casa de la abuela?",
+      "points": 4,
+      "solution": [
+       "a) Es de Sevilla.",
+       "b) A sus hermanos les gustan los videojuegos.",
+       "c) Prefiere pasear con su perro.",
+       "d) Porque les gustan mucho sus pasteles."
+      ]
+     },
+     {
+      "text": "¿Verdadero o falso? Justifica: a) Nuria baila perfectamente. b) A Nuria le gustan las sopas. c) El padre cocina.",
+      "points": 3,
+      "solution": [
+       "a) Falso: « no bailo muy bien ».",
+       "b) Falso: « A mi madre no le gustan las sopas y a mí tampoco. »",
+       "c) Verdadero: « En casa cocina mi padre. »"
+      ]
+     },
+     {
+      "text": "Completa con el pronombre y con gusta o gustan: a) A mí ___ ___ los mangos. b) A ti ___ ___ cantar. c) A Pedro no ___ ___ el café. d) A nosotros ___ ___ las fiestas. e) A ellas ___ ___ la historia.",
+      "points": 5,
+      "solution": [
+       "a) me gustan",
+       "b) te gusta",
+       "c) le gusta",
+       "d) nos gustan",
+       "e) les gusta"
+      ]
+     },
+     {
+      "text": "Escribe a Nuria un mensaje de unas 70 palabras. Habla de tus gustos y de los gustos de tu familia, di qué no te gusta y haz dos preguntas.",
+      "points": 8,
+      "solution": [
+       "Exemple : Hola, Nuria: Me llamo Prisca y vivo en Issia. Me encantan las canciones y me gusta mucho bailar. A mi hermano le gusta el fútbol, pero a mí no. Prefiero leer novelas. A mis padres les gustan las comidas picantes. A mí tampoco me gustan las sopas frías, prefiero el arroz con pescado. No me gusta nada el ruido. ¿Te gustan los animales? ¿Qué platos prepara tu padre? Un abrazo, Prisca",
+       "Barème : contenu 3, gustar et pronoms 3, accents et orthographe 2."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-espagnol-sentimientos",
+   "title": "Expresar sentimientos: dire ce que l’on ressent",
+   "theme": "Exprimer une position et agir sur l’interlocuteur",
+   "series": [],
+   "refs": [
+    "D10-P05-01"
+   ],
+   "lessons": [
+    "Hablar de emociones • accorder un adjectif"
+   ],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Nommer",
+     "contenu": "des sentiments et leurs causes"
+    },
+    {
+     "verbe": "Accorder",
+     "contenu": "l’adjectif avec la personne"
+    },
+    {
+     "verbe": "Employer",
+     "contenu": "estar, ponerse et tener pour exprimer un état"
+    },
+    {
+     "verbe": "Réconforter",
+     "contenu": "une personne et lui exprimer sa solidarité"
+    }
+   ],
+   "situation": "Le journal annonce des inondations dans une région d’un pays hispanophone. Les élèves de Divo veulent écrire à leurs correspondants. Ils cherchent des mots justes pour dire leur tristesse, demander des nouvelles et redonner espoir.",
+   "sections": [
+    {
+     "title": "Lire un texte : Después de la lluvia",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "Después de la lluvia",
+       "text": "Querida Elena: Hoy estoy triste. Leo en el periódico que hay inundaciones en tu región. ¿Cómo está tu familia? Mis compañeros y yo estamos preocupados. Mi hermana pequeña se pone nerviosa cuando oye la lluvia, y yo también tengo miedo. ¿Tenéis agua y comida? ¿Está abierta la escuela? Aquí muchas personas piensan en vosotros. Sé que sois valientes. No estáis solos. Mi profesora está orgullosa de nosotros porque vamos a escribir a todos los alumnos de tu clase. Esperamos buenas noticias. Un abrazo muy fuerte, Aristide"
+      },
+      {
+       "type": "p",
+       "text": "Il s’agit d’une lettre inventée. Aristide nomme son sentiment, donne sa cause, pose des questions concrètes, puis réconforte. Cet ordre rend une lettre utile et sincère."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique des sentiments",
+       "rows": [
+        [
+         "Español",
+         "Français",
+         "Exemple"
+        ],
+        [
+         "triste / alegre",
+         "triste / joyeux",
+         "Está alegre."
+        ],
+        [
+         "contento, -a",
+         "content, contente",
+         "Estoy contenta."
+        ],
+        [
+         "preocupado, -a",
+         "inquiet, inquiète",
+         "Están preocupados."
+        ],
+        [
+         "enfadado, -a / enojado, -a (América)",
+         "fâché, fâchée",
+         "Está enfadada."
+        ],
+        [
+         "orgulloso, -a de",
+         "fier, fière de",
+         "Está orgulloso de ti."
+        ],
+        [
+         "cansado, -a",
+         "fatigué, fatiguée",
+         "Estamos cansados."
+        ],
+        [
+         "sorprendido, -a",
+         "surpris, surprise",
+         "Estoy sorprendida."
+        ],
+        [
+         "tener miedo",
+         "avoir peur",
+         "Tengo miedo."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Embarazada signifie « enceinte », et non « embarrassée ». Pour la gêne, dis avergonzada ou incómoda."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : estar, ponerse, tener",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Trois façons d’exprimer un état",
+       "rows": [
+        [
+         "Verbe",
+         "Construction",
+         "Exemple"
+        ],
+        [
+         "estar",
+         "+ adjectif accordé",
+         "Estamos contentos."
+        ],
+        [
+         "ponerse",
+         "+ adjectif : changement (« devenir »)",
+         "Se pone nerviosa."
+        ],
+        [
+         "tener",
+         "+ nom, sans accord",
+         "Tengo miedo, tenemos hambre."
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "L’accord de l’adjectif",
+       "text": "-o devient -a au féminin et prend -s au pluriel : contento, contenta, contentos, contentas. Un adjectif en -e comme triste ou alegre change seulement au pluriel : tristes. Un groupe mixte se met au masculin pluriel."
+      },
+      {
+       "type": "tableau",
+       "title": "Des noms avec tener",
+       "rows": [
+        [
+         "Español",
+         "Français"
+        ],
+        [
+         "tener miedo de",
+         "avoir peur de"
+        ],
+        [
+         "tener hambre",
+         "avoir faim"
+        ],
+        [
+         "tener sed",
+         "avoir soif"
+        ],
+        [
+         "tener frío / calor",
+         "avoir froid / chaud"
+        ],
+        [
+         "tener sueño",
+         "avoir sommeil"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Dire un sentiment et sa cause",
+       "items": [
+        "Identifie qui ressent l’émotion : genre et nombre.",
+        "Choisis estar pour l’état, ponerse pour le changement, tener pour un nom comme miedo.",
+        "Accorde l’adjectif, mais jamais le nom après tener.",
+        "Ajoute la cause avec porque + phrase ou por + nom."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Accorder",
+       "text": "Completa: « Mis hermanas (estar) ___ (cansado) ___ porque (tener) ___ sueño. »",
+       "items": [
+        "Mis hermanas = ellas : están.",
+        "Féminin pluriel : cansadas.",
+        "Tener avec ellas : tienen ; sueño reste invariable.",
+        "Réponse : Mis hermanas están cansadas porque tienen sueño."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Muy se place devant un adjectif (muy triste), mucho devant un nom (mucho miedo, mucha hambre, mucha sed)."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : partager et réconforter",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "En español"
+        ],
+        [
+         "Demander ce qui se passe",
+         "¿Qué te pasa?"
+        ],
+        [
+         "Exprimer un sentiment",
+         "Me siento triste. Estoy muy contento."
+        ],
+        [
+         "Réconforter",
+         "Tranquilo. / Tranquila. No estás solo. / No estás sola."
+        ],
+        [
+         "Encourager",
+         "¡Ánimo! ¡Tú puedes!"
+        ],
+        [
+         "Féliciter",
+         "¡Enhorabuena! / ¡Felicidades!"
+        ],
+        [
+         "Exprimer sa peine",
+         "Lo siento mucho."
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un ami inquiet",
+       "text": "Rosa habla con Marcos.",
+       "items": [
+        "—¿Qué te pasa, Marcos? Estás muy serio.",
+        "—Estoy preocupado porque mañana tengo un examen.",
+        "—Tranquilo, tú trabajas mucho. ¿Tienes miedo?",
+        "—Sí, me pongo nervioso cuando veo las preguntas.",
+        "—¡Ánimo! Podemos repasar juntos esta tarde.",
+        "—Gracias. Ahora estoy más tranquilo."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Tranquilo s’accorde avec la personne à qui tu parles : Tranquila, María."
+      }
+     ]
+    },
+    {
+     "title": "Écrire : une lettre de soutien",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Écrire à quelqu’un qui souffre",
+       "items": [
+        "Commence par Querido ou Querida + prénom, suivi de deux points.",
+        "Dis ce que tu ressens et pourquoi.",
+        "Pose deux questions simples sur la situation.",
+        "Propose une aide précise, sans promettre l’impossible.",
+        "Termine par ¡Ánimo! et Un abrazo."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Escribe a un amigo enfermo.",
+       "items": [
+        "Querido Pedro: Estoy triste porque estás en el hospital.",
+        "¿Cómo te sientes hoy? ¿Tienes hambre?",
+        "La clase está muy tranquila sin ti.",
+        "Puedo copiar las lecciones en tu cuaderno.",
+        "¡Ánimo! Un abrazo, Linda"
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Estar + adjectif accordé exprime un état.",
+    "Ponerse + adjectif exprime un changement d’état.",
+    "Tener + miedo, hambre, sed, sueño : le nom ne s’accorde pas avec la personne.",
+    "Muy + adjectif ; mucho ou mucha + nom.",
+    "Donne la cause du sentiment avec porque + phrase."
+   ],
+   "glossaire": [
+    {
+     "mot": "Ánimo",
+     "sens": "Courage ; mot employé pour encourager."
+    },
+    {
+     "mot": "Orgulloso",
+     "sens": "Fier ; se construit avec de."
+    },
+    {
+     "mot": "Inundación",
+     "sens": "Inondation ; pluriel inundaciones, sans accent."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "espagnol-sentimientos-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "« Marta está ___. » Choisis l’adjectif correctement accordé.",
+     "options": [
+      "contento",
+      "contenta",
+      "contentas"
+     ],
+     "feedback": "Marta est une seule fille : féminin singulier.",
+     "answer": 1
+    },
+    {
+     "id": "espagnol-sentimientos-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec tener au présent : Yo ___ miedo de los perros.",
+     "answer": "tengo",
+     "feedback": "La peur s’exprime avec tener miedo ; yo tengo."
+    },
+    {
+     "id": "espagnol-sentimientos-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« Embarazada » signifie « embarrassée ».",
+     "answer": 1,
+     "feedback": "Embarazada signifie « enceinte ». Embarrassée peut se dire avergonzada."
+    },
+    {
+     "id": "espagnol-sentimientos-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Completa: « Mis padres están ___. »",
+     "options": [
+      "preocupado",
+      "preocupadas",
+      "preocupados"
+     ],
+     "feedback": "Mis padres est masculin pluriel : preocupados.",
+     "answer": 2
+    },
+    {
+     "id": "espagnol-sentimientos-5",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec muy ou mucho : Estoy ___ triste.",
+     "answer": "muy",
+     "feedback": "Muy se place devant un adjectif."
+    },
+    {
+     "id": "espagnol-sentimientos-6",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "« Se pone nervioso » signifie…",
+     "options": [
+      "il devient nerveux",
+      "il est toujours nerveux",
+      "il n’est plus nerveux"
+     ],
+     "feedback": "Ponerse + adjectif exprime un changement d’état passager.",
+     "answer": 0
+    },
+    {
+     "id": "espagnol-sentimientos-7",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec « mucho » ou « mucha » : Tenemos ___ sed.",
+     "answer": "mucha",
+     "feedback": "Sed est un nom féminin : mucha sed."
+    },
+    {
+     "id": "espagnol-sentimientos-8",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "L’adjectif « triste » a la même forme au masculin et au féminin.",
+     "answer": 0,
+     "feedback": "Les adjectifs en -e varient seulement en nombre : un chico triste, una chica triste, unos chicos tristes."
+    },
+    {
+     "id": "espagnol-sentimientos-9",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Ton amie a gagné un concours. Que lui dis-tu ?",
+     "options": [
+      "¡Lo siento mucho!",
+      "¡Enhorabuena!",
+      "¿Qué te pasa?"
+     ],
+     "feedback": "Enhorabuena félicite. Lo siento exprime la peine, et ¿Qué te pasa? demande ce qui ne va pas.",
+     "answer": 1
+    },
+    {
+     "id": "espagnol-sentimientos-10",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Traduis : « Nous (Ana et Luis) sommes fatigués et nous avons faim. »",
+     "options": [
+      "Somos cansados y estamos hambre.",
+      "Estamos cansadas y tenemos hambres.",
+      "Estamos cansados y tenemos hambre."
+     ],
+     "feedback": "Un groupe mixte prend le masculin pluriel ; la faim s’exprime avec tener et un nom au singulier.",
+     "answer": 2
+    },
+    {
+     "id": "espagnol-sentimientos-11",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Lee: « Pablo pierde su mochila. En ella están su dinero y sus libros. » Completa con el femenino de « preocupado »: Su madre está ___.",
+     "answer": "preocupada",
+     "feedback": "Madre est féminin singulier : preocupada."
+    },
+    {
+     "id": "espagnol-sentimientos-12",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "« Estoy orgullosa ___ ti. » Quel mot complète la phrase ?",
+     "options": [
+      "de",
+      "por",
+      "a"
+     ],
+     "feedback": "Orgulloso se construit avec de : orgullosa de ti.",
+     "answer": 0
+    },
+    {
+     "id": "espagnol-sentimientos-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Un terremoto destruye la escuela de tu amigo. Escribe una carta de seis frases: expresa dos sentimientos, haz dos preguntas y propón una ayuda.",
+     "solution": [
+      "Querido Andrés: Estoy muy triste por la noticia.",
+      "Mis compañeros están preocupados por tu familia.",
+      "¿Estáis todos bien? ¿Dónde vais a estudiar ahora?",
+      "Vamos a mandar cuadernos y libros a tu clase.",
+      "Sé que eres valiente y no estás solo.",
+      "¡Ánimo! Un abrazo, Yasmine",
+      "Vérifie : accords de triste, preocupados, solo ; ponctuation double."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 45,
+    "contexte": "Lee el texto. « Hoy es un día especial para Daniel. Está contento porque su equipo juega la final, pero también está nervioso. Su abuela tiene miedo: el año pasado Daniel salió del campo con una herida en la pierna. Antes del partido, el entrenador habla con los jugadores: “Tranquilos. Estáis preparados.” El equipo pierde, dos a uno. Daniel se pone triste y llora. Sus hermanas lo abrazan: “Estamos orgullosas de ti.” Por la noche, Daniel ya sonríe. »",
+    "questions": [
+     {
+      "text": "Contesta: a) ¿Por qué está contento Daniel? b) ¿Quién tiene miedo? c) ¿Quién dice « Tranquilos »? d) ¿Cómo reacciona Daniel después del partido? e) ¿Cómo está por la noche?",
+      "points": 5,
+      "solution": [
+       "a) Porque su equipo juega la final.",
+       "b) Su abuela tiene miedo.",
+       "c) El entrenador.",
+       "d) Se pone triste y llora.",
+       "e) Está mejor, ya sonríe."
+      ]
+     },
+     {
+      "text": "Explica con tus palabras por qué dicen las hermanas « Estamos orgullosas » y no « Estamos orgullosos ».",
+      "points": 3,
+      "solution": [
+       "Las hermanas son dos mujeres o más: femenino plural.",
+       "El adjetivo concuerda con el sujeto: orgullosas."
+      ]
+     },
+     {
+      "text": "Completa con estar, ponerse o tener en presente: a) Los niños ___ hambre. b) Tú ___ cansada hoy. c) Mi padre ___ furioso cuando llego tarde. d) Nosotros ___ frío.",
+      "points": 4,
+      "solution": [
+       "a) tienen",
+       "b) estás",
+       "c) se pone",
+       "d) tenemos"
+      ]
+     },
+     {
+      "text": "Escribe a Daniel un mensaje de unas 70 palabras: expresa tus sentimientos, consuélalo, da un ejemplo de un momento difícil y anímalo.",
+      "points": 8,
+      "solution": [
+       "Exemple : Querido Daniel: Estoy triste porque tu equipo no gana hoy, pero también estoy orgulloso de ti. Eres un jugador valiente. Yo me pongo nervioso antes de cada examen y a veces lloro cuando tengo una mala nota. Mi madre me dice: « Tranquilo, mañana es otro día ». Tiene razón. ¿Cómo te sientes ahora? ¿Cuándo vas a jugar otra vez? No estás solo: tus hermanas y tus amigos están contigo. ¡Ánimo, campeón! Un abrazo, Franck",
+       "Barème : contenu 3, estar, ponerse, tener et accords 3, accents et orthographe 2."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bepc-espagnol-ordenes-consejos",
+   "title": "Órdenes y consejos: dire de faire et conseiller",
+   "theme": "Exprimer une position et agir sur l’interlocuteur",
+   "series": [],
+   "refs": [
+    "D10-P05-01"
+   ],
+   "lessons": [],
+   "ateliers": [],
+   "habiletes": [
+    {
+     "verbe": "Donner",
+     "contenu": "un ordre à l’impératif affirmatif avec tú"
+    },
+    {
+     "verbe": "Exprimer",
+     "contenu": "l’obligation avec hay que, tener que et deber"
+    },
+    {
+     "verbe": "Conseiller",
+     "contenu": "une conduite de santé ou d’étude"
+    },
+    {
+     "verbe": "Rédiger",
+     "contenu": "une affiche de prévention"
+    }
+   ],
+   "situation": "Le collège de Toumodi lance une campagne contre l’automédication : prendre un médicament sans avis médical peut être mortel. Les élèves rédigent une affiche en espagnol. Comment donner un ordre clair, puis un conseil bienveillant ?",
+   "sections": [
+    {
+     "title": "Lire un texte : Cuidado con los medicamentos",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "Cuidado con los medicamentos",
+       "text": "Un medicamento no es un caramelo. Si estás enfermo, habla con tu familia y ve al centro de salud. Lee la etiqueta y mira la fecha. Hay que respetar la dosis del médico. No debes tomar las pastillas de otra persona, porque tu enfermedad puede ser diferente. En casa, los adultos tienen que guardar los medicamentos lejos de los niños. Pon la caja en un lugar alto y cierra bien la botella. ¿Tienes una duda? Pregunta al farmacéutico. Escucha, lee, pregunta: ¡tu salud es importante!"
+      },
+      {
+       "type": "p",
+       "text": "L’affiche varie les formes : ordre direct (habla, lee, pon), règle générale (hay que), interdiction (no debes) et obligation d’une personne (tienen que)."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique de la santé",
+       "rows": [
+        [
+         "Español",
+         "Français",
+         "Exemple"
+        ],
+        [
+         "la salud",
+         "la santé",
+         "La salud es importante."
+        ],
+        [
+         "enfermo, -a",
+         "malade",
+         "Mi hermano está enfermo."
+        ],
+        [
+         "el médico, la médica",
+         "le médecin",
+         "Voy al médico."
+        ],
+        [
+         "la pastilla",
+         "le comprimé",
+         "Toma una pastilla."
+        ],
+        [
+         "la dosis",
+         "la dose",
+         "Respeta la dosis."
+        ],
+        [
+         "doler (o → ue)",
+         "faire mal",
+         "Me duele la cabeza."
+        ],
+        [
+         "descansar",
+         "se reposer",
+         "Tienes que descansar."
+        ],
+        [
+         "guardar",
+         "ranger, conserver",
+         "Guarda la caja."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Doler fonctionne comme gustar : Me duele la cabeza, me duelen los ojos. Le verbe s’accorde avec la partie du corps."
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : impératif et obligation",
+     "blocks": [
+      {
+       "type": "propriete",
+       "title": "Impératif régulier avec tú",
+       "text": "Il a la même forme que él ou ella au présent : habla → ¡Habla!, come → ¡Come!, escribe → ¡Escribe!"
+      },
+      {
+       "type": "tableau",
+       "title": "Huit impératifs irréguliers avec tú",
+       "rows": [
+        [
+         "Verbo",
+         "Impératif",
+         "Verbo",
+         "Impératif"
+        ],
+        [
+         "decir",
+         "di",
+         "salir",
+         "sal"
+        ],
+        [
+         "hacer",
+         "haz",
+         "ser",
+         "sé"
+        ],
+        [
+         "ir",
+         "ve",
+         "tener",
+         "ten"
+        ],
+        [
+         "poner",
+         "pon",
+         "venir",
+         "ven"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Exprimer l’obligation",
+       "rows": [
+        [
+         "Forme",
+         "Valeur",
+         "Exemple"
+        ],
+        [
+         "hay que + infinitif",
+         "règle générale, sans sujet",
+         "Hay que beber agua."
+        ],
+        [
+         "tener que + infinitif",
+         "obligation d’une personne",
+         "Tienes que descansar."
+        ],
+        [
+         "deber + infinitif",
+         "devoir, conseil ferme",
+         "Debes dormir más."
+        ],
+        [
+         "no deber + infinitif",
+         "interdiction, mise en garde",
+         "No debes fumar."
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Donner un ordre à un ami",
+       "items": [
+        "Mets le verbe à la forme él / ella du présent : descansa.",
+        "Vérifie s’il fait partie des huit irréguliers.",
+        "Avec un verbe pronominal, colle te à la fin et ajoute l’accent si nécessaire : lávate, levántate.",
+        "Ajoute por favor pour adoucir l’ordre."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Former trois ordres",
+       "text": "Ordena a un amigo: venir, leer la etiqueta, lavarse las manos.",
+       "items": [
+        "Venir est irrégulier : Ven.",
+        "Leer est régulier : Lee la etiqueta.",
+        "Lavarse : lava + te = Lávate las manos. L’accent garde la force sur la."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Pour interdire à un ami, « no + impératif » ne marche pas : on ne dit pas « no habla ». En 3e, emploie No debes hablar ; la forme No hables sera étudiée avec le subjonctif."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : conseiller selon la situation",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "En español"
+        ],
+        [
+         "Demander un conseil",
+         "¿Qué puedo hacer?"
+        ],
+        [
+         "Conseiller",
+         "Puedes beber un té. / Debes descansar."
+        ],
+        [
+         "Proposer",
+         "¿Por qué no vas al médico?"
+        ],
+        [
+         "Avertir",
+         "¡Cuidado!"
+        ],
+        [
+         "Souhaiter la guérison",
+         "¡Que te mejores!"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un consejo de amiga",
+       "text": "Karim habla con Sofía.",
+       "items": [
+        "—Me duele la cabeza desde ayer.",
+        "—¿Duermes bien?",
+        "—No, me acuesto muy tarde.",
+        "—Entonces, tienes que dormir más. Apaga el móvil a las nueve.",
+        "—¿Y si no estoy mejor mañana?",
+        "—¿Por qué no vas al centro de salud? No debes tomar pastillas sin consejo."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Hay que n’a jamais de sujet. « Tú hay que descansar » est faux : dis Tienes que descansar."
+      }
+     ]
+    },
+    {
+     "title": "Écrire : une affiche de prévention",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Composer une affiche",
+       "items": [
+        "Écris un titre court et frappant.",
+        "Donne trois ordres à l’impératif avec tú.",
+        "Ajoute une règle générale avec hay que.",
+        "Écris une mise en garde avec no debes et sa raison.",
+        "Termine par un slogan entre ¡ et !."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un modèle court",
+       "text": "Haz un cartel sobre el agua.",
+       "items": [
+        "AGUA LIMPIA, VIDA SANA",
+        "Lava la botella. Cierra bien el grifo. Bebe agua limpia.",
+        "Hay que proteger el pozo.",
+        "No debes tirar basura al río, porque otras personas usan el agua.",
+        "¡Cuida el agua, cuida tu vida!"
+       ]
+      }
+     ]
+    }
+   ],
+   "retenir": [
+    "Impératif régulier avec tú = forme él ou ella du présent.",
+    "Irréguliers : di, haz, ve, pon, sal, sé, ten, ven.",
+    "Hay que + infinitif : règle générale sans sujet.",
+    "Tener que et deber se conjuguent avec la personne concernée.",
+    "Me duele + singulier, me duelen + pluriel."
+   ],
+   "glossaire": [
+    {
+     "mot": "Consejo",
+     "sens": "Conseil."
+    },
+    {
+     "mot": "Etiqueta",
+     "sens": "Étiquette d’un produit."
+    },
+    {
+     "mot": "Cartel",
+     "sens": "Affiche."
+    }
+   ],
+   "exercices": [
+    {
+     "id": "espagnol-ordenes-consejos-1",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Dis à ton ami d’écouter.",
+     "options": [
+      "¡Escuchas!",
+      "¡Escucha!",
+      "¡Escuchar!"
+     ],
+     "feedback": "L’impératif régulier avec tú a la forme de él / ella au présent : escucha.",
+     "answer": 1
+    },
+    {
+     "id": "espagnol-ordenes-consejos-2",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Écris l’impératif avec tú du verbe hacer : ¡___ los deberes!",
+     "answer": "Haz",
+     "feedback": "Hacer a un impératif irrégulier : haz, avec z."
+    },
+    {
+     "id": "espagnol-ordenes-consejos-3",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« Hay que » s’emploie sans sujet pour énoncer une règle générale.",
+     "answer": 0,
+     "feedback": "Hay que + infinitif signifie « il faut »."
+    },
+    {
+     "id": "espagnol-ordenes-consejos-4",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Completa: « Me ___ los ojos. »",
+     "options": [
+      "duele",
+      "duelo",
+      "duelen"
+     ],
+     "feedback": "Doler s’accorde avec los ojos, pluriel : me duelen.",
+     "answer": 2
+    },
+    {
+     "id": "espagnol-ordenes-consejos-5",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec un seul mot : Tienes ___ descansar. (Tu dois te reposer.)",
+     "answer": "que",
+     "feedback": "Tener que + infinitif exprime l’obligation."
+    },
+    {
+     "id": "espagnol-ordenes-consejos-6",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Quel est l’impératif de « venir » avec tú ?",
+     "options": [
+      "ven",
+      "viene",
+      "vene"
+     ],
+     "feedback": "Venir fait partie des huit irréguliers : ven.",
+     "answer": 0
+    },
+    {
+     "id": "espagnol-ordenes-consejos-7",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Écris l’impératif avec tú du verbe poner : ¡___ la mesa, por favor!",
+     "answer": "Pon",
+     "feedback": "Poner donne pon."
+    },
+    {
+     "id": "espagnol-ordenes-consejos-8",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "« Tú hay que beber agua » est une phrase correcte.",
+     "answer": 1,
+     "feedback": "Hay que n’a pas de sujet. Avec tú, on dit Tienes que beber agua ou Debes beber agua."
+    },
+    {
+     "id": "espagnol-ordenes-consejos-9",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Ton camarade tousse depuis deux semaines. Quel est le meilleur conseil ?",
+     "options": [
+      "Toma las pastillas de tu vecino.",
+      "¿Por qué no vas al médico?",
+      "No debes hablar con tu familia."
+     ],
+     "feedback": "Un symptôme qui dure demande un avis médical. Prendre le médicament d’un autre est dangereux.",
+     "answer": 1
+    },
+    {
+     "id": "espagnol-ordenes-consejos-10",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "« La etiqueta dice: una pastilla cada ocho horas. » ¿Cuántas pastillas se toman en veinticuatro horas?",
+     "options": [
+      "ocho",
+      "dos",
+      "tres"
+     ],
+     "feedback": "24 ÷ 8 = 3 : une toutes les huit heures, donc trois en vingt-quatre heures.",
+     "answer": 2
+    },
+    {
+     "id": "espagnol-ordenes-consejos-11",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Écris en un mot, avec l’accent, l’ordre « Lave-toi » adressé à un ami (lavarse) : ¡___!",
+     "answer": "Lávate",
+     "feedback": "Lava + te. L’accent maintient la syllabe forte sur lá."
+    },
+    {
+     "id": "espagnol-ordenes-consejos-12",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Conjugue deber au présent : Vosotros ___ estudiar más.",
+     "answer": "debéis",
+     "feedback": "Deber est régulier en -er : vosotros debéis, avec un accent."
+    },
+    {
+     "id": "espagnol-ordenes-consejos-13",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Tu amigo quiere dejar el colegio. Dale seis consejos: dos órdenes con tú, un « hay que », un « tienes que », un « no debes » y una propuesta.",
+     "solution": [
+      "Habla con tus padres.",
+      "Escucha a tus profesores.",
+      "Hay que pensar en el futuro.",
+      "Tienes que terminar el curso.",
+      "No debes tomar una decisión hoy, porque estás enfadado.",
+      "¿Por qué no estudiamos juntos los sábados?",
+      "Vérifie : habla et escucha sans -s, infinitif après hay que, tienes que et no debes."
+     ]
+    }
+   ],
+   "evaluation": {
+    "minutes": 45,
+    "contexte": "Lee el texto. « Consejos para un buen examen. Duerme ocho horas la noche antes. Desayuna bien. Sal de casa temprano. En la sala, lee todas las preguntas y empieza por la más fácil. Hay que escribir con letra clara. No debes mirar la hoja de tu compañero. Si te pones nervioso, cierra los ojos y respira. Antes de salir, tienes que leer otra vez tus respuestas. ¡Ten confianza! »",
+    "questions": [
+     {
+      "text": "Contesta: a) ¿Cuántas horas hay que dormir? b) ¿Por qué pregunta debes empezar? c) ¿Qué puedes hacer si te pones nervioso? d) ¿Qué está prohibido?",
+      "points": 4,
+      "solution": [
+       "a) Hay que dormir ocho horas.",
+       "b) Debo empezar por la más fácil.",
+       "c) Puedo cerrar los ojos y respirar.",
+       "d) Está prohibido mirar la hoja del compañero."
+      ]
+     },
+     {
+      "text": "Busca en el texto tres imperativos irregulares o con cambio de vocal y escribe su infinitivo.",
+      "points": 3,
+      "solution": [
+       "Duerme → dormir ; sal → salir ; ten → tener.",
+       "On accepte aussi empieza → empezar et cierra → cerrar."
+      ]
+     },
+     {
+      "text": "Escribe la orden con tú: a) beber agua b) decir la verdad c) ir al médico d) escribir tu nombre e) levantarse.",
+      "points": 5,
+      "solution": [
+       "a) Bebe agua.",
+       "b) Di la verdad.",
+       "c) Ve al médico.",
+       "d) Escribe tu nombre.",
+       "e) Levántate."
+      ]
+     },
+     {
+      "text": "Escribe un cartel de unas 60 palabras contra el paludismo: título, cuatro órdenes, una regla con « hay que », una advertencia y un lema.",
+      "points": 8,
+      "solution": [
+       "Exemple : ¡STOP AL PALUDISMO! Duerme bajo un mosquitero. Cierra las ventanas por la noche. Limpia el patio y tira el agua sucia de los cubos. Si tienes fiebre, ve al centro de salud. Hay que respetar el tratamiento del médico hasta el final. No debes tomar los medicamentos de otra persona, porque es peligroso. Habla con tus vecinos: juntos somos más fuertes. ¡Un barrio limpio es un barrio sano!",
+       "Barème : éléments demandés 3, impératif et obligation 3, accents et orthographe 2."
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
