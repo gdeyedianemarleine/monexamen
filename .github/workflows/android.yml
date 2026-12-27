@@ -11,7 +11,7 @@ on:
         description: Version Android à compiler
         type: choice
         default: recette
-        options: [recette, demo]
+        options: [recette, demo, offline]
   pull_request:
     paths:
       - mobile/**
@@ -59,7 +59,25 @@ jobs:
       - name: Compiler la démonstration
         if: env.MISSION_ANDROID_MODE == 'demo'
         run: flutter build apk --release --no-pub
+      - name: Compiler l’édition hors ligne
+        if: env.MISSION_ANDROID_MODE == 'offline'
+        run: |
+          python3 ../ops/offline_lessons.py
+          git diff --exit-code -- assets/offline.json
+          flutter test --no-pub --dart-define=MISSION_OFFLINE=true --dart-define=MISSION_WORKSHOP_SYNC=true test/*offline*test.dart
+          flutter build apk --release --no-pub --dart-define=MISSION_OFFLINE=true --dart-define=MISSION_WORKSHOP_SYNC=true
+          cd .. && bash ops/offline_apk.sh dist
+      - uses: actions/upload-artifact@v6
+        if: env.MISSION_ANDROID_MODE == 'offline'
+        with:
+          name: mission-integrale
+          path: |
+            dist/MISSION-Integrale.apk
+            dist/MISSION-Integrale.apk.sha256
+          if-no-files-found: error
+          compression-level: 0
       - name: Vérifier la signature et les architectures
+        if: env.MISSION_ANDROID_MODE != 'offline'
         run: |
           apk=build/app/outputs/flutter-apk/app-release.apk
           "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --verbose "$apk"
@@ -69,6 +87,7 @@ jobs:
           cd build/app/outputs/flutter-apk
           sha256sum app-release.apk > app-release.apk.sha256
       - uses: actions/upload-artifact@v6
+        if: env.MISSION_ANDROID_MODE != 'offline'
         with:
           name: mission-android-${{ env.MISSION_ANDROID_MODE }}
           path: mobile/build/app/outputs/flutter-apk/app-release.apk*
