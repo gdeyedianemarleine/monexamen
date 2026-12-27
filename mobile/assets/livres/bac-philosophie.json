@@ -1522,7 +1522,7 @@
       "Dans l’urgence, on doit agir avant d’avoir tout examiné",
       "Certaines personnes doutent d’elles-mêmes et en souffrent"
      ],
-     "feedback": "L’objection atteint le mot « tout » et la condition d’examen. La deuxième attribue à l’auteur le contraire de sa thèse ; la troisième parle d’un autre doute.",
+     "feedback": "L’objection atteint le mot « tout » et la condition d’examen. Dire que l’auteur refuse le doute lui attribue le contraire de sa thèse ; le doute sur soi est un autre sujet.",
      "answer": 1
     },
     {
@@ -3027,7 +3027,7 @@
      "text": "Quel philosophe a écrit : « L’homme est né libre, et partout il est dans les fers » ? Réponds par le nom de famille seul.",
      "points": 1,
      "answer": "Rousseau",
-     "feedback": "C’est l’ouverture du premier chapitre Du contrat social, publié en 1762."
+     "feedback": "C’est le début du premier chapitre de l’ouvrage Du contrat social, publié en 1762."
     },
     {
      "id": "philo-societe-4",
@@ -3114,7 +3114,7 @@
       "Toute inégalité doit disparaître entièrement, même si chacun y perd un peu",
       "Un pouvoir absolu est le seul moyen d’éviter la guerre civile"
      ],
-     "feedback": "Nozick défend des droits individuels forts et un État minimal. La dernière réponse rappelle Hobbes.",
+     "feedback": "Nozick défend des droits individuels forts et un État minimal. Le pouvoir absolu contre la guerre civile rappelle Hobbes.",
      "answer": 0
     },
     {
@@ -5636,7 +5636,7 @@
      "id": "philo-progres-3",
      "niveau": 1,
      "kind": "gap",
-     "text": "Complète par un mot : la technique donne des moyens, mais elle ne choisit pas les …",
+     "text": "Complète par un mot : la technique donne des moyens, mais elle ne choisit pas les … (mot de 4 lettres qui commence par « f » et désigne les buts)",
      "points": 1,
      "answer": "fins",
      "feedback": "La fin est le but. Savoir comment agir ne dit pas pourquoi il faut agir."
@@ -6359,7 +6359,7 @@
      "id": "philo-langage-verite-7",
      "niveau": 2,
      "kind": "gap",
-     "text": "« Ce livre est léger » peut parler de son poids ou de son contenu. Comment nomme-t-on ce double sens non précisé ?",
+     "text": "« Ce livre est léger » peut parler de son poids ou de son contenu. Comment nomme-t-on ce double sens non précisé ? (un mot qui commence par « é »)",
      "points": 1,
      "answer": "équivoque",
      "feedback": "Une équivoque laisse coexister plusieurs sens. On la lève en précisant : léger à porter ou léger dans ses idées."
