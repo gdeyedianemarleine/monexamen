@@ -21,8 +21,8 @@ Future<Map<String, _Row>>? _curriculum;
 /// Groupes de notions de la progression, par identifiant.
 Future<Map<String, _Row>> curriculumGroups() => _curriculum ??= () async {
       try {
-        final data =
-            jsonDecode(await rootBundle.loadString('assets/curriculum.json'));
+        final data = jsonDecode(await rootBundle
+            .loadString('assets/curriculum.json', cache: false));
         return {
           for (final g in (data['progression'] as List).cast<_Row>())
             g['id'] as String: g

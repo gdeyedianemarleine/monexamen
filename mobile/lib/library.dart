@@ -20,8 +20,8 @@ typedef _Row = Map<String, dynamic>;
 
 /// Livres embarqués, avec un état de chargement et une reprise sur erreur.
 class LibraryLoader extends StatefulWidget {
-  const LibraryLoader({super.key, required this.builder, this.load});
-  final Future<List<Book>> Function()? load;
+  const LibraryLoader({super.key, required this.builder, required this.load});
+  final Future<List<Book>> Function() load;
   final Widget Function(
       BuildContext, List<Book>? books, bool failed, VoidCallback retry) builder;
   @override
@@ -41,7 +41,7 @@ class _LibraryLoaderState extends State<LibraryLoader> {
     if (failed) setState(() => failed = false);
     bookProgress.load();
     try {
-      final result = await (widget.load ?? loadLibrary)();
+      final result = await widget.load();
       if (mounted) setState(() => books = result);
     } catch (_) {
       if (mounted) setState(() => failed = true);
@@ -75,7 +75,7 @@ class _LibraryPageState extends State<LibraryPage> {
 
   @override
   Widget build(BuildContext context) => LibraryLoader(
-      load: widget.load,
+      load: widget.load ?? () => loadLibrary(widget.scope.exam),
       builder: (context, books, failed, retry) => ListenableBuilder(
           listenable: bookProgress,
           builder: (context, _) {
@@ -426,10 +426,8 @@ class _Results extends StatelessWidget {
     final hits = searchBooks(scope.shelf, scope.series, query);
     final lessons = <(int, _Row)>[];
     for (final (i, r) in scope.rows.indexed) {
-      final c = r['content'], title = plainText(c['title']);
-      if (!hasWords(
-          plainText('${c['title']} ${c['subject']} ${c['skill'] ?? ''}'),
-          query)) continue;
+      final (:title, :all) = plainLesson(r['content']);
+      if (!hasWords(all, query)) continue;
       final rank = title == query
           ? 0
           : title.startsWith(query)
@@ -535,7 +533,7 @@ class LibraryStrip extends StatelessWidget {
   final Future<List<Book>> Function()? load;
   @override
   Widget build(BuildContext context) => LibraryLoader(
-      load: load,
+      load: load ?? () => loadLibrary(scope.exam),
       builder: (context, books, failed, _) => ListenableBuilder(
           listenable: bookProgress,
           builder: (context, _) {

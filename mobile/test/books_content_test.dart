@@ -26,6 +26,9 @@ void main() {
   for (final file in files) {
     test('Livre ${file.uri.pathSegments.last}', () {
       final book = Book.parse(file.readAsStringSync());
+      // loadLibrary choisit les livres d’un niveau d’après leur nom de fichier.
+      expect(file.uri.pathSegments.last,
+          startsWith('${book.level.toLowerCase()}-'));
       for (final c in book.chapters) {
         expect(seen.add(c.id), isTrue, reason: c.id);
         expect(c.refs, isNotEmpty, reason: '${c.id} : programme');

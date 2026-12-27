@@ -283,7 +283,7 @@ class _CampusState extends State<Campus> {
   /// Le livre de la matière s’il existe, sinon ses leçons.
   Future<void> openSubject(List<_Row> filtered, String name) async {
     try {
-      final scope = scopeOf(filtered, await loadLibrary());
+      final scope = scopeOf(filtered, await loadLibrary(study.exam));
       if (!current) return;
       if (scope.bookOf(name) case final book?) {
         push(BookPage(scope, book));
