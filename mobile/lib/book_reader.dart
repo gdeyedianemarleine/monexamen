@@ -8,6 +8,7 @@ import 'book_reader_work.dart';
 import 'books_model.dart';
 import 'capsules.dart' show CapsuleView, capsuleById;
 import 'design.dart';
+import 'leave_guard.dart';
 import 'library_covers.dart';
 import 'library_progress.dart';
 import 'library_scope.dart';
@@ -227,105 +228,120 @@ class _ChapterReaderState extends State<ChapterReader> {
     final page = pages[index], size = MediaQuery.sizeOf(context);
     final large = size.width >= 1000;
     final last = index == pages.length - 1;
-    return Scaffold(
-        backgroundColor: large ? const Color(0xffeeedf4) : Colors.white,
-        appBar: AppBar(
-            backgroundColor: Colors.white,
-            title: Text('Chapitre $number'),
-            shape: const Border(bottom: BorderSide(color: edge)),
-            actions: [
-              IconButton(
-                  tooltip: 'Régler la taille du texte',
-                  onPressed: openSizes,
-                  icon: const Icon(Icons.text_fields_rounded)),
-              if (!large)
-                IconButton(
-                    tooltip: 'Sommaire du chapitre',
-                    onPressed: openContents,
-                    icon: const Icon(Icons.toc_rounded)),
-              const SizedBox(width: 4),
-            ]),
-        body: SafeArea(
-            bottom: false,
-            child: Focus(
-                focusNode: keyboard,
-                autofocus: true,
-                onKeyEvent: key,
-                child: Row(
-                    crossAxisAlignment: CrossAxisAlignment.stretch,
-                    children: [
-                      if (large)
-                        Material(
-                            color: Colors.white,
-                            child: SizedBox(
-                                width: 290,
-                                child: SingleChildScrollView(
-                                    padding: const EdgeInsets.fromLTRB(
-                                        10, 24, 10, 24),
-                                    child: contents(null)))),
-                      Expanded(
-                          child: Scrollbar(
-                              controller: scroll,
-                              child: SingleChildScrollView(
-                                  key: ValueKey((chapter.id, page.id)),
+    return ListenableBuilder(
+        listenable: Listenable.merge([clock, bookProgress]),
+        builder: (context, child) => LeaveGuard(
+            what: 'évaluation',
+            active: clock.started &&
+                !clock.over &&
+                bookProgress.of(chapter.id)?.corrected != true,
+            message: 'Le chronomètre repartira de zéro la prochaine fois.',
+            child: child!),
+        child: Scaffold(
+            backgroundColor: large ? const Color(0xffeeedf4) : Colors.white,
+            appBar: AppBar(
+                backgroundColor: Colors.white,
+                title: Text('Chapitre $number'),
+                shape: const Border(bottom: BorderSide(color: edge)),
+                actions: [
+                  IconButton(
+                      tooltip: 'Régler la taille du texte',
+                      onPressed: openSizes,
+                      icon: const Icon(Icons.text_fields_rounded)),
+                  if (!large)
+                    IconButton(
+                        tooltip: 'Sommaire du chapitre',
+                        onPressed: openContents,
+                        icon: const Icon(Icons.toc_rounded)),
+                  const SizedBox(width: 4),
+                ]),
+            body: SafeArea(
+                bottom: false,
+                child: Focus(
+                    focusNode: keyboard,
+                    autofocus: true,
+                    onKeyEvent: key,
+                    child: Row(
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        children: [
+                          if (large)
+                            Material(
+                                color: Colors.white,
+                                child: SizedBox(
+                                    width: 290,
+                                    child: SingleChildScrollView(
+                                        padding: const EdgeInsets.fromLTRB(
+                                            10, 24, 10, 24),
+                                        child: contents(null)))),
+                          Expanded(
+                              child: Scrollbar(
                                   controller: scroll,
-                                  child: Center(
-                                      child: ConstrainedBox(
-                                          constraints: const BoxConstraints(
-                                              maxWidth: 740),
-                                          child: sheetOfPaper(large, page)))))),
-                    ]))),
-        bottomNavigationBar: ColoredBox(
-            color: Colors.white,
-            child: SafeArea(
-                top: false,
-                child: Column(mainAxisSize: MainAxisSize.min, children: [
-                  ExcludeSemantics(
-                      child: LinearProgressIndicator(
-                          minHeight: 3,
-                          borderRadius: BorderRadius.zero,
-                          value: (index + 1) / pages.length)),
-                  Padding(
-                      padding: const EdgeInsets.fromLTRB(8, 7, 12, 7),
-                      child: Center(
-                          heightFactor: 1,
-                          child: ConstrainedBox(
-                              constraints: const BoxConstraints(maxWidth: 740),
-                              child: Row(children: [
-                                IconButton(
-                                    tooltip: 'Page précédente',
-                                    constraints: const BoxConstraints(
-                                        minWidth: 48, minHeight: 48),
-                                    onPressed: index == 0
-                                        ? null
-                                        : () => turn(index - 1),
-                                    icon: const Icon(Icons.arrow_back_rounded)),
-                                Expanded(
-                                    child: Semantics(
-                                        label:
-                                            'Page ${index + 1} sur ${pages.length}',
-                                        excludeSemantics: true,
-                                        child: Text(
-                                            '${index + 1} / ${pages.length}',
-                                            textAlign: TextAlign.center,
-                                            style: const TextStyle(
-                                                color: bookMuted,
-                                                fontWeight: FontWeight.w700,
-                                                fontFeatures: [
-                                                  FontFeature.tabularFigures()
-                                                ])))),
-                                Tooltip(
-                                    message: last
-                                        ? 'Fermer le chapitre'
-                                        : 'Page suivante',
-                                    child: FilledButton(
-                                        onPressed: last
-                                            ? () => Navigator.maybePop(context)
-                                            : () => turn(index + 1),
-                                        child: Text(
-                                            last ? 'Terminer' : 'Continuer')))
-                              ]))))
-                ]))));
+                                  child: SingleChildScrollView(
+                                      key: ValueKey((chapter.id, page.id)),
+                                      controller: scroll,
+                                      child: Center(
+                                          child: ConstrainedBox(
+                                              constraints: const BoxConstraints(
+                                                  maxWidth: 740),
+                                              child: sheetOfPaper(
+                                                  large, page)))))),
+                        ]))),
+            bottomNavigationBar: ColoredBox(
+                color: Colors.white,
+                child: SafeArea(
+                    top: false,
+                    child: Column(mainAxisSize: MainAxisSize.min, children: [
+                      ExcludeSemantics(
+                          child: LinearProgressIndicator(
+                              minHeight: 3,
+                              borderRadius: BorderRadius.zero,
+                              value: (index + 1) / pages.length)),
+                      Padding(
+                          padding: const EdgeInsets.fromLTRB(8, 7, 12, 7),
+                          child: Center(
+                              heightFactor: 1,
+                              child: ConstrainedBox(
+                                  constraints:
+                                      const BoxConstraints(maxWidth: 740),
+                                  child: Row(children: [
+                                    IconButton(
+                                        tooltip: 'Page précédente',
+                                        constraints: const BoxConstraints(
+                                            minWidth: 48, minHeight: 48),
+                                        onPressed: index == 0
+                                            ? null
+                                            : () => turn(index - 1),
+                                        icon: const Icon(
+                                            Icons.arrow_back_rounded)),
+                                    Expanded(
+                                        child: Semantics(
+                                            label:
+                                                'Page ${index + 1} sur ${pages.length}',
+                                            excludeSemantics: true,
+                                            child: Text(
+                                                '${index + 1} / ${pages.length}',
+                                                textAlign: TextAlign.center,
+                                                style: const TextStyle(
+                                                    color: bookMuted,
+                                                    fontWeight: FontWeight.w700,
+                                                    fontFeatures: [
+                                                      FontFeature
+                                                          .tabularFigures()
+                                                    ])))),
+                                    Tooltip(
+                                        message: last
+                                            ? 'Fermer le chapitre'
+                                            : 'Page suivante',
+                                        child: FilledButton(
+                                            onPressed: last
+                                                ? () =>
+                                                    Navigator.maybePop(context)
+                                                : () => turn(index + 1),
+                                            child: Text(last
+                                                ? 'Terminer'
+                                                : 'Continuer')))
+                                  ]))))
+                    ])))));
   }
 
   Widget sheetOfPaper(bool large, BookPageRef page) {
@@ -442,7 +458,7 @@ class _Opening extends StatelessWidget {
             const SizedBox(height: 10),
             Semantics(
                 header: true,
-                child: Text(chapter.title,
+                child: WholeWords(chapter.title,
                     style: const TextStyle(
                         color: Colors.white,
                         fontSize: 27,

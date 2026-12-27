@@ -90,6 +90,19 @@ void main() {
     expect(look('numéro 4', 'D'), isEmpty);
   });
 
+  test('Un mot absent des titres se trouve dans le texte du cours', () {
+    final svt = [read('assets/livres/bac-svt.json')];
+    for (final word in ['mitose', 'MITOSE', 'mitose chromosomes']) {
+      final hit = searchBooks(svt, 'D', word).first;
+      expect((hit.chapter.id, hit.page), ('bac-svt-gametes', 'section-1'),
+          reason: word);
+    }
+    expect(searchBooks(svt, 'C', 'mitose'), isEmpty);
+    // Un accent oublié ne gêne pas.
+    expect(searchBooks([essai], 'C', 'evolution'), isNotEmpty);
+    expect(searchBooks([essai], 'C', '(.*'), isEmpty);
+  });
+
   test('Chaque matière du programme a son rayon et sa couleur', () {
     final groups = jsonDecode(
         File('assets/curriculum.json').readAsStringSync())['progression'];
@@ -192,6 +205,21 @@ void main() {
     await t.pumpAndSettle();
     await tap(t, find.text('Réessayer'));
     expect(find.byType(BookCover), findsOneWidget);
+  });
+
+  testWidgets('La recherche reste en haut quand rien ne correspond', (t) async {
+    // Le campus place la page dans un fondu, qui la centrerait.
+    await show(
+        t,
+        Scaffold(
+            body: AnimatedSwitcher(
+                duration: Duration.zero,
+                child: (page(scope()) as Scaffold).body!)));
+    final before = t.getTopLeft(find.byType(TextField));
+    await t.enterText(find.byType(TextField), 'zzzz');
+    await t.pumpAndSettle();
+    expect(find.textContaining('Rien ne correspond'), findsOneWidget);
+    expect(t.getTopLeft(find.byType(TextField)), before);
   });
 
   testWidgets('Un résultat ouvre la page qui contient le mot', (t) async {

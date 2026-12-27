@@ -11,6 +11,7 @@ import 'curriculum.dart';
 import 'account.dart';
 import 'dart:convert';
 import 'package:flutter/services.dart';
+import 'package:flutter_localizations/flutter_localizations.dart';
 import 'api_config.dart';
 import 'offline_catalog.dart';
 export 'api_config.dart' show endpoint;
@@ -30,6 +31,10 @@ void main() {
     title: 'MISSION BEPC & BAC',
     theme: missionTheme(),
     debugShowCheckedModeBanner: false,
+    // « Retour », « Fermer » : les libellés du système en français.
+    locale: const Locale('fr'),
+    supportedLocales: const [Locale('fr')],
+    localizationsDelegates: GlobalMaterialLocalizations.delegates,
     home: live || offline
         ? const WelcomeFlow(child: Campus())
         : pilot

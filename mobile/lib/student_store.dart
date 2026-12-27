@@ -71,6 +71,10 @@ class _Session {
     _writes = _writes.then((_) async {
       try {
         failed = !await _prefs!.setString(storageKey, data);
+        // Sans mémorisation, rien de la lecture ne reste sur l’appareil.
+        if (!failed && offline && !saveProgress) {
+          await _prefs!.remove('$endpoint/livres');
+        }
       } catch (_) {
         failed = true;
       }

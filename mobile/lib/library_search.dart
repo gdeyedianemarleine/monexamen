@@ -101,10 +101,43 @@ List<BookHit> searchBooks(Iterable<Book> books, String series, String raw) {
       if (best != null) hits.add(best);
     }
   }
+  if (hits.isEmpty && query.length > 2) {
+    return _searchText(books, series, query);
+  }
   // Tri stable : à score égal, l’ordre du programme est gardé.
   final order = {for (final (i, h) in hits.indexed) h: i};
   return hits
     ..sort((a, b) => a.score == b.score
         ? order[a]!.compareTo(order[b]!)
         : b.score.compareTo(a.score));
+}
+
+const _variants = {
+  'a': '[aàâäá]', 'c': '[cç]', 'e': '[eéèêë]', 'i': '[iîïí]', //
+  'o': '[oôöó]', 'u': '[uùûüú]', 'n': '[nñ]', "'": "['’]", 'oe': '(?:oe|œ)',
+};
+
+/// Aucun titre ne convient : le mot est cherché dans le texte du cours. Un
+/// motif tolérant aux accents évite de normaliser des livres entiers.
+List<BookHit> _searchText(Iterable<Book> books, String series, String query) {
+  final words = [
+    for (final word in query.split(' '))
+      RegExp(
+          word.replaceAllMapped(RegExp(r"oe|.", dotAll: true),
+              (m) => _variants[m[0]] ?? RegExp.escape(m[0]!)),
+          caseSensitive: false)
+  ];
+  bool inBlock(RegExp word, BookBlock b) =>
+      word.hasMatch(b.text) ||
+      word.hasMatch(b.title) ||
+      b.items.any(word.hasMatch) ||
+      b.rows.any((r) => r.any(word.hasMatch));
+  return [
+    for (final book in books)
+      for (final c in book.chaptersFor(series))
+        if (c.sections.indexWhere(
+                (s) => words.every((w) => s.blocks.any((b) => inBlock(w, b))))
+            case final i when i >= 0)
+          BookHit(book, c, 'section-$i', c.sections[i].title, 1)
+  ];
 }
