@@ -24,7 +24,8 @@ def swipe():
 
 
 def find(label, tap=False, scroll=False):
-    for turn in range(14 if scroll else 6):
+    start = time.monotonic()
+    for turn in range(14):
         if scroll and turn:
             swipe()
         time.sleep(1)
@@ -37,7 +38,7 @@ def find(label, tap=False, scroll=False):
             seen.append(name.strip()[:90])
             if label.lower() not in name.lower():
                 continue
-            print(label, item.get('bounds'), flush=True)
+            print(label, item.get('bounds'), f'{time.monotonic() - start:.0f} s', flush=True)
             if tap:
                 x, y, r, b = map(int, re.findall(r'\d+', item.get('bounds')))
                 shell('input', 'tap', str((x+r)//2), str((y+b)//2))
@@ -80,7 +81,7 @@ try:
     find('Commencer la lecture', True)
     find('Ce que tu vas savoir faire')
     find('Continuer', True)
-    find('2 / ')
+    find('Page 2 sur')
     screen('lecture')
     # Examen : la feuille s’ouvre et le temps tourne.
     launch()
@@ -104,7 +105,7 @@ try:
 finally:
     try:
         screen('fin')
-        log = shell('logcat', '-d', '-s', 'flutter', 'AndroidRuntime')
+        log = shell('logcat', '-d', '-s', 'flutter', 'AndroidRuntime:E')
         (OUT/'application.log').write_text(log)
         print(log[-3000:])
         # Les captures passent aussi par le journal, lisible sans l’archive.
