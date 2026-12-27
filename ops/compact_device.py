@@ -1,5 +1,6 @@
 """Exercise the final Android package on an empty, network-disabled emulator."""
 from pathlib import Path
+import base64
 import re
 import subprocess
 import time
@@ -30,8 +31,10 @@ def find(label, tap=False, scroll=False):
         shell('uiautomator', 'dump', '/sdcard/mission.xml')
         xml = shell('cat', '/sdcard/mission.xml')
         (OUT / 'last.xml').write_text(xml)
+        seen = []
         for item in ElementTree.fromstring(xml).iter('node'):
             name = item.get('content-desc', '') + ' ' + item.get('text', '')
+            seen.append(name.strip()[:90])
             if label.lower() not in name.lower():
                 continue
             print(label, item.get('bounds'), flush=True)
@@ -39,6 +42,7 @@ def find(label, tap=False, scroll=False):
                 x, y, r, b = map(int, re.findall(r'\d+', item.get('bounds')))
                 shell('input', 'tap', str((x+r)//2), str((y+b)//2))
             return
+    print('À l’écran :', [n for n in seen if n], flush=True)
     raise RuntimeError(f'Élément introuvable : {label}')
 
 
@@ -100,6 +104,11 @@ try:
 finally:
     try:
         screen('fin')
-        (OUT/'application.log').write_text(shell('logcat', '-d', '-s', 'flutter', 'AndroidRuntime'))
+        log = shell('logcat', '-d', '-s', 'flutter', 'AndroidRuntime')
+        (OUT/'application.log').write_text(log)
+        print(log[-3000:])
+        # Les captures passent aussi par le journal, lisible sans l’archive.
+        for shot in sorted(OUT.glob('*.png')):
+            print(f'CAPTURE {shot.name} {base64.b64encode(shot.read_bytes()).decode()}')
     except subprocess.SubprocessError:
         print('Émulateur indisponible pour la capture finale.')
