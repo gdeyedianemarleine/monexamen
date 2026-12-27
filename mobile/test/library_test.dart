@@ -94,7 +94,7 @@ void main() {
     final svt = [read('assets/livres/bac-svt.json')];
     for (final word in ['mitose', 'MITOSE', 'mitose chromosomes']) {
       final hit = searchBooks(svt, 'D', word).first;
-      expect((hit.chapter.id, hit.page), ('bac-svt-gametes', 'section-0'),
+      expect((hit.chapter.id, hit.page), ('bac-svt-gametes', 'section-1'),
           reason: word);
     }
     expect(searchBooks(svt, 'C', 'mitose'), isEmpty);
