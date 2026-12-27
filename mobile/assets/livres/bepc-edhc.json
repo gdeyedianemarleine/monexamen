@@ -4445,22 +4445,22 @@
          "Remarque"
         ],
         [
-         "Gouro et Yacouba",
-         "tous deux mandé : une alliance peut exister à l’intérieur d’un groupe"
+         "Koulango et Lobi",
+         "tous deux gour : une alliance peut exister à l’intérieur d’un groupe"
         ],
         [
          "Koulango et Koyaka",
          "un peuple gour et un peuple mandé"
         ],
         [
-         "Wè et Sénoufo",
-         "les Wè appartiennent au groupe krou ; les alliances dépassent donc Mandé et Gour"
+         "Dida et Godié",
+         "deux peuples du groupe krou : les alliances ne concernent donc pas seulement Mandé et Gour"
         ]
        ]
       },
       {
        "type": "p",
-       "text": "Des alliances existent aussi entre noms de famille, comme Ouattara et Diaby."
+       "text": "Des alliances existent aussi entre certains noms de famille. Demande aux anciens de ta famille lesquelles ils connaissent."
       },
       {
        "type": "figure",
@@ -4630,7 +4630,7 @@
      "id": "edhc-alliances-9",
      "niveau": 2,
      "kind": "gap",
-     "text": "Comment appelle-t-on l’intervention d’un tiers qui aide deux personnes à trouver un accord ? Réponds par un mot.",
+     "text": "Comment appelle-t-on l’intervention d’un tiers qui aide deux personnes à trouver un accord sans décider à leur place ? Réponds par un mot de la famille de « médiateur ».",
      "points": 1,
      "answer": "médiation",
      "feedback": "Le médiateur facilite l’échange, mais ne prend pas parti."
@@ -5372,7 +5372,7 @@
       "Il faut demander quand refaire le test"
      ],
      "answer": 2,
-     "feedback": "Le corps n’a pas toujours réagi assez tôt pour que le test détecte l’infection."
+     "feedback": "Le corps n’a pas toujours réagi assez tôt pour que le test détecte l’infection. N’attends pas pour consulter : un traitement d’urgence peut réduire le risque s’il commence le plus tôt possible, au plus tard 72 heures après la prise de risque."
     },
     {
      "id": "edhc-sante-12",
@@ -5698,7 +5698,7 @@
         ],
         [
          "N’Zo",
-         "réserve de faune voisine du parc de Taï"
+         "réserve partielle de faune, au nord du parc de Taï ; une partie a été rattachée au parc en 2018"
         ]
        ]
       },
