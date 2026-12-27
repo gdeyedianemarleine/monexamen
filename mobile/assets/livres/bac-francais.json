@@ -5864,6 +5864,21 @@
         "« Parce qu’ils doivent nourrir leur famille » devient « par nécessité ». La relative dit la même chose : on la supprime.",
         "« Malgré le mauvais état des routes, les commerçants voyagent par nécessité. »"
        ]
+      },
+      {
+       "type": "definition",
+       "title": "Terme générique, ou mot englobant",
+       "text": "Mot qui réunit plusieurs éléments d’une même catégorie. « Légumes » englobe « tomates, gombos et aubergines »."
+      },
+      {
+       "type": "exemple",
+       "title": "Réduire une énumération",
+       "text": "« Les menuisiers, les maçons, les plombiers et les électriciens manquent d’outils. » Réduis cette phrase.",
+       "items": [
+        "Quatre métiers appartiennent à la même catégorie : les artisans du bâtiment.",
+        "« Les artisans du bâtiment manquent d’outils. »",
+        "Écrire seulement « les gens » serait trop vague : on perdrait l’idée."
+       ]
       }
      ]
     }
@@ -6014,6 +6029,20 @@
      ],
      "answer": 1,
      "feedback": "La digression s’éloigne de la thèse. Le résumé ne retient que ce qui fait avancer l’argumentation."
+    },
+    {
+     "id": "fr-resume-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel mot remplace le mieux « taxis, autocars, trains et pirogues » dans un résumé ?",
+     "points": 2,
+     "options": [
+      "véhicules à moteur",
+      "transports",
+      "voyageurs"
+     ],
+     "answer": 1,
+     "feedback": "Le terme choisi doit couvrir toute la liste. Une pirogue peut avancer sans moteur, et les voyageurs sont ceux qui se déplacent."
     },
     {
      "id": "fr-resume-9",
