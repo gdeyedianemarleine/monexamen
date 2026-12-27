@@ -736,6 +736,8 @@ void main() {
         expect(find.textContaining('La réponse est'), findsOneWidget);
         await press(t, 'Continuer');
         expect(s.level, 1);
+        expect(find.textContaining('Exact'), findsNothing);
+        expect(find.textContaining('Nouvelle série'), findsOneWidget);
         t.binding.handleAppLifecycleStateChanged(AppLifecycleState.inactive);
         t.binding.handleAppLifecycleStateChanged(AppLifecycleState.hidden);
         final int left = s.leftMs;

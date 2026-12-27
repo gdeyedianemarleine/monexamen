@@ -23,6 +23,13 @@ CASES = [
     ["these", "thèse", None, False],
     ["ou", "où", "Philosophie", True],
     ["aorte", "veine", "EDHC", False],
+    ["7 / 8", "7/8", None, True],
+    ["7 8", "7/8", None, False],
+    [",65", "0,65", None, True],
+    ["l’ellipse", "ellipse", "Arts plastiques", True],
+    ["Ki Zerbo", "Ki-Zerbo", "Philosophie", True],
+    ["le meilleur", "meilleur", "Français", False],
+    ["18 cm", "18", "Mathématiques", False],
 ]
 
 

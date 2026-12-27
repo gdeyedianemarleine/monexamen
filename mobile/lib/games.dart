@@ -49,7 +49,10 @@ final _light = missionTheme();
 Duration _ms(BuildContext context, int millis) => Duration(
     milliseconds: MediaQuery.disableAnimationsOf(context) ? 0 : millis);
 
-String _some(int n, String word) => '$n $word${n < 2 ? '' : 's'}';
+/// Accorde chaque mot : « 2 bonnes réponses », « 3 ordres exacts ».
+String _some(int n, String words) => n < 2
+    ? '$n $words'
+    : '$n ${words.split(' ').map((w) => '${w}s').join(' ')}';
 
 Widget _panel(List<Widget> children,
         {Color color = Colors.white, Color border = edge}) =>

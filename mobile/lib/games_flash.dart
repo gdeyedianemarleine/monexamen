@@ -112,7 +112,7 @@ class _CalcState extends _GameState<CalcGame> {
       Semantics(
           liveRegion: true,
           child: Text(
-              'Niveau ${level - range.$1 + 1} · ${log.isEmpty ? 'À toi de jouer' : wrong == null ? 'Exact, série de $streak' : 'À corriger'}',
+              'Niveau ${level - range.$1 + 1} · ${log.isEmpty ? 'À toi de jouer' : wrong != null ? 'À corriger' : streak == 0 ? 'Nouvelle série' : 'Exact, série de $streak'}',
               style: _text)),
       _panel([
         AnimatedSwitcher(

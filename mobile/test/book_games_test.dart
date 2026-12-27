@@ -550,6 +550,58 @@ void main() {
       await close(t);
     });
 
+    testWidgets('Quiz court : la règle annonce neuf questions, pluriel accordé',
+        (t) async {
+      final small = BookPack(
+          make([chapter('court', 'Chapitre court', exercises: 12)]), '', null);
+      expect(small.asks, hasLength(12));
+      await show(t, GrandQuiz(pack: small, random: Random(5)));
+      expect(find.textContaining('Neuf questions'), findsOneWidget);
+      expect(find.textContaining('Quinze questions'), findsNothing);
+      await press(t, 'Commencer');
+      final dynamic s = state<GrandQuiz>(t);
+      expect(s.asks, hasLength(9));
+      for (int i = 0; i < 3; i++) {
+        await reply(t, s, true);
+        await press(t, 'Continuer');
+      }
+      expect(find.textContaining('3 bonnes réponses sur 3'), findsOneWidget);
+      await close(t);
+    });
+
+    testWidgets('Une réponse tapée avec l’unité demandée est exacte',
+        (t) async {
+      final small = BookPack(
+          make([
+            chapter('court', 'Chapitre court')
+              ..['exercices'] = [
+                for (int i = 0; i < 10; i++)
+                  {
+                    'id': 'u$i',
+                    'niveau': i % 3 + 1,
+                    'kind': 'gap',
+                    'points': 1,
+                    'text': 'Exercice $i : combien mesure MN en cm ?',
+                    'answer': '1$i',
+                    'feedback': 'On mesure.'
+                  }
+              ]
+          ]),
+          '',
+          null);
+      await show(t, GrandQuiz(pack: small, random: Random(5)));
+      await press(t, 'Commencer');
+      final dynamic s = state<GrandQuiz>(t);
+      await t.enterText(find.byType(TextField), '${s.ask.answer} cm');
+      await press(t, 'Valider ma réponse');
+      expect(find.text('Exact !'), findsOneWidget);
+      await press(t, 'Continuer');
+      await t.enterText(find.byType(TextField), '${s.ask.answer} m');
+      await press(t, 'Valider ma réponse');
+      expect(find.text('Exact !'), findsNothing);
+      await close(t);
+    });
+
     testWidgets('Le bon mot : erreur expliquée, intrus, clavier, bilan',
         (t) async {
       final small = BookPack(book, '', book.chapters.first);

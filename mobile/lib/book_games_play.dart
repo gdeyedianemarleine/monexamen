@@ -403,7 +403,8 @@ mixin _AskPlay<T extends BookGame> on _BookState<T> {
     final g = given[i], a = asks[i];
     return g != null &&
         (a.typed
-            ? acceptsAnswer(g, a.answer, subject: pack.book.subject)
+            ? acceptsAnswer(g, a.answer,
+                subject: pack.book.subject, question: a.question)
             : g == a.answer);
   }
 
@@ -686,7 +687,7 @@ class _QuizState extends _BookState<GrandQuiz> with _AskPlay<GrandQuiz> {
   String get name => 'Le Grand Quiz';
   @override
   String get rule =>
-      'Quinze questions de plus en plus difficiles, en trois paliers. Il faut $needed bonnes réponses sur $stage pour franchir un palier. Tu as trois jokers : 50/50, indice et passer.';
+      '${stage == 5 ? 'Quinze' : 'Neuf'} questions de plus en plus difficiles, en trois paliers. Il faut $needed bonnes réponses sur $stage pour franchir un palier. Tu as trois jokers : 50/50, indice et passer.';
   @override
   int? get seconds => 30;
   @override
