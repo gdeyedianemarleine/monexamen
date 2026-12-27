@@ -18,8 +18,14 @@ def screen(label):
     (OUT / f'{label}.png').write_bytes(subprocess.check_output(['adb', 'exec-out', 'screencap', '-p']))
 
 
-def find(label, tap=False):
-    for _ in range(6):
+def swipe():
+    shell('input', 'swipe', '360', '1200', '360', '500', '400')
+
+
+def find(label, tap=False, scroll=False):
+    for turn in range(14 if scroll else 6):
+        if scroll and turn:
+            swipe()
         time.sleep(1)
         shell('uiautomator', 'dump', '/sdcard/mission.xml')
         xml = shell('cat', '/sdcard/mission.xml')
@@ -62,6 +68,35 @@ try:
     screen('correction')
     launch()
     find('cours · BEPC')
+    # Bibliothèque : ouvrir un livre et tourner une page.
+    find('Explorer', True)
+    find('Livre : Physique-Chimie')
+    screen('bibliotheque')
+    find('Livre : Physique-Chimie', True)
+    find('Commencer la lecture', True)
+    find('Ce que tu vas savoir faire')
+    find('Continuer', True)
+    find('2 / ')
+    screen('lecture')
+    # Examen : la feuille s’ouvre et le temps tourne.
+    launch()
+    find('Explorer', True)
+    find('Livre : Mathématiques', True)
+    find('Composer un examen', True)
+    find('Interrogation')
+    find('Composer mon épreuve', True)
+    find('Commencer l’épreuve', True, scroll=True)
+    find('Question 1 sur')
+    screen('examen')
+    # Jeu tiré des livres.
+    launch()
+    find('Jeux', True)
+    find('Entrer dans la salle de jeux', True)
+    find('Jouer avec les livres', True, scroll=True)
+    find('Le Grand Quiz', True, scroll=True)
+    find('Commencer', True, scroll=True)
+    find('Question 1 sur')
+    screen('jeu')
 finally:
     try:
         screen('fin')
