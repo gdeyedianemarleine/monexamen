@@ -7391,7 +7391,7 @@
     "(sin X)/X tend vers 1 quand X tend vers 0.",
     "f est continue en a si sa limite en a vaut f(a).",
     "Continuité et changement de signe donnent une solution ; la stricte monotonie la rend unique.",
-    "Asymptote oblique : on montre que f(x) − (ax + b) tend vers 0. Si f(x)/x tend vers 0 ou vers l’infini, la branche est parabolique."
+    "Asymptote oblique : on montre que f(x) − (ax + b) tend vers 0. Si f(x) tend vers l’infini et si f(x)/x tend vers 0 ou vers l’infini, la branche est parabolique."
    ],
    "glossaire": [
     {
