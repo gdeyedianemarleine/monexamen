@@ -444,15 +444,17 @@ class ExamPool {
     for (final p in f.parts) {
       final list = [
         for (final t in p.tasks)
-          for (final q in picked[t]!) (t.label, q)
+          for (final q in picked[t]!) (t, q)
       ];
-      // Une démonstration vaut plus qu’une réponse d’un mot.
+      // Un renforcement ou une démonstration vaut plus qu’une réponse d’un mot.
       final units = shareUnits([
-        for (final (_, q) in list)
-          q.written && q.context.isEmpty ? q.card.points * 2 : q.card.points
+        for (final (t, q) in list)
+          t.kind == TaskKind.practice || q.written && q.context.isEmpty
+              ? q.card.points * 2
+              : q.card.points
       ], int.parse(p.points) * 4);
-      for (final (i, (label, q)) in list.indexed) {
-        questions.add(q.worth(units[i], rng, label));
+      for (final (i, (t, q)) in list.indexed) {
+        questions.add(q.worth(units[i], rng, t.label));
       }
     }
     return (questions, f.minutes - left);
