@@ -37,24 +37,28 @@
    ],
    "habiletes": [
     {
-     "verbe": "Définir",
-     "contenu": "la position, la vitesse et l’accélération d’un point mobile"
+     "verbe": "Connaître",
+     "contenu": "les vecteurs position, vitesse et accélération dans un repère"
+    },
+    {
+     "verbe": "Connaître",
+     "contenu": "les accélérations tangentielle et normale"
     },
     {
      "verbe": "Déterminer",
-     "contenu": "les coordonnées de la vitesse et de l’accélération par dérivation"
+     "contenu": "les équations horaires des mouvements rectilignes uniforme et uniformément varié"
     },
     {
-     "verbe": "Établir",
-     "contenu": "les équations horaires d’un mouvement rectiligne uniforme ou uniformément varié"
+     "verbe": "Déterminer",
+     "contenu": "l’équation horaire d’un mouvement circulaire uniforme"
     },
     {
-     "verbe": "Reconnaître",
-     "contenu": "un mouvement accéléré, retardé, circulaire uniforme"
+     "verbe": "Utiliser",
+     "contenu": "vx² = 2ax, v = Rω, s = Rθ et aN = v²/R"
     },
     {
      "verbe": "Exploiter",
-     "contenu": "la base de Frenet pour un mouvement circulaire"
+     "contenu": "un enregistrement"
     }
    ],
    "situation": "Un car quitte la gare de Yamoussoukro. Pendant 10 s, le compteur monte régulièrement de 0 à 72 km/h, puis reste sur 72 km/h, y compris dans un grand virage. Un passager affirme : « Dans le virage, le compteur ne bouge pas, donc l’accélération est nulle. » A-t-il raison ? Et quelle distance le car a-t-il parcourue pendant ses 10 premières secondes ?",
@@ -240,6 +244,64 @@
        "text": "« Vitesse constante » au compteur veut dire norme constante. Le vecteur vitesse change de direction dans le virage, donc l’accélération n’est pas nulle."
       }
      ]
+    },
+    {
+     "title": "Mouvement circulaire en équation et enregistrement",
+     "blocks": [
+      {
+       "type": "formule",
+       "title": "Mouvement circulaire uniforme",
+       "text": "θ(t) = ωt + θ₀, s = R·θ et v = R·ω",
+       "items": [
+        "θ : abscisse angulaire, en radians",
+        "s : abscisse curviligne, en mètres",
+        "ω : vitesse angulaire constante, en rad/s"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un point sur une roue",
+       "text": "Un point tourne à ω = 4,0 rad/s sur un cercle de rayon 0,50 m. À t = 0, θ₀ = 0. Calcule θ, s, v et aN à t = 3,0 s.",
+       "items": [
+        "θ = ωt = 4,0 × 3,0 = 12 rad.",
+        "s = R·θ = 0,50 × 12 = 6,0 m.",
+        "v = R·ω = 0,50 × 4,0 = 2,0 m/s.",
+        "aN = v²/R = 2,0²/0,50 = 8,0 m/s²."
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Relation sans le temps",
+       "text": "Dans un mouvement rectiligne uniformément varié, vx² − v₀² = 2a(x − x₀). Si le mobile part de l’origine sans vitesse initiale, elle devient vx² = 2ax."
+      },
+      {
+       "type": "methode",
+       "title": "Exploiter un enregistrement",
+       "items": [
+        "Repère les positions M₀, M₁, M₂… marquées à intervalles de temps égaux τ.",
+        "Mesure les distances et reviens aux longueurs réelles avec l’échelle.",
+        "Calcule la vitesse en un point avec ses deux voisins : v₂ = M₁M₃/(2τ).",
+        "Calcule l’accélération de la même façon : a₂ = (v₃ − v₁)/(2τ), si la trajectoire est rectiligne.",
+        "Conclus : v constante, mouvement uniforme ; a constante, mouvement uniformément varié."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un mobile sur un banc",
+       "text": "Sur une trajectoire rectiligne, les positions relevées toutes les 0,10 s sont x = 0 ; 1,0 ; 4,0 ; 9,0 et 16 cm. Calcule v₁, v₂, v₃ et l’accélération en M₂.",
+       "items": [
+        "2τ = 0,20 s.",
+        "v₁ = (4,0 − 0)/0,20 = 20 cm/s = 0,20 m/s.",
+        "v₂ = (9,0 − 1,0)/0,20 = 40 cm/s = 0,40 m/s.",
+        "v₃ = (16 − 4,0)/0,20 = 60 cm/s = 0,60 m/s.",
+        "a₂ = (0,60 − 0,20)/0,20 = 2,0 m/s². La vitesse augmente régulièrement : le mouvement est uniformément accéléré."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "L’intervalle entre M₁ et M₃ dure 2τ, pas τ. L’oublier double la vitesse trouvée."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -326,6 +388,15 @@
      "feedback": "v = at + v₀ = 3 × 4 + 0 = 12 m/s."
     },
     {
+     "id": "cinematique-13",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Un point décrit un cercle de rayon 0,40 m. Il a tourné de 5 rad. Quelle distance a-t-il parcourue sur le cercle, en mètres ?",
+     "points": 1,
+     "answer": "2",
+     "feedback": "s = R·θ = 0,40 × 5 = 2 m."
+    },
+    {
      "id": "cinematique-6",
      "niveau": 2,
      "kind": "boolean",
@@ -367,6 +438,24 @@
      "points": 2,
      "answer": "5",
      "feedback": "vx = 3 m/s et vy = 4 m/s, donc v = √(3² + 4²) = √25 = 5 m/s."
+    },
+    {
+     "id": "cinematique-14",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Un enregistrement donne trois positions successives M₁, M₂ et M₃, espacées de 0,05 s. La distance M₁M₃ vaut 8 cm. Quelle est la vitesse en M₂, en m/s ?",
+     "points": 2,
+     "answer": "0,8",
+     "feedback": "De M₁ à M₃, il s’écoule 2 × 0,05 = 0,10 s. v₂ = 0,08/0,10 = 0,8 m/s."
+    },
+    {
+     "id": "cinematique-15",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Un mobile part de l’origine, sans vitesse initiale, avec une accélération constante de 3 m/s². Quelle est sa vitesse, en m/s, à l’abscisse x = 6 m ?",
+     "points": 2,
+     "answer": "6",
+     "feedback": "vx² = 2ax = 2 × 3 × 6 = 36, donc vx = 6 m/s."
     },
     {
      "id": "cinematique-10",
@@ -487,19 +576,23 @@
    "habiletes": [
     {
      "verbe": "Définir",
-     "contenu": "un système, un référentiel galiléen et le centre d’inertie"
+     "contenu": "un référentiel galiléen"
+    },
+    {
+     "verbe": "Connaître",
+     "contenu": "les référentiels terrestre, géocentrique et héliocentrique"
     },
     {
      "verbe": "Énoncer",
-     "contenu": "le théorème du centre d’inertie et le théorème de l’énergie cinétique"
+     "contenu": "le théorème du centre d’inertie"
     },
     {
      "verbe": "Appliquer",
-     "contenu": "ces deux théorèmes à un solide sur un plan ou à une charge suspendue"
+     "contenu": "le théorème du centre d’inertie sur un plan ou une piste circulaire"
     },
     {
-     "verbe": "Déterminer",
-     "contenu": "une accélération, une tension ou une réaction"
+     "verbe": "Appliquer",
+     "contenu": "le théorème de l’énergie cinétique"
     }
    ],
    "situation": "Au port de San-Pedro, une caisse de cacao glisse sur une rampe vers le quai. Les dockers observent que la caisse va de plus en plus vite, mais qu’elle ralentit dès qu’elle atteint le sol. Quelles forces expliquent ces deux phases ? Comment prévoir la vitesse au bas de la rampe ?",
@@ -556,6 +649,36 @@
       {
        "type": "attention",
        "text": "Une force est exercée par un objet extérieur au système. « ma » n’est pas une force : ne la dessine pas sur le schéma."
+      },
+      {
+       "type": "tableau",
+       "title": "Trois référentiels galiléens usuels",
+       "rows": [
+        [
+         "Référentiel",
+         "Origine et axes",
+         "Mouvements étudiés"
+        ],
+        [
+         "Terrestre",
+         "Liés à un point du sol",
+         "Véhicules, projectiles, objets du laboratoire"
+        ],
+        [
+         "Géocentrique",
+         "Centre de la Terre, axes dirigés vers trois étoiles lointaines",
+         "Satellites de la Terre"
+        ],
+        [
+         "Héliocentrique",
+         "Centre du Soleil, axes dirigés vers trois étoiles lointaines",
+         "Planètes"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Le référentiel terrestre est galiléen avec une bonne approximation, si l’expérience ne dure pas trop longtemps. Un car qui accélère, freine ou tourne n’est pas un référentiel galiléen."
       }
      ]
     },
@@ -732,6 +855,79 @@
       {
        "type": "attention",
        "text": "Le théorème de l’énergie cinétique donne une vitesse sans passer par le temps. Il ne donne ni la durée ni la direction du mouvement."
+      },
+      {
+       "type": "propriete",
+       "title": "D’un théorème à l’autre",
+       "text": "Pour un solide en translation rectiligne sous des forces constantes, ΣF = m·a sur l’axe du mouvement. Or v² − v₀² = 2a·d. En multipliant par ½m, on obtient ½mv² − ½mv₀² = m·a·d = ΣF·d. C’est le théorème de l’énergie cinétique."
+      }
+     ]
+    },
+    {
+     "title": "Un solide sur une piste circulaire",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Étudier une piste circulaire lisse",
+       "items": [
+        "Trouve la vitesse avec le théorème de l’énergie cinétique : seul le poids travaille, car la réaction est perpendiculaire à la piste.",
+        "Applique le théorème du centre d’inertie.",
+        "Projette sur la normale, dirigée vers le centre : la somme des forces vaut m·v²/r.",
+        "Déduis la réaction R de la piste."
+       ]
+      },
+      {
+       "type": "figure",
+       "text": "Piste en quart de cercle. Le centre est O. Le solide part de A, à la hauteur de O, et arrive en B, juste sous O. Les rayons OA et OB mesurent r et sont perpendiculaires.",
+       "figure": {
+        "kind": "geometrie",
+        "points": {
+         "O": [
+          0,
+          4
+         ],
+         "A": [
+          -4,
+          4
+         ],
+         "B": [
+          0,
+          0
+         ]
+        },
+        "segments": [
+         "OA",
+         "OB"
+        ],
+        "droits": [
+         "AOB"
+        ],
+        "mesures": [
+         {
+          "segment": "OA",
+          "text": "r"
+         },
+         {
+          "segment": "OB",
+          "text": "r"
+         }
+        ]
+       }
+      },
+      {
+       "type": "exemple",
+       "title": "Au bas de la piste",
+       "text": "Un solide de 0,10 kg part sans vitesse du point A d’une piste lisse en quart de cercle, de rayon r = 0,80 m. Calcule sa vitesse et la réaction de la piste au point le plus bas B, avec g = 10 m/s².",
+       "items": [
+        "½mv² − 0 = mgr, donc v = √(2gr) = √(2 × 10 × 0,80) = 4,0 m/s.",
+        "En B, sur la normale dirigée vers O : R − mg = m·v²/r.",
+        "R = m(g + v²/r) = 0,10 × (10 + 16/0,80) = 3,0 N.",
+        "C’est trois fois le poids, qui vaut 1,0 N."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Au bas de la piste, la réaction n’est pas égale au poids. Le mouvement est courbe : il existe une accélération normale dirigée vers le centre."
       }
      ]
     }
@@ -816,6 +1012,21 @@
      "feedback": "P = mg = 61 × 10 = 610 N. Le poids est une force : il se mesure en newtons, pas en kilogrammes."
     },
     {
+     "id": "centre-inertie-13",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel référentiel choisit-on pour étudier le mouvement d’un satellite de la Terre ?",
+     "points": 1,
+     "options": [
+      "Le référentiel lié au satellite",
+      "Le référentiel héliocentrique",
+      "Le référentiel géocentrique",
+      "Le référentiel lié à une voiture"
+     ],
+     "answer": 2,
+     "feedback": "Son origine est le centre de la Terre et ses axes pointent vers des étoiles lointaines."
+    },
+    {
      "id": "centre-inertie-6",
      "niveau": 2,
      "kind": "boolean",
@@ -895,6 +1106,15 @@
       "½ × 40 × 12² = 2 880 J et mgh = 40 × 10 × 10 = 4 000 J.",
       "f × 50 = 4 000 − 2 880 = 1 120 J, donc f = 22,4 N."
      ]
+    },
+    {
+     "id": "centre-inertie-14",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Un solide de 0,20 kg passe au point le plus bas d’une piste circulaire de rayon 0,50 m avec une vitesse de 2,0 m/s. Avec g = 10 m/s², quelle est la réaction de la piste en ce point, en newtons ?",
+     "points": 3,
+     "answer": "3,6",
+     "feedback": "R − mg = m·v²/r, donc R = 0,20 × (10 + 4,0/0,50) = 0,20 × 18 = 3,6 N."
     }
    ],
    "evaluation": {
@@ -965,24 +1185,32 @@
    ],
    "habiletes": [
     {
+     "verbe": "Définir",
+     "contenu": "la force d’interaction gravitationnelle et le champ de gravitation"
+    },
+    {
      "verbe": "Énoncer",
-     "contenu": "la loi de l’attraction universelle"
+     "contenu": "la loi de l’attraction universelle et les expressions associées"
     },
     {
-     "verbe": "Exprimer",
-     "contenu": "le champ de gravitation en fonction de l’altitude"
+     "verbe": "Déterminer",
+     "contenu": "la nature et les caractéristiques du mouvement d’un satellite"
     },
     {
-     "verbe": "Démontrer",
-     "contenu": "qu’un satellite en orbite circulaire a un mouvement uniforme"
+     "verbe": "Utiliser",
+     "contenu": "la troisième loi de Kepler"
     },
     {
-     "verbe": "Établir",
-     "contenu": "les expressions de la vitesse et de la période d’un satellite"
+     "verbe": "Définir",
+     "contenu": "un satellite géostationnaire et ses caractéristiques"
     },
     {
-     "verbe": "Exploiter",
-     "contenu": "la troisième loi de Kepler et les conditions de géostationnarité"
+     "verbe": "Déterminer",
+     "contenu": "la masse d’une planète"
+    },
+    {
+     "verbe": "Connaître",
+     "contenu": "l’intérêt d’un satellite géostationnaire et l’impesanteur"
     }
    ],
    "situation": "Sur le toit d’une maison de Man, une antenne parabolique reste fixe et reçoit pourtant toute la journée les images d’un satellite. Ce satellite ne tombe pas et ne semble pas bouger dans le ciel. À quelle altitude doit-il se trouver pour rester au-dessus du même point de l’équateur ?",
@@ -1297,6 +1525,55 @@
         "T²/r³ est le même, donc (TB/TA)² = (rB/rA)³ = 4³ = 64.",
         "TB/TA = 8, donc TB = 8 × 2 = 16 h."
        ]
+      },
+      {
+       "type": "liste",
+       "title": "À quoi sert un satellite géostationnaire ?",
+       "items": [
+        "Transmettre la télévision, le téléphone et Internet : l’antenne au sol garde une direction fixe.",
+        "Observer en continu la même région, par exemple pour la météorologie.",
+        "Surveiller des feux, des cyclones ou des navires."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Un seul satellite géostationnaire voit près d’un tiers de la surface terrestre. Il couvre mal les régions proches des pôles."
+      }
+     ]
+    },
+    {
+     "title": "Vitesse angulaire et impesanteur",
+     "blocks": [
+      {
+       "type": "formule",
+       "title": "Vitesse angulaire d’un satellite",
+       "text": "ω = v/r = √(G·M/r³) = 2π/T",
+       "items": [
+        "r : rayon de l’orbite, compté depuis le centre de la planète, en m",
+        "ω en rad/s"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Le satellite géostationnaire",
+       "text": "Un satellite géostationnaire a pour période T = 86 164 s et pour rayon d’orbite r = 4,22 × 10⁷ m. Calcule ω et v.",
+       "items": [
+        "ω = 2π/86 164 ≈ 7,29 × 10⁻⁵ rad/s. C’est la vitesse angulaire de rotation de la Terre.",
+        "v = r·ω = 4,22 × 10⁷ × 7,29 × 10⁻⁵ ≈ 3,08 × 10³ m/s."
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Impesanteur",
+       "text": "Un corps est en état d’impesanteur dans un véhicule quand aucun support n’exerce de réaction sur lui. Le corps et le véhicule ont la même accélération, celle de la pesanteur du lieu."
+      },
+      {
+       "type": "p",
+       "text": "Dans une station en orbite, un astronaute flotte. Une balance placée sous ses pieds indiquerait zéro. On réalise aussi l’impesanteur pendant quelques secondes dans un avion en vol parabolique ou dans une cabine en chute libre."
+      },
+      {
+       "type": "attention",
+       "text": "Impesanteur ne veut pas dire absence de pesanteur. À 400 km d’altitude, le champ de gravitation vaut encore environ 8,7 N/kg. La station et ses passagers tombent ensemble autour de la Terre."
       }
      ]
     }
@@ -1385,6 +1662,15 @@
      "feedback": "v = √(GM/r) : la masse m du satellite se simplifie dans le théorème du centre d’inertie."
     },
     {
+     "id": "gravitation-13",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Un astronaute flotte dans une station en orbite parce que la Terre ne l’attire plus.",
+     "points": 1,
+     "answer": 1,
+     "feedback": "La Terre l’attire toujours. La station et l’astronaute ont la même accélération : aucun support n’exerce de réaction sur lui."
+    },
+    {
      "id": "gravitation-6",
      "niveau": 2,
      "kind": "gap",
@@ -1432,6 +1718,20 @@
      ],
      "answer": 3,
      "feedback": "Le plan de l’orbite contient le centre de la Terre, et le satellite reste au-dessus d’un même point : c’est possible seulement au-dessus de l’équateur."
+    },
+    {
+     "id": "gravitation-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Pourquoi une antenne de télévision fixe peut-elle recevoir un satellite géostationnaire ?",
+     "points": 2,
+     "options": [
+      "Le satellite reste à la verticale d’un même point de l’équateur",
+      "Le satellite passe au-dessus de l’antenne toutes les heures",
+      "Le satellite est immobile dans le référentiel géocentrique"
+     ],
+     "answer": 0,
+     "feedback": "Il tourne avec la même vitesse angulaire que la Terre, dans le même sens et dans le plan de l’équateur. Vu du sol, il paraît immobile."
     },
     {
      "id": "gravitation-10",
@@ -1549,28 +1849,75 @@
    "capsule": "tir",
    "habiletes": [
     {
-     "verbe": "Établir",
-     "contenu": "les équations horaires d’un projectile et l’équation de sa trajectoire"
+     "verbe": "Définir",
+     "contenu": "un champ uniforme"
+    },
+    {
+     "verbe": "Représenter",
+     "contenu": "les champs de pesanteur et électrostatique uniformes"
+    },
+    {
+     "verbe": "Déterminer",
+     "contenu": "le vecteur accélération dans chaque champ"
+    },
+    {
+     "verbe": "Déterminer",
+     "contenu": "les équations horaires et l’équation cartésienne de la trajectoire"
     },
     {
      "verbe": "Déterminer",
      "contenu": "la flèche et la portée d’un tir"
     },
     {
-     "verbe": "Exprimer",
-     "contenu": "la vitesse acquise par une particule chargée accélérée sous une tension U"
+     "verbe": "Déterminer",
+     "contenu": "la déviation angulaire et la déflexion électrostatique"
     },
     {
-     "verbe": "Établir",
-     "contenu": "l’équation de la trajectoire d’une particule chargée entre deux plaques"
-    },
-    {
-     "verbe": "Comparer",
-     "contenu": "le champ de pesanteur et le champ électrique uniformes"
+     "verbe": "Connaître",
+     "contenu": "l’intérêt du champ électrostatique"
     }
    ],
    "situation": "Au stade de Korhogo, un joueur tire un coup franc. Le ballon franchit le mur, puis retombe dans le but. Dans un vieux téléviseur, des électrons traversent deux plaques chargées et sont déviés avant d’atteindre l’écran. Pourquoi ces deux trajectoires ont-elles la même forme mathématique ?",
    "sections": [
+    {
+     "title": "Qu’est-ce qu’un champ uniforme ?",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Champ uniforme",
+       "text": "Un champ est uniforme dans une région si son vecteur a la même direction, le même sens et la même valeur en tout point. Ses lignes de champ sont alors des droites parallèles."
+      },
+      {
+       "type": "tableau",
+       "title": "Représenter les deux champs",
+       "rows": [
+        [
+         "Champ",
+         "Direction et sens",
+         "Valeur"
+        ],
+        [
+         "Pesanteur g, dans une région peu étendue",
+         "Verticale, vers le bas",
+         "environ 9,8 N/kg"
+        ],
+        [
+         "Électrostatique E, entre deux plaques parallèles",
+         "Perpendiculaire aux plaques, de la plaque positive vers la négative",
+         "E = U/d, en V/m"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Pour représenter un champ uniforme, trace en plusieurs points des flèches parallèles, de même sens et de même longueur."
+      },
+      {
+       "type": "attention",
+       "text": "Une particule négative subit une force F = q·E de sens opposé à E. La flèche de E ne change pas pour autant."
+      }
+     ]
+    },
     {
      "title": "Projectile dans le champ de pesanteur",
      "blocks": [
@@ -2090,6 +2437,105 @@
        "text": "Un électron a une charge négative : il est dévié vers la plaque positive, dans le sens opposé au champ E."
       }
      ]
+    },
+    {
+     "title": "Déviation et déflexion électrostatiques",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Une particule entre avec une vitesse v₀ parallèle aux plaques, de longueur ℓ. Elle sort en S. Au-delà, elle n’est plus soumise au champ : si l’on néglige son poids, son mouvement est rectiligne uniforme, le long de la tangente en S."
+      },
+      {
+       "type": "formule",
+       "title": "Déviation angulaire",
+       "text": "tan α = |q|·E·ℓ/(m·v₀²)",
+       "items": [
+        "α : angle entre v₀ et la vitesse de sortie",
+        "ℓ : longueur des plaques, en m"
+       ]
+      },
+      {
+       "type": "formule",
+       "title": "Déflexion électrostatique",
+       "text": "Y = D·tan α = |q|·E·ℓ·D/(m·v₀²)",
+       "items": [
+        "Y : écart entre le point d’impact et la position sans champ, en m",
+        "D : distance de l’écran au milieu I des plaques, en m"
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Établir ces expressions",
+       "items": [
+        "Durée du passage entre les plaques : t = ℓ/v₀.",
+        "À la sortie : vx = v₀ et vy = a·t = |q|Eℓ/(m·v₀), en valeur.",
+        "tan α = vy/vx = |q|Eℓ/(m·v₀²).",
+        "La tangente en S passe par le milieu I des plaques. Dans le triangle rectangle qui va de I à l’écran, tan α = Y/D."
+       ]
+      },
+      {
+       "type": "figure",
+       "text": "Déflexion sur l’écran. I est le milieu des plaques, K le point de l’écran atteint sans champ et M le point d’impact avec le champ. L’angle en I du triangle IKM est α.",
+       "figure": {
+        "kind": "geometrie",
+        "points": {
+         "I": [
+          0,
+          0
+         ],
+         "K": [
+          6,
+          0
+         ],
+         "M": [
+          6,
+          2
+         ]
+        },
+        "segments": [
+         "IK",
+         "KM",
+         "IM"
+        ],
+        "droits": [
+         "IKM"
+        ],
+        "mesures": [
+         {
+          "segment": "IK",
+          "text": "D"
+         },
+         {
+          "segment": "KM",
+          "text": "Y"
+         }
+        ]
+       }
+      },
+      {
+       "type": "exemple",
+       "title": "Un faisceau d’électrons",
+       "text": "Des électrons entrent à v₀ = 2,0 × 10⁷ m/s entre des plaques de longueur 5,0 cm où E = 1,0 × 10⁴ V/m. L’écran est à D = 20 cm du milieu des plaques. Calcule α et Y. Données : e = 1,6 × 10⁻¹⁹ C, m = 9,1 × 10⁻³¹ kg.",
+       "items": [
+        "tan α = 1,6 × 10⁻¹⁹ × 1,0 × 10⁴ × 0,050/(9,1 × 10⁻³¹ × 4,0 × 10¹⁴) ≈ 0,22.",
+        "α ≈ 12°.",
+        "Y = 0,20 × 0,22 ≈ 0,044 m, soit 4,4 cm."
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Intérêt du champ électrostatique",
+       "items": [
+        "Accélérer des particules chargées, comme dans un canon à électrons.",
+        "Dévier un faisceau : oscilloscope à tube, certaines imprimantes à jet d’encre.",
+        "Trier ou retenir des poussières chargées dans les fumées d’usine."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "D se mesure depuis le milieu des plaques, pas depuis leur sortie."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -2176,6 +2622,21 @@
      "feedback": "L’accélération a = g ne dépend pas de la masse, et les conditions initiales sont identiques."
     },
     {
+     "id": "champs-uniformes-13",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Que peut-on dire d’un champ électrostatique uniforme ?",
+     "points": 1,
+     "options": [
+      "Sa valeur est nulle partout",
+      "Il change de sens d’un point à l’autre",
+      "Son vecteur est le même en tout point",
+      "Il est toujours vertical"
+     ],
+     "answer": 2,
+     "feedback": "Même direction, même sens et même valeur en tout point : c’est la définition d’un champ uniforme."
+    },
+    {
      "id": "champs-uniformes-6",
      "niveau": 2,
      "kind": "gap",
@@ -2225,6 +2686,21 @@
      "feedback": "sin(2 × 30°) = sin 60° et sin(2 × 60°) = sin 120° sont égaux. Deux angles complémentaires donnent la même portée."
     },
     {
+     "id": "champs-uniformes-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Des électrons traversent un condensateur plan. On double leur vitesse d’entrée v₀ sans rien changer d’autre. Que devient tan α, où α est la déviation angulaire ?",
+     "points": 2,
+     "options": [
+      "Il double",
+      "Il est divisé par 4",
+      "Il est divisé par 2",
+      "Il ne change pas"
+     ],
+     "answer": 1,
+     "feedback": "tan α = |q|Eℓ/(m·v₀²) est inversement proportionnelle au carré de v₀."
+    },
+    {
      "id": "champs-uniformes-10",
      "niveau": 3,
      "kind": "gap",
@@ -2259,6 +2735,15 @@
       "Pour x = 36 m : y = −0,025 × 36² + 36 = −32,4 + 36 = 3,6 m.",
       "3,6 m > 1,80 m : le ballon passe au-dessus du joueur."
      ]
+    },
+    {
+     "id": "champs-uniformes-15",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "À la sortie d’un condensateur plan, la déviation angulaire d’un faisceau vérifie tan α = 0,15. L’écran est à 40 cm du milieu des plaques. Quelle est la déflexion sur l’écran, en cm ?",
+     "points": 3,
+     "answer": "6",
+     "feedback": "Y = D·tan α = 40 × 0,15 = 6 cm."
     }
    ],
    "evaluation": {
@@ -2330,23 +2815,31 @@
    "capsule": "ressort",
    "habiletes": [
     {
-     "verbe": "Décrire",
-     "contenu": "un oscillateur mécanique libre et ses grandeurs caractéristiques"
+     "verbe": "Définir",
+     "contenu": "un oscillateur mécanique et ses caractéristiques générales"
     },
     {
-     "verbe": "Établir",
-     "contenu": "l’équation différentielle du mouvement d’un pendule élastique horizontal"
+     "verbe": "Déterminer",
+     "contenu": "l’équation différentielle d’un oscillateur non amorti"
     },
     {
      "verbe": "Écrire",
      "contenu": "la solution sinusoïdale à partir des conditions initiales"
     },
     {
-     "verbe": "Calculer",
-     "contenu": "la pulsation, la période et la fréquence propres"
+     "verbe": "Déterminer",
+     "contenu": "pulsation, période, fréquence propres, amplitude et phase"
+    },
+    {
+     "verbe": "Tracer",
+     "contenu": "les graphes x(t) et v(t)"
     },
     {
      "verbe": "Exploiter",
+     "contenu": "les graphes x(t) et v(t)"
+    },
+    {
+     "verbe": "Montrer",
      "contenu": "la conservation de l’énergie mécanique"
     }
    ],
@@ -2784,6 +3277,418 @@
        ]
       }
      ]
+    },
+    {
+     "title": "Les graphes x(t) et v(t), et la mesure de la période",
+     "blocks": [
+      {
+       "type": "formule",
+       "title": "Vitesse",
+       "text": "v(t) = dx/dt = −ω₀·Xm·sin(ω₀t + φ)",
+       "items": [
+        "Vitesse maximale : Vm = ω₀·Xm",
+        "Vm en m/s si Xm est en mètres"
+       ]
+      },
+      {
+       "type": "figure",
+       "text": "Élongation et vitesse d’un oscillateur lâché sans vitesse à x = Xm, rapportées à leur valeur maximale, sur une période. x part de 1 et suit un cosinus. v part de 0, vaut −1 à T₀/4, 0 à T₀/2 et 1 à 3T₀/4.",
+       "figure": {
+        "kind": "courbe",
+        "x": "t/T₀",
+        "y": "valeur relative",
+        "curves": [
+         {
+          "label": "x/Xm",
+          "points": [
+           [
+            0.0,
+            1.0
+           ],
+           [
+            0.025,
+            0.9877
+           ],
+           [
+            0.05,
+            0.9511
+           ],
+           [
+            0.075,
+            0.891
+           ],
+           [
+            0.1,
+            0.809
+           ],
+           [
+            0.125,
+            0.7071
+           ],
+           [
+            0.15,
+            0.5878
+           ],
+           [
+            0.175,
+            0.454
+           ],
+           [
+            0.2,
+            0.309
+           ],
+           [
+            0.225,
+            0.1564
+           ],
+           [
+            0.25,
+            0.0
+           ],
+           [
+            0.275,
+            -0.1564
+           ],
+           [
+            0.3,
+            -0.309
+           ],
+           [
+            0.325,
+            -0.454
+           ],
+           [
+            0.35,
+            -0.5878
+           ],
+           [
+            0.375,
+            -0.7071
+           ],
+           [
+            0.4,
+            -0.809
+           ],
+           [
+            0.425,
+            -0.891
+           ],
+           [
+            0.45,
+            -0.9511
+           ],
+           [
+            0.475,
+            -0.9877
+           ],
+           [
+            0.5,
+            -1.0
+           ],
+           [
+            0.525,
+            -0.9877
+           ],
+           [
+            0.55,
+            -0.9511
+           ],
+           [
+            0.575,
+            -0.891
+           ],
+           [
+            0.6,
+            -0.809
+           ],
+           [
+            0.625,
+            -0.7071
+           ],
+           [
+            0.65,
+            -0.5878
+           ],
+           [
+            0.675,
+            -0.454
+           ],
+           [
+            0.7,
+            -0.309
+           ],
+           [
+            0.725,
+            -0.1564
+           ],
+           [
+            0.75,
+            0.0
+           ],
+           [
+            0.775,
+            0.1564
+           ],
+           [
+            0.8,
+            0.309
+           ],
+           [
+            0.825,
+            0.454
+           ],
+           [
+            0.85,
+            0.5878
+           ],
+           [
+            0.875,
+            0.7071
+           ],
+           [
+            0.9,
+            0.809
+           ],
+           [
+            0.925,
+            0.891
+           ],
+           [
+            0.95,
+            0.9511
+           ],
+           [
+            0.975,
+            0.9877
+           ],
+           [
+            1.0,
+            1.0
+           ]
+          ]
+         },
+         {
+          "label": "v/Vm",
+          "points": [
+           [
+            0.0,
+            0.0
+           ],
+           [
+            0.025,
+            -0.1564
+           ],
+           [
+            0.05,
+            -0.309
+           ],
+           [
+            0.075,
+            -0.454
+           ],
+           [
+            0.1,
+            -0.5878
+           ],
+           [
+            0.125,
+            -0.7071
+           ],
+           [
+            0.15,
+            -0.809
+           ],
+           [
+            0.175,
+            -0.891
+           ],
+           [
+            0.2,
+            -0.9511
+           ],
+           [
+            0.225,
+            -0.9877
+           ],
+           [
+            0.25,
+            -1.0
+           ],
+           [
+            0.275,
+            -0.9877
+           ],
+           [
+            0.3,
+            -0.9511
+           ],
+           [
+            0.325,
+            -0.891
+           ],
+           [
+            0.35,
+            -0.809
+           ],
+           [
+            0.375,
+            -0.7071
+           ],
+           [
+            0.4,
+            -0.5878
+           ],
+           [
+            0.425,
+            -0.454
+           ],
+           [
+            0.45,
+            -0.309
+           ],
+           [
+            0.475,
+            -0.1564
+           ],
+           [
+            0.5,
+            0.0
+           ],
+           [
+            0.525,
+            0.1564
+           ],
+           [
+            0.55,
+            0.309
+           ],
+           [
+            0.575,
+            0.454
+           ],
+           [
+            0.6,
+            0.5878
+           ],
+           [
+            0.625,
+            0.7071
+           ],
+           [
+            0.65,
+            0.809
+           ],
+           [
+            0.675,
+            0.891
+           ],
+           [
+            0.7,
+            0.9511
+           ],
+           [
+            0.725,
+            0.9877
+           ],
+           [
+            0.75,
+            1.0
+           ],
+           [
+            0.775,
+            0.9877
+           ],
+           [
+            0.8,
+            0.9511
+           ],
+           [
+            0.825,
+            0.891
+           ],
+           [
+            0.85,
+            0.809
+           ],
+           [
+            0.875,
+            0.7071
+           ],
+           [
+            0.9,
+            0.5878
+           ],
+           [
+            0.925,
+            0.454
+           ],
+           [
+            0.95,
+            0.309
+           ],
+           [
+            0.975,
+            0.1564
+           ],
+           [
+            1.0,
+            0.0
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "type": "propriete",
+       "title": "Lire les deux graphes",
+       "text": "La vitesse est nulle quand l’élongation est extrême. Elle est maximale, en valeur, au passage par la position d’équilibre. À chaque instant, v est la pente de la tangente à la courbe x(t)."
+      },
+      {
+       "type": "methode",
+       "title": "Exploiter un graphe x(t)",
+       "items": [
+        "Lis Xm : c’est la plus grande valeur de x.",
+        "Lis T₀ : c’est la durée entre deux maximums successifs.",
+        "Calcule ω₀ = 2π/T₀ et N₀ = 1/T₀.",
+        "Lis x(0) et le signe de la vitesse à t = 0 pour trouver φ : x(0) = Xm·cos φ."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Du graphe à la vitesse",
+       "text": "Sur un graphe, on lit Xm = 4,0 cm et T₀ = 0,50 s. À t = 0, x = Xm. Écris x(t) et calcule la vitesse maximale.",
+       "items": [
+        "ω₀ = 2π/0,50 ≈ 12,6 rad/s.",
+        "cos φ = 1, donc φ = 0 et x = 4,0 cos(12,6t), en cm.",
+        "Vm = ω₀·Xm = 12,6 × 0,040 ≈ 0,50 m/s."
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Mesurer une période",
+       "items": [
+        "Écarte un peu le solide de l’équilibre et lâche-le.",
+        "Déclenche le chronomètre à un passage par l’équilibre, dans un sens choisi.",
+        "Mesure la durée de 10 oscillations complètes, puis divise par 10.",
+        "Recommence et compare les résultats."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Trouver une raideur",
+       "text": "Dix oscillations d’un solide de 200 g attaché à un ressort durent 6,3 s. Calcule T₀, puis la raideur k.",
+       "items": [
+        "T₀ = 6,3/10 = 0,63 s.",
+        "T₀ = 2π√(m/k), donc k = 4π²m/T₀².",
+        "k = 4π² × 0,200/0,63² ≈ 20 N/m."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "La fréquence propre se note f₀ ou N₀ selon les livres. Pour le ressort vertical, on se limite à la mesure expérimentale de la période : l’étude théorique n’est pas demandée."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -2870,6 +3775,20 @@
      "feedback": "−kx = m·x″ se réécrit x″ + (k/m)x = 0. Le signe plus vient de la force de rappel."
     },
     {
+     "id": "oscillations-14",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "À quel moment la vitesse d’un oscillateur mécanique libre est-elle nulle ?",
+     "points": 1,
+     "options": [
+      "Au passage par la position d’équilibre",
+      "À mi-chemin entre l’équilibre et l’amplitude",
+      "Quand l’élongation est maximale"
+     ],
+     "answer": 2,
+     "feedback": "Le solide change de sens aux positions extrêmes : sa vitesse s’y annule."
+    },
+    {
      "id": "oscillations-6",
      "niveau": 2,
      "kind": "boolean",
@@ -2910,6 +3829,24 @@
      "points": 2,
      "answer": "1",
      "feedback": "vmax = ω₀Xm = 20 × 0,05 = 1 m/s."
+    },
+    {
+     "id": "oscillations-13",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Dix oscillations complètes d’un pendule élastique durent 8 s. Quelle est sa fréquence propre, en hertz ?",
+     "points": 2,
+     "answer": "1,25",
+     "feedback": "T₀ = 8/10 = 0,8 s, donc N₀ = 1/0,8 = 1,25 Hz."
+    },
+    {
+     "id": "oscillations-15",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Un oscillateur a pour amplitude 5 cm et pour pulsation propre 20 rad/s. Quelle est sa vitesse maximale, en m/s ?",
+     "points": 2,
+     "answer": "1",
+     "feedback": "Vm = ω₀·Xm = 20 × 0,05 = 1 m/s."
     },
     {
      "id": "oscillations-10",
@@ -3015,24 +3952,36 @@
    "ateliers": [],
    "habiletes": [
     {
-     "verbe": "Mettre en évidence",
-     "contenu": "un champ magnétique avec une aiguille aimantée"
-    },
-    {
-     "verbe": "Représenter",
-     "contenu": "le vecteur champ magnétique et des lignes de champ"
+     "verbe": "Définir",
+     "contenu": "l’espace champ magnétique, une ligne de champ, un spectre, un solénoïde"
     },
     {
      "verbe": "Déterminer",
-     "contenu": "le sens du champ créé par un courant"
+     "contenu": "les caractéristiques du vecteur champ magnétique"
     },
     {
-     "verbe": "Calculer",
-     "contenu": "la valeur du champ au centre d’un solénoïde long"
+     "verbe": "Représenter",
+     "contenu": "le vecteur B et les spectres de l’aimant droit, de l’aimant en U et du solénoïde"
     },
     {
-     "verbe": "Composer",
-     "contenu": "deux champs magnétiques"
+     "verbe": "Connaître",
+     "contenu": "les sources de champ, l’unité et les règles d’orientation"
+    },
+    {
+     "verbe": "Déterminer",
+     "contenu": "le champ créé par un solénoïde"
+    },
+    {
+     "verbe": "Tracer",
+     "contenu": "le graphe B = f(I) d’un solénoïde"
+    },
+    {
+     "verbe": "Utiliser",
+     "contenu": "la relation B = μ₀·n·I"
+    },
+    {
+     "verbe": "Déterminer",
+     "contenu": "les composantes horizontale et verticale du champ terrestre"
     }
    ],
    "situation": "Au campement, Koffi pose son téléphone à côté d’une boussole. L’aiguille dévie nettement. Elle dévie aussi quand il approche un fil relié à une batterie de moto. Qu’est-ce qui agit sur l’aiguille sans la toucher ? Peut-on mesurer cette action ?",
@@ -3232,6 +4181,128 @@
        "text": "N’ajoute pas les valeurs de deux champs perpendiculaires. On utilise le théorème de Pythagore : B = √(B₁² + B₂²)."
       }
      ]
+    },
+    {
+     "title": "Espace champ magnétique et spectres",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Espace champ magnétique",
+       "text": "C’est la région de l’espace où une aiguille aimantée subit une action magnétique. Les sources de champ sont les aimants, les courants électriques et la Terre."
+      },
+      {
+       "type": "definition",
+       "title": "Ligne de champ et spectre",
+       "text": "Une ligne de champ est une courbe tangente en chacun de ses points au vecteur B et orientée dans son sens. Le spectre magnétique est l’ensemble des lignes de champ. La limaille de fer le rend visible."
+      },
+      {
+       "type": "tableau",
+       "title": "Trois spectres à savoir dessiner",
+       "rows": [
+        [
+         "Source",
+         "Forme du spectre"
+        ],
+        [
+         "Aimant droit",
+         "Courbes qui sortent du pôle nord et rentrent par le pôle sud, plus serrées près des pôles"
+        ],
+        [
+         "Aimant en U",
+         "Droites parallèles entre les branches, du nord vers le sud : le champ y est uniforme"
+        ],
+        [
+         "Solénoïde parcouru par un courant",
+         "À l’intérieur, droites parallèles à l’axe. À l’extérieur, courbes semblables à celles d’un aimant droit"
+        ]
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Trouver le sens de B créé par un courant",
+       "items": [
+        "Main droite : les doigts suivent le courant dans les spires, le pouce tendu donne le sens de B dans le solénoïde.",
+        "Tire-bouchon : tourne-le dans le sens du courant des spires, il avance dans le sens de B.",
+        "Bonhomme d’Ampère : couché sur le fil, le courant lui entre par les pieds et sort par la tête. Il regarde le point M : son bras gauche tendu donne le sens de B en M.",
+        "Faces : vue de l’extérieur, la face nord est celle où le courant tourne dans le sens inverse des aiguilles d’une montre."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Dans un solénoïde, les lignes de champ vont de la face sud vers la face nord. À l’extérieur, elles vont du nord vers le sud."
+      }
+     ]
+    },
+    {
+     "title": "Les composantes du champ magnétique terrestre",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Le vecteur champ magnétique terrestre BT n’est pas horizontal en général. Il fait un angle I, l’inclinaison, avec l’horizontale. On le décompose dans le plan vertical qui le contient."
+      },
+      {
+       "type": "formule",
+       "title": "Composantes",
+       "text": "Bh = BT·cos I et Bv = BT·sin I",
+       "items": [
+        "Bh : composante horizontale, en T",
+        "Bv : composante verticale, en T",
+        "BT = √(Bh² + Bv²) et tan I = Bv/Bh"
+       ]
+      },
+      {
+       "type": "figure",
+       "text": "Décomposition du champ terrestre. Le côté horizontal OH représente Bh, le côté vertical HT représente Bv, vers le bas. L’hypoténuse OT représente BT. L’angle en O est l’inclinaison I.",
+       "figure": {
+        "kind": "geometrie",
+        "points": {
+         "O": [
+          0,
+          3.46
+         ],
+         "H": [
+          2,
+          3.46
+         ],
+         "T": [
+          2,
+          0
+         ]
+        },
+        "segments": [
+         "OH",
+         "HT",
+         "OT"
+        ],
+        "droits": [
+         "OHT"
+        ],
+        "mesures": [
+         {
+          "segment": "OH",
+          "text": "Bh"
+         },
+         {
+          "segment": "HT",
+          "text": "Bv"
+         }
+        ]
+       }
+      },
+      {
+       "type": "exemple",
+       "title": "Calculer BT et Bv",
+       "text": "En un lieu choisi pour l’exercice, Bh = 2,0 × 10⁻⁵ T et I = 60°. Calcule BT et Bv.",
+       "items": [
+        "BT = Bh/cos I = 2,0 × 10⁻⁵/0,50 = 4,0 × 10⁻⁵ T.",
+        "Bv = BT·sin I = 4,0 × 10⁻⁵ × 0,866 ≈ 3,5 × 10⁻⁵ T."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une boussole ordinaire tourne dans un plan horizontal. Elle s’oriente selon Bh seulement, pas selon BT."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -3318,6 +4389,21 @@
      "feedback": "Chaque morceau est un aimant complet, avec un pôle nord et un pôle sud."
     },
     {
+     "id": "champ-magnetique-13",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quelle est la forme des lignes de champ entre les branches d’un aimant en U ?",
+     "points": 1,
+     "options": [
+      "Des cercles centrés sur un pôle",
+      "Des droites parallèles",
+      "Des courbes fermées autour de chaque branche",
+      "Des droites qui se croisent"
+     ],
+     "answer": 1,
+     "feedback": "Le champ y est uniforme : les lignes sont parallèles et vont du pôle nord au pôle sud."
+    },
+    {
      "id": "champ-magnetique-6",
      "niveau": 2,
      "kind": "choice",
@@ -3364,6 +4450,15 @@
      ],
      "answer": 1,
      "feedback": "tan α = BS/BH = 1, donc α = 45°."
+    },
+    {
+     "id": "champ-magnetique-14",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "En un lieu, le champ magnétique terrestre vaut 4 × 10⁻⁵ T et son inclinaison est de 30°. Quelle est la composante verticale, en microteslas ?",
+     "points": 2,
+     "answer": "20",
+     "feedback": "Bv = BT·sin I = 40 × 0,5 = 20 μT."
     },
     {
      "id": "champ-magnetique-10",
@@ -3468,23 +4563,31 @@
    "habiletes": [
     {
      "verbe": "Définir",
-     "contenu": "la force de Lorentz magnétique"
+     "contenu": "la force de Lorentz"
+    },
+    {
+     "verbe": "Connaître",
+     "contenu": "l’expression F = q·v∧B et ses règles d’orientation"
     },
     {
      "verbe": "Déterminer",
-     "contenu": "la direction, le sens et la valeur de cette force"
+     "contenu": "les caractéristiques de la force de Lorentz et la représenter"
     },
     {
-     "verbe": "Démontrer",
-     "contenu": "que le mouvement est circulaire uniforme quand v₀ est perpendiculaire à B"
+     "verbe": "Déterminer",
+     "contenu": "la nature du mouvement quand v est perpendiculaire à B"
     },
     {
-     "verbe": "Calculer",
-     "contenu": "le rayon de la trajectoire et la période"
+     "verbe": "Utiliser",
+     "contenu": "la relation R = mv/(|q|B)"
     },
     {
-     "verbe": "Expliquer",
-     "contenu": "le principe du spectrographe de masse, du filtre de vitesse et du cyclotron"
+     "verbe": "Déterminer",
+     "contenu": "la déflexion magnétique"
+    },
+    {
+     "verbe": "Analyser",
+     "contenu": "le mouvement dans un spectromètre de masse, un cyclotron et un filtre de vitesses"
     }
    ],
    "situation": "Dans un documentaire, un chercheur montre un détecteur où des particules laissent des traces en forme d’arcs de cercle. Certaines tournent à gauche, d’autres à droite, avec des rayons différents. Quelles informations sur la charge et la masse peut-on lire dans ces courbes ?",
@@ -3533,6 +4636,11 @@
       {
        "type": "attention",
        "text": "Un champ magnétique ne peut pas accélérer une particule au sens de « lui donner plus de vitesse ». Il change seulement la direction de v."
+      },
+      {
+       "type": "propriete",
+       "title": "Propriétés du produit vectoriel q·v∧B",
+       "text": "F est perpendiculaire à v et à B. Sa valeur est |q|·v·B·|sin(v, B)|. Elle est nulle si la particule est immobile ou si v est parallèle à B. Changer le signe de q ou le sens de B inverse le sens de F."
       }
      ]
     },
@@ -3674,6 +4782,53 @@
        "text": "Dans le champ électrique uniforme, la trajectoire est parabolique ; dans le champ magnétique uniforme, elle est circulaire. Ne confonds pas les deux démonstrations."
       }
      ]
+    },
+    {
+     "title": "La déflexion magnétique",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Un faisceau traverse une petite région de largeur ℓ où règne un champ B perpendiculaire à v₀. Il y décrit un arc de cercle de rayon R, puis repart en ligne droite. L’écran est à la distance D de cette région, avec D bien plus grand que ℓ."
+      },
+      {
+       "type": "formule",
+       "title": "Déviation et déflexion",
+       "text": "sin α = ℓ/R et Y ≈ D·ℓ/R = |q|·B·ℓ·D/(m·v₀)",
+       "items": [
+        "R = m·v₀/(|q|·B)",
+        "Y : déflexion sur l’écran, en m",
+        "Valable si α est petit : tan α ≈ sin α ≈ α en radians"
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Établir la formule",
+       "items": [
+        "Dans le champ, le mouvement est circulaire uniforme de rayon R.",
+        "L’arc traverse la largeur ℓ : sin α = ℓ/R.",
+        "Hors du champ, la trajectoire est rectiligne : tan α ≈ Y/D.",
+        "Pour un petit angle, Y/D ≈ ℓ/R."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Dévier des électrons",
+       "text": "Des électrons de vitesse 2,0 × 10⁷ m/s traversent sur 1,0 cm un champ de 1,0 mT. L’écran est à 25 cm. Calcule R, puis Y. Données : e = 1,6 × 10⁻¹⁹ C, m = 9,1 × 10⁻³¹ kg.",
+       "items": [
+        "R = 9,1 × 10⁻³¹ × 2,0 × 10⁷/(1,6 × 10⁻¹⁹ × 1,0 × 10⁻³) ≈ 0,114 m.",
+        "ℓ/R = 0,010/0,114 ≈ 0,088 : l’angle est petit, environ 5°.",
+        "Y ≈ 0,25 × 0,088 ≈ 0,022 m, soit 2,2 cm."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Les anciens téléviseurs à tube balayaient ainsi l’écran avec des bobines. Le spectromètre de masse, appelé aussi spectrographe de masse, utilise la même déviation pour séparer des isotopes."
+      },
+      {
+       "type": "attention",
+       "text": "La déflexion magnétique varie comme 1/v₀. La déflexion électrostatique varie comme 1/v₀². De plus, un champ magnétique ne change pas la valeur de la vitesse."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -3808,6 +4963,21 @@
      "feedback": "F = 2 × 10⁻⁶ × 500 × 0,4 = 4 × 10⁻⁴ N = 0,4 mN."
     },
     {
+     "id": "particule-chargee-13",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Un faisceau d’électrons subit une petite déflexion magnétique Y sur un écran. On double la valeur de B sans rien changer d’autre, et l’angle reste petit. Que devient Y ?",
+     "points": 2,
+     "options": [
+      "Elle est divisée par 2",
+      "Elle ne change pas",
+      "Elle est multipliée par 4",
+      "Elle double"
+     ],
+     "answer": 3,
+     "feedback": "Y ≈ |q|BℓD/(m·v₀) est proportionnelle à B."
+    },
+    {
      "id": "particule-chargee-10",
      "niveau": 3,
      "kind": "choice",
@@ -3843,6 +5013,15 @@
       "B = 9,1 × 10⁻³¹ × 1,0 × 10⁷/(1,6 × 10⁻¹⁹ × 0,10) ≈ 5,7 × 10⁻⁴ T.",
       "T = 2πR/v = 2π × 0,10/(1,0 × 10⁷) ≈ 6,3 × 10⁻⁸ s."
      ]
+    },
+    {
+     "id": "particule-chargee-14",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Une particule décrit un arc de rayon 40 cm dans un champ magnétique large de 2 cm. L’écran est à 60 cm. Quelle est la déflexion approchée sur l’écran, en cm ?",
+     "points": 3,
+     "answer": "3",
+     "feedback": "Y ≈ D·ℓ/R = 60 × 2/40 = 3 cm."
     }
    ],
    "evaluation": {
@@ -3917,16 +5096,24 @@
      "contenu": "la loi de Laplace"
     },
     {
-     "verbe": "Déterminer",
-     "contenu": "les caractéristiques de la force exercée sur un conducteur"
+     "verbe": "Connaître",
+     "contenu": "l’expression F = I·ℓ∧B et ses règles d’orientation"
     },
     {
-     "verbe": "Étudier",
-     "contenu": "l’équilibre d’une tige parcourue par un courant"
+     "verbe": "Déterminer",
+     "contenu": "les caractéristiques de la force de Laplace et la représenter"
+    },
+    {
+     "verbe": "Utiliser",
+     "contenu": "la loi de Laplace dans un équilibre ou un mouvement"
+    },
+    {
+     "verbe": "Analyser",
+     "contenu": "la balance de Cotton et la roue de Barlow"
     },
     {
      "verbe": "Expliquer",
-     "contenu": "le fonctionnement d’un haut-parleur et d’un moteur à courant continu"
+     "contenu": "le fonctionnement d’un haut-parleur"
     }
    ],
    "situation": "Dans son atelier d’Adjamé, un réparateur démonte un haut-parleur. Il trouve un aimant et une bobine légère collée à une membrane. Quand il relie la bobine à une pile, la membrane avance d’un coup ; s’il inverse la pile, elle recule. Quelle force met la bobine en mouvement ?",
@@ -4105,6 +5292,35 @@
       {
        "type": "attention",
        "text": "Si on inverse à la fois le courant et le champ, la force garde le même sens. Un seul changement suffit pour l’inverser."
+      },
+      {
+       "type": "definition",
+       "title": "Roue de Barlow",
+       "text": "C’est un disque de cuivre mobile autour d’un axe horizontal. Son bord inférieur touche un liquide conducteur. Le courant suit le rayon vertical, de l’axe vers le bas ou l’inverse. Un champ B horizontal, perpendiculaire au disque, agit sur ce rayon."
+      },
+      {
+       "type": "methode",
+       "title": "Analyser la roue de Barlow",
+       "items": [
+        "Le rayon parcouru par I est un conducteur de longueur r placé dans B.",
+        "Il subit une force de Laplace F = I·r·B, dans le plan du disque et perpendiculaire au rayon.",
+        "Cette force s’applique au milieu du rayon. Son moment par rapport à l’axe vaut M = F·r/2 = ½·I·r²·B.",
+        "Le disque tourne. Un nouveau rayon remplace le précédent : la rotation continue."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Une petite roue",
+       "text": "r = 10 cm, B = 0,20 T, I = 5,0 A. Le disque tourne à 10 rad/s. Calcule la force, son moment et sa puissance.",
+       "items": [
+        "F = 5,0 × 0,10 × 0,20 = 0,10 N.",
+        "M = 0,10 × 0,050 = 5,0 × 10⁻³ N·m.",
+        "P = M·ω = 5,0 × 10⁻³ × 10 = 0,050 W."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Si on inverse à la fois le courant et le champ, la roue tourne toujours dans le même sens. Si on inverse un seul des deux, elle tourne dans l’autre sens."
       }
      ]
     }
@@ -4241,6 +5457,21 @@
      "feedback": "Sans cette inversion, le couple changerait de sens et le rotor oscillerait au lieu de tourner."
     },
     {
+     "id": "laplace-13",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "On inverse seulement le sens du courant dans une roue de Barlow. Que se passe-t-il ?",
+     "points": 2,
+     "options": [
+      "La roue s’arrête",
+      "La roue tourne dans l’autre sens",
+      "La roue tourne deux fois plus vite",
+      "Rien ne change"
+     ],
+     "answer": 1,
+     "feedback": "La force de Laplace change de sens avec le courant, donc son moment aussi."
+    },
+    {
      "id": "laplace-10",
      "niveau": 3,
      "kind": "gap",
@@ -4277,6 +5508,15 @@
       "F = 0,025 × 10 × 0,204 ≈ 0,051 N.",
       "I = F/(ℓB) = 0,051/(0,10 × 0,5) ≈ 1,0 A."
      ]
+    },
+    {
+     "id": "laplace-14",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Une roue de Barlow de rayon 20 cm est parcourue par un courant de 5 A dans un champ de 0,1 T. Quel est le moment de la force de Laplace par rapport à l’axe, en N·m ?",
+     "points": 3,
+     "answer": "0,01",
+     "feedback": "F = I·r·B = 5 × 0,2 × 0,1 = 0,1 N, appliquée à r/2 = 0,1 m. M = 0,1 × 0,1 = 0,01 N·m."
     }
    ],
    "evaluation": {
@@ -4343,23 +5583,31 @@
    "habiletes": [
     {
      "verbe": "Définir",
-     "contenu": "le flux magnétique"
+     "contenu": "le flux magnétique, son expression et son unité"
     },
     {
-     "verbe": "Mettre en évidence",
-     "contenu": "le phénomène d’induction"
+     "verbe": "Expliquer",
+     "contenu": "le phénomène d’induction électromagnétique"
     },
     {
-     "verbe": "Énoncer",
-     "contenu": "la loi de Lenz et la loi de Faraday"
+     "verbe": "Connaître",
+     "contenu": "la loi de Lenz et la loi de Faraday-Lenz"
     },
     {
      "verbe": "Déterminer",
-     "contenu": "le sens et la valeur d’un courant induit"
+     "contenu": "le sens du courant induit et la fém induite"
     },
     {
-     "verbe": "Établir",
-     "contenu": "la force électromotrice d’une tige mobile sur des rails"
+     "verbe": "Appliquer",
+     "contenu": "la loi de Lenz à un circuit soumis à une variation de flux"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "le transformateur, les courants de Foucault et le microphone électrodynamique"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "la production d’électricité par les alternateurs des centrales"
     }
    ],
    "situation": "La nuit, sur la route de Tiassalé, la lampe du vélo de Moussa brille sans pile. Une petite « bouteille » frotte contre le pneu et contient un aimant qui tourne devant une bobine. Si Moussa s’arrête, la lampe s’éteint. D’où vient le courant ?",
@@ -4421,7 +5669,7 @@
       },
       {
        "type": "formule",
-       "title": "Loi de Faraday",
+       "title": "Loi de Faraday, ou de Faraday-Lenz",
        "text": "e = −dΦ/dt",
        "items": [
         "e : force électromotrice induite, en volts (V)",
@@ -4548,6 +5796,99 @@
        "text": "Une bobine de N spires qui tourne à la vitesse angulaire ω dans un champ B a un flux Φ = NBS cos(ωt). Sa force électromotrice e = NBSω sin(ωt) est alternative sinusoïdale."
       }
      ]
+    },
+    {
+     "title": "Des appareils fondés sur l’induction",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Transformateur",
+       "text": "Deux bobines, le primaire (N₁ spires) et le secondaire (N₂ spires), entourent un même circuit de fer. Une tension alternative au primaire crée un flux variable. Ce flux traverse le secondaire et y induit une tension alternative de même fréquence."
+      },
+      {
+       "type": "formule",
+       "title": "Transformateur idéal à vide",
+       "text": "U₂/U₁ = N₂/N₁",
+       "items": [
+        "U₁, U₂ : tensions efficaces au primaire et au secondaire",
+        "N₂ > N₁ : élévateur de tension",
+        "N₂ < N₁ : abaisseur de tension"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un chargeur",
+       "text": "Le primaire d’un transformateur a 1 000 spires sous 220 V. On veut 11 V au secondaire. Combien de spires faut-il ?",
+       "items": [
+        "N₂ = N₁·U₂/U₁.",
+        "N₂ = 1 000 × 11/220 = 50 spires."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un transformateur ne fonctionne pas avec une tension continue constante : le flux ne varie plus, donc rien n’est induit au secondaire."
+      },
+      {
+       "type": "definition",
+       "title": "Courants de Foucault",
+       "text": "Ce sont des courants induits dans la masse d’un conducteur soumis à un champ variable ou en mouvement dans un champ. D’après Lenz, ils s’opposent à ce mouvement ou à cette variation. Ils chauffent le métal."
+      },
+      {
+       "type": "tableau",
+       "title": "Utiles ou gênants",
+       "rows": [
+        [
+         "Situation",
+         "Effet des courants de Foucault"
+        ],
+        [
+         "Ralentisseur de camion",
+         "Un disque tourne entre des électroaimants et freine sans contact"
+        ],
+        [
+         "Plaque à induction",
+         "Le fond de la casserole chauffe"
+        ],
+        [
+         "Noyau d’un transformateur",
+         "Pertes par chauffage, réduites par des tôles minces isolées entre elles"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Microphone électrodynamique",
+       "text": "Le son fait vibrer une membrane liée à une bobine placée dans le champ d’un aimant. Le flux à travers la bobine varie. Une tension induite, de même fréquence que le son, apparaît. C’est le fonctionnement inverse du haut-parleur."
+      },
+      {
+       "type": "figure",
+       "text": "Production d’électricité dans une centrale. Une source d’énergie fait tourner la turbine, qui entraîne le rotor de l’alternateur. Une tension alternative est induite dans les bobines du stator, puis élevée par un transformateur.",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Eau d’un barrage ou vapeur"
+         },
+         {
+          "label": "Turbine en rotation"
+         },
+         {
+          "label": "Rotor aimanté : flux variable"
+         },
+         {
+          "label": "Tension induite au stator"
+         },
+         {
+          "label": "Transformateur et réseau"
+         }
+        ]
+       }
+      },
+      {
+       "type": "p",
+       "text": "Dans l’alternateur, le rotor est un aimant ou un électroaimant qui tourne. Le stator est l’ensemble des bobines fixes. Un barrage utilise l’eau qui tombe. Une centrale thermique utilise la vapeur ou les gaz produits par un combustible."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -4634,6 +5975,21 @@
      "feedback": "La normale est alors perpendiculaire à B : cos 90° = 0."
     },
     {
+     "id": "induction-13",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Pourquoi le noyau d’un transformateur est-il fait de tôles minces isolées ?",
+     "points": 1,
+     "options": [
+      "Pour augmenter la fréquence du courant",
+      "Pour alléger l’appareil",
+      "Pour réduire les courants de Foucault",
+      "Pour empêcher le flux de passer"
+     ],
+     "answer": 2,
+     "feedback": "L’isolant coupe le trajet des courants induits dans le fer : les pertes par chauffage diminuent."
+    },
+    {
      "id": "induction-6",
      "niveau": 2,
      "kind": "gap",
@@ -4680,6 +6036,24 @@
      ],
      "answer": 0,
      "feedback": "D’après Lenz, le courant induit s’oppose au rapprochement : la bobine repousse l’aimant, donc présente une face nord."
+    },
+    {
+     "id": "induction-14",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Un transformateur idéal a 200 spires au primaire et 1 000 spires au secondaire. On applique 24 V efficaces au primaire. Quelle est la tension efficace au secondaire, en volts ?",
+     "points": 2,
+     "answer": "120",
+     "feedback": "U₂ = U₁ × N₂/N₁ = 24 × 5 = 120 V."
+    },
+    {
+     "id": "induction-15",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Un microphone électrodynamique transforme une vibration sonore en tension électrique grâce à l’induction.",
+     "points": 2,
+     "answer": 0,
+     "feedback": "La bobine vibre dans le champ d’un aimant : le flux varie, donc une tension est induite."
     },
     {
      "id": "induction-10",
@@ -4794,24 +6168,28 @@
    ],
    "habiletes": [
     {
-     "verbe": "Mettre en évidence",
-     "contenu": "le retard à l’établissement du courant dans une bobine"
-    },
-    {
      "verbe": "Définir",
-     "contenu": "l’inductance d’une bobine"
-    },
-    {
-     "verbe": "Exprimer",
-     "contenu": "la fém d’auto-induction et la tension aux bornes d’une bobine"
-    },
-    {
-     "verbe": "Calculer",
-     "contenu": "l’énergie magnétique emmagasinée"
+     "contenu": "le flux propre et connaître Φp = L·i"
     },
     {
      "verbe": "Expliquer",
-     "contenu": "la surtension à l’ouverture d’un circuit inductif"
+     "contenu": "le phénomène d’auto-induction"
+    },
+    {
+     "verbe": "Connaître",
+     "contenu": "la loi de l’auto-induction"
+    },
+    {
+     "verbe": "Déterminer",
+     "contenu": "l’inductance d’un solénoïde et son unité"
+    },
+    {
+     "verbe": "Déterminer",
+     "contenu": "la fém d’auto-induction et la tension aux bornes d’une bobine"
+    },
+    {
+     "verbe": "Déterminer",
+     "contenu": "l’énergie magnétique emmagasinée"
     }
    ],
    "situation": "Dans la salle de travaux pratiques, deux lampes identiques sont montées en parallèle : l’une en série avec un résistor, l’autre avec une bobine de même résistance. À la fermeture de l’interrupteur, la lampe de la bobine s’allume en retard. À l’ouverture, une étincelle jaillit parfois. Pourquoi la bobine réagit-elle ainsi ?",
@@ -4856,6 +6234,42 @@
       {
        "type": "attention",
        "text": "N intervient au carré dans L. Doubler le nombre de spires, à longueur et section égales, multiplie l’inductance par 4."
+      },
+      {
+       "type": "definition",
+       "title": "Flux propre",
+       "text": "Un circuit parcouru par un courant i crée un champ magnétique. Le flux de ce champ à travers le circuit lui-même est le flux propre Φp."
+      },
+      {
+       "type": "formule",
+       "title": "Flux propre et inductance",
+       "text": "Φp = L·i",
+       "items": [
+        "Φp en webers (Wb), i en ampères (A)",
+        "L : inductance, en henrys (H)"
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Établir l’inductance d’un solénoïde long",
+       "items": [
+        "Champ intérieur : B = μ₀·N·i/ℓ.",
+        "Flux à travers les N spires de surface S : Φp = N·B·S = μ₀·N²·S·i/ℓ.",
+        "On identifie avec Φp = L·i : L = μ₀·N²·S/ℓ."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Inductance d’un solénoïde",
+       "text": "N = 1 000 spires, ℓ = 50 cm, S = 20 cm² et μ₀ = 4π × 10⁻⁷ SI. Calcule L.",
+       "items": [
+        "S = 2,0 × 10⁻³ m².",
+        "L = 4π × 10⁻⁷ × 1 000² × 2,0 × 10⁻³/0,50 ≈ 5,0 × 10⁻³ H, soit 5,0 mH."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "L dépend du carré du nombre de spires. Deux fois plus de spires sur la même longueur donnent une inductance quatre fois plus grande."
       }
      ]
     },
@@ -4948,7 +6362,7 @@
       },
       {
        "type": "formule",
-       "title": "Constante de temps",
+       "title": "Pour aller plus loin : la constante de temps",
        "text": "τ = L/R et i(t) = (E/R)(1 − e^(−t/τ))",
        "items": [
         "τ en secondes",
@@ -5254,6 +6668,15 @@
      "feedback": "Em = ½Li² : le courant intervient au carré."
     },
     {
+     "id": "auto-induction-13",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Une bobine d’inductance 0,05 H est parcourue par un courant de 2 A. Quel est son flux propre, en webers ?",
+     "points": 1,
+     "answer": "0,1",
+     "feedback": "Φp = L·i = 0,05 × 2 = 0,1 Wb."
+    },
+    {
      "id": "auto-induction-6",
      "niveau": 2,
      "kind": "boolean",
@@ -5295,6 +6718,21 @@
      "answer": "11",
      "feedback": "u = ri + L·di/dt = 4 × 2 + 0,1 × 30 = 8 + 3 = 11 V.",
      "indice": "La bobine a une résistance : la tension a deux termes."
+    },
+    {
+     "id": "auto-induction-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "On double le nombre de spires d’un solénoïde long sans changer sa longueur ni sa section. Que devient son inductance ?",
+     "points": 2,
+     "options": [
+      "Elle double",
+      "Elle ne change pas",
+      "Elle est divisée par 2",
+      "Elle est multipliée par 4"
+     ],
+     "answer": 3,
+     "feedback": "L = μ₀N²S/ℓ : N est au carré."
     },
     {
      "id": "auto-induction-10",
@@ -5401,20 +6839,24 @@
    ],
    "habiletes": [
     {
-     "verbe": "Rappeler",
-     "contenu": "les propriétés d’un amplificateur opérationnel idéal en régime linéaire"
+     "verbe": "Connaître",
+     "contenu": "les caractéristiques d’un amplificateur opérationnel idéal"
     },
     {
      "verbe": "Établir",
-     "contenu": "la relation entre tension d’entrée et tension de sortie de chaque montage"
+     "contenu": "la relation entre tensions d’entrée et de sortie de chaque montage"
     },
     {
-     "verbe": "Tracer",
-     "contenu": "la tension de sortie à partir de la tension d’entrée"
+     "verbe": "Interpréter",
+     "contenu": "les oscillogrammes des deux montages"
     },
     {
-     "verbe": "Reconnaître",
-     "contenu": "le montage à partir des oscillogrammes"
+     "verbe": "Distinguer",
+     "contenu": "un montage dérivateur d’un montage intégrateur"
+    },
+    {
+     "verbe": "Dégager",
+     "contenu": "l’intérêt de chaque montage"
     }
    ],
    "situation": "Dans un studio de musique de Marcory, un technicien veut transformer un signal en créneaux en un signal triangulaire. Il ne dispose que d’un amplificateur opérationnel, d’un résistor et d’un condensateur. Le résultat change complètement selon la place du condensateur. Comment prévoir le signal de sortie ?",
@@ -5629,6 +7071,46 @@
        "text": "N’oublie pas le signe moins : quand l’entrée d’un intégrateur est positive, la sortie diminue."
       }
      ]
+    },
+    {
+     "title": "L’intérêt de chaque montage",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "À quoi servent-ils ?",
+       "rows": [
+        [
+         "Montage",
+         "Ce qu’il fait",
+         "Exemples d’emploi"
+        ],
+        [
+         "Dérivateur",
+         "Transforme une tension triangulaire en tension en créneaux. Il réagit aux variations rapides",
+         "Détecter un front, mesurer une vitesse à partir d’une position"
+        ],
+        [
+         "Intégrateur",
+         "Transforme une tension en créneaux en tension triangulaire",
+         "Fabriquer un signal triangulaire, mesurer un flux à partir d’une fém induite"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Choisir le bon montage",
+       "text": "Un générateur ne donne que des créneaux. On a besoin d’un signal triangulaire. Quel montage choisir ?",
+       "items": [
+        "Un créneau est constant par morceaux.",
+        "L’intégrale d’une constante est une fonction affine du temps : on obtient des segments de droite.",
+        "Il faut un montage intégrateur."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Le signe moins de la relation ne doit pas être oublié : quand ue est positive, la sortie de l’intégrateur diminue."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -5713,6 +7195,21 @@
      "points": 1,
      "answer": 0,
      "feedback": "La dérivée d’une constante est nulle, donc us = −RC × 0 = 0."
+    },
+    {
+     "id": "derivateur-integrateur-13",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Une tension triangulaire est appliquée à l’entrée d’un montage dérivateur idéal. Quelle est la forme de la tension de sortie ?",
+     "points": 1,
+     "options": [
+      "Sinusoïdale",
+      "Triangulaire",
+      "En créneaux",
+      "Nulle à tout instant"
+     ],
+     "answer": 2,
+     "feedback": "La dérivée d’une fonction affine est constante : la sortie prend des valeurs constantes opposées."
     },
     {
      "id": "derivateur-integrateur-6",
@@ -5870,24 +7367,40 @@
    ],
    "habiletes": [
     {
+     "verbe": "Définir",
+     "contenu": "un oscillateur électrique"
+    },
+    {
+     "verbe": "Interpréter",
+     "contenu": "la charge et la décharge d’un condensateur"
+    },
+    {
      "verbe": "Établir",
-     "contenu": "l’équation différentielle d’un circuit LC"
+     "contenu": "l’équation différentielle d’un oscillateur LC et sa solution"
     },
     {
-     "verbe": "Vérifier",
-     "contenu": "qu’une fonction sinusoïdale en est solution"
+     "verbe": "Utiliser",
+     "contenu": "pulsation, période, fréquence propres, amplitude et phase"
     },
     {
-     "verbe": "Calculer",
-     "contenu": "la pulsation, la période et la fréquence propres"
+     "verbe": "Déterminer",
+     "contenu": "l’énergie du circuit et montrer sa conservation"
     },
     {
-     "verbe": "Exploiter",
-     "contenu": "la conservation de l’énergie totale"
+     "verbe": "Établir",
+     "contenu": "l’analogie avec un oscillateur mécanique"
     },
     {
-     "verbe": "Comparer",
-     "contenu": "un oscillateur électrique et un oscillateur mécanique"
+     "verbe": "Expliquer",
+     "contenu": "l’influence de la résistance interne de la bobine"
+    },
+    {
+     "verbe": "Analyser",
+     "contenu": "un montage à « résistance négative »"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "l’entretien des oscillations avec un circuit intégré"
     }
    ],
    "situation": "Pour choisir une station de radio, un vieux poste utilise une bobine et un condensateur réglable. Quand on tourne le bouton, la capacité change et le circuit « répond » à une autre fréquence. Pourquoi une bobine et un condensateur ont-ils une fréquence qui leur est propre ?",
@@ -5958,6 +7471,15 @@
       {
        "type": "attention",
        "text": "Convertis microfarads et millihenrys avant le calcul : 1 μF = 10⁻⁶ F et 1 mH = 10⁻³ H."
+      },
+      {
+       "type": "definition",
+       "title": "Oscillateur électrique",
+       "text": "C’est un circuit où la charge, la tension et l’intensité varient de façon alternative autour de zéro. L’association d’un condensateur chargé et d’une bobine en est un exemple."
+      },
+      {
+       "type": "p",
+       "text": "La fréquence propre se note f₀ ou N₀ selon les livres."
       }
      ]
     },
@@ -6335,6 +7857,37 @@
       {
        "type": "attention",
        "text": "Le signe moins de i(t) indique que le condensateur se décharge au début : le courant circule dans le sens opposé au sens choisi."
+      },
+      {
+       "type": "tableau",
+       "title": "Ce qui se passe pendant une période",
+       "rows": [
+        [
+         "Phase",
+         "Condensateur",
+         "Bobine"
+        ],
+        [
+         "De 0 à T₀/4",
+         "Se décharge",
+         "Le courant augmente en valeur. La bobine s’oppose à cette hausse : la décharge est progressive"
+        ],
+        [
+         "De T₀/4 à T₀/2",
+         "Se charge avec des polarités inversées",
+         "La bobine prolonge le courant, qui diminue jusqu’à zéro"
+        ],
+        [
+         "De T₀/2 à 3T₀/4",
+         "Se décharge dans l’autre sens",
+         "Le courant a changé de sens et augmente"
+        ],
+        [
+         "De 3T₀/4 à T₀",
+         "Se recharge comme au départ",
+         "Le courant diminue jusqu’à zéro"
+        ]
+       ]
       }
      ]
     },
@@ -6406,6 +7959,66 @@
         "Énergie du condensateur : ½ × 2 × 10⁻⁶ × 60² = 0,0036 J.",
         "Énergie de la bobine : 0,010 − 0,0036 = 0,0064 J."
        ]
+      }
+     ]
+    },
+    {
+     "title": "Amortir ou entretenir les oscillations",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Une bobine réelle a une résistance interne r. La loi d’additivité donne alors L·di/dt + r·i + q/C = 0, soit q″ + (r/L)·q′ + q/(LC) = 0. Le terme en q′ traduit l’amortissement."
+      },
+      {
+       "type": "definition",
+       "title": "Montage à « résistance négative »",
+       "text": "C’est un montage avec un amplificateur opérationnel et des résistors, alimenté par une source extérieure. Entre ses bornes, il impose u = −R₀·i, avec i orienté comme pour un récepteur. Au lieu de recevoir la puissance R₀·i², il la fournit."
+      },
+      {
+       "type": "methode",
+       "title": "Analyser l’entretien",
+       "items": [
+        "Place ce montage en série avec la bobine (L, r) et le condensateur C.",
+        "Additivité des tensions : L·di/dt + r·i − R₀·i + q/C = 0.",
+        "Donc L·q″ + (r − R₀)·q′ + q/C = 0.",
+        "Si R₀ = r, on retrouve q″ + q/(LC) = 0 : les oscillations sont sinusoïdales, d’amplitude constante."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Régler R₀",
+       "rows": [
+        [
+         "Réglage",
+         "Oscillations"
+        ],
+        [
+         "R₀ < r",
+         "Elles s’amortissent"
+        ],
+        [
+         "R₀ = r",
+         "Elles sont entretenues, de période 2π√(LC)"
+        ],
+        [
+         "R₀ > r",
+         "Leur amplitude augmente, puis l’amplificateur la limite en saturant"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Une puissance compensée",
+       "text": "La bobine a une résistance r = 12 Ω. L’amplitude du courant est Im = 0,10 A. Quelle valeur de R₀ entretient les oscillations ? Quelle puissance moyenne le montage fournit-il ?",
+       "items": [
+        "Il faut R₀ = r = 12 Ω.",
+        "Puissance moyenne perdue par effet Joule : ½·r·Im² = ½ × 12 × 0,10² = 0,060 W.",
+        "Le montage fournit donc 0,060 W en moyenne."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Aucun résistor n’a une résistance négative. C’est le montage alimenté, pris en entier, qui se comporte comme un générateur."
       }
      ]
     }
@@ -6494,6 +8107,15 @@
      "feedback": "Elle transforme de l’énergie électrique en chaleur par effet Joule : l’amplitude diminue."
     },
     {
+     "id": "lc-14",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "La résistance interne d’une bobine amortit les oscillations d’un circuit LC.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "Une partie de l’énergie est transformée en chaleur à chaque oscillation."
+    },
+    {
      "id": "lc-6",
      "niveau": 2,
      "kind": "choice",
@@ -6540,6 +8162,21 @@
      ],
      "answer": 2,
      "feedback": "La charge cos(2πt/T₀) s’annule pour la première fois à t = T₀/4."
+    },
+    {
+     "id": "lc-13",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Une bobine de résistance 10 Ω et un condensateur sont en série avec un montage qui impose u = −R₀·i. Pour quelle valeur de R₀ les oscillations sont-elles entretenues et sinusoïdales ?",
+     "points": 2,
+     "options": [
+      "0 Ω",
+      "10 Ω",
+      "20 Ω",
+      "Une valeur infinie"
+     ],
+     "answer": 1,
+     "feedback": "Il faut annuler le terme (r − R₀)·q′, donc prendre R₀ = r = 10 Ω."
     },
     {
      "id": "lc-10",
@@ -6655,24 +8292,28 @@
    ],
    "habiletes": [
     {
-     "verbe": "Distinguer",
-     "contenu": "valeur maximale et valeur efficace d’une grandeur sinusoïdale"
+     "verbe": "Définir",
+     "contenu": "un courant alternatif sinusoïdal"
+    },
+    {
+     "verbe": "Utiliser",
+     "contenu": "les relations entre valeurs maximales et efficaces, la période"
     },
     {
      "verbe": "Déterminer",
-     "contenu": "le déphasage entre tension et courant sur un oscillogramme"
+     "contenu": "la phase φu/i sur un oscillogramme"
     },
     {
      "verbe": "Construire",
-     "contenu": "un diagramme de Fresnel"
+     "contenu": "le diagramme de Fresnel"
     },
     {
-     "verbe": "Calculer",
-     "contenu": "l’impédance d’un circuit RLC série et l’intensité efficace"
+     "verbe": "Utiliser",
+     "contenu": "l’impédance Z = U/I et son expression"
     },
     {
-     "verbe": "Interpréter",
-     "contenu": "le caractère inductif ou capacitif d’un circuit"
+     "verbe": "Utiliser",
+     "contenu": "les expressions de tan φ, cos φ et sin φ"
     }
    ],
    "situation": "Dans un atelier de réparation de ventilateurs à Treichville, l’apprenti mesure la tension aux bornes de chaque composant d’un circuit alimenté par le secteur. Il additionne les trois tensions et trouve bien plus que 220 V ! Son voltmètre est-il en panne ?",
@@ -7195,6 +8836,36 @@
       {
        "type": "attention",
        "text": "N’additionne jamais les valeurs efficaces UR, UL et UC. L’apprenti de Treichville a un voltmètre en bon état : les tensions ne sont pas en phase."
+      },
+      {
+       "type": "formule",
+       "title": "Cosinus et sinus de la phase",
+       "text": "cos φ = R/Z et sin φ = (Lω − 1/(Cω))/Z",
+       "items": [
+        "φ est la phase de u par rapport à i, notée aussi φu/i",
+        "φ > 0 : u est en avance sur i, circuit inductif",
+        "φ < 0 : u est en retard sur i, circuit capacitif"
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Trouver Z sur un oscillogramme",
+       "items": [
+        "Visualise u aux bornes du circuit et uR aux bornes du résistor.",
+        "Lis les tensions maximales Um et URm.",
+        "uR = R·i, donc Im = URm/R.",
+        "Z = Um/Im = R·Um/URm."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Une lecture d’écran",
+       "text": "Sur un oscillogramme, Um = 10 V et URm = 5,0 V pour R = 100 Ω. Le circuit est inductif et la résistance de la bobine est négligeable. Calcule Z, φ et Lω − 1/(Cω).",
+       "items": [
+        "Z = 100 × 10/5,0 = 200 Ω.",
+        "cos φ = R/Z = 0,50 et φ > 0, donc φ = +60°, soit π/3 rad.",
+        "Lω − 1/(Cω) = Z·sin φ = 200 × 0,866 ≈ 173 Ω."
+       ]
       }
      ]
     },
@@ -7369,6 +9040,30 @@
      "feedback": "U = √(30² + (70 − 30)²) = √(900 + 1 600) = 50 V."
     },
     {
+     "id": "rlc-force-13",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Aux bornes d’un circuit RLC série, la tension maximale est 12 V. Aux bornes du résistor de 50 Ω, elle est de 4 V. Quelle est l’impédance du circuit, en ohms ?",
+     "points": 2,
+     "answer": "150",
+     "feedback": "Im = 4/50 = 0,08 A, donc Z = 12/0,08 = 150 Ω."
+    },
+    {
+     "id": "rlc-force-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Dans un circuit RLC série, sin φ est négatif, φ étant la phase de u par rapport à i. Que peut-on en déduire ?",
+     "points": 2,
+     "options": [
+      "Le circuit est inductif",
+      "Le circuit est à la résonance",
+      "La résistance est nulle",
+      "Le circuit est capacitif"
+     ],
+     "answer": 3,
+     "feedback": "sin φ < 0 donne Lω < 1/(Cω) : l’effet du condensateur l’emporte et u est en retard sur i."
+    },
+    {
      "id": "rlc-force-10",
      "niveau": 3,
      "kind": "gap",
@@ -7486,24 +9181,28 @@
    ],
    "habiletes": [
     {
-     "verbe": "Décrire",
-     "contenu": "l’évolution de l’intensité efficace quand la fréquence varie"
+     "verbe": "Tracer",
+     "contenu": "la courbe de résonance I = f(N)"
     },
     {
-     "verbe": "Énoncer",
-     "contenu": "la condition de résonance et ses conséquences"
-    },
-    {
-     "verbe": "Déterminer",
-     "contenu": "la bande passante sur une courbe de résonance"
-    },
-    {
-     "verbe": "Calculer",
-     "contenu": "le facteur de qualité"
+     "verbe": "Exploiter",
+     "contenu": "la courbe de résonance"
     },
     {
      "verbe": "Expliquer",
-     "contenu": "la surtension aux bornes du condensateur"
+     "contenu": "la résonance d’intensité et la surtension"
+    },
+    {
+     "verbe": "Définir",
+     "contenu": "fréquence de résonance, bande passante et facteur de qualité"
+    },
+    {
+     "verbe": "Déterminer",
+     "contenu": "ces trois grandeurs et la phase à la résonance"
+    },
+    {
+     "verbe": "Donner",
+     "contenu": "des applications en mécanique, en électronique et en acoustique"
     }
    ],
    "situation": "Au marché, une radio capte une station sur 98,5 MHz et ignore toutes les autres. Pourtant, son antenne reçoit en même temps les ondes de dizaines d’émetteurs. Comment un simple circuit avec une bobine et un condensateur peut-il choisir une seule fréquence ?",
@@ -8002,6 +9701,45 @@
       {
        "type": "p",
        "text": "Pour régler un récepteur radio, on modifie la capacité C jusqu’à ce que f₀ soit égale à la fréquence de la station. Le courant dû à cette station est alors bien plus grand que celui des autres."
+      },
+      {
+       "type": "tableau",
+       "title": "La résonance dans d’autres domaines",
+       "rows": [
+        [
+         "Domaine",
+         "Exemples"
+        ],
+        [
+         "Mécanique",
+         "Balançoire poussée au bon rythme, vibration d’une machine à un certain régime, pont mis en oscillation"
+        ],
+        [
+         "Électronique",
+         "Sélection d’une station de radio, filtres"
+        ],
+        [
+         "Acoustique",
+         "Caisse d’une guitare, calebasses sous les lames d’un balafon, colonne d’air d’une flûte"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "La résonance peut être gênante. Les amortisseurs d’une voiture limitent les oscillations de la caisse sur ses ressorts. On évite aussi de faire tourner une machine à la fréquence propre de son support."
+      },
+      {
+       "type": "p",
+       "text": "Selon les livres, la fréquence se note f ou N, la fréquence de résonance f₀ ou N₀, et la bande passante Δf ou ΔN."
+      },
+      {
+       "type": "exemple",
+       "title": "Régler un récepteur FM",
+       "text": "Un circuit RLC a une bobine de 1,0 μH. Quelle capacité faut-il pour une résonance à 100 MHz ?",
+       "items": [
+        "N₀ = 1/(2π√(LC)), donc C = 1/(4π²·N₀²·L).",
+        "C = 1/(4π² × (1,0 × 10⁸)² × 1,0 × 10⁻⁶) ≈ 2,5 × 10⁻¹² F, soit 2,5 pF."
+       ]
       }
      ]
     }
@@ -8088,6 +9826,20 @@
      "points": 1,
      "answer": 1,
      "feedback": "f₀ = 1/(2π√(LC)) ne contient pas R. La résistance modifie seulement la hauteur et la largeur du pic."
+    },
+    {
+     "id": "resonance-13",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "À quoi servent les calebasses placées sous les lames d’un balafon ?",
+     "points": 1,
+     "options": [
+      "À changer la note de chaque lame",
+      "À renforcer le son par résonance",
+      "À arrêter plus vite les vibrations"
+     ],
+     "answer": 1,
+     "feedback": "L’air contenu dans la calebasse entre en résonance avec la lame : le son est plus fort."
     },
     {
      "id": "resonance-6",
@@ -8255,20 +10007,32 @@
    ],
    "habiletes": [
     {
-     "verbe": "Définir",
-     "contenu": "la puissance instantanée, active et apparente"
+     "verbe": "Connaître",
+     "contenu": "la puissance instantanée"
     },
     {
-     "verbe": "Calculer",
-     "contenu": "un facteur de puissance"
+     "verbe": "Connaître",
+     "contenu": "la puissance moyenne reçue par R, L, C et un dipôle RLC série"
+    },
+    {
+     "verbe": "Connaître",
+     "contenu": "l’énergie électrique échangée par un dipôle RLC"
+    },
+    {
+     "verbe": "Définir",
+     "contenu": "le facteur de puissance"
+    },
+    {
+     "verbe": "Déterminer",
+     "contenu": "un facteur de puissance et une puissance moyenne"
     },
     {
      "verbe": "Montrer",
-     "contenu": "que seule la résistance consomme de la puissance active"
+     "contenu": "l’intérêt du facteur de puissance"
     },
     {
      "verbe": "Expliquer",
-     "contenu": "pourquoi on cherche à relever le facteur de puissance"
+     "contenu": "l’intérêt du transport sous haute tension"
     }
    ],
    "situation": "Un menuisier de Koumassi reçoit une remarque du technicien du réseau : « Votre installation a un mauvais facteur de puissance, elle appelle trop de courant. » Le menuisier ne comprend pas : son moteur ne consomme pourtant que 3 kW. Que signifie cette remarque ?",
@@ -8723,6 +10487,19 @@
          }
         ]
        }
+      },
+      {
+       "type": "formule",
+       "title": "Énergie échangée par un dipôle RLC",
+       "text": "W = P·Δt = U·I·cos φ·Δt = R·I²·Δt",
+       "items": [
+        "R : résistance totale du circuit",
+        "Δt en secondes, W en joules, sur un nombre entier de périodes"
+       ]
+      },
+      {
+       "type": "p",
+       "text": "La bobine et le condensateur stockent de l’énergie, puis la rendent. Sur une période, leur bilan est nul. Le générateur ne compense que l’énergie dissipée en chaleur dans la résistance."
       }
      ]
     },
@@ -8765,6 +10542,43 @@
         "E = 0,500 × 6 = 3 kWh.",
         "1 kWh = 3,6 × 10⁶ J, donc E = 1,08 × 10⁷ J."
        ]
+      }
+     ]
+    },
+    {
+     "title": "Pourquoi transporter sous haute tension ?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Une ligne électrique a une résistance R. Parcourue par un courant I, elle perd par effet Joule la puissance Pj = R·I². Pour une puissance P donnée, I = P/(U·cos φ) : plus U est grande, plus I est petite."
+      },
+      {
+       "type": "formule",
+       "title": "Pertes en ligne",
+       "text": "Pj = R·I² = R·P²/(U²·cos²φ)",
+       "items": [
+        "P : puissance fournie à l’entrée de la ligne, en W",
+        "U : tension efficace à l’entrée de la ligne, en V",
+        "Multiplier U par 10 divise les pertes par 100."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Deux tensions pour une même ligne",
+       "text": "On envoie 100 kW dans une ligne de résistance 2,0 Ω, avec cos φ = 1. Compare les pertes sous 1,0 kV puis sous 20 kV. Les valeurs sont choisies pour l’exercice.",
+       "items": [
+        "Sous 1,0 kV : I = 100 000/1 000 = 100 A et Pj = 2,0 × 100² = 20 000 W, soit 20 % de la puissance.",
+        "Sous 20 kV : I = 100 000/20 000 = 5,0 A et Pj = 2,0 × 5,0² = 50 W, soit 0,05 %.",
+        "La tension est 20 fois plus grande : les pertes sont 400 fois plus petites."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Un transformateur élève la tension à la sortie de la centrale. D’autres l’abaissent près des villes, puis près des maisons."
+      },
+      {
+       "type": "attention",
+       "text": "On ne diminue pas les pertes en diminuant la tension. C’est l’intensité qu’il faut réduire."
       }
      ]
     }
@@ -8901,6 +10715,21 @@
      "feedback": "L’intensité est divisée par 2 et les pertes r·I² par 2² = 4."
     },
     {
+     "id": "puissance-13",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "On transporte la même puissance, avec le même facteur de puissance, sous une tension 10 fois plus grande. Que deviennent les pertes par effet Joule dans la ligne ?",
+     "points": 2,
+     "options": [
+      "Elles sont divisées par 10",
+      "Elles sont multipliées par 10",
+      "Elles sont divisées par 100",
+      "Elles ne changent pas"
+     ],
+     "answer": 2,
+     "feedback": "I est divisée par 10 et les pertes R·I² sont divisées par 10² = 100."
+    },
+    {
      "id": "puissance-10",
      "niveau": 3,
      "kind": "gap",
@@ -8931,6 +10760,15 @@
       "P = R·I₀²/2 = P₀/2 = 20 W.",
       "La puissance active y est la moitié de la puissance maximale."
      ]
+    },
+    {
+     "id": "puissance-14",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Une ligne de résistance 4 Ω transporte 60 kW sous 6 kV, avec un facteur de puissance égal à 1. Quelle est la puissance perdue en ligne, en watts ?",
+     "points": 3,
+     "answer": "400",
+     "feedback": "I = 60 000/6 000 = 10 A, donc Pj = 4 × 10² = 400 W."
     }
    ],
    "evaluation": {
@@ -8995,24 +10833,36 @@
    ],
    "habiletes": [
     {
-     "verbe": "Décrire",
-     "contenu": "la diffraction et les interférences lumineuses"
-    },
-    {
      "verbe": "Expliquer",
-     "contenu": "la formation des franges brillantes et sombres"
+     "contenu": "le phénomène de diffraction"
     },
     {
-     "verbe": "Établir",
-     "contenu": "l’expression de l’interfrange"
+     "verbe": "Interpréter",
+     "contenu": "les interférences lumineuses"
     },
     {
-     "verbe": "Calculer",
-     "contenu": "une longueur d’onde à partir d’une figure d’interférences"
+     "verbe": "Déterminer",
+     "contenu": "la différence de marche des interférences constructives et destructives"
     },
     {
-     "verbe": "Relier",
-     "contenu": "longueur d’onde, fréquence et célérité"
+     "verbe": "Définir",
+     "contenu": "une onde lumineuse et une onde électromagnétique"
+    },
+    {
+     "verbe": "Connaître",
+     "contenu": "les propriétés des ondes électromagnétiques"
+    },
+    {
+     "verbe": "Déterminer",
+     "contenu": "la longueur d’onde et la fréquence d’une onde électromagnétique"
+    },
+    {
+     "verbe": "Citer",
+     "contenu": "des ondes électromagnétiques et leurs domaines de longueurs d’onde"
+    },
+    {
+     "verbe": "Dégager",
+     "contenu": "l’importance des ondes hertziennes, des rayons X et des rayons γ"
     }
    ],
    "situation": "Sur une flaque d’eau d’une station-service de Dimbokro, une fine couche d’huile montre des bandes colorées. Avec un pointeur laser et deux fentes très fines, un professeur fait apparaître sur le mur des points brillants séparés par du noir. Comment de la lumière ajoutée à de la lumière peut-elle donner de l’obscurité ?",
@@ -9084,6 +10934,101 @@
       {
        "type": "attention",
        "text": "Un filtre rouge ne « colore » pas la lumière blanche : il laisse passer les radiations rouges et absorbe les autres."
+      }
+     ]
+    },
+    {
+     "title": "Les ondes électromagnétiques",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Onde électromagnétique",
+       "text": "C’est la propagation simultanée d’un champ électrique et d’un champ magnétique variables. Elle est caractérisée par sa fréquence ν ou par sa longueur d’onde dans le vide λ."
+      },
+      {
+       "type": "definition",
+       "title": "Onde lumineuse",
+       "text": "C’est une onde électromagnétique visible par l’œil. Sa longueur d’onde dans le vide est comprise entre 400 nm et 800 nm environ."
+      },
+      {
+       "type": "liste",
+       "title": "Propriétés communes",
+       "items": [
+        "Elles se propagent dans le vide, sans support matériel.",
+        "Leur célérité dans le vide est c ≈ 3,00 × 10⁸ m/s.",
+        "Elles transportent de l’énergie.",
+        "Elles peuvent être réfléchies, réfractées, diffractées et donner des interférences."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Domaines de longueurs d’onde (limites approchées)",
+       "rows": [
+        [
+         "Onde",
+         "Longueur d’onde dans le vide"
+        ],
+        [
+         "Ondes hertziennes",
+         "plus de 1 mm"
+        ],
+        [
+         "Infrarouge",
+         "de 800 nm à 1 mm"
+        ],
+        [
+         "Lumière visible",
+         "de 400 nm à 800 nm"
+        ],
+        [
+         "Ultraviolet",
+         "de 10 nm à 400 nm"
+        ],
+        [
+         "Rayons X",
+         "de 0,01 nm à 10 nm"
+        ],
+        [
+         "Rayons γ",
+         "moins de 0,01 nm"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Quelques emplois",
+       "rows": [
+        [
+         "Onde",
+         "Importance"
+        ],
+        [
+         "Ondes hertziennes",
+         "Radio, télévision, téléphone mobile, radar"
+        ],
+        [
+         "Rayons X",
+         "Radiographie, contrôle des bagages et des soudures"
+        ],
+        [
+         "Rayons γ",
+         "Traitement de tumeurs, stérilisation de matériel médical"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Une station FM",
+       "text": "Une radio émet à 100 MHz. Calcule la longueur d’onde et nomme le domaine, avec c = 3,00 × 10⁸ m/s.",
+       "items": [
+        "ν = 100 × 10⁶ = 1,00 × 10⁸ Hz.",
+        "λ = c/ν = 3,00 × 10⁸/(1,00 × 10⁸) = 3,00 m.",
+        "λ est supérieure à 1 mm : c’est une onde hertzienne."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Les rayons X et γ sont dangereux à forte dose : ils ionisent la matière et peuvent abîmer les cellules. Le son n’est pas une onde électromagnétique, il a besoin d’un milieu matériel."
       }
      ]
     },
@@ -9565,6 +11510,10 @@
       {
        "type": "attention",
        "text": "Entre la 1re et la 6e frange brillante, il y a 5 interfranges, pas 6. Compte les intervalles."
+      },
+      {
+       "type": "p",
+       "text": "Quand les ondes arrivent en phase, l’interférence est dite constructive : δ = kλ. Quand elles arrivent en opposition de phase, elle est dite destructive : δ = (k + ½)λ."
       }
      ]
     },
@@ -9598,6 +11547,10 @@
       {
        "type": "p",
        "text": "Diffraction et interférences s’expliquent par un modèle ondulatoire. Ce modèle ne suffit pourtant pas à expliquer l’effet photoélectrique : il faut alors un autre modèle, celui des photons."
+      },
+      {
+       "type": "p",
+       "text": "Pour aller plus loin : un réseau est une surface qui porte un grand nombre de fentes fines, parallèles et régulièrement espacées. Il diffracte la lumière blanche et sépare ses couleurs. On observe un effet voisin sur un disque compact."
       }
      ]
     }
@@ -9686,6 +11639,36 @@
      "feedback": "Elles ne sont pas cohérentes : leur déphasage change sans cesse, au hasard. Aucune figure stable ne se forme."
     },
     {
+     "id": "modele-ondulatoire-13",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Laquelle de ces ondes a la plus petite longueur d’onde ?",
+     "points": 1,
+     "options": [
+      "Une onde hertzienne",
+      "Un rayonnement infrarouge",
+      "Un rayon γ",
+      "Une lumière rouge"
+     ],
+     "answer": 2,
+     "feedback": "Dans l’ordre décroissant : hertziennes, infrarouge, visible, ultraviolet, X, γ."
+    },
+    {
+     "id": "modele-ondulatoire-15",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel usage correspond aux rayons X ?",
+     "points": 1,
+     "options": [
+      "La télécommande d’un téléviseur",
+      "La radiographie d’un os",
+      "La liaison avec un téléphone mobile",
+      "La vision des couleurs"
+     ],
+     "answer": 1,
+     "feedback": "Les rayons X traversent les tissus mous et sont davantage arrêtés par les os."
+    },
+    {
      "id": "modele-ondulatoire-6",
      "niveau": 2,
      "kind": "gap",
@@ -9732,6 +11715,15 @@
      "points": 2,
      "answer": "2",
      "feedback": "i = 500 × 10⁻⁹ × 2/(0,5 × 10⁻³) = 2 × 10⁻³ m = 2 mm."
+    },
+    {
+     "id": "modele-ondulatoire-14",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Une onde électromagnétique a une fréquence de 1,5 GHz. Avec c = 3 × 10⁸ m/s, quelle est sa longueur d’onde dans le vide, en cm ?",
+     "points": 2,
+     "answer": "20",
+     "feedback": "λ = c/ν = 3 × 10⁸/(1,5 × 10⁹) = 0,20 m = 20 cm."
     },
     {
      "id": "modele-ondulatoire-10",
@@ -9836,24 +11828,40 @@
    ],
    "habiletes": [
     {
-     "verbe": "Décrire",
+     "verbe": "Expliquer",
      "contenu": "l’effet photoélectrique"
     },
     {
-     "verbe": "Énoncer",
-     "contenu": "les lois expérimentales de l’effet photoélectrique"
+     "verbe": "Connaître",
+     "contenu": "les caractéristiques d’un photon et la théorie des quanta"
+    },
+    {
+     "verbe": "Connaître",
+     "contenu": "la relation de Planck-Einstein E = hν"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "la quantification de l’énergie d’un atome"
+    },
+    {
+     "verbe": "Interpréter",
+     "contenu": "les spectres d’émission et d’absorption"
+    },
+    {
+     "verbe": "Appliquer",
+     "contenu": "En = −13,6/n² à l’atome d’hydrogène"
+    },
+    {
+     "verbe": "Représenter",
+     "contenu": "un diagramme énergétique et l’analyser"
+    },
+    {
+     "verbe": "Définir",
+     "contenu": "l’énergie d’ionisation"
     },
     {
      "verbe": "Utiliser",
-     "contenu": "la relation d’Einstein"
-    },
-    {
-     "verbe": "Calculer",
-     "contenu": "l’énergie d’un photon, une fréquence seuil et un potentiel d’arrêt"
-    },
-    {
-     "verbe": "Discuter",
-     "contenu": "la dualité onde-corpuscule de la lumière"
+     "contenu": "la relation ΔE = Ep − En = hν = hc/λ"
     }
    ],
    "situation": "Un panneau solaire alimente la pompe d’un village près de Bouna. À la boutique, une porte s’ouvre quand un passant coupe un faisceau lumineux. Dans les deux cas, la lumière agit sur des électrons. Mais une lumière rouge très intense peut rester sans effet sur un métal là où une faible lumière violette agit. Pourquoi ?",
@@ -9965,7 +11973,207 @@
      ]
     },
     {
-     "title": "Potentiel d’arrêt et dualité",
+     "title": "Les niveaux d’énergie de l’atome",
+     "blocks": [
+      {
+       "type": "propriete",
+       "title": "Théorie des quanta",
+       "text": "L’énergie ne s’échange pas de façon continue entre la matière et la lumière. Elle s’échange par quantités indivisibles, les quanta. Le quantum d’énergie d’un rayonnement de fréquence ν vaut E = hν. C’est la relation de Planck-Einstein."
+      },
+      {
+       "type": "propriete",
+       "title": "Énergie quantifiée",
+       "text": "L’énergie d’un atome ne peut prendre que certaines valeurs, appelées niveaux d’énergie. On dit qu’elle est quantifiée. Le niveau le plus bas est l’état fondamental. Les autres sont des états excités."
+      },
+      {
+       "type": "formule",
+       "title": "Niveaux de l’atome d’hydrogène",
+       "text": "En = −13,6/n², en eV",
+       "items": [
+        "n : nombre entier, 1, 2, 3…",
+        "n = 1 : état fondamental",
+        "n infini : E = 0, l’électron est séparé du noyau"
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Premiers niveaux de l’hydrogène",
+       "rows": [
+        [
+         "n",
+         "En en eV"
+        ],
+        [
+         "1",
+         "−13,6"
+        ],
+        [
+         "2",
+         "−3,40"
+        ],
+        [
+         "3",
+         "−1,51"
+        ],
+        [
+         "4",
+         "−0,85"
+        ],
+        [
+         "5",
+         "−0,54"
+        ],
+        [
+         "infini",
+         "0"
+        ]
+       ]
+      },
+      {
+       "type": "figure",
+       "text": "Diagramme énergétique simplifié de l’hydrogène, à l’échelle. Chaque trait horizontal est un niveau. De bas en haut : n = 1 à −13,6 eV, n = 2 à −3,40 eV, n = 3 à −1,51 eV et n infini à 0 eV. Les niveaux se resserrent vers le haut.",
+       "figure": {
+        "kind": "geometrie",
+        "points": {
+         "A": [
+          0,
+          0
+         ],
+         "B": [
+          5,
+          0
+         ],
+         "C": [
+          0,
+          5.1
+         ],
+         "D": [
+          5,
+          5.1
+         ],
+         "E": [
+          0,
+          6.045
+         ],
+         "F": [
+          5,
+          6.045
+         ],
+         "G": [
+          0,
+          6.8
+         ],
+         "H": [
+          5,
+          6.8
+         ]
+        },
+        "segments": [
+         "AB",
+         "CD",
+         "EF",
+         "GH"
+        ],
+        "noms": {
+         "A": "n = 1",
+         "B": "−13,6",
+         "C": "n = 2",
+         "D": "−3,40",
+         "E": "n = 3",
+         "F": "−1,51",
+         "G": "n = ∞",
+         "H": "0 eV"
+        }
+       }
+      },
+      {
+       "type": "definition",
+       "title": "Énergie d’ionisation",
+       "text": "C’est l’énergie minimale à fournir à un atome pris dans son état fondamental pour lui arracher un électron. Pour l’hydrogène : Ei = 0 − (−13,6) = 13,6 eV."
+      },
+      {
+       "type": "attention",
+       "text": "Les énergies En sont négatives. −3,40 eV est plus grand que −13,6 eV : le niveau 2 est au-dessus du niveau 1."
+      }
+     ]
+    },
+    {
+     "title": "Émission, absorption et spectres atomiques",
+     "blocks": [
+      {
+       "type": "formule",
+       "title": "Transition entre deux niveaux",
+       "text": "ΔE = Ep − En = hν = hc/λ, avec p > n",
+       "items": [
+        "Du niveau p vers le niveau n : l’atome émet un photon.",
+        "Du niveau n vers le niveau p : l’atome absorbe un photon.",
+        "Forme pratique : λ (en nm) ≈ 1 240/ΔE (en eV)"
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Deux sortes de spectres",
+       "rows": [
+        [
+         "Spectre",
+         "Comment l’obtenir",
+         "Aspect"
+        ],
+        [
+         "Émission",
+         "Lumière émise par un gaz excité, sous faible pression",
+         "Raies colorées sur fond noir"
+        ],
+        [
+         "Absorption",
+         "Lumière blanche qui a traversé un gaz froid",
+         "Raies noires sur un spectre continu"
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Interprétation",
+       "text": "Une raie correspond à une transition entre deux niveaux. Comme les niveaux sont discontinus, le spectre est formé de raies. Pour un même élément, les raies noires d’absorption occupent la place de raies d’émission. Un spectre permet donc d’identifier un élément."
+      },
+      {
+       "type": "methode",
+       "title": "Exploiter un diagramme de niveaux",
+       "items": [
+        "Repère les deux niveaux de la transition.",
+        "Calcule ΔE = Ep − En, en gardant les signes.",
+        "Convertis en joules : 1 eV = 1,6 × 10⁻¹⁹ J.",
+        "Calcule ν = ΔE/h ou λ = hc/ΔE.",
+        "Compare λ avec 400 nm et 800 nm pour savoir si la raie est visible."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "La raie rouge de l’hydrogène",
+       "text": "L’atome passe du niveau 3 au niveau 2. Calcule la longueur d’onde. Données : h = 6,63 × 10⁻³⁴ J·s, c = 3,00 × 10⁸ m/s, 1 eV = 1,6 × 10⁻¹⁹ J.",
+       "items": [
+        "ΔE = −1,51 − (−3,40) = 1,89 eV ≈ 3,02 × 10⁻¹⁹ J.",
+        "λ = hc/ΔE = 6,63 × 10⁻³⁴ × 3,00 × 10⁸/(3,02 × 10⁻¹⁹) ≈ 6,58 × 10⁻⁷ m, soit environ 658 nm.",
+        "L’atome descend : il émet un photon. La raie est rouge."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un photon est-il absorbé ?",
+       "text": "Un atome d’hydrogène dans l’état fondamental reçoit un photon de 10,2 eV, puis un autre atome identique reçoit un photon de 11,0 eV. Que se passe-t-il ?",
+       "items": [
+        "10,2 eV : −13,6 + 10,2 = −3,4 eV. C’est le niveau 2, le photon est absorbé.",
+        "11,0 eV : −13,6 + 11,0 = −2,6 eV. Aucun niveau n’a cette énergie, le photon n’est pas absorbé."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un photon est absorbé en entier ou pas du tout. S’il a au moins 13,6 eV, il ionise l’atome d’hydrogène pris dans l’état fondamental. L’énergie en trop devient de l’énergie cinétique de l’électron."
+      }
+     ]
+    },
+    {
+     "title": "Pour aller plus loin : potentiel d’arrêt et dualité",
      "blocks": [
       {
        "type": "definition",
@@ -10034,7 +12242,8 @@
     "Il y a émission d’électrons seulement si hν ≥ W₀, donc si λ ≤ λ₀.",
     "Relation d’Einstein : Ec(max) = hν − W₀.",
     "Potentiel d’arrêt : e·U₀ = Ec(max).",
-    "La lumière a un double aspect, ondulatoire et corpusculaire."
+    "La lumière a un double aspect, ondulatoire et corpusculaire.",
+    "Les niveaux de l’hydrogène valent En = −13,6/n², en eV. Une transition échange un photon : ΔE = hν."
    ],
    "glossaire": [
     {
@@ -10113,6 +12322,30 @@
      "feedback": "Un photon cède toute son énergie à un seul électron, ce qui explique l’existence d’un seuil."
     },
     {
+     "id": "modele-corpusculaire-13",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Les niveaux d’énergie de l’atome d’hydrogène vérifient En = −13,6/n², en eV. Quelle énergie, en eV, faut-il fournir pour ioniser l’atome pris dans son état fondamental ?",
+     "points": 1,
+     "answer": "13,6",
+     "feedback": "Ei = 0 − E₁ = 0 − (−13,6) = 13,6 eV."
+    },
+    {
+     "id": "modele-corpusculaire-14",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Que signifie « l’énergie d’un atome est quantifiée » ?",
+     "points": 1,
+     "options": [
+      "Elle est toujours nulle",
+      "Elle augmente sans cesse",
+      "Elle ne prend que certaines valeurs",
+      "Elle peut prendre toutes les valeurs négatives"
+     ],
+     "answer": 2,
+     "feedback": "L’atome possède des niveaux d’énergie séparés. Entre deux niveaux, aucune valeur n’est permise."
+    },
+    {
      "id": "modele-corpusculaire-6",
      "niveau": 2,
      "kind": "gap",
@@ -10161,6 +12394,29 @@
      "feedback": "e·U₀ = hν − W₀ ne dépend que de la fréquence. Seule l’intensité de saturation augmente."
     },
     {
+     "id": "modele-corpusculaire-15",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Les niveaux de l’hydrogène vérifient En = −13,6/n², en eV. Quelle est l’énergie du photon émis, en eV, quand l’atome passe du niveau 2 au niveau 1 ?",
+     "points": 2,
+     "answer": "10,2",
+     "feedback": "E₂ = −13,6/4 = −3,4 eV. ΔE = −3,4 − (−13,6) = 10,2 eV."
+    },
+    {
+     "id": "modele-corpusculaire-16",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "À quoi reconnaît-on un spectre d’absorption ?",
+     "points": 2,
+     "options": [
+      "Des raies colorées sur un fond noir",
+      "Des raies noires sur un fond coloré continu",
+      "Un fond blanc uniforme, sans aucune raie"
+     ],
+     "answer": 1,
+     "feedback": "Le gaz a retiré de la lumière blanche les radiations qu’il peut absorber : il manque des raies."
+    },
+    {
      "id": "modele-corpusculaire-10",
      "niveau": 3,
      "kind": "gap",
@@ -10196,6 +12452,19 @@
       "400 nm < 496 nm : il y a émission.",
       "Énergie d’un photon : 1 240/400 = 3,1 eV.",
       "Ec(max) = 3,1 − 2,5 = 0,6 eV, donc U₀ = 0,6 V."
+     ]
+    },
+    {
+     "id": "modele-corpusculaire-17",
+     "niveau": 3,
+     "kind": "open",
+     "text": "On donne les niveaux de l’atome d’hydrogène : En = −13,6/n², en eV. L’atome passe du niveau 4 au niveau 2. Calcule l’énergie du photon émis, puis sa longueur d’onde, et dis si la raie est visible. Prends hc = 1 240 eV·nm.",
+     "points": 4,
+     "solution": [
+      "E₄ = −13,6/16 = −0,85 eV et E₂ = −13,6/4 = −3,40 eV.",
+      "ΔE = −0,85 − (−3,40) = 2,55 eV.",
+      "λ = 1 240/2,55 ≈ 486 nm.",
+      "486 nm est compris entre 400 nm et 800 nm : la raie est visible, bleue."
      ]
     }
    ],
@@ -10268,24 +12537,36 @@
    ],
    "habiletes": [
     {
-     "verbe": "Décrire",
-     "contenu": "la composition d’un noyau et définir des isotopes"
+     "verbe": "Définir",
+     "contenu": "élément chimique, nucléide, isotopes, unité de masse atomique"
+    },
+    {
+     "verbe": "Définir",
+     "contenu": "la radioactivité"
+    },
+    {
+     "verbe": "Connaître",
+     "contenu": "les particules α, β⁻, β⁺ et le rayonnement γ"
+    },
+    {
+     "verbe": "Connaître",
+     "contenu": "les lois de conservation de A et de Z"
     },
     {
      "verbe": "Écrire",
-     "contenu": "les équations des désintégrations α, β⁻ et β⁺"
+     "contenu": "les équations des désintégrations α et β"
     },
     {
-     "verbe": "Utiliser",
-     "contenu": "la loi de décroissance radioactive"
+     "verbe": "Établir",
+     "contenu": "la loi de décroissance N = N₀·e^(−λt) et l’utiliser"
     },
     {
-     "verbe": "Définir et calculer",
-     "contenu": "la demi-vie et l’activité"
+     "verbe": "Définir",
+     "contenu": "l’activité, son unité, et la période"
     },
     {
-     "verbe": "Appliquer",
-     "contenu": "la décroissance à la datation et à la médecine"
+     "verbe": "Déterminer",
+     "contenu": "constante radioactive, période, activité et âge d’un échantillon"
     }
    ],
    "situation": "Dans un service de médecine nucléaire, une patiente reçoit une petite dose d’iode 131 pour soigner sa thyroïde. Le médecin lui demande de limiter les contacts pendant plusieurs jours, puis lui explique que la radioactivité de l’iode « diminue de moitié tous les 8 jours ». Quand sera-t-elle devenue très faible ?",
@@ -10358,6 +12639,32 @@
       {
        "type": "attention",
        "text": "L’électron de la radioactivité β⁻ ne vient pas des couches électroniques. Il est créé dans le noyau, quand un neutron se transforme en proton."
+      },
+      {
+       "type": "tableau",
+       "title": "Le vocabulaire du noyau",
+       "rows": [
+        [
+         "Mot",
+         "Sens"
+        ],
+        [
+         "Nucléide",
+         "Ensemble des noyaux qui ont le même Z et le même A"
+        ],
+        [
+         "Élément chimique",
+         "Ensemble des nucléides et des ions qui ont le même numéro atomique Z"
+        ],
+        [
+         "Isotopes",
+         "Nucléides qui ont le même Z mais des A différents"
+        ],
+        [
+         "Unité de masse atomique u",
+         "Douzième de la masse d’un atome de carbone 12 : 1 u ≈ 1,66 × 10⁻²⁷ kg"
+        ]
+       ]
       }
      ]
     },
@@ -10587,6 +12894,36 @@
       {
        "type": "attention",
        "text": "Après deux demi-vies, il reste un quart des noyaux, pas zéro. La décroissance n’est pas une droite."
+      },
+      {
+       "type": "methode",
+       "title": "Établir la loi de décroissance",
+       "items": [
+        "Pendant une courte durée dt, le nombre de désintégrations est proportionnel à N et à dt : dN = −λ·N·dt.",
+        "Donc dN/dt = −λ·N. La fonction dont la dérivée est −λ fois elle-même est N = K·e^(−λt).",
+        "À t = 0, N = N₀, donc K = N₀ et N = N₀·e^(−λt).",
+        "À t = T, N = N₀/2 : e^(−λT) = 1/2, donc λT = ln 2 et T = ln 2/λ."
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Exploiter un graphe",
+       "items": [
+        "Sur la courbe N(t) ou A(t), cherche la date où la valeur initiale est divisée par 2 : c’est la période T.",
+        "Déduis λ = ln 2/T.",
+        "Autre moyen : trace ln A en fonction de t. On obtient une droite de pente −λ.",
+        "Pour un âge, cherche sur la courbe la date où l’activité a la valeur mesurée."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Lire puis calculer",
+       "text": "Sur un relevé, l’activité d’un échantillon passe de 800 Bq à 100 Bq en 24 h. Trouve T, λ, puis le nombre initial de noyaux.",
+       "items": [
+        "800/100 = 8 = 2³ : il s’est écoulé 3 périodes, donc T = 24/3 = 8 h.",
+        "T = 28 800 s et λ = 0,693/28 800 ≈ 2,41 × 10⁻⁵ s⁻¹.",
+        "A₀ = λN₀, donc N₀ = 800/(2,41 × 10⁻⁵) ≈ 3,3 × 10⁷ noyaux."
+       ]
       }
      ]
     },
@@ -10726,6 +13063,21 @@
      "feedback": "A = 1 200/60 = 20 désintégrations par seconde, soit 20 Bq."
     },
     {
+     "id": "radioactivite-13",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Comment appelle-t-on l’ensemble des noyaux qui ont le même numéro atomique Z et le même nombre de masse A ?",
+     "points": 1,
+     "options": [
+      "Un isotope",
+      "Un nucléon",
+      "Un nucléide",
+      "Un élément chimique"
+     ],
+     "answer": 2,
+     "feedback": "Un élément chimique est défini par Z seul. Un nucléide est défini par Z et A."
+    },
+    {
      "id": "radioactivite-6",
      "niveau": 2,
      "kind": "gap",
@@ -10804,6 +13156,15 @@
       "t = 5 730 × ln(1/0,60)/ln 2 = 5 730 × 0,511/0,693.",
       "t ≈ 4 200 ans."
      ]
+    },
+    {
+     "id": "radioactivite-14",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "On trace ln A en fonction du temps pour un échantillon radioactif. La droite obtenue a une pente de −0,1 par jour. Avec ln 2 ≈ 0,69, quelle est la période radioactive, en jours ?",
+     "points": 3,
+     "answer": "6,9",
+     "feedback": "La pente vaut −λ, donc λ = 0,1 par jour et T = ln 2/λ = 0,69/0,1 = 6,9 jours."
     }
    ],
    "evaluation": {
@@ -10877,24 +13238,32 @@
    ],
    "habiletes": [
     {
-     "verbe": "Distinguer",
-     "contenu": "réactions nucléaires spontanées et provoquées"
+     "verbe": "Définir",
+     "contenu": "le défaut de masse et connaître son unité"
+    },
+    {
+     "verbe": "Définir",
+     "contenu": "l’énergie de liaison Eℓ et l’énergie de liaison par nucléon Ea"
+    },
+    {
+     "verbe": "Utiliser",
+     "contenu": "Eℓ = Δm·c² et Ea = Δm·c²/A"
+    },
+    {
+     "verbe": "Définir",
+     "contenu": "la fission et la fusion nucléaires, avec des exemples"
     },
     {
      "verbe": "Écrire",
-     "contenu": "les équations de fission et de fusion"
-    },
-    {
-     "verbe": "Calculer",
-     "contenu": "un défaut de masse et une énergie de liaison"
+     "contenu": "l’équation d’une fission et d’une fusion"
     },
     {
      "verbe": "Calculer",
      "contenu": "l’énergie libérée par une réaction nucléaire"
     },
     {
-     "verbe": "Discuter",
-     "contenu": "les intérêts et les risques de l’énergie nucléaire"
+     "verbe": "Connaître",
+     "contenu": "les applications et les dangers de la radioactivité"
     }
    ],
    "situation": "Au cours d’un débat en classe, un élève affirme qu’un kilogramme d’uranium 235 peut fournir autant d’énergie que des milliers de tonnes de pétrole. Un autre répond que le Soleil fait « encore mieux » avec de l’hydrogène. Comment une si petite masse peut-elle libérer autant d’énergie ?",
@@ -10966,6 +13335,20 @@
       {
        "type": "attention",
        "text": "Un noyau de grande énergie de liaison totale n’est pas forcément plus stable. Compare toujours les énergies par nucléon."
+      },
+      {
+       "type": "p",
+       "text": "Le défaut de masse s’exprime en kg, en u ou en MeV/c², avec 1 u ≈ 931,5 MeV/c². L’énergie de liaison se note Eℓ et l’énergie de liaison par nucléon Ea : Eℓ = Δm·c² et Ea = Eℓ/A."
+      },
+      {
+       "type": "exemple",
+       "title": "Le lithium 7",
+       "text": "Calcule Δm, Eℓ et Ea pour le noyau de lithium 7 (Z = 3, A = 7). Masses en u : proton 1,00728 ; neutron 1,00866 ; noyau 7,01435.",
+       "items": [
+        "Δm = 3 × 1,00728 + 4 × 1,00866 − 7,01435 = 0,04213 u.",
+        "Δm ≈ 0,04213 × 931,5 ≈ 39,2 MeV/c², donc Eℓ ≈ 39,2 MeV.",
+        "Ea = 39,2/7 ≈ 5,6 MeV par nucléon."
+       ]
       }
      ]
     },
@@ -11099,6 +13482,66 @@
        "text": "A et Z se conservent, mais la masse ne se conserve pas : c’est elle qui diminue et qui explique l’énergie libérée."
       }
      ]
+    },
+    {
+     "title": "Applications et dangers de la radioactivité",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Des applications",
+       "rows": [
+        [
+         "Domaine",
+         "Exemples"
+        ],
+        [
+         "Médecine",
+         "Imagerie avec un traceur, traitement de tumeurs"
+        ],
+        [
+         "Énergie",
+         "Production d’électricité dans les réacteurs à fission"
+        ],
+        [
+         "Datation",
+         "Carbone 14 pour des restes d’êtres vivants"
+        ],
+        [
+         "Industrie",
+         "Contrôle de soudures, mesure d’épaisseurs"
+        ],
+        [
+         "Agriculture et santé",
+         "Conservation d’aliments, insectes rendus stériles"
+        ]
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Des dangers",
+       "items": [
+        "Les rayonnements ionisants abîment les cellules : brûlures, cancers, effets sur la descendance.",
+        "Une contamination introduit la substance dans le corps, par l’air, l’eau ou les aliments.",
+        "Un accident de réacteur peut disperser des produits radioactifs, comme à Tchernobyl en 1986 ou à Fukushima en 2011.",
+        "Certains déchets restent radioactifs pendant des milliers d’années.",
+        "Les armes nucléaires libèrent une énergie destructrice."
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Se protéger",
+       "items": [
+        "Réduis la durée d’exposition.",
+        "Augmente la distance à la source.",
+        "Place un écran adapté : papier contre α, aluminium contre β, plomb ou béton épais contre γ.",
+        "Respecte le pictogramme de danger radioactif et ne touche jamais une source."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Être irradié ne veut pas dire être contaminé. L’irradiation cesse quand on s’éloigne de la source. La contamination suit la personne."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -11185,6 +13628,20 @@
      "feedback": "Il faut alors fournir plus d’énergie pour arracher chaque nucléon."
     },
     {
+     "id": "reactions-provoquees-13",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel écran arrête des particules α ?",
+     "points": 1,
+     "options": [
+      "Une simple feuille de papier",
+      "Seulement un mur de béton épais",
+      "Seulement plusieurs centimètres de plomb"
+     ],
+     "answer": 0,
+     "feedback": "Les particules α sont lourdes et chargées : elles sont arrêtées par une feuille de papier ou quelques centimètres d’air."
+    },
+    {
      "id": "reactions-provoquees-6",
      "niveau": 2,
      "kind": "gap",
@@ -11231,6 +13688,15 @@
      "points": 2,
      "answer": "1,8",
      "feedback": "E = 2 × 10⁻³⁰ × 9 × 10¹⁶ = 18 × 10⁻¹⁴ = 1,8 × 10⁻¹³ J."
+    },
+    {
+     "id": "reactions-provoquees-14",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Le défaut de masse d’un noyau est de 0,02 u. Avec 1 u = 931,5 MeV/c², quelle est son énergie de liaison, en MeV ?",
+     "points": 2,
+     "answer": "18,63",
+     "feedback": "Eℓ = Δm·c² = 0,02 × 931,5 = 18,63 MeV."
     },
     {
      "id": "reactions-provoquees-10",
@@ -11340,24 +13806,36 @@
    ],
    "habiletes": [
     {
-     "verbe": "Reconnaître",
-     "contenu": "le groupe hydroxyle et la classe d’un alcool"
+     "verbe": "Définir",
+     "contenu": "un alcool, son groupe fonctionnel et sa formule générale"
+    },
+    {
+     "verbe": "Identifier",
+     "contenu": "un alcool primaire, secondaire ou tertiaire"
     },
     {
      "verbe": "Nommer",
-     "contenu": "un alcool saturé acyclique"
+     "contenu": "un alcool et écrire sa formule semi-développée"
+    },
+    {
+     "verbe": "Indiquer",
+     "contenu": "des méthodes de préparation d’un alcool"
     },
     {
      "verbe": "Écrire",
-     "contenu": "les équations d’hydratation, de déshydratation, de combustion et d’action du sodium"
+     "contenu": "les équations de déshydratation, de combustion et d’action du sodium"
     },
     {
-     "verbe": "Prévoir",
+     "verbe": "Connaître",
      "contenu": "les produits de l’oxydation ménagée selon la classe"
     },
     {
-     "verbe": "Exploiter",
-     "contenu": "une masse molaire ou un bilan de matière"
+     "verbe": "Écrire",
+     "contenu": "l’équation d’un alcool primaire ou secondaire avec une solution oxydante"
+    },
+    {
+     "verbe": "Écrire",
+     "contenu": "les formules du glycol et du glycérol"
     }
    ],
    "situation": "À Dabou, une coopérative distille du vin de palme fermenté pour obtenir de l’alcool, utilisé ensuite comme désinfectant. Une bouteille mal fermée devient acide au bout de quelques semaines. Que s’est-il passé entre l’alcool et l’air ? Tous les alcools réagissent-ils ainsi ?",
@@ -11469,6 +13947,11 @@
         "n(éthanol) = 2 × 1,0 = 2,0 mol.",
         "m = 2,0 × 46 = 92 g."
        ]
+      },
+      {
+       "type": "propriete",
+       "title": "Préparer l’éthanol par fermentation",
+       "text": "Le glucose fermente sous l’action de levures, à l’abri de l’air : C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂. Le glucose et le fructose sont directement fermentescibles. Le saccharose ne l’est pas : il faut d’abord l’hydrolyser, C₁₂H₂₂O₁₁ + H₂O → C₆H₁₂O₆ + C₆H₁₂O₆ (glucose et fructose)."
       }
      ]
     },
@@ -11555,6 +14038,95 @@
       {
        "type": "attention",
        "text": "Un alcool tertiaire ne subit pas l’oxydation ménagée. C’est un moyen de le distinguer des autres. Il brûle pourtant très bien : la combustion détruit la chaîne carbonée."
+      },
+      {
+       "type": "methode",
+       "title": "Équation avec une solution oxydante acide",
+       "items": [
+        "Demi-équation de l’oxydant : MnO₄⁻ + 8 H⁺ + 5 e⁻ → Mn²⁺ + 4 H₂O.",
+        "Demi-équation de l’alcool, ici le propan-2-ol : CH₃–CHOH–CH₃ → CH₃–CO–CH₃ + 2 H⁺ + 2 e⁻.",
+        "Multiplie la première par 2 et la seconde par 5 pour échanger 10 électrons.",
+        "Additionne et simplifie les H⁺."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Deux bilans avec l’ion permanganate en milieu acide",
+       "rows": [
+        [
+         "Alcool",
+         "Équation-bilan"
+        ],
+        [
+         "Éthanol, primaire (l’alcool est en excès)",
+         "5 CH₃–CH₂OH + 2 MnO₄⁻ + 6 H⁺ → 5 CH₃–CHO + 2 Mn²⁺ + 8 H₂O"
+        ],
+        [
+         "Propan-2-ol, secondaire",
+         "5 CH₃–CHOH–CH₃ + 2 MnO₄⁻ + 6 H⁺ → 5 CH₃–CO–CH₃ + 2 Mn²⁺ + 8 H₂O"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Avec l’ion dichromate, le propan-2-ol donne aussi la propanone : 3 CH₃–CHOH–CH₃ + Cr₂O₇²⁻ + 8 H⁺ → 3 CH₃–CO–CH₃ + 2 Cr³⁺ + 7 H₂O. La solution passe de l’orange au vert."
+      }
+     ]
+    },
+    {
+     "title": "Les polyols",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Polyol",
+       "text": "Un polyol est un composé qui possède plusieurs groupes hydroxyles –OH, portés par des atomes de carbone différents."
+      },
+      {
+       "type": "tableau",
+       "title": "Deux polyols à connaître",
+       "rows": [
+        [
+         "Nom usuel",
+         "Nom systématique",
+         "Formule semi-développée",
+         "Emplois"
+        ],
+        [
+         "Glycol",
+         "éthane-1,2-diol",
+         "HO–CH₂–CH₂–OH",
+         "Antigel, fabrication de polyesters"
+        ],
+        [
+         "Glycérol",
+         "propane-1,2,3-triol",
+         "HO–CH₂–CHOH–CH₂–OH",
+         "Cosmétiques, médicaments, explosifs"
+        ]
+       ]
+      },
+      {
+       "type": "formule",
+       "title": "Préparer le glycol",
+       "text": "3 CH₂=CH₂ + 2 MnO₄⁻ + 4 H₂O → 3 HO–CH₂–CH₂–OH + 2 MnO₂ + 2 HO⁻",
+       "items": [
+        "Oxydation douce de l’éthylène par une solution diluée et froide de permanganate de potassium",
+        "La couleur violette disparaît et un solide brun, MnO₂, se forme."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Vérifier un bilan",
+       "text": "Vérifie que l’équation de préparation du glycol est équilibrée.",
+       "items": [
+        "Carbone : 6 et 6. Hydrogène : 12 + 8 = 20 et 18 + 2 = 20.",
+        "Manganèse : 2 et 2. Oxygène : 8 + 4 = 12 et 6 + 4 + 2 = 12.",
+        "Charge : −2 de chaque côté. L’équation est équilibrée."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Le glycol est toxique : quelques gorgées peuvent tuer. Il ne faut pas le confondre avec le glycérol."
       }
      ]
     }
@@ -11649,6 +14221,21 @@
      "feedback": "La chaîne a 4 carbones et on numérote pour que le carbone fonctionnel ait le plus petit numéro : 2."
     },
     {
+     "id": "alcools-13",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel est le nom systématique du glycérol, HO–CH₂–CHOH–CH₂–OH ?",
+     "points": 1,
+     "options": [
+      "propan-2-ol",
+      "éthane-1,2-diol",
+      "propane-1,3-diol",
+      "propane-1,2,3-triol"
+     ],
+     "answer": 3,
+     "feedback": "La chaîne a trois carbones et porte un groupe –OH sur chacun d’eux."
+    },
+    {
      "id": "alcools-6",
      "niveau": 2,
      "kind": "boolean",
@@ -11691,6 +14278,15 @@
      "feedback": "14n = 88 − 18 = 70, donc n = 5."
     },
     {
+     "id": "alcools-15",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Le saccharose doit être hydrolysé avant de donner de l’éthanol par fermentation.",
+     "points": 2,
+     "answer": 0,
+     "feedback": "L’hydrolyse donne du glucose et du fructose, qui sont directement fermentescibles."
+    },
+    {
      "id": "alcools-10",
      "niveau": 3,
      "kind": "choice",
@@ -11726,6 +14322,19 @@
       "14n + 18 = 74, donc n = 4 : C₄H₁₀O.",
       "Il donne une cétone, donc il est secondaire.",
       "C’est le butan-2-ol, CH₃–CH₂–CH(OH)–CH₃."
+     ]
+    },
+    {
+     "id": "alcools-14",
+     "niveau": 3,
+     "kind": "open",
+     "text": "On oxyde le propan-2-ol par une solution acidifiée de permanganate de potassium. Écris les deux demi-équations, puis le bilan. Quelle quantité de propanone obtient-on avec 0,020 mol d’ions MnO₄⁻ si l’alcool est en excès ?",
+     "points": 4,
+     "solution": [
+      "MnO₄⁻ + 8 H⁺ + 5 e⁻ → Mn²⁺ + 4 H₂O.",
+      "CH₃–CHOH–CH₃ → CH₃–CO–CH₃ + 2 H⁺ + 2 e⁻.",
+      "5 CH₃–CHOH–CH₃ + 2 MnO₄⁻ + 6 H⁺ → 5 CH₃–CO–CH₃ + 2 Mn²⁺ + 8 H₂O.",
+      "n(propanone) = 0,020 × 5/2 = 0,050 mol."
      ]
     }
    ],
@@ -11798,24 +14407,32 @@
    ],
    "habiletes": [
     {
-     "verbe": "Reconnaître",
-     "contenu": "un groupe carbonyle, un aldéhyde et une cétone"
+     "verbe": "Définir",
+     "contenu": "un composé carbonylé et le groupe carbonyle"
     },
     {
-     "verbe": "Nommer",
-     "contenu": "un aldéhyde ou une cétone"
+     "verbe": "Connaître",
+     "contenu": "les formules générales des aldéhydes et des cétones"
     },
     {
      "verbe": "Identifier",
-     "contenu": "un composé carbonylé par des tests caractéristiques"
+     "contenu": "un aldéhyde et une cétone"
+    },
+    {
+     "verbe": "Nommer",
+     "contenu": "un aldéhyde ou une cétone et écrire sa formule"
+    },
+    {
+     "verbe": "Connaître",
+     "contenu": "le test commun et les tests propres aux aldéhydes"
+    },
+    {
+     "verbe": "Connaître",
+     "contenu": "la propriété qui différencie aldéhydes et cétones"
     },
     {
      "verbe": "Écrire",
-     "contenu": "les équations d’oxydation d’un aldéhyde"
-    },
-    {
-     "verbe": "Remonter",
-     "contenu": "du composé carbonylé à l’alcool d’origine"
+     "contenu": "les équations avec l’ion diamine argent I et la liqueur de Fehling"
     }
    ],
    "situation": "Dans la réserve du laboratoire, deux flacons ont perdu leur étiquette. On sait seulement que l’un contient du propanal et l’autre de la propanone. Les deux liquides sont incolores et ont la même formule brute. Comment les reconnaître avec quelques gouttes et trois tubes à essai ?",
@@ -12460,6 +15077,66 @@
        "text": "Basique et nucléophile sont deux rôles du même doublet : basique s’il capte un proton H⁺, nucléophile s’il se lie à un carbone."
       }
      ]
+    },
+    {
+     "title": "Pour aller plus loin : les acides α-aminés",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Acide α-aminé",
+       "text": "C’est un composé dont la molécule porte un groupe carboxyle –COOH et un groupe amine –NH₂ fixés sur le même atome de carbone : R–CH(NH₂)–COOH."
+      },
+      {
+       "type": "tableau",
+       "title": "Trois acides α-aminés",
+       "rows": [
+        [
+         "Nom usuel",
+         "Groupe R",
+         "Nom systématique"
+        ],
+        [
+         "Glycine",
+         "H",
+         "acide 2-aminoéthanoïque"
+        ],
+        [
+         "Alanine",
+         "CH₃",
+         "acide 2-aminopropanoïque"
+        ],
+        [
+         "Valine",
+         "(CH₃)₂CH",
+         "acide 2-amino-3-méthylbutanoïque"
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Un ion à deux charges",
+       "text": "Le groupe –COOH cède un proton au groupe –NH₂. On obtient R–CH(NH₃⁺)–COO⁻, un ion globalement neutre appelé amphion ou zwitterion. En milieu très acide, la forme R–CH(NH₃⁺)–COOH domine. En milieu très basique, c’est R–CH(NH₂)–COO⁻."
+      },
+      {
+       "type": "propriete",
+       "title": "Liaison peptidique",
+       "text": "Le groupe –COOH d’un acide α-aminé réagit avec le groupe –NH₂ d’un autre. Une molécule d’eau est éliminée et une liaison –CO–NH– se forme. Deux acides donnent un dipeptide. Les protéines sont de très longues chaînes de ce type."
+      },
+      {
+       "type": "exemple",
+       "title": "Un dipeptide",
+       "text": "Écris la formule du dipeptide obtenu quand le groupe –COOH de la glycine réagit avec le groupe –NH₂ de l’alanine.",
+       "items": [
+        "Glycine : H₂N–CH₂–COOH. Alanine : H₂N–CH(CH₃)–COOH.",
+        "On enlève OH à la glycine et H à l’alanine, soit H₂O.",
+        "H₂N–CH₂–CO–NH–CH(CH₃)–COOH."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "L’hydrolyse d’un peptide coupe les liaisons peptidiques et redonne les acides α-aminés. Le test du biuret met en évidence les protéines : avec du sulfate de cuivre en milieu basique, la solution devient violette."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -12594,6 +15271,21 @@
      "feedback": "Ce sont l’éthanamine CH₃–CH₂–NH₂ et la N-méthylméthanamine CH₃–NH–CH₃."
     },
     {
+     "id": "amines-13",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quelle petite molécule est éliminée quand deux acides α-aminés forment une liaison peptidique ?",
+     "points": 2,
+     "options": [
+      "L’ammoniac",
+      "Le dioxyde de carbone",
+      "L’eau",
+      "Le dihydrogène"
+     ],
+     "answer": 2,
+     "feedback": "Le groupe –COOH perd OH et le groupe –NH₂ perd H : il se forme H₂O."
+    },
+    {
      "id": "amines-10",
      "niveau": 3,
      "kind": "choice",
@@ -12698,24 +15390,32 @@
    ],
    "habiletes": [
     {
-     "verbe": "Reconnaître et nommer",
-     "contenu": "un acide carboxylique, un ester, un chlorure d’acyle, un anhydride et un amide"
+     "verbe": "Définir",
+     "contenu": "un acide carboxylique, le groupe carboxyle et la formule générale"
+    },
+    {
+     "verbe": "Nommer",
+     "contenu": "un acide carboxylique"
+    },
+    {
+     "verbe": "Connaître",
+     "contenu": "les propriétés physiques et acides des acides carboxyliques"
+    },
+    {
+     "verbe": "Identifier",
+     "contenu": "un ester, un chlorure d’acyle, un anhydride et un amide"
+    },
+    {
+     "verbe": "Nommer",
+     "contenu": "ces dérivés et écrire leurs formules semi-développées"
     },
     {
      "verbe": "Écrire",
-     "contenu": "les équations de passage entre un acide et ses dérivés"
+     "contenu": "les équations de passage de l’acide à chacun de ses dérivés"
     },
     {
-     "verbe": "Comparer",
-     "contenu": "estérification directe et indirecte"
-    },
-    {
-     "verbe": "Exploiter",
-     "contenu": "l’équilibre d’estérification et d’hydrolyse"
-    },
-    {
-     "verbe": "Calculer",
-     "contenu": "un rendement"
+     "verbe": "Écrire",
+     "contenu": "l’obtention d’un ester à partir d’un chlorure d’acyle ou d’un anhydride"
     }
    ],
    "situation": "Dans une petite savonnerie-parfumerie de Bassam, on prépare un arôme fruité en chauffant un acide et un alcool. Même après plusieurs heures, il reste toujours de l’acide et de l’alcool dans le mélange. La patronne pense que l’ouvrier a mal suivi la recette. Est-ce vraiment de sa faute ?",
@@ -12791,6 +15491,71 @@
       {
        "type": "attention",
        "text": "Dans un ester, repère bien le carbone du C=O. CH₃–COO–C₂H₅ vient de l’acide éthanoïque et de l’éthanol ; C₂H₅–COO–CH₃ vient de l’acide propanoïque et du méthanol."
+      },
+      {
+       "type": "tableau",
+       "title": "Propriétés physiques de quelques acides (valeurs approchées)",
+       "rows": [
+        [
+         "Acide",
+         "Fusion",
+         "Ébullition"
+        ],
+        [
+         "Méthanoïque HCOOH",
+         "8 °C",
+         "101 °C"
+        ],
+        [
+         "Éthanoïque CH₃COOH",
+         "17 °C",
+         "118 °C"
+        ],
+        [
+         "Butanoïque C₃H₇COOH",
+         "−5 °C",
+         "164 °C"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "À 25 °C, les premiers acides carboxyliques à chaîne droite sont des liquides à l’odeur piquante ou désagréable. Ceux qui ont une longue chaîne sont solides. Leurs molécules s’associent par liaisons hydrogène : leur température d’ébullition est élevée. Jusqu’à 4 atomes de carbone, ils se mélangent à l’eau en toutes proportions, puis la solubilité diminue."
+      },
+      {
+       "type": "tableau",
+       "title": "Nommer un dérivé de l’acide éthanoïque",
+       "rows": [
+        [
+         "Famille",
+         "Règle",
+         "Exemple"
+        ],
+        [
+         "Chlorure d’acyle",
+         "acide …oïque devient chlorure de …oyle",
+         "CH₃–COCl : chlorure d’éthanoyle"
+        ],
+        [
+         "Anhydride d’acide",
+         "le mot acide devient anhydride",
+         "(CH₃CO)₂O : anhydride éthanoïque"
+        ],
+        [
+         "Ester",
+         "…oate d’alkyle",
+         "CH₃–COO–C₂H₅ : éthanoate d’éthyle"
+        ],
+        [
+         "Amide",
+         "…oïque devient …amide",
+         "CH₃–CO–NH₂ : éthanamide"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Pour un amide, le préfixe N- indique un groupe fixé sur l’azote. CH₃–CO–NH–CH₃ est le N-méthyléthanamide."
       }
      ]
     },
@@ -13281,6 +16046,25 @@
       {
        "type": "attention",
        "text": "Les chlorures d’acyle réagissent vivement avec l’eau et libèrent du chlorure d’hydrogène, irritant. On les manipule sous hotte, avec du matériel sec."
+      },
+      {
+       "type": "methode",
+       "title": "Passer d’un acide à un amide",
+       "items": [
+        "L’acide réagit avec l’ammoniac et donne un carboxylate d’ammonium : CH₃–COOH + NH₃ → CH₃–COONH₄.",
+        "On chauffe ce solide. Il perd de l’eau : CH₃–COONH₄ → CH₃–CO–NH₂ + H₂O.",
+        "Le produit est l’éthanamide."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Une masse d’amide",
+       "text": "On transforme 6,0 g d’acide éthanoïque (M = 60 g/mol) en éthanamide (M = 59 g/mol). Le rendement global est de 80 %. Calcule la masse obtenue.",
+       "items": [
+        "n(acide) = 6,0/60 = 0,10 mol.",
+        "Une mole d’acide donne au plus une mole d’amide : 0,10 mol.",
+        "m = 0,10 × 59 × 0,80 ≈ 4,7 g."
+       ]
       }
      ]
     }
@@ -13373,6 +16157,21 @@
      "feedback": "Le chlorure d’acyle est bien plus réactif que l’acide carboxylique correspondant."
     },
     {
+     "id": "acides-carboxyliques-13",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel est le nom de CH₃–CH₂–COCl ?",
+     "points": 1,
+     "options": [
+      "éthanoate de méthyle",
+      "chlorure de propanoyle",
+      "propanamide",
+      "chlorure d’éthanoyle"
+     ],
+     "answer": 1,
+     "feedback": "La chaîne a trois carbones, celui du groupe –COCl compris. L’acide propanoïque donne le chlorure de propanoyle."
+    },
+    {
      "id": "acides-carboxyliques-6",
      "niveau": 2,
      "kind": "choice",
@@ -13419,6 +16218,21 @@
      "points": 1,
      "answer": "80",
      "feedback": "20/25 = 0,80, soit 80 %."
+    },
+    {
+     "id": "acides-carboxyliques-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel composé obtient-on d’abord quand l’acide éthanoïque réagit avec l’ammoniac, avant le chauffage qui donne l’amide ?",
+     "points": 2,
+     "options": [
+      "Le chlorure d’éthanoyle",
+      "L’anhydride éthanoïque",
+      "L’éthanoate d’éthyle",
+      "L’éthanoate d’ammonium"
+     ],
+     "answer": 3,
+     "feedback": "Un acide et une base échangent d’abord un proton. Le sel formé perd ensuite de l’eau par chauffage."
     },
     {
      "id": "acides-carboxyliques-10",
@@ -13526,23 +16340,31 @@
    "habiletes": [
     {
      "verbe": "Définir",
-     "contenu": "un corps gras, un acide gras et un savon"
+     "contenu": "la saponification"
+    },
+    {
+     "verbe": "Connaître",
+     "contenu": "les caractéristiques de la saponification"
+    },
+    {
+     "verbe": "Connaître",
+     "contenu": "des acides gras naturels et la formule générale d’un triester"
     },
     {
      "verbe": "Écrire",
-     "contenu": "l’équation d’une réaction de saponification"
+     "contenu": "les formules de la butyrine et de la palmitine"
     },
     {
-     "verbe": "Calculer",
-     "contenu": "la masse de savon obtenue et le rendement"
+     "verbe": "Écrire",
+     "contenu": "l’équation-bilan de la saponification et l’exploiter"
     },
     {
-     "verbe": "Expliquer",
-     "contenu": "le pouvoir nettoyant d’un savon"
+     "verbe": "Préparer",
+     "contenu": "un savon et expliquer sa fabrication"
     },
     {
-     "verbe": "Interpréter",
-     "contenu": "la perte d’efficacité en eau dure ou en milieu acide"
+     "verbe": "Connaître",
+     "contenu": "la formule générale et les propriétés détergentes d’un savon"
     }
    ],
    "situation": "À Korhogo, un groupement de femmes fabrique du savon avec du beurre de karité et de la soude. À Yamoussoukro, une cliente se plaint : dans l’eau de son puits, le savon mousse à peine et laisse des dépôts blancs. Le savon est-il mal fait, ou l’eau est-elle en cause ?",
@@ -13610,6 +16432,58 @@
       {
        "type": "attention",
        "text": "La soude est corrosive. On porte des gants et des lunettes, et on verse toujours la soude dans l’eau, jamais l’inverse. Un savon mal rincé garde de la soude et irrite la peau."
+      },
+      {
+       "type": "formule",
+       "title": "Formule générale d’un triester d’acide gras",
+       "text": "R–COO–CH₂–CH(OCO–R)–CH₂–OCO–R",
+       "items": [
+        "R : longue chaîne carbonée de l’acide gras",
+        "Les trois chaînes peuvent être différentes."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Deux triesters du glycérol",
+       "rows": [
+        [
+         "Nom",
+         "Acide correspondant",
+         "Groupe R",
+         "Formule brute"
+        ],
+        [
+         "Butyrine",
+         "acide butanoïque C₃H₇–COOH",
+         "C₃H₇",
+         "C₁₅H₂₆O₆"
+        ],
+        [
+         "Palmitine",
+         "acide palmitique C₁₅H₃₁–COOH",
+         "C₁₅H₃₁",
+         "C₅₁H₉₈O₆"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "La butyrine s’écrit C₃H₇–COO–CH₂–CH(OCO–C₃H₇)–CH₂–OCO–C₃H₇. On la trouve dans le beurre. L’huile de palme est riche en palmitine."
+      },
+      {
+       "type": "methode",
+       "title": "Préparer un savon au laboratoire",
+       "items": [
+        "Mets des lunettes et des gants : la soude concentrée est corrosive.",
+        "Verse dans un ballon de l’huile, une solution concentrée de soude, un peu d’éthanol et quelques grains de pierre ponce.",
+        "Chauffe à reflux environ 30 minutes. L’éthanol aide l’huile et la soude à se mélanger.",
+        "Verse le mélange dans de l’eau très salée : le savon y est peu soluble, il précipite. C’est le relargage.",
+        "Filtre, rince à l’eau salée froide et laisse sécher."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "La saponification a une grande importance industrielle. Elle fournit des savons de lessive et de toilette à partir d’huiles de palme, de coprah ou de beurre de karité. Elle donne aussi du glycérol, utilisé en cosmétique et en pharmacie."
       }
      ]
     },
@@ -13649,6 +16523,16 @@
       {
        "type": "attention",
        "text": "N’oublie pas le coefficient 3 : une mole de triglycéride donne trois moles de savon et une seule mole de glycérol."
+      },
+      {
+       "type": "exemple",
+       "title": "Saponifier la butyrine",
+       "text": "On saponifie totalement 60,4 g de butyrine (M = 302 g/mol) par la soude (M = 40 g/mol). Calcule la masse de soude nécessaire et la masse de glycérol formée (M = 92 g/mol).",
+       "items": [
+        "n(butyrine) = 60,4/302 = 0,200 mol.",
+        "n(soude) = 3 × 0,200 = 0,600 mol, soit 0,600 × 40 = 24,0 g.",
+        "n(glycérol) = 0,200 mol, soit 0,200 × 92 = 18,4 g."
+       ]
       }
      ]
     },
@@ -13844,6 +16728,30 @@
      "feedback": "Les têtes –COO⁻ sont tournées vers l’eau : toutes les gouttelettes portent une charge négative en surface."
     },
     {
+     "id": "savon-13",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Dans la préparation d’un savon, pourquoi verse-t-on le mélange final dans de l’eau très salée ?",
+     "points": 2,
+     "options": [
+      "Pour neutraliser la soude en excès",
+      "Pour faire précipiter le savon",
+      "Pour accélérer la saponification",
+      "Pour dissoudre le savon"
+     ],
+     "answer": 1,
+     "feedback": "Le savon est très peu soluble dans l’eau salée : c’est le relargage."
+    },
+    {
+     "id": "savon-14",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "On saponifie totalement 0,5 mol d’un triester du glycérol. Quelle quantité de soude, en mol, est consommée ?",
+     "points": 2,
+     "answer": "1,5",
+     "feedback": "Chaque molécule contient trois groupes ester : il faut 3 × 0,5 = 1,5 mol de soude."
+    },
+    {
      "id": "savon-10",
      "niveau": 3,
      "kind": "gap",
@@ -13961,24 +16869,44 @@
    ],
    "habiletes": [
     {
-     "verbe": "Calculer",
-     "contenu": "une concentration massique ou molaire et préparer une dilution"
+     "verbe": "Connaître",
+     "contenu": "des propriétés de l’eau comme solvant"
+    },
+    {
+     "verbe": "Écrire",
+     "contenu": "l’autoprotolyse de l’eau et définir le produit ionique"
     },
     {
      "verbe": "Définir",
-     "contenu": "le pH et le produit ionique de l’eau"
+     "contenu": "le pH et connaître la limite de validité de pH = −log[H₃O⁺]"
     },
     {
-     "verbe": "Reconnaître",
-     "contenu": "un acide fort et une base forte à partir d’une mesure de pH"
+     "verbe": "Déterminer",
+     "contenu": "les concentrations molaire et massique d’une espèce"
+    },
+    {
+     "verbe": "Vérifier",
+     "contenu": "l’électroneutralité et utiliser la conservation de la matière"
+    },
+    {
+     "verbe": "Classer",
+     "contenu": "des solutions selon leur pH"
+    },
+    {
+     "verbe": "Définir",
+     "contenu": "un acide fort et une base forte, avec des exemples"
+    },
+    {
+     "verbe": "Utiliser",
+     "contenu": "pH = −log C et pH = 14 + log C dans leur domaine de validité"
     },
     {
      "verbe": "Calculer",
-     "contenu": "le pH d’une solution d’acide fort ou de base forte"
+     "contenu": "le pH d’un mélange de solutions fortes"
     },
     {
-     "verbe": "Exploiter",
-     "contenu": "l’électroneutralité et la conservation de la matière"
+     "verbe": "Connaître",
+     "contenu": "l’utilité domestique des acides forts et des bases fortes"
     }
    ],
    "situation": "Un pisciculteur de Bouaké mesure le pH de son étang : 6,2 au lieu de 7,2 la semaine précédente. Son voisin lui dit : « Un point de moins, ce n’est rien. » Le technicien, lui, s’inquiète. Que signifie vraiment une unité de pH en moins ?",
@@ -14108,6 +17036,15 @@
       {
        "type": "attention",
        "text": "Quand le pH augmente, [H₃O⁺] diminue. Une solution de pH 3 est dix fois plus concentrée en ions H₃O⁺ qu’une solution de pH 4."
+      },
+      {
+       "type": "propriete",
+       "title": "L’eau, un solvant particulier",
+       "text": "La molécule d’eau est polaire : un côté est un peu positif, l’autre un peu négatif. L’eau peut disloquer un cristal ionique, ioniser certaines molécules comme HCl, puis entourer les ions formés. On dit qu’elle les hydrate."
+      },
+      {
+       "type": "attention",
+       "text": "La relation pH = −log[H₃O⁺] n’est valable que pour des solutions assez diluées, en pratique pour [H₃O⁺] et [HO⁻] inférieures ou égales à 0,1 mol/L environ."
       }
      ]
     },
@@ -14214,6 +17151,111 @@
       {
        "type": "attention",
        "text": "En diluant beaucoup un acide, le pH se rapproche de 7 sans jamais le dépasser à 25 °C. La formule pH = −log C ne s’applique plus aux solutions trop diluées."
+      },
+      {
+       "type": "methode",
+       "title": "Électroneutralité d’une solution ionique",
+       "items": [
+        "Écris l’équation de dissolution et calcule la concentration de chaque ion.",
+        "Multiplie chaque concentration par la valeur de la charge de l’ion.",
+        "Vérifie que la somme est la même pour les cations et pour les anions."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Le sulfate de sodium",
+       "text": "Vérifie l’électroneutralité d’une solution de sulfate de sodium à 0,050 mol/L.",
+       "items": [
+        "Na₂SO₄ → 2 Na⁺ + SO₄²⁻.",
+        "[Na⁺] = 0,10 mol/L et [SO₄²⁻] = 0,050 mol/L.",
+        "Charges positives : 0,10 × 1 = 0,10. Charges négatives : 0,050 × 2 = 0,10. L’égalité est vérifiée. Les ions H₃O⁺ et HO⁻ sont négligeables."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Mélanges, espèces présentes et usages",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "pH d’un mélange de deux acides forts ou de deux bases fortes",
+       "items": [
+        "Calcule la quantité d’ions H₃O⁺ (ou HO⁻) apportée par chaque solution.",
+        "Additionne ces quantités : les deux solutions ne réagissent pas entre elles.",
+        "Divise par le volume total.",
+        "Déduis le pH, avec pH = 14 + log[HO⁻] à 25 °C pour les bases."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Deux acides forts",
+       "text": "On mélange 100 mL d’acide chlorhydrique à 0,010 mol/L et 300 mL d’acide nitrique à 0,0020 mol/L. Calcule le pH.",
+       "items": [
+        "n(H₃O⁺) = 0,100 × 0,010 + 0,300 × 0,0020 = 1,0 × 10⁻³ + 0,60 × 10⁻³ = 1,6 × 10⁻³ mol.",
+        "[H₃O⁺] = 1,6 × 10⁻³/0,400 = 4,0 × 10⁻³ mol/L.",
+        "pH = −log(4,0 × 10⁻³) ≈ 2,4."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Deux bases fortes",
+       "text": "On mélange 200 mL de soude à 0,010 mol/L et 200 mL de potasse à 0,030 mol/L à 25 °C. Calcule le pH.",
+       "items": [
+        "n(HO⁻) = 2,0 × 10⁻³ + 6,0 × 10⁻³ = 8,0 × 10⁻³ mol.",
+        "[HO⁻] = 8,0 × 10⁻³/0,400 = 0,020 mol/L.",
+        "pH = 14 + log 0,020 ≈ 12,3."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Espèces dans l’acide chlorhydrique à 10⁻² mol/L, à 25 °C",
+       "rows": [
+        [
+         "Espèce",
+         "Concentration en mol/L",
+         "Rang"
+        ],
+        [
+         "H₂O",
+         "environ 55",
+         "solvant, très majoritaire"
+        ],
+        [
+         "H₃O⁺ et Cl⁻",
+         "10⁻²",
+         "majoritaires"
+        ],
+        [
+         "HO⁻",
+         "10⁻¹²",
+         "ultra-minoritaire"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "À la maison",
+       "rows": [
+        [
+         "Produit",
+         "Espèce active",
+         "Usage"
+        ],
+        [
+         "Détartrant, acide muriatique",
+         "acide chlorhydrique, acide fort",
+         "Dissoudre le calcaire"
+        ],
+        [
+         "Déboucheur, lessive de soude",
+         "hydroxyde de sodium, base forte",
+         "Dissoudre les graisses, décaper"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "On n’additionne jamais des pH et on n’en fait pas la moyenne. On additionne des quantités de matière."
       }
      ]
     }
@@ -14302,6 +17344,20 @@
      "feedback": "Cm = 1,5 g/0,5 L = 3 g/L."
     },
     {
+     "id": "ph-forts-15",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quelle espèce rend efficace un produit ménager vendu comme « lessive de soude » pour déboucher un évier ?",
+     "points": 1,
+     "options": [
+      "L’acide chlorhydrique",
+      "L’acide éthanoïque",
+      "L’hydroxyde de sodium"
+     ],
+     "answer": 2,
+     "feedback": "La soude est une base forte. Elle transforme les graisses en espèces solubles dans l’eau."
+    },
+    {
      "id": "ph-forts-6",
      "niveau": 2,
      "kind": "choice",
@@ -14342,6 +17398,24 @@
      "points": 1,
      "answer": 1,
      "feedback": "L’ajout d’eau pure rapproche le pH de 7, sans le dépasser."
+    },
+    {
+     "id": "ph-forts-13",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "On mélange 50 mL d’acide chlorhydrique à 0,03 mol/L et 50 mL d’acide nitrique à 0,01 mol/L. Quelle est la concentration en ions H₃O⁺ du mélange, en mol/L ?",
+     "points": 2,
+     "answer": "0,02",
+     "feedback": "n = 1,5 + 0,5 = 2,0 mmol dans 100 mL, soit 0,02 mol/L."
+    },
+    {
+     "id": "ph-forts-14",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Une solution de chlorure de calcium CaCl₂ contient des ions Ca²⁺ à 0,04 mol/L. Quelle est la concentration en ions Cl⁻, en mol/L ?",
+     "points": 2,
+     "answer": "0,08",
+     "feedback": "Électroneutralité : [Cl⁻] = 2 × [Ca²⁺] = 0,08 mol/L."
     },
     {
      "id": "ph-forts-10",
@@ -14454,23 +17528,43 @@
    "habiletes": [
     {
      "verbe": "Définir",
-     "contenu": "un acide et une base au sens de Brønsted"
+     "contenu": "un acide et une base selon Brønsted, un couple acide-base"
     },
     {
-     "verbe": "Reconnaître",
-     "contenu": "un acide faible ou une base faible"
+     "verbe": "Définir",
+     "contenu": "un acide faible et une base faible, avec des exemples"
     },
     {
-     "verbe": "Calculer",
-     "contenu": "un coefficient d’ionisation, une constante d’acidité et un pKa"
+     "verbe": "Écrire",
+     "contenu": "l’équation de leur réaction avec l’eau"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "l’équilibre chimique et l’effet d’une dilution"
+    },
+    {
+     "verbe": "Connaître",
+     "contenu": "le coefficient d’ionisation d’un acide ou d’une base faible"
     },
     {
      "verbe": "Déterminer",
-     "contenu": "l’espèce prédominante d’un couple selon le pH"
+     "contenu": "les concentrations des espèces présentes"
+    },
+    {
+     "verbe": "Déterminer",
+     "contenu": "Ka, pKa et le pH d’une solution faible"
+    },
+    {
+     "verbe": "Déterminer",
+     "contenu": "les domaines de prédominance"
+    },
+    {
+     "verbe": "Définir",
+     "contenu": "un indicateur coloré et déterminer sa zone de virage"
     },
     {
      "verbe": "Classer",
-     "contenu": "des couples acide-base"
+     "contenu": "les couples acide-base selon leur force"
     }
    ],
    "situation": "Au marché de Man, le vinaigre et un détartrant à l’acide chlorhydrique sont vendus côte à côte. Un élève prépare une solution de chacun à la même concentration. Le pH-mètre indique 2,9 pour l’acide du vinaigre et 1,0 pour l’autre. Pourquoi deux acides de même concentration n’ont-ils pas le même pH ?",
@@ -14527,6 +17621,11 @@
       {
        "type": "attention",
        "text": "Deux espèces conjuguées diffèrent d’un seul proton H⁺. H₃O⁺ et HO⁻ ne sont pas conjugués : ils diffèrent de deux protons."
+      },
+      {
+       "type": "definition",
+       "title": "Indifférent ou amphotère",
+       "text": "Un acide ou une base indifférents ne réagissent pas avec l’eau : l’ion Cl⁻ et l’ion Na⁺ sont indifférents. Une espèce amphotère, ou ampholyte, se comporte comme un acide ou comme une base selon son partenaire."
       }
      ]
     },
@@ -14575,6 +17674,46 @@
       {
        "type": "attention",
        "text": "« Faible » ne veut pas dire « peu concentré ». Un acide faible peut être très concentré et dangereux."
+      },
+      {
+       "type": "definition",
+       "title": "Équilibre chimique",
+       "text": "Dans une solution d’acide faible, deux réactions inverses ont lieu en même temps : l’ionisation de l’acide et sa reformation à partir des ions. À l’équilibre, elles ont la même vitesse. Les concentrations ne changent plus et toutes les espèces sont présentes."
+      },
+      {
+       "type": "formule",
+       "title": "Coefficient d’ionisation d’une base faible",
+       "text": "α = [BH⁺]/C ≈ [HO⁻]/C",
+       "items": [
+        "C : concentration de la base B apportée",
+        "À 25 °C, [HO⁻] = 10^(pH − 14)"
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Effet d’une dilution",
+       "text": "Diluer une solution d’acide faible ou de base faible déplace l’équilibre dans le sens de l’ionisation. Le coefficient α augmente. Les concentrations en ions, elles, diminuent."
+      },
+      {
+       "type": "exemple",
+       "title": "Diluer de l’acide éthanoïque",
+       "text": "Le pH vaut 2,9 pour C = 0,10 mol/L et 3,4 pour C = 0,010 mol/L. Compare les coefficients d’ionisation.",
+       "items": [
+        "À 0,10 mol/L : α = 10^(−2,9)/0,10 ≈ 0,013, soit 1,3 %.",
+        "À 0,010 mol/L : α = 10^(−3,4)/0,010 ≈ 0,040, soit 4,0 %.",
+        "α a augmenté, alors que [H₃O⁺] est passée de 1,3 × 10⁻³ à 4,0 × 10⁻⁴ mol/L."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Une solution d’ammoniac",
+       "text": "Une solution d’ammoniac à 0,10 mol/L a un pH de 11,1 à 25 °C. Calcule les concentrations des espèces et α.",
+       "items": [
+        "[HO⁻] = 10^(11,1 − 14) = 10^(−2,9) ≈ 1,3 × 10⁻³ mol/L et [H₃O⁺] = 10^(−11,1) ≈ 7,9 × 10⁻¹² mol/L.",
+        "Électroneutralité : [NH₄⁺] ≈ [HO⁻] ≈ 1,3 × 10⁻³ mol/L.",
+        "Conservation : [NH₃] = 0,10 − 0,0013 ≈ 0,099 mol/L.",
+        "α ≈ 1,3 × 10⁻³/0,10 = 0,013, soit 1,3 %."
+       ]
       }
      ]
     },
@@ -15004,6 +18143,63 @@
        "text": "Retiens le sens : un acide plus fort a une base conjuguée plus faible."
       }
      ]
+    },
+    {
+     "title": "pH d’une solution faible et zone de virage",
+     "blocks": [
+      {
+       "type": "formule",
+       "title": "pH d’un acide faible et d’une base faible",
+       "text": "Acide : pH ≈ ½(pKa − log C). Base, à 25 °C : pH ≈ 7 + ½(pKa + log C)",
+       "items": [
+        "Valable si l’espèce est peu ionisée : α inférieur à 5 % environ",
+        "pKa est celui du couple acide-base concerné."
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Retrouver la formule de l’acide",
+       "items": [
+        "Ka = [A⁻]·[H₃O⁺]/[HA].",
+        "[A⁻] ≈ [H₃O⁺] et [HA] ≈ C, car l’acide est peu ionisé.",
+        "Donc [H₃O⁺]² ≈ Ka·C.",
+        "On prend le logarithme : pH ≈ ½(pKa − log C)."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Deux calculs",
+       "text": "Calcule le pH de l’acide éthanoïque à 0,010 mol/L (pKa = 4,8), puis de l’ammoniac à 0,10 mol/L (pKa = 9,2), à 25 °C.",
+       "items": [
+        "Acide : ½(4,8 + 2) = 3,4.",
+        "Base : 7 + ½(9,2 − 1) = 11,1."
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Zone de virage d’un indicateur",
+       "text": "Un indicateur coloré est un couple HIn/In⁻ de constante pKi. La couleur de HIn domine si [HIn] est au moins 10 fois plus grande que [In⁻], donc si pH ≤ pKi − 1. La couleur de In⁻ domine si pH ≥ pKi + 1. Entre les deux se trouve la zone de virage, où la teinte est intermédiaire."
+      },
+      {
+       "type": "exemple",
+       "title": "Un indicateur",
+       "text": "Un indicateur a pour pKi 5,0. Sa forme acide est rouge et sa forme basique est jaune. Quelle est sa couleur à pH 3,0, 5,0 et 7,0 ?",
+       "items": [
+        "Zone de virage estimée : de 4,0 à 6,0.",
+        "pH 3,0 : rouge. pH 7,0 : jaune.",
+        "pH 5,0 : orangé, mélange des deux teintes."
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Mélange d’un acide et de sa base conjuguée",
+       "text": "Si les solutions de A et de B ont la même concentration, alors [B]/[A] = Vb/Va. Donc pH = pKa + log(Vb/Va). En traçant le pH en fonction de log(Vb/Va), on trouve pKa quand le logarithme est nul."
+      },
+      {
+       "type": "attention",
+       "text": "L’intervalle de 1 unité autour de pKi est une estimation. Les zones réelles, données dans les tables, dépendent aussi de la sensibilité de l’œil."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -15091,6 +18287,21 @@
      "feedback": "Un petit pKa correspond à un grand Ka, donc à un acide plus dissocié dans l’eau."
     },
     {
+     "id": "faibles-couples-13",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "On dilue une solution d’acide faible. Que devient son coefficient d’ionisation ?",
+     "points": 1,
+     "options": [
+      "Il diminue",
+      "Il augmente",
+      "Il ne change pas",
+      "Il devient nul"
+     ],
+     "answer": 1,
+     "feedback": "La dilution favorise l’ionisation : une plus grande fraction des molécules d’acide a réagi."
+    },
+    {
      "id": "faibles-couples-6",
      "niveau": 2,
      "kind": "choice",
@@ -15139,6 +18350,15 @@
      "feedback": "Plus le pKa est grand, plus la base conjuguée est forte : ici, c’est l’ammoniac."
     },
     {
+     "id": "faibles-couples-14",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Un acide faible de pKa 4,2 a une concentration de 0,01 mol/L. En le supposant peu ionisé, quel est le pH de sa solution ?",
+     "points": 2,
+     "answer": "3,1",
+     "feedback": "pH ≈ ½(pKa − log C) = ½(4,2 + 2) = 3,1."
+    },
+    {
      "id": "faibles-couples-10",
      "niveau": 3,
      "kind": "gap",
@@ -15174,6 +18394,15 @@
       "[NH₃]/[NH₄⁺] ≈ 78,4, dont le logarithme vaut environ 1,9.",
       "pKa = pH − log([NH₃]/[NH₄⁺]) ≈ 11,1 − 1,9 = 9,2."
      ]
+    },
+    {
+     "id": "faibles-couples-15",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "On mélange 10 mL d’une solution d’acide faible et 100 mL d’une solution de sa base conjuguée, de même concentration. Le pKa du couple est 4,8. Quel est le pH du mélange ?",
+     "points": 3,
+     "answer": "5,8",
+     "feedback": "pH = pKa + log(Vb/Va) = 4,8 + log 10 = 5,8."
     }
    ],
    "evaluation": {
@@ -15250,24 +18479,28 @@
    ],
    "habiletes": [
     {
+     "verbe": "Connaître",
+     "contenu": "les caractéristiques des réactions fort-fort, faible-fort et fort-faible"
+    },
+    {
      "verbe": "Écrire",
-     "contenu": "l’équation d’une réaction acide-base à partir de deux couples"
+     "contenu": "l’équation-bilan de ces réactions"
     },
     {
-     "verbe": "Prévoir",
-     "contenu": "le sens et le caractère total ou limité d’une réaction"
-    },
-    {
-     "verbe": "Calculer",
-     "contenu": "une constante de réaction à partir des pKa"
-    },
-    {
-     "verbe": "Définir et préparer",
+     "verbe": "Définir",
      "contenu": "une solution tampon"
     },
     {
-     "verbe": "Calculer",
-     "contenu": "le pH d’un mélange acide faible / base conjuguée"
+     "verbe": "Connaître",
+     "contenu": "les propriétés d’une solution tampon et ses trois préparations"
+    },
+    {
+     "verbe": "Déterminer",
+     "contenu": "la composition d’une solution tampon"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "l’intérêt d’une solution tampon"
     }
    ],
    "situation": "Une infirmière de Bondoukou explique que le pH du sang reste voisin de 7,4 même après un repas acide ou un effort. Pourtant, une seule goutte d’acide fort dans un verre d’eau pure fait chuter le pH. Quel mélange permet au sang de « résister » ?",
@@ -15316,12 +18549,12 @@
         [
          "Acide faible et base forte",
          "CH₃COOH + HO⁻ → CH₃COO⁻ + H₂O",
-         "totale"
+         "totale, exothermique"
         ],
         [
          "Base faible et acide fort",
          "NH₃ + H₃O⁺ → NH₄⁺ + H₂O",
-         "totale"
+         "totale, exothermique"
         ],
         [
          "Acide faible et base faible",
@@ -15333,11 +18566,15 @@
       {
        "type": "attention",
        "text": "Les ions spectateurs, comme Na⁺ ou Cl⁻, ne participent pas à la réaction. Ne les écris pas dans l’équation ionique."
+      },
+      {
+       "type": "p",
+       "text": "Le suivi de ces trois réactions totales avec un pH-mètre donne des courbes de forme différente. Elles sont étudiées dans le chapitre sur les dosages."
       }
      ]
     },
     {
-     "title": "Prévoir une réaction avec les pKa",
+     "title": "Pour aller plus loin : prévoir une réaction avec les pKa",
      "blocks": [
       {
        "type": "formule",
@@ -15436,6 +18673,15 @@
       {
        "type": "attention",
        "text": "Un mélange d’acide fort et de sa base conjuguée, comme H₃O⁺ et Cl⁻, n’est pas une solution tampon : il faut un acide faible."
+      },
+      {
+       "type": "liste",
+       "title": "L’intérêt d’une solution tampon",
+       "items": [
+        "Garder un pH presque constant dans un milieu vivant, comme le sang.",
+        "Fixer le pH d’une réaction, d’une culture de cellules ou d’un médicament.",
+        "Étalonner un pH-mètre avec une solution de pH connu."
+       ]
       }
      ]
     }
@@ -15522,6 +18768,15 @@
      "points": 1,
      "answer": 1,
      "feedback": "Les deux concentrations sont divisées par 2, leur rapport reste le même : le pH varie très peu."
+    },
+    {
+     "id": "reactions-tampons-13",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "La réaction entre l’acide éthanoïque et la soude est totale et dégage de la chaleur.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "Comme celle d’un acide fort et d’une base forte, elle est totale et exothermique."
     },
     {
      "id": "reactions-tampons-6",
@@ -15681,24 +18936,40 @@
    "capsule": "dosage",
    "habiletes": [
     {
-     "verbe": "Décrire",
-     "contenu": "le dispositif d’un dosage acido-basique"
+     "verbe": "Connaître",
+     "contenu": "le principe d’un dosage et définir l’équivalence"
     },
     {
-     "verbe": "Définir et repérer",
-     "contenu": "l’équivalence par la méthode des tangentes ou un indicateur coloré"
+     "verbe": "Schématiser",
+     "contenu": "les dispositifs des dosages pH-métrique et colorimétrique"
     },
     {
-     "verbe": "Calculer",
-     "contenu": "une concentration inconnue"
+     "verbe": "Tracer",
+     "contenu": "la courbe pH = f(V) des trois types de réactions"
     },
     {
-     "verbe": "Interpréter",
-     "contenu": "l’allure d’une courbe de dosage"
+     "verbe": "Exploiter",
+     "contenu": "la courbe pour trouver l’équivalence, une concentration et un pKa"
+    },
+    {
+     "verbe": "Analyser",
+     "contenu": "l’influence des concentrations sur la courbe"
+    },
+    {
+     "verbe": "Réaliser",
+     "contenu": "le dosage colorimétrique d’un vinaigre"
+    },
+    {
+     "verbe": "Justifier",
+     "contenu": "le choix d’un indicateur coloré"
     },
     {
      "verbe": "Déterminer",
-     "contenu": "un pKa à la demi-équivalence"
+     "contenu": "la nature et les concentrations du mélange à l’équivalence"
+    },
+    {
+     "verbe": "Dégager",
+     "contenu": "l’intérêt d’un dosage"
     }
    ],
    "situation": "La brigade de contrôle prélève un vinaigre sur un marché de Gagnoa. L’étiquette annonce « 6 degrés ». Avec une burette, un peu de soude et quelques gouttes d’indicateur coloré, une technicienne vérifie cette valeur en un quart d’heure. Comment fait-elle ?",
@@ -16130,6 +19401,420 @@
       {
        "type": "attention",
        "text": "Pour un acide fort, pas de demi-équivalence à exploiter : le pH y dépend de la concentration, et ne donne aucun pKa."
+      },
+      {
+       "type": "figure",
+       "text": "Dosage de 20 mL d’ammoniac à 0,10 mol/L par de l’acide chlorhydrique à 0,10 mol/L, à 25 °C. Le pH part de 11,1 et diminue. Il vaut 9,2 à la demi-équivalence, à 10 mL, et environ 5,3 à l’équivalence, à 20 mL.",
+       "figure": {
+        "kind": "courbe",
+        "x": "V acide (mL)",
+        "y": "pH",
+        "curves": [
+         {
+          "label": "ammoniac",
+          "points": [
+           [
+            0,
+            11.0973
+           ],
+           [
+            0.5,
+            10.7065
+           ],
+           [
+            1,
+            10.4523
+           ],
+           [
+            2,
+            10.1468
+           ],
+           [
+            3,
+            9.9498
+           ],
+           [
+            4,
+            9.8
+           ],
+           [
+            6,
+            9.567
+           ],
+           [
+            8,
+            9.3755
+           ],
+           [
+            10,
+            9.1996
+           ],
+           [
+            12,
+            9.0236
+           ],
+           [
+            14,
+            8.8318
+           ],
+           [
+            16,
+            8.5977
+           ],
+           [
+            17,
+            8.4465
+           ],
+           [
+            18,
+            8.2456
+           ],
+           [
+            18.5,
+            8.1088
+           ],
+           [
+            19,
+            7.9211
+           ],
+           [
+            19.4,
+            7.6902
+           ],
+           [
+            19.7,
+            7.3825
+           ],
+           [
+            19.9,
+            6.9012
+           ],
+           [
+            20,
+            5.2505
+           ],
+           [
+            20.1,
+            3.6029
+           ],
+           [
+            20.3,
+            3.1282
+           ],
+           [
+            20.6,
+            2.8304
+           ],
+           [
+            21,
+            2.6128
+           ],
+           [
+            21.5,
+            2.442
+           ],
+           [
+            22,
+            2.3222
+           ],
+           [
+            23,
+            2.1563
+           ],
+           [
+            24,
+            2.0414
+           ],
+           [
+            26,
+            1.8846
+           ],
+           [
+            28,
+            1.7782
+           ],
+           [
+            30,
+            1.699
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "type": "propriete",
+       "title": "Influence des concentrations",
+       "text": "Quand on diminue autant les deux concentrations, VE ne change pas. Mais le saut de pH devient plus petit et moins raide. L’équivalence est alors plus difficile à repérer."
+      },
+      {
+       "type": "figure",
+       "text": "Dosage de 20 mL d’acide fort par une base forte de même concentration. À 0,10 mol/L, le pH part de 1 et le saut est grand. À 0,001 mol/L, le pH part de 3 et le saut est plus petit. Les deux courbes se croisent à 20 mL, pour pH = 7.",
+       "figure": {
+        "kind": "courbe",
+        "x": "V base (mL)",
+        "y": "pH",
+        "curves": [
+         {
+          "label": "0,10 mol/L",
+          "points": [
+           [
+            0,
+            1.0
+           ],
+           [
+            0.5,
+            1.0217
+           ],
+           [
+            1,
+            1.0435
+           ],
+           [
+            2,
+            1.0872
+           ],
+           [
+            3,
+            1.1313
+           ],
+           [
+            4,
+            1.1761
+           ],
+           [
+            6,
+            1.2688
+           ],
+           [
+            8,
+            1.368
+           ],
+           [
+            10,
+            1.4771
+           ],
+           [
+            12,
+            1.6021
+           ],
+           [
+            14,
+            1.7533
+           ],
+           [
+            16,
+            1.9542
+           ],
+           [
+            17,
+            2.0911
+           ],
+           [
+            18,
+            2.2788
+           ],
+           [
+            18.5,
+            2.4094
+           ],
+           [
+            19,
+            2.5911
+           ],
+           [
+            19.4,
+            2.8173
+           ],
+           [
+            19.7,
+            3.1217
+           ],
+           [
+            19.9,
+            3.601
+           ],
+           [
+            20,
+            7.0
+           ],
+           [
+            20.1,
+            10.3969
+           ],
+           [
+            20.3,
+            10.8718
+           ],
+           [
+            20.6,
+            11.1696
+           ],
+           [
+            21,
+            11.3872
+           ],
+           [
+            21.5,
+            11.558
+           ],
+           [
+            22,
+            11.6778
+           ],
+           [
+            23,
+            11.8437
+           ],
+           [
+            24,
+            11.9586
+           ],
+           [
+            26,
+            12.1154
+           ],
+           [
+            28,
+            12.2218
+           ],
+           [
+            30,
+            12.301
+           ]
+          ]
+         },
+         {
+          "label": "0,001 mol/L",
+          "points": [
+           [
+            0,
+            3.0
+           ],
+           [
+            0.5,
+            3.0217
+           ],
+           [
+            1,
+            3.0435
+           ],
+           [
+            2,
+            3.0872
+           ],
+           [
+            3,
+            3.1313
+           ],
+           [
+            4,
+            3.1761
+           ],
+           [
+            6,
+            3.2688
+           ],
+           [
+            8,
+            3.368
+           ],
+           [
+            10,
+            3.4771
+           ],
+           [
+            12,
+            3.6021
+           ],
+           [
+            14,
+            3.7533
+           ],
+           [
+            16,
+            3.9542
+           ],
+           [
+            17,
+            4.0911
+           ],
+           [
+            18,
+            4.2788
+           ],
+           [
+            18.5,
+            4.4094
+           ],
+           [
+            19,
+            4.5911
+           ],
+           [
+            19.4,
+            4.8173
+           ],
+           [
+            19.7,
+            5.1216
+           ],
+           [
+            19.9,
+            5.6003
+           ],
+           [
+            20,
+            7.0
+           ],
+           [
+            20.1,
+            8.3976
+           ],
+           [
+            20.3,
+            8.8719
+           ],
+           [
+            20.6,
+            9.1696
+           ],
+           [
+            21,
+            9.3872
+           ],
+           [
+            21.5,
+            9.558
+           ],
+           [
+            22,
+            9.6778
+           ],
+           [
+            23,
+            9.8437
+           ],
+           [
+            24,
+            9.9586
+           ],
+           [
+            26,
+            10.1154
+           ],
+           [
+            28,
+            10.2218
+           ],
+           [
+            30,
+            10.301
+           ]
+          ]
+         }
+        ]
+       }
       }
      ]
     },
@@ -16199,6 +19884,55 @@
       {
        "type": "attention",
        "text": "Mets seulement quelques gouttes d’indicateur. C’est aussi un couple acide-base : un excès consommerait de la solution titrante."
+      }
+     ]
+    },
+    {
+     "title": "Le dosage colorimétrique et son intérêt",
+     "blocks": [
+      {
+       "type": "liste",
+       "title": "Le dispositif",
+       "items": [
+        "Une burette graduée, fixée à un support, contient la solution titrante.",
+        "Un bécher ou un erlenmeyer contient la solution à doser et quelques gouttes d’indicateur.",
+        "Un agitateur magnétique homogénéise le mélange. Une feuille blanche placée dessous aide à voir le virage."
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Doser un vinaigre du commerce",
+       "items": [
+        "Dilue le vinaigre, par exemple 10 fois, avec une pipette et une fiole jaugées.",
+        "Prélève un volume précis de solution diluée et ajoute 2 ou 3 gouttes de phénolphtaléine.",
+        "Verse la soude de concentration connue, en agitant.",
+        "Près de l’équivalence, verse goutte à goutte. Arrête-toi dès qu’une teinte rose persiste et lis VE.",
+        "Recommence pour confirmer VE, calcule la concentration, puis multiplie par le facteur de dilution."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Le mélange à l’équivalence",
+       "text": "On dose 10 mL d’acide éthanoïque à 0,10 mol/L par de la soude à 0,10 mol/L. À l’équivalence, V = 10 mL et le pH vaut 8,7 à 25 °C. Calcule les concentrations des espèces.",
+       "items": [
+        "Volume total : 20 mL. [Na⁺] = 0,10 × 10/20 = 0,050 mol/L.",
+        "[H₃O⁺] = 10^(−8,7) ≈ 2,0 × 10⁻⁹ mol/L et [HO⁻] = 10^(−5,3) ≈ 5,0 × 10⁻⁶ mol/L.",
+        "Électroneutralité : [CH₃COO⁻] ≈ [Na⁺] = 0,050 mol/L.",
+        "L’ion éthanoate réagit très peu avec l’eau : [CH₃COOH] ≈ [HO⁻] ≈ 5,0 × 10⁻⁶ mol/L."
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "L’intérêt d’un dosage",
+       "items": [
+        "Contrôler la qualité d’un produit et vérifier son étiquette.",
+        "Surveiller une eau, un sol ou un aliment.",
+        "Doser une espèce dans le sang ou l’urine en laboratoire d’analyses."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un dosage colorimétrique donne VE sans tracer de courbe. En échange, il ne donne ni pHE ni pKa."
       }
      ]
     }
@@ -16333,6 +20067,30 @@
      ],
      "answer": 3,
      "feedback": "La solution neutre à l’équivalence ne contient que des ions spectateurs : c’est un dosage acide fort – base forte."
+    },
+    {
+     "id": "dosage-13",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "On dose un acide fort par une base forte. On divise par 10 les deux concentrations, sans changer le volume d’acide. Que se passe-t-il ?",
+     "points": 2,
+     "options": [
+      "Le volume à l’équivalence est divisé par 10",
+      "Le pH à l’équivalence devient acide",
+      "Le saut de pH devient plus petit",
+      "Le pH initial diminue"
+     ],
+     "answer": 2,
+     "feedback": "VE ne change pas et pHE reste égal à 7 à 25 °C. Le pH initial augmente et le saut diminue."
+    },
+    {
+     "id": "dosage-14",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "On dose 20 mL d’acide éthanoïque à 0,2 mol/L par de la soude à 0,2 mol/L. Quelle est la concentration en ions Na⁺ à l’équivalence, en mol/L ?",
+     "points": 2,
+     "answer": "0,1",
+     "feedback": "VE = 20 mL et le volume total est 40 mL. [Na⁺] = 0,2 × 20/40 = 0,1 mol/L."
     },
     {
      "id": "dosage-10",

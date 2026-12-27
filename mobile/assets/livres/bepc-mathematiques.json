@@ -33,20 +33,24 @@
      "contenu": "un produit et réduire l’expression obtenue"
     },
     {
-     "verbe": "Utiliser",
-     "contenu": "les trois égalités remarquables"
-    },
-    {
      "verbe": "Factoriser",
      "contenu": "une expression par un facteur commun ou une égalité remarquable"
     },
     {
-     "verbe": "Déterminer",
-     "contenu": "la condition d’existence d’une fraction rationnelle"
+     "verbe": "Trouver",
+     "contenu": "les valeurs de la variable pour lesquelles une fraction rationnelle existe"
     },
     {
      "verbe": "Simplifier",
      "contenu": "une fraction rationnelle et calculer sa valeur numérique"
+    },
+    {
+     "verbe": "Utiliser",
+     "contenu": "l’égalité de deux quotients et les règles des puissances à exposant entier relatif"
+    },
+    {
+     "verbe": "Reconnaître",
+     "contenu": "un produit nul et des nombres de même carré"
     }
    ],
    "situation": "La coopérative scolaire d’un collège de Daloa cultive un potager carré de x mètres de côté. L’an prochain, chaque côté sera allongé de 3 m. Le gérant affirme que l’aire augmentera de 9 m². Une élève n’est pas d’accord. Comment une expression littérale permet-elle de trancher, quelle que soit la valeur de x ?",
@@ -309,15 +313,15 @@
        "items": [
         "Factorise le numérateur et le dénominateur.",
         "Cherche les valeurs qui annulent le dénominateur de départ : ce sont les valeurs interdites.",
-        "Écris la condition d’existence.",
+        "Écris pour quelles valeurs de x la fraction rationnelle existe.",
         "Simplifie par les facteurs communs seulement.",
         "Pour une valeur numérique, vérifie qu’elle est permise, puis remplace x."
        ]
       },
       {
        "type": "exemple",
-       "title": "Condition d’existence et simplification",
-       "text": "On donne F = (x² − 9)/(x² + 3x). Trouve la condition d’existence, simplifie F, puis calcule F pour x = 6.",
+       "title": "Valeurs permises et simplification",
+       "text": "On donne F = (x² − 9)/(x² + 3x). Trouve les valeurs de x pour lesquelles F existe, simplifie F, puis calcule F pour x = 6.",
        "items": [
         "Dénominateur : x² + 3x = x(x + 3). Il est nul pour x = 0 ou x = −3.",
         "F existe si x ≠ 0 et x ≠ −3.",
@@ -342,6 +346,74 @@
        "text": "On simplifie des facteurs, jamais des termes. Dans (x + 3)/x, le x du numérateur est un terme : la fraction ne se simplifie pas. Et garde les valeurs interdites trouvées avant la simplification."
       }
      ]
+    },
+    {
+     "title": "Quotients égaux, puissances et nombres de même carré",
+     "blocks": [
+      {
+       "type": "propriete",
+       "title": "Égalité de deux quotients",
+       "text": "Si b et d ne sont pas nuls, dire que a/b = c/d équivaut à dire que a × d = b × c."
+      },
+      {
+       "type": "exemple",
+       "title": "Trouver un nombre inconnu",
+       "text": "x vérifie x/6 = 5/4. Calcule x.",
+       "items": [
+        "L’égalité des quotients donne 4 × x = 6 × 5.",
+        "4x = 30, donc x = 30/4 = 7,5."
+       ]
+      },
+      {
+       "type": "formule",
+       "title": "Règles des quotients et des puissances",
+       "text": "a/b × c/d = ac/(bd) ; a/b ÷ c/d = a/b × d/c",
+       "items": [
+        "aⁿ × aᵖ = aⁿ⁺ᵖ ; aⁿ/aᵖ = aⁿ⁻ᵖ ; (aⁿ)ᵖ = aⁿᵖ",
+        "(ab)ⁿ = aⁿbⁿ ; (a/b)ⁿ = aⁿ/bⁿ ; a⁻ⁿ = 1/aⁿ",
+        "n et p sont des entiers relatifs. Les nombres placés au dénominateur ne sont pas nuls."
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Nombres inverses",
+       "text": "Deux nombres sont inverses l’un de l’autre si leur produit est égal à 1. L’inverse de a/b est b/a, avec a et b non nuls. L’inverse de a s’écrit aussi a⁻¹."
+      },
+      {
+       "type": "exemple",
+       "title": "Simplifier avec des exposants négatifs",
+       "text": "a et b ne sont pas nuls. Écris E = (a³b⁻²)² × a⁻⁴b⁵ sans quotient, avec une seule puissance de chaque lettre.",
+       "items": [
+        "(a³b⁻²)² = a⁶b⁻⁴.",
+        "E = a⁶ × a⁻⁴ × b⁻⁴ × b⁵.",
+        "E = a²b."
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Produit nul, produit non nul",
+       "text": "Un produit est nul si et seulement si l’un au moins de ses facteurs est nul. Un produit n’est pas nul si et seulement si aucun de ses facteurs n’est nul."
+      },
+      {
+       "type": "propriete",
+       "title": "Nombres de même carré",
+       "text": "a² = b² équivaut à a = b ou a = −b. Deux nombres qui ont le même carré sont donc égaux ou opposés."
+      },
+      {
+       "type": "exemple",
+       "title": "Utiliser l’égalité des carrés",
+       "text": "Quels nombres x vérifient (x + 1)² = 9 ?",
+       "items": [
+        "9 = 3², donc x + 1 = 3 ou x + 1 = −3.",
+        "x = 2 ou x = −4.",
+        "Contrôle : 3² = 9 et (−3)² = 9."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "De a² = b², ne conclus pas trop vite que a = b. Par exemple, 5² = (−5)², et pourtant 5 et −5 sont différents. L’égalité a = b est sûre si a et b sont tous les deux positifs."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -350,7 +422,7 @@
     "(a + b)² contient toujours le double produit 2ab.",
     "a² − b² = (a − b)(a + b), mais a² + b² ne se factorise pas ainsi.",
     "Une fraction rationnelle existe quand son dénominateur n’est pas nul.",
-    "On cherche les valeurs interdites avant de simplifier."
+    "On cherche les valeurs interdites avant de simplifier. Si a² = b², alors a = b ou a = −b."
    ],
    "glossaire": [
     {
@@ -523,6 +595,39 @@
       "Forme développée pour x = 3 : 8 × 9 − 20 × 3 − 12 = 72 − 60 − 12 = 0.",
       "Forme factorisée pour x = 3 : le facteur x − 3 est nul, donc E = 0. Les deux formes concordent."
      ]
+    },
+    {
+     "id": "calcul-litteral-14",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "x vérifie x/9 = 4/5. Combien vaut x ? Donne un nombre décimal.",
+     "answer": "7,2",
+     "feedback": "L’égalité des quotients donne 5 × x = 9 × 4 = 36, donc x = 36 ÷ 5 = 7,2.",
+     "points": 2
+    },
+    {
+     "id": "calcul-litteral-15",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "a n’est pas nul. À quoi est égal a⁵ × a⁻⁸ ?",
+     "options": [
+      "a¹³",
+      "1/a³",
+      "−a³",
+      "a⁻⁴⁰"
+     ],
+     "answer": 1,
+     "feedback": "On ajoute les exposants : 5 + (−8) = −3. Et a⁻³ = 1/a³. Un exposant négatif donne un inverse, pas un opposé.",
+     "points": 2
+    },
+    {
+     "id": "calcul-litteral-16",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Si deux nombres a et b vérifient a² = b², alors ils sont forcément égaux.",
+     "answer": 1,
+     "feedback": "Ils peuvent aussi être opposés. Par exemple, 4² = 16 et (−4)² = 16.",
+     "points": 2
     }
    ],
    "evaluation": {
@@ -595,12 +700,20 @@
     {
      "verbe": "Démontrer",
      "contenu": "que deux droites sont parallèles"
+    },
+    {
+     "verbe": "Partager",
+     "contenu": "un segment en segments de même longueur"
+    },
+    {
+     "verbe": "Construire",
+     "contenu": "la quatrième proportionnelle de trois longueurs"
     }
    ],
    "situation": "Au village, Awa veut connaître la hauteur d’un fromager sans y grimper. Elle plante un bâton de 2 m et aligne son œil, posé au ras du sol, avec le haut du bâton et la cime de l’arbre. Comment deux longueurs mesurées au sol peuvent-elles donner la hauteur ?",
    "sections": [
     {
-     "title": "Le théorème direct",
+     "title": "La propriété de Thalès et sa conséquence",
      "blocks": [
       {
        "type": "p",
@@ -644,7 +757,12 @@
       {
        "type": "propriete",
        "title": "Théorème de Thalès",
-       "text": "Si M est sur [AB], N est sur [AC] et si (MN) est parallèle à (BC), alors AM/AB = AN/AC = MN/BC."
+       "text": "Si M est sur [AB], N est sur [AC] et si (MN) est parallèle à (BC), alors AM/AB = AN/AC."
+      },
+      {
+       "type": "propriete",
+       "title": "Conséquence pour le troisième côté",
+       "text": "Dans la même configuration, les côtés du triangle AMN sont proportionnels à ceux du triangle ABC : AM/AB = AN/AC = MN/BC."
       },
       {
        "type": "p",
@@ -699,6 +817,104 @@
       {
        "type": "attention",
        "text": "Compare des fractions exactes, pas des valeurs arrondies. 0,67 et 0,66 ne prouvent ni l’égalité ni la différence."
+      },
+      {
+       "type": "attention",
+       "text": "Les rapports égaux ne suffisent pas : les points A, M, B et les points A, N, C doivent être rangés dans le même ordre. Si M est sur [AB] et N sur [AC], cette condition est remplie."
+      }
+     ]
+    },
+    {
+     "title": "Construire avec des parallèles",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Partager un segment [AB] en trois segments de même longueur",
+       "items": [
+        "Trace une demi-droite d’origine A qui ne porte pas [AB].",
+        "Avec le compas, reporte sur elle trois longueurs égales : AC = CD = DE.",
+        "Trace la droite (EB).",
+        "Trace par C et par D les parallèles à (EB). Elles coupent [AB] en M et N.",
+        "Les segments [AM], [MN] et [NB] ont la même longueur."
+       ]
+      },
+      {
+       "type": "figure",
+       "text": "Partage du segment [AB] en trois. Sur la demi-droite tracée depuis A, AC = CD = DE. Les droites (CM), (DN) et (EB) sont parallèles. On obtient AM = MN = NB.",
+       "figure": {
+        "kind": "geometrie",
+        "points": {
+         "A": [
+          0,
+          0
+         ],
+         "B": [
+          6,
+          0
+         ],
+         "C": [
+          1.2,
+          1.4
+         ],
+         "D": [
+          2.4,
+          2.8
+         ],
+         "E": [
+          3.6,
+          4.2
+         ],
+         "M": [
+          2,
+          0
+         ],
+         "N": [
+          4,
+          0
+         ]
+        },
+        "segments": [
+         "AB",
+         "AE",
+         "CM",
+         "DN",
+         "EB"
+        ]
+       }
+      },
+      {
+       "type": "p",
+       "text": "Pourquoi cela marche : dans le triangle ABE, (CM) est parallèle à (EB), donc AM/AB = AC/AE = 1/3. De même, AN/AB = AD/AE = 2/3."
+      },
+      {
+       "type": "definition",
+       "title": "Quatrième proportionnelle",
+       "text": "La quatrième proportionnelle de trois nombres non nuls a, b et c, pris dans cet ordre, est le nombre x tel que a/b = c/x."
+      },
+      {
+       "type": "methode",
+       "title": "Construire la quatrième proportionnelle de trois longueurs a, b et c",
+       "items": [
+        "Trace deux demi-droites de même origine A.",
+        "Sur la première, place M et B avec AM = a et AB = b.",
+        "Sur la seconde, place N avec AN = c.",
+        "Trace (MN), puis la parallèle à (MN) passant par B. Elle coupe la seconde demi-droite en C.",
+        "La longueur cherchée est AC, car AM/AB = AN/AC."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Construire, puis contrôler par le calcul",
+       "text": "On veut la quatrième proportionnelle x de 2 cm, 3 cm et 4 cm.",
+       "items": [
+        "On place AM = 2 cm, AB = 3 cm et AN = 4 cm, puis on trace la parallèle à (MN) passant par B.",
+        "On mesure AC sur le dessin.",
+        "Calcul : 2/3 = 4/x, donc 2x = 12 et x = 6. On doit trouver AC = 6 cm."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Pour partager un segment en trois, reporte des longueurs égales sur la demi-droite, pas sur [AB]. Leur valeur n’a pas d’importance."
       }
      ]
     }
@@ -706,7 +922,8 @@
    "retenir": [
     "Direct : des parallèles donnent des rapports égaux et servent à calculer.",
     "Réciproque : des rapports égaux donnent des parallèles et servent à démontrer.",
-    "Écris toujours petit triangle sur grand triangle, dans le même ordre."
+    "Écris toujours petit triangle sur grand triangle, dans le même ordre.",
+    "Des parallèles permettent de partager un segment en parts égales."
    ],
    "glossaire": [
     {
@@ -830,6 +1047,28 @@
       "M est sur [AB], N est sur [AC] et les rapports sont égaux.",
       "D’après la réciproque du théorème de Thalès, (MN) est parallèle à (BC)."
      ]
+    },
+    {
+     "id": "thales-11",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "La quatrième proportionnelle de trois nombres a, b et c est le nombre x tel que a/b = c/x. Quelle est celle de 4, 6 et 10 ?",
+     "answer": "15",
+     "feedback": "4/6 = 10/x donne 4x = 60, donc x = 15.",
+     "points": 2
+    },
+    {
+     "id": "thales-12",
+     "niveau": 3,
+     "kind": "open",
+     "text": "[AB] mesure 7 cm. Décris une construction à la règle et au compas du point M de [AB] tel que AM = 2/5 AB, sans calculer AM. Justifie.",
+     "points": 5,
+     "solution": [
+      "Trace une demi-droite d’origine A, distincte de [AB). Reporte cinq longueurs égales : A₁, A₂, A₃, A₄ et A₅ sont alignés avec A.",
+      "Trace la droite passant par A₅ et B, puis sa parallèle passant par A₂. Elle coupe [AB] en M.",
+      "Dans le triangle ABA₅, la propriété de Thalès donne AM/AB = AA₂/AA₅ = 2/5.",
+      "M est donc le point cherché."
+     ]
     }
    ],
    "evaluation": {
@@ -895,16 +1134,20 @@
      "contenu": "la définition et les propriétés de la racine carrée"
     },
     {
+     "verbe": "Identifier",
+     "contenu": "un nombre irrationnel et noter l’ensemble des nombres réels"
+    },
+    {
      "verbe": "Écrire",
-     "contenu": "une racine sous la forme a√b, avec b entier le plus petit possible"
+     "contenu": "une racine sous la forme a√b, y compris pour une puissance"
     },
     {
      "verbe": "Réduire",
      "contenu": "une somme de radicaux semblables"
     },
     {
-     "verbe": "Rendre rationnel",
-     "contenu": "le dénominateur d’un quotient"
+     "verbe": "Rendre",
+     "contenu": "rationnel le dénominateur d’un quotient"
     },
     {
      "verbe": "Encadrer",
@@ -1045,7 +1288,49 @@
       },
       {
        "type": "attention",
-       "text": "La racine ne se partage pas sur une somme. √(9 + 16) = √25 = 5, alors que √9 + √16 = 3 + 4 = 7."
+       "text": "La racine ne se partage pas sur une somme. √(9 + 16) = √25 = 5, alors que √9 + √16 = 3 + 4 = 7. Même piège avec une différence : √(25 − 9) = √16 = 4, alors que √25 − √9 = 2."
+      }
+     ]
+    },
+    {
+     "title": "Nombres réels et racines de puissances",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Ensemble des nombres réels",
+       "text": "Certains nombres, comme √2 ou π, ne sont pas des quotients d’entiers. On les appelle nombres irrationnels. Les nombres rationnels et les nombres irrationnels forment ensemble l’ensemble des nombres réels, noté ℝ."
+      },
+      {
+       "type": "exemple",
+       "title": "Classer des nombres",
+       "text": "Parmi −3 ; 2/7 ; √16 ; √5 et π, quels nombres sont irrationnels ?",
+       "items": [
+        "−3 et 2/7 sont rationnels.",
+        "√16 = 4 est un entier, donc il est rationnel.",
+        "5 n’est pas un carré parfait : √5 est irrationnel. π l’est aussi.",
+        "Ces cinq nombres sont tous des nombres réels."
+       ]
+      },
+      {
+       "type": "formule",
+       "title": "Racine carrée d’une puissance, avec a ≥ 0 et n entier naturel",
+       "text": "√(a²ⁿ) = aⁿ",
+       "items": [
+        "√(a²ⁿ⁺¹) = aⁿ√a"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Exposant pair, exposant impair",
+       "text": "Simplifie √(5⁶) et √(2⁷).",
+       "items": [
+        "6 = 2 × 3, donc √(5⁶) = 5³ = 125.",
+        "7 = 2 × 3 + 1, donc √(2⁷) = 2³√2 = 8√2."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un nombre écrit avec un radical n’est pas toujours irrationnel : √(4/9) = 2/3."
       }
      ]
     },
@@ -1061,7 +1346,7 @@
        "title": "Deux cas à connaître",
        "text": "1/√a = √a/a, pour a > 0",
        "items": [
-        "L’expression conjuguée de a + √b est a − √b.",
+        "L’expression conjuguée de a + √b est a − √b, et celle de √a + √b est √a − √b.",
         "(a + √b)(a − √b) = a² − b, pour b ≥ 0"
        ]
       },
@@ -1083,6 +1368,16 @@
         "Dénominateur : (3 − √5)(3 + √5) = 9 − 5 = 4.",
         "Numérateur : 4(3 + √5).",
         "4/(3 − √5) = 4(3 + √5)/4 = 3 + √5."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Avec deux radicaux",
+       "text": "Écris 6/(√5 − √2) sans radical au dénominateur.",
+       "items": [
+        "L’expression conjuguée de √5 − √2 est √5 + √2.",
+        "Dénominateur : (√5 − √2)(√5 + √2) = 5 − 2 = 3.",
+        "6(√5 + √2)/3 = 2(√5 + √2) = 2√5 + 2√2."
        ]
       },
       {
@@ -1310,6 +1605,45 @@
       "P = 3(√7 + 2)/3 = √7 + 2.",
       "On ajoute 2 aux trois membres : 4,64 < P < 4,65."
      ]
+    },
+    {
+     "id": "racines-carrees-14",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Combien vaut √(3⁸) ?",
+     "answer": "81",
+     "feedback": "8 = 2 × 4, donc √(3⁸) = 3⁴ = 81.",
+     "points": 2
+    },
+    {
+     "id": "racines-carrees-15",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Lequel de ces nombres est irrationnel ?",
+     "options": [
+      "√49",
+      "−2/3",
+      "√10",
+      "√(9/25)"
+     ],
+     "answer": 2,
+     "feedback": "10 n’est pas un carré parfait. Par contre, √49 = 7 et √(9/25) = 3/5 sont des nombres rationnels.",
+     "points": 1
+    },
+    {
+     "id": "racines-carrees-16",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Quelle écriture de 4/(√7 + √3) n’a plus de radical au dénominateur ?",
+     "options": [
+      "√7 − √3",
+      "√7 + √3",
+      "4√7 − 4√3",
+      "(√7 − √3)/4"
+     ],
+     "answer": 0,
+     "feedback": "On multiplie en haut et en bas par √7 − √3. Le dénominateur devient 7 − 3 = 4, qui se simplifie avec le 4 du numérateur.",
+     "points": 2
     }
    ],
    "evaluation": {
@@ -1377,6 +1711,10 @@
     {
      "verbe": "Calculer",
      "contenu": "une longueur avec le théorème de Pythagore"
+    },
+    {
+     "verbe": "Construire",
+     "contenu": "un segment de longueur √a"
     },
     {
      "verbe": "Démontrer",
@@ -1478,6 +1816,24 @@
         "Le mur, le sol et l’échelle forment un triangle rectangle. L’échelle est l’hypoténuse.",
         "h² = 6,5² − 2,5² = 42,25 − 6,25 = 36.",
         "h = √36 = 6 m."
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Construire un segment de longueur √a",
+       "items": [
+        "Cherche deux carrés dont la somme ou la différence vaut a.",
+        "Somme : √a est l’hypoténuse d’un triangle rectangle. Trace les deux côtés de l’angle droit.",
+        "Différence : √a est un côté de l’angle droit. Trace un côté de l’angle droit, puis place l’hypoténuse au compas."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Construire √13 cm, puis √7 cm",
+       "text": "Trouve un triangle rectangle pour chaque longueur.",
+       "items": [
+        "13 = 9 + 4 = 3² + 2². Un triangle rectangle de côtés 3 cm et 2 cm autour de l’angle droit a une hypoténuse de √13 cm.",
+        "7 = 16 − 9 = 4² − 3². Un triangle rectangle d’hypoténuse 4 cm et de côté 3 cm a un troisième côté de √7 cm."
        ]
       },
       {
@@ -1860,6 +2216,21 @@
       "Dans un triangle rectangle, le milieu de l’hypoténuse est le centre du cercle circonscrit. Donc OA = OB = OC et le cercle passe par A.",
       "Son rayon est BC/2 = 10 ÷ 2 = 5 cm."
      ]
+    },
+    {
+     "id": "triangle-rectangle-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "On veut construire un segment de √20 cm. Quel triangle rectangle convient ?",
+     "options": [
+      "Côtés de l’angle droit : 10 cm et 10 cm",
+      "Côtés de l’angle droit : 2 cm et 4 cm",
+      "Côtés de l’angle droit : 4 cm et 5 cm",
+      "Hypoténuse 5 cm et un côté de 4 cm"
+     ],
+     "answer": 1,
+     "feedback": "2² + 4² = 4 + 16 = 20 : l’hypoténuse mesure √20 cm. Avec 5 cm et 4 cm, le troisième côté mesure √(25 − 16) = 3 cm.",
+     "points": 2
     }
    ],
    "evaluation": {
@@ -1931,6 +2302,10 @@
     {
      "verbe": "Utiliser",
      "contenu": "les valeurs remarquables et les relations entre sinus et cosinus"
+    },
+    {
+     "verbe": "Encadrer",
+     "contenu": "une mesure d’angle ou un rapport avec une table ou une calculatrice"
     }
    ],
    "situation": "Un voilier est au repos dans la baie de San-Pédro. Depuis le quai, à 20 m du pied du mât et au même niveau que ce pied, Koffi voit le sommet du mât sous un angle de 35° avec l’horizontale. Personne ne peut grimper. Comment calculer la hauteur du mât ?",
@@ -2161,6 +2536,75 @@
        "text": "(cos x)² + (sin x)² vaut 1, mais cos x + sin x ne vaut pas 1. Pour 45°, la somme est √2."
       }
      ]
+    },
+    {
+     "title": "Encadrer avec une table",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Extrait de table, valeurs arrondies à 0,0001",
+       "rows": [
+        [
+         "Angle",
+         "Sinus",
+         "Cosinus",
+         "Tangente"
+        ],
+        [
+         "35°",
+         "0,5736",
+         "0,8192",
+         "0,7002"
+        ],
+        [
+         "36°",
+         "0,5878",
+         "0,8090",
+         "0,7265"
+        ],
+        [
+         "37°",
+         "0,6018",
+         "0,7986",
+         "0,7536"
+        ],
+        [
+         "38°",
+         "0,6157",
+         "0,7880",
+         "0,7813"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Quand un angle aigu augmente, son sinus et sa tangente augmentent, mais son cosinus diminue. La calculatrice, réglée en degrés, donne les mêmes renseignements que la table."
+      },
+      {
+       "type": "exemple",
+       "title": "Encadrer la mesure d’un angle",
+       "text": "x est la mesure d’un angle aigu et cos x = 0,8. Encadre x par deux entiers consécutifs.",
+       "items": [
+        "Dans la table, cos 36° ≈ 0,8090 et cos 37° ≈ 0,7986.",
+        "0,7986 < 0,8 < 0,8090.",
+        "Le cosinus diminue quand l’angle augmente, donc 36° < x < 37°."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Encadrer un cosinus, un sinus ou une tangente",
+       "text": "Encadre sin 35,4° et cos 35,4° avec la table.",
+       "items": [
+        "35° < 35,4° < 36°.",
+        "Le sinus augmente : 0,5736 < sin 35,4° < 0,5878.",
+        "Le cosinus diminue, l’ordre est donc inversé : 0,8090 < cos 35,4° < 0,8192."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Pour le cosinus, le plus grand nombre correspond au plus petit angle. Vérifie l’ordre des bornes avant de conclure."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -2333,6 +2777,30 @@
       "sin 60° = AH/AB, donc AH = 6 × √3/2 = 3√3 cm.",
       "cos 60° = BH/AB, donc BH = 6 × 1/2 = 3 cm."
      ]
+    },
+    {
+     "id": "trigonometrie-14",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "On donne tan 52° ≈ 1,280 et tan 53° ≈ 1,327. Un angle aigu de mesure x vérifie tan x = 1,3. Quel est le plus grand nombre entier de degrés inférieur à x ?",
+     "answer": "52",
+     "feedback": "1,280 < 1,3 < 1,327 et la tangente augmente avec l’angle, donc 52° < x < 53°.",
+     "points": 2
+    },
+    {
+     "id": "trigonometrie-15",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "On donne cos 20° ≈ 0,940 et cos 21° ≈ 0,934. Quel encadrement est correct ?",
+     "options": [
+      "0,940 < cos 20,5° < 0,934",
+      "cos 20,5° < 0,934",
+      "0,934 < cos 20,5° < 0,940",
+      "cos 20,5° > 0,940"
+     ],
+     "answer": 2,
+     "feedback": "20° < 20,5° < 21° et le cosinus diminue quand l’angle augmente. cos 20,5° est donc entre 0,934 et 0,940.",
+     "points": 2
     }
    ],
    "evaluation": {
@@ -2394,20 +2862,24 @@
      "contenu": "avec des fractions, des puissances et des nombres relatifs"
     },
     {
-     "verbe": "Traduire",
-     "contenu": "une inégalité par un intervalle, et inversement"
-    },
-    {
-     "verbe": "Déterminer",
-     "contenu": "la distance de deux nombres avec la valeur absolue"
-    },
-    {
-     "verbe": "Encadrer",
-     "contenu": "une somme, une différence ou un produit"
+     "verbe": "Représenter",
+     "contenu": "un intervalle, une intersection et une réunion sur une droite graduée"
     },
     {
      "verbe": "Calculer",
-     "contenu": "une variation en pourcentage"
+     "contenu": "le centre et l’amplitude d’un intervalle"
+    },
+    {
+     "verbe": "Comparer",
+     "contenu": "deux nombres par leur différence, leurs carrés ou leurs inverses"
+    },
+    {
+     "verbe": "Encadrer",
+     "contenu": "un opposé, un inverse, une somme, une différence, un produit ou un quotient"
+    },
+    {
+     "verbe": "Donner",
+     "contenu": "un encadrement et un arrondi d’ordre 1, 2 ou 3"
     }
    ],
    "situation": "Dans une boulangerie d’Adjamé, un sac de farine de 25 000 F augmente de 10 %, puis baisse de 10 % le mois suivant. Le gérant pense être revenu au prix de départ. Pour préparer son budget, il doit aussi encadrer sa consommation journalière, connue à 1 kg près. A-t-il raison pour le prix ?",
@@ -2525,18 +2997,73 @@
        ]
       },
       {
+       "type": "methode",
+       "title": "Représenter un intervalle, une intersection et une réunion",
+       "items": [
+        "Trace une droite graduée et place les bornes.",
+        "Dessine chaque crochet dans le bon sens, puis surligne tous les nombres de l’intervalle.",
+        "Pour I et J, utilise deux couleurs sur la même droite.",
+        "L’intersection est la partie surlignée deux fois. La réunion est la partie surlignée au moins une fois."
+       ]
+      },
+      {
+       "type": "figure",
+       "text": "Les intervalles I = [−3 ; 4] et J = ]1 ; 7], dessinés l’un au-dessus de l’autre pour plus de clarté. Leur partie commune va de 1, exclu, à 4, compris.",
+       "figure": {
+        "kind": "geometrie",
+        "points": {
+         "A": [
+          -3,
+          1.5
+         ],
+         "B": [
+          4,
+          1.5
+         ],
+         "C": [
+          1,
+          0
+         ],
+         "D": [
+          7,
+          0
+         ]
+        },
+        "segments": [
+         "AB",
+         "CD"
+        ],
+        "noms": {
+         "A": "−3",
+         "B": "4",
+         "C": "1",
+         "D": "7"
+        },
+        "mesures": [
+         {
+          "segment": "AB",
+          "text": "I"
+         },
+         {
+          "segment": "CD",
+          "text": "J"
+         }
+        ]
+       }
+      },
+      {
        "type": "definition",
-       "title": "Valeur absolue et distance",
-       "text": "La valeur absolue de x est sa distance à zéro. Elle vaut x si x ≥ 0 et −x si x < 0. La distance entre deux nombres a et b d’une droite graduée est |a − b|."
+       "title": "Valeur absolue",
+       "text": "La valeur absolue d’un nombre x, notée |x|, vaut x si x ≥ 0 et −x si x < 0. Par exemple, |−13| = 13. On a aussi √(x²) = |x|."
       },
       {
        "type": "exemple",
-       "title": "Mesurer un écart",
-       "text": "Calcule la distance entre −4 et 9, puis simplifie |√3 − 2|.",
+       "title": "Écrire sans valeur absolue",
+       "text": "Simplifie |−7,5| et |√3 − 2|.",
        "items": [
-        "|−4 − 9| = |−13| = 13.",
+        "−7,5 est négatif : |−7,5| = 7,5.",
         "√3 < 2, donc √3 − 2 est négatif.",
-        "|√3 − 2| = 2 − √3."
+        "|√3 − 2| = −(√3 − 2) = 2 − √3."
        ]
       },
       {
@@ -2545,18 +3072,51 @@
        "text": "centre = (a + b)/2 ; amplitude = b − a ; rayon = (b − a)/2"
       },
       {
+       "type": "exemple",
+       "title": "Centre et amplitude",
+       "text": "On donne l’intervalle [−3 ; 5]. Calcule son centre et son amplitude.",
+       "items": [
+        "Centre : (−3 + 5)/2 = 1.",
+        "Amplitude : 5 − (−3) = 8.",
+        "Contrôle : 1 est à 4 unités de chaque borne, et 4 est la moitié de 8."
+       ]
+      },
+      {
+       "type": "p",
+       "title": "Pour aller plus loin : distance de deux nombres",
+       "text": "La distance entre deux nombres a et b d’une droite graduée est |a − b|. Entre −4 et 9, elle vaut |−4 − 9| = 13."
+      },
+      {
        "type": "attention",
        "text": "L’infini n’est pas un nombre : du côté de −∞ ou de +∞, le crochet est toujours tourné vers l’extérieur."
       }
      ]
     },
     {
-     "title": "Encadrer un résultat",
+     "title": "Comparer et encadrer",
      "blocks": [
       {
        "type": "propriete",
        "title": "Opérations sur les inégalités",
        "text": "On peut ajouter ou soustraire un même nombre aux membres d’une inégalité sans changer son sens. On garde aussi le sens si on multiplie par un nombre strictement positif. On le change si on multiplie par un nombre strictement négatif."
+      },
+      {
+       "type": "methode",
+       "title": "Comparer deux nombres a et b",
+       "items": [
+        "Calcule la différence a − b. Si elle est positive, a > b. Si elle est négative, a < b.",
+        "Si a et b sont positifs, tu peux comparer leurs carrés : ils sont rangés dans le même ordre que a et b.",
+        "Si a et b sont strictement positifs, tu peux comparer leurs inverses : ils sont rangés dans l’ordre contraire."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Choisir une comparaison",
+       "text": "Compare 5√2 et 7, puis leurs inverses.",
+       "items": [
+        "(5√2)² = 50 et 7² = 49. Les nombres sont positifs, donc 5√2 > 7.",
+        "Les inverses sont rangés dans l’ordre contraire : 1/(5√2) < 1/7."
+       ]
       },
       {
        "type": "methode",
@@ -2588,13 +3148,78 @@
        ]
       },
       {
+       "type": "propriete",
+       "title": "Encadrer un opposé, un inverse, un quotient",
+       "text": "Si a < x < b, alors −b < −x < −a. Si, de plus, a est strictement positif, alors 1/b < 1/x < 1/a. Pour encadrer un quotient x/y de nombres positifs, on multiplie x par l’inverse de y."
+      },
+      {
+       "type": "exemple",
+       "title": "Encadrer un quotient",
+       "text": "On donne 6 < x < 8 et 2 < y < 4. Encadre x/y.",
+       "items": [
+        "Inverse : 1/4 < 1/y < 1/2.",
+        "On multiplie membre à membre des nombres positifs : 6 × 1/4 < x/y < 8 × 1/2.",
+        "1,5 < x/y < 4."
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Encadrer une racine carrée de plus en plus finement",
+       "items": [
+        "Cherche les deux carrés parfaits entre lesquels se trouve le nombre. Tu obtiens deux entiers consécutifs.",
+        "Teste les carrés des nombres à une décimale : c’est l’encadrement d’ordre 1.",
+        "Recommence avec deux décimales, puis avec trois : ce sont les encadrements d’ordre 2 et d’ordre 3.",
+        "Pour l’arrondi, garde la borne la plus proche du nombre."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Encadrer √30",
+       "rows": [
+        [
+         "Ordre",
+         "Carrés utiles",
+         "Encadrement"
+        ],
+        [
+         "Entiers",
+         "25 < 30 < 36",
+         "5 < √30 < 6"
+        ],
+        [
+         "1",
+         "5,4² = 29,16 ; 5,5² = 30,25",
+         "5,4 < √30 < 5,5"
+        ],
+        [
+         "2",
+         "5,47² = 29,9209 ; 5,48² = 30,0304",
+         "5,47 < √30 < 5,48"
+        ],
+        [
+         "3",
+         "5,477² = 29,997529 ; 5,478² = 30,008484",
+         "5,477 < √30 < 5,478"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Donner un arrondi",
+       "text": "Utilise 5,477 < √30 < 5,478. Donne les arrondis d’ordre 1 et d’ordre 2 de √30.",
+       "items": [
+        "Ordre 1 : √30 est plus proche de 5,5 que de 5,4. L’arrondi est 5,5.",
+        "Ordre 2 : √30 est plus proche de 5,48 que de 5,47. L’arrondi est 5,48."
+       ]
+      },
+      {
        "type": "attention",
-       "text": "On ne soustrait jamais deux encadrements membre à membre. Dans le premier exemple, 5 − 2 = 3 et 6 − 4 = 2 donneraient « 3 < 2 », ce qui est absurde."
+       "text": "On ne soustrait jamais deux encadrements membre à membre. Avec 5 < x < 6 et 2 < y < 4, on aurait 5 − 2 = 3 et 6 − 4 = 2 donneraient « 3 < 2 », ce qui est absurde."
       }
      ]
     },
     {
-     "title": "Pourcentages et variations",
+     "title": "Pour aller plus loin : pourcentages et variations",
      "blocks": [
       {
        "type": "formule",
@@ -2635,7 +3260,7 @@
    "retenir": [
     "Les multiplications et les divisions passent avant les additions et les soustractions.",
     "Un crochet tourné vers l’intérieur comprend la borne ; tourné vers l’extérieur, il l’exclut.",
-    "|a − b| est la distance entre a et b ; elle est toujours positive ou nulle.",
+    "On compare deux nombres positifs avec leurs carrés, ou avec le signe de leur différence.",
     "Multiplier une inégalité par un nombre négatif change son sens.",
     "Une hausse de t % suivie d’une baisse de t % ne ramène pas au prix de départ."
    ],
@@ -2699,10 +3324,10 @@
      "id": "calcul-numerique-4",
      "niveau": 1,
      "kind": "gap",
-     "text": "Quelle est la distance entre −7 et 5 sur une droite graduée d’unité 1 ?",
-     "points": 1,
-     "answer": "12",
-     "feedback": "|−7 − 5| = |−12| = 12."
+     "text": "Quel est le centre de l’intervalle [−8 ; 14] ?",
+     "answer": "3",
+     "feedback": "Le centre est la demi-somme des bornes : (−8 + 14)/2 = 6/2 = 3.",
+     "points": 1
     },
     {
      "id": "calcul-numerique-5",
@@ -2808,6 +3433,39 @@
       "1 012,5 < L × l < 1 045,5, en m².",
       "L’aire est supérieure à 1 012,5 m², donc l’agriculteur a raison."
      ]
+    },
+    {
+     "id": "calcul-numerique-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "On donne 2 < x < 5. Quel encadrement de l’inverse de x en déduit-on ?",
+     "options": [
+      "0,5 < 1/x < 0,2",
+      "−0,5 < 1/x < −0,2",
+      "2 < 1/x < 5",
+      "0,2 < 1/x < 0,5"
+     ],
+     "answer": 3,
+     "feedback": "Les nombres sont strictement positifs : passer à l’inverse change l’ordre. 1/5 < 1/x < 1/2.",
+     "points": 2
+    },
+    {
+     "id": "calcul-numerique-15",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "n est l’entier tel que n < √70 < n + 1. Combien vaut n ?",
+     "answer": "8",
+     "feedback": "8² = 64 et 9² = 81. Comme 64 < 70 < 81, on a 8 < √70 < 9.",
+     "points": 2
+    },
+    {
+     "id": "calcul-numerique-16",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "On donne 3,605² ≈ 12,996 et 3,606² ≈ 13,003. Quel est l’arrondi d’ordre 2 de √13 ?",
+     "answer": "3,61",
+     "feedback": "3,605 < √13 < 3,606. √13 est donc plus proche de 3,61 que de 3,60.",
+     "points": 2
     }
    ],
    "evaluation": {
@@ -2867,16 +3525,16 @@
      "contenu": "un angle inscrit, un angle au centre et l’arc qu’ils interceptent"
     },
     {
-     "verbe": "Calculer",
-     "contenu": "la mesure d’un angle inscrit à partir de l’angle au centre"
+     "verbe": "Associer",
+     "contenu": "à un angle inscrit l’angle au centre correspondant"
     },
     {
-     "verbe": "Comparer",
-     "contenu": "deux angles inscrits qui interceptent le même arc"
+     "verbe": "Calculer",
+     "contenu": "la mesure d’un angle inscrit à partir de l’angle au centre, et inversement"
     },
     {
      "verbe": "Justifier",
-     "contenu": "une mesure d’angle dans un quadrilatère ou un polygone inscrit dans un cercle"
+     "contenu": "que deux angles inscrits ont la même mesure"
     }
    ],
    "situation": "Dans une salle de spectacle d’Abidjan, les sièges d’une rangée sont placés sur un arc de cercle. Les deux bords de la scène sont sur le même cercle. Mariam change de siège dans la rangée et remarque qu’elle voit la scène sous le même angle. Est-ce un hasard ?",
@@ -3005,13 +3663,33 @@
        "text": "Le demi-cercle est un cas particulier. Si [AB] est un diamètre, l’angle au centre est plat et mesure 180°. L’angle inscrit mesure donc 90° : tu retrouves le triangle rectangle inscrit dans un cercle."
       },
       {
+       "type": "methode",
+       "title": "Justifier l’égalité de deux angles inscrits",
+       "items": [
+        "Vérifie que les deux sommets et les extrémités de l’arc sont sur le même cercle.",
+        "Nomme l’arc intercepté par chaque angle.",
+        "Si c’est le même arc, conclus que les deux angles ont la même mesure.",
+        "Pour passer au centre, cherche l’angle au centre qui intercepte ce même arc : c’est l’angle au centre associé."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Trouver l’angle associé",
+       "text": "A, B et C sont sur un cercle de centre O. Le triangle ABC a trois angles aigus et l’angle ACB mesure 52°. Quel angle au centre lui est associé ? Combien mesure-t-il ?",
+       "items": [
+        "L’angle ACB intercepte le petit arc AB.",
+        "L’angle au centre associé est AOB : il intercepte le même arc.",
+        "AOB = 2 × 52° = 104°."
+       ]
+      },
+      {
        "type": "attention",
        "text": "Ne double pas l’angle au centre. C’est l’angle au centre qui est le double de l’angle inscrit."
       }
      ]
     },
     {
-     "title": "Quadrilatères et polygones inscrits",
+     "title": "Pour aller plus loin : quadrilatères et polygones inscrits",
      "blocks": [
       {
        "type": "p",
@@ -3162,8 +3840,7 @@
     "Le sommet d’un angle inscrit est sur le cercle ; celui d’un angle au centre est au centre.",
     "Un angle inscrit mesure la moitié de l’angle au centre qui intercepte le même arc.",
     "Deux angles inscrits qui interceptent le même arc sont égaux.",
-    "Un angle inscrit qui intercepte un demi-cercle est droit.",
-    "Dans un quadrilatère convexe inscrit, les angles opposés totalisent 180°."
+    "Un angle inscrit qui intercepte un demi-cercle est droit."
    ],
    "glossaire": [
     {
@@ -3245,28 +3922,28 @@
      "id": "angles-inscrits-6",
      "niveau": 2,
      "kind": "gap",
-     "text": "Un quadrilatère convexe ABCD est inscrit dans un cercle. L’angle A mesure 63°. Combien de degrés mesure l’angle C ?",
-     "points": 1,
-     "answer": "117",
-     "feedback": "A et C sont opposés, donc supplémentaires : 180 − 63 = 117."
+     "text": "A, B, M et N sont sur un cercle de centre O. M et N sont sur le grand arc AB. L’angle AOB mesure 76°. Combien de degrés mesure l’angle ANB ?",
+     "answer": "38",
+     "feedback": "L’angle inscrit ANB et l’angle au centre AOB interceptent le même petit arc AB : ANB = 76 ÷ 2 = 38°.",
+     "points": 2
     },
     {
      "id": "angles-inscrits-7",
      "niveau": 2,
      "kind": "gap",
-     "text": "Un polygone régulier a 9 côtés. Combien de degrés mesure l’angle au centre entre deux sommets voisins ?",
-     "points": 1,
-     "answer": "40",
-     "feedback": "Le tour complet est partagé en 9 angles égaux : 360 ÷ 9 = 40."
+     "text": "[AB] est un diamètre d’un cercle de centre O et C est un autre point du cercle. L’angle ABC mesure 28°. Combien de degrés mesure l’angle au centre AOC ?",
+     "answer": "56",
+     "feedback": "ABC est un angle inscrit qui intercepte le petit arc AC. L’angle au centre AOC intercepte le même arc : il mesure 2 × 28 = 56°.",
+     "points": 2
     },
     {
      "id": "angles-inscrits-8",
      "niveau": 2,
      "kind": "boolean",
-     "text": "Un quadrilatère convexe inscrit dans un cercle peut avoir deux angles opposés de 70° et 100°.",
-     "points": 1,
+     "text": "Dans un cercle, un angle dont le sommet est le milieu d’un rayon est un angle inscrit.",
      "answer": 1,
-     "feedback": "70 + 100 = 170. Deux angles opposés d’un quadrilatère inscrit doivent totaliser 180°."
+     "feedback": "Le sommet d’un angle inscrit est sur le cercle. Le milieu d’un rayon est à l’intérieur du cercle.",
+     "points": 2
     },
     {
      "id": "angles-inscrits-9",
@@ -3297,16 +3974,16 @@
      "id": "angles-inscrits-11",
      "niveau": 3,
      "kind": "choice",
-     "text": "A, B et D sont sur un cercle de centre O. L’angle AOB mesure 130° et D est sur le petit arc AB. Combien mesure l’angle ADB ?",
-     "points": 2,
+     "text": "A, B et C sont sur un cercle de centre O. C est sur le grand arc AB et l’angle OAB mesure 35°. Combien mesure l’angle ACB ?",
      "options": [
-      "65°",
-      "50°",
-      "230°",
-      "115°"
+      "35°",
+      "55°",
+      "70°",
+      "110°"
      ],
-     "answer": 3,
-     "feedback": "L’angle ADB intercepte le grand arc AB. L’angle au centre correspondant mesure 360 − 130 = 230°, et 230 ÷ 2 = 115."
+     "answer": 1,
+     "feedback": "OA = OB, donc l’angle AOB mesure 180 − 2 × 35 = 110°. L’angle inscrit ACB en est la moitié : 55°.",
+     "points": 2
     },
     {
      "id": "angles-inscrits-12",
@@ -3385,19 +4062,27 @@
    "habiletes": [
     {
      "verbe": "Reconnaître",
-     "contenu": "deux vecteurs égaux ou opposés"
+     "contenu": "deux vecteurs égaux, opposés, colinéaires ou orthogonaux"
     },
     {
      "verbe": "Construire",
-     "contenu": "la somme de deux vecteurs et le produit d’un vecteur par un nombre"
+     "contenu": "une somme, une différence et le produit d’un vecteur par un nombre"
     },
     {
      "verbe": "Utiliser",
-     "contenu": "l’égalité de Chasles"
+     "contenu": "l’égalité de Chasles et les règles de calcul"
+    },
+    {
+     "verbe": "Reconnaître",
+     "contenu": "un vecteur directeur d’une droite"
+    },
+    {
+     "verbe": "Traduire",
+     "contenu": "une propriété de la figure par une égalité de vecteurs, et inversement"
     },
     {
      "verbe": "Démontrer",
-     "contenu": "un parallélisme, un alignement ou une position de milieu avec des vecteurs colinéaires"
+     "contenu": "un parallélisme, un alignement ou une position de milieu"
     }
    ],
    "situation": "Un drone livre des médicaments près de Touba. Il part du dispensaire A, va en B, puis en C. Au retour, le pilote veut un seul déplacement de A à C. Il lui faut une direction, un sens et une longueur. Comment additionner deux déplacements sans se tromper ?",
@@ -3531,6 +4216,21 @@
        ]
       },
       {
+       "type": "propriete",
+       "title": "Différence de deux vecteurs",
+       "text": "Soustraire un vecteur, c’est ajouter son opposé. Pour tous points A, B et C : vecteur AB − vecteur AC = vecteur AB + vecteur CA = vecteur CB."
+      },
+      {
+       "type": "exemple",
+       "title": "Somme de trois vecteurs",
+       "text": "Simplifie S = vecteur CD + vecteur AB + vecteur BC.",
+       "items": [
+        "On change l’ordre : S = vecteur AB + vecteur BC + vecteur CD.",
+        "Vecteur AB + vecteur BC = vecteur AC.",
+        "S = vecteur AC + vecteur CD = vecteur AD."
+       ]
+      },
+      {
        "type": "attention",
        "text": "Vecteur AB + vecteur BC = vecteur AC est toujours vrai, mais AB + BC = AC, avec des longueurs, est vrai seulement si B est sur le segment [AC]."
       }
@@ -3543,6 +4243,29 @@
        "type": "definition",
        "title": "Produit d’un vecteur par un nombre",
        "text": "Si k > 0, le vecteur k × vecteur AB a la même direction et le même sens que le vecteur AB, et sa longueur vaut k × AB. Si k < 0, il est de sens contraire et sa longueur vaut −k × AB."
+      },
+      {
+       "type": "propriete",
+       "title": "Règles de calcul",
+       "text": "Pour tous nombres k et k’ : k(vecteur AB + vecteur CD) = k vecteur AB + k vecteur CD ; (k + k’) vecteur AB = k vecteur AB + k’ vecteur AB ; k(k’ vecteur AB) = (k × k’) vecteur AB."
+      },
+      {
+       "type": "methode",
+       "title": "Construire le point M tel que vecteur AM = k vecteur AB",
+       "items": [
+        "M est sur la droite (AB).",
+        "Si k > 0, place M du même côté que B par rapport à A. Si k < 0, place M de l’autre côté de A.",
+        "La longueur AM est k × AB si k > 0, et −k × AB si k < 0. Reporte-la à partir de A."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Deux constructions",
+       "text": "AB = 4 cm. Place M tel que vecteur AM = 3/2 vecteur AB, et N tel que vecteur AN = −1/2 vecteur AB.",
+       "items": [
+        "M est du côté de B et AM = 1,5 × 4 = 6 cm. M dépasse donc B de 2 cm.",
+        "N est de l’autre côté de A et AN = 0,5 × 4 = 2 cm."
+       ]
       },
       {
        "type": "definition",
@@ -3641,6 +4364,64 @@
       {
        "type": "attention",
        "text": "Deux vecteurs colinéaires n’ont pas forcément le même sens ni la même longueur. Vecteurs égaux implique colinéaires, mais la réciproque est fausse."
+      }
+     ]
+    },
+    {
+     "title": "Vecteurs directeurs et vecteurs orthogonaux",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Vecteur directeur d’une droite",
+       "text": "Un vecteur directeur d’une droite est un vecteur non nul qui a la même direction que cette droite. Si A et B sont deux points distincts d’une droite, le vecteur AB en est un vecteur directeur."
+      },
+      {
+       "type": "definition",
+       "title": "Vecteurs orthogonaux",
+       "text": "Deux vecteurs non nuls sont orthogonaux si leurs directions sont perpendiculaires. Dire que les vecteurs AB et CD sont orthogonaux revient à dire que les droites (AB) et (CD) sont perpendiculaires."
+      },
+      {
+       "type": "tableau",
+       "title": "Passer de la géométrie aux vecteurs",
+       "rows": [
+        [
+         "Ce que l’on sait sur la figure",
+         "Égalité ou propriété des vecteurs"
+        ],
+        [
+         "I est le milieu de [AB]",
+         "vecteur AI = vecteur IB"
+        ],
+        [
+         "ABCD est un parallélogramme",
+         "vecteur AB = vecteur DC"
+        ],
+        [
+         "A, B et C sont alignés",
+         "vecteurs AB et AC colinéaires"
+        ],
+        [
+         "(AB) est parallèle à (CD)",
+         "vecteurs AB et CD colinéaires"
+        ],
+        [
+         "(AB) est perpendiculaire à (CD)",
+         "vecteurs AB et CD orthogonaux"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Lire une figure",
+       "text": "ABCD est un rectangle de centre O. Cite un vecteur directeur de la droite (BD) autre que le vecteur BD, puis deux vecteurs orthogonaux.",
+       "items": [
+        "O est sur (BD) et O est distinct de B : le vecteur BO est un vecteur directeur de (BD).",
+        "Les côtés [AB] et [AD] sont perpendiculaires : les vecteurs AB et AD sont orthogonaux."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une droite a une infinité de vecteurs directeurs. Ils sont tous colinéaires, mais ils n’ont pas tous le même sens ni la même longueur."
       }
      ]
     }
@@ -3823,6 +4604,39 @@
       "Ainsi vecteur AF = vecteur EC.",
       "C n’est pas sur la droite (AB), donc A, F, C et E ne sont pas alignés. AFCE est un parallélogramme."
      ]
+    },
+    {
+     "id": "vecteurs-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "À quoi est égale la différence vecteur PQ − vecteur PR ?",
+     "options": [
+      "Vecteur QR",
+      "Vecteur PQ",
+      "Vecteur RQ",
+      "Vecteur RP"
+     ],
+     "answer": 2,
+     "feedback": "On ajoute l’opposé : vecteur PQ + vecteur RP = vecteur RP + vecteur PQ = vecteur RQ.",
+     "points": 2
+    },
+    {
+     "id": "vecteurs-15",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "AB = 6 cm et M est le point tel que vecteur AM = −1/3 vecteur AB. Combien mesure MB en cm ?",
+     "answer": "8",
+     "feedback": "AM = 1/3 × 6 = 2 cm et M est de l’autre côté de A par rapport à B. Donc MB = 2 + 6 = 8 cm.",
+     "points": 2
+    },
+    {
+     "id": "vecteurs-16",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "ABCD est un losange de centre O. Les vecteurs OA et OB sont orthogonaux.",
+     "answer": 0,
+     "feedback": "Les diagonales d’un losange sont perpendiculaires. Les droites (OA) et (OB) le sont donc aussi.",
+     "points": 1
     }
    ],
    "evaluation": {
@@ -4054,6 +4868,10 @@
         "Les deux conditions doivent être vraies : 2 < x ≤ 5.",
         "L’ensemble des solutions est ]2 ; 5], l’intersection de ]2 ; +∞[ et de ]−∞ ; 5]."
        ]
+      },
+      {
+       "type": "p",
+       "text": "Pour représenter les solutions d’une inéquation, trace une droite graduée, place la borne avec un crochet dans le bon sens et surligne les nombres qui conviennent. Pour un système, surligne les deux ensembles de couleurs différentes : la partie commune est l’ensemble des solutions."
       },
       {
        "type": "attention",
@@ -4362,16 +5180,24 @@
      "contenu": "une pyramide régulière et un cône de révolution"
     },
     {
-     "verbe": "Calculer",
-     "contenu": "une longueur, une aire latérale et un volume"
+     "verbe": "Construire",
+     "contenu": "leur patron, avec l’angle du secteur pour un cône"
     },
     {
-     "verbe": "Déterminer",
-     "contenu": "l’angle du secteur obtenu en développant un cône"
+     "verbe": "Calculer",
+     "contenu": "une longueur, une aire latérale, une aire totale et un volume"
     },
     {
      "verbe": "Utiliser",
      "contenu": "le coefficient de réduction d’une section parallèle à la base"
+    },
+    {
+     "verbe": "Calculer",
+     "contenu": "l’aire latérale et le volume d’un tronc"
+    },
+    {
+     "verbe": "Extraire",
+     "contenu": "une figure plane d’un solide"
     }
    ],
    "situation": "Une artisane de Katiola façonne une jarre en forme de cône, pointe en bas, de 30 cm de profondeur. Elle la remplit d’eau jusqu’à 15 cm de la pointe, à mi-hauteur. Son apprentie pense que la jarre est à moitié pleine. En réalité, elle est loin de l’être. Pourquoi ?",
@@ -4676,6 +5502,123 @@
        "text": "La distance h’ se mesure depuis le sommet, pas depuis la base."
       }
      ]
+    },
+    {
+     "title": "Patrons, aires totales et troncs",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Construire le patron d’une pyramide régulière à base carrée",
+       "items": [
+        "Trace le carré ABCD de la base et son centre O.",
+        "Dans la pyramide, chaque face latérale est un triangle isocèle. Sa hauteur est l’apothème.",
+        "Trace les médiatrices des côtés du carré. Elles passent toutes par O.",
+        "Sur chacune, à l’extérieur du carré, reporte l’apothème à partir du milieu du côté. Tu obtiens le sommet d’une face.",
+        "Joins chaque sommet aux deux extrémités du côté."
+       ]
+      },
+      {
+       "type": "figure",
+       "text": "Patron d’une pyramide régulière dont la base ABCD a 6 cm de côté et dont l’apothème mesure 5 cm. E, F, G et H se rejoignent au sommet quand on plie. Les droites (EG) et (FH) passent par le centre O.",
+       "figure": {
+        "kind": "geometrie",
+        "points": {
+         "A": [
+          0,
+          0
+         ],
+         "B": [
+          6,
+          0
+         ],
+         "C": [
+          6,
+          6
+         ],
+         "D": [
+          0,
+          6
+         ],
+         "O": [
+          3,
+          3
+         ],
+         "E": [
+          3,
+          -5
+         ],
+         "F": [
+          11,
+          3
+         ],
+         "G": [
+          3,
+          11
+         ],
+         "H": [
+          -5,
+          3
+         ]
+        },
+        "segments": [
+         "AB",
+         "BC",
+         "CD",
+         "DA",
+         "AE",
+         "EB",
+         "BF",
+         "FC",
+         "CG",
+         "GD",
+         "DH",
+         "HA",
+         "EG",
+         "FH"
+        ]
+       }
+      },
+      {
+       "type": "formule",
+       "title": "Aire totale",
+       "text": "Aire totale = aire latérale + aire de la base",
+       "items": [
+        "Pour un cône de révolution : π × r × g + π × r²"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Peindre une pyramide et un cône",
+       "text": "Calcule l’aire totale d’une pyramide régulière à base carrée de côté 6 cm et d’apothème 5 cm, puis celle d’un cône de rayon 3 cm et de génératrice 5 cm.",
+       "items": [
+        "Pyramide : aire latérale 24 × 5 ÷ 2 = 60 cm², base 6² = 36 cm². Total : 96 cm².",
+        "Cône : aire latérale π × 3 × 5 = 15π cm², base 9π cm². Total : 24π cm², soit environ 75,4 cm²."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Aire latérale d’un tronc",
+       "text": "Un cône de rayon 6 cm et de génératrice 10 cm est coupé à mi-hauteur par un plan parallèle à la base. Calcule l’aire latérale du tronc.",
+       "items": [
+        "Grand cône : π × 6 × 10 = 60π cm².",
+        "k = 1/2, donc l’aire latérale du petit cône est 60π × 1/4 = 15π cm².",
+        "Tronc : 60π − 15π = 45π cm², soit environ 141,4 cm²."
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Extraire une figure plane d’un solide",
+       "items": [
+        "Repère le triangle qui contient la longueur cherchée, par exemple SOM ou SOA.",
+        "Redessine-le seul, en vraie forme, avec son angle droit.",
+        "Reporte les longueurs connues, puis utilise Pythagore, Thalès ou la trigonométrie."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "L’aire latérale d’un tronc ne contient ni le dessus ni le dessous. Pour une aire totale, ajoute les deux disques ou les deux polygones."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -4850,6 +5793,39 @@
       "2 litres = 2 000 cm³ et 2 000 ÷ 125,6 ≈ 15,9.",
       "On peut remplir 15 cornets au maximum."
      ]
+    },
+    {
+     "id": "pyramides-cones-14",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Un cône a un rayon de 5 cm et une génératrice de 13 cm. Son aire totale, base comprise, s’écrit nπ cm². Combien vaut n ?",
+     "answer": "90",
+     "feedback": "Aire latérale : π × 5 × 13 = 65π. Aire de la base : 25π. Total : 90π cm².",
+     "points": 2
+    },
+    {
+     "id": "pyramides-cones-15",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Une pyramide régulière a une aire latérale de 80 cm². On la coupe à mi-hauteur par un plan parallèle à la base. Quelle est, en cm², l’aire latérale du tronc obtenu ?",
+     "answer": "60",
+     "feedback": "La petite pyramide a une aire latérale de 80 × (1/2)² = 20 cm². Le tronc a donc 80 − 20 = 60 cm².",
+     "points": 2
+    },
+    {
+     "id": "pyramides-cones-16",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Combien de triangles isocèles superposables trouve-t-on dans le patron d’une pyramide régulière dont la base est un pentagone ?",
+     "options": [
+      "4",
+      "5",
+      "6",
+      "10"
+     ],
+     "answer": 1,
+     "feedback": "Chaque côté de la base porte une face latérale. Un pentagone a 5 côtés, donc le patron a 5 triangles et un pentagone.",
+     "points": 2
     }
    ],
    "evaluation": {
@@ -4908,19 +5884,27 @@
    "habiletes": [
     {
      "verbe": "Organiser",
-     "contenu": "des données dans un tableau d’effectifs, de fréquences ou de classes"
+     "contenu": "des données dans un tableau, avec des classes de même amplitude"
     },
     {
      "verbe": "Calculer",
-     "contenu": "une fréquence, un effectif cumulé et une moyenne pondérée"
+     "contenu": "une fréquence, un effectif cumulé, une fréquence cumulée et une moyenne"
     },
     {
      "verbe": "Déterminer",
      "contenu": "un mode, une médiane, une classe modale et une classe médiane"
     },
     {
-     "verbe": "Lire et construire",
-     "contenu": "un diagramme"
+     "verbe": "Construire",
+     "contenu": "un diagramme ou un polygone cumulé"
+    },
+    {
+     "verbe": "Lire",
+     "contenu": "un graphique pour retrouver un tableau ou une médiane"
+    },
+    {
+     "verbe": "Interpréter",
+     "contenu": "un résultat dans son contexte"
     }
    ],
    "situation": "Près d’Agboville, une éleveuse pèse ses 40 agoutis avant de fixer ses prix. Un acheteur retient la masse la plus fréquente. Un autre veut la masse qui partage l’élevage en deux groupes de même taille. Le vétérinaire demande la moyenne. Parlent-ils du même nombre ? Les données du chapitre sont fictives.",
@@ -5229,6 +6213,119 @@
        "text": "Avec des classes, la moyenne et la médiane sont des estimations. La réponse à la recherche de la classe modale est un intervalle, pas un effectif."
       }
      ]
+    },
+    {
+     "title": "Regrouper, cumuler et lire un graphique",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Regrouper des données en classes de même amplitude",
+       "items": [
+        "Repère la plus petite et la plus grande valeur.",
+        "Choisis une amplitude simple, par exemple 5 ou 10, et écris les classes qui se suivent.",
+        "Range chaque valeur dans une seule classe. La borne de droite passe dans la classe suivante.",
+        "Contrôle que la somme des effectifs est l’effectif total."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Vingt temps de trajet",
+       "text": "Données fictives, en minutes : 12, 7, 18, 25, 9, 14, 21, 16, 28, 11, 5, 19, 23, 15, 13, 8, 26, 17, 10, 22. Regroupe-les en classes d’amplitude 10 à partir de 0.",
+       "items": [
+        "[0 ; 10[ : 7, 9, 5 et 8, soit 4 valeurs.",
+        "[10 ; 20[ : 12, 18, 14, 16, 11, 19, 15, 13, 17 et 10, soit 10 valeurs.",
+        "[20 ; 30[ : 25, 21, 28, 23, 26 et 22, soit 6 valeurs.",
+        "Contrôle : 4 + 10 + 6 = 20."
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Fréquence cumulée croissante",
+       "text": "La fréquence cumulée croissante d’une valeur, ou d’une classe, est la somme de sa fréquence et de toutes les fréquences qui la précèdent. La dernière vaut 1, ou 100 %."
+      },
+      {
+       "type": "methode",
+       "title": "Tracer un polygone cumulé et lire la médiane",
+       "items": [
+        "Place un premier point : la borne inférieure de la première classe, avec l’ordonnée 0.",
+        "Pour chaque classe, place le point dont l’abscisse est la borne supérieure et l’ordonnée l’effectif cumulé ou la fréquence cumulée.",
+        "Relie les points par des segments.",
+        "Pars de la moitié de l’effectif total, ou de 50 %, rejoins le polygone, puis lis l’abscisse : c’est la médiane."
+       ]
+      },
+      {
+       "type": "figure",
+       "text": "Polygone des fréquences cumulées croissantes des masses de 40 agoutis (données fictives). Il passe par (2 ; 0), (3 ; 15), (4 ; 40), (5 ; 80) et (6 ; 100). On atteint 50 % pour 4,25 kg.",
+       "figure": {
+        "kind": "courbe",
+        "x": "Masse (kg)",
+        "y": "Fréquence cumulée (%)",
+        "curves": [
+         {
+          "label": "fréquences cumulées croissantes",
+          "points": [
+           [
+            2,
+            0
+           ],
+           [
+            3,
+            15
+           ],
+           [
+            4,
+            40
+           ],
+           [
+            5,
+            80
+           ],
+           [
+            6,
+            100
+           ]
+          ]
+         },
+         {
+          "label": "50 %",
+          "points": [
+           [
+            2,
+            50
+           ],
+           [
+            4.25,
+            50
+           ],
+           [
+            4.25,
+            0
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "type": "exemple",
+       "title": "D’un diagramme circulaire à un tableau",
+       "text": "200 élèves ont choisi une activité (données fictives). Les secteurs mesurent 144° pour le football, 126° pour la danse et 90° pour les échecs. Retrouve les effectifs.",
+       "items": [
+        "360° représentent 200 élèves.",
+        "Football : 200 × 144/360 = 80 élèves, soit 40 %.",
+        "Danse : 200 × 126/360 = 70 élèves, soit 35 %.",
+        "Échecs : 200 × 90/360 = 50 élèves, soit 25 %. Contrôle : 80 + 70 + 50 = 200."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Interpréter, c’est écrire une phrase avec l’unité et le contexte. Une médiane de 4,25 kg signifie : environ la moitié des agoutis pèsent moins de 4,25 kg, et environ la moitié pèsent plus."
+      },
+      {
+       "type": "attention",
+       "text": "Un polygone cumulé ne descend jamais. S’il descend, tu as placé les effectifs au lieu des effectifs cumulés."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -5403,6 +6500,39 @@
       "Ces deux valeurs sont 2, donc la médiane est 2.",
       "Au moins 3 livres : 6 + 4 + 2 = 12 jeunes, soit 12 ÷ 30 = 0,4 = 40 %."
      ]
+    },
+    {
+     "id": "statistique-14",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Un diagramme circulaire représente 120 personnes. Un secteur a un angle de 54°. Combien de personnes représente-t-il ?",
+     "answer": "18",
+     "feedback": "120 × 54/360 = 120 × 0,15 = 18 personnes.",
+     "points": 2
+    },
+    {
+     "id": "statistique-15",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Des durées ont pour fréquences 20 % dans [0 ; 10[, 35 % dans [10 ; 20[, 30 % dans [20 ; 30[ et 15 % dans [30 ; 40[. Quelle est, en pourcentage, la fréquence cumulée croissante de la classe [20 ; 30[ ? Écris seulement le nombre.",
+     "answer": "85",
+     "feedback": "On ajoute la fréquence de la classe et celles des classes précédentes : 20 + 35 + 30 = 85.",
+     "points": 2
+    },
+    {
+     "id": "statistique-16",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "La médiane des salaires d’une entreprise fictive est 90 000 F. Quelle phrase interprète ce résultat ?",
+     "options": [
+      "Au moins la moitié des salariés gagnent 90 000 F ou moins",
+      "Tous les salariés gagnent à peu près 90 000 F",
+      "90 000 F est le salaire que l’on rencontre le plus souvent",
+      "La somme des salaires divisée par le nombre de salariés vaut 90 000 F"
+     ],
+     "answer": 0,
+     "feedback": "La médiane partage la série en deux moitiés. Le salaire le plus fréquent est le mode, et le partage égal de la somme donne la moyenne.",
+     "points": 2
     }
    ],
    "evaluation": {
@@ -5463,8 +6593,12 @@
    ],
    "habiletes": [
     {
-     "verbe": "Calculer",
-     "contenu": "les coordonnées d’un vecteur, d’une somme et d’un milieu"
+     "verbe": "Reconnaître",
+     "contenu": "un repère quelconque, orthogonal ou orthonormé"
+    },
+    {
+     "verbe": "Lire",
+     "contenu": "et calculer les coordonnées d’un vecteur, d’une somme et d’un milieu"
     },
     {
      "verbe": "Calculer",
@@ -5472,7 +6606,7 @@
     },
     {
      "verbe": "Démontrer",
-     "contenu": "que deux vecteurs sont colinéaires ou orthogonaux"
+     "contenu": "un alignement, un parallélisme ou une perpendicularité avec des coordonnées"
     },
     {
      "verbe": "Déterminer",
@@ -5487,6 +6621,42 @@
       {
        "type": "p",
        "text": "Le plan est muni d’un repère (O, I, J). Chaque point a deux coordonnées : l’abscisse, lue sur l’axe horizontal, puis l’ordonnée, lue sur l’axe vertical. L’ordre est important."
+      },
+      {
+       "type": "tableau",
+       "title": "Trois types de repères (O, I, J)",
+       "rows": [
+        [
+         "Repère",
+         "Axes",
+         "Unités"
+        ],
+        [
+         "Quelconque",
+         "sécants",
+         "différentes ou non"
+        ],
+        [
+         "Orthogonal",
+         "perpendiculaires",
+         "différentes ou non"
+        ],
+        [
+         "Orthonormé",
+         "perpendiculaires",
+         "égales : OI = OJ"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Lire les coordonnées d’un vecteur sur un quadrillage",
+       "items": [
+        "Pars de l’origine de la flèche.",
+        "Compte les unités horizontales jusqu’à l’extrémité : positives vers la droite, négatives vers la gauche.",
+        "Compte les unités verticales : positives vers le haut, négatives vers le bas.",
+        "Écris le couple dans cet ordre. Pour placer un vecteur, fais le même trajet à partir d’un point choisi."
+       ]
       },
       {
        "type": "propriete",
@@ -5647,6 +6817,16 @@
         "Vecteur AB (3 ; 2) et vecteur AC (−2 ; 3).",
         "3 × (−2) + 2 × 3 = −6 + 6 = 0.",
         "Les vecteurs sont orthogonaux, donc l’angle en A est droit."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Droites parallèles, droites perpendiculaires",
+       "text": "Dans un repère orthonormé, A(0 ; 1), B(4 ; 3), C(1 ; −2), D(7 ; 1) et E(2 ; −3). Étudie (AB) et (CD), puis (AB) et (AE).",
+       "items": [
+        "Vecteur AB (4 ; 2) et vecteur CD (6 ; 3) : 4 × 3 − 6 × 2 = 0. Ils sont colinéaires, donc (AB) et (CD) sont parallèles.",
+        "Vecteur AE (2 ; −4) : 4 × 2 + 2 × (−4) = 0. Les vecteurs AB et AE sont orthogonaux.",
+        "Les droites (AB) et (AE) sont donc perpendiculaires."
        ]
       },
       {
@@ -5868,6 +7048,30 @@
       "AB = √(16 + 4) = √20 = 2√5 et AD = √(1 + 4) = √5.",
       "Aire : 2√5 × √5 = 10 unités d’aire."
      ]
+    },
+    {
+     "id": "coordonnees-vecteurs-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Dans un repère orthonormé, A(1 ; 1), B(3 ; 5), C(0 ; 4) et D(4 ; 2). Que peut-on dire des droites (AB) et (CD) ?",
+     "options": [
+      "Elles sont parallèles",
+      "Elles sont confondues",
+      "Elles se coupent sans être perpendiculaires",
+      "Elles sont perpendiculaires"
+     ],
+     "answer": 3,
+     "feedback": "Vecteur AB (2 ; 4) et vecteur CD (4 ; −2). 2 × 4 + 4 × (−2) = 0 : les vecteurs sont orthogonaux.",
+     "points": 2
+    },
+    {
+     "id": "coordonnees-vecteurs-15",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Sur un quadrillage, on va de A à B en avançant de 3 unités vers la gauche et de 2 unités vers le haut. Quelle est l’abscisse du vecteur AB ?",
+     "answer": "−3",
+     "feedback": "Un déplacement vers la gauche correspond à une abscisse négative. Le vecteur AB a pour coordonnées (−3 ; 2).",
+     "points": 1
     }
    ],
    "evaluation": {
@@ -5929,11 +7133,15 @@
     },
     {
      "verbe": "Déterminer",
-     "contenu": "le coefficient directeur et une équation d’une droite"
+     "contenu": "une équation d’une droite avec deux points, ou avec un point et un vecteur directeur"
+    },
+    {
+     "verbe": "Déterminer",
+     "contenu": "un coefficient directeur par le calcul ou sur un quadrillage"
     },
     {
      "verbe": "Tracer",
-     "contenu": "une droite à partir de son équation"
+     "contenu": "une droite à partir d’une équation, ou d’un point et de son coefficient directeur"
     },
     {
      "verbe": "Reconnaître",
@@ -6095,6 +7303,68 @@
         "2y = −3x + 8.",
         "y = −1,5x + 4.",
         "Le coefficient directeur est −1,5 et l’ordonnée à l’origine est 4."
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Équation d’une droite avec un point A et un vecteur directeur u",
+       "items": [
+        "Prends un point M(x ; y) de la droite et écris les coordonnées du vecteur AM.",
+        "M est sur la droite si et seulement si les vecteurs AM et u sont colinéaires.",
+        "Écris le critère de colinéarité, puis réduis l’égalité."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un point et un vecteur directeur",
+       "text": "Trouve une équation de la droite passant par A(1 ; 2) et de vecteur directeur u(2 ; 3).",
+       "items": [
+        "Vecteur AM (x − 1 ; y − 2).",
+        "Colinéarité avec u : (x − 1) × 3 − 2 × (y − 2) = 0.",
+        "3x − 3 − 2y + 4 = 0, donc 3x − 2y + 1 = 0.",
+        "Contrôle avec A : 3 × 1 − 2 × 2 + 1 = 0."
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Tracer une droite avec un point et son coefficient directeur m",
+       "items": [
+        "Place le point connu A.",
+        "Écris m sous la forme d’une fraction : variation verticale sur avancée horizontale.",
+        "À partir de A, avance vers la droite du dénominateur, puis monte ou descends du numérateur, selon le signe.",
+        "Trace la droite passant par A et par le point obtenu."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Tracer, puis lire en sens inverse",
+       "text": "Trace la droite passant par A(0 ; 4) et de coefficient directeur −2/3.",
+       "items": [
+        "On part de A, on avance de 3 vers la droite et on descend de 2 : on arrive en B(3 ; 2).",
+        "On trace (AB).",
+        "Lecture inverse : pour aller de A à B, x augmente de 3 et y diminue de 2, donc m = −2/3."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Signe du coefficient directeur",
+       "rows": [
+        [
+         "Allure de la droite, de gauche à droite",
+         "Signe de m"
+        ],
+        [
+         "elle monte",
+         "m > 0"
+        ],
+        [
+         "elle descend",
+         "m < 0"
+        ],
+        [
+         "elle est parallèle à l’axe des abscisses",
+         "m = 0"
+        ]
        ]
       },
       {
@@ -6368,6 +7638,30 @@
       "Au point commun : 0,5x + 0,5 = −2x + 8, donc 2,5x = 7,5 et x = 3.",
       "y = −2 × 3 + 8 = 2. Le point commun est (3 ; 2)."
      ]
+    },
+    {
+     "id": "equations-droites-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quelle est une équation de la droite qui passe par A(2 ; 1) et qui a pour vecteur directeur u(1 ; 4) ?",
+     "options": [
+      "4x − y − 7 = 0",
+      "x + 4y − 6 = 0",
+      "x − 4y + 2 = 0",
+      "4x + y − 9 = 0"
+     ],
+     "answer": 0,
+     "feedback": "Avec M(x ; y), le vecteur AM (x − 2 ; y − 1) est colinéaire à u : (x − 2) × 4 − 1 × (y − 1) = 0, donc 4x − y − 7 = 0.",
+     "points": 2
+    },
+    {
+     "id": "equations-droites-15",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Une droite passe par A(1 ; 5) et son coefficient directeur est −3/2. Quelle est l’ordonnée du point de cette droite qui a pour abscisse 5 ?",
+     "answer": "−1",
+     "feedback": "x augmente de 4, donc y varie de 4 × (−3/2) = −6. L’ordonnée est 5 − 6 = −1.",
+     "points": 2
     }
    ],
    "evaluation": {
@@ -6427,7 +7721,7 @@
    "habiletes": [
     {
      "verbe": "Reconnaître",
-     "contenu": "une application linéaire, une application affine"
+     "contenu": "une application linéaire ou affine et utiliser les propriétés de linéarité"
     },
     {
      "verbe": "Calculer",
@@ -6435,11 +7729,15 @@
     },
     {
      "verbe": "Déterminer",
-     "contenu": "une application affine connaissant deux nombres et leurs images"
+     "contenu": "une application à partir d’images, d’un graphique ou d’une équation de droite"
     },
     {
      "verbe": "Représenter",
      "contenu": "une application affine et donner son sens de variation"
+    },
+    {
+     "verbe": "Comparer",
+     "contenu": "des images avec le sens de variation"
     },
     {
      "verbe": "Modéliser",
@@ -6494,6 +7792,20 @@
         "f(4) = 4a, donc 4a = 10 et a = 10/4 = 2,5.",
         "f(x) = 2,5x.",
         "f(6) = 2,5 × 6 = 15."
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Propriétés de linéarité",
+       "text": "Si f est linéaire, alors pour tous nombres x, y et k : f(x + y) = f(x) + f(y) et f(kx) = k × f(x)."
+      },
+      {
+       "type": "exemple",
+       "title": "Calculer sans chercher le coefficient",
+       "text": "f est linéaire, f(3) = 7 et f(5) = 35/3. Calcule f(8), puis f(30).",
+       "items": [
+        "f(8) = f(3 + 5) = f(3) + f(5) = 7 + 35/3 = 56/3.",
+        "f(30) = f(10 × 3) = 10 × f(3) = 70."
        ]
       },
       {
@@ -6553,6 +7865,16 @@
        ]
       },
       {
+       "type": "exemple",
+       "title": "À partir d’une équation de droite ou d’un graphique",
+       "text": "La droite d’équation 2x − y + 3 = 0 représente f. Une autre droite passe par (0 ; −1) et (2 ; 5) et représente g. Écris f(x) et g(x).",
+       "items": [
+        "2x − y + 3 = 0 donne y = 2x + 3, donc f(x) = 2x + 3.",
+        "La seconde droite coupe l’axe des ordonnées en (0 ; −1) : b = −1.",
+        "a = (5 − (−1))/(2 − 0) = 3, donc g(x) = 3x − 1."
+       ]
+      },
+      {
        "type": "attention",
        "text": "Avec un terme constant non nul, il n’y a plus proportionnalité. Pour le second taxi, 12 km ne coûtent pas le double de 6 km : 2 800 F au lieu de 3 800 F."
       }
@@ -6565,6 +7887,15 @@
        "type": "propriete",
        "title": "Droite représentative",
        "text": "La représentation graphique de f(x) = ax + b est la droite d’équation y = ax + b. Elle coupe l’axe des ordonnées au point (0 ; b). Si f est linéaire, la droite passe par l’origine."
+      },
+      {
+       "type": "methode",
+       "title": "Représenter une application affine avec deux images",
+       "items": [
+        "Choisis deux nombres et calcule leurs images, ou prends celles que donne l’énoncé.",
+        "Place les deux points correspondants.",
+        "Trace la droite qui passe par ces points. Contrôle avec un troisième nombre."
+       ]
       },
       {
        "type": "tableau",
@@ -6636,6 +7967,16 @@
          }
         ]
        }
+      },
+      {
+       "type": "exemple",
+       "title": "Comparer deux images sans les calculer",
+       "text": "f(x) = −3x + 1. Compare f(√2) et f(1,5).",
+       "items": [
+        "Le coefficient −3 est négatif : f est décroissante, elle change l’ordre.",
+        "√2 ≈ 1,41, donc √2 < 1,5.",
+        "Donc f(√2) > f(1,5)."
+       ]
       },
       {
        "type": "exemple",
@@ -6838,6 +8179,39 @@
       "Avec 7 500 F en B : 1 000x ≤ 7 500 donne x ≤ 7,5, donc 7 séances.",
       "Il faut choisir la salle B, qui permet 7 séances au lieu de 5."
      ]
+    },
+    {
+     "id": "applications-affines-14",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "f est une application linéaire, f(2) = 9 et f(7) = 31,5. Combien vaut f(9) ?",
+     "answer": "40,5",
+     "feedback": "9 = 2 + 7, donc f(9) = f(2) + f(7) = 9 + 31,5 = 40,5.",
+     "points": 2
+    },
+    {
+     "id": "applications-affines-15",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "f est l’application affine f(x) = −5x + 2. Quelle comparaison est vraie ?",
+     "options": [
+      "f(√3) < f(2)",
+      "f(√3) = f(2)",
+      "f(√3) > f(2)",
+      "f(√3) > 2"
+     ],
+     "answer": 2,
+     "feedback": "√3 < 2 et f est décroissante, donc f(√3) > f(2). De plus, f(√3) = 2 − 5√3 est inférieur à 2.",
+     "points": 2
+    },
+    {
+     "id": "applications-affines-16",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "La droite qui représente une application affine f passe par (0 ; 6) et (4 ; −2). Combien vaut f(1) ?",
+     "answer": "4",
+     "feedback": "b = 6 et a = (−2 − 6)/(4 − 0) = −2. Donc f(x) = −2x + 6 et f(1) = 4.",
+     "points": 2
     }
    ],
    "evaluation": {
@@ -6896,8 +8270,8 @@
    ],
    "habiletes": [
     {
-     "verbe": "Vérifier",
-     "contenu": "qu’un couple est solution d’une équation, d’une inéquation ou d’un système"
+     "verbe": "Trouver",
+     "contenu": "et vérifier des couples solutions d’une équation ou d’une inéquation"
     },
     {
      "verbe": "Résoudre",
@@ -6908,8 +8282,12 @@
      "contenu": "les solutions d’une inéquation à deux inconnues"
     },
     {
-     "verbe": "Mettre en système",
-     "contenu": "un problème de la vie courante"
+     "verbe": "Résoudre",
+     "contenu": "graphiquement un système de deux inéquations"
+    },
+    {
+     "verbe": "Mettre",
+     "contenu": "en système un problème de la vie courante"
     }
    ],
    "situation": "Au marché de Ferkessédougou, Salif achète 2 kg de mangues et 3 kg d’oranges pour 2 100 F. Sa voisine achète, aux mêmes prix, 4 kg de mangues et 1 kg d’oranges pour 2 200 F. Aucun des deux ne se rappelle le prix au kilogramme. Peut-on retrouver les deux prix ?",
@@ -6925,6 +8303,26 @@
       {
        "type": "p",
        "text": "L’équation x + y = 10 a une infinité de solutions : (4 ; 6), (10 ; 0), (−1 ; 11)… Dans un repère, les points correspondants forment une droite."
+      },
+      {
+       "type": "methode",
+       "title": "Trouver des couples solutions",
+       "items": [
+        "Choisis une valeur pour l’une des inconnues.",
+        "Remplace-la dans l’équation ou dans l’inéquation, puis résous avec l’autre inconnue.",
+        "Écris le couple dans le bon ordre.",
+        "Recommence avec une autre valeur : tu obtiens un autre couple."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Une équation et une inéquation",
+       "text": "Trouve deux couples solutions de 2x + 5y = 21, puis un couple solution de 2x + 5y < 21.",
+       "items": [
+        "Pour x = 3 : 6 + 5y = 21, donc y = 3. Le couple (3 ; 3) est solution de l’équation.",
+        "Pour y = 1 : 2x + 5 = 21, donc x = 8. Le couple (8 ; 1) est aussi solution.",
+        "Pour l’inéquation, avec x = 3, il faut 5y < 15, donc y < 3. Le couple (3 ; 0) convient."
+       ]
       },
       {
        "type": "definition",
@@ -7015,6 +8413,16 @@
        "type": "propriete",
        "title": "Droites et solutions",
        "text": "Chaque équation du système est représentée par une droite. Si les droites sont sécantes, le système a une solution unique : les coordonnées du point commun. Si elles sont strictement parallèles, il n’a aucune solution. Si elles sont confondues, il en a une infinité."
+      },
+      {
+       "type": "methode",
+       "title": "Résoudre graphiquement un système de deux équations",
+       "items": [
+        "Écris chaque équation sous la forme y = mx + p, si c’est possible.",
+        "Trace les deux droites dans un même repère.",
+        "Lis les coordonnées du point commun, s’il existe.",
+        "Vérifie le couple dans les deux équations."
+       ]
       },
       {
        "type": "figure",
@@ -7130,6 +8538,76 @@
        "text": "Pour un système de deux inéquations, on représente les deux demi-plans. Les solutions sont les couples situés dans leur partie commune."
       },
       {
+       "type": "exemple",
+       "title": "Résoudre graphiquement un système de deux inéquations",
+       "text": "Représente les solutions du système : x + y ≤ 6 et y ≥ x − 2.",
+       "items": [
+        "Frontières : y = −x + 6 et y = x − 2. Elles se coupent en (4 ; 2), car 4 + 2 = 6 et 4 − 2 = 2.",
+        "Test de O(0 ; 0) dans la première : 0 ≤ 6, vrai. On garde le demi-plan qui contient O.",
+        "Test de O dans la seconde : 0 ≥ −2, vrai. On garde aussi le demi-plan qui contient O.",
+        "Les solutions sont les couples de la partie commune, qui contient O, bords compris. Par exemple, (1 ; 3) convient et (5 ; 0) ne convient pas."
+       ]
+      },
+      {
+       "type": "figure",
+       "text": "Les droites frontières y = −x + 6 et y = x − 2 se coupent en (4 ; 2). Les solutions du système sont dans la région située en dessous de la première droite et au-dessus de la seconde. Le point (1 ; 3) est dans cette région.",
+       "figure": {
+        "kind": "courbe",
+        "x": "x",
+        "y": "y",
+        "curves": [
+         {
+          "label": "y = −x + 6",
+          "points": [
+           [
+            -1,
+            7
+           ],
+           [
+            4,
+            2
+           ],
+           [
+            7,
+            -1
+           ]
+          ]
+         },
+         {
+          "label": "y = x − 2",
+          "points": [
+           [
+            -1,
+            -3
+           ],
+           [
+            4,
+            2
+           ],
+           [
+            7,
+            5
+           ]
+          ]
+         },
+         {
+          "label": "(1 ; 3), une solution",
+          "points": [
+           [
+            1,
+            3
+           ],
+           [
+            1,
+            3
+           ]
+          ],
+          "nuage": true
+         }
+        ]
+       }
+      },
+      {
        "type": "attention",
        "text": "Ne teste pas un point situé sur la droite frontière. Si la droite passe par O, choisis un autre point, par exemple (1 ; 0) s’il n’est pas sur la droite."
       }
@@ -7141,7 +8619,7 @@
     "Un couple est solution d’un système s’il vérifie toutes ses conditions.",
     "La substitution remplace une inconnue ; la combinaison l’élimine.",
     "Graphiquement, la solution d’un système d’équations est le point commun aux deux droites.",
-    "Les solutions d’une inéquation à deux inconnues forment un demi-plan."
+    "Les solutions d’une inéquation à deux inconnues forment un demi-plan. Pour un système, on garde la partie commune."
    ],
    "glossaire": [
     {
@@ -7310,6 +8788,30 @@
       "y = 120 − 70 = 50.",
       "Contrôle : 1 500 × 70 + 1 000 × 50 = 105 000 + 50 000 = 155 000 F."
      ]
+    },
+    {
+     "id": "systemes-14",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Le couple (x ; 4) est solution de l’équation 3x + 2y = 23. Combien vaut x ?",
+     "answer": "5",
+     "feedback": "On remplace y par 4 : 3x + 8 = 23, donc 3x = 15 et x = 5.",
+     "points": 1
+    },
+    {
+     "id": "systemes-15",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel couple est solution du système : x + y ≤ 5 et y > 2x ?",
+     "options": [
+      "(3 ; 1)",
+      "(1 ; 3)",
+      "(1 ; 2)",
+      "(2 ; 5)"
+     ],
+     "answer": 1,
+     "feedback": "1 + 3 = 4 ≤ 5 et 3 > 2. Pour (1 ; 2), 2 > 2 est faux ; pour (2 ; 5), 7 ≤ 5 est faux ; pour (3 ; 1), 1 > 6 est faux.",
+     "points": 2
     }
    ],
    "evaluation": {

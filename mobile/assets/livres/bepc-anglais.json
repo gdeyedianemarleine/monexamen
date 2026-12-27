@@ -490,6 +490,14 @@
     {
      "verbe": "Demander",
      "contenu": "de l’aide poliment en classe"
+    },
+    {
+     "verbe": "Commenter",
+     "contenu": "un travail et des résultats scolaires, avec leur condition"
+    },
+    {
+     "verbe": "Évoquer",
+     "contenu": "un souvenir d’école et le sentiment qui l’accompagne"
     }
    ],
    "situation": "C’est la rentrée au lycée de Gagnoa. Le professeur d’anglais demande à chaque élève d’interviewer un camarade sur ses vacances, puis de raconter ses réponses à la classe. Comment poser des questions sur le passé et ordonner le récit ?",
@@ -683,6 +691,97 @@
      ]
     },
     {
+     "title": "Communiquer : le travail et les résultats scolaires",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Le lexique de l’école",
+       "rows": [
+        [
+         "English",
+         "Français",
+         "Example"
+        ],
+        [
+         "a mark",
+         "une note",
+         "She got a good mark in maths."
+        ],
+        [
+         "the average",
+         "la moyenne",
+         "My average is 13 out of 20."
+        ],
+        [
+         "a school report",
+         "un bulletin",
+         "My school report is good."
+        ],
+        [
+         "to pass / to fail an exam",
+         "réussir / rater un examen",
+         "He passed his exam."
+        ],
+        [
+         "hard-working / lazy",
+         "travailleur / paresseux",
+         "Awa is hard-working."
+        ],
+        [
+         "to repeat a class",
+         "redoubler",
+         "He had to repeat the class."
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Dire une condition de réussite",
+       "text": "If + présent simple, will + base verbale : If you work hard, you will pass. Unless signifie « sauf si » : You will fail unless you work."
+      },
+      {
+       "type": "exemple",
+       "title": "Relier un effort et un résultat",
+       "text": "Link with if: « You revise every day. Your marks go up. »",
+       "items": [
+        "La condition vient après if, au présent : If you revise every day",
+        "Le résultat prend will : your marks will go up.",
+        "Answer: If you revise every day, your marks will go up."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Parler d’un souvenir d’école",
+       "rows": [
+        [
+         "Fonction",
+         "In English"
+        ],
+        [
+         "Situer le souvenir",
+         "When I was in primary school, …"
+        ],
+        [
+         "Dire ce que l’on se rappelle",
+         "I remember my first teacher."
+        ],
+        [
+         "Donner un sentiment",
+         "I was proud / ashamed / afraid."
+        ],
+        [
+         "Donner la raison",
+         "I was proud because I got the best mark."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "To pass an exam signifie « réussir un examen ». « Passer un examen » se dit to take an exam ou to sit for an exam."
+      }
+     ]
+    },
+    {
      "title": "Écrire : raconter un souvenir",
      "blocks": [
       {
@@ -718,7 +817,8 @@
     "Verbe régulier : -ed. Verbe irrégulier : une forme à apprendre.",
     "Après did et did not, le verbe reste à la base verbale.",
     "Be n’utilise pas did : Were you at school yesterday?",
-    "Ago se place après la durée : three weeks ago."
+    "Ago se place après la durée : three weeks ago.",
+    "To pass an exam : réussir ; to take an exam : passer l’épreuve."
    ],
    "glossaire": [
     {
@@ -732,6 +832,10 @@
     {
      "mot": "Auxiliaire",
      "sens": "Verbe comme do, did ou be qui aide à former la négation et la question."
+    },
+    {
+     "mot": "School report",
+     "sens": "Bulletin scolaire."
     }
    ],
    "exercices": [
@@ -882,6 +986,39 @@
       "After that, I copied the English lesson for you.",
       "Vérifie : had, gave, corrected, played, lost, copied sont au prétérit ; first, then et after that ordonnent le récit."
      ]
+    },
+    {
+     "id": "anglais-ecole-vacances-14",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "What does « She passed her exam » mean?",
+     "options": [
+      "She was absent.",
+      "She will take it again.",
+      "She is taking it now.",
+      "She succeeded."
+     ],
+     "answer": 3,
+     "feedback": "To pass an exam signifie réussir un examen. Passer un examen se dit to take an exam."
+    },
+    {
+     "id": "anglais-ecole-vacances-15",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complete with one word meaning « sauf si » : You will not improve ___ you do your homework. (six letters)",
+     "answer": "unless",
+     "feedback": "Unless = if … not. Tu ne progresseras pas, sauf si tu fais tes devoirs."
+    },
+    {
+     "id": "anglais-ecole-vacances-16",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Marks out of 20: English 14, maths 10, French 12. The three subjects count the same. What is the average? Write the number in digits.",
+     "answer": "12",
+     "feedback": "14 + 10 + 12 = 36, puis 36 ÷ 3 = 12."
     }
    ],
    "evaluation": {
@@ -952,6 +1089,18 @@
     {
      "verbe": "Exprimer",
      "contenu": "un accord ou un désaccord sur l’égalité des métiers"
+    },
+    {
+     "verbe": "Décrire",
+     "contenu": "la vie d’une femme rurale et ses capacités avec can, could, be able to"
+    },
+    {
+     "verbe": "Rapporter",
+     "contenu": "un énoncé simple au présent"
+    },
+    {
+     "verbe": "Comparer",
+     "contenu": "les droits et devoirs des femmes et des hommes, et défendre l’école des filles"
     }
    ],
    "situation": "Pour une exposition du collège de San-Pédro sur les femmes au travail, Ismaël interviewe la mécanicienne de son quartier. Elle exerce depuis plusieurs années et continue aujourd’hui. Quel temps anglais relie un début passé au présent ?",
@@ -1158,6 +1307,144 @@
      ]
     },
     {
+     "title": "Communiquer : la vie d’une femme rurale",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "A day in the fields",
+       "text": "Mrs Yao lives in a village near Tiassalé. She can grow cassava, rice and vegetables. Before, she could not read, so she was not able to check the prices. Now she can read and count. She says that her work is hard but useful."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique du travail rural",
+       "rows": [
+        [
+         "English",
+         "Français"
+        ],
+        [
+         "a farmer",
+         "un agriculteur, une agricultrice"
+        ],
+        [
+         "to grow / to harvest",
+         "cultiver / récolter"
+        ],
+        [
+         "to fetch water",
+         "aller chercher de l’eau"
+        ],
+        [
+         "firewood",
+         "le bois de chauffage"
+        ],
+        [
+         "crops",
+         "les cultures"
+        ],
+        [
+         "to sell at the market",
+         "vendre au marché"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Dire ce que l’on sait faire",
+       "rows": [
+        [
+         "Temps",
+         "Forme",
+         "Example"
+        ],
+        [
+         "présent",
+         "can / am, is, are able to",
+         "She can drive a tractor."
+        ],
+        [
+         "passé",
+         "could / was, were able to",
+         "At ten, I could swim."
+        ],
+        [
+         "futur",
+         "will be able to",
+         "She will be able to read soon."
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Mettre une capacité au futur",
+       "text": "Put into the future: « Awa can read. »",
+       "items": [
+        "Can n’a pas de forme future.",
+        "On emploie will be able to + base verbale.",
+        "Answer: Awa will be able to read."
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Rapporter une phrase simple",
+       "text": "Après says that, garde le temps et change la personne : « I work hard. » → She says that she works hard."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : droits, devoirs et école des filles",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "In English"
+        ],
+        [
+         "Nommer un droit",
+         "Women have the right to vote."
+        ],
+        [
+         "Nommer un devoir",
+         "Husbands and wives must respect each other."
+        ],
+        [
+         "Comparer à égalité",
+         "Girls are as able as boys."
+        ],
+        [
+         "Dire une différence",
+         "In some places, fewer girls than boys finish school."
+        ],
+        [
+         "Dire l’importance",
+         "It is important to send girls to school."
+        ],
+        [
+         "Donner une conséquence",
+         "If a girl studies, she can choose her job."
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Comparer deux droits",
+       "text": "Compare: « A man can own land. A woman can own land. »",
+       "items": [
+        "Les deux ont le même droit : on choisit l’égalité.",
+        "As + adjectif + as, ou the same … as.",
+        "Answer: Women have the same right to own land as men."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Same se construit avec as : the same rights as men, et non « the same rights than »."
+      }
+     ]
+    },
+    {
      "title": "Écrire : le portrait d’une femme qui travaille",
      "blocks": [
       {
@@ -1189,7 +1476,9 @@
     "For introduit une durée, since un point de départ.",
     "Une date passée terminée demande le prétérit.",
     "Ever sert à interroger sur une expérience, never à la nier.",
-    "Un métier au singulier prend a ou an : She is an engineer."
+    "Un métier au singulier prend a ou an : She is an engineer.",
+    "Can au futur devient will be able to.",
+    "The same … as exprime l’égalité de droits."
    ],
    "glossaire": [
     {
@@ -1203,6 +1492,10 @@
     {
      "mot": "Gender",
      "sens": "Le genre, le fait d’être femme ou homme."
+    },
+    {
+     "mot": "Crop",
+     "sens": "Culture : plante que l’on cultive."
     }
    ],
    "exercices": [
@@ -1351,6 +1644,48 @@
       "How long have you had this workshop? — I have had it for five years.",
       "Vérifie : do + base verbale, did + base verbale, have + participe passé."
      ]
+    },
+    {
+     "id": "anglais-femmes-travail-14",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Which word means « récolter »?",
+     "options": [
+      "to fetch",
+      "to grow",
+      "to harvest",
+      "to cultivate"
+     ],
+     "answer": 2,
+     "feedback": "To harvest = récolter. To grow et to cultivate = cultiver ; to fetch = aller chercher."
+    },
+    {
+     "id": "anglais-femmes-travail-15",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complete with one word: Next year, she will be ___ to drive. (savoir, pouvoir)",
+     "answer": "able",
+     "feedback": "Can n’a pas de futur : on emploie will be able to + base verbale."
+    },
+    {
+     "id": "anglais-femmes-travail-16",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Report in the present with one word: « I grow rice. » → She says that she ___ rice.",
+     "answer": "grows",
+     "feedback": "Le verbe introducteur est au présent : le temps ne change pas. I devient she, donc le verbe prend -s."
+    },
+    {
+     "id": "anglais-femmes-travail-17",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complete with one word: Women have the same rights ___ men.",
+     "answer": "as",
+     "feedback": "The same … as exprime l’égalité."
     }
    ],
    "evaluation": {
@@ -1423,6 +1758,22 @@
     {
      "verbe": "Rédiger",
      "contenu": "un message de voyage"
+    },
+    {
+     "verbe": "Comparer",
+     "contenu": "des moyens de transport et exprimer une préférence"
+    },
+    {
+     "verbe": "Se débrouiller",
+     "contenu": "à l’aéroport avec le lexique du vol"
+    },
+    {
+     "verbe": "Inviter et suggérer",
+     "contenu": "accepter, refuser, exprimer un regret"
+    },
+    {
+     "verbe": "Décrire",
+     "contenu": "un site touristique"
     }
    ],
    "situation": "Pendant les congés de Pâques, Junior rejoint son correspondant à Accra. Il doit écrire un message pour annoncer son itinéraire, ses heures de départ et d’arrivée, et les vêtements qu’il emporte. Comment parler de projets déjà décidés ?",
@@ -1637,6 +1988,167 @@
      ]
     },
     {
+     "title": "Communiquer : choisir un transport et prendre l’avion",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Comparer les transports",
+       "rows": [
+        [
+         "Comparison",
+         "Français"
+        ],
+        [
+         "The plane is faster than the coach.",
+         "L’avion est plus rapide que le car."
+        ],
+        [
+         "The coach is cheaper than the plane.",
+         "Le car est moins cher que l’avion."
+        ],
+        [
+         "The train is not as fast as the plane.",
+         "Le train n’est pas aussi rapide que l’avion."
+        ],
+        [
+         "I prefer the train to the coach.",
+         "Je préfère le train au car."
+        ],
+        [
+         "I like travelling by train.",
+         "J’aime voyager en train."
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique de l’aéroport",
+       "rows": [
+        [
+         "English",
+         "Français"
+        ],
+        [
+         "a flight",
+         "un vol"
+        ],
+        [
+         "the check-in desk",
+         "le comptoir d’enregistrement"
+        ],
+        [
+         "a boarding pass",
+         "une carte d’embarquement"
+        ],
+        [
+         "a passport",
+         "un passeport"
+        ],
+        [
+         "luggage (indénombrable)",
+         "les bagages"
+        ],
+        [
+         "to take off / to land",
+         "décoller / atterrir"
+        ],
+        [
+         "a delay",
+         "un retard"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "À l’enregistrement",
+       "text": "Complete the dialogue at the airport.",
+       "items": [
+        "Officer: Can I see your passport, please? Traveller: Here you are.",
+        "Officer: How many pieces of luggage have you got? Traveller: Just one suitcase.",
+        "Officer: Here is your boarding pass. Your flight takes off at 10:20 a.m.",
+        "Traveller: Thank you very much."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Luggage reste au singulier : My luggage is heavy. Pour compter, on dit two pieces of luggage ou two bags."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : inviter, suggérer, regretter, visiter",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "In English"
+        ],
+        [
+         "Inviter",
+         "Would you like to come to Grand-Bassam with us?"
+        ],
+        [
+         "Accepter",
+         "Yes, I’d love to. Thank you!"
+        ],
+        [
+         "Refuser",
+         "I’m sorry, I can’t. I have to help my mother."
+        ],
+        [
+         "Suggérer",
+         "Let’s visit the museum. / Shall we go to the beach? / How about swimming?"
+        ],
+        [
+         "Accepter une suggestion",
+         "Good idea!"
+        ],
+        [
+         "Refuser une suggestion",
+         "I’d rather stay at home."
+        ],
+        [
+         "Regretter",
+         "What a pity! / I’m sorry I missed the trip."
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Trois constructions à ne pas mélanger",
+       "text": "Let’s et shall we sont suivis de la base verbale : Let’s go. How about et what about sont suivis de -ing : How about going? Would you like est suivi de to + base verbale."
+      },
+      {
+       "type": "p",
+       "title": "Describing a tourist site",
+       "text": "Grand-Bassam is a town by the sea. It is famous for its old houses. Visitors can walk in the historic quarter, visit a museum and buy masks and jewels. The beach is long, but the waves are strong, so swimmers must be careful."
+      },
+      {
+       "type": "methode",
+       "title": "Décrire un site touristique",
+       "items": [
+        "Situe-le : It is in the south of the country, by the sea.",
+        "Dis pourquoi il est connu : It is famous for…",
+        "Dis ce que l’on y fait : Visitors can…",
+        "Ajoute un conseil : You should bring…"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Proposer une sortie",
+       "text": "Make a suggestion with « how about »: « visit the market ».",
+       "items": [
+        "How about demande un verbe en -ing.",
+        "Visit devient visiting.",
+        "Answer: How about visiting the market?"
+       ]
+      }
+     ]
+    },
+    {
      "title": "Écrire : annoncer son arrivée",
      "blocks": [
       {
@@ -1673,7 +2185,9 @@
     "Will exprime une prévision, une promesse ou une décision immédiate.",
     "Après when, on emploie le présent pour parler du futur.",
     "On dit by bus mais on foot ; on Monday, in July, at seven.",
-    "Luggage est indénombrable, comme advice et homework."
+    "Luggage est indénombrable, comme advice et homework.",
+    "Let’s + base verbale ; how about + verbe en -ing.",
+    "Luggage est indénombrable."
    ],
    "glossaire": [
     {
@@ -1687,6 +2201,10 @@
     {
      "mot": "Journey",
      "sens": "Trajet d’un lieu à un autre."
+    },
+    {
+     "mot": "Boarding pass",
+     "sens": "Carte d’embarquement."
     }
    ],
    "exercices": [
@@ -1843,6 +2361,70 @@
       "I will wait for you in front of the house.",
       "Vérifie : impératif pour le chemin, will pour la prévision, going to pour le programme."
      ]
+    },
+    {
+     "id": "anglais-voyages-14",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "You are at the airport. What do you show to get on the plane?",
+     "options": [
+      "your school report",
+      "your boarding pass",
+      "your suitcase and your bag",
+      "your menu"
+     ],
+     "answer": 1,
+     "feedback": "Boarding pass = carte d’embarquement. Elle porte le numéro de vol et de siège."
+    },
+    {
+     "id": "anglais-voyages-15",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Put the verb into the correct form, in one word: How about (go) ___ to the beach?",
+     "answer": "going",
+     "feedback": "Après how about, le verbe prend -ing."
+    },
+    {
+     "id": "anglais-voyages-16",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "« Would you like to come with us? » Choose the polite refusal.",
+     "options": [
+      "I’m sorry, I can’t. I have to work.",
+      "Yes, I’d love to. When do we leave?",
+      "Yes, I like travelling by train.",
+      "You must not come."
+     ],
+     "answer": 0,
+     "feedback": "Un refus poli contient une excuse et une raison."
+    },
+    {
+     "id": "anglais-voyages-17",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Read: « Flight 12 should take off at 9:40 a.m. There is a delay of 35 minutes. » At what time will it take off? Write the time like this: 8:05.",
+     "answer": "10:15",
+     "feedback": "9 h 40 + 20 min = 10 h 00 ; il reste 15 min : 10 h 15."
+    },
+    {
+     "id": "anglais-voyages-18",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Choose a tourist site in your region. Write six sentences: situate it, say what it is famous for, say what visitors can do and invite a friend.",
+     "solution": [
+      "The market of my town is in the centre, near the bus station.",
+      "It is famous for its cloths and baskets.",
+      "Visitors can watch the weavers and buy presents.",
+      "It is busier on Saturday than on Monday.",
+      "You should bring some water because it is hot.",
+      "Would you like to come with me next Saturday?",
+      "Vérifie : can + base verbale, famous for + nom, would you like + to."
+     ]
     }
    ],
    "evaluation": {
@@ -1915,6 +2497,18 @@
     {
      "verbe": "Lire",
      "contenu": "une étiquette de cosmétique avant de l’utiliser"
+    },
+    {
+     "verbe": "Donner",
+     "contenu": "ses goûts et ses raisons sur des vêtements modernes ou traditionnels"
+    },
+    {
+     "verbe": "Persuader ou dissuader",
+     "contenu": "une personne à propos d’un vêtement"
+    },
+    {
+     "verbe": "Conseiller, interdire et permettre",
+     "contenu": "l’usage d’un cosmétique"
     }
    ],
    "situation": "Au marché de Cocody, Rokia hésite entre deux pagnes et une crème qui promet une peau plus claire. L’étiquette est en anglais. Sa cousine lui conseille de lire avant d’acheter. Comment décrire, comparer et repérer un danger ?",
@@ -2113,6 +2707,142 @@
      ]
     },
     {
+     "title": "Communiquer : vêtements, défilé et conseils",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Le lexique des vêtements",
+       "rows": [
+        [
+         "English",
+         "Français"
+        ],
+        [
+         "traditional clothes",
+         "les vêtements traditionnels"
+        ],
+        [
+         "modern clothes",
+         "les vêtements modernes"
+        ],
+        [
+         "a wrapper",
+         "un pagne porté autour de la taille"
+        ],
+        [
+         "a gown / a suit",
+         "une robe longue / un costume"
+        ],
+        [
+         "a fashion show",
+         "un défilé de mode"
+        ],
+        [
+         "a model / a designer",
+         "un mannequin / un styliste"
+        ],
+        [
+         "to wear (wore, worn)",
+         "porter"
+        ],
+        [
+         "to suit someone",
+         "aller bien à quelqu’un"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Dire ses goûts et ses raisons",
+       "rows": [
+        [
+         "Fonction",
+         "In English"
+        ],
+        [
+         "Dire ce que l’on aime",
+         "I really like / I am fond of this gown."
+        ],
+        [
+         "Dire ce que l’on n’aime pas",
+         "I don’t like / I can’t stand these shoes."
+        ],
+        [
+         "Donner une raison",
+         "because it is comfortable / because of its colour"
+        ],
+        [
+         "Persuader",
+         "You should try it: it really suits you!"
+        ],
+        [
+         "Dissuader",
+         "You had better not buy it: it is too expensive."
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Because ou because of ?",
+       "text": "Because est suivi d’une phrase : because it is light. Because of est suivi d’un nom : because of its price."
+      },
+      {
+       "type": "exemple",
+       "title": "Choisir because ou because of",
+       "text": "Complete: « I like this gown ___ its colour. »",
+       "items": [
+        "Its colour est un groupe nominal, sans verbe.",
+        "On emploie because of.",
+        "Answer: I like this gown because of its colour."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : conseiller, interdire, permettre",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Parler des produits pour la peau",
+       "rows": [
+        [
+         "Fonction",
+         "In English"
+        ],
+        [
+         "Conseiller",
+         "You should read the label. / You had better ask a pharmacist."
+        ],
+        [
+         "Déconseiller",
+         "You shouldn’t use skin-lightening creams."
+        ],
+        [
+         "Interdire",
+         "You mustn’t put this cream near your eyes."
+        ],
+        [
+         "Permettre",
+         "You can use this soap every day."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "You mustn’t signifie « tu ne dois pas » : c’est une interdiction. You don’t have to signifie « tu n’es pas obligé »."
+      },
+      {
+       "type": "exemple",
+       "title": "Transformer un ordre en conseil",
+       "text": "Turn into advice with « had better »: « Wash your face at night. »",
+       "items": [
+        "Had better est suivi de la base verbale, sans to.",
+        "Answer: You had better wash your face at night."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Écrire : donner son avis sur un produit",
      "blocks": [
       {
@@ -2148,7 +2878,9 @@
     "Adjectif court : -er than, the -est. Adjectif long : more … than, the most …",
     "Good, better, the best ; bad, worse, the worst.",
     "Too se place avant l’adjectif, enough après lui.",
-    "Avant d’utiliser un cosmétique, lis les ingrédients, la date et les précautions."
+    "Avant d’utiliser un cosmétique, lis les ingrédients, la date et les précautions.",
+    "Because + phrase ; because of + nom.",
+    "Had better (not) + base verbale : conseiller ou déconseiller."
    ],
    "glossaire": [
     {
@@ -2162,6 +2894,10 @@
     {
      "mot": "Skin lightening",
      "sens": "Éclaircissement de la peau par un produit."
+    },
+    {
+     "mot": "Fashion show",
+     "sens": "Défilé de mode."
     }
    ],
    "exercices": [
@@ -2317,6 +3053,45 @@
       "Your skin is more important than an advertisement.",
       "Vérifie : safer than, more important than, should ask, because."
      ]
+    },
+    {
+     "id": "anglais-mode-cosmetiques-14",
+     "niveau": 1,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complete with because or because of: I wear this dress ___ it is light.",
+     "answer": "because",
+     "feedback": "It is light contient un sujet et un verbe : on emploie because."
+    },
+    {
+     "id": "anglais-mode-cosmetiques-15",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Your friend wants to buy shoes that are too expensive. Which sentence dissuades her?",
+     "options": [
+      "You should buy them today, really.",
+      "They really suit you.",
+      "I am fond of them.",
+      "You had better not buy them."
+     ],
+     "answer": 3,
+     "feedback": "Had better not + base verbale sert à déconseiller."
+    },
+    {
+     "id": "anglais-mode-cosmetiques-16",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "Choose the sentence that expresses a prohibition.",
+     "options": [
+      "You can use this cream.",
+      "You don’t have to use this cream.",
+      "You mustn’t use this cream.",
+      "You should use this cream."
+     ],
+     "answer": 2,
+     "feedback": "Mustn’t interdit. Don’t have to dit seulement que ce n’est pas obligatoire."
     }
    ],
    "evaluation": {
@@ -2388,6 +3163,14 @@
     {
      "verbe": "Exprimer",
      "contenu": "une préférence justifiée"
+    },
+    {
+     "verbe": "Exprimer",
+     "contenu": "un souhait, une intention et un but"
+    },
+    {
+     "verbe": "Analyser",
+     "contenu": "l’exode rural : causes, conséquences et solutions"
     }
    ],
    "situation": "Une radio scolaire diffuse l’interview de deux élèves : l’un a quitté Abidjan pour un village près de Tiassalé, l’autre a fait le chemin inverse. Tu n’entendras le document que deux fois. Que faut-il noter pour comparer leurs vies ?",
@@ -2587,6 +3370,107 @@
      ]
     },
     {
+     "title": "Communiquer : souhaits, buts et exode rural",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Exprimer un souhait, une intention, un but",
+       "rows": [
+        [
+         "Fonction",
+         "In English"
+        ],
+        [
+         "Souhait",
+         "I would like to live near the sea."
+        ],
+        [
+         "Souhait irréel",
+         "I wish I lived in a quiet place."
+        ],
+        [
+         "Intention",
+         "I intend to open a shop. / I plan to move."
+        ],
+        [
+         "But + verbe",
+         "She works to earn money. / in order to earn money"
+        ],
+        [
+         "But + phrase",
+         "He saves money so that his sister can study."
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Exprimer un but",
+       "text": "Link: « Paul goes to town. He wants to find a job. »",
+       "items": [
+        "Le sujet est le même : to ou in order to + base verbale.",
+        "Answer: Paul goes to town in order to find a job."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique de l’exode rural",
+       "rows": [
+        [
+         "English",
+         "Français"
+        ],
+        [
+         "rural exodus",
+         "l’exode rural"
+        ],
+        [
+         "to leave (left, left)",
+         "quitter"
+        ],
+        [
+         "to move to town",
+         "s’installer en ville"
+        ],
+        [
+         "unemployment / jobless",
+         "le chômage / sans emploi"
+        ],
+        [
+         "overcrowded",
+         "surpeuplé"
+        ],
+        [
+         "a slum",
+         "un quartier précaire"
+        ],
+        [
+         "to go back to the land",
+         "retourner à la terre"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "title": "Why do they leave?",
+       "text": "Many young people leave their village because there are few jobs and the school is far. As a result, some fields are empty and only old people stay. In town, housing is expensive. To solve the problem, we should open training centres and small factories in villages."
+      },
+      {
+       "type": "methode",
+       "title": "Parler d’un problème en quatre temps",
+       "items": [
+        "Nomme le changement : Many young people leave the village.",
+        "Donne la cause : because there are few jobs.",
+        "Donne la conséquence : As a result, …",
+        "Propose une solution : We should… / Let’s…"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "After I wish, on met le verbe au prétérit même si l’on parle du présent : I wish I had a bicycle (mais je n’en ai pas)."
+      }
+     ]
+    },
+    {
      "title": "Écrire : comparer deux lieux",
      "blocks": [
       {
@@ -2618,7 +3502,8 @@
     "Too much et too many expriment l’excès.",
     "Prefer A to B, jamais « prefer than ».",
     "À l’écoute, note des mots-clés, des noms et des nombres.",
-    "However et on the other hand introduisent le point de vue opposé."
+    "However et on the other hand introduisent le point de vue opposé.",
+    "To ou in order to + verbe ; so that + sujet + verbe."
    ],
    "glossaire": [
     {
@@ -2632,6 +3517,10 @@
     {
      "mot": "Traffic",
      "sens": "Circulation des véhicules ; ce mot est indénombrable."
+    },
+    {
+     "mot": "Rural exodus",
+     "sens": "Départ des habitants des villages vers les villes."
     }
    ],
    "exercices": [
@@ -2784,6 +3673,55 @@
       "Boy: So, where do you want to live?",
       "Girl: I prefer the village to the town, but we need better roads."
      ]
+    },
+    {
+     "id": "anglais-ville-village-14",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complete with two words: He saves money ___ he can buy a field. (but ; expression en deux mots, commence par so)",
+     "answer": "so that",
+     "feedback": "So that + sujet + verbe exprime le but."
+    },
+    {
+     "id": "anglais-ville-village-15",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "What does « jobless » mean?",
+     "options": [
+      "sans logement",
+      "sans emploi",
+      "sans école",
+      "sans eau"
+     ],
+     "answer": 1,
+     "feedback": "Le suffixe -less signifie « sans » : jobless = sans travail."
+    },
+    {
+     "id": "anglais-ville-village-16",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Put the verb into the correct form, in one word: I live far from school. I wish I (live) ___ near it.",
+     "answer": "lived",
+     "feedback": "Après I wish, un souhait contraire à la réalité présente prend le prétérit."
+    },
+    {
+     "id": "anglais-ville-village-17",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Write six sentences about rural exodus: one change, two causes, one consequence and two suggestions.",
+     "solution": [
+      "Today, many young people leave our villages.",
+      "They go to town because there are few jobs in the country.",
+      "They also want to study in a bigger school.",
+      "As a result, some fields are not cultivated.",
+      "We should build training centres in villages.",
+      "The town council should also repair the roads so that farmers can sell their crops.",
+      "Vérifie : because + phrase, as a result pour la conséquence, should + base verbale."
+     ]
     }
    ],
    "evaluation": {
@@ -2858,6 +3796,18 @@
     {
      "verbe": "Rédiger",
      "contenu": "une affiche ou un court appel"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "des règles de civisme et de tolérance avec leurs raisons"
+    },
+    {
+     "verbe": "Exprimer",
+     "contenu": "l’approbation et la désapprobation"
+    },
+    {
+     "verbe": "Dégager",
+     "contenu": "l’idée générale d’un message"
     }
    ],
    "situation": "Pour la Journée de l’enfant africain, célébrée le 16 juin, le collège de Séguéla prépare une émission. Des élèves y parlent du droit d’aller à l’école et de ce qui l’empêche parfois. Comment dire ce qu’on doit faire, ce qui est interdit et ce qui est permis ?",
@@ -3048,6 +3998,100 @@
      ]
     },
     {
+     "title": "Communiquer : civisme et tolérance",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "A message for our school",
+       "text": "Dear friends, our classroom belongs to everyone. Please don’t write on the walls. Let’s respect the national flag and pay attention to other people’s ideas. We have different religions and languages, but we are one class. Tolerance means living together in peace."
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique du civisme",
+       "rows": [
+        [
+         "English",
+         "Français"
+        ],
+        [
+         "good citizenship",
+         "le civisme"
+        ],
+        [
+         "a citizen",
+         "un citoyen, une citoyenne"
+        ],
+        [
+         "the national anthem / the flag",
+         "l’hymne national / le drapeau"
+        ],
+        [
+         "to respect the law",
+         "respecter la loi"
+        ],
+        [
+         "public property",
+         "les biens publics"
+        ],
+        [
+         "tolerance / tolerant",
+         "la tolérance / tolérant"
+        ],
+        [
+         "to forgive (forgave, forgiven)",
+         "pardonner"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Approuver et désapprouver",
+       "rows": [
+        [
+         "Fonction",
+         "In English"
+        ],
+        [
+         "Approuver",
+         "I agree with you. / You are right. / Well done!"
+        ],
+        [
+         "Désapprouver",
+         "I don’t agree. / You are wrong. / That’s not fair."
+        ],
+        [
+         "Donner sa raison",
+         "We must respect the flag because it represents us all."
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Trouver l’idée générale d’un message",
+       "items": [
+        "Regarde qui écrit, à qui, et sous quelle forme.",
+        "Repère les mots répétés ou de même famille : respect, class, together.",
+        "Résume en une phrase : The message is about…",
+        "Écarte les détails, comme les murs ou le drapeau."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Dégager l’idée générale",
+       "text": "What is the message « A message for our school » about?",
+       "items": [
+        "Les mots clés sont respect, different, together, peace.",
+        "Les murs et le drapeau sont des exemples.",
+        "Answer: The message is about respect and tolerance at school."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "On dit I agree, sans be : « I am agree » est une faute."
+      }
+     ]
+    },
+    {
      "title": "Écrire : une affiche sur les droits et devoirs",
      "blocks": [
       {
@@ -3080,7 +4124,8 @@
     "Don’t have to signifie « ne pas être obligé de ».",
     "Au passé, must devient had to et can devient could.",
     "Every child has the right to + verbe ou nom.",
-    "Pour comprendre un témoignage, repère le droit, l’obstacle et la solution."
+    "Pour comprendre un témoignage, repère le droit, l’obstacle et la solution.",
+    "I agree / I don’t agree, sans le verbe be."
    ],
    "glossaire": [
     {
@@ -3094,6 +4139,10 @@
     {
      "mot": "Fair",
      "sens": "Juste, équitable ; unfair signifie injuste."
+    },
+    {
+     "mot": "Citizenship",
+     "sens": "Citoyenneté : droits et devoirs d’un citoyen."
     }
    ],
    "exercices": [
@@ -3249,6 +4298,45 @@
       "We don’t have to buy new books; we can use the library.",
       "Vérifie : base verbale après chaque modal et sens exact de don’t have to."
      ]
+    },
+    {
+     "id": "anglais-droits-14",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Which sentence shows disapproval?",
+     "options": [
+      "That’s not fair.",
+      "You are right.",
+      "Well done!",
+      "I agree with you."
+     ],
+     "answer": 0,
+     "feedback": "That’s not fair = ce n’est pas juste. Les autres phrases approuvent."
+    },
+    {
+     "id": "anglais-droits-15",
+     "niveau": 1,
+     "kind": "boolean",
+     "points": 1,
+     "text": "The sentence « I am agree with you » is correct.",
+     "answer": 1,
+     "feedback": "Agree est un verbe : I agree with you."
+    },
+    {
+     "id": "anglais-droits-16",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "Read: « Two pupils argued about a chair. They talked, said sorry and shook hands. Now they share the chair. » What is the general idea?",
+     "options": [
+      "They bought a new chair for the classroom.",
+      "They lost their chair.",
+      "They left the school.",
+      "They solved a conflict peacefully."
+     ],
+     "answer": 3,
+     "feedback": "La chaise est le détail. L’idée générale est la résolution du conflit par le dialogue."
     }
    ],
    "evaluation": {
@@ -3321,6 +4409,26 @@
     {
      "verbe": "Rédiger",
      "contenu": "un message d’information clair"
+    },
+    {
+     "verbe": "Nommer",
+     "contenu": "des maladies et leurs symptômes"
+    },
+    {
+     "verbe": "Employer",
+     "contenu": "la voix passive au présent, au prétérit et au futur"
+    },
+    {
+     "verbe": "Conseiller",
+     "contenu": "sur l’hygiène à l’école et la prévention du VIH"
+    },
+    {
+     "verbe": "Distinguer",
+     "contenu": "idée générale et idées secondaires par une lecture rapide"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "les parties et les fonctions d’un ordinateur ou d’un téléphone"
     }
    ],
    "situation": "Une épidémie de diarrhée touche plusieurs quartiers. Le collège de Bondoukou envoie aux élèves un message en anglais préparé avec un collège partenaire. Il explique quoi faire et avertit des fausses nouvelles. Comment lire et écrire une consigne que chacun comprend du premier coup ?",
@@ -3518,6 +4626,241 @@
      ]
     },
     {
+     "title": "Grammaire : maladies, symptômes et voix passive",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Le lexique de la santé",
+       "rows": [
+        [
+         "English",
+         "Français"
+        ],
+        [
+         "a disease",
+         "une maladie"
+        ],
+        [
+         "malaria",
+         "le paludisme"
+        ],
+        [
+         "cholera",
+         "le choléra"
+        ],
+        [
+         "a symptom",
+         "un symptôme"
+        ],
+        [
+         "fever / a headache",
+         "la fièvre / un mal de tête"
+        ],
+        [
+         "to vomit / diarrhoea",
+         "vomir / la diarrhée"
+        ],
+        [
+         "a mosquito net",
+         "une moustiquaire"
+        ],
+        [
+         "to prevent",
+         "prévenir, empêcher"
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "La voix passive",
+       "text": "Be conjugué + participe passé. L’objet devient sujet. By introduit l’auteur de l’action, s’il est utile."
+      },
+      {
+       "type": "tableau",
+       "title": "Actif et passif",
+       "rows": [
+        [
+         "Temps",
+         "Actif",
+         "Passif"
+        ],
+        [
+         "présent",
+         "Mosquitoes transmit malaria.",
+         "Malaria is transmitted by mosquitoes."
+        ],
+        [
+         "prétérit",
+         "The nurse treated Ali.",
+         "Ali was treated by the nurse."
+        ],
+        [
+         "futur",
+         "They will clean the well.",
+         "The well will be cleaned."
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Transformer au passif",
+       "text": "Passive: « Dirty water spreads cholera. »",
+       "items": [
+        "L’objet cholera devient sujet.",
+        "Spreads est au présent : is. Participe passé de spread : spread.",
+        "Answer: Cholera is spread by dirty water."
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Lire vite, puis lire précisément",
+       "items": [
+        "Skimming : lis le titre et la première phrase pour trouver l’idée générale.",
+        "Scanning : cherche un seul détail, comme un nombre, un jour ou un symptôme.",
+        "Classe : une idée générale, puis les idées secondaires qui l’expliquent."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : hygiène à l’école et VIH",
+     "blocks": [
+      {
+       "type": "p",
+       "title": "Let’s protect ourselves",
+       "text": "HIV attacks the body’s defences. AIDS is the last stage of the infection. HIV can be transmitted through blood, through unprotected sex and from a mother to her baby. It is not transmitted by shaking hands, sharing a meal or mosquito bites. A test is the only way to know. With treatment, people with HIV can live a long life."
+      },
+      {
+       "type": "tableau",
+       "title": "Conseiller",
+       "rows": [
+        [
+         "Fonction",
+         "In English"
+        ],
+        [
+         "Conseiller une personne",
+         "You should do a test at the health centre."
+        ],
+        [
+         "Conseiller fortement",
+         "You had better sleep under a mosquito net."
+        ],
+        [
+         "Conseiller la classe",
+         "We should clean the toilets every day."
+        ],
+        [
+         "Interdire",
+         "Never share a razor blade."
+        ],
+        [
+         "Encourager le respect",
+         "Don’t reject people with HIV."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "HIV est le virus (VIH), AIDS est la maladie (SIDA). Les deux mots ne sont pas synonymes."
+      }
+     ]
+    },
+    {
+     "title": "Communiquer : ordinateur, téléphone et Internet",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les parties et leurs fonctions",
+       "rows": [
+        [
+         "Part",
+         "Français",
+         "Function"
+        ],
+        [
+         "the screen",
+         "l’écran",
+         "It is used for reading and watching."
+        ],
+        [
+         "the keyboard",
+         "le clavier",
+         "It is used for typing."
+        ],
+        [
+         "the mouse",
+         "la souris",
+         "It is used to click."
+        ],
+        [
+         "the printer",
+         "l’imprimante",
+         "It is used for printing documents."
+        ],
+        [
+         "the battery",
+         "la batterie",
+         "It is used to store energy."
+        ],
+        [
+         "a USB key",
+         "une clé USB",
+         "It is used for keeping files."
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Dire à quoi sert un objet",
+       "text": "Be used for + verbe en -ing, ou be used to + base verbale : A phone is used for calling. A phone is used to call."
+      },
+      {
+       "type": "exemple",
+       "title": "Donner une fonction",
+       "text": "Say what a printer is for with « used for ».",
+       "items": [
+        "Après for, le verbe prend -ing : printing.",
+        "Answer: A printer is used for printing."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Le lexique d’Internet",
+       "rows": [
+        [
+         "English",
+         "Français"
+        ],
+        [
+         "to browse / to surf the net",
+         "naviguer sur Internet"
+        ],
+        [
+         "a website",
+         "un site web"
+        ],
+        [
+         "to download",
+         "télécharger"
+        ],
+        [
+         "an e-mail address",
+         "une adresse électronique"
+        ],
+        [
+         "a search engine",
+         "un moteur de recherche"
+        ],
+        [
+         "reliable information",
+         "une information fiable"
+        ]
+       ]
+      }
+     ]
+    },
+    {
      "title": "Écrire : une notice en cinq consignes",
      "blocks": [
       {
@@ -3551,7 +4894,9 @@
     "L’interdiction se forme avec Don’t ou Never + base verbale.",
     "If + présent simple, will + base verbale.",
     "Unless signifie « sauf si » ; il remplace if … not.",
-    "Avant de partager une nouvelle, vérifie l’auteur, la date et une autre source."
+    "Avant de partager une nouvelle, vérifie l’auteur, la date et une autre source.",
+    "Passif : be conjugué + participe passé (+ by).",
+    "Used for + verbe en -ing ; used to + base verbale pour une fonction."
    ],
    "glossaire": [
     {
@@ -3565,6 +4910,14 @@
     {
      "mot": "Fake news",
      "sens": "Fausses informations diffusées comme si elles étaient vraies."
+    },
+    {
+     "mot": "Skimming",
+     "sens": "Lecture rapide pour l’idée générale."
+    },
+    {
+     "mot": "Scanning",
+     "sens": "Lecture rapide pour trouver un détail."
     }
    ],
    "exercices": [
@@ -3717,6 +5070,72 @@
       "If you follow this advice, you will stay healthier.",
       "Vérifie : base verbale pour les consignes, présent après if."
      ]
+    },
+    {
+     "id": "anglais-hygiene-numerique-14",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Which part of a computer is used for typing?",
+     "options": [
+      "the screen",
+      "the loudspeaker",
+      "the keyboard",
+      "the battery"
+     ],
+     "answer": 2,
+     "feedback": "To type = taper au clavier : keyboard."
+    },
+    {
+     "id": "anglais-hygiene-numerique-15",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Put into the passive with one word: « Mosquitoes transmit malaria. » → Malaria is ___ by mosquitoes.",
+     "answer": "transmitted",
+     "feedback": "Passif : is + participe passé. Transmit double le t : transmitted."
+    },
+    {
+     "id": "anglais-hygiene-numerique-16",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Put the verb into the correct form, in one word: A phone is used for (send) ___ messages.",
+     "answer": "sending",
+     "feedback": "Après for, le verbe prend -ing."
+    },
+    {
+     "id": "anglais-hygiene-numerique-17",
+     "niveau": 2,
+     "kind": "boolean",
+     "points": 1,
+     "text": "You can get HIV by shaking hands with a person who has HIV.",
+     "answer": 1,
+     "feedback": "Le VIH ne se transmet pas par une poignée de main. Il se transmet par le sang, les rapports sexuels non protégés et de la mère à l’enfant."
+    },
+    {
+     "id": "anglais-hygiene-numerique-18",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Put into the passive with two words: « The nurse helped the children. » → The children ___ by the nurse.",
+     "answer": "were helped",
+     "feedback": "Helped est au prétérit et children est pluriel : were + helped."
+    },
+    {
+     "id": "anglais-hygiene-numerique-19",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "You need the opening time of a health centre in a long notice. What do you do?",
+     "options": [
+      "You translate each sentence carefully.",
+      "You scan the notice for a time.",
+      "You learn the notice by heart.",
+      "You read only the title."
+     ],
+     "answer": 1,
+     "feedback": "Scanning = parcourir le texte pour trouver un détail précis."
     }
    ],
    "evaluation": {

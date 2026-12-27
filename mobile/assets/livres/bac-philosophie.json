@@ -488,6 +488,14 @@
     {
      "verbe": "Rédiger",
      "contenu": "un paragraphe, une transition et une conclusion"
+    },
+    {
+     "verbe": "Ordonner",
+     "contenu": "les éléments de l’introduction, du développement et de la conclusion"
+    },
+    {
+     "verbe": "Dégager",
+     "contenu": "des axes d’analyse à partir du problème"
     }
    ],
    "situation": "Pour un devoir commun à Korhogo, Fanta a rempli quatre pages de citations. Sa voisine Aïcha n’a cité qu’un auteur, mais chacune de ses idées est expliquée et discutée. Fanta s’étonne d’avoir la note la plus basse. Qu’est-ce qui donne sa force à une argumentation ?",
@@ -696,6 +704,64 @@
        ]
       }
      ]
+    },
+    {
+     "title": "De la problématique aux axes d’analyse",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Axe d’analyse",
+       "text": "Grande question que l’on examine dans une partie du développement. Chaque axe naît du problème posé dans l’introduction."
+      },
+      {
+       "type": "tableau",
+       "title": "Les pièces de la dissertation, dans l’ordre",
+       "rows": [
+        [
+         "Moment",
+         "Éléments"
+        ],
+        [
+         "Introduction",
+         "amener le sujet, définir les notions, poser le problème, annoncer les axes"
+        ],
+        [
+         "Développement",
+         "un axe par partie : idée directrice, arguments, références, exemples, bilan, transition"
+        ],
+        [
+         "Conclusion",
+         "bilan du parcours, réponse au problème, ouverture si elle est utile"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Passer du problème aux axes",
+       "items": [
+        "Écris le problème sous la forme de deux questions liées.",
+        "Transforme la première question en axe 1, la seconde en axe 2.",
+        "Cherche ce que ces deux axes laissent sans réponse : c’est l’axe 3.",
+        "Vérifie que chaque axe répond au sujet, et non au thème en général."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Dégager les axes",
+       "text": "Sujet : « La technique nous rend-elle libres ? » Trouve deux questions, puis trois axes.",
+       "items": [
+        "Question 1 : en quoi la technique nous délivre-t-elle de la nature ?",
+        "Question 2 : ne crée-t-elle pas de nouvelles dépendances ?",
+        "Axe 1 : la technique allège les efforts et ouvre des choix.",
+        "Axe 2 : elle peut imposer ses rythmes et ses besoins.",
+        "Axe 3 : elle ne libère que si l’homme décide de ses fins."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un axe n’est pas un titre vague comme « la technique ». C’est une idée que tu vas prouver."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -872,6 +938,34 @@
       "Transition : faut-il pour autant laisser chacun mentir quand cela l’arrange ?",
       "III. Distinguer mentir, se taire et choisir le moment : la vérité reste la règle ; celui qui s’en écarte doit pouvoir le justifier devant autrui."
      ]
+    },
+    {
+     "id": "philo-dissertation-13",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Sujet : « Faut-il craindre le changement ? » Quel énoncé peut servir d’axe d’analyse ?",
+     "points": 1,
+     "options": [
+      "Le changement menace des repères utiles à la vie commune",
+      "Définition et histoire du mot changement",
+      "Quelques auteurs qui ont parlé du changement"
+     ],
+     "answer": 0,
+     "feedback": "Un axe affirme une idée à prouver, en rapport direct avec le sujet."
+    },
+    {
+     "id": "philo-dissertation-14",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Sujet : « Peut-on vivre sans travailler ? » Formule le problème en deux questions, puis propose trois axes d’analyse.",
+     "points": 5,
+     "solution": [
+      "Question 1 : le travail n’est-il qu’un moyen de gagner sa vie ?",
+      "Question 2 : que perdrait un homme qui ne travaillerait pas ?",
+      "Axe 1 : le travail est une nécessité dont on voudrait se libérer.",
+      "Axe 2 : il développe des capacités et relie aux autres.",
+      "Axe 3 : on peut vivre sans emploi, mais difficilement sans activité qui ait un sens."
+     ]
     }
    ],
    "evaluation": {
@@ -950,6 +1044,18 @@
     {
      "verbe": "Discuter",
      "contenu": "la portée d’une thèse"
+    },
+    {
+     "verbe": "Expliciter",
+     "contenu": "la structure logique, les arguments, les exemples et les figures de style"
+    },
+    {
+     "verbe": "Dégager",
+     "contenu": "l’intention et l’enjeu d’un texte"
+    },
+    {
+     "verbe": "Mener",
+     "contenu": "une critique interne et une critique externe"
     }
    ],
    "situation": "À la bibliothèque du lycée de Man, Yao recopie les phrases d’un texte en changeant quelques mots. « J’ai commenté », dit-il. Son amie Grâce lui répond : « Tu as répété. Mais que veut prouver l’auteur, et comment s’y prend-il ? » Que faut-il ajouter à une paraphrase pour obtenir un commentaire ?",
@@ -1146,6 +1252,129 @@
        "text": "Ne critique pas l’auteur avant d’avoir montré ce qu’il voulait dire. Une objection contre une idée qu’il ne défend pas est un contresens."
       }
      ]
+    },
+    {
+     "title": "Mener les quatre moments du commentaire",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Texte d’entraînement écrit pour ce livre : « On vante la vitesse. Elle est une clé, dit-on, qui ouvre toutes les portes. Mais que vaut une porte franchie sans savoir pourquoi ? Celui qui court d’une tâche à l’autre ressemble au voyageur endormi : il change de lieu, il ne voyage pas. Prendre le temps, ce n’est donc pas perdre du temps ; c’est redevenir l’auteur de ce que l’on fait. »"
+      },
+      {
+       "type": "tableau",
+       "title": "L’introduction",
+       "rows": [
+        [
+         "Élément",
+         "Réponse pour ce texte"
+        ],
+        [
+         "Thème",
+         "la vitesse et le temps"
+        ],
+        [
+         "Problème",
+         "aller vite, est-ce mieux vivre ?"
+        ],
+        [
+         "Thèse",
+         "prendre le temps rend l’homme maître de ses actes"
+        ],
+        [
+         "Structure logique",
+         "opinion courante, critique par une image, conclusion"
+        ],
+        [
+         "Enjeu",
+         "la liberté dans la vie quotidienne"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "L’étude ordonnée : que faire dans chaque mouvement ?",
+       "rows": [
+        [
+         "Élément",
+         "Exemple"
+        ],
+        [
+         "Idée principale",
+         "la vitesse seule ne donne pas de sens"
+        ],
+        [
+         "Argument",
+         "celui qui se presse subit ses tâches"
+        ],
+        [
+         "Concept à définir",
+         "« auteur » : celui qui décide et répond de son acte"
+        ],
+        [
+         "Allusion ou exemple",
+         "le voyageur endormi"
+        ],
+        [
+         "Figure de style",
+         "métaphore de la clé, comparaison avec le voyageur"
+        ],
+        [
+         "Transition",
+         "bilan du mouvement, puis annonce du suivant"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Intention et enjeu",
+       "text": "L’intention est le but de l’auteur : ici, corriger une opinion. L’enjeu est ce que l’on gagne ou perd selon la réponse : ici, une vie choisie ou subie."
+      },
+      {
+       "type": "tableau",
+       "title": "L’intérêt philosophique",
+       "rows": [
+        [
+         "Partie",
+         "Question",
+         "Exemple"
+        ],
+        [
+         "Critique interne",
+         "le texte tient-il sa promesse ? Est-il cohérent ?",
+         "l’image est claire, mais le texte oublie les métiers où la vitesse sauve des vies"
+        ],
+        [
+         "Critique externe",
+         "que répondent d’autres auteurs et d’autres faits ?",
+         "Sénèque, dans De la brièveté de la vie, juge que nous perdons beaucoup de notre temps"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Expliquer une figure de style",
+       "text": "Pourquoi l’auteur compare-t-il l’homme pressé à un « voyageur endormi » ?",
+       "items": [
+        "Procédé : une comparaison.",
+        "Point commun : tous deux se déplacent sans rien voir.",
+        "Effet : la vitesse, d’ordinaire admirée, devient une absence à soi.",
+        "Rôle : l’image prépare la conclusion sur l’homme « auteur » de ses actes."
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "La conclusion",
+       "items": [
+        "Rappeler le problème et la thèse.",
+        "Dire ce que l’explication a montré.",
+        "Donner un point de vue personnel et justifié."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Nommer une figure de style ne suffit pas. Dis toujours ce qu’elle apporte à l’argument."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -1153,7 +1382,8 @@
     "La thèse peut venir après une opinion que l’auteur rejette.",
     "Les mots de liaison dessinent les étapes de l’argumentation.",
     "Paraphraser répète ; expliquer dit pourquoi et comment.",
-    "Discuter, c’est mesurer la force et la limite de la thèse."
+    "Discuter, c’est mesurer la force et la limite de la thèse.",
+    "La critique interne juge la cohérence du texte ; la critique externe le confronte à d’autres pensées."
    ],
    "glossaire": [
     {
@@ -1319,6 +1549,48 @@
       "Second paragraphe, limite : certaines blessures demandent l’aide d’autrui ou des soins ; la volonté seule ne suffit pas toujours.",
       "Bilan : la thèse vaut surtout contre l’attente passive, à condition d’ajouter que nous n’apprenons pas toujours seuls."
      ]
+    },
+    {
+     "id": "philo-commentaire-13",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Dans un commentaire, que fait la critique interne ?",
+     "points": 1,
+     "options": [
+      "Elle raconte la vie de l’auteur du texte",
+      "Elle oppose au texte la thèse d’un autre auteur",
+      "Elle examine la cohérence et la force du texte lui-même"
+     ],
+     "answer": 2,
+     "feedback": "Comparer avec un autre auteur relève de la critique externe."
+    },
+    {
+     "id": "philo-commentaire-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "« L’opinion est une mauvaise herbe : arrachée, elle repousse. » Quel est l’effet de cette métaphore ?",
+     "points": 1,
+     "options": [
+      "Elle montre que l’opinion revient sans effort et demande une vigilance continue",
+      "Elle prouve que l’opinion est utile au jardinier",
+      "Elle indique que l’auteur préfère la nature à la ville"
+     ],
+     "answer": 0,
+     "feedback": "L’image aide à comprendre la résistance de l’opinion."
+    },
+    {
+     "id": "philo-commentaire-15",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Texte original : « On admire celui qui ne change jamais d’avis. Mais la girouette rouillée ne montre plus le vent. » Dégage la thèse, explique l’image, puis fais une critique interne et une critique externe.",
+     "points": 6,
+     "solution": [
+      "Thèse : ne jamais changer d’avis n’est pas une qualité, mais une incapacité à tenir compte du réel.",
+      "Image : la girouette rouillée est stable, mais elle ne remplit plus son rôle.",
+      "Critique interne : l’image est forte, mais elle ne distingue pas fidélité à un principe et entêtement.",
+      "Critique externe : Descartes conseille aussi d’être ferme dans l’action, une fois la décision prise.",
+      "Bilan : il faut savoir changer d’avis pour une bonne raison."
+     ]
     }
    ],
    "evaluation": {
@@ -1396,6 +1668,18 @@
     {
      "verbe": "Problématiser",
      "contenu": "la question « Suis-je celui que j’ai conscience d’être ? »"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "l’origine de la violence"
+    },
+    {
+     "verbe": "Établir",
+     "contenu": "le rapport entre déterminisme psychologique et responsabilité"
+    },
+    {
+     "verbe": "Apprécier",
+     "contenu": "la complexité de la nature humaine"
     }
    ],
    "situation": "À Yamoussoukro, Serge appelle sa nouvelle camarade par le prénom de sa petite sœur. Il ne l’a pas voulu et ne comprend pas pourquoi. « Tu devais y penser », dit un ami. « Non, justement, je n’y pensais pas ! » Peut-on ignorer une partie de ce qui se passe en soi ?",
@@ -1566,6 +1850,62 @@
        ]
       }
      ]
+    },
+    {
+     "title": "La violence et la complexité de la nature humaine",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Violence",
+       "text": "Usage de la force ou de la contrainte pour nuire, dominer ou détruire. Elle peut être physique, verbale, psychologique ou sociale."
+      },
+      {
+       "type": "tableau",
+       "title": "D’où vient la violence ?",
+       "rows": [
+        [
+         "Réponse",
+         "Idée"
+        ],
+        [
+         "Hobbes",
+         "sans pouvoir commun, la rivalité, la méfiance et la recherche de gloire poussent au conflit"
+        ],
+        [
+         "Rousseau",
+         "l’homme n’est pas méchant par nature ; l’inégalité et la comparaison sociale le corrompent"
+        ],
+        [
+         "Freud, Malaise dans la civilisation (1930)",
+         "une pulsion agressive existe en l’homme ; la civilisation doit la contenir"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Déterminisme psychologique",
+       "text": "Idée selon laquelle nos conduites résultent de causes psychiques, conscientes ou non : pulsions, éducation, blessures anciennes."
+      },
+      {
+       "type": "exemple",
+       "title": "Relier déterminisme et responsabilité",
+       "text": "Un élève calme frappe soudain sa voisine. On apprend qu’il vit des violences chez lui. Est-il responsable ?",
+       "items": [
+        "Une cause psychologique peut expliquer la perte de contrôle.",
+        "Expliquer n’est pas excuser : la voisine a subi une injustice.",
+        "Le degré de responsabilité dépend de ce qu’il pouvait comprendre et maîtriser.",
+        "Il doit réparer, et on doit aussi l’aider à ne pas recommencer."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "L’homme n’est donc ni un ange ni une bête. Il est capable de raison et d’aveuglement, de tendresse et de cruauté. Pascal insiste sur ce mélange de grandeur et de misère. Aucune explication ne suffit seule : corps, inconscient, société et choix se mêlent."
+      },
+      {
+       "type": "attention",
+       "text": "Dire que la violence est « naturelle » ne la rend pas légitime. Un fait ne crée pas un droit."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -1573,7 +1913,8 @@
     "Descartes fait de « Je pense, donc je suis » la première certitude.",
     "Locke fonde l’identité personnelle sur la conscience et la mémoire.",
     "Freud suppose un inconscient fait de désirs refoulés toujours actifs.",
-    "Alain et Sartre craignent que l’inconscient ne serve d’excuse."
+    "Alain et Sartre craignent que l’inconscient ne serve d’excuse.",
+    "Expliquer une conduite par ses causes ne supprime pas toute responsabilité."
    ],
    "glossaire": [
     {
@@ -1737,6 +2078,34 @@
       "Limite : il observe mes conduites, mais il ne vit pas mes pensées.",
       "Distinction : j’ai un accès direct à ce que je ressens, mais pas forcément une interprétation juste.",
       "Bilan : autrui peut corriger la connaissance que j’ai de moi, sans la remplacer."
+     ]
+    },
+    {
+     "id": "philo-conscience-13",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Selon Rousseau, d’où vient surtout la méchanceté des hommes ?",
+     "points": 1,
+     "options": [
+      "D’une nature mauvaise dès l’origine",
+      "Des inégalités et des comparaisons nées de la vie sociale",
+      "De la seule fatigue du corps"
+     ],
+     "answer": 1,
+     "feedback": "Pour Rousseau, l’homme naturel n’est pas méchant : la société inégale le corrompt."
+    },
+    {
+     "id": "philo-conscience-14",
+     "niveau": 3,
+     "kind": "open",
+     "text": "« L’homme est-il violent par nature ? » Présente deux réponses opposées, puis une réponse nuancée.",
+     "points": 5,
+     "solution": [
+      "Pour Freud, une agressivité existe en l’homme et la civilisation doit la contenir.",
+      "Pour Rousseau, la violence vient surtout des rapports sociaux.",
+      "La première réponse rappelle la nécessité des lois, la seconde celle de la justice sociale.",
+      "Réponse nuancée : l’homme peut être violent, mais l’éducation et les institutions orientent cette possibilité.",
+      "Une capacité n’est pas une fatalité."
      ]
     }
    ],
@@ -2224,10 +2593,71 @@
     {
      "verbe": "Évaluer",
      "contenu": "les raisons d’obéir ou de désobéir à une loi"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "la nature sociale de l’homme"
+    },
+    {
+     "verbe": "Montrer",
+     "contenu": "l’omniprésence de la violence dans l’espace social"
+    },
+    {
+     "verbe": "Montrer",
+     "contenu": "le rôle d’autrui dans la liberté et en apprécier les conditions"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "le droit et la justice comme fondement et but de l’État (A1, A2)"
     }
    ],
    "situation": "Dans un village près de Bondoukou, un seul point d’eau sert à trois quartiers. Au début, chacun puise à sa guise ; les plus forts passent devant. Les habitants choisissent ensuite un tour de passage et un comité pour le faire respecter. Certains protestent : « On nous enlève notre liberté ! » D’autres répondent : « Au contraire, on nous la rend. » Qui a raison ?",
    "sections": [
+    {
+     "title": "La nature sociale de l’homme",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "L’homme est-il fait pour vivre avec les autres ?",
+       "rows": [
+        [
+         "Thèse",
+         "Argument"
+        ],
+        [
+         "Oui, selon Aristote",
+         "l’homme parle du juste et de l’injuste : il est fait pour la cité"
+        ],
+        [
+         "Par besoin, selon Platon (République, livre II)",
+         "nul ne se suffit à lui-même ; on se partage les métiers"
+        ],
+        [
+         "Par convention, selon Hobbes",
+         "les hommes s’associent surtout par crainte et par intérêt"
+        ],
+        [
+         "De façon ambiguë, selon Kant",
+         "l’homme cherche les autres et leur résiste"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Trancher avec nuance",
+       "text": "Un homme vit seul dans la forêt depuis un an. Prouve-t-il que la société est inutile ?",
+       "items": [
+        "Il parle, compte et utilise des outils appris auprès des autres.",
+        "Il a donc emporté la société avec lui.",
+        "Son exemple montre qu’on peut s’éloigner des hommes, non qu’on peut se former sans eux."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "« Social par nature » ne signifie pas « toujours aimable ». On peut avoir besoin des autres et entrer en conflit avec eux."
+      }
+     ]
+    },
     {
      "title": "Société, État, nation",
      "blocks": [
@@ -2412,6 +2842,132 @@
        "text": "Celui qui triche en cachette ne pratique pas la désobéissance civile : il cherche son avantage. Celui qui désobéit au nom de la justice agit à découvert et accepte d’en rendre compte. Le désaccord porte alors sur une question : tous les moyens légaux ont-ils d’abord été essayés ?"
       }
      ]
+    },
+    {
+     "title": "La violence dans l’espace social et la liberté avec autrui",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Une violence aux visages multiples",
+       "rows": [
+        [
+         "Forme",
+         "Exemple"
+        ],
+        [
+         "Entre personnes",
+         "coups, insultes, harcèlement"
+        ],
+        [
+         "Économique",
+         "exploitation, misère subie"
+        ],
+        [
+         "Symbolique",
+         "mépris d’une langue ou d’un métier"
+        ],
+        [
+         "Politique",
+         "répression injuste, terrorisme, guerre civile"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Hannah Arendt distingue le pouvoir et la violence. Le pouvoir naît quand des hommes agissent ensemble et consentent. La violence s’appuie sur des instruments et apparaît souvent quand le pouvoir faiblit."
+      },
+      {
+       "type": "tableau",
+       "title": "Autrui et ma liberté",
+       "rows": [
+        [
+         "Autrui peut…",
+         "Exemple"
+        ],
+        [
+         "limiter",
+         "son droit m’interdit d’agir à ma guise"
+        ],
+        [
+         "menacer",
+         "il peut me dominer ou me juger"
+        ],
+        [
+         "rendre possible",
+         "il m’apprend à parler, m’aide, me reconnaît, coopère"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Discuter une formule courante",
+       "text": "« Ma liberté s’arrête où commence celle des autres. » Que vaut cette phrase ?",
+       "items": [
+        "Sa force : elle rappelle l’égalité des droits.",
+        "Sa limite : elle présente autrui comme une simple barrière.",
+        "Or seul, je ne pourrais ni voter, ni jouer en équipe, ni être soigné.",
+        "Autrui est donc aussi une condition de ma liberté."
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Des conditions de la liberté en société",
+       "items": [
+        "Des lois égales, connues et discutées.",
+        "Des institutions qui limitent la violence et les abus de pouvoir.",
+        "L’instruction, pour juger par soi-même.",
+        "Des conditions de vie décentes.",
+        "Le respect mutuel et la tolérance."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Le droit et la justice au fondement de l’État (séries A1 et A2)",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Un État qui ne reposerait que sur la force serait obéi par peur et tomberait avec elle. Le droit lui donne une base plus solide : il fixe qui commande, comment et dans quelles limites."
+      },
+      {
+       "type": "tableau",
+       "title": "Le droit comme fondement, la justice comme but",
+       "rows": [
+        [
+         "Idée",
+         "Explication"
+        ],
+        [
+         "Fondement",
+         "la Constitution organise les pouvoirs et protège les citoyens"
+        ],
+        [
+         "Finalité",
+         "l’État doit rendre à chacun ce qui lui est dû et garantir l’égalité devant la loi"
+        ],
+        [
+         "Nation",
+         "la justice nourrit le désir de vivre ensemble ; l’injustice le détruit"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "État de droit",
+       "text": "État dans lequel les gouvernants eux-mêmes sont soumis à la loi."
+      },
+      {
+       "type": "exemple",
+       "title": "Distinguer État fort et État juste",
+       "text": "Un État maintient l’ordre, mais emprisonne sans procès. Remplit-il sa fonction ?",
+       "items": [
+        "Il assure une forme de sécurité.",
+        "Mais il ne respecte pas le droit : le citoyen reste exposé à l’arbitraire.",
+        "Pour Hobbes, la sécurité est la priorité ; pour Locke, un pouvoir qui viole les droits perd sa légitimité.",
+        "La force protège mal quand elle n’est pas réglée par la justice."
+       ]
+      }
+     ]
     }
    ],
    "retenir": [
@@ -2586,6 +3142,47 @@
       "III. L’État ne protège la liberté que sous conditions : lois égales pour tous, participation des citoyens, contrôle du pouvoir.",
       "Conclusion : ce n’est pas l’État en soi, mais le pouvoir sans limite qui menace la liberté."
      ]
+    },
+    {
+     "id": "philo-societe-13",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Selon Platon, dans La République, pourquoi les hommes s’associent-ils au départ ?",
+     "points": 1,
+     "options": [
+      "Parce que nul ne se suffit à lui-même",
+      "Parce qu’un dieu les y oblige par la force",
+      "Parce qu’ils ont tous le même métier"
+     ],
+     "answer": 0,
+     "feedback": "La diversité des besoins et des talents rend l’échange nécessaire."
+    },
+    {
+     "id": "philo-societe-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Comment appelle-t-on un État dont les gouvernants sont eux-mêmes soumis à la loi ?",
+     "points": 1,
+     "options": [
+      "Un État de nature",
+      "Un État de siège",
+      "Un État de droit"
+     ],
+     "answer": 2,
+     "feedback": "L’état de nature est au contraire une situation imaginée sans loi commune."
+    },
+    {
+     "id": "philo-societe-15",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Montre qu’autrui peut être à la fois une limite et une condition de ma liberté.",
+     "points": 4,
+     "solution": [
+      "Ses droits m’interdisent certaines actions : il est une limite.",
+      "Il peut aussi chercher à me dominer.",
+      "Mais il m’éduque, me reconnaît et agit avec moi.",
+      "La loi commune permet à ces deux aspects de tenir ensemble."
+     ]
     }
    ],
    "evaluation": {
@@ -2663,6 +3260,14 @@
     {
      "verbe": "Débattre",
      "contenu": "avec respect de la foi, de la raison et de la tolérance"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "la nature religieuse de l’homme et l’obligation morale"
+    },
+    {
+     "verbe": "Apprécier",
+     "contenu": "l’impact de la pratique religieuse sur la liberté"
     }
    ],
    "situation": "Dans une classe de San-Pédro, des élèves chrétiens, musulmans, de religion traditionnelle et sans religion préparent un débat : « La raison peut-elle se passer de la foi ? » Le professeur fixe une règle : « On critique des arguments, jamais des personnes. » Que peut dire la philosophie sur une question qui touche aux convictions les plus intimes ?",
@@ -2861,6 +3466,116 @@
        "text": "Tolérer n’est pas approuver. Je peux juger une croyance fausse et défendre le droit de celui qui la professe. En revanche, aucune croyance ne donne le droit de nuire à autrui."
       }
      ]
+    },
+    {
+     "title": "L’homme religieux, l’obligation morale et la liberté",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Bergson remarque que l’on a pu trouver des sociétés sans science ni philosophie, mais jamais de société sans religion. L’historien Mircea Eliade parle d’« homo religiosus » : un homme pour qui le monde contient du sacré."
+      },
+      {
+       "type": "tableau",
+       "title": "L’homme est-il religieux par nature ?",
+       "rows": [
+        [
+         "Oui",
+         "Non, pas nécessairement"
+        ],
+        [
+         "il est conscient de la mort et cherche un sens",
+         "des hommes vivent sans religion"
+        ],
+        [
+         "le sacré existe dans des sociétés très diverses",
+         "un fait très répandu n’est pas toujours une nature"
+        ],
+        [
+         "il ressent la limite de ses forces",
+         "l’éducation transmet les croyances"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Obligation morale",
+       "text": "Devoir que je reconnais intérieurement comme valable. Je peux lui désobéir, mais je sais que j’ai tort. La contrainte, elle, me force de l’extérieur."
+      },
+      {
+       "type": "tableau",
+       "title": "D’où vient l’obligation ?",
+       "rows": [
+        [
+         "Source proposée",
+         "Idée",
+         "Question"
+        ],
+        [
+         "Dieu",
+         "le bien est ce que Dieu commande",
+         "un incroyant peut-il être moral ?"
+        ],
+        [
+         "La raison, selon Kant",
+         "agir d’après une règle qui pourrait valoir pour tous",
+         "la raison suffit-elle à nous faire agir ?"
+        ],
+        [
+         "La société, selon Durkheim",
+         "la communauté nous impose ses règles",
+         "peut-on juger sa propre société ?"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "La religion et la liberté",
+       "rows": [
+        [
+         "Elle peut libérer",
+         "Elle peut asservir"
+        ],
+        [
+         "donner un sens et une force pour résister",
+         "imposer une croyance par la peur"
+        ],
+        [
+         "inviter à maîtriser ses désirs",
+         "interdire toute question"
+        ],
+        [
+         "unir et soutenir les plus faibles",
+         "exclure ou combattre les autres"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Fanatisme",
+       "text": "Attachement aveugle à une cause, religieuse ou non, qui refuse le doute et justifie la violence contre ceux qui pensent autrement."
+      },
+      {
+       "type": "exemple",
+       "title": "Ne pas confondre foi et fanatisme",
+       "text": "Un homme commet un attentat et invoque Dieu. Peut-on en conclure que la religion est violente ?",
+       "items": [
+        "Son acte est condamnable, quelle que soit la raison invoquée.",
+        "Des croyants de toutes les religions le condamnent au nom même de leur foi.",
+        "Le fanatisme existe aussi pour des causes politiques.",
+        "On doit juger des actes et des doctrines précises, non tous les croyants."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "La prière rend-elle esclave ?",
+       "text": "Un fidèle prie chaque jour à heure fixe. Est-il moins libre ?",
+       "items": [
+        "S’il y est forcé par la menace, oui : c’est une contrainte.",
+        "S’il choisit cette règle et la comprend, il s’oblige lui-même.",
+        "La liberté religieuse comprend donc le droit de pratiquer, de changer et de ne pas croire."
+       ]
+      }
+     ]
     }
    ],
    "retenir": [
@@ -2868,7 +3583,8 @@
     "Kant : la raison théorique ne peut ni prouver ni réfuter l’existence de Dieu.",
     "L’utilité d’une croyance ne prouve ni sa vérité ni sa fausseté.",
     "Durkheim insiste sur le lien social ; Marx et Freud sur la consolation et l’illusion.",
-    "La tolérance protège les personnes, sans interdire la discussion des idées."
+    "La tolérance protège les personnes, sans interdire la discussion des idées.",
+    "Une croyance choisie peut libérer ; une croyance imposée asservit."
    ],
    "glossaire": [
     {
@@ -3033,6 +3749,43 @@
       "Non : dépasser la raison n’est pas la contredire ; Averroès soutient que la vérité ne contredit pas la vérité, et Pascal reconnaît des limites à la démonstration.",
       "Bilan : le conflit naît surtout quand la foi prétend trancher une question de science, ou quand la science prétend décider du sens de la vie."
      ]
+    },
+    {
+     "id": "philo-religion-13",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quelle phrase décrit une obligation morale et non une contrainte ?",
+     "points": 1,
+     "options": [
+      "La porte est verrouillée, je ne peux pas sortir",
+      "Un voleur m’arrache mon sac",
+      "Je rends l’argent trouvé, car je sais que je le dois"
+     ],
+     "answer": 2,
+     "feedback": "L’obligation s’adresse à ma conscience : je pourrais garder l’argent."
+    },
+    {
+     "id": "philo-religion-14",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Le fanatisme peut concerner une cause politique autant qu’une cause religieuse.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "Il se reconnaît au refus du doute et à la violence justifiée, quelle que soit la cause."
+    },
+    {
+     "id": "philo-religion-15",
+     "niveau": 3,
+     "kind": "open",
+     "text": "« La religion est-elle un obstacle à la liberté ? » Donne un argument pour, un argument contre et une condition qui permet de dépasser l’opposition.",
+     "points": 5,
+     "solution": [
+      "Pour : elle peut imposer des règles par la peur et interdire l’examen.",
+      "Contre : elle peut donner la force de résister à l’injustice, comme chez Martin Luther King.",
+      "Condition : l’adhésion doit être libre, sans menace.",
+      "L’État doit garantir le droit de croire, de ne pas croire et de changer.",
+      "Conclusion : la religion choisie n’a pas le même effet que la religion imposée."
+     ]
     }
    ],
    "evaluation": {
@@ -3108,6 +3861,18 @@
     {
      "verbe": "Critiquer",
      "contenu": "l’idée de peuples sans histoire"
+    },
+    {
+     "verbe": "Définir",
+     "contenu": "l’humanité, la culture et la civilisation, et leurs interactions"
+    },
+    {
+     "verbe": "Montrer",
+     "contenu": "que décoloniser et désaliéner sont des exigences humaines"
+    },
+    {
+     "verbe": "Apprécier",
+     "contenu": "les conditions de l’humanité"
     }
    ],
    "situation": "À Grand-Bassam, une classe recueille les souvenirs de trois anciens sur la construction d’un marché. Le premier parle d’une fête, le deuxième d’un conflit de terrain, le troisième d’une pluie terrible. Les dates ne concordent pas. Les élèves hésitent : faut-il choisir un récit et oublier les autres ? Comment passe-t-on des souvenirs à l’histoire ?",
@@ -3336,6 +4101,140 @@
        }
       }
      ]
+    },
+    {
+     "title": "Humanité, culture, civilisation : décoloniser et désaliéner",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Des notions liées",
+       "rows": [
+        [
+         "Notion",
+         "Sens"
+        ],
+        [
+         "Humanité (l’espèce)",
+         "l’ensemble des êtres humains"
+        ],
+        [
+         "Humanité (la qualité)",
+         "bonté, respect de la dignité d’autrui"
+        ],
+        [
+         "Culture",
+         "manières de vivre, de penser et de créer transmises dans un groupe"
+        ],
+        [
+         "Civilisation",
+         "vaste ensemble de cultures partageant des traits sur une longue durée"
+        ]
+       ]
+      },
+      {
+       "type": "figure",
+       "text": "Des interactions : les hommes agissent dans l’histoire, l’histoire forme des cultures, les cultures se rencontrent, l’humanité s’élargit.",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Des hommes agissent"
+         },
+         {
+          "label": "Des cultures se forment"
+         },
+         {
+          "label": "Les cultures se rencontrent"
+         },
+         {
+          "label": "L’idée d’humanité s’élargit"
+         }
+        ],
+        "cycle": true
+       }
+      },
+      {
+       "type": "tableau",
+       "title": "Les rôles de l’homme dans l’histoire",
+       "rows": [
+        [
+         "Rôle",
+         "Exemple"
+        ],
+        [
+         "Acteur",
+         "il décide, travaille, se révolte"
+        ],
+        [
+         "Héritier",
+         "il reçoit une langue, une dette, des institutions"
+        ],
+        [
+         "Témoin et mémoire",
+         "il raconte et transmet"
+        ],
+        [
+         "Responsable",
+         "il répond de ce qu’il fait et laisse faire"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Aliénation culturelle",
+       "text": "État de celui qui se regarde avec les yeux de son dominateur et méprise sa propre culture."
+      },
+      {
+       "type": "p",
+       "text": "Aimé Césaire, dans le Discours sur le colonialisme (1950), affirme que la colonisation déshumanise aussi le colonisateur. Frantz Fanon montre, dans Peau noire, masques blancs (1952), comment le racisme entre dans la conscience du dominé. Dans Les Damnés de la terre (1961), il fait de la décolonisation la naissance d’un homme nouveau."
+      },
+      {
+       "type": "tableau",
+       "title": "Deux exigences humaines",
+       "rows": [
+        [
+         "Exigence",
+         "Ce qu’elle demande",
+         "Écueil à éviter"
+        ],
+        [
+         "Décoloniser",
+         "rendre à un peuple le pouvoir de décider",
+         "remplacer un maître par un autre"
+        ],
+        [
+         "Désaliéner",
+         "retrouver l’estime de soi, connaître son histoire, penser par soi-même",
+         "rejeter toute culture étrangère par principe"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Analyser un comportement",
+       "text": "Un élève a honte de parler sa langue maternelle, qu’il appelle « un patois ». Que révèle ce mot ?",
+       "items": [
+        "Il juge sa langue avec une échelle venue d’ailleurs.",
+        "Or toute langue a une grammaire et exprime une pensée.",
+        "C’est un signe d’aliénation culturelle.",
+        "Se désaliéner n’oblige pas à refuser le français : on peut enrichir l’un par l’autre."
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Des conditions pour une humanité réelle",
+       "items": [
+        "Reconnaître l’égale dignité de tous les peuples.",
+        "Refuser l’esclavage, le racisme et la domination.",
+        "Dialoguer entre cultures, en acceptant la critique.",
+        "Partager les savoirs et protéger la planète commune."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Respecter les cultures ne veut pas dire tout accepter. Une pratique qui détruit la dignité d’une personne peut être critiquée, dans toutes les cultures."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -3343,7 +4242,8 @@
     "La mémoire conserve ; l’histoire enquête et compare.",
     "L’objectivité historique vient de la méthode, non de l’absence de point de vue.",
     "Kant, Hegel et Marx cherchent un sens à l’histoire ; Popper refuse d’en prédire le cours.",
-    "Aucun peuple n’est sans histoire."
+    "Aucun peuple n’est sans histoire.",
+    "Décoloniser rend le pouvoir de décider ; désaliéner rend l’estime de soi et le jugement libre."
    ],
    "glossaire": [
     {
@@ -3509,6 +4409,47 @@
       "Transition : faut-il en conclure qu’ils subissent tout ?",
       "III. Ils font l’histoire dans des conditions héritées : connaître ces conditions leur permet d’agir plus librement."
      ]
+    },
+    {
+     "id": "philo-histoire-13",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quelle thèse Césaire défend-il dans le Discours sur le colonialisme ?",
+     "points": 1,
+     "options": [
+      "La colonisation dégrade aussi celui qui colonise",
+      "La colonisation a apporté l’humanité aux peuples dominés",
+      "La colonisation n’a touché que l’économie"
+     ],
+     "answer": 0,
+     "feedback": "La violence exercée sur l’autre abîme aussi l’humanité de celui qui l’exerce."
+    },
+    {
+     "id": "philo-histoire-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel énoncé correspond le mieux à la désaliénation culturelle ?",
+     "points": 1,
+     "options": [
+      "Refuser tout livre écrit à l’étranger",
+      "Imiter la culture la plus puissante",
+      "Retrouver l’estime de sa culture et penser par soi-même"
+     ],
+     "answer": 2,
+     "feedback": "Désaliéner libère le jugement ; ce n’est ni imiter ni s’enfermer."
+    },
+    {
+     "id": "philo-histoire-15",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Explique pourquoi décoloniser un pays ne suffit pas toujours à désaliéner ses habitants.",
+     "points": 4,
+     "solution": [
+      "Décoloniser donne la souveraineté politique.",
+      "Mais des habitudes de pensée et un complexe d’infériorité peuvent demeurer, comme le montre Fanon.",
+      "L’école, la langue et la connaissance de l’histoire jouent alors un rôle.",
+      "La désaliénation est un travail sur soi et sur les institutions, plus lent qu’une proclamation."
+     ]
     }
    ],
    "evaluation": {
@@ -3585,6 +4526,18 @@
     {
      "verbe": "Discuter",
      "contenu": "la place de la philosophie en Afrique et à côté de la science"
+    },
+    {
+     "verbe": "Caractériser",
+     "contenu": "le mythe et la raison, et établir leurs relations avec la philosophie (A1, A2)"
+    },
+    {
+     "verbe": "Montrer",
+     "contenu": "le rôle du mythe dans l’histoire de l’humanité (A1, A2)"
+    },
+    {
+     "verbe": "Apprécier",
+     "contenu": "le rôle de l’homme et de la philosophie dans l’histoire (C, D, E)"
     }
    ],
    "situation": "Issa, élève de Terminale à Odienné, veut devenir technicien. « La philosophie ne répare aucun moteur », dit-il. Son oncle mécanicien sourit : « C’est vrai. Mais le jour où l’on te demandera de truquer un contrôle, quel outil prendras-tu ? » Une discipline qui ne fabrique rien peut-elle avoir de la valeur ?",
@@ -3775,6 +4728,170 @@
        "text": "La philosophie n’est pas la propriété d’un continent. Mais respecter une tradition ne dispense pas de la discuter."
       }
      ]
+    },
+    {
+     "title": "Mythe, raison et philosophie (séries A1 et A2)",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Mythe",
+       "text": "Récit transmis par une communauté, avec des êtres extraordinaires, qui explique une origine ou donne un sens à une conduite."
+      },
+      {
+       "type": "definition",
+       "title": "Raison",
+       "text": "Faculté de juger, d’enchaîner des idées et de distinguer le vrai du faux et le bien du mal. Elle est commune à tous les hommes."
+      },
+      {
+       "type": "tableau",
+       "title": "Comparer le mythe et la philosophie",
+       "rows": [
+        [
+         "Critère",
+         "Mythe",
+         "Philosophie"
+        ],
+        [
+         "Forme",
+         "récit et images",
+         "concepts et arguments"
+        ],
+        [
+         "Autorité",
+         "la tradition",
+         "la raison de chacun"
+        ],
+        [
+         "Auteur",
+         "souvent inconnu, collectif",
+         "personne qui répond de ses thèses"
+        ],
+        [
+         "Attitude attendue",
+         "recevoir et transmettre",
+         "examiner et discuter"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Le rôle du mythe dans l’histoire",
+       "rows": [
+        [
+         "Fonction",
+         "Exemple"
+        ],
+        [
+         "Expliquer",
+         "récits sur l’origine du monde ou de la mort"
+        ],
+        [
+         "Unir",
+         "ancêtre fondateur, fêtes communes"
+        ],
+        [
+         "Former",
+         "héros à imiter, fautes à éviter"
+        ],
+        [
+         "Donner à penser",
+         "Platon utilise des mythes, comme celui d’Er, pour éclairer une idée"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "On présente souvent la philosophie comme le passage du mythe à la raison, en Grèce, au VIe siècle avant notre ère. Cette image est utile, mais trop simple. Le mythe contient déjà une réflexion, et la philosophie garde des images. Albert Camus, dans Le Mythe de Sisyphe (1942), reprend un récit grec pour penser l’absurde."
+      },
+      {
+       "type": "exemple",
+       "title": "Interpréter un mythe",
+       "text": "Sisyphe roule une pierre qui retombe toujours. Un conte pour enfants, ou une question philosophique ?",
+       "items": [
+        "Récit : une punition sans fin infligée par les dieux.",
+        "Question : une vie faite de tâches répétées a-t-elle un sens ?",
+        "Camus répond que l’homme lucide peut assumer sa tâche et y trouver sa liberté.",
+        "L’image donne à penser ; l’argument prend ensuite le relais."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "« C’est un mythe » veut souvent dire « c’est faux » dans la langue courante. En philosophie, on demande d’abord ce que le récit signifie."
+      }
+     ]
+    },
+    {
+     "title": "La philosophie dans l’histoire (séries C, D et E)",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Histoire",
+       "text": "Ensemble des événements passés des hommes, et connaissance critique que l’on en construit à partir de traces."
+      },
+      {
+       "type": "tableau",
+       "title": "L’homme fait-il l’histoire ?",
+       "rows": [
+        [
+         "Point de vue",
+         "Idée"
+        ],
+        [
+         "L’homme acteur",
+         "il transforme la nature et les institutions par ses choix"
+        ],
+        [
+         "L’homme conditionné",
+         "Marx rappelle qu’il agit dans des circonstances héritées du passé"
+        ],
+        [
+         "L’homme instrument",
+         "chez Hegel, les passions servent la raison sans le savoir"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Ce que la philosophie apporte à l’histoire",
+       "rows": [
+        [
+         "Apport",
+         "Exemple"
+        ],
+        [
+         "Critiquer un ordre injuste",
+         "les idées des Lumières nourrissent la critique de la monarchie absolue"
+        ],
+        [
+         "Proposer des principes",
+         "séparation des pouvoirs, droits de l’homme"
+        ],
+        [
+         "Éclairer une lutte",
+         "Nkrumah publie Le Consciencisme en 1964 pour penser la libération de l’Afrique"
+        ],
+        [
+         "Mettre en garde",
+         "Popper critique les doctrines qui prétendent connaître la fin de l’histoire"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Mesurer le pouvoir des idées",
+       "text": "Les philosophes ont-ils fait la Révolution française ?",
+       "items": [
+        "Leurs livres ont donné des mots : liberté, égalité, souveraineté du peuple.",
+        "Mais la crise financière, les impôts et le prix du pain ont poussé le peuple à agir.",
+        "Une idée ne devient une force que si des hommes s’en emparent.",
+        "La philosophie éclaire donc l’histoire sans la produire seule."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Hegel note que la philosophie vient souvent après l’événement, pour le comprendre. Marx veut qu’elle aide aussi à transformer le monde."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -3782,7 +4899,8 @@
     "L’attitude critique évite le dogmatisme et le doute sans fin.",
     "La philosophie ne dit pas comment produire, elle demande pourquoi et dans quel but.",
     "Rejeter la philosophie par des arguments, c’est encore philosopher.",
-    "Dans la caverne, le libéré revient vers les autres : penser a un sens pour la cité."
+    "Dans la caverne, le libéré revient vers les autres : penser a un sens pour la cité.",
+    "Le mythe donne à penser par des images ; la philosophie justifie par des arguments."
    ],
    "glossaire": [
     {
@@ -3947,6 +5065,46 @@
       "Second temps : elle part d’expériences réelles comme l’injustice ou la mort ; elle éclaire les choix.",
       "Bilan : elle nous éloigne de l’habitude, pas de la vie."
      ]
+    },
+    {
+     "id": "philo-valeur-13",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel trait distingue la philosophie du mythe ?",
+     "points": 1,
+     "options": [
+      "Elle raconte l’origine du monde par des images",
+      "Elle soumet ses thèses à la discussion",
+      "Elle est toujours plus ancienne"
+     ],
+     "answer": 1,
+     "feedback": "Le mythe se transmet ; la thèse philosophique se justifie et peut être critiquée."
+    },
+    {
+     "id": "philo-valeur-14",
+     "niveau": 3,
+     "kind": "open",
+     "text": "« Le mythe n’est qu’un mensonge. » Discute cette affirmation.",
+     "points": 4,
+     "solution": [
+      "Pour : le mythe raconte des faits qu’on ne peut pas vérifier.",
+      "Contre : il ne cherche pas à tromper ; il donne un sens et unit une communauté.",
+      "Il peut contenir une réflexion, comme Sisyphe repris par Camus.",
+      "Bilan : le mythe n’est pas une preuve, mais il donne à penser, à condition de l’interpréter."
+     ]
+    },
+    {
+     "id": "philo-valeur-15",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Montre par deux exemples que la philosophie peut jouer un rôle dans l’histoire, puis donne une limite.",
+     "points": 4,
+     "solution": [
+      "Les Lumières ont fourni des principes à la critique de la monarchie absolue.",
+      "Nkrumah a cherché à penser la libération et l’unité de l’Afrique.",
+      "Limite : sans conditions sociales et sans hommes qui agissent, une idée reste sans effet.",
+      "La philosophie éclaire l’action, elle ne la remplace pas."
+     ]
     }
    ],
    "evaluation": {
@@ -4026,6 +5184,18 @@
     {
      "verbe": "Discuter",
      "contenu": "la responsabilité des hommes envers l’avenir"
+    },
+    {
+     "verbe": "Distinguer",
+     "contenu": "le progrès matériel, le progrès spirituel et le développement"
+    },
+    {
+     "verbe": "Apprécier",
+     "contenu": "les conditions du bonheur"
+    },
+    {
+     "verbe": "Montrer",
+     "contenu": "le rôle du désir, des passions, de l’imagination et de l’art dans la création (A1, A2)"
     }
    ],
    "situation": "Dans une coopérative de cacao près de Soubré, une machine remplace une partie du travail manuel. Les sacs sont prêts deux fois plus vite. Awa se réjouit d’avoir du temps, Jean s’inquiète pour son emploi, et Salif avoue : « J’ai plus de temps, mais je ne sais pas si je suis plus heureux. » Progresser, est-ce s’approcher du bonheur ?",
@@ -4233,6 +5403,183 @@
        "text": "Un bonheur possible n’est pas seulement un état que l’on reçoit. Il se construit par des activités, des relations et des conditions sociales justes. On ne peut pas demander à une machine de choisir ce qui donne sens à une vie."
       }
      ]
+    },
+    {
+     "title": "Progrès matériel, progrès spirituel et développement",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Deux types de progrès",
+       "rows": [
+        [
+         "Type",
+         "Contenu",
+         "Risque s’il est seul"
+        ],
+        [
+         "Matériel",
+         "santé, confort, outils, richesse",
+         "confort sans but, inégalités, pollution"
+        ],
+        [
+         "Spirituel et moral",
+         "savoir, maîtrise de soi, justice, sens de la beauté",
+         "belles idées sans moyens de vivre"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Bergson, à la fin des Deux Sources de la morale et de la religion (1932), estime que notre corps agrandi par la technique attend un « supplément d’âme ». Le progrès matériel appelle donc un progrès moral."
+      },
+      {
+       "type": "definition",
+       "title": "Développement",
+       "text": "Amélioration durable de la vie de tous. Pour l’économiste et philosophe Amartya Sen, il consiste à élargir les libertés réelles : se soigner, s’instruire, participer."
+      },
+      {
+       "type": "figure",
+       "text": "Du travail au développement humain.",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Travail : transformer"
+         },
+         {
+          "label": "Technique : gagner en efficacité"
+         },
+         {
+          "label": "Progrès matériel"
+         },
+         {
+          "label": "Partage, savoir et justice"
+         },
+         {
+          "label": "Développement humain"
+         }
+        ],
+        "cycle": false
+       }
+      },
+      {
+       "type": "exemple",
+       "title": "Comparer deux villages fictifs",
+       "text": "A reçoit des tracteurs, mais les filles quittent l’école pour les champs. B a moins de machines, mais soigne et instruit tous ses enfants. Lequel progresse ?",
+       "items": [
+        "A connaît un progrès matériel réel.",
+        "Mais il réduit la liberté future des filles.",
+        "B avance moins vite en production, mais il élargit les capacités de chacun.",
+        "Le meilleur chemin unit les deux : des outils et l’école pour tous."
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Des conditions du bonheur",
+       "items": [
+        "Des besoins essentiels satisfaits.",
+        "Des relations justes et l’estime des autres.",
+        "Une activité qui a du sens.",
+        "Des désirs réglés par le jugement.",
+        "La paix et la liberté dans la cité."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Croissance, progrès et développement ne sont pas synonymes. Un pays peut produire plus sans que ses habitants vivent mieux."
+      }
+     ]
+    },
+    {
+     "title": "Désir, passions, imagination et art (séries A1 et A2)",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Désir et besoin",
+       "text": "Le besoin est un manque du corps que l’on peut satisfaire, comme la faim. Le désir vise un objet que l’on imagine et il renaît souvent après avoir été comblé."
+      },
+      {
+       "type": "tableau",
+       "title": "Le désir : manque ou force ?",
+       "rows": [
+        [
+         "Auteur",
+         "Thèse"
+        ],
+        [
+         "Platon, Le Banquet",
+         "l’amour est désir de ce qui nous manque ; il peut nous élever vers le beau et le vrai"
+        ],
+        [
+         "Spinoza, Éthique",
+         "le désir est l’essence même de l’homme : un effort pour persévérer dans son être"
+        ],
+        [
+         "Épicure",
+         "il faut trier ses désirs pour être heureux"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "L’imagination, amie ou ennemie ?",
+       "rows": [
+        [
+         "Elle trompe",
+         "Elle crée"
+        ],
+        [
+         "Pascal la nomme « maîtresse d’erreur et de fausseté »",
+         "elle permet de se représenter ce qui n’existe pas encore"
+        ],
+        [
+         "elle nourrit peurs et illusions",
+         "l’inventeur et l’artiste partent d’une image possible"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Travail, technique et art",
+       "rows": [
+        [
+         "Activité",
+         "But principal"
+        ],
+        [
+         "Travail",
+         "produire ce dont on a besoin"
+        ],
+        [
+         "Technique",
+         "trouver des moyens efficaces"
+        ],
+        [
+         "Art",
+         "créer une œuvre qui a sa valeur en elle-même"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Le rôle du désir et de la passion dans la création",
+       "text": "Une styliste passe des nuits à créer un tissu nouveau. Sa passion est-elle une folie ou une force ?",
+       "items": [
+        "Le désir lui donne un but et l’imagination une forme.",
+        "La passion soutient l’effort quand le succès tarde.",
+        "La technique et le travail transforment l’image en objet réel.",
+        "Elle devient dangereuse si elle détruit la santé ou les liens : elle doit rester guidée par le jugement."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "L’art contribue aussi au développement. Il crée des métiers et des revenus. Il transmet une mémoire et donne à une société une image d’elle-même."
+      },
+      {
+       "type": "attention",
+       "text": "Ne réduis pas l’art à son utilité économique. Une chanson peut faire vivre un artiste et valoir d’abord par ce qu’elle fait sentir et comprendre."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -4405,6 +5752,61 @@
       "Second paragraphe : la faim, la guerre ou la maladie pèsent sur la vie ; le bonheur demande aussi des conditions sociales.",
       "Bilan : une part dépend de notre attitude, une autre de conditions que nous pouvons améliorer ensemble."
      ]
+    },
+    {
+     "id": "philo-progres-13",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel exemple relève du progrès spirituel ou moral plutôt que matériel ?",
+     "points": 1,
+     "options": [
+      "La maîtrise de soi et le sens de la justice",
+      "L’augmentation de la vitesse des trains",
+      "La baisse du prix des téléphones"
+     ],
+     "answer": 0,
+     "feedback": "Le progrès matériel concerne les moyens et le confort."
+    },
+    {
+     "id": "philo-progres-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quelle différence sépare le désir du besoin ?",
+     "points": 1,
+     "options": [
+      "Le désir est toujours mauvais, le besoin toujours bon",
+      "Le besoin est imaginaire, le désir est naturel",
+      "Le besoin peut être comblé, le désir se renouvelle"
+     ],
+     "answer": 2,
+     "feedback": "La faim cesse après le repas ; le désir de gloire renaît sans cesse."
+    },
+    {
+     "id": "philo-progres-15",
+     "niveau": 3,
+     "kind": "open",
+     "text": "« Le progrès matériel suffit-il au bonheur ? » Réponds en trois étapes avec une référence philosophique.",
+     "points": 5,
+     "solution": [
+      "Il supprime des souffrances : maladie, faim, fatigue.",
+      "Mais il crée des désirs nouveaux ; Épicure invite à trier ses désirs.",
+      "Bergson demande un « supplément d’âme » pour diriger notre puissance.",
+      "Il faut aussi des relations justes et une vie qui a du sens.",
+      "Le progrès matériel est donc une condition utile, mais non suffisante."
+     ]
+    },
+    {
+     "id": "philo-progres-16",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Montre que l’imagination peut à la fois égarer l’homme et l’aider à créer.",
+     "points": 4,
+     "solution": [
+      "Pascal la nomme maîtresse d’erreur : elle fait prendre une crainte pour une réalité.",
+      "Elle nourrit aussi des illusions sur soi et sur les autres.",
+      "Mais elle représente ce qui n’existe pas encore : sans elle, ni invention ni œuvre.",
+      "Il faut la joindre au jugement et au travail."
+     ]
     }
    ],
    "evaluation": {
@@ -4485,6 +5887,18 @@
     {
      "verbe": "Critiquer",
      "contenu": "une affirmation équivoque, mensongère ou non justifiée"
+    },
+    {
+     "verbe": "Distinguer",
+     "contenu": "les formes de communication et les acceptions de la vérité"
+    },
+    {
+     "verbe": "Montrer",
+     "contenu": "les limites du langage dans l’expression de la vérité"
+    },
+    {
+     "verbe": "Apprécier",
+     "contenu": "le pouvoir du langage"
     }
    ],
    "situation": "Un message circule dans un groupe d’élèves d’Abengourou : « C’est prouvé, le devoir est annulé, tout le monde le dit ! » Trois élèves restent chez eux. Le devoir a bien lieu. Celui qui a envoyé le message proteste : « Je n’ai pas menti, je le croyais. » Qu’est-ce qui manquait à cette phrase pour être vraie ?",
@@ -4695,6 +6109,149 @@
        "text": "Dans le Gorgias, Platon critique la rhétorique quand elle cherche à persuader sans instruire. Un discours bien construit peut produire une croyance sans produire un savoir. Mais l’art de parler n’est pas mauvais en soi : une vérité mal exprimée reste sans effet."
       }
      ]
+    },
+    {
+     "title": "Formes de communication, pouvoir et limites du langage",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Communication",
+       "text": "Échange de messages entre un émetteur et un récepteur, au moyen d’un code qu’ils partagent."
+      },
+      {
+       "type": "tableau",
+       "title": "Les formes de communication",
+       "rows": [
+        [
+         "Forme",
+         "Exemple",
+         "Limite"
+        ],
+        [
+         "Verbale orale",
+         "dialogue, palabre, discours",
+         "elle disparaît si rien ne la garde"
+        ],
+        [
+         "Verbale écrite",
+         "lettre, livre, message",
+         "l’auteur n’est pas là pour répondre"
+        ],
+        [
+         "Non verbale",
+         "geste, regard, silence, tenue",
+         "sens variable selon les cultures"
+        ],
+        [
+         "Symbolique",
+         "drapeau, tam-tam parleur, code de la route",
+         "il faut connaître le code"
+        ],
+        [
+         "Animale",
+         "danse des abeilles",
+         "message fixe, sans dialogue"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Plusieurs sens du mot vérité",
+       "rows": [
+        [
+         "Acception",
+         "Exemple"
+        ],
+        [
+         "Formelle ou logique",
+         "une déduction sans contradiction"
+        ],
+        [
+         "Matérielle ou de fait",
+         "une affirmation conforme aux faits observés"
+        ],
+        [
+         "Morale : la véracité",
+         "dire ce que l’on croit vrai, ne pas mentir"
+        ],
+        [
+         "Religieuse",
+         "une parole reçue dans la foi"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une déduction peut être formellement correcte et partir d’une idée fausse. « Tous les oiseaux volent, l’autruche est un oiseau, donc elle vole » : le raisonnement est valide, la première phrase est fausse."
+      },
+      {
+       "type": "tableau",
+       "title": "Le pouvoir du langage",
+       "rows": [
+        [
+         "Pouvoir",
+         "Exemple"
+        ],
+        [
+         "Penser",
+         "nommer aide à distinguer"
+        ],
+        [
+         "Agir",
+         "promettre, condamner, baptiser"
+        ],
+        [
+         "Unir",
+         "une langue, un récit, un hymne"
+        ],
+        [
+         "Émouvoir",
+         "poésie, chant, conte"
+        ],
+        [
+         "Dominer",
+         "propagande, insulte, promesse trompeuse"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Les limites du langage dans l’expression du vrai",
+       "rows": [
+        [
+         "Limite",
+         "Explication"
+        ],
+        [
+         "Mots trop généraux",
+         "une douleur précise se dit mal"
+        ],
+        [
+         "Équivoque",
+         "un mot a plusieurs sens"
+        ],
+        [
+         "Mensonge et manipulation",
+         "la parole peut cacher le réel"
+        ],
+        [
+         "Différence des langues",
+         "certaines nuances se traduisent mal"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Le silence dit-il parfois plus que les mots ?",
+       "text": "À des funérailles, un ami serre la main sans parler. Communique-t-il ?",
+       "items": [
+        "Son geste a un sens : il partage la peine.",
+        "Les mots auraient pu sembler trop pauvres.",
+        "Mais le geste reste ambigu : un étranger pourrait mal le comprendre.",
+        "Le langage a donc des limites, mais il permet seul d’expliquer et de discuter le sens du geste."
+       ]
+      }
+     ]
     }
    ],
    "retenir": [
@@ -4867,6 +6424,48 @@
       "Objection : un musicien, un joueur ou une personne émue saisit quelque chose avant de le formuler ; Bergson insiste sur ce que les mots laissent échapper.",
       "Réponse : les mots ne sont pas toute la pensée, mais ils permettent de la partager et de la vérifier."
      ]
+    },
+    {
+     "id": "philo-langage-verite-13",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Un drapeau rouge interdit la baignade. De quelle forme de communication s’agit-il ?",
+     "points": 1,
+     "options": [
+      "Une communication verbale orale",
+      "Une communication animale",
+      "Une communication symbolique"
+     ],
+     "answer": 2,
+     "feedback": "Le drapeau est un signe dont il faut connaître le code."
+    },
+    {
+     "id": "philo-langage-verite-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "« Tous les métaux sont liquides ; le fer est un métal ; donc le fer est liquide. » Que dire de ce raisonnement ?",
+     "points": 1,
+     "options": [
+      "Il est valide, mais il part d’une affirmation fausse",
+      "Il est invalide, mais sa conclusion est vraie",
+      "Il est valide et prouve un fait réel"
+     ],
+     "answer": 0,
+     "feedback": "La forme est correcte, mais la première phrase ne correspond pas à la réalité."
+    },
+    {
+     "id": "philo-langage-verite-15",
+     "niveau": 3,
+     "kind": "open",
+     "text": "« Le langage trahit-il la vérité ? » Donne deux limites du langage, puis deux de ses pouvoirs, et conclus.",
+     "points": 5,
+     "solution": [
+      "Limite : les mots sont généraux et disent mal une expérience unique.",
+      "Limite : ils servent aussi à mentir ou à manipuler.",
+      "Pouvoir : ils permettent de préciser et de discuter une idée.",
+      "Pouvoir : ils permettent de démontrer et de corriger une erreur.",
+      "Conclusion : le langage peut trahir la vérité, mais sans lui on ne pourrait ni la formuler ni la partager."
+     ]
     }
    ],
    "evaluation": {
@@ -4945,10 +6544,85 @@
     {
      "verbe": "Discuter",
      "contenu": "la scientificité des sciences humaines et les limites de la science"
+    },
+    {
+     "verbe": "Identifier",
+     "contenu": "les formes de connaissance et les caractères de la science"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "les limites de la démarche scientifique face au vivant, à l’homme et dans les sciences formelles"
+    },
+    {
+     "verbe": "Apprécier",
+     "contenu": "le pouvoir de la connaissance scientifique"
     }
    ],
    "situation": "Au jardin du lycée de Gagnoa, Sarah arrose ses plants de tomates avec de l’eau de lavage du riz. Ils poussent mieux que ceux du voisin. « C’est la preuve que cette eau fait pousser les plantes », dit-elle. Mais ses plants sont aussi au soleil et ceux du voisin à l’ombre. Que faudrait-il faire pour savoir ?",
    "sections": [
+    {
+     "title": "Des formes de connaissance différentes",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Comparer les connaissances",
+       "rows": [
+        [
+         "Forme",
+         "Source",
+         "Valeur et limite"
+        ],
+        [
+         "Vulgaire ou empirique",
+         "expérience quotidienne, habitude",
+         "pratique, mais sans explication sûre"
+        ],
+        [
+         "Technique",
+         "savoir-faire et essais",
+         "efficace, sans toujours savoir pourquoi"
+        ],
+        [
+         "Religieuse",
+         "révélation, tradition, foi",
+         "donne un sens ; ne se vérifie pas en laboratoire"
+        ],
+        [
+         "Philosophique",
+         "réflexion et argumentation",
+         "éclaire les fins ; ne donne pas de mesure"
+        ],
+        [
+         "Scientifique",
+         "démonstration ou expérience contrôlée",
+         "précise et révisable ; limitée à son objet"
+        ]
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Les caractères de la connaissance scientifique",
+       "items": [
+        "Rationnelle : elle enchaîne des raisons.",
+        "Objective : d’autres peuvent la contrôler.",
+        "Méthodique : elle suit des règles.",
+        "Générale : elle cherche des lois.",
+        "Révisable : elle accepte d’être corrigée."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Distinguer trois discours sur la foudre",
+       "text": "« Elle tombe sur les grands arbres », « c’est une décharge électrique », « pourquoi avons-nous peur de mourir ? » Classe-les.",
+       "items": [
+        "Première phrase : observation courante, donc connaissance vulgaire.",
+        "Deuxième : explication par une cause mesurable, donc connaissance scientifique.",
+        "Troisième : question sur le sens de l’existence, donc philosophique.",
+        "Elles ne s’excluent pas : elles ne répondent pas à la même question."
+       ]
+      }
+     ]
+    },
     {
      "title": "Rompre avec l’opinion",
      "blocks": [
@@ -5152,6 +6826,86 @@
      ]
     },
     {
+     "title": "Vivant, sciences humaines, sciences formelles : limites et pouvoir",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Des limites selon l’objet",
+       "rows": [
+        [
+         "Domaine",
+         "Difficulté",
+         "Réponse des chercheurs"
+        ],
+        [
+         "Vivant",
+         "un organisme forme un tout et change ; deux individus ne sont jamais identiques ; expérimenter peut le blesser",
+         "observer sur de grands groupes, comparer, respecter des règles éthiques"
+        ],
+        [
+         "Sciences humaines",
+         "l’observateur est lui-même un homme ; les conduites ont un sens et ne se répètent pas à l’identique",
+         "enquêtes, statistiques, documents croisés, interprétation"
+        ],
+        [
+         "Sciences formelles",
+         "elles dépendent d’axiomes posés au départ et ne disent rien, seules, du monde réel",
+         "choisir et énoncer clairement les axiomes"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Claude Bernard a pourtant montré qu’on peut expérimenter sur le vivant. Georges Canguilhem, dans La Connaissance de la vie (1952), rappelle qu’un être vivant n’est pas une simple machine : il a un milieu et il réagit."
+      },
+      {
+       "type": "p",
+       "text": "En 1931, le logicien Kurt Gödel démontre un résultat étonnant. Dans tout système cohérent et assez riche pour l’arithmétique, avec des axiomes que l’on peut énumérer mécaniquement, il existe des énoncés que le système ne peut ni démontrer ni réfuter. La démonstration a donc elle aussi des limites."
+      },
+      {
+       "type": "tableau",
+       "title": "Le pouvoir de la science",
+       "rows": [
+        [
+         "Pouvoir",
+         "Exemple"
+        ],
+        [
+         "Expliquer",
+         "les éclipses n’effraient plus celui qui les comprend"
+        ],
+        [
+         "Prévoir",
+         "trajet d’un cyclone, évolution d’une épidémie"
+        ],
+        [
+         "Agir",
+         "vaccins, énergie, communications"
+        ],
+        [
+         "Libérer",
+         "elle combat des préjugés et des superstitions"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Tester un médicament sans oublier l’éthique",
+       "text": "Pourquoi ne teste-t-on pas un produit inconnu directement sur mille malades ?",
+       "items": [
+        "Le vivant réagit de façon variable : il faut d’abord des essais prudents.",
+        "Un être humain n’est pas un simple moyen, dirait Kant : son accord est nécessaire.",
+        "On compare deux groupes et l’on arrête si un danger apparaît.",
+        "La méthode scientifique est donc limitée par le respect de la personne."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une limite n’est pas un échec. Savoir ce que l’on peut prouver, et dans quelles conditions, fait partie de la rigueur scientifique."
+      }
+     ]
+    },
+    {
      "title": "Les limites de la science",
      "blocks": [
       {
@@ -5347,6 +7101,48 @@
       "II. Ses vérités sont révisables et limitées à des domaines précis : Popper, Bachelard.",
       "Transition : ce qu’elle ne traite pas est-il pour autant sans vérité ?",
       "III. La morale, l’art et le sens de l’existence relèvent d’autres formes de justification ; il ne faut ni mépriser la science ni lui demander ce qu’elle ne peut pas donner."
+     ]
+    },
+    {
+     "id": "philo-science-13",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Une cuisinière sait que le sel conserve le poisson, sans pouvoir dire pourquoi. De quelle connaissance s’agit-il ?",
+     "points": 1,
+     "options": [
+      "Une connaissance empirique",
+      "Une connaissance scientifique",
+      "Une connaissance révélée"
+     ],
+     "answer": 0,
+     "feedback": "Elle vient de l’expérience et de l’habitude, sans explication par une loi."
+    },
+    {
+     "id": "philo-science-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Pourquoi est-il plus délicat d’expérimenter sur un être vivant que sur un métal ?",
+     "points": 1,
+     "options": [
+      "Le vivant n’obéit à aucune loi",
+      "Le vivant ne peut pas être observé",
+      "Le vivant forme un tout qui réagit et peut souffrir"
+     ],
+     "answer": 2,
+     "feedback": "Les difficultés sont à la fois scientifiques et morales, mais l’étude reste possible."
+    },
+    {
+     "id": "philo-science-15",
+     "niveau": 3,
+     "kind": "open",
+     "text": "« La science peut-elle tout connaître ? » Présente un pouvoir de la science, puis trois limites selon les objets étudiés.",
+     "points": 5,
+     "solution": [
+      "Pouvoir : elle explique, prévoit et permet d’agir, comme avec les vaccins.",
+      "Vivant : chaque organisme est un tout variable et l’expérience a des limites éthiques.",
+      "Homme : ses actes ont un sens et ne se répètent pas à l’identique.",
+      "Mathématiques : elles dépendent d’axiomes et ne décrivent pas seules le réel.",
+      "Conclusion : la science étend sans cesse le savoir, mais elle ne répond pas à toutes les questions."
      ]
     }
    ],

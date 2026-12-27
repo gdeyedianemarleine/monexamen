@@ -576,6 +576,10 @@
     {
      "verbe": "Décrire",
      "contenu": "une ville à partir d’une carte"
+    },
+    {
+     "verbe": "Identifier",
+     "contenu": "l’Espagne, des pays d’Amérique hispanique et le pays hispanophone d’Afrique avec quelques repères"
     }
    ],
    "situation": "Pour la fête des langues, une classe de Bouaflé affiche une carte du monde hispanique. Les visiteurs demandent : où se trouve ce pays ? Comment est cette ville ? Qu’y a-t-il à voir ? Trois questions, trois verbes : estar, ser, haber.",
@@ -823,6 +827,78 @@
      ]
     },
     {
+     "title": "Découvrir : trois visages du monde hispanique",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Repères sur six pays",
+       "rows": [
+        [
+         "País",
+         "Continente",
+         "Capital",
+         "Moneda"
+        ],
+        [
+         "España",
+         "Europa",
+         "Madrid",
+         "el euro"
+        ],
+        [
+         "México",
+         "América",
+         "Ciudad de México",
+         "el peso mexicano"
+        ],
+        [
+         "Cuba",
+         "América",
+         "La Habana",
+         "el peso cubano"
+        ],
+        [
+         "Colombia",
+         "América",
+         "Bogotá",
+         "el peso colombiano"
+        ],
+        [
+         "Perú",
+         "América",
+         "Lima",
+         "el sol"
+        ],
+        [
+         "Argentina",
+         "América",
+         "Buenos Aires",
+         "el peso argentino"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "title": "España, América, África",
+       "text": "España es una monarquía: tiene un rey y un presidente del Gobierno. Tiene diecisiete comunidades autónomas. En América, dieciocho países independientes hablan español. México y Colombia son repúblicas. En África, Guinea Ecuatorial es el país hispanohablante. Vende petróleo y gas, y su moneda es el franco CFA de África Central."
+      },
+      {
+       "type": "attention",
+       "text": "En janvier 2026, un décret a fait de Ciudad de la Paz la capitale de la Guinée équatoriale. Avant cette date, c’était Malabo, sur l’île de Bioko. Beaucoup de manuels et de cartes indiquent encore Malabo."
+      },
+      {
+       "type": "exemple",
+       "title": "Présenter un pays",
+       "text": "Presenta Perú en tres frases.",
+       "items": [
+        "Situer : Perú está en América del Sur.",
+        "Nommer la capitale et la monnaie : Su capital es Lima y su moneda es el sol.",
+        "Ajouter la langue : En Perú se habla español y también quechua."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Écrire : décrire sa ville",
      "blocks": [
       {
@@ -856,7 +932,8 @@
     "Hay reste invariable au singulier et au pluriel.",
     "A + el = al ; de + el = del.",
     "La Guinée équatoriale est un pays d’Afrique où l’espagnol est langue officielle.",
-    "Une chose précise se situe avec estar : El puerto está aquí."
+    "Une chose précise se situe avec estar : El puerto está aquí.",
+    "Guinea Ecuatorial est le pays hispanophone d’Afrique."
    ],
    "glossaire": [
     {
@@ -870,6 +947,10 @@
     {
      "mot": "Hay",
      "sens": "Il y a ; forme du verbe haber."
+    },
+    {
+     "mot": "Moneda",
+     "sens": "Monnaie d’un pays."
     }
    ],
    "exercices": [
@@ -1021,6 +1102,36 @@
       "Las casas son pequeñas y bonitas.",
       "Vérifie : hay sans article défini, está avec un lieu précis, son accordé avec las casas."
      ]
+    },
+    {
+     "id": "espagnol-mundo-hispanico-14",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "¿Qué país hispanohablante está en África?",
+     "options": [
+      "Costa de Marfil",
+      "República Dominicana",
+      "Colombia",
+      "Guinea Ecuatorial"
+     ],
+     "answer": 3,
+     "feedback": "Guinea Ecuatorial est en Afrique centrale. La République dominicaine et la Colombie sont en Amérique ; la Côte d’Ivoire est francophone."
+    },
+    {
+     "id": "espagnol-mundo-hispanico-15",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "¿Cuál es la moneda de Perú?",
+     "options": [
+      "el euro",
+      "el peso",
+      "el sol",
+      "el franco CFA"
+     ],
+     "answer": 2,
+     "feedback": "Le Pérou emploie le sol. L’Espagne emploie l’euro."
     }
    ],
    "evaluation": {
@@ -1094,6 +1205,14 @@
     {
      "verbe": "Raconter",
      "contenu": "une journée ordinaire"
+    },
+    {
+     "verbe": "Présenter",
+     "contenu": "quelqu’un, le féliciter et l’inviter"
+    },
+    {
+     "verbe": "Accepter ou refuser",
+     "contenu": "une invitation avec politesse"
     }
    ],
    "situation": "Une professeure de Malabo visite le collège de Tiassalé. Les élèves veulent l’accueillir poliment, puis lui raconter leur journée. Faut-il lui dire tú ou usted ? Et comment conjuguer les verbes de la vie quotidienne ?",
@@ -1336,6 +1455,72 @@
      ]
     },
     {
+     "title": "Communiquer : présenter, féliciter, inviter",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les civilités en deux registres",
+       "rows": [
+        [
+         "Fonction",
+         "Familier (tú)",
+         "Formel (usted)"
+        ],
+        [
+         "Se présenter",
+         "Hola, soy Inés.",
+         "Buenos días, me llamo Inés Koffi."
+        ],
+        [
+         "Présenter quelqu’un",
+         "Te presento a mi amigo Yao.",
+         "Le presento a la señora Bamba."
+        ],
+        [
+         "Répondre",
+         "¡Encantado! / ¡Encantada!",
+         "Mucho gusto."
+        ],
+        [
+         "Féliciter",
+         "¡Felicidades! / ¡Enhorabuena!",
+         "Le felicito por su trabajo."
+        ],
+        [
+         "Inviter",
+         "¿Quieres venir a mi fiesta?",
+         "¿Quiere usted venir a la fiesta?"
+        ],
+        [
+         "Accepter",
+         "¡Claro que sí!",
+         "Con mucho gusto, gracias."
+        ],
+        [
+         "Refuser",
+         "Lo siento, no puedo.",
+         "Lo siento, no puedo. Gracias por la invitación."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Presentar demande la préposition a devant une personne : Te presento a mi hermana."
+      },
+      {
+       "type": "exemple",
+       "title": "Une rencontre au club",
+       "text": "Presenta a Yao a una visitante española.",
+       "items": [
+        "Eva: Buenos días, señora Ruiz. Le presento a Yao, el presidente del club.",
+        "Señora Ruiz: Mucho gusto, Yao. ¡Enhorabuena por la fiesta!",
+        "Yao: Encantado, señora. ¿Quiere usted comer con nosotros?",
+        "Señora Ruiz: Con mucho gusto, gracias."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Écrire : raconter sa journée",
      "blocks": [
       {
@@ -1369,7 +1554,8 @@
     "Voyelle qui change : e → ie, o → ue, e → i, sauf avec nosotros et vosotros.",
     "Usted se conjugue comme él ou ella.",
     "Verbe pronominal : me, te, se, nos, os, se.",
-    "Buenos días, buenas tardes, buenas noches."
+    "Buenos días, buenas tardes, buenas noches.",
+    "Te presento a… : la préposition a devant une personne."
    ],
    "glossaire": [
     {
@@ -1383,6 +1569,10 @@
     {
      "mot": "Diptongación",
      "sens": "Changement d’une voyelle en deux sons : volver, vuelvo."
+    },
+    {
+     "mot": "¡Enhorabuena!",
+     "sens": "Félicitations !"
     }
    ],
    "exercices": [
@@ -1536,6 +1726,45 @@
       "—De nada. ¡Hasta mañana!",
       "Vérifie : está usted, te levantas pour l’élève, ponctuation double."
      ]
+    },
+    {
+     "id": "espagnol-saludos-presente-14",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Tu amiga gana un concurso. ¿Qué le dices?",
+     "options": [
+      "¡Lo siento!",
+      "¡Enhorabuena!",
+      "¡Hasta luego!",
+      "¡Mucho gusto!"
+     ],
+     "answer": 1,
+     "feedback": "¡Enhorabuena! félicite pour une réussite. Mucho gusto se dit quand on fait connaissance."
+    },
+    {
+     "id": "espagnol-saludos-presente-15",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Complète avec un seul mot : Te presento ___ mi prima Sara.",
+     "answer": "a",
+     "feedback": "La préposition a est obligatoire devant une personne complément."
+    },
+    {
+     "id": "espagnol-saludos-presente-16",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "¿Cómo rechazas una invitación con cortesía?",
+     "options": [
+      "Lo siento, no puedo.",
+      "Claro que sí, ¡gracias!",
+      "No quiero nada.",
+      "Con mucho gusto."
+     ],
+     "answer": 0,
+     "feedback": "Lo siento + une explication brève : un refus poli. Claro que sí et con mucho gusto acceptent."
     }
    ],
    "evaluation": {
@@ -1611,6 +1840,18 @@
     {
      "verbe": "Rédiger",
      "contenu": "un message pour organiser une rencontre"
+    },
+    {
+     "verbe": "Décrire",
+     "contenu": "une personne, son métier et un objet"
+    },
+    {
+     "verbe": "Raconter et résumer",
+     "contenu": "un fait passé avec le pretérito indefinido"
+    },
+    {
+     "verbe": "Rédiger",
+     "contenu": "une lettre personnelle et une lettre administrative"
     }
    ],
    "situation": "Le collège d’Adzopé prépare une rencontre par téléphone avec des élèves de Valencia. Il manque des informations : la date, l’heure, le nombre de participants et la raison du changement de salle. Quelle question poser pour obtenir chaque réponse ?",
@@ -1835,6 +2076,241 @@
      ]
     },
     {
+     "title": "Communiquer : décrire une personne et un objet",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Le portrait",
+       "rows": [
+        [
+         "Élément",
+         "En español"
+        ],
+        [
+         "Physique",
+         "Es alto, delgado y moreno. Tiene el pelo corto."
+        ],
+        [
+         "Vêtement",
+         "Lleva una camisa blanca."
+        ],
+        [
+         "Caractère",
+         "Es simpática y trabajadora, pero tímida."
+        ],
+        [
+         "Métier",
+         "Es enfermera. Trabaja en un hospital."
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Décrire un objet",
+       "rows": [
+        [
+         "Question",
+         "Réponse"
+        ],
+        [
+         "¿Qué es?",
+         "Es una mochila."
+        ],
+        [
+         "¿De qué color es?",
+         "Es azul."
+        ],
+        [
+         "¿Qué forma tiene?",
+         "Es redonda / cuadrada / rectangular."
+        ],
+        [
+         "¿Cuánto mide?",
+         "Mide cuarenta centímetros de alto."
+        ],
+        [
+         "¿Cuánto pesa?",
+         "Pesa un kilo."
+        ],
+        [
+         "¿De qué es?",
+         "Es de cuero / de madera / de plástico."
+        ],
+        [
+         "¿Para qué sirve?",
+         "Sirve para llevar los libros."
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Pas d’article devant le métier seul : Es médico. On dit pourtant Es un buen médico, avec un adjectif."
+      },
+      {
+       "type": "exemple",
+       "title": "Décrire un objet perdu",
+       "text": "Describe una botella verde de plástico, de un litro.",
+       "items": [
+        "Nature et couleur : Es una botella verde.",
+        "Matière : Es de plástico.",
+        "Contenance et usage : Es de un litro y sirve para llevar agua."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : raconter un fait passé",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Le pretérito indefinido",
+       "rows": [
+        [
+         "Personne",
+         "hablar",
+         "comer, vivir",
+         "ir, ser"
+        ],
+        [
+         "yo",
+         "hablé",
+         "comí, viví",
+         "fui"
+        ],
+        [
+         "tú",
+         "hablaste",
+         "comiste, viviste",
+         "fuiste"
+        ],
+        [
+         "él, ella, usted",
+         "habló",
+         "comió, vivió",
+         "fue"
+        ],
+        [
+         "nosotros",
+         "hablamos",
+         "comimos, vivimos",
+         "fuimos"
+        ],
+        [
+         "vosotros",
+         "hablasteis",
+         "comisteis, vivisteis",
+         "fuisteis"
+        ],
+        [
+         "ellos, ustedes",
+         "hablaron",
+         "comieron, vivieron",
+         "fueron"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Situer dans le temps et relier",
+       "rows": [
+        [
+         "Fonction",
+         "En español"
+        ],
+        [
+         "Situer",
+         "ayer, el lunes pasado, hace dos días"
+        ],
+        [
+         "Ordonner",
+         "primero, luego, después, al final"
+        ],
+        [
+         "Donner la cause",
+         "porque + phrase, a causa de + nom"
+        ],
+        [
+         "Donner la conséquence",
+         "por eso, así que"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "title": "Un accidente sin heridos",
+       "text": "Ayer, un autobús chocó con un árbol cerca del mercado. Primero, el conductor frenó, pero la calle estaba mojada a causa de la lluvia. Luego, los pasajeros salieron tranquilos. Después, llegó la policía. Nadie necesitó un médico."
+      },
+      {
+       "type": "exemple",
+       "title": "Résumer un fait",
+       "text": "Resume el texto en una frase.",
+       "items": [
+        "Garde qui, quoi, quand, où, pourquoi : autobús, chocó, ayer, mercado, lluvia.",
+        "Écarte l’ordre détaillé des actions.",
+        "Réponse : Ayer, un autobús chocó con un árbol cerca del mercado a causa de la lluvia, sin heridos."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Écrire : lettre personnelle et lettre administrative",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Deux lettres, deux tons",
+       "rows": [
+        [
+         "Partie",
+         "Lettre personnelle",
+         "Lettre administrative"
+        ],
+        [
+         "Lieu et date",
+         "Man, 3 de mayo de 2026",
+         "Man, 3 de mayo de 2026"
+        ],
+        [
+         "Salutation",
+         "Querida Lucía:",
+         "Estimado señor: / Estimada señora:"
+        ],
+        [
+         "Personne",
+         "tú",
+         "usted"
+        ],
+        [
+         "But",
+         "Te escribo para contarte…",
+         "Le escribo para solicitar…"
+        ],
+        [
+         "Fin",
+         "Un abrazo, / Besos,",
+         "Atentamente,"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Une demande administrative",
+       "text": "Pide información sobre un curso de español. Los nombres son inventados.",
+       "items": [
+        "Bouaké, 10 de enero de 2026",
+        "Estimada señora:",
+        "Soy alumno de tercer curso y le escribo para solicitar información sobre su curso de español.",
+        "¿Cuándo empieza y cuánto cuesta?",
+        "Le agradezco su respuesta.",
+        "Atentamente, Ismael Traoré"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Après la salutation, l’espagnol met deux-points, et non une virgule : Querido Pablo:"
+      }
+     ]
+    },
+    {
      "title": "Écrire : organiser une rencontre par message",
      "blocks": [
       {
@@ -1868,7 +2344,9 @@
     "¿Por qué? pose la question ; porque donne la réponse.",
     "Cuánto s’accorde : cuántos chicos, cuántas chicas.",
     "Futur proche : ir conjugué + a + infinitif.",
-    "Un message utile dit qui, quoi, quand et où."
+    "Un message utile dit qui, quoi, quand et où.",
+    "Pretérito indefinido : hablé, comí, viví ; ir et ser : fui.",
+    "Querido Pablo: / Estimada señora: … Atentamente,"
    ],
    "glossaire": [
     {
@@ -1882,6 +2360,10 @@
     {
      "mot": "Respuesta",
      "sens": "Réponse."
+    },
+    {
+     "mot": "Solicitar",
+     "sens": "Demander, dans un registre formel."
     }
    ],
    "exercices": [
@@ -2032,6 +2514,71 @@
       "¿Por qué estudias francés? — Porque quiero trabajar en África.",
       "Vérifie : accent sur chaque mot interrogatif, porque en un mot dans la réponse."
      ]
+    },
+    {
+     "id": "espagnol-informacion-14",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "¿Qué pregunta corresponde a « Es de madera »?",
+     "options": [
+      "¿De qué color es la mesa?",
+      "¿Cuánto mide la mesa?",
+      "¿Dónde está la mesa?",
+      "¿De qué es la mesa?"
+     ],
+     "answer": 3,
+     "feedback": "De madera indique la matière : ¿De qué es?"
+    },
+    {
+     "id": "espagnol-informacion-15",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Conjugue au pretérito indefinido, en un mot : Ayer mis padres (comer) ___ arroz.",
+     "answer": "comieron",
+     "feedback": "Ayer situe un fait terminé. Comer, à la troisième personne du pluriel : comieron."
+    },
+    {
+     "id": "espagnol-informacion-16",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Conjugue au pretérito indefinido, en un mot : El lunes pasado yo (ir) ___ al hospital.",
+     "answer": "fui",
+     "feedback": "Ir est irrégulier : fui, fuiste, fue."
+    },
+    {
+     "id": "espagnol-informacion-17",
+     "niveau": 3,
+     "kind": "choice",
+     "points": 2,
+     "text": "¿Cómo terminas una carta a una directora que no conoces?",
+     "options": [
+      "Un abrazo,",
+      "Muchos besos,",
+      "Atentamente,",
+      "Hasta luego, amiga,"
+     ],
+     "answer": 2,
+     "feedback": "Atentamente convient à une lettre administrative. Les autres formules sont familières."
+    },
+    {
+     "id": "espagnol-informacion-18",
+     "niveau": 3,
+     "kind": "open",
+     "points": 4,
+     "text": "Escribe una carta a la responsable de una biblioteca inventada: preséntate, explica qué libro necesitas y por qué, y haz dos preguntas.",
+     "solution": [
+      "Daloa, 5 de marzo de 2026",
+      "Estimada señora:",
+      "Me llamo Clara Kouadio y soy alumna de tercer curso.",
+      "Le escribo para solicitar un diccionario de español, porque el sábado tengo un examen.",
+      "¿Puedo llevar el libro a casa? ¿Cuántos días puedo guardarlo?",
+      "Le agradezco su ayuda.",
+      "Atentamente, Clara Kouadio",
+      "Vérifie : usted partout, deux-points après la salutation, deux signes par question."
+     ]
     }
    ],
    "evaluation": {
@@ -2108,6 +2655,10 @@
     {
      "verbe": "Organiser",
      "contenu": "un petit texte argumentatif"
+    },
+    {
+     "verbe": "Convaincre",
+     "contenu": "un camarade avec une raison et un exemple"
     }
    ],
    "situation": "Le téléphone doit-il entrer en classe ? Au collège de Soubré, les avis s’opposent. L’enseignante d’espagnol n’accepte que les opinions appuyées par une raison et un exemple. Comment passer de « me gusta » à un véritable argument ?",
@@ -2328,6 +2879,65 @@
      ]
     },
     {
+     "title": "Communiquer : approuver, désapprouver, convaincre",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "En español"
+        ],
+        [
+         "Demander un avis",
+         "¿Qué te parece? / ¿Qué opinas?"
+        ],
+        [
+         "Approuver",
+         "Tienes razón. / Estoy de acuerdo contigo."
+        ],
+        [
+         "Désapprouver",
+         "No tienes razón. / No estoy de acuerdo."
+        ],
+        [
+         "Convaincre avec un fait",
+         "Mira, es un hecho: …"
+        ],
+        [
+         "Convaincre avec un exemple",
+         "Por ejemplo, …"
+        ],
+        [
+         "Inviter à réfléchir",
+         "¿No crees que es mejor así?"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Convaincre sans forcer",
+       "items": [
+        "Montre que tu as écouté : Entiendo tu idea.",
+        "Donne une raison forte avec porque.",
+        "Ajoute un exemple connu de ton camarade.",
+        "Termine par une question : ¿No crees?"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un petit débat sur le football",
+       "text": "Luis cree que el portero jugó mal. Convéncelo.",
+       "items": [
+        "Entiendo tu idea, Luis, pero no estoy de acuerdo.",
+        "El portero jugó bien, porque paró tres balones difíciles.",
+        "Por ejemplo, salvó al equipo en el último minuto. ¿No crees?"
+       ]
+      }
+     ]
+    },
+    {
      "title": "Écrire : un petit texte argumentatif",
      "blocks": [
       {
@@ -2359,7 +2969,8 @@
     "Estoy de acuerdo, avec estar.",
     "Un argument = opinion + cause + exemple.",
     "Más … que, menos … que, tan … como.",
-    "Pero et sin embargo opposent ; por eso conclut."
+    "Pero et sin embargo opposent ; por eso conclut.",
+    "Tener razón : avoir raison ; estar de acuerdo : être d’accord."
    ],
    "glossaire": [
     {
@@ -2505,7 +3116,7 @@
      "niveau": 3,
      "kind": "gap",
      "points": 2,
-     "text": "Complète avec le connecteur de conséquence en deux mots : Hay mucho ruido; ___ no puedo estudiar. (c’est pourquoi, commence par « por »)",
+     "text": "Complète avec le connecteur de conséquence en deux mots de trois lettres chacun : Hay mucho ruido; ___ no puedo estudiar. (c’est pourquoi, commence par « por »)",
      "answer": "por eso",
      "feedback": "Por eso introduit la conséquence du bruit."
     },
@@ -2524,6 +3135,21 @@
       "En conclusión, un trabajo corto y seguro puede ser útil.",
       "Vérifie : creo que + indicatif, connecteurs variés, accents."
      ]
+    },
+    {
+     "id": "espagnol-opinion-14",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "¿Qué frase sirve para convencer con un ejemplo?",
+     "options": [
+      "No me interesa hablar de este bus.",
+      "Por ejemplo, este bus es más barato.",
+      "¿Qué opinas tú de este bus nuevo?",
+      "Tienes razón, este bus es demasiado caro."
+     ],
+     "answer": 1,
+     "feedback": "Por ejemplo introduit un fait concret. Tienes razón approuve ; ¿Qué opinas? demande un avis."
     }
    ],
    "evaluation": {
@@ -3097,6 +3723,14 @@
     {
      "verbe": "Réconforter",
      "contenu": "une personne et lui exprimer sa solidarité"
+    },
+    {
+     "verbe": "Présenter et accepter",
+     "contenu": "des excuses"
+    },
+    {
+     "verbe": "Exprimer",
+     "contenu": "la joie, la peine, l’indifférence et le regret, et les justifier"
     }
    ],
    "situation": "Le journal annonce des inondations dans une région d’un pays hispanophone. Les élèves de Divo veulent écrire à leurs correspondants. Ils cherchent des mots justes pour dire leur tristesse, demander des nouvelles et redonner espoir.",
@@ -3318,6 +3952,68 @@
      ]
     },
     {
+     "title": "Communiquer : joie, excuses, regret, indifférence",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les phrases utiles",
+       "rows": [
+        [
+         "Fonction",
+         "En español"
+        ],
+        [
+         "Exprimer la joie",
+         "¡Qué alegría! / Estoy muy contento."
+        ],
+        [
+         "Exprimer la peine",
+         "¡Qué pena! / Estoy triste."
+        ],
+        [
+         "Présenter des excuses",
+         "Perdón. / Lo siento mucho. / Perdona el retraso."
+        ],
+        [
+         "Accepter des excuses",
+         "No pasa nada. / No te preocupes."
+        ],
+        [
+         "Exprimer l’indifférence",
+         "Me da igual. / No me importa."
+        ],
+        [
+         "Exprimer un regret",
+         "Siento llegar tarde. / Lamento no poder ayudarte."
+        ],
+        [
+         "Justifier",
+         "Estoy contento porque hay agua otra vez."
+        ]
+       ]
+      },
+      {
+       "type": "propriete",
+       "title": "Regretter avec un infinitif",
+       "text": "Quand la même personne regrette et agit, sentir et lamentar sont suivis de l’infinitif : Siento llegar tarde (je regrette d’arriver en retard)."
+      },
+      {
+       "type": "exemple",
+       "title": "S’excuser et répondre",
+       "text": "Marta llega tarde a la reunión del club.",
+       "items": [
+        "Marta: Perdona el retraso, Eva. No hay autobuses hoy.",
+        "Eva: No pasa nada. ¿Empezamos?",
+        "Marta: Lamento perder el principio."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Me da igual peut paraître froid. Pour laisser le choix à l’autre avec politesse, dis : Como quieras."
+      }
+     ]
+    },
+    {
      "title": "Écrire : une lettre de soutien",
      "blocks": [
       {
@@ -3351,7 +4047,8 @@
     "Ponerse + adjectif exprime un changement d’état.",
     "Tener + miedo, hambre, sed, sueño : le nom ne s’accorde pas avec la personne.",
     "Muy + adjectif ; mucho ou mucha + nom.",
-    "Donne la cause du sentiment avec porque + phrase."
+    "Donne la cause du sentiment avec porque + phrase.",
+    "Lo siento présente des excuses ; no pasa nada les accepte."
    ],
    "glossaire": [
     {
@@ -3521,6 +4218,45 @@
       "¡Ánimo! Un abrazo, Yasmine",
       "Vérifie : accords de triste, preocupados, solo ; ponctuation double."
      ]
+    },
+    {
+     "id": "espagnol-sentimientos-14",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "Un amigo te dice: « Perdón, olvidé tu libro. » ¿Cómo aceptas sus excusas?",
+     "options": [
+      "No pasa nada.",
+      "¡Qué alegría!",
+      "Lo siento mucho.",
+      "¡Felicidades!"
+     ],
+     "answer": 0,
+     "feedback": "No pasa nada = ce n’est rien. Lo siento sert à présenter des excuses."
+    },
+    {
+     "id": "espagnol-sentimientos-15",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Écris le verbe à la forme qui convient, en un mot : Siento (llegar) ___ tarde.",
+     "answer": "llegar",
+     "feedback": "La même personne regrette et arrive : on garde l’infinitif."
+    },
+    {
+     "id": "espagnol-sentimientos-16",
+     "niveau": 2,
+     "kind": "choice",
+     "points": 1,
+     "text": "¿Qué frase expresa indiferencia?",
+     "options": [
+      "Me da pena.",
+      "Me da miedo.",
+      "Me da alegría.",
+      "Me da igual."
+     ],
+     "answer": 3,
+     "feedback": "Me da igual = cela m’est égal. Pena = peine ; miedo = peur ; alegría = joie."
     }
    ],
    "evaluation": {
@@ -3593,6 +4329,14 @@
     {
      "verbe": "Rédiger",
      "contenu": "une affiche de prévention"
+    },
+    {
+     "verbe": "Autoriser et interdire",
+     "contenu": "avec puedes, se puede, está prohibido et l’impératif négatif"
+    },
+    {
+     "verbe": "Justifier",
+     "contenu": "un ordre avec porque"
     }
    ],
    "situation": "Le collège de Toumodi lance une campagne contre l’automédication : prendre un médicament sans avis médical peut être mortel. Les élèves rédigent une affiche en espagnol. Comment donner un ordre clair, puis un conseil bienveillant ?",
@@ -3763,7 +4507,7 @@
       },
       {
        "type": "attention",
-       "text": "Pour interdire à un ami, « no + impératif » ne marche pas : on ne dit pas « no habla ». En 3e, emploie No debes hablar ; la forme No hables sera étudiée avec le subjonctif."
+       "text": "Pour interdire à un ami, « no + impératif » ne marche pas : on ne dit pas « no habla ». Dis No debes hablar ou No hables, dont la forme est expliquée plus loin."
       }
      ]
     },
@@ -3820,6 +4564,107 @@
      ]
     },
     {
+     "title": "Communiquer : autoriser et interdire",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Autoriser et interdire",
+       "rows": [
+        [
+         "Fonction",
+         "Structure",
+         "Exemple"
+        ],
+        [
+         "Autoriser",
+         "puedes + infinitif",
+         "Puedes salir a las cinco."
+        ],
+        [
+         "Autoriser",
+         "te permito + infinitif",
+         "Te permito usar mi móvil."
+        ],
+        [
+         "Règle générale",
+         "se puede / no se puede + infinitif",
+         "No se puede comer en clase."
+        ],
+        [
+         "Interdire",
+         "está prohibido + infinitif",
+         "Está prohibido fumar aquí."
+        ],
+        [
+         "Interdire à un ami",
+         "no + présent du subjonctif",
+         "No hables. No corras."
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "L’impératif négatif avec tú",
+       "rows": [
+        [
+         "Infinitif",
+         "Ordre",
+         "Interdiction"
+        ],
+        [
+         "hablar",
+         "Habla.",
+         "No hables."
+        ],
+        [
+         "comer",
+         "Come.",
+         "No comas."
+        ],
+        [
+         "escribir",
+         "Escribe.",
+         "No escribas."
+        ],
+        [
+         "hacer",
+         "Haz.",
+         "No hagas."
+        ],
+        [
+         "ir",
+         "Ve.",
+         "No vayas."
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Interdire avec tú",
+       "items": [
+        "Pars du présent, à la première personne : hablo, como, hago.",
+        "Enlève le -o : habl-, com-, hag-.",
+        "Verbes en -ar : ajoute -es. Verbes en -er et -ir : ajoute -as.",
+        "Place no devant : No hables. No hagas."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Interdire et justifier",
+       "text": "Prohíbe a tu hermano comer en la cama y justifica la orden.",
+       "items": [
+        "Comer : como → com- + as = comas.",
+        "La raison suit porque.",
+        "Réponse : No comas en la cama, porque las hormigas vienen."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un ordre passe mieux avec une raison : Puedes salir, pero vuelve a las ocho, porque mañana hay clase."
+      }
+     ]
+    },
+    {
      "title": "Écrire : une affiche de prévention",
      "blocks": [
       {
@@ -3853,7 +4698,8 @@
     "Irréguliers : di, haz, ve, pon, sal, sé, ten, ven.",
     "Hay que + infinitif : règle générale sans sujet.",
     "Tener que et deber se conjuguent avec la personne concernée.",
-    "Me duele + singulier, me duelen + pluriel."
+    "Me duele + singulier, me duelen + pluriel.",
+    "Interdiction avec tú : no hables, no comas, no escribas."
    ],
    "glossaire": [
     {
@@ -3867,6 +4713,10 @@
     {
      "mot": "Cartel",
      "sens": "Affiche."
+    },
+    {
+     "mot": "Está prohibido",
+     "sens": "Il est interdit de."
     }
    ],
    "exercices": [
@@ -4018,6 +4868,39 @@
       "¿Por qué no estudiamos juntos los sábados?",
       "Vérifie : habla et escucha sans -s, infinitif après hay que, tienes que et no debes."
      ]
+    },
+    {
+     "id": "espagnol-ordenes-consejos-14",
+     "niveau": 1,
+     "kind": "choice",
+     "points": 1,
+     "text": "¿Qué frase autoriza?",
+     "options": [
+      "No salgas.",
+      "Está prohibido salir.",
+      "Puedes salir.",
+      "No se puede salir."
+     ],
+     "answer": 2,
+     "feedback": "Puedes + infinitif donne une permission. Les autres phrases interdisent."
+    },
+    {
+     "id": "espagnol-ordenes-consejos-15",
+     "niveau": 2,
+     "kind": "gap",
+     "points": 1,
+     "text": "Écris l’interdiction avec tú, en un mot : No (correr) ___ en el pasillo.",
+     "answer": "corras",
+     "feedback": "Correr : corro → corr- + as = corras."
+    },
+    {
+     "id": "espagnol-ordenes-consejos-16",
+     "niveau": 3,
+     "kind": "gap",
+     "points": 2,
+     "text": "Écris l’interdiction avec tú, en un mot : No (hacer) ___ ruido, el bebé duerme.",
+     "answer": "hagas",
+     "feedback": "Hacer : hago → hag- + as = hagas."
     }
    ],
    "evaluation": {
