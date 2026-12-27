@@ -22,16 +22,20 @@
      "contenu": "un calendrier de cycles d’activités"
     },
     {
-     "verbe": "Construire",
-     "contenu": "un échauffement progressif"
+     "verbe": "Exécuter",
+     "contenu": "un échauffement général, puis spécifique"
     },
     {
-     "verbe": "Appliquer",
-     "contenu": "les règles de sécurité"
+     "verbe": "Connaître",
+     "contenu": "les règles d’hygiène et de sécurité"
     },
     {
-     "verbe": "Réagir",
-     "contenu": "correctement en cas d’accident"
+     "verbe": "Organiser",
+     "contenu": "un espace de pratique et répartir les rôles"
+    },
+    {
+     "verbe": "Traiter",
+     "contenu": "une situation d’accident ou de fatigue"
     }
    ],
    "situation": "Lundi, 15 h, au collège de Bouaké. La cour est chaude et Serge veut sprinter tout de suite « pour gagner du temps ». Aminata a oublié son eau, et un caillou traîne sur la piste. Que faut-il régler avant de courir ?",
@@ -121,6 +125,48 @@
        ]
       },
       {
+       "type": "tableau",
+       "title": "Les rôles dans une rencontre",
+       "rows": [
+        [
+         "Rôle",
+         "Mission"
+        ],
+        [
+         "Organisateur",
+         "Prépare le terrain, le matériel et l’ordre de passage"
+        ],
+        [
+         "Starter",
+         "Donne le départ d’une course"
+        ],
+        [
+         "Chronométreur",
+         "Mesure les temps"
+        ],
+        [
+         "Juge ou arbitre",
+         "Fait respecter les règles"
+        ],
+        [
+         "Secrétaire",
+         "Note les résultats et prépare le classement"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Organiser une rencontre de classe",
+       "items": [
+        "Choisis l’activité, la date et le lieu avec le professeur.",
+        "Fais la liste des participants, du matériel et des rôles.",
+        "Trace et vérifie l’espace de pratique.",
+        "Annonce les règles et le classement avant de commencer.",
+        "Prévois l’eau, l’ombre et un point d’alerte.",
+        "Fais le bilan et range le matériel."
+       ]
+      },
+      {
        "type": "attention",
        "text": "Progresser ne veut pas dire tout augmenter à la fois. On augmente peu à peu la durée ou l’intensité, avec du repos."
       }
@@ -183,6 +229,18 @@
         "retirer montres, bijoux et objets des poches",
         "boire et se protéger du soleil",
         "vérifier que le sol est libre et sec"
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "L’hygiène du pratiquant",
+       "items": [
+        "Porter une tenue propre réservée au sport",
+        "Se laver et changer de vêtements après la séance",
+        "Garder les ongles courts",
+        "Boire de l’eau potable dans sa propre gourde",
+        "Manger un repas léger assez tôt avant l’effort",
+        "Dormir suffisamment"
        ]
       },
       {
@@ -304,6 +362,20 @@
      "points": 1,
      "answer": "cycle",
      "feedback": "Un cycle a un objectif, plusieurs séances et une évaluation."
+    },
+    {
+     "id": "bepc-eps-preparation-12",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quelle habitude d’hygiène limite la transmission de microbes pendant une séance ?",
+     "options": [
+      "Boire dans sa propre gourde",
+      "Garder sa tenue mouillée",
+      "Partager la même serviette"
+     ],
+     "answer": 0,
+     "feedback": "Une gourde ou une serviette partagée peut transmettre des microbes. Une tenue mouillée se change après l’effort.",
+     "points": 1
     },
     {
      "id": "bepc-eps-preparation-5",
@@ -446,24 +518,115 @@
    "ateliers": [],
    "habiletes": [
     {
-     "verbe": "Distinguer",
-     "contenu": "endurance et vitesse"
+     "verbe": "Connaître",
+     "contenu": "les types d’efforts et leurs effets sur le cœur et la respiration"
+    },
+    {
+     "verbe": "Exécuter",
+     "contenu": "un échauffement, une prise de pouls et une course adaptée"
     },
     {
      "verbe": "Calculer",
-     "contenu": "une distance, une vitesse et une allure"
+     "contenu": "une distance, une vitesse et une fréquence cardiaque"
     },
     {
-     "verbe": "Décrire",
-     "contenu": "les phases d’un sprint"
+     "verbe": "Organiser",
+     "contenu": "une course et son espace de pratique"
     },
     {
-     "verbe": "Observer",
-     "contenu": "une course avec une fiche"
+     "verbe": "Respecter",
+     "contenu": "les règles de pratique, d’hygiène et de sécurité"
+    },
+    {
+     "verbe": "Traiter",
+     "contenu": "une situation de course longue, moyenne ou courte"
     }
    ],
    "situation": "Lors des jeux du collège d’Agnibilékrou, Fatou part très vite sur 1 500 m et marche au troisième tour. Junior, lui, gagne le 60 m mais ralentit deux mètres avant la ligne. Tous deux peuvent progresser. Quels conseils leur donner, chiffres à l’appui ?",
    "sections": [
+    {
+     "title": "Trois types d’efforts et leurs effets",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Comparer les efforts",
+       "rows": [
+        [
+         "Type",
+         "Durée et intensité",
+         "Exemple"
+        ],
+        [
+         "Endurance",
+         "Longue durée, allure modérée",
+         "Course continue de 15 à 30 min"
+        ],
+        [
+         "Résistance",
+         "Moyenne durée, allure soutenue",
+         "800 m ou 1 500 m"
+        ],
+        [
+         "Vitesse",
+         "Courte durée, allure maximale",
+         "60 m, 100 m, relais"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Ce qui change dans le corps",
+       "rows": [
+        [
+         "Moment",
+         "Cœur",
+         "Respiration"
+        ],
+        [
+         "Pendant l’effort",
+         "Il bat plus vite et envoie plus de sang aux muscles",
+         "Elle devient plus rapide et plus ample"
+        ],
+        [
+         "Après l’effort",
+         "Il ralentit peu à peu",
+         "Elle redevient calme"
+        ],
+        [
+         "Après des semaines d’entraînement régulier",
+         "Il envoie plus de sang à chaque battement et bat souvent moins vite au repos",
+         "Le même effort essouffle moins"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Prendre son pouls",
+       "items": [
+        "Pose l’index et le majeur sur le poignet, sous la base du pouce. N’utilise pas ton pouce.",
+        "Appuie doucement jusqu’à sentir les battements.",
+        "Compte les battements pendant 15 s.",
+        "Multiplie par 4 : tu obtiens le nombre de battements par minute.",
+        "Mesure au repos, juste après l’effort, puis après quelques minutes de récupération."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Suivre une récupération",
+       "text": "Mariam compte en 15 s : 18 battements au repos, 42 juste après 800 m, 27 après 3 min. Calcule les trois fréquences et commente.",
+       "items": [
+        "Repos : 18 × 4 = 72 battements par minute.",
+        "Après l’effort : 42 × 4 = 168. Après 3 min : 27 × 4 = 108.",
+        "Le cœur a accéléré pour alimenter les muscles.",
+        "En 3 min, la fréquence a baissé de 168 − 108 = 60 battements par minute : elle récupère."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un malaise, une douleur dans la poitrine ou un essoufflement anormal imposent d’arrêter et de prévenir le professeur. Il faut ensuite consulter un professionnel de santé."
+      }
+     ]
+    },
     {
      "title": "Courir longtemps",
      "blocks": [
@@ -585,6 +748,87 @@
      ]
     },
     {
+     "title": "Course de moyenne durée, relais et obstacles",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Réussir un 800 m",
+       "items": [
+        "Pars vite sans sprinter et place-toi sans bousculer.",
+        "Garde une allure régulière sur le premier tour.",
+        "Accroche-toi au troisième quart, le plus difficile.",
+        "Accélère dans les 150 derniers mètres.",
+        "Marche après l’arrivée, ne t’assois pas tout de suite."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Les règles des courses",
+       "rows": [
+        [
+         "Course",
+         "À respecter"
+        ],
+        [
+         "Longue et moyenne",
+         "Ne pas pousser ni couper la route d’un autre coureur"
+        ],
+        [
+         "Vitesse",
+         "Rester dans son couloir, attendre le signal"
+        ],
+        [
+         "Haies",
+         "Franchir toutes les haies de son couloir, sans les contourner ni les renverser exprès"
+        ],
+        [
+         "Relais",
+         "Transmettre le témoin de la main à la main dans la zone. S’il tombe, on le ramasse sans gêner les autres"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Au relais, le témoin passe dans une zone de transmission tracée au sol. Le receveur part avant l’arrivée de son camarade. Les deux courent donc vite au moment de l’échange. C’est la position du témoin qui compte, pas celle des pieds."
+      },
+      {
+       "type": "liste",
+       "title": "Franchir une haie",
+       "items": [
+        "Attaquer de loin, à pleine vitesse",
+        "Lancer le genou de la première jambe vers l’avant",
+        "Rester près de la haie, buste penché",
+        "Ramener la seconde jambe sur le côté, puis repartir vite"
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Organiser une course",
+       "items": [
+        "Mesure la distance et trace le départ, l’arrivée et les couloirs.",
+        "Enlève pierres et objets.",
+        "Nomme un starter, deux chronométreurs, des juges et un secrétaire.",
+        "Fais courir par petits groupes de même niveau.",
+        "Note les temps et affiche le classement."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Gagner du temps au relais",
+       "text": "Quatre coureurs font 100 m en 13,0 s ; 13,4 s ; 13,2 s et 12,8 s, départ arrêté. Leur relais dure 50,4 s. Compare.",
+       "items": [
+        "Somme : 13,0 + 13,4 + 13,2 + 12,8 = 52,4 s.",
+        "Écart : 52,4 − 50,4 = 2,0 s.",
+        "Trois coureurs partent lancés : les bonnes transmissions font gagner 2 s."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Pour aller plus loin : la natation peut aussi développer endurance, résistance et vitesse. On ne nage qu’avec un surveillant qualifié, jamais seul."
+      }
+     ]
+    },
+    {
      "title": "Observer avec des chiffres",
      "blocks": [
       {
@@ -691,7 +935,8 @@
     "Vitesse = distance ÷ durée ; 1 m/s = 3,6 km/h.",
     "Un sprint enchaîne départ, mise en action, pleine vitesse et finition.",
     "Le chronomètre s’arrête quand le torse atteint la ligne.",
-    "On garde de l’espace après l’arrivée pour ralentir."
+    "On garde de l’espace après l’arrivée pour ralentir.",
+    "Le pouls compté en 15 s se multiplie par 4 pour obtenir les battements par minute."
    ],
    "glossaire": [
     {
@@ -759,6 +1004,29 @@
      "feedback": "L’inclinaison aide à accélérer. Le buste se redresse ensuite."
     },
     {
+     "id": "bepc-eps-courses-12",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Un élève compte 35 battements en 15 s. Quelle est sa fréquence cardiaque, en battements par minute ?",
+     "answer": "140",
+     "feedback": "15 s est un quart de minute : 35 × 4 = 140.",
+     "points": 1
+    },
+    {
+     "id": "bepc-eps-courses-13",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "À quel type d’effort appartient une course de 800 m ?",
+     "options": [
+      "Un effort de vitesse pure",
+      "Un effort de résistance",
+      "Un effort de très longue durée"
+     ],
+     "answer": 1,
+     "feedback": "Le 800 m demande une allure soutenue pendant une durée moyenne : c’est un effort de résistance.",
+     "points": 1
+    },
+    {
      "id": "bepc-eps-courses-5",
      "niveau": 2,
      "kind": "gap",
@@ -799,6 +1067,33 @@
      "points": 1,
      "answer": 0,
      "feedback": "Le coureur ne peut pas s’arrêter net. Il a besoin de place pour ralentir."
+    },
+    {
+     "id": "bepc-eps-courses-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Que se passe-t-il si le témoin est transmis après la fin de la zone de transmission ?",
+     "options": [
+      "Le temps est augmenté de 1 s",
+      "Le relais continue sans sanction",
+      "L’équipe est disqualifiée"
+     ],
+     "answer": 2,
+     "feedback": "Le témoin doit passer dans la zone. Hors de la zone, l’équipe est disqualifiée.",
+     "points": 2
+    },
+    {
+     "id": "bepc-eps-courses-15",
+     "niveau": 2,
+     "kind": "open",
+     "text": "Propose l’organisation d’une course de 800 m pour 18 élèves : espace, groupes, rôles et sécurité.",
+     "solution": [
+      "Tracer et mesurer le parcours, enlever les obstacles.",
+      "Former par exemple 3 groupes de 6 coureurs de même niveau.",
+      "Nommer un starter, des chronométreurs, un juge d’arrivée et un secrétaire.",
+      "Prévoir échauffement, eau, ombre et retour au calme."
+     ],
+     "points": 4
     },
     {
      "id": "bepc-eps-courses-9",
@@ -892,20 +1187,28 @@
    "ateliers": [],
    "habiletes": [
     {
-     "verbe": "Classer",
-     "contenu": "les éléments en familles"
+     "verbe": "Connaître",
+     "contenu": "les familles d’éléments, le matériel, la notation et les règles d’arbitrage"
     },
     {
-     "verbe": "Décrire",
-     "contenu": "une roulade et un équilibre"
+     "verbe": "Exécuter",
+     "contenu": "des sauts, des équilibres, des rotations et des liaisons"
     },
     {
-     "verbe": "Composer",
-     "contenu": "un enchaînement"
+     "verbe": "Exécuter",
+     "contenu": "un enchaînement après un échauffement adapté"
     },
     {
-     "verbe": "Assurer",
-     "contenu": "la sécurité et l’aide"
+     "verbe": "Organiser",
+     "contenu": "l’espace et une rencontre de gymnastique au sol"
+    },
+    {
+     "verbe": "Respecter",
+     "contenu": "les règles de pratique, d’hygiène et de sécurité"
+    },
+    {
+     "verbe": "Traiter",
+     "contenu": "une situation de gymnastique au sol"
     }
    ],
    "situation": "Ta classe présente un enchaînement de cinq éléments à la fête du collège de Bongouanou. Rokia sait faire une roulade, un équilibre sur un pied et un saut, mais elle marque un arrêt entre chaque geste. Comment transformer trois gestes en un vrai enchaînement ?",
@@ -954,6 +1257,20 @@
        "text": "Position tenue sans déplacement. Le corps reste stable quand son poids se projette au-dessus de la surface d’appui."
       },
       {
+       "type": "p",
+       "text": "On regroupe souvent les éléments en trois grandes familles : les sauts, les équilibres et les rotations. La roue et la rondade peuvent alors se ranger dans les rotations, et l’ATR dans les équilibres. Le classement en cinq familles est plus détaillé."
+      },
+      {
+       "type": "liste",
+       "title": "Le matériel",
+       "items": [
+        "Un praticable ou des tapis joints et propres",
+        "Un tapis plus épais pour apprendre une réception",
+        "Une tenue près du corps, pieds nus ou chaussons",
+        "Une craie ou un ruban pour les limites, une fiche et un stylo pour les juges"
+       ]
+      },
+      {
        "type": "attention",
        "text": "Un saut n’est pas une rotation, sauf s’il contient un tour. Classe un élément selon son action principale."
       }
@@ -980,6 +1297,38 @@
         "Gaine le ventre et tends la jambe d’appui.",
         "Ouvre les bras pour ajuster.",
         "Tiens la position avant de repartir."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Trois éléments à travailler avec le professeur",
+       "rows": [
+        [
+         "Élément",
+         "Points clés"
+        ],
+        [
+         "Trépied",
+         "Les mains et le haut du front forment un triangle. Le poids est surtout sur les mains. On monte lentement les genoux, puis les jambes"
+        ],
+        [
+         "Roue",
+         "Main, main, pied, pied sur une même ligne, jambes tendues et écartées"
+        ],
+        [
+         "Rondade",
+         "Départ comme la roue, puis les jambes se rejoignent et le corps fait un demi-tour. On arrive sur deux pieds, face au point de départ"
+        ]
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "L’échauffement spécifique",
+       "items": [
+        "Mobiliser poignets, épaules, cou en douceur, dos et chevilles",
+        "Gainer le corps à plat ventre, puis sur le dos",
+        "Faire des petits sauts avec réception fléchie",
+        "Reprendre des roulades simples"
        ]
       },
       {
@@ -1083,6 +1432,94 @@
        "text": "Ajouter un élément difficile mal maîtrisé fait souvent perdre plus de points qu’il n’en rapporte, et augmente le risque."
       }
      ]
+    },
+    {
+     "title": "Juger et organiser une rencontre",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Un exemple de barème fictif sur 20",
+       "rows": [
+        [
+         "Partie",
+         "Points"
+        ],
+        [
+         "Valeur des éléments",
+         "6"
+        ],
+        [
+         "Exécution",
+         "10"
+        ],
+        [
+         "Composition et liaisons",
+         "4"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Des pénalités fictives",
+       "rows": [
+        [
+         "Faute",
+         "Points en moins"
+        ],
+        [
+         "Jambes fléchies sans raison",
+         "0,5"
+        ],
+        [
+         "Déséquilibre ou pas à la réception",
+         "0,5"
+        ],
+        [
+         "Sortie de l’espace",
+         "0,5"
+        ],
+        [
+         "Chute",
+         "1"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Calculer une note",
+       "text": "Avec ce barème, Inès obtient 5 pour les éléments et 4 pour la composition. Sur 10 points d’exécution, elle perd deux fois 0,5 point et fait une chute. Quelle est sa note ?",
+       "items": [
+        "Pénalités : 2 × 0,5 + 1 = 2 points.",
+        "Exécution : 10 − 2 = 8.",
+        "Note : 5 + 8 + 4 = 17 sur 20."
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "L’arbitrage",
+       "items": [
+        "Le juge annonce le barème avant le passage",
+        "Chaque juge note seul, sans parler au gymnaste",
+        "On calcule la moyenne des notes",
+        "Le juge principal règle les désaccords"
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Organiser un tournoi de gymnastique",
+       "items": [
+        "Installe les tapis et trace les limites.",
+        "Tire au sort l’ordre de passage.",
+        "Nomme juges, secrétaire, responsable du matériel et de la sécurité.",
+        "Laisse un temps d’échauffement à tous.",
+        "Annonce les résultats et range les tapis."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Pour aller plus loin : la danse travaille aussi le rythme et la coordination. On peut composer un court ballet à partir de pas et de rythmes de son terroir, en respectant l’espace et les autres danseurs."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -1158,6 +1595,20 @@
      "feedback": "Une bonne liaison évite les arrêts inutiles."
     },
     {
+     "id": "bepc-eps-gymnastique-12",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "À quelle famille appartient l’appui tendu renversé quand on classe en sauts, équilibres et rotations ?",
+     "options": [
+      "Les sauts",
+      "Les rotations",
+      "Les équilibres"
+     ],
+     "answer": 2,
+     "feedback": "L’appui tendu renversé est une position tenue sur les mains. C’est donc un équilibre.",
+     "points": 1
+    },
+    {
      "id": "bepc-eps-gymnastique-5",
      "niveau": 2,
      "kind": "choice",
@@ -1202,6 +1653,29 @@
      ],
      "answer": 0,
      "feedback": "Il contient une rotation, un équilibre et un saut. Les autres restent dans une seule famille."
+    },
+    {
+     "id": "bepc-eps-gymnastique-13",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Barème fictif : l’exécution vaut 10 points. Une élève perd trois fois 0,5 point et une fois 1 point. Combien garde-t-elle ? (nombre à une décimale)",
+     "answer": "7,5",
+     "feedback": "3 × 0,5 + 1 = 2,5 points perdus. 10 − 2,5 = 7,5.",
+     "points": 2
+    },
+    {
+     "id": "bepc-eps-gymnastique-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Comment se termine une rondade ?",
+     "options": [
+      "Sur les deux pieds en même temps",
+      "Un pied après l’autre",
+      "Sur le dos"
+     ],
+     "answer": 0,
+     "feedback": "Les jambes se rejoignent pendant le demi-tour et les deux pieds se posent ensemble. Dans la roue, ils se posent l’un après l’autre.",
+     "points": 2
     },
     {
      "id": "bepc-eps-gymnastique-9",
@@ -1293,20 +1767,24 @@
    "ateliers": [],
    "habiletes": [
     {
-     "verbe": "Expliquer",
-     "contenu": "le but et l’esprit d’un duel"
+     "verbe": "Connaître",
+     "contenu": "les types de combats, les marques, les pénalités et le matériel"
     },
     {
-     "verbe": "Appliquer",
-     "contenu": "les règles de sécurité"
+     "verbe": "Exécuter",
+     "contenu": "un échauffement et des techniques de projection et de contrôle"
     },
     {
-     "verbe": "Distinguer",
-     "contenu": "attaque, défense et contrôle"
+     "verbe": "Organiser",
+     "contenu": "l’espace et des combats"
     },
     {
-     "verbe": "Observer",
-     "contenu": "un combat avec une grille"
+     "verbe": "Respecter",
+     "contenu": "les règles de pratique, d’hygiène et de sécurité"
+    },
+    {
+     "verbe": "Traiter",
+     "contenu": "une situation de lutte ou de judo"
     }
    ],
    "situation": "À la fête du village, près de Tengréla, un vieux lutteur salue son adversaire avant et après le combat. « Sans lui, je ne peux pas lutter », dit-il. Au collège, deux élèves se jettent l’un sur l’autre dès que le professeur a le dos tourné. Quelle est la différence entre un duel sportif et une bagarre ?",
@@ -1358,6 +1836,41 @@
        "type": "propriete",
        "title": "Respect",
        "text": "On salue avant et après. On protège son partenaire pendant la chute. On arrête dès le signal de l’arbitre."
+      },
+      {
+       "type": "tableau",
+       "title": "Types de combats",
+       "rows": [
+        [
+         "Type",
+         "Principe"
+        ],
+        [
+         "Debout",
+         "On cherche à projeter ou à faire tomber"
+        ],
+        [
+         "Au sol",
+         "On cherche à contrôler ou à immobiliser"
+        ],
+        [
+         "Combat souple",
+         "On travaille avec un partenaire, sans chercher à gagner à tout prix"
+        ],
+        [
+         "Combat arbitré",
+         "On cherche à marquer, avec un arbitre et une durée"
+        ]
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Le matériel",
+       "items": [
+        "Judo : tatami, judogi propre, ceinture",
+        "Lutte : aire de sable ou tapis sans objet dur, tenue solide selon la coutume ou le règlement",
+        "Pour l’arbitrage : chronomètre, sifflet, fiche de marque"
+       ]
       },
       {
        "type": "attention",
@@ -1427,6 +1940,111 @@
       {
        "type": "attention",
        "text": "Se rattraper sur un bras tendu peut blesser le poignet ou le coude."
+      }
+     ]
+    },
+    {
+     "title": "Techniques, marques et organisation",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Amener au sol avec contrôle",
+       "items": [
+        "Saisis ton partenaire et garde le dos droit.",
+        "Déplace-le pour faire porter son poids sur une jambe.",
+        "Avance ton corps près du sien, puis bloque ou balaie cette jambe comme le professeur l’a montré.",
+        "Garde une prise sur sa manche pour accompagner sa chute."
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Immobiliser au sol",
+       "items": [
+        "Place ton buste sur le haut de son corps, sur le côté.",
+        "Contrôle un bras et une épaule.",
+        "Écarte les jambes pour être stable.",
+        "N’appuie jamais sur le cou ni sur le visage.",
+        "Relâche dès qu’il tape ou que l’arbitre parle."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Marques et pénalités au judo",
+       "rows": [
+        [
+         "Terme",
+         "Sens"
+        ],
+        [
+         "Ippon",
+         "Victoire immédiate : projection nette sur le dos avec force, vitesse et contrôle, ou immobilisation tenue 20 s"
+        ],
+        [
+         "Waza-ari",
+         "Avantage moins complet ; deux waza-ari font un ippon"
+        ],
+        [
+         "Shido",
+         "Pénalité pour une petite faute, comme refuser le combat"
+        ],
+        [
+         "Hansoku-make",
+         "Disqualification, pour une faute grave ou au troisième shido"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Ces règles internationales évoluent. Au collège, le professeur annonce le règlement choisi. En lutte africaine, la victoire vient souvent de la chute de l’adversaire, mais ce qui compte comme une chute dépend du lieu."
+      },
+      {
+       "type": "tableau",
+       "title": "Organiser des combats",
+       "rows": [
+        [
+         "Rôle",
+         "Mission"
+        ],
+        [
+         "Arbitre",
+         "Lance, arrête, annonce les marques et pénalités"
+        ],
+        [
+         "Chronométreur",
+         "Mesure le combat et les immobilisations"
+        ],
+        [
+         "Secrétaire",
+         "Note les marques"
+        ],
+        [
+         "Responsable de la sécurité",
+         "Vérifie l’aire, les ongles, les bijoux"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Décider du vainqueur",
+       "text": "Judo : Paul marque un waza-ari, puis un second. Son adversaire n’a qu’un shido. Qui gagne et quand ?",
+       "items": [
+        "Deux waza-ari valent un ippon.",
+        "Le combat s’arrête au second waza-ari de Paul.",
+        "Paul gagne. Le shido de son adversaire ne change rien."
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Hygiène du combat",
+       "items": [
+        "Corps, pieds et tenue propres",
+        "Ongles courts, cheveux attachés",
+        "Toute plaie est couverte ; une maladie de peau se signale au professeur"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "On ne projette jamais un camarade qui ne sait pas chuter. L’espace autour des combattants reste libre."
       }
      ]
     },
@@ -1566,6 +2184,20 @@
      "feedback": "« Hajime » signifie « commencez »."
     },
     {
+     "id": "bepc-eps-lutte-judo-12",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Comment s’appelle une pénalité légère au judo ?",
+     "options": [
+      "Ippon",
+      "Shido",
+      "Tatami"
+     ],
+     "answer": 1,
+     "feedback": "Le shido sanctionne une petite faute. L’ippon est la marque maximale et le tatami est la surface de combat.",
+     "points": 1
+    },
+    {
      "id": "bepc-eps-lutte-judo-5",
      "niveau": 2,
      "kind": "choice",
@@ -1610,6 +2242,20 @@
      ],
      "answer": 1,
      "feedback": "Son poids va déjà vers l’avant. On accompagne ce mouvement pour le déséquilibrer."
+    },
+    {
+     "id": "bepc-eps-lutte-judo-13",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Pendant une immobilisation au sol, ton partenaire tape deux fois le tapis. Que fais-tu ?",
+     "options": [
+      "Tu continues jusqu’à la fin du temps",
+      "Tu serres plus fort",
+      "Tu relâches tout de suite"
+     ],
+     "answer": 2,
+     "feedback": "Taper signifie abandonner. Relâcher sans attendre protège le partenaire.",
+     "points": 2
     },
     {
      "id": "bepc-eps-lutte-judo-9",
@@ -1707,20 +2353,24 @@
    "ateliers": [],
    "habiletes": [
     {
-     "verbe": "Nommer",
-     "contenu": "les quatre phases d’un saut"
+     "verbe": "Connaître",
+     "contenu": "les types de sauts, leurs règles et leur matériel"
     },
     {
-     "verbe": "Distinguer",
-     "contenu": "longueur, triple saut et hauteur"
+     "verbe": "Exécuter",
+     "contenu": "un échauffement et des techniques de saut en hauteur"
     },
     {
-     "verbe": "Mesurer",
-     "contenu": "et valider un essai"
+     "verbe": "Organiser",
+     "contenu": "l’espace et un concours de saut"
     },
     {
-     "verbe": "Appliquer",
-     "contenu": "les règles de sécurité"
+     "verbe": "Respecter",
+     "contenu": "les règles de pratique, d’hygiène et de sécurité"
+    },
+    {
+     "verbe": "Traiter",
+     "contenu": "une situation de saut"
     }
    ],
    "situation": "Au bac à sable du collège de Dabou, Éric saute très loin, mais son pied dépasse la ligne. Sa camarade saute moins loin, sans mordre. « C’est moi qui gagne ! » dit Éric. Qui a raison, et comment un élan mieux réglé peut-il l’aider ?",
@@ -1897,6 +2547,50 @@
        ]
       },
       {
+       "type": "methode",
+       "title": "Le rouleau ventral",
+       "items": [
+        "Cours en oblique vers la barre, sur quelques foulées.",
+        "Appelle avec le pied le plus proche de la barre.",
+        "Lance l’autre jambe vers le haut, puis passe bras et jambe de ce côté au-dessus.",
+        "Roule autour de la barre, ventre tourné vers elle.",
+        "Ouvre la jambe d’appel pour ne pas toucher.",
+        "Tombe sur le tapis épais, sur la main et la jambe lancée, puis roule sur l’épaule et le dos."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Le matériel des sauts",
+       "rows": [
+        [
+         "Saut",
+         "Matériel"
+        ],
+        [
+         "Hauteur",
+         "Deux poteaux, une barre, un tapis épais, un mètre"
+        ],
+        [
+         "Longueur et triple saut",
+         "Piste d’élan, planche ou ligne d’appel, bac à sable, râteau, décamètre"
+        ],
+        [
+         "Perche",
+         "Perche, butoir, poteaux, tapis très épais : seulement en club, avec un spécialiste"
+        ]
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Échauffement spécifique",
+       "items": [
+        "Trot et montées de genoux",
+        "Chevilles, genoux et hanches",
+        "Foulées bondissantes légères",
+        "Petits sauts avec appel sur un pied, puis barre basse"
+       ]
+      },
+      {
        "type": "liste",
        "title": "Sécurité",
        "items": [
@@ -1919,6 +2613,62 @@
       {
        "type": "attention",
        "text": "On n’essaie jamais une réception sur le dos dans le sable ou sur un tapis mince."
+      }
+     ]
+    },
+    {
+     "title": "Organiser un concours de hauteur",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les rôles du concours",
+       "rows": [
+        [
+         "Rôle",
+         "Mission"
+        ],
+        [
+         "Juge principal",
+         "Annonce la hauteur, déclare l’essai réussi ou manqué"
+        ],
+        [
+         "Aide à la barre",
+         "Remet la barre et vérifie sa hauteur"
+        ],
+        [
+         "Secrétaire",
+         "Appelle les concurrents et note O, X"
+        ],
+        [
+         "Responsable du tapis",
+         "Vérifie sa place entre deux sauts"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Mener le concours",
+       "items": [
+        "Installe le tapis derrière la barre, sans trou ni pierre autour.",
+        "Mesure la barre en son milieu.",
+        "Annonce la première hauteur et la montée, par exemple 5 cm.",
+        "Donne trois essais au plus par hauteur.",
+        "Classe d’abord selon la dernière hauteur franchie."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Prévoir les hauteurs",
+       "text": "Le concours commence à 1,05 m et la barre monte de 5 cm. Quelle est la quatrième hauteur ?",
+       "items": [
+        "De la première à la quatrième, il y a 3 montées.",
+        "3 × 5 = 15 cm.",
+        "1,05 + 0,15 = 1,20 m."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Si le tapis est trop mince ou mal placé, on reporte le concours. Une bonne performance ne vaut pas une blessure."
       }
      ]
     }
@@ -1997,6 +2747,20 @@
      "feedback": "L’essai est dit mordu : il n’est pas mesuré."
     },
     {
+     "id": "bepc-eps-sauts-12",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Dans le rouleau ventral, quelle partie du corps est tournée vers la barre pendant le passage ?",
+     "options": [
+      "Le ventre",
+      "Le dos",
+      "Les deux pieds"
+     ],
+     "answer": 0,
+     "feedback": "Le sauteur roule autour de la barre, ventre tourné vers elle. Le passage sur le dos est celui du fosbury.",
+     "points": 1
+    },
+    {
      "id": "bepc-eps-sauts-5",
      "niveau": 2,
      "kind": "choice",
@@ -2036,6 +2800,15 @@
      "points": 1,
      "answer": "8,90",
      "feedback": "3,20 + 2,60 + 3,10 = 8,90 m."
+    },
+    {
+     "id": "bepc-eps-sauts-13",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Un concours commence à 1,10 m et la barre monte de 5 cm. Quelle est la cinquième hauteur, en mètres ? (deux décimales)",
+     "answer": "1,30",
+     "feedback": "Il y a 4 montées : 4 × 5 = 20 cm. 1,10 + 0,20 = 1,30 m.",
+     "points": 2
     },
     {
      "id": "bepc-eps-sauts-9",
@@ -2134,20 +2907,32 @@
    "ateliers": [],
    "habiletes": [
     {
-     "verbe": "Décrire",
-     "contenu": "un lancer de poids valable"
+     "verbe": "Connaître",
+     "contenu": "les types de lancers, leurs règles et leur matériel"
     },
     {
-     "verbe": "Lire",
-     "contenu": "les résultats d’un concours"
+     "verbe": "Exécuter",
+     "contenu": "un échauffement et un lancer de poids"
     },
     {
-     "verbe": "Appliquer",
-     "contenu": "les règles essentielles du football"
+     "verbe": "Connaître",
+     "contenu": "le règlement du football et l’organisation d’un tournoi"
     },
     {
-     "verbe": "Choisir",
-     "contenu": "une passe et se démarquer"
+     "verbe": "Exécuter",
+     "contenu": "des contrôles, des relais de balle et un démarquage"
+    },
+    {
+     "verbe": "Organiser",
+     "contenu": "un concours de poids et un tournoi de football"
+    },
+    {
+     "verbe": "Respecter",
+     "contenu": "les règles, l’hygiène, la sécurité et l’éthique"
+    },
+    {
+     "verbe": "Traiter",
+     "contenu": "une situation de lancer ou de football"
     }
    ],
    "situation": "Samedi, le collège d’Anyama organise deux ateliers. Au poids, un élève traverse l’aire pour ramasser son engin pendant qu’un autre se prépare. Au football, tous courent derrière le ballon et personne n’est libre. Quelles règles et quels choix changeraient tout ?",
@@ -2169,6 +2954,64 @@
         "Fléchis les jambes, dos vers la zone de lancer.",
         "Pousse d’abord avec les jambes, puis tourne le tronc.",
         "Termine par l’extension du bras et bloque l’équilibre dans le cercle."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Les types de lancers",
+       "rows": [
+        [
+         "Lancer",
+         "Geste"
+        ],
+        [
+         "Poids",
+         "On le pousse, depuis le cou"
+        ],
+        [
+         "Disque",
+         "On tourne et on le lance à plat, bras long"
+        ],
+        [
+         "Javelot",
+         "On court et on le lance par-dessus l’épaule"
+        ],
+        [
+         "Marteau",
+         "On tourne en tenant la poignée d’un câble"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Le lancer de profil, avec un pas chassé",
+       "items": [
+        "Place-toi de profil, à l’arrière de l’aire, jambe d’appui fléchie.",
+        "Glisse d’un pas chassé, sans te relever.",
+        "Pose le pied avant et bloque ce côté.",
+        "Tourne le bassin vers le secteur, puis pousse avec le bras.",
+        "Change d’appui pour rester dans le cercle."
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Matériel et échauffement",
+       "items": [
+        "Un poids adapté à l’âge et à la force, choisi par le professeur",
+        "Un cercle ou une ligne, un secteur, un décamètre, des repères",
+        "Mobilisation des poignets, coudes, épaules, dos et genoux",
+        "Poussées avec un ballon lourd, puis lancers sans élan"
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Organiser un concours de poids",
+       "items": [
+        "Trace le cercle et le secteur ; tiens le public loin sur les côtés et derrière.",
+        "Nomme un juge de cercle, un juge de chute, deux mesureurs et un secrétaire.",
+        "Appelle un seul lanceur à la fois.",
+        "Mesure depuis la trace la plus proche jusqu’au bord intérieur du cercle.",
+        "Classe selon le meilleur essai valable."
        ]
       },
       {
@@ -2297,6 +3140,97 @@
        "text": "Courir vers le porteur du ballon amène aussi ton défenseur. S’écarter crée souvent plus d’espace."
       }
      ]
+    },
+    {
+     "title": "Jouer un rôle et organiser un tournoi",
+     "blocks": [
+      {
+       "type": "liste",
+       "title": "Échauffement avec ballon",
+       "items": [
+        "Trot et mobilité des chevilles, genoux et hanches",
+        "Conduite de balle lente, puis plus vive",
+        "Relais de balle par petits groupes : passer, courir, remplacer"
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Attaquer et défendre",
+       "rows": [
+        [
+         "Moment",
+         "Principes"
+        ],
+        [
+         "Attaque",
+         "Écarter le jeu, se démarquer, passer vite, tirer"
+        ],
+        [
+         "Contre-attaque",
+         "Aller vite vers le but juste après la récupération"
+        ],
+        [
+         "Défense",
+         "Se placer entre l’adversaire et le but, ralentir le porteur, couvrir un partenaire"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Fautes et reprises du jeu",
+       "rows": [
+        [
+         "Faute",
+         "Conséquence habituelle"
+        ],
+        [
+         "Croc-en-jambe, bousculade dangereuse",
+         "Coup franc direct"
+        ],
+        [
+         "La même faute, par un défenseur dans sa surface de réparation",
+         "Penalty"
+        ],
+        [
+         "Main volontaire d’un joueur de champ",
+         "Coup franc direct, ou penalty dans sa surface"
+        ],
+        [
+         "Geste antisportif",
+         "Carton jaune ; rouge pour une faute grave"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Organiser un tournoi",
+       "items": [
+        "Compte les équipes, les terrains et le temps.",
+        "Choisis une poule, une élimination directe ou les deux.",
+        "Écris les points et la règle en cas d’égalité.",
+        "Nomme arbitres, chronométreurs, secrétaires et responsables de la sécurité.",
+        "Affiche le programme, puis les résultats."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Compter les matchs d’une poule",
+       "text": "Quatre classes se rencontrent toutes une fois. Combien de matchs faut-il ?",
+       "items": [
+        "Chaque classe joue 3 matchs : 4 × 3 = 12.",
+        "Chaque match est compté deux fois : 12 ÷ 2 = 6.",
+        "Il faut 6 matchs."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Pour aller plus loin : le handball se joue à la main, à sept, sur un terrain plus petit. Le porteur fait trois pas au plus sans dribbler. On y retrouve les relais de balle, le démarquage et le tournoi."
+      },
+      {
+       "type": "attention",
+       "text": "Respecter l’arbitre, l’adversaire et ses partenaires fait partie du jeu. On vérifie aussi que les buts mobiles sont bien fixés."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -2372,6 +3306,20 @@
      "feedback": "Un engin en l’air ne peut pas être arrêté. Le secteur reste vide jusqu’au signal."
     },
     {
+     "id": "bepc-eps-poids-football-12",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel engin se lance par-dessus l’épaule après une course ?",
+     "options": [
+      "Le poids",
+      "Le javelot",
+      "Le disque"
+     ],
+     "answer": 1,
+     "feedback": "Le javelot se lance par-dessus l’épaule après une course. Le poids se pousse et le disque se lance bras long.",
+     "points": 1
+    },
+    {
      "id": "bepc-eps-poids-football-5",
      "niveau": 2,
      "kind": "gap",
@@ -2411,6 +3359,29 @@
      "points": 1,
      "answer": 1,
      "feedback": "Il n’y a pas de hors-jeu sur une passe reçue directement d’une rentrée de touche."
+    },
+    {
+     "id": "bepc-eps-poids-football-13",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Cinq équipes de football se rencontrent toutes une fois. Combien de matchs faut-il ?",
+     "answer": "10",
+     "feedback": "Chaque équipe joue 4 matchs : 5 × 4 = 20. On divise par 2 : 10 matchs.",
+     "points": 2
+    },
+    {
+     "id": "bepc-eps-poids-football-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Un défenseur fait un croc-en-jambe dans sa propre surface de réparation. Que siffle l’arbitre ?",
+     "options": [
+      "Une rentrée de touche",
+      "Un corner",
+      "Un penalty"
+     ],
+     "answer": 2,
+     "feedback": "Cette faute donne un coup franc direct. Dans la surface du défenseur, elle devient un penalty.",
+     "points": 2
     },
     {
      "id": "bepc-eps-poids-football-9",

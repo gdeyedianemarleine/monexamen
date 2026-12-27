@@ -34,20 +34,28 @@
    "ateliers": [],
    "habiletes": [
     {
-     "verbe": "Lire",
-     "contenu": "une planification annuelle"
+     "verbe": "Connaître",
+     "contenu": "les parties du corps à échauffer et les phases d’adaptation"
     },
     {
-     "verbe": "Régler",
-     "contenu": "la charge d’une séance"
+     "verbe": "Expliquer",
+     "contenu": "le fonctionnement du cœur, des muscles et de la respiration à l’effort"
     },
     {
-     "verbe": "Construire",
-     "contenu": "un échauffement général et spécifique"
+     "verbe": "Connaître",
+     "contenu": "les traumatismes et les gestes simples de secourisme"
     },
     {
-     "verbe": "Prévenir",
-     "contenu": "les accidents et la fatigue"
+     "verbe": "Reconnaître",
+     "contenu": "les signes de fatigue et les moments pour boire"
+    },
+    {
+     "verbe": "Planifier",
+     "contenu": "un entraînement et régler sa charge"
+    },
+    {
+     "verbe": "Respecter",
+     "contenu": "les règles d’hygiène et de sécurité"
     }
    ],
    "situation": "En octobre, Désiré, élève de terminale à Bouaké, découvre que l’épreuve pratique arrive dans quelques mois. Il veut s’entraîner tous les jours au maximum. Son amie Mireille propose trois séances par semaine et un carnet. Quel plan a le plus de chances de fonctionner sans blessure ?",
@@ -200,6 +208,86 @@
        ]
       },
       {
+       "type": "tableau",
+       "title": "Ce qui change pendant l’échauffement",
+       "rows": [
+        [
+         "Organe",
+         "Adaptation"
+        ],
+        [
+         "Cœur",
+         "Il bat plus vite et envoie plus de sang par minute"
+        ],
+        [
+         "Respiration",
+         "Elle devient plus ample et plus rapide, les échanges d’oxygène augmentent"
+        ],
+        [
+         "Muscles",
+         "Leur température monte, ils reçoivent plus de sang et se contractent mieux"
+        ],
+        [
+         "Système nerveux",
+         "Les réactions et la coordination s’améliorent"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Que faut-il surtout échauffer ?",
+       "rows": [
+        [
+         "Activité",
+         "Parties du corps"
+        ],
+        [
+         "Courses",
+         "Chevilles, mollets, cuisses, hanches"
+        ],
+        [
+         "Gymnastique",
+         "Poignets, épaules, cou en douceur, dos, chevilles"
+        ],
+        [
+         "Lutte et judo",
+         "Cou en douceur, épaules, dos, hanches, genoux"
+        ],
+        [
+         "Sauts",
+         "Chevilles, genoux, hanches, cuisses"
+        ],
+        [
+         "Lancers",
+         "Poignets, coudes, épaules, dos, jambes"
+        ],
+        [
+         "Sports collectifs",
+         "Chevilles, genoux, épaules, doigts au handball"
+        ]
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Boire au bon moment",
+       "items": [
+        "Avant : arriver déjà hydraté",
+        "Pendant : de petites gorgées régulières, surtout s’il fait chaud ou si l’effort dure",
+        "Après : boire en plusieurs fois et manger pour refaire ses réserves",
+        "Une urine foncée ou une grande soif montrent souvent un manque d’eau"
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Signes de fatigue",
+       "items": [
+        "Gestes moins précis, foulée lourde",
+        "Essoufflement qui ne passe pas au repos",
+        "Pouls qui redescend lentement",
+        "Sommeil difficile, envie de tout arrêter plusieurs jours de suite"
+       ]
+      },
+      {
        "type": "liste",
        "title": "Prévenir la chaleur",
        "items": [
@@ -231,6 +319,89 @@
       {
        "type": "attention",
        "text": "Ne donne pas à boire à une personne qui perd connaissance : elle pourrait s’étouffer."
+      }
+     ]
+    },
+    {
+     "title": "Accidents fréquents et premiers gestes",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Reconnaître un trouble",
+       "rows": [
+        [
+         "Trouble",
+         "Ce que c’est",
+         "Que faire d’abord ?"
+        ],
+        [
+         "Essoufflement",
+         "Respiration très rapide après un effort trop intense",
+         "Ralentir, marcher, souffler longuement"
+        ],
+        [
+         "Point de côté",
+         "Douleur sous les côtes, de cause mal connue",
+         "Ralentir, souffler, appuyer doucement"
+        ],
+        [
+         "Crampe",
+         "Contraction involontaire et douloureuse",
+         "Arrêter, étirer doucement, boire"
+        ],
+        [
+         "Élongation ou déchirure",
+         "Fibres musculaires trop étirées ou rompues",
+         "Arrêter, froid, consulter"
+        ],
+        [
+         "Entorse",
+         "Ligaments étirés ou rompus",
+         "Arrêter, froid, ne pas appuyer, consulter"
+        ],
+        [
+         "Fracture ou luxation possible",
+         "Déformation, douleur vive, impossibilité de bouger",
+         "Ne pas déplacer le membre, appeler les secours"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Agir devant une blessure de la cheville",
+       "items": [
+        "Arrête l’activité et installe la personne.",
+        "Pose du froid dans un linge, pas plus de 15 min. Jamais de glace sur la peau nue.",
+        "Garde la jambe surélevée si cela ne fait pas mal.",
+        "Ne masse pas et ne tire pas.",
+        "Fais examiner la cheville par un professionnel de santé."
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Une personne ne répond plus",
+       "items": [
+        "Écarte le danger et fais appeler les secours et un adulte.",
+        "Regarde si elle respire normalement, 10 s au plus.",
+        "Si elle respire et n’a pas reçu de choc, place-la doucement sur le côté, bouche vers le sol.",
+        "Si elle ne respire pas normalement, une personne formée commence le massage cardiaque ; les secours guident au téléphone.",
+        "Reste près d’elle et surveille sa respiration."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Choisir la bonne conduite",
+       "text": "En plein sprint, Yves sent un « coup de fouet » derrière la cuisse et boite. Un ami veut masser et étirer. Que réponds-tu ?",
+       "items": [
+        "Une douleur brusque en plein effort évoque une déchirure.",
+        "Masser ou étirer peut aggraver la lésion.",
+        "On arrête, on met du froid dans un linge et on évite d’appuyer.",
+        "Un professionnel de santé doit examiner la cuisse."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Lire cette page ne remplace pas une formation aux premiers secours. Après un choc à la tête, au cou ou au dos, on ne déplace pas la personne, sauf danger immédiat."
       }
      ]
     }
@@ -309,6 +480,34 @@
      "feedback": "Le geste est très bref et demande une grande force."
     },
     {
+     "id": "bac-eps-planifier-12",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Comment appliquer du froid sur une cheville tordue ?",
+     "options": [
+      "Directement sur la peau pendant une heure",
+      "Dans un linge, 15 min au plus",
+      "Après un massage appuyé"
+     ],
+     "answer": 1,
+     "feedback": "Le linge protège la peau du gel. Un massage peut aggraver la lésion.",
+     "points": 1
+    },
+    {
+     "id": "bac-eps-planifier-14",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel trouble est une contraction musculaire involontaire et douloureuse ?",
+     "options": [
+      "La crampe",
+      "L’entorse",
+      "Le point de côté"
+     ],
+     "answer": 0,
+     "feedback": "La crampe touche le muscle. L’entorse touche les ligaments d’une articulation.",
+     "points": 1
+    },
+    {
      "id": "bac-eps-planifier-5",
      "niveau": 2,
      "kind": "gap",
@@ -353,6 +552,20 @@
      ],
      "answer": 0,
      "feedback": "La confusion est un signe grave. On ne laisse jamais la personne seule."
+    },
+    {
+     "id": "bac-eps-planifier-13",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Une élève étendue ne répond pas, mais respire normalement. Elle n’a pas reçu de choc. Quelle conduite convient ?",
+     "options": [
+      "La mettre assise et lui donner à boire",
+      "La laisser seule pour chercher du matériel",
+      "La placer sur le côté et faire appeler les secours"
+     ],
+     "answer": 2,
+     "feedback": "Sur le côté, la langue et les vomissements ne bloquent pas la respiration. On ne donne jamais à boire à une personne inconsciente.",
+     "points": 2
     },
     {
      "id": "bac-eps-planifier-9",
@@ -464,24 +677,130 @@
    "ateliers": [],
    "habiletes": [
     {
+     "verbe": "Connaître",
+     "contenu": "les besoins de l’organisme selon la durée de l’effort"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "les effets et l’importance des efforts longs, moyens et courts"
+    },
+    {
      "verbe": "Calculer",
-     "contenu": "vitesse moyenne, allure, étendue"
+     "contenu": "une vitesse, une allure et un rapport poids-taille"
     },
     {
-     "verbe": "Analyser",
-     "contenu": "la régularité d’une course"
+     "verbe": "Produire",
+     "contenu": "une course adaptée, un relais et un parcours de santé"
     },
     {
-     "verbe": "Relier",
-     "contenu": "fréquence, amplitude et vitesse"
+     "verbe": "Respecter",
+     "contenu": "les règles de pratique, d’hygiène et de sécurité"
     },
     {
-     "verbe": "Conseiller",
-     "contenu": "un coureur à partir de données"
+     "verbe": "Organiser",
+     "contenu": "une épreuve de course"
     }
    ],
    "situation": "Deux élèves du lycée de Tiassalé courent 45 minutes et parcourent exactement la même distance. L’une finit en souriant, l’autre s’écroule sur l’herbe. Sur 60 m, deux autres ont le même temps, mais l’un fait 30 pas et l’autre 36. Que révèlent les chiffres que le chronomètre cache ?",
    "sections": [
+    {
+     "title": "Besoins et effets selon la durée de l’effort",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Trois efforts, trois besoins",
+       "rows": [
+        [
+         "Effort",
+         "Énergie surtout fournie par",
+         "Exemples"
+        ],
+        [
+         "Longue durée",
+         "L’oxygène, avec glucides et graisses",
+         "Course continue de plus de 10 min"
+        ],
+        [
+         "Moyenne durée, ou résistance",
+         "Un mélange : oxygène et fermentation lactique",
+         "400 m, 800 m, 1 500 m"
+        ],
+        [
+         "Courte durée",
+         "Réserves immédiates du muscle, puis fermentation lactique",
+         "60 m, 100 m, relais, haies"
+        ]
+       ]
+      },
+      {
+       "type": "figure",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Mise en route : cœur et souffle accélèrent"
+         },
+         {
+          "label": "Équilibre : l’apport d’oxygène couvre les besoins"
+         },
+         {
+          "label": "Fatigue si l’allure est trop forte ou l’effort trop long"
+         },
+         {
+          "label": "Récupération : cœur et souffle ralentissent"
+         }
+        ],
+        "cycle": false
+       },
+       "text": "Les phases d’adaptation pendant un effort long."
+      },
+      {
+       "type": "tableau",
+       "title": "Les effets d’une pratique régulière",
+       "rows": [
+        [
+         "Effort",
+         "Effets sur l’organisme"
+        ],
+        [
+         "Longue durée",
+         "Le cœur envoie plus de sang par battement, le pouls de repos baisse souvent, le souffle s’améliore"
+        ],
+        [
+         "Moyenne durée",
+         "Les muscles supportent mieux un effort soutenu, la volonté se renforce"
+        ],
+        [
+         "Courte durée",
+         "Réaction plus rapide, muscles plus puissants, meilleure coordination"
+        ]
+       ]
+      },
+      {
+       "type": "formule",
+       "title": "Rapport poids-taille : indice de masse corporelle (IMC)",
+       "text": "IMC = masse (kg) ÷ taille (m)²",
+       "items": [
+        "Chez l’adulte, la zone habituelle va de 18,5 à moins de 25.",
+        "Avant la fin de la croissance, un professionnel de santé utilise des courbes selon l’âge et le sexe."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Calculer un IMC",
+       "text": "Une personne de 20 ans pèse 63 kg et mesure 1,70 m. Calcule son IMC, au dixième près.",
+       "items": [
+        "1,70 × 1,70 = 2,89.",
+        "63 ÷ 2,89 ≈ 21,8.",
+        "Cette valeur est dans la zone habituelle de l’adulte. Elle ne suffit pas pour juger une santé."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "L’IMC ne distingue pas le muscle de la graisse. Il ne sert ni à se comparer ni à commencer un régime seul. Une question sur son poids se pose à un professionnel de santé."
+      }
+     ]
+    },
     {
      "title": "Vitesse et allure",
      "blocks": [
@@ -701,6 +1020,115 @@
        "text": "Allonger le pas en lançant le pied loin devant freine la course. L’amplitude utile vient de la poussée."
       }
      ]
+    },
+    {
+     "title": "Résistance, relais, haies et parcours de santé",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Gérer un 800 m",
+       "items": [
+        "Prévois un temps de passage au premier tour.",
+        "Pars vite sur 50 m, puis règle ton allure.",
+        "Résiste entre 400 et 600 m, sans raccourcir la foulée.",
+        "Accélère dans la dernière ligne droite, puis marche."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Fixer un temps de passage",
+       "text": "Objectif : 800 m en 3 min 20 s, avec un premier tour de 400 m plus rapide de 4 s que le second. Quels temps viser ?",
+       "items": [
+        "3 min 20 s = 200 s.",
+        "Si le second tour dure t, le premier dure t − 4 : 2t − 4 = 200, donc t = 102 s.",
+        "Premier tour : 98 s, soit 1 min 38 s. Second : 102 s, soit 1 min 42 s."
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Relais et haies",
+       "items": [
+        "Le témoin passe de main à main dans la zone de transmission",
+        "Le receveur part lancé, dès que le donneur atteint une marque",
+        "Un témoin tombé se ramasse sans gêner les autres équipes",
+        "On franchit toutes les haies de son couloir ; on court la haie plus qu’on ne la saute"
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Construire un parcours de santé",
+       "rows": [
+        [
+         "Atelier",
+         "Contenu"
+        ],
+        [
+         "1",
+         "Trot de 3 min"
+        ],
+        [
+         "2",
+         "Montées de genoux sur 20 m, 3 fois"
+        ],
+        [
+         "3",
+         "Gainage de 30 s, 2 fois"
+        ],
+        [
+         "4",
+         "Slalom entre des plots"
+        ],
+        [
+         "5",
+         "Petits sauts souples au-dessus de lignes"
+        ],
+        [
+         "6",
+         "Marche, eau et prise de pouls"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Accidents possibles et réactions",
+       "rows": [
+        [
+         "Risque",
+         "Prévention"
+        ],
+        [
+         "Crampe, déchirure",
+         "Échauffement, eau, progression"
+        ],
+        [
+         "Entorse, chute",
+         "Sol dégagé, chaussures attachées"
+        ],
+        [
+         "Coup de chaleur",
+         "Heures fraîches, eau, ombre ; alerter les secours en cas de confusion"
+        ],
+        [
+         "Malaise",
+         "Signaler un problème de santé ; arrêter et alerter"
+        ]
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Organiser une épreuve de course",
+       "items": [
+        "Mesurer et baliser le parcours",
+        "Nommer starter, chronométreurs, juges d’arrivée, contrôleurs et secrétaire",
+        "Prévoir un point d’eau et un point de secours",
+        "Annoncer le règlement, puis afficher les résultats"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Pour aller plus loin : la natation développe les mêmes qualités avec moins de chocs. Elle se pratique toujours avec un surveillant qualifié."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -708,7 +1136,8 @@
     "Deux moyennes égales peuvent cacher des gestions opposées.",
     "L’étendue mesure simplement l’irrégularité.",
     "Vitesse = fréquence × amplitude.",
-    "L’amplitude vient de la poussée, pas du pied lancé loin devant."
+    "L’amplitude vient de la poussée, pas du pied lancé loin devant.",
+    "Effort long, moyen ou court : les besoins en énergie et les effets sur le corps diffèrent."
    ],
    "glossaire": [
     {
@@ -776,6 +1205,20 @@
      "feedback": "Un effort long et modéré utilise principalement l’oxygène. Les autres sont brefs et explosifs."
     },
     {
+     "id": "bac-eps-courses-14",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Après des mois d’entraînement en endurance, comment évolue souvent le pouls de repos ?",
+     "options": [
+      "Il baisse",
+      "Il double",
+      "Il disparaît"
+     ],
+     "answer": 0,
+     "feedback": "Le cœur envoie plus de sang à chaque battement. Il peut donc battre moins souvent au repos.",
+     "points": 1
+    },
+    {
      "id": "bac-eps-courses-5",
      "niveau": 2,
      "kind": "gap",
@@ -815,6 +1258,29 @@
      "points": 1,
      "answer": 1,
      "feedback": "Un appui trop en avant freine le corps. Il vaut mieux pousser et reposer le pied sous le bassin."
+    },
+    {
+     "id": "bac-eps-courses-12",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Une personne adulte pèse 72 kg et mesure 1,80 m. Quel est son IMC, arrondi au dixième ? (nombre seul)",
+     "answer": "22,2",
+     "feedback": "1,80 × 1,80 = 3,24 et 72 ÷ 3,24 ≈ 22,2.",
+     "points": 2
+    },
+    {
+     "id": "bac-eps-courses-13",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quelle course correspond le mieux à un effort de résistance ?",
+     "options": [
+      "Un footing de 40 min",
+      "Un sprint de 30 m",
+      "Un 800 m couru à fond"
+     ],
+     "answer": 2,
+     "feedback": "Le 800 m est un effort soutenu de durée moyenne. Le footing est un effort long et le sprint un effort court.",
+     "points": 1
     },
     {
      "id": "bac-eps-courses-9",
@@ -922,20 +1388,28 @@
    "ateliers": [],
    "habiletes": [
     {
-     "verbe": "Composer",
-     "contenu": "un enchaînement évaluable"
+     "verbe": "Connaître",
+     "contenu": "les traumatismes, les gestes de secours et les familles de techniques"
     },
     {
-     "verbe": "Justifier",
-     "contenu": "une correction par l’équilibre et les appuis"
+     "verbe": "Expliquer",
+     "contenu": "l’importance de la gymnastique et du duel pour l’organisme"
     },
     {
-     "verbe": "Analyser",
-     "contenu": "un duel de lutte ou de judo"
+     "verbe": "Produire",
+     "contenu": "des éléments, des liaisons et un enchaînement"
     },
     {
-     "verbe": "Construire",
-     "contenu": "une grille d’observation"
+     "verbe": "Produire",
+     "contenu": "des techniques de projection et d’immobilisation"
+    },
+    {
+     "verbe": "Respecter",
+     "contenu": "les règles de pratique, d’hygiène et de sécurité"
+    },
+    {
+     "verbe": "Organiser",
+     "contenu": "une rencontre et observer avec une grille"
     }
    ],
    "situation": "Au lycée de Boundiali, le jury fictif d’une rencontre dispose de deux fiches vides. Pour la gymnastique, un juge écrit « joli ». Pour la lutte, un autre écrit « il en voulait plus ». Les élèves protestent : ces mots ne les aident pas. Que devraient écrire les juges ?",
@@ -968,6 +1442,45 @@
          "début et fin nets"
         ]
        ]
+      },
+      {
+       "type": "tableau",
+       "title": "Les familles d’éléments au sol",
+       "rows": [
+        [
+         "Famille",
+         "Exemples"
+        ],
+        [
+         "Sauts",
+         "Saut extension, saut groupé, saut avec demi-tour"
+        ],
+        [
+         "Équilibres",
+         "Planche, trépied, ATR"
+        ],
+        [
+         "Rotations",
+         "Roulades avant et arrière, roue, rondade"
+        ],
+        [
+         "Liaisons",
+         "Pas, chassés, pivots, demi-tours"
+        ]
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Pourquoi pratiquer la gymnastique ?",
+       "items": [
+        "Développer force, souplesse et coordination",
+        "Améliorer l’équilibre et la posture",
+        "Apprendre à gérer sa peur et à aider un camarade"
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Pour aller plus loin : la danse et l’expression corporelle travaillent le rythme et la coordination. Une chorégraphie se construit avec des pas simples, puis combinés, des formations et une fin nette. On peut s’inspirer d’une danse de sa région."
       },
       {
        "type": "definition",
@@ -1088,6 +1601,112 @@
       {
        "type": "attention",
        "text": "Gagner en blessant son partenaire est une faute. La projection doit rester contrôlée."
+      }
+     ]
+    },
+    {
+     "title": "Techniques de duel, bienfaits et sécurité",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Les familles de techniques",
+       "rows": [
+        [
+         "Famille",
+         "Principe",
+         "À l’école"
+        ],
+        [
+         "Projections",
+         "Déséquilibrer, placer son corps, faire tomber en contrôlant",
+         "Oui, après l’apprentissage des chutes"
+        ],
+        [
+         "Immobilisations",
+         "Contrôler le dos ou le côté de l’adversaire au sol",
+         "Oui"
+        ],
+        [
+         "Clés de bras",
+         "Agir sur l’articulation du coude",
+         "Non dans ce livre : seulement en club, avec un enseignant qualifié"
+        ],
+        [
+         "Étranglements",
+         "Comprimer le cou avec le bras ou le judogi",
+         "Non dans ce livre : seulement en club, avec un enseignant qualifié"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Enchaîner projection et immobilisation",
+       "items": [
+        "Déplace ton partenaire et crée un déséquilibre.",
+        "Place ta hanche ou ta jambe et projette en tenant sa manche.",
+        "Accompagne-le au sol sans tomber sur lui.",
+        "Contrôle un bras et une épaule, buste contre buste.",
+        "Écarte tes appuis. Relâche au signal."
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Pourquoi pratiquer la lutte ou le judo ?",
+       "items": [
+        "Renforcer tout le corps, la souplesse et l’équilibre",
+        "Apprendre à chuter sans se blesser",
+        "Développer la maîtrise de soi et le respect"
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Traumatismes possibles",
+       "rows": [
+        [
+         "Blessure",
+         "Première réaction"
+        ],
+        [
+         "Entorse du poignet, du genou ou de la cheville",
+         "Arrêt, froid dans un linge, avis d’un professionnel de santé"
+        ],
+        [
+         "Luxation de l’épaule ou du coude",
+         "Ne pas remettre en place, soutenir le bras, appeler les secours"
+        ],
+        [
+         "Choc au cou ou au dos",
+         "Ne pas déplacer, appeler les secours"
+        ],
+        [
+         "Saignement",
+         "Appuyer avec un linge propre, protéger ses mains"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Analyser un enchaînement",
+       "text": "Fanta projette Ali, puis perd le contrôle, car elle lâche sa manche. Que corriger ?",
+       "items": [
+        "La projection réussit : le déséquilibre était bon.",
+        "Sans la manche, Ali peut se retourner et il chute moins bien protégé.",
+        "Fanta garde la manche, suit la chute, puis passe tout de suite en immobilisation."
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Organiser une rencontre",
+       "items": [
+        "Vérifier l’aire, les tenues, les ongles et les bijoux",
+        "Former des catégories de gabarit et de niveau proches",
+        "Nommer arbitre, chronométreur, secrétaire et responsable de la sécurité",
+        "Annoncer durée, marques et fautes avant le premier combat"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Au moindre signal d’abandon, on relâche. Une clé ou un étranglement ne s’essaie jamais entre élèves."
       }
      ]
     },
@@ -1231,6 +1850,20 @@
      "feedback": "Tori exécute, uke reçoit."
     },
     {
+     "id": "bac-eps-gym-duel-12",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "À quelle famille appartient une technique qui contrôle l’adversaire au sol sur le dos ?",
+     "options": [
+      "Les projections",
+      "Les immobilisations",
+      "Les esquives"
+     ],
+     "answer": 1,
+     "feedback": "Une immobilisation maintient l’adversaire au sol sous contrôle. La projection est l’action qui l’y amène.",
+     "points": 1
+    },
+    {
      "id": "bac-eps-gym-duel-5",
      "niveau": 2,
      "kind": "gap",
@@ -1275,6 +1908,20 @@
      ],
      "answer": 1,
      "feedback": "Le déséquilibre prépare la projection. Sans lui, l’adversaire résiste facilement."
+    },
+    {
+     "id": "bac-eps-gym-duel-13",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Après une chute, l’épaule d’un lutteur est déformée et très douloureuse. Que faire ?",
+     "options": [
+      "Tirer sur le bras",
+      "Lui demander de reprendre",
+      "Soutenir le bras et appeler les secours"
+     ],
+     "answer": 2,
+     "feedback": "Une déformation peut révéler une luxation ou une fracture. Tirer dessus peut blesser des nerfs ou des vaisseaux.",
+     "points": 2
     },
     {
      "id": "bac-eps-gym-duel-9",
@@ -1386,20 +2033,28 @@
    "ateliers": [],
    "habiletes": [
     {
-     "verbe": "Analyser",
-     "contenu": "les phases d’un saut"
+     "verbe": "Connaître",
+     "contenu": "les accidents possibles, les gestes de secours et les bienfaits des sauts"
     },
     {
-     "verbe": "Étalonner",
-     "contenu": "une course d’élan"
+     "verbe": "Expliquer",
+     "contenu": "l’importance des sauts pour l’organisme"
     },
     {
-     "verbe": "Exploiter",
-     "contenu": "les longueurs des trois bonds"
+     "verbe": "Expliquer",
+     "contenu": "les techniques du ciseau, du rouleau ventral et du fosbury"
     },
     {
-     "verbe": "Départager",
-     "contenu": "des concurrents en hauteur"
+     "verbe": "Produire",
+     "contenu": "un saut réglé et analyser ses phases"
+    },
+    {
+     "verbe": "Respecter",
+     "contenu": "les règles de pratique, d’hygiène et de sécurité"
+    },
+    {
+     "verbe": "Organiser",
+     "contenu": "un concours et départager les concurrents"
     }
    ],
    "situation": "Trois élèves du lycée de Toumodi franchissent 1,45 m en hauteur, mais pas avec le même nombre d’essais. Au triple saut, Ornella saute 9 m avec un premier bond énorme et un deuxième minuscule. Comment lire ces résultats pour classer et pour conseiller ?",
@@ -1467,6 +2122,121 @@
       {
        "type": "attention",
        "text": "Une moyenne n’a de sens que si les écarts sont proches. Avec −40, 0 et +40 cm, la moyenne est nulle, mais la course n’est pas réglée."
+      }
+     ]
+    },
+    {
+     "title": "Techniques de hauteur, bienfaits et sécurité",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Trois techniques en hauteur",
+       "rows": [
+        [
+         "Technique",
+         "Appel",
+         "Passage de la barre",
+         "Réception"
+        ],
+        [
+         "Ciseau",
+         "Pied extérieur, le plus loin de la barre",
+         "Assis, jambes l’une après l’autre",
+         "Sur les pieds"
+        ],
+        [
+         "Rouleau ventral",
+         "Pied intérieur, le plus près de la barre",
+         "Ventre tourné vers la barre, le corps roule",
+         "Main et jambe lancée, puis épaule et dos"
+        ],
+        [
+         "Fosbury",
+         "Pied extérieur, après une course en courbe",
+         "Dos tourné vers la barre, corps cambré",
+         "Haut du dos, sur tapis épais"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Techniques en longueur",
+       "rows": [
+        [
+         "Technique",
+         "En l’air"
+        ],
+        [
+         "Groupé",
+         "Genoux ramenés vers la poitrine"
+        ],
+        [
+         "Extension",
+         "Corps étiré, puis jambes lancées vers l’avant"
+        ],
+        [
+         "Ciseau",
+         "Les jambes continuent de courir en l’air"
+        ]
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Pourquoi sauter ?",
+       "items": [
+        "Développer la détente et la puissance des jambes",
+        "Renforcer les os et la coordination, avec une charge progressive",
+        "Apprendre à se repérer dans l’espace et à oser"
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Accidents possibles",
+       "rows": [
+        [
+         "Accident",
+         "Prévention",
+         "Première réaction"
+        ],
+        [
+         "Entorse de la cheville",
+         "Échauffement, sol plat",
+         "Arrêt, froid dans un linge, consultation"
+        ],
+        [
+         "Douleur au talon ou au genou",
+         "Réceptions fléchies, repos",
+         "Arrêt, avis d’un professionnel de santé"
+        ],
+        [
+         "Choc au cou",
+         "Tapis épais, technique apprise",
+         "Ne pas déplacer, appeler les secours"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Choisir une technique",
+       "text": "Une élève saute 1,20 m en ciseau. Le lycée n’a qu’un tapis de gymnastique mince. Peut-elle essayer le fosbury ?",
+       "items": [
+        "Le fosbury finit sur le haut du dos.",
+        "Un tapis mince n’amortit pas assez : le cou est en danger.",
+        "Elle garde le ciseau, avec une barre à sa portée et une réception sur les pieds."
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Organiser un concours",
+       "items": [
+        "Juge principal, aides à la barre ou au bac, mesureurs, secrétaire",
+        "Barre mesurée en son milieu, bac ratissé avant chaque saut",
+        "Un seul sauteur sur l’élan, après l’appel"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une blessure qui gêne la marche ne se « teste » pas par un nouveau saut. On arrête et on fait examiner."
       }
      ]
     },
@@ -1670,6 +2440,20 @@
      "feedback": "(10 + 14 + 12) ÷ 3 = 12 cm."
     },
     {
+     "id": "bac-eps-sauts-12",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quelle technique de saut en hauteur se termine sur les pieds ?",
+     "options": [
+      "Le ciseau",
+      "Le fosbury",
+      "Aucune"
+     ],
+     "answer": 0,
+     "feedback": "Dans le ciseau, les jambes passent l’une après l’autre et le sauteur retombe debout.",
+     "points": 1
+    },
+    {
      "id": "bac-eps-sauts-5",
      "niveau": 2,
      "kind": "gap",
@@ -1709,6 +2493,20 @@
      "points": 1,
      "answer": "35",
      "feedback": "3,50 ÷ 10 = 0,35, soit 35 %."
+    },
+    {
+     "id": "bac-eps-sauts-13",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Dans le rouleau ventral, quel pied donne l’appel ?",
+     "options": [
+      "Les deux pieds ensemble",
+      "Le pied le plus proche de la barre",
+      "Le pied le plus loin de la barre"
+     ],
+     "answer": 1,
+     "feedback": "L’appel se fait avec le pied intérieur. La jambe extérieure est lancée vers le haut et passe la première.",
+     "points": 2
     },
     {
      "id": "bac-eps-sauts-9",
@@ -1819,20 +2617,28 @@
    "ateliers": [],
    "habiletes": [
     {
+     "verbe": "Connaître",
+     "contenu": "les accidents possibles, les gestes de secours et les bienfaits"
+    },
+    {
      "verbe": "Expliquer",
-     "contenu": "la chaîne du geste au poids"
+     "contenu": "les techniques de lancer et la chaîne du geste"
     },
     {
-     "verbe": "Contrôler",
-     "contenu": "la validité d’un essai"
+     "verbe": "Produire",
+     "contenu": "des contrôles et des relais de balle"
     },
     {
-     "verbe": "Appliquer",
-     "contenu": "les règles de base du handball"
+     "verbe": "Produire",
+     "contenu": "des stratégies d’attaque et de défense au handball et au football"
     },
     {
-     "verbe": "Exploiter",
-     "contenu": "un surnombre et choisir un indicateur"
+     "verbe": "Respecter",
+     "contenu": "les règles de pratique, d’hygiène et de sécurité"
+    },
+    {
+     "verbe": "Traiter",
+     "contenu": "une situation de lancer ou de jeu collectif"
     }
    ],
    "situation": "Au gymnase de Gagnoa, l’équipe de Clarisse récupère le ballon : elles sont trois attaquantes contre deux défenseuses. Clarisse tire seule de loin, au-dessus du but. À côté, un lanceur très fort réalise moins qu’un camarade plus léger mais mieux coordonné. Force, choix, technique : qu’est-ce qui fait la différence ?",
@@ -1867,6 +2673,63 @@
         ],
         "cycle": false
        }
+      },
+      {
+       "type": "tableau",
+       "title": "Les techniques du lancer de poids",
+       "rows": [
+        [
+         "Technique",
+         "Principe"
+        ],
+        [
+         "Sans élan, de profil",
+         "On apprend l’ordre de la poussée"
+        ],
+        [
+         "Avec pas chassé, de profil",
+         "On ajoute de la vitesse par un pas glissé"
+        ],
+        [
+         "En translation, dos au secteur",
+         "On part de dos et on glisse vers le butoir"
+        ],
+        [
+         "En rotation",
+         "On tourne dans le cercle ; technique difficile, avec un entraîneur"
+        ]
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Les bienfaits du lancer",
+       "items": [
+        "Augmenter force et explosivité",
+        "Coordonner jambes, tronc et bras",
+        "Apprendre concentration et respect de la sécurité"
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Accidents possibles",
+       "rows": [
+        [
+         "Accident",
+         "Prévention"
+        ],
+        [
+         "Choc par un engin",
+         "Secteur vide, lancer au signal"
+        ],
+        [
+         "Douleur du poignet, du coude ou de l’épaule",
+         "Échauffement, engin adapté, coude écarté"
+        ],
+        [
+         "Mal de dos",
+         "Soulever l’engin jambes fléchies, dos droit"
+        ]
+       ]
       },
       {
        "type": "propriete",
@@ -2077,6 +2940,132 @@
        "text": "Un joueur qui marque 6 buts sur 20 tirs n’est pas plus efficace qu’un joueur qui en marque 5 sur 8 : 30 % contre 62,5 %."
       }
      ]
+    },
+    {
+     "title": "Relais de balle et stratégies, avec le football",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Contrôler le ballon",
+       "rows": [
+        [
+         "Sport",
+         "Contrôles"
+        ],
+        [
+         "Handball",
+         "À deux mains, doigts ouverts, devant la poitrine ; à hauteur de tête ; ballon bas"
+        ],
+        [
+         "Football",
+         "Intérieur du pied, semelle, cuisse, poitrine"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Relayer le ballon",
+       "rows": [
+        [
+         "Sport",
+         "Passes"
+        ],
+        [
+         "Handball",
+         "Passe à bras cassé, passe à rebond, passe en course"
+        ],
+        [
+         "Football",
+         "Intérieur du pied, une-deux, passe en profondeur, centre"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Stratégies en attaque et en défense",
+       "rows": [
+        [
+         "Phase",
+         "Handball",
+         "Football"
+        ],
+        [
+         "Attaque placée",
+         "Ballon qui circule autour des 6 m, entrée du pivot",
+         "Largeur, appuis, soutiens, changement de côté"
+        ],
+        [
+         "Contre-attaque",
+         "Course des ailiers dès la récupération",
+         "Passes vers l’avant en peu de touches"
+        ],
+        [
+         "Défense de zone",
+         "Chacun garde un espace, par exemple 6-0 ou 5-1",
+         "Lignes serrées qui glissent ensemble"
+        ],
+        [
+         "Défense individuelle",
+         "Chacun suit un adversaire",
+         "Marquage d’un joueur précis"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Au football, deux équipes de onze jouent au pied, avec un gardien. Un but compte quand tout le ballon a franchi la ligne. Les règles du hors-jeu et des coups francs s’appliquent. Au lycée, on peut réduire le terrain et le nombre de joueurs."
+      },
+      {
+       "type": "exemple",
+       "title": "Choisir une stratégie",
+       "text": "Une équipe de football récupère le ballon. Les adversaires sont montés à huit et laissent un grand espace derrière eux. Que faire ?",
+       "items": [
+        "L’équipe adverse n’est pas encore replacée.",
+        "Une contre-attaque est possible : passe vite vers l’avant, dans l’espace libre.",
+        "Un joueur propose un appui, un autre suit en soutien.",
+        "Deux ou trois joueurs restent derrière pour couvrir une perte de balle."
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Les bienfaits des sports collectifs",
+       "items": [
+        "Améliorer endurance, vitesse et adresse",
+        "Apprendre à décider vite et à communiquer",
+        "Développer entraide, tolérance et sens des responsabilités"
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Accidents possibles et premières réactions",
+       "rows": [
+        [
+         "Accident",
+         "Réaction"
+        ],
+        [
+         "Entorse du doigt, de la cheville ou du genou",
+         "Arrêt, froid dans un linge, consultation"
+        ],
+        [
+         "Choc à la tête",
+         "Arrêt pour toute la partie, surveillance, avis médical"
+        ],
+        [
+         "Saignement du nez",
+         "S’asseoir, tête penchée en avant, pincer le nez 10 min ; consulter si cela continue"
+        ],
+        [
+         "Crampe",
+         "Arrêt, étirement doux, eau"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un joueur qui a reçu un choc à la tête ne reprend pas le match, même s’il dit aller bien."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -2153,6 +3142,34 @@
      "feedback": "La force part du sol, passe par le bassin et le tronc, puis finit dans le bras."
     },
     {
+     "id": "bac-eps-poids-handball-13",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quelle défense demande à chaque joueur de garder un espace du terrain ?",
+     "options": [
+      "La défense de zone",
+      "La défense individuelle",
+      "La contre-attaque"
+     ],
+     "answer": 0,
+     "feedback": "En zone, on protège un espace. En défense individuelle, on suit un adversaire précis.",
+     "points": 1
+    },
+    {
+     "id": "bac-eps-poids-handball-14",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Un joueur saigne du nez. Quelle position choisir ?",
+     "options": [
+      "Couché sur le dos",
+      "Assis, tête penchée en avant",
+      "Debout, tête en arrière"
+     ],
+     "answer": 1,
+     "feedback": "Penché en avant, il n’avale pas le sang. On pince le nez pendant dix minutes.",
+     "points": 1
+    },
+    {
      "id": "bac-eps-poids-handball-5",
      "niveau": 2,
      "kind": "gap",
@@ -2192,6 +3209,20 @@
      "points": 1,
      "answer": "8,10",
      "feedback": "(7,80 + 8,20 + 8,30) ÷ 3 = 24,30 ÷ 3 = 8,10 m."
+    },
+    {
+     "id": "bac-eps-poids-handball-12",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Une équipe récupère le ballon alors que ses adversaires sont mal replacés. Quelle stratégie convient le mieux ?",
+     "options": [
+      "Une défense de zone",
+      "Un arrêt du jeu",
+      "Une contre-attaque"
+     ],
+     "answer": 2,
+     "feedback": "La contre-attaque profite du temps où l’adversaire n’est pas replacé.",
+     "points": 2
     },
     {
      "id": "bac-eps-poids-handball-9",
@@ -2301,20 +3332,24 @@
    "ateliers": [],
    "habiletes": [
     {
-     "verbe": "Choisir",
-     "contenu": "une formule de tournoi"
+     "verbe": "Organiser",
+     "contenu": "un tournoi de petit ou de grand terrain"
     },
     {
      "verbe": "Calculer",
      "contenu": "matchs, durées et classements"
     },
     {
-     "verbe": "Répartir",
-     "contenu": "les rôles d’organisation"
+     "verbe": "Assumer",
+     "contenu": "un rôle d’arbitre, de juge ou d’organisateur"
     },
     {
-     "verbe": "Garantir",
-     "contenu": "la sécurité et l’esprit sportif"
+     "verbe": "Respecter",
+     "contenu": "les règles, l’hygiène, la sécurité et l’éthique"
+    },
+    {
+     "verbe": "Traiter",
+     "contenu": "un imprévu ou un accident pendant un tournoi"
     }
    ],
    "situation": "Le bureau des élèves du lycée de Bondoukou dispose d’un terrain, d’un samedi matin et de six équipes. Chacune veut jouer « contre tout le monde ». Est-ce possible en quatre heures, avec des arbitres, de l’eau et du repos ?",
@@ -2512,6 +3547,43 @@
        ]
       },
       {
+       "type": "tableau",
+       "title": "Adapter au football",
+       "rows": [
+        [
+         "Point",
+         "Handball",
+         "Football"
+        ],
+        [
+         "Effectif",
+         "7",
+         "11, ou moins sur terrain réduit"
+        ],
+        [
+         "Arbitrage",
+         "Deux arbitres, table de marque",
+         "Un arbitre, deux assistants"
+        ],
+        [
+         "Départage",
+         "Différence de buts, si prévu",
+         "Différence de buts, si prévu ; tirs au but en phase finale"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Réagir à un accident pendant un match",
+       "items": [
+        "L’arbitre arrête le jeu.",
+        "Le responsable de la sécurité protège la personne et alerte.",
+        "On ne fait que les gestes appris et on appelle les secours si besoin.",
+        "On note l’heure, le fait et les gestes faits.",
+        "Le jeu reprend quand le terrain est libre et sûr."
+       ]
+      },
+      {
        "type": "attention",
        "text": "Un but mobile non fixé peut basculer et tuer. On vérifie sa fixation avant d’autoriser le jeu."
       }
@@ -2626,6 +3698,20 @@
      "points": 1,
      "answer": 1,
      "feedback": "Il doit être annoncé avant, sinon le choix peut favoriser une équipe."
+    },
+    {
+     "id": "bac-eps-tournoi-12",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Pendant un tournoi, un joueur tombe et ne peut plus bouger la jambe. Quelle est la première décision de l’arbitre ?",
+     "options": [
+      "Terminer l’action en cours",
+      "Arrêter le jeu",
+      "Exclure le joueur"
+     ],
+     "answer": 1,
+     "feedback": "Arrêter le jeu évite un second accident et permet d’alerter le responsable et les secours.",
+     "points": 1
     },
     {
      "id": "bac-eps-tournoi-9",

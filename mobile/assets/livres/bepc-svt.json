@@ -20,20 +20,28 @@
    ],
    "habiletes": [
     {
+     "verbe": "Caractériser",
+     "contenu": "quelques aliments simples : chlorures, calcium, glucides, lipides, protides"
+    },
+    {
+     "verbe": "Annoter",
+     "contenu": "le schéma d’une expérience de caractérisation"
+    },
+    {
+     "verbe": "Déterminer",
+     "contenu": "la composition et la valeur énergétique d’un aliment composé"
+    },
+    {
+     "verbe": "Déterminer",
+     "contenu": "les besoins selon l’âge, l’activité, le sexe et l’état physiologique"
+    },
+    {
      "verbe": "Identifier",
-     "contenu": "les aliments simples contenus dans un aliment composé"
+     "contenu": "le rôle des aliments simples et deux maladies : kwashiorkor et marasme"
     },
     {
-     "verbe": "Classer",
-     "contenu": "les aliments selon leur rôle dans l’organisme"
-    },
-    {
-     "verbe": "Calculer",
-     "contenu": "l’apport énergétique d’un repas"
-    },
-    {
-     "verbe": "Relier",
-     "contenu": "une carence à une maladie nutritionnelle"
+     "verbe": "Déduire",
+     "contenu": "les notions d’aliment simple, de ration alimentaire et de malnutrition"
     }
    ],
    "situation": "À la cantine d’un collège d’Agboville, Prince prend chaque jour du riz blanc avec un peu d’huile, sans légumes, sans poisson et sans fruits. Il n’a jamais faim, et pourtant il se sent souvent fatigué. Peut-on manger assez et être quand même mal nourri ?",
@@ -89,6 +97,11 @@
          "Chlorures (sels minéraux)",
          "Nitrate d’argent",
          "Précipité blanc qui noircit à la lumière"
+        ],
+        [
+         "Calcium (sel minéral)",
+         "Oxalate d’ammonium",
+         "Précipité blanc"
         ]
        ]
       },
@@ -110,6 +123,52 @@
         "Observation : coloration bleu-violet.",
         "L’eau iodée donne cette couleur avec l’amidon.",
         "Conclusion : le manioc contient de l’amidon."
+       ]
+      },
+      {
+       "type": "figure",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Échantillon dans un tube"
+         },
+         {
+          "label": "Ajout du réactif"
+         },
+         {
+          "label": "Résultat visible"
+         },
+         {
+          "label": "Substance reconnue"
+         }
+        ],
+        "cycle": false
+       },
+       "text": "Schéma à annoter d’une expérience de caractérisation : l’échantillon, le réactif, le résultat, puis la conclusion."
+      },
+      {
+       "type": "methode",
+       "title": "Annoter le schéma d’un test",
+       "items": [
+        "Écris le nom de l’échantillon sous le tube.",
+        "Écris le nom du réactif au bout de la pipette ou de la flèche.",
+        "Précise la condition utile, par exemple « à chaud ».",
+        "Note le résultat : couleur ou précipité.",
+        "Donne un titre qui nomme la substance cherchée."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "La composition du lait",
+       "text": "On teste du lait. Biuret : violet. Fehling à chaud : précipité rouge brique. Papier : tache translucide. Oxalate d’ammonium : précipité blanc. Eau iodée : elle reste jaune. Donne sa composition.",
+       "items": [
+        "Violet au biuret : le lait contient des protides.",
+        "Rouge brique : il contient un sucre réducteur, ici le lactose.",
+        "Tache translucide : il contient des lipides.",
+        "Précipité blanc avec l’oxalate : il contient du calcium.",
+        "L’eau iodée reste jaune : pas d’amidon visible.",
+        "Le lait est donc un aliment composé."
        ]
       },
       {
@@ -191,6 +250,73 @@
        "text": "Les besoins dépendent de l’âge, du sexe, de l’activité physique, de la température et de l’état de la personne. Un adolescent qui grandit a besoin de beaucoup de protides et de calcium. Une femme enceinte a des besoins plus élevés."
       },
       {
+       "type": "tableau",
+       "title": "Composition de deux aliments pour 100 g (valeurs arrondies)",
+       "rows": [
+        [
+         "Aliment",
+         "Protides",
+         "Glucides",
+         "Lipides"
+        ],
+        [
+         "Lait de vache entier",
+         "3 g",
+         "5 g",
+         "4 g"
+        ],
+        [
+         "Pain",
+         "8 g",
+         "56 g",
+         "1 g"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "La valeur énergétique du pain",
+       "text": "Calcule l’énergie fournie par 100 g de pain, puis par 50 g.",
+       "items": [
+        "Protides : 8 × 4 = 32 kcal.",
+        "Glucides : 56 × 4 = 224 kcal.",
+        "Lipides : 1 × 9 = 9 kcal.",
+        "Total : 32 + 224 + 9 = 265 kcal pour 100 g.",
+        "Pour 50 g : 265 ÷ 2 = 132,5 kcal."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Ce qui fait varier les besoins en énergie",
+       "rows": [
+        [
+         "Facteur",
+         "Comparaison",
+         "Explication"
+        ],
+        [
+         "Âge",
+         "Un adolescent a souvent des besoins plus élevés qu’une personne âgée",
+         "Il grandit et bouge davantage"
+        ],
+        [
+         "Activité physique",
+         "Un maçon dépense plus qu’un employé assis",
+         "Les muscles consomment de l’énergie"
+        ],
+        [
+         "Sexe",
+         "À âge et activité égaux, un homme dépense en moyenne plus qu’une femme",
+         "La masse de muscles est en moyenne plus grande"
+        ],
+        [
+         "État physiologique",
+         "Une femme enceinte ou qui allaite a besoin de plus",
+         "Elle nourrit aussi son enfant"
+        ]
+       ]
+      },
+      {
        "type": "attention",
        "text": "Fournir assez d’énergie ne suffit pas. Un repas doit aussi contenir des bâtisseurs et des protecteurs."
       }
@@ -203,6 +329,11 @@
        "type": "definition",
        "title": "Ration alimentaire",
        "text": "C’est la quantité et la qualité des aliments consommés en 24 heures. Elle est équilibrée si elle couvre tous les besoins sans excès."
+      },
+      {
+       "type": "definition",
+       "title": "Malnutrition",
+       "text": "C’est un état dû à une alimentation qui ne couvre pas bien les besoins : trop peu, trop, ou mal équilibrée. Le kwashiorkor et le marasme sont des malnutritions par manque."
       },
       {
        "type": "tableau",
@@ -354,6 +485,21 @@
      "points": 1
     },
     {
+     "id": "svt-aliments-13",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel réactif met en évidence le calcium dans le lait ?",
+     "options": [
+      "Le biuret",
+      "L’eau iodée",
+      "L’oxalate d’ammonium",
+      "La liqueur de Fehling"
+     ],
+     "answer": 2,
+     "feedback": "L’oxalate d’ammonium donne un précipité blanc avec le calcium. Le biuret révèle les protides et l’eau iodée l’amidon.",
+     "points": 1
+    },
+    {
      "id": "svt-aliments-6",
      "niveau": 2,
      "kind": "choice",
@@ -405,6 +551,29 @@
      "feedback": "Il réunit un aliment énergétique, un bâtisseur et des protecteurs. Les deux autres repas ne contiennent presque pas de bâtisseurs.",
      "points": 1,
      "answer": 1
+    },
+    {
+     "id": "svt-aliments-14",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Pour 100 g, un lait contient 3 g de protides, 5 g de glucides et 4 g de lipides. Avec 4, 4 et 9 kcal par gramme, quelle est sa valeur énergétique en kcal ?",
+     "answer": "68",
+     "feedback": "3 × 4 = 12, 5 × 4 = 20 et 4 × 9 = 36. Au total, 12 + 20 + 36 = 68 kcal.",
+     "points": 2
+    },
+    {
+     "id": "svt-aliments-15",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Deux sœurs jumelles mangent la même chose. L’une est vendeuse assise, l’autre porte des charges toute la journée. Que peut-on prévoir ?",
+     "options": [
+      "Leurs besoins sont égaux, car elles ont le même âge",
+      "La seconde a besoin de plus d’énergie",
+      "La première a besoin de plus d’énergie"
+     ],
+     "answer": 1,
+     "feedback": "L’âge et le sexe sont les mêmes. Seule l’activité change : les muscles de la porteuse consomment plus d’énergie.",
+     "points": 2
     },
     {
      "id": "svt-aliments-10",
@@ -507,20 +676,36 @@
    ],
    "habiletes": [
     {
-     "verbe": "Décrire",
-     "contenu": "le trajet des aliments dans le tube digestif"
+     "verbe": "Réaliser",
+     "contenu": "la digestion in vitro de l’amidon cuit par la salive fraîche"
     },
     {
      "verbe": "Expliquer",
-     "contenu": "l’action des enzymes digestives"
+     "contenu": "l’action de la salive et ses conditions"
     },
     {
-     "verbe": "Interpréter",
-     "contenu": "une expérience de digestion in vitro"
+     "verbe": "Expliquer",
+     "contenu": "les transformations mécaniques et chimiques des aliments"
     },
     {
-     "verbe": "Décrire",
-     "contenu": "l’absorption des nutriments"
+     "verbe": "Schématiser",
+     "contenu": "la coupe longitudinale d’une dent"
+    },
+    {
+     "verbe": "Annoter",
+     "contenu": "les schémas de l’expérience et de l’appareil digestif"
+    },
+    {
+     "verbe": "Identifier",
+     "contenu": "les voies d’absorption sanguine et lymphatique"
+    },
+    {
+     "verbe": "Citer",
+     "contenu": "les règles d’hygiène alimentaire"
+    },
+    {
+     "verbe": "Déduire",
+     "contenu": "les notions d’enzyme, de nutriment et d’absorption"
     }
    ],
    "situation": "Au petit déjeuner, Mariam mâche longuement un morceau de pain sans sucre. Peu à peu, elle lui trouve un goût sucré. Deux heures plus tard, le pain n’est plus dans son estomac et ses muscles reçoivent du glucose. Que s’est-il passé entre la bouche et le sang ?",
@@ -587,8 +772,184 @@
        ]
       },
       {
+       "type": "tableau",
+       "title": "Annoter l’appareil digestif, de haut en bas",
+       "rows": [
+        [
+         "Repère",
+         "Organe",
+         "Comment le reconnaître"
+        ],
+        [
+         "1",
+         "Bouche",
+         "Dents, langue, glandes salivaires autour"
+        ],
+        [
+         "2",
+         "Œsophage",
+         "Tube étroit et droit derrière la trachée"
+        ],
+        [
+         "3",
+         "Foie",
+         "Grande masse, surtout du côté droit du corps"
+        ],
+        [
+         "4",
+         "Estomac",
+         "Poche courbe, surtout du côté gauche"
+        ],
+        [
+         "5",
+         "Pancréas",
+         "Glande allongée derrière l’estomac"
+        ],
+        [
+         "6",
+         "Intestin grêle",
+         "Tube long et replié au centre"
+        ],
+        [
+         "7",
+         "Gros intestin",
+         "Tube large qui encadre l’intestin grêle"
+        ],
+        [
+         "8",
+         "Anus",
+         "Orifice de sortie"
+        ]
+       ]
+      },
+      {
        "type": "attention",
        "text": "Le foie et le pancréas ne reçoivent pas les aliments. Ils envoient leurs sucs dans l’intestin grêle."
+      }
+     ]
+    },
+    {
+     "title": "Les dents et la mastication",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Les incisives coupent, les canines déchirent, les prémolaires et les molaires broient. La mastication augmente la surface sur laquelle agit la salive."
+      },
+      {
+       "type": "tableau",
+       "title": "La coupe longitudinale d’une dent",
+       "rows": [
+        [
+         "Partie",
+         "Description",
+         "Rôle"
+        ],
+        [
+         "Émail",
+         "Couche blanche très dure qui recouvre la couronne",
+         "Protège la dent"
+        ],
+        [
+         "Ivoire ou dentine",
+         "Matière dure sous l’émail",
+         "Forme la plus grande partie de la dent"
+        ],
+        [
+         "Pulpe",
+         "Tissu mou au centre, avec des vaisseaux et des nerfs",
+         "Nourrit la dent et la rend sensible"
+        ],
+        [
+         "Cément",
+         "Couche mince autour de la racine",
+         "Aide à fixer la racine dans l’os"
+        ]
+       ]
+      },
+      {
+       "type": "figure",
+       "figure": {
+        "kind": "geometrie",
+        "points": {
+         "A": [
+          1,
+          8
+         ],
+         "B": [
+          5,
+          8
+         ],
+         "C": [
+          5,
+          5
+         ],
+         "D": [
+          3,
+          0
+         ],
+         "E": [
+          1,
+          5
+         ],
+         "P": [
+          3,
+          4.5
+         ],
+         "I": [
+          1.9,
+          6.6
+         ],
+         "M": [
+          3,
+          8.7
+         ]
+        },
+        "segments": [
+         "AB",
+         "BC",
+         "CD",
+         "DE",
+         "EA"
+        ],
+        "noms": {
+         "P": "Pulpe",
+         "I": "Ivoire",
+         "M": "Émail"
+        },
+        "cercles": [
+         {
+          "centre": "P",
+          "rayon": 0.6
+         }
+        ]
+       },
+       "text": "Coupe longitudinale très simplifiée d’une dent. Le contour ABCDE montre la couronne en haut (AB, BC et EA) et la racine en bas (CD et DE). Le collet se trouve au niveau de C et E. La pulpe occupe le centre et l’ivoire l’entoure. L’émail recouvre la couronne."
+      },
+      {
+       "type": "methode",
+       "title": "Schématiser une dent en coupe",
+       "items": [
+        "Trace le contour : une couronne large en haut, une ou deux racines pointues en bas.",
+        "Double le trait autour de la couronne : c’est l’émail.",
+        "Dessine au centre une cavité qui descend dans la racine : c’est la pulpe.",
+        "Laisse l’ivoire entre les deux et trace une fine couche de cément sur la racine.",
+        "Place la gencive au niveau du collet, puis écris toutes les légendes et le titre."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Pourquoi une carie fait-elle mal ?",
+       "text": "Une carie creuse l’émail puis l’ivoire. Pourquoi la douleur devient-elle vive si l’on attend ?",
+       "items": [
+        "L’émail ne contient pas de nerf : au début, on peut ne rien sentir.",
+        "La carie traverse ensuite l’ivoire.",
+        "Elle s’approche de la pulpe, qui contient des nerfs : la douleur apparaît.",
+        "Il faut consulter un dentiste sans attendre la douleur."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une dent n’est pas un simple morceau d’os. Elle contient au centre un tissu vivant, la pulpe."
       }
      ]
     },
@@ -659,6 +1020,65 @@
        ]
       },
       {
+       "type": "figure",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Empois d’amidon + salive fraîche"
+         },
+         {
+          "label": "Bain-marie à 37 °C, 30 min"
+         },
+         {
+          "label": "Test à l’eau iodée"
+         },
+         {
+          "label": "Test à la liqueur de Fehling à chaud"
+         }
+        ],
+        "cycle": false
+       },
+       "text": "Schéma de l’expérience de digestion in vitro à annoter : empois d’amidon et salive fraîche, bain-marie à 37 °C pendant 30 minutes, puis deux tests."
+      },
+      {
+       "type": "methode",
+       "title": "Réaliser la digestion in vitro de l’amidon",
+       "items": [
+        "Prépare de l’empois : de l’amidon cuit dans l’eau, puis refroidi.",
+        "Verse le même volume dans deux tubes. Ajoute de la salive fraîche dans le premier et autant d’eau dans le second, le témoin.",
+        "Place les deux tubes au bain-marie à 37 °C.",
+        "Après 30 minutes, prélève un peu de chaque tube et teste avec l’eau iodée.",
+        "Teste un autre prélèvement avec la liqueur de Fehling à chaud, avec l’aide du professeur."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Les conditions d’action de la salive",
+       "rows": [
+        [
+         "Condition",
+         "Résultat sur l’amidon"
+        ],
+        [
+         "Salive fraîche à 37 °C",
+         "Digéré"
+        ],
+        [
+         "Salive dans la glace, à 0 °C",
+         "Presque pas digéré : l’enzyme est ralentie, pas détruite"
+        ],
+        [
+         "Salive bouillie puis ramenée à 37 °C",
+         "Non digéré : l’enzyme est détruite"
+        ],
+        [
+         "Salive avec un acide",
+         "Non digéré : l’amylase n’agit pas en milieu très acide"
+        ]
+       ]
+      },
+      {
        "type": "exemple",
        "title": "Pourquoi le pain devient-il sucré ?",
        "text": "Explique le goût sucré ressenti par Mariam quand elle mâche longtemps du pain.",
@@ -723,6 +1143,11 @@
      "blocks": [
       {
        "type": "definition",
+       "title": "Nutriment",
+       "text": "C’est une substance assez petite pour traverser la paroi de l’intestin et être utilisée par les cellules : glucose, acides aminés, acides gras, glycérol, eau, sels minéraux, vitamines."
+      },
+      {
+       "type": "definition",
        "title": "Absorption",
        "text": "L’absorption est le passage des nutriments à travers la paroi de l’intestin grêle vers le sang ou la lymphe."
       },
@@ -757,11 +1182,12 @@
       },
       {
        "type": "liste",
-       "title": "Hygiène de l’appareil digestif",
+       "title": "Règles d’hygiène alimentaire",
        "items": [
         "Se laver les mains au savon avant de manger et après les toilettes",
         "Boire de l’eau potable, laver les fruits et bien cuire les aliments",
         "Mâcher lentement et manger à des heures régulières",
+        "Se brosser les dents au moins deux fois par jour avec un dentifrice fluoré, limiter les sucreries et voir un dentiste",
         "En cas de diarrhée, boire beaucoup, si possible une solution de réhydratation orale, et consulter rapidement pour un petit enfant"
        ]
       },
@@ -795,6 +1221,10 @@
     {
      "mot": "Lymphe",
      "sens": "Liquide clair qui circule dans des vaisseaux et rejoint le sang."
+    },
+    {
+     "mot": "Collet",
+     "sens": "Limite entre la couronne et la racine d’une dent, au niveau de la gencive."
     }
    ],
    "exercices": [
@@ -860,6 +1290,30 @@
      "answer": 1
     },
     {
+     "id": "svt-digestion-13",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quelle partie de la dent contient des vaisseaux et des nerfs ?",
+     "options": [
+      "La pulpe",
+      "L’émail",
+      "Le cément",
+      "L’ivoire"
+     ],
+     "answer": 0,
+     "feedback": "La pulpe est le tissu mou du centre. L’émail, très dur, ne contient ni vaisseau ni nerf.",
+     "points": 1
+    },
+    {
+     "id": "svt-digestion-14",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Quelle matière blanche et très dure recouvre la couronne d’une dent ? Écris le nom sans article.",
+     "answer": "émail",
+     "feedback": "L’émail protège la couronne. L’ivoire se trouve juste au-dessous.",
+     "points": 1
+    },
+    {
      "id": "svt-digestion-6",
      "niveau": 2,
      "kind": "choice",
@@ -911,6 +1365,20 @@
      "feedback": "Plus la surface d’échange est grande, plus les nutriments passent vite dans le sang et la lymphe.",
      "points": 1,
      "answer": 1
+    },
+    {
+     "id": "svt-digestion-15",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Un tube d’amidon et de salive reste 30 minutes dans la glace : l’amidon n’est pas digéré. On le place ensuite à 37 °C et l’amidon disparaît. Que montre l’expérience ?",
+     "options": [
+      "Le froid détruit l’enzyme",
+      "L’amidon disparaît tout seul à 37 °C",
+      "Le froid ralentit l’enzyme sans la détruire"
+     ],
+     "answer": 2,
+     "feedback": "L’enzyme agit dès que le tube est réchauffé. Elle était donc intacte. Une forte chaleur, elle, l’aurait détruite.",
+     "points": 2
     },
     {
      "id": "svt-digestion-10",
@@ -1012,19 +1480,27 @@
    "habiletes": [
     {
      "verbe": "Identifier",
-     "contenu": "les constituants du sang"
+     "contenu": "les constituants du sang : éléments figurés et plasma"
     },
     {
-     "verbe": "Relier",
-     "contenu": "chaque constituant à son rôle"
+     "verbe": "Décrire",
+     "contenu": "les éléments figurés et annoter leur schéma"
+    },
+    {
+     "verbe": "Déterminer",
+     "contenu": "le rôle du plasma et des éléments figurés"
+    },
+    {
+     "verbe": "Comparer",
+     "contenu": "le sang sédimenté et le sang coagulé"
+    },
+    {
+     "verbe": "Schématiser",
+     "contenu": "le sang sédimenté et le sang coagulé"
     },
     {
      "verbe": "Expliquer",
-     "contenu": "la coagulation du sang"
-    },
-    {
-     "verbe": "Interpréter",
-     "contenu": "une analyse de sang"
+     "contenu": "le mécanisme de la coagulation"
     }
    ],
    "situation": "En jouant au football à Dimbokro, Ismaël s’écorche le genou. Le sang coule, puis s’arrête en quelques minutes et une croûte se forme. Au centre de santé, on lui a aussi prélevé du sang dans un tube, mais là, il est resté liquide. Pourquoi le même sang durcit-il d’un côté et pas de l’autre ?",
@@ -1076,6 +1552,55 @@
         "V = 2,75 L.",
         "Le reste, 5 − 2,75 = 2,25 L, correspond surtout aux hématies."
        ]
+      },
+      {
+       "type": "definition",
+       "title": "Éléments figurés",
+       "text": "Ce sont les hématies, les leucocytes et les plaquettes. On les appelle ainsi car ils ont une forme visible au microscope."
+      },
+      {
+       "type": "figure",
+       "figure": {
+        "kind": "geometrie",
+        "points": {
+         "H": [
+          2,
+          3
+         ],
+         "N": [
+          7,
+          3
+         ],
+         "P": [
+          11,
+          3
+         ]
+        },
+        "noms": {
+         "H": "Hématie",
+         "N": "Noyau",
+         "P": "Plaq."
+        },
+        "cercles": [
+         {
+          "centre": "H",
+          "rayon": 1.4
+         },
+         {
+          "centre": "N",
+          "rayon": 2.4
+         },
+         {
+          "centre": "N",
+          "rayon": 1.0
+         },
+         {
+          "centre": "P",
+          "rayon": 0.4
+         }
+        ]
+       },
+       "text": "Schéma simplifié des éléments figurés, sans respecter exactement les tailles. À gauche, une hématie : un disque sans noyau, avec un centre plus clair. Au milieu, un leucocyte : une grande cellule avec un noyau. À droite, une plaquette : un très petit fragment sans noyau."
       },
       {
        "type": "attention",
@@ -1226,6 +1751,47 @@
        ]
       },
       {
+       "type": "tableau",
+       "title": "Sang sédimenté et sang coagulé",
+       "rows": [
+        [
+         "Critère",
+         "Sang sédimenté",
+         "Sang coagulé"
+        ],
+        [
+         "Condition",
+         "Sang avec anticoagulant, laissé au repos",
+         "Sang sans anticoagulant, laissé au repos"
+        ],
+        [
+         "Partie liquide",
+         "Plasma jaunâtre, avec fibrinogène",
+         "Sérum jaunâtre, sans fibrinogène"
+        ],
+        [
+         "Partie rouge",
+         "Dépôt de cellules, non solide",
+         "Caillot solide : cellules prises dans la fibrine"
+        ],
+        [
+         "Si l’on agite",
+         "Les parties se mélangent de nouveau",
+         "Le caillot reste entier"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Schématiser les deux tubes",
+       "items": [
+        "Dessine deux tubes identiques.",
+        "Tube 1, sang sédimenté : plasma en haut, fine couche blanche de leucocytes et de plaquettes, dépôt d’hématies en bas.",
+        "Tube 2, sang coagulé : un caillot rouge rétracté, entouré de sérum.",
+        "Écris les légendes à la règle et donne un titre à chaque tube."
+       ]
+      },
+      {
        "type": "attention",
        "text": "Le caillot n’est pas fait seulement de cellules. Sans fibrine, elles ne resteraient pas ensemble."
       }
@@ -1363,6 +1929,15 @@
      "answer": 0
     },
     {
+     "id": "svt-sang-14",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Quel mot désigne ensemble les hématies, les leucocytes et les plaquettes ? Complète : les éléments …",
+     "answer": "figurés",
+     "feedback": "On les dit figurés car ils ont une forme visible au microscope, contrairement au plasma.",
+     "points": 1
+    },
+    {
      "id": "svt-sang-6",
      "niveau": 2,
      "kind": "choice",
@@ -1408,6 +1983,20 @@
      "feedback": "Les plaquettes participent à l’arrêt des saignements. Leur nombre est ici trop faible, un médecin doit être consulté.",
      "points": 1,
      "answer": 1
+    },
+    {
+     "id": "svt-sang-13",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Deux tubes de sang ont reposé une heure. On les agite. Le premier redevient rouge et uniforme, le second garde une masse solide. Quel est le second ?",
+     "options": [
+      "Du sang sédimenté",
+      "Du sang coagulé",
+      "Du plasma pur"
+     ],
+     "answer": 1,
+     "feedback": "Dans le sang coagulé, la fibrine retient les cellules et le caillot reste solide. Dans le sang sédimenté, les cellules sont seulement déposées.",
+     "points": 2
     },
     {
      "id": "svt-sang-10",
@@ -1509,19 +2098,23 @@
    "habiletes": [
     {
      "verbe": "Déterminer",
-     "contenu": "un groupe sanguin à partir d’un test"
+     "contenu": "les groupes du système ABO et les facteurs Rhésus"
+    },
+    {
+     "verbe": "Identifier",
+     "contenu": "les transfusions possibles"
     },
     {
      "verbe": "Expliquer",
-     "contenu": "l’agglutination des hématies"
+     "contenu": "pourquoi une transfusion est possible ou impossible"
     },
     {
-     "verbe": "Choisir",
-     "contenu": "un donneur compatible dans le modèle ABO et Rhésus"
+     "verbe": "Schématiser",
+     "contenu": "les transfusions possibles"
     },
     {
-     "verbe": "Expliquer",
-     "contenu": "l’importance du don de sang"
+     "verbe": "Déduire",
+     "contenu": "les notions de compatibilité et d’incompatibilité"
     }
    ],
    "situation": "Après un accident sur la route de Tiassalé, un blessé a perdu beaucoup de sang. Trois proches veulent donner le leur sur-le-champ. L’infirmier les remercie, mais il commence par des analyses. Pourquoi ne peut-on pas transfuser n’importe quel sang à n’importe qui ?",
@@ -1705,6 +2298,56 @@
        "text": "Les hématies du groupe O Rh− ne portent ni A, ni B, ni D. On parle de donneur universel de globules rouges. Le groupe AB Rh+ est dit receveur universel. Ces règles sont inversées pour le plasma."
       },
       {
+       "type": "definition",
+       "title": "Compatibilité et incompatibilité",
+       "text": "Deux sangs sont compatibles si leur mélange, dans le sens donneur vers receveur, ne provoque pas d’agglutination. Ils sont incompatibles si les anticorps du receveur agglutinent les hématies du donneur."
+      },
+      {
+       "type": "figure",
+       "figure": {
+        "kind": "geometrie",
+        "points": {
+         "O": [
+          3,
+          0
+         ],
+         "A": [
+          0,
+          3
+         ],
+         "B": [
+          6,
+          3
+         ],
+         "C": [
+          3,
+          6
+         ]
+        },
+        "noms": {
+         "C": "AB"
+        },
+        "fleches": [
+         "OA",
+         "OB",
+         "OC",
+         "AC",
+         "BC"
+        ]
+       },
+       "text": "Schéma des transfusions d’hématies dans le système ABO. Les flèches vont du donneur au receveur : de O vers A, B et AB ; de A vers AB ; de B vers AB. Chaque groupe peut aussi donner à son propre groupe."
+      },
+      {
+       "type": "methode",
+       "title": "Construire le schéma des transfusions",
+       "items": [
+        "Place O en bas, AB en haut, A et B de chaque côté.",
+        "Pour chaque flèche, compare les antigènes du donneur et les anticorps du receveur.",
+        "Trace la flèche seulement si aucun anticorps du receveur n’attaque le donneur.",
+        "Ajoute une boucle sur chaque groupe : on peut donner à son propre groupe."
+       ]
+      },
+      {
        "type": "exemple",
        "title": "Trouver un donneur",
        "text": "Un blessé est du groupe A Rh−. Trois proches sont A Rh+, O Rh− et B Rh−. Qui peut donner ses hématies ?",
@@ -1886,6 +2529,21 @@
      "points": 1
     },
     {
+     "id": "svt-transfusion-13",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Sur le schéma des transfusions d’hématies ABO, quelle flèche ne doit jamais être tracée ?",
+     "options": [
+      "De O vers B",
+      "De A vers AB",
+      "De B vers A",
+      "De O vers AB"
+     ],
+     "answer": 2,
+     "feedback": "Le plasma du receveur A contient l’anticorps anti-B. Il agglutine les hématies du groupe B : les sangs sont incompatibles.",
+     "points": 2
+    },
+    {
      "id": "svt-transfusion-10",
      "niveau": 3,
      "kind": "choice",
@@ -1996,19 +2654,23 @@
    "habiletes": [
     {
      "verbe": "Décrire",
-     "contenu": "le cœur et les vaisseaux sanguins"
+     "contenu": "le fonctionnement du cœur et le trajet du sang"
     },
     {
-     "verbe": "Suivre",
-     "contenu": "le trajet du sang dans les deux circulations"
+     "verbe": "Dégager",
+     "contenu": "le rôle du cœur"
     },
     {
-     "verbe": "Expliquer",
-     "contenu": "la révolution cardiaque et les échanges avec les organes"
+     "verbe": "Annoter",
+     "contenu": "la coupe longitudinale du cœur et le schéma de la circulation"
     },
     {
-     "verbe": "Proposer",
-     "contenu": "des règles d’hygiène du système circulatoire"
+     "verbe": "Identifier",
+     "contenu": "les effets de l’alcool, du tabac et d’une mauvaise alimentation"
+    },
+    {
+     "verbe": "Déduire",
+     "contenu": "des règles d’hygiène pour une bonne circulation"
     }
    ],
    "situation": "Avant une course à Bondoukou, le professeur demande à chaque élève de compter son pouls. Kady trouve 75 battements par minute au repos et 150 après l’effort. Pourquoi son cœur accélère-t-il, et que transporte-t-il si vite vers ses muscles ?",
@@ -2135,6 +2797,94 @@
         "Elle va aux poumons par une artère pulmonaire et revient dans l’oreillette gauche.",
         "Elle passe dans le ventricule gauche, puis dans l’aorte.",
         "Une artère de la jambe la conduit au muscle."
+       ]
+      },
+      {
+       "type": "figure",
+       "figure": {
+        "kind": "geometrie",
+        "points": {
+         "A": [
+          0,
+          7
+         ],
+         "B": [
+          2.5,
+          5
+         ],
+         "C": [
+          2.5,
+          2
+         ],
+         "D": [
+          0,
+          0
+         ],
+         "E": [
+          9,
+          7
+         ],
+         "F": [
+          6.5,
+          5
+         ],
+         "G": [
+          6.5,
+          2
+         ],
+         "H": [
+          9,
+          0
+         ]
+        },
+        "noms": {
+         "A": "V. caves",
+         "B": "OD",
+         "C": "VD",
+         "D": "A. pulm.",
+         "E": "V. pulm.",
+         "F": "OG",
+         "G": "VG",
+         "H": "Aorte"
+        },
+        "cercles": [
+         {
+          "centre": "B",
+          "rayon": 1
+         },
+         {
+          "centre": "C",
+          "rayon": 1.3
+         },
+         {
+          "centre": "F",
+          "rayon": 1
+         },
+         {
+          "centre": "G",
+          "rayon": 1.3
+         }
+        ],
+        "fleches": [
+         "AB",
+         "BC",
+         "CD",
+         "EF",
+         "FG",
+         "GH"
+        ]
+       },
+       "text": "Schéma du cœur vu de face et de ses vaisseaux. À gauche du dessin, le cœur droit : veines caves, oreillette droite (OD), ventricule droit (VD), artère pulmonaire. À droite du dessin, le cœur gauche : veines pulmonaires, oreillette gauche (OG), ventricule gauche (VG), aorte. Les flèches donnent le sens du sang."
+      },
+      {
+       "type": "methode",
+       "title": "Annoter une coupe longitudinale du cœur",
+       "items": [
+        "Écris « cœur droit » à gauche du dessin et « cœur gauche » à droite.",
+        "Nomme les oreillettes en haut et les ventricules en bas.",
+        "Montre la cloison, les valves et le myocarde, plus épais à gauche.",
+        "Place les veines sur les oreillettes et les artères sur les ventricules.",
+        "Colorie en bleu le sang pauvre en dioxygène, en rouge le sang riche."
        ]
       }
      ]
@@ -2295,6 +3045,48 @@
        ]
       },
       {
+       "type": "tableau",
+       "title": "Alcool, tabac et mauvaise alimentation",
+       "rows": [
+        [
+         "Habitude",
+         "Effet sur la circulation"
+        ],
+        [
+         "Alcool en excès",
+         "La tension monte et le muscle du cœur peut s’affaiblir"
+        ],
+        [
+         "Tabac",
+         "La paroi des artères s’abîme et durcit, le sang coagule plus facilement et transporte moins bien le dioxygène"
+        ],
+        [
+         "Trop de graisses",
+         "Du cholestérol se dépose sur la paroi interne des artères"
+        ],
+        [
+         "Trop de sel",
+         "La tension artérielle augmente"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Des artères durcies et rétrécies laissent moins bien passer le sang. Si un caillot bouche une artère du cœur, une partie du myocarde n’est plus irriguée : c’est l’infarctus. Une forte douleur dans la poitrine est une urgence. On appelle les secours sans attendre."
+      },
+      {
+       "type": "exemple",
+       "title": "Relier une habitude à un risque",
+       "text": "Un homme fume et mange très gras depuis vingt ans. Explique le risque pour son cœur.",
+       "items": [
+        "Le tabac abîme et durcit la paroi des artères.",
+        "Le cholestérol se dépose sur cette paroi.",
+        "Le passage du sang se rétrécit et un caillot peut le boucher.",
+        "Le myocarde privé de dioxygène peut mourir : c’est l’infarctus.",
+        "Arrêter le tabac réduit le risque. Un médecin peut l’aider."
+       ]
+      },
+      {
        "type": "attention",
        "text": "L’hypertension peut n’avoir aucun signe pendant des années. Seule une mesure permet de la découvrir."
       }
@@ -2389,6 +3181,15 @@
      "answer": 2
     },
     {
+     "id": "svt-circulation-14",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Quelle cavité du cœur envoie le sang dans l’artère pulmonaire ? Écris son nom complet, sans article.",
+     "answer": "ventricule droit",
+     "feedback": "Le ventricule droit pousse le sang vers les poumons. Le ventricule gauche le pousse dans l’aorte.",
+     "points": 1
+    },
+    {
      "id": "svt-circulation-6",
      "niveau": 2,
      "kind": "choice",
@@ -2430,6 +3231,20 @@
      "answer": "72",
      "feedback": "Une minute contient 60 ÷ 15 = 4 fois 15 s, donc 18 × 4 = 72 battements par minute.",
      "points": 1
+    },
+    {
+     "id": "svt-circulation-13",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel dépôt rétrécit peu à peu l’intérieur des artères quand l’alimentation est trop grasse ?",
+     "options": [
+      "Le cholestérol",
+      "L’hémoglobine",
+      "La fibrine des plaies"
+     ],
+     "answer": 0,
+     "feedback": "Le cholestérol en excès se dépose sur la paroi interne des artères. L’hémoglobine reste dans les hématies.",
+     "points": 2
     },
     {
      "id": "svt-circulation-10",
@@ -2531,20 +3346,28 @@
    "ateliers": [],
    "habiletes": [
     {
-     "verbe": "Expliquer",
-     "contenu": "le cycle menstruel et la fécondation"
-    },
-    {
-     "verbe": "Décrire",
-     "contenu": "les conséquences d’une grossesse précoce"
-    },
-    {
-     "verbe": "Distinguer",
-     "contenu": "les principales méthodes contraceptives"
+     "verbe": "Identifier",
+     "contenu": "les dangers d’une grossesse précoce pour la mère, l’enfant et la vie sociale"
     },
     {
      "verbe": "Identifier",
-     "contenu": "les personnes et les services capables d’aider"
+     "contenu": "les méthodes de contraception naturelles, mécaniques et chimiques"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "le rôle du condom, du stérilet et du diaphragme"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "le mode d’action des pilules"
+    },
+    {
+     "verbe": "Déduire",
+     "contenu": "la notion de contraception"
+    },
+    {
+     "verbe": "Élaborer",
+     "contenu": "des messages de sensibilisation"
     }
    ],
    "situation": "Dans un collège de Katiola, une élève de 15 ans ne vient plus en classe. On apprend qu’elle est enceinte. Certains la jugent, d’autres répètent de fausses informations sur la contraception. Une infirmière vient répondre aux questions de tous, filles et garçons. Que faut-il savoir pour se protéger et pour soutenir une camarade ?",
@@ -2630,7 +3453,7 @@
         ],
         [
          "La mère : santé",
-         "Anémie, hypertension grave, accouchement difficile, lésions comme la fistule obstétricale"
+         "Amaigrissement, anémie, hypertension grave, accouchement difficile avec parfois une césarienne car le bassin n’a pas fini de grandir, lésions comme la fistule, stérilité après des complications, décès"
         ],
         [
          "La mère : vie personnelle",
@@ -2638,11 +3461,11 @@
         ],
         [
          "L’enfant",
-         "Naissance prématurée, faible poids, risque plus élevé de décès"
+         "Naissance prématurée, faible poids, blessure lors d’un accouchement difficile, mort avant la naissance ou peu après"
         ],
         [
          "La famille",
-         "Dépenses imprévues, tensions"
+         "Dépenses imprévues, tensions, parfois rejet ou abandon de la jeune fille, alors qu’elle a besoin de soutien"
         ]
        ]
       },
@@ -2709,6 +3532,99 @@
        ]
       },
       {
+       "type": "tableau",
+       "title": "Classer les méthodes",
+       "rows": [
+        [
+         "Famille",
+         "Principe",
+         "Exemples"
+        ],
+        [
+         "Naturelles",
+         "Éviter les rapports pendant les jours supposés féconds",
+         "Calcul des jours, observation de la glaire ou de la température"
+        ],
+        [
+         "Mécaniques",
+         "Un objet empêche la rencontre ou la grossesse",
+         "Condom, diaphragme, stérilet au cuivre"
+        ],
+        [
+         "Chimiques",
+         "Des hormones ou des produits agissent sur le corps ou les spermatozoïdes",
+         "Pilule, injection, implant, spermicide"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Le rôle des contraceptifs mécaniques",
+       "rows": [
+        [
+         "Contraceptif",
+         "Où ?",
+         "Action"
+        ],
+        [
+         "Condom ou préservatif",
+         "Sur le pénis, ou dans le vagin pour le modèle interne",
+         "Il retient le sperme et réduit aussi le risque d’IST"
+        ],
+        [
+         "Diaphragme",
+         "Au fond du vagin, devant le col de l’utérus",
+         "Il ferme le passage vers l’utérus ; on l’utilise avec un spermicide"
+        ],
+        [
+         "Stérilet ou dispositif intra-utérin",
+         "Dans l’utérus, posé par un soignant",
+         "Au cuivre, il gêne les spermatozoïdes et empêche surtout la fécondation ; il peut aussi gêner l’implantation"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Le mode d’action des pilules combinées",
+       "rows": [
+        [
+         "Organe",
+         "Effet",
+         "Conséquence"
+        ],
+        [
+         "Ovaires",
+         "Ils ne libèrent plus d’ovule",
+         "Pas d’ovulation"
+        ],
+        [
+         "Col de l’utérus",
+         "La glaire cervicale devient épaisse",
+         "Les spermatozoïdes passent difficilement"
+        ],
+        [
+         "Utérus",
+         "La muqueuse reste mince",
+         "L’implantation d’un embryon est peu probable"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Classer trois méthodes",
+       "text": "Classe la pilule, le condom et le calcul des jours. Laquelle est la moins fiable à l’adolescence ?",
+       "items": [
+        "La pilule contient des hormones : méthode chimique.",
+        "Le condom est une barrière : méthode mécanique.",
+        "Le calcul des jours est une méthode naturelle.",
+        "À l’adolescence, les cycles sont souvent irréguliers : le calcul des jours est le moins fiable."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Aucune méthode n’est parfaite et toutes ne conviennent pas à tout le monde. Le choix se fait avec un professionnel de santé, qui explique l’utilisation et les précautions."
+      },
+      {
        "type": "p",
        "text": "La contraception d’urgence peut réduire le risque de grossesse après un rapport non protégé. Elle est plus efficace si elle est prise très tôt. Elle ne remplace pas une contraception régulière et ne protège pas des infections."
       },
@@ -2766,6 +3682,26 @@
        ]
       },
       {
+       "type": "methode",
+       "title": "Élaborer un message de sensibilisation",
+       "items": [
+        "Choisis un public et un seul objectif.",
+        "Écris une phrase exacte, courte et positive.",
+        "Donne un geste possible et un lieu d’aide.",
+        "Relis : le message ne doit ni juger ni faire peur inutilement."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un message pour le collège",
+       "text": "Rédige un message contre les grossesses précoces.",
+       "items": [
+        "Objectif : encourager à demander de l’aide.",
+        "Message : « Filles et garçons, protégeons nos projets. Dire non est un droit. Une question ? L’infirmière t’écoute en secret. »",
+        "Il s’adresse à tous, donne un droit et indique une personne."
+       ]
+      },
+      {
        "type": "attention",
        "text": "Un rapport imposé est une violence. La victime n’est jamais coupable. Il faut en parler le plus vite possible à un adulte de confiance et aller dans un centre de santé, si possible dans les 72 heures, car certains traitements préventifs doivent commencer tôt."
       }
@@ -2799,6 +3735,10 @@
     {
      "mot": "Prématuré",
      "sens": "Né avant la fin normale de la grossesse."
+    },
+    {
+     "mot": "Glaire cervicale",
+     "sens": "Liquide produit par le col de l’utérus."
     }
    ],
    "exercices": [
@@ -2865,6 +3805,20 @@
      "points": 1
     },
     {
+     "id": "svt-grossesses-precoces-13",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "À quelle famille de contraceptifs appartient le diaphragme ?",
+     "options": [
+      "Naturelle",
+      "Chimique",
+      "Mécanique"
+     ],
+     "answer": 2,
+     "feedback": "Le diaphragme est un objet placé devant le col de l’utérus. Il ferme le passage aux spermatozoïdes.",
+     "points": 1
+    },
+    {
      "id": "svt-grossesses-precoces-6",
      "niveau": 2,
      "kind": "gap",
@@ -2908,6 +3862,29 @@
      "text": "Une personne peut avoir une IST sans ressentir aucun signe.",
      "answer": 0,
      "feedback": "Beaucoup d’IST restent silencieuses. Un test dans un centre de santé permet de savoir.",
+     "points": 1
+    },
+    {
+     "id": "svt-grossesses-precoces-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel est l’effet de la pilule combinée sur la glaire cervicale ?",
+     "options": [
+      "Elle devient plus fluide",
+      "Elle devient plus épaisse",
+      "Elle disparaît avant les règles"
+     ],
+     "answer": 1,
+     "feedback": "Une glaire épaisse gêne le passage des spermatozoïdes. La pilule bloque aussi l’ovulation et garde la muqueuse mince.",
+     "points": 2
+    },
+    {
+     "id": "svt-grossesses-precoces-15",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Chez une très jeune fille, un bassin qui n’a pas fini de grandir peut rendre l’accouchement difficile.",
+     "answer": 0,
+     "feedback": "L’enfant passe mal dans un bassin étroit. Une césarienne peut être nécessaire, d’où l’importance d’un suivi médical.",
      "points": 1
     },
     {
@@ -3011,20 +3988,28 @@
    "ateliers": [],
    "habiletes": [
     {
-     "verbe": "Expliquer",
-     "contenu": "l’action du VIH sur les défenses de l’organisme"
-    },
-    {
-     "verbe": "Identifier",
-     "contenu": "les voies de transmission"
+     "verbe": "Citer",
+     "contenu": "quelques symptômes du sida"
     },
     {
      "verbe": "Décrire",
-     "contenu": "l’évolution de l’infection, le dépistage et le traitement"
+     "contenu": "les étapes de l’infection par le VIH"
     },
     {
-     "verbe": "Adopter",
-     "contenu": "une attitude de prévention et de respect"
+     "verbe": "Identifier",
+     "contenu": "les voies d’infection : sanguine, sexuelle, de la mère à l’enfant"
+    },
+    {
+     "verbe": "Définir",
+     "contenu": "les sigles VIH et sida"
+    },
+    {
+     "verbe": "Proposer",
+     "contenu": "des moyens de prévention et de sensibilisation"
+    },
+    {
+     "verbe": "Déduire",
+     "contenu": "la notion de séropositivité"
     }
    ],
    "situation": "Dans une classe de Toumodi, une rumeur circule : un élève aurait le VIH et personne ne veut plus s’asseoir près de lui. Le professeur interrompt le cours. Il rappelle que l’état de santé de chacun est privé, puis il demande : « Que savez-vous vraiment de la façon dont ce virus se transmet ? »",
@@ -3067,6 +4052,28 @@
         ],
         "cycle": true
        }
+      },
+      {
+       "type": "tableau",
+       "title": "Lire les sigles",
+       "rows": [
+        [
+         "Sigle",
+         "Lettre par lettre"
+        ],
+        [
+         "VIH",
+         "Virus de l’Immunodéficience Humaine"
+        ],
+        [
+         "SIDA",
+         "Syndrome d’ImmunoDéficience Acquise"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Un syndrome est un ensemble de signes. Immunodéficience veut dire que les défenses sont insuffisantes. Acquise veut dire que l’on n’est pas né avec, ou qu’elle ne vient pas d’un défaut héréditaire."
       },
       {
        "type": "attention",
@@ -3155,6 +4162,22 @@
        ]
       },
       {
+       "type": "liste",
+       "title": "Quelques symptômes possibles au stade sida",
+       "items": [
+        "Fort amaigrissement sans raison connue",
+        "Fièvre qui dure plus d’un mois",
+        "Diarrhée qui dure plus d’un mois",
+        "Fatigue intense et durable",
+        "Toux qui dure, parfois due à une tuberculose",
+        "Infections répétées de la peau ou de la bouche"
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Ces signes existent aussi dans d’autres maladies. Ils ne prouvent rien à eux seuls. Ils doivent conduire à consulter et à faire un test."
+      },
+      {
        "type": "figure",
        "text": "Exemple simplifié de l’évolution des lymphocytes T4 sans traitement. Leur nombre passe de 1000 par mm³ au début à 500 après 4 ans, puis à 200 après 8 ans.",
        "figure": {
@@ -3238,6 +4261,43 @@
         "Refuser les rumeurs et les moqueries",
         "Partager normalement les repas, les jeux et les travaux de groupe",
         "Soutenir la personne dans la prise de son traitement si elle le demande"
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Des moyens pour sensibiliser",
+       "rows": [
+        [
+         "Moyen",
+         "Ce qu’il permet"
+        ],
+        [
+         "Panneau ou affiche",
+         "Faire lire une idée forte à toute l’école"
+        ],
+        [
+         "Dépliant",
+         "Donner des informations à garder et des adresses"
+        ],
+        [
+         "Sketch",
+         "Montrer une situation et faire réagir"
+        ],
+        [
+         "Conférence",
+         "Poser des questions à un professionnel de santé"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Préparer un dépliant",
+       "text": "Quels messages exacts écrire pour prévenir l’infection au VIH ?",
+       "items": [
+        "« Je ne touche pas le sang d’une autre personne à mains nues. »",
+        "« J’exige une lame ou une aiguille neuve ou stérilisée. »",
+        "« Je peux m’abstenir de rapports sexuels. Sinon, le préservatif protège. »",
+        "« Je fais un dépistage volontaire et je respecte les personnes séropositives. »"
        ]
       },
       {
@@ -3341,6 +4401,20 @@
      "points": 1
     },
     {
+     "id": "svt-vih-13",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Que signifie la lettre « A » dans le sigle SIDA ?",
+     "options": [
+      "Acquise",
+      "Aiguë",
+      "Autonome"
+     ],
+     "answer": 0,
+     "feedback": "SIDA veut dire syndrome d’immunodéficience acquise : elle apparaît au cours de la vie, à cause du VIH.",
+     "points": 1
+    },
+    {
      "id": "svt-vih-6",
      "niveau": 2,
      "kind": "choice",
@@ -3386,6 +4460,20 @@
      "answer": 0,
      "feedback": "Le traitement diminue la quantité de virus. C’est pourquoi le dépistage est proposé aux femmes enceintes.",
      "points": 1
+    },
+    {
+     "id": "svt-vih-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Un homme maigrit et a de la fièvre depuis un mois. Son voisin affirme qu’il a le sida. Quelle réponse est juste ?",
+     "options": [
+      "Ces signes suffisent pour le dire",
+      "La fièvre exclut une infection au VIH",
+      "Seul un test peut le dire, il doit consulter"
+     ],
+     "answer": 2,
+     "feedback": "Beaucoup de maladies donnent ces signes. Un soignant examine la personne et propose un test, avec son accord.",
+     "points": 2
     },
     {
      "id": "svt-vih-10",
@@ -3487,20 +4575,24 @@
    "ateliers": [],
    "habiletes": [
     {
-     "verbe": "Identifier",
-     "contenu": "les constituants d’un sol"
+     "verbe": "Déterminer",
+     "contenu": "la porosité et la perméabilité à l’eau d’un sol"
     },
     {
      "verbe": "Déterminer",
-     "contenu": "la texture d’un sol"
+     "contenu": "la capacité de rétention en eau et la capacité en air"
     },
     {
-     "verbe": "Calculer",
-     "contenu": "une perméabilité et une capacité de rétention en eau"
+     "verbe": "Identifier",
+     "contenu": "les caractéristiques d’un sol fertile"
     },
     {
-     "verbe": "Mesurer",
-     "contenu": "le pH d’un sol"
+     "verbe": "Déduire",
+     "contenu": "la notion de sol fertile"
+    },
+    {
+     "verbe": "Pour aller plus loin",
+     "contenu": "texture, structure et pH"
     }
    ],
    "situation": "Au jardin scolaire de Bouaflé, deux planches reçoivent la même quantité d’eau. Dans la première, l’eau disparaît en quelques secondes et la terre est vite sèche. Dans la seconde, une flaque reste une heure. Avant de choisir leurs semences, les élèves veulent comprendre ces deux sols. Que doivent-ils mesurer ?",
@@ -3565,7 +4657,7 @@
      ]
     },
     {
-     "title": "La texture",
+     "title": "Pour aller plus loin : la texture",
      "blocks": [
       {
        "type": "definition",
@@ -3651,8 +4743,76 @@
      ]
     },
     {
-     "title": "Perméabilité et rétention d’eau",
+     "title": "Reconnaître un sol fertile",
      "blocks": [
+      {
+       "type": "definition",
+       "title": "Sol fertile",
+       "text": "C’est un sol capable de donner durablement de bonnes récoltes, car il fournit aux racines de l’eau, de l’air et des sels minéraux."
+      },
+      {
+       "type": "tableau",
+       "title": "Les caractéristiques d’un sol fertile",
+       "rows": [
+        [
+         "Caractéristique",
+         "Pourquoi elle compte"
+        ],
+        [
+         "Perméable à l’eau, avec une bonne réserve",
+         "Les racines boivent sans être noyées"
+        ],
+        [
+         "Bien aéré",
+         "Les racines et les microbes utiles respirent"
+        ],
+        [
+         "Riche en humus",
+         "Il garde l’eau et les sels, et lie les grains"
+        ],
+        [
+         "Riche en sels minéraux",
+         "Ils nourrissent la plante"
+        ],
+        [
+         "Riche en micro-organismes",
+         "Ils transforment les débris en humus, puis en sels minéraux"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Deux parcelles de manioc",
+       "text": "Relevé fictif. Parcelle 1 : terre sombre, aérée, beaucoup de vers. Parcelle 2 : terre claire, tassée, sans vers. Laquelle est sans doute la plus fertile ?",
+       "items": [
+        "La couleur sombre indique souvent de l’humus.",
+        "Les vers creusent des galeries, donc le sol est aéré.",
+        "La terre tassée laisse mal passer l’eau et l’air.",
+        "La parcelle 1 est sans doute la plus fertile. Une analyse en laboratoire permettrait de le vérifier."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Un sol n’est pas fertile par une seule qualité. Un sable très aéré mais sans humus ni sels nourrit mal les plantes."
+      }
+     ]
+    },
+    {
+     "title": "Porosité, perméabilité, eau et air",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Porosité",
+       "text": "C’est la part du volume d’un sol occupée par les pores, c’est-à-dire les vides entre les grains. Ces vides contiennent de l’eau et de l’air."
+      },
+      {
+       "type": "formule",
+       "title": "Porosité",
+       "text": "porosité (%) = volume des pores ÷ volume du sol × 100",
+       "items": [
+        "Le volume des pores se mesure avec l’eau versée jusqu’à les remplir tous"
+       ]
+      },
       {
        "type": "definition",
        "title": "Perméabilité",
@@ -3711,13 +4871,38 @@
        }
       },
       {
+       "type": "definition",
+       "title": "Capacité en air",
+       "text": "C’est le volume d’air que garde un sol quand l’eau en excès s’est écoulée. L’air occupe les pores que l’eau a quittés."
+      },
+      {
+       "type": "formule",
+       "title": "Capacité en air",
+       "text": "V(air) = V(pores) − V(eau retenue)",
+       "items": [
+        "On la compare pour un même volume de sol"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Porosité et capacité en air",
+       "text": "Dans un pot sans trou, 200 cm³ de terre sèche absorbent 90 mL d’eau avant que l’eau n’affleure. On perce le fond : 30 mL s’écoulent. Calcule la porosité, l’eau retenue et la capacité en air.",
+       "items": [
+        "1 mL = 1 cm³ : le volume des pores est de 90 cm³.",
+        "Porosité : 90 ÷ 200 × 100 = 45 %.",
+        "Eau retenue : 90 − 30 = 60 mL.",
+        "Capacité en air : 90 − 60 = 30 cm³.",
+        "L’eau partie a laissé sa place à 30 cm³ d’air."
+       ]
+      },
+      {
        "type": "attention",
        "text": "Un sol qui retient beaucoup d’eau n’est pas toujours le meilleur. S’il n’y reste plus d’air, les racines s’asphyxient. De plus, les racines ne peuvent pas utiliser toute l’eau retenue."
       }
      ]
     },
     {
-     "title": "Le pH du sol",
+     "title": "Pour aller plus loin : le pH du sol",
      "blocks": [
       {
        "type": "p",
@@ -3826,6 +5011,20 @@
      "points": 1
     },
     {
+     "id": "svt-caracteristiques-sol-15",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel ensemble décrit un sol fertile ?",
+     "options": [
+      "Tassé, clair, sans vers de terre",
+      "Aéré, riche en humus et en sels minéraux",
+      "Toujours gorgé d’eau et sans air"
+     ],
+     "answer": 1,
+     "feedback": "Les racines ont besoin d’air, d’eau et de sels minéraux. L’humus aide à garder l’eau et les sels.",
+     "points": 1
+    },
+    {
      "id": "svt-caracteristiques-sol-6",
      "niveau": 2,
      "kind": "gap",
@@ -3871,6 +5070,24 @@
      "feedback": "L’eau prend la place de l’air dans les pores. L’air s’échappe en bulles.",
      "points": 1,
      "answer": 1
+    },
+    {
+     "id": "svt-caracteristiques-sol-13",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Un échantillon de 300 cm³ de terre contient 120 cm³ de pores. Quelle est sa porosité ? Écris le nombre sans le signe %.",
+     "answer": "40",
+     "feedback": "120 ÷ 300 × 100 = 40. Les vides occupent 40 % du volume du sol.",
+     "points": 2
+    },
+    {
+     "id": "svt-caracteristiques-sol-14",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Les pores d’un sol occupent 80 cm³. Après écoulement, il retient 50 mL d’eau. Quelle est sa capacité en air, en cm³ ?",
+     "answer": "30",
+     "feedback": "50 mL correspondent à 50 cm³. Il reste 80 − 50 = 30 cm³ de pores remplis d’air.",
+     "points": 2
     },
     {
      "id": "svt-caracteristiques-sol-10",
@@ -3970,26 +5187,136 @@
    "ateliers": [],
    "habiletes": [
     {
-     "verbe": "Expliquer",
-     "contenu": "l’absorption de l’eau et des sels minéraux par les racines"
+     "verbe": "Identifier",
+     "contenu": "les principaux types de sols de Côte d’Ivoire"
     },
     {
-     "verbe": "Relier",
-     "contenu": "la croissance d’une plante aux éléments minéraux du sol"
+     "verbe": "Établir",
+     "contenu": "la relation entre un type de sol et les plantes qui y poussent"
     },
     {
-     "verbe": "Choisir",
-     "contenu": "une culture adaptée à un sol"
+     "verbe": "Déduire",
+     "contenu": "la notion d’adaptation des plantes au sol"
     },
     {
-     "verbe": "Expliquer",
-     "contenu": "ce que les plantes apportent au sol"
+     "verbe": "Pour aller plus loin",
+     "contenu": "l’absorption et les éléments minéraux"
     }
    ],
    "situation": "Près de Man, deux cousins sèment le même maïs le même jour. Chez Zié, les plants sont hauts et verts. Chez Lamine, sur une parcelle cultivée sans repos depuis dix ans, ils sont petits et leurs feuilles jaunissent. Les pluies ont été les mêmes. Que manque-t-il au sol de Lamine ?",
    "sections": [
     {
-     "title": "Ce que la plante prend au sol",
+     "title": "Les principaux sols de Côte d’Ivoire",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "La nature du sol dépend de la roche mère, du climat et de la végétation. On distingue trois grands types de sols dans le pays."
+      },
+      {
+       "type": "tableau",
+       "title": "Trois types de sols",
+       "rows": [
+        [
+         "Type",
+         "Où le trouve-t-on surtout ?",
+         "Caractères"
+        ],
+        [
+         "Sol ferralitique",
+         "Régions forestières humides du sud, du centre-ouest et de l’ouest",
+         "Profond, rouge ou ocre, riche en oxydes de fer et d’aluminium, souvent acide ; l’humus est en surface"
+        ],
+        [
+         "Sol ferrugineux",
+         "Régions de savane du nord, à longue saison sèche",
+         "Moins profond, riche en oxydes de fer, pauvre en humus, parfois une cuirasse dure"
+        ],
+        [
+         "Sol hydromorphe",
+         "Bas-fonds, bords de rivières et zones inondables, partout dans le pays",
+         "Gorgé d’eau une partie de l’année ou toute l’année, mal aéré, gris ou tacheté"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Lire une carte des sols",
+       "items": [
+        "Lis le titre et la légende.",
+        "Repère la couleur ou le symbole de la région étudiée.",
+        "Nomme le type de sol correspondant.",
+        "Compare avec la carte de la végétation : la forêt et la savane ne recouvrent pas les mêmes sols."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Reconnaître un sol",
+       "text": "Un sol est gris, collant et inondé quatre mois par an. Il est au fond d’une vallée. Quel est son type ?",
+       "items": [
+        "Il est gorgé d’eau une partie de l’année.",
+        "Il se trouve dans un bas-fond.",
+        "C’est un sol hydromorphe."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Ferralitique et ferrugineux contiennent tous deux du fer. Le premier est lié à la forêt humide, le second surtout à la savane."
+      }
+     ]
+    },
+    {
+     "title": "À chaque sol ses plantes",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Relation entre le sol et les plantes",
+       "rows": [
+        [
+         "Sol",
+         "Plantes qui conviennent",
+         "Exemples"
+        ],
+        [
+         "Ferrugineux",
+         "Peu exigeantes en humus, cycle court, racines courtes",
+         "Mil, sorgho, maïs, arachide, coton"
+        ],
+        [
+         "Hydromorphe",
+         "Plantes qui aiment ou supportent beaucoup d’eau, dites hydrophiles",
+         "Riz, cultures maraîchères ; bananier si le sol est drainé"
+        ],
+        [
+         "Ferralitique profond",
+         "Exigeantes en humus et en eau, à longues racines",
+         "Cacaoyer, caféier, colatier, hévéa"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Adaptation au sol",
+       "text": "Une plante est adaptée à un sol quand ses besoins et ses racines correspondent à ce que ce sol peut lui offrir."
+      },
+      {
+       "type": "exemple",
+       "title": "Une cocoteraie dans le nord",
+       "text": "Un planteur réussit ses cocotiers à Jacqueville, sur le littoral. Près de Korhogo, ils poussent mal. Pourquoi ?",
+       "items": [
+        "Le cocotier demande de l’eau toute l’année et un sol profond et léger.",
+        "À Jacqueville, le sol sableux est profond, l’eau est proche et les pluies sont abondantes.",
+        "Près de Korhogo, la saison sèche est longue et le sol ferrugineux est souvent peu profond.",
+        "Le cocotier y est mal adapté. Le coton ou l’arachide conviennent mieux."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une plante adaptée à un sol a aussi besoin du bon climat. Le cacaoyer ne pousse pas bien sur un sol profond si la saison sèche est trop longue."
+      }
+     ]
+    },
+    {
+     "title": "Pour aller plus loin : ce que la plante prend au sol",
      "blocks": [
       {
        "type": "p",
@@ -4051,7 +5378,7 @@
      ]
     },
     {
-     "title": "Les éléments minéraux utiles",
+     "title": "Pour aller plus loin : les éléments minéraux utiles",
      "blocks": [
       {
        "type": "tableau",
@@ -4252,7 +5579,9 @@
     "L’azote, le phosphore et le potassium sont trois éléments majeurs.",
     "L’élément qui manque le plus limite la croissance.",
     "On choisit une culture selon la texture, l’eau, le pH et la profondeur du sol.",
-    "Les plantes nourrissent et protègent le sol. Les légumineuses l’enrichissent en azote."
+    "Les plantes nourrissent et protègent le sol. Les légumineuses l’enrichissent en azote.",
+    "Les sols ivoiriens sont surtout ferralitiques, ferrugineux ou hydromorphes.",
+    "Une plante réussit sur un sol qui correspond à ses besoins et à ses racines."
    ],
    "glossaire": [
     {
@@ -4270,6 +5599,14 @@
     {
      "mot": "Oligoélément",
      "sens": "Élément minéral nécessaire en très petite quantité."
+    },
+    {
+     "mot": "Hydrophile",
+     "sens": "Qui aime les milieux riches en eau."
+    },
+    {
+     "mot": "Cuirasse",
+     "sens": "Couche dure riche en oxydes de fer."
     }
    ],
    "exercices": [
@@ -4336,6 +5673,29 @@
      "points": 1
     },
     {
+     "id": "svt-sols-plantes-13",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Quel type de sol trouve-t-on dans un bas-fond souvent inondé ?",
+     "options": [
+      "Ferrugineux",
+      "Hydromorphe",
+      "Ferralitique"
+     ],
+     "answer": 1,
+     "feedback": "Hydromorphe se dit d’un sol marqué par l’eau. Les pores sont remplis d’eau une partie de l’année.",
+     "points": 1
+    },
+    {
+     "id": "svt-sols-plantes-15",
+     "niveau": 1,
+     "kind": "gap",
+     "text": "Quel type de sol, profond et lié aux forêts humides, porte souvent les cacaoyers ? Écris l’adjectif au masculin.",
+     "answer": "ferralitique",
+     "feedback": "Le sol ferralitique est profond. Les longues racines du cacaoyer peuvent y descendre.",
+     "points": 1
+    },
+    {
      "id": "svt-sols-plantes-6",
      "niveau": 2,
      "kind": "gap",
@@ -4380,6 +5740,20 @@
      "answer": "nodosités",
      "feedback": "Les bactéries des nodosités utilisent le diazote de l’air au profit de la plante.",
      "points": 1
+    },
+    {
+     "id": "svt-sols-plantes-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Pourquoi l’arachide convient-elle à un sol ferrugineux peu profond ?",
+     "options": [
+      "Elle a un cycle court et peu d’exigences en humus",
+      "Elle a besoin d’un sol inondé",
+      "Elle a des racines aussi longues que le cacaoyer"
+     ],
+     "answer": 0,
+     "feedback": "Son cycle court lui permet de finir avant la saison sèche. Ses besoins en humus sont modestes.",
+     "points": 2
     },
     {
      "id": "svt-sols-plantes-10",
@@ -4482,19 +5856,27 @@
    "habiletes": [
     {
      "verbe": "Identifier",
-     "contenu": "les causes et les conséquences de la dégradation des sols"
-    },
-    {
-     "verbe": "Interpréter",
-     "contenu": "une expérience d’érosion"
-    },
-    {
-     "verbe": "Choisir",
-     "contenu": "une technique de protection adaptée"
+     "contenu": "les facteurs et les agents de dégradation des sols"
     },
     {
      "verbe": "Expliquer",
-     "contenu": "comment améliorer la fertilité d’un sol"
+     "contenu": "la formation des rigoles, crevasses et ravines"
+    },
+    {
+     "verbe": "Déduire",
+     "contenu": "les conséquences sur la production agricole"
+    },
+    {
+     "verbe": "Identifier",
+     "contenu": "les moyens de protection et d’amélioration"
+    },
+    {
+     "verbe": "Décrire",
+     "contenu": "la jachère, l’assolement, le terrassement et le paillage"
+    },
+    {
+     "verbe": "Élaborer",
+     "contenu": "des messages pour protéger les sols"
     }
    ],
    "situation": "Au nord de Korhogo, le champ de coton de la famille Soro est en pente. Après chaque gros orage, l’eau qui descend est rouge, des rigoles se creusent et la couche sombre du dessus s’amincit. Les récoltes baissent. Que perd exactement ce champ, et comment arrêter cette perte ?",
@@ -4541,6 +5923,62 @@
          "Des produits toxiques s’accumulent",
          "Excès de pesticides, déchets, orpaillage sans contrôle"
         ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Facteurs et agents",
+       "rows": [
+        [
+         "Terme",
+         "Sens",
+         "Exemples"
+        ],
+        [
+         "Facteur de dégradation",
+         "Ce qui rend le sol fragile",
+         "Pente, absence de plantes, sol trop sableux ou trop argileux"
+        ],
+        [
+         "Agent de dégradation",
+         "Ce qui arrache et transporte la terre",
+         "Eau de pluie et de ruissellement, vent"
+        ]
+       ]
+      },
+      {
+       "type": "figure",
+       "figure": {
+        "kind": "etapes",
+        "items": [
+         {
+          "label": "Gouttes qui détachent la terre"
+         },
+         {
+          "label": "Ruissellement"
+         },
+         {
+          "label": "Rigoles"
+         },
+         {
+          "label": "Crevasses"
+         },
+         {
+          "label": "Ravines"
+         }
+        ],
+        "cycle": false
+       },
+       "text": "L’action de l’eau sur un sol nu en pente : les petites rigoles se creusent et deviennent des ravines."
+      },
+      {
+       "type": "exemple",
+       "title": "Séparer facteurs et agents",
+       "text": "Un champ de tomates en pente est désherbé. Après l’orage, les racines sont à nu. Quels sont les facteurs et l’agent ?",
+       "items": [
+        "La pente et le sol nu rendent le champ fragile : ce sont les facteurs.",
+        "L’eau de ruissellement arrache la terre : c’est l’agent.",
+        "La partie arable, riche en humus, est emportée. Les plants sont mal nourris et la récolte est petite et de mauvaise qualité."
        ]
       },
       {
@@ -4674,6 +6112,52 @@
        ]
       },
       {
+       "type": "tableau",
+       "title": "Quatre pratiques à savoir décrire",
+       "rows": [
+        [
+         "Pratique",
+         "Ce que l’on fait"
+        ],
+        [
+         "Assolement",
+         "On partage le terrain en soles, c’est-à-dire en parcelles, et chacune reçoit une culture différente. Chaque saison, les cultures changent de sole"
+        ],
+        [
+         "Jachère",
+         "On laisse une parcelle au repos pendant une ou plusieurs saisons"
+        ],
+        [
+         "Terrassement",
+         "On coupe la pente en marches plates, retenues par un muret ou un talus"
+        ],
+        [
+         "Paillage",
+         "On couvre le sol de paille ou d’herbes coupées"
+        ]
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "D’autres moyens de protection",
+       "items": [
+        "Abandonner les cultures sur brûlis et les feux de brousse",
+        "Reboiser, et engazonner les talus",
+        "Planter des haies et des brise-vent : des rangées d’arbres qui freinent le vent"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Organiser un assolement",
+       "text": "Un terrain a trois soles. On cultive maïs, niébé et une jachère. Propose trois saisons.",
+       "items": [
+        "Saison 1 : maïs, niébé, jachère.",
+        "Saison 2 : niébé, jachère, maïs.",
+        "Saison 3 : jachère, maïs, niébé.",
+        "Chaque sole reçoit les trois états en trois saisons, et le niébé enrichit le sol en azote."
+       ]
+      },
+      {
        "type": "attention",
        "text": "Planter des arbres ne suffit pas si l’on brûle le sol chaque année. Les techniques se combinent."
       }
@@ -4746,6 +6230,16 @@
         "Le premier nombre donne le pourcentage d’azote.",
         "50 × 15 ÷ 100 = 7,5.",
         "Le sac contient 7,5 kg d’azote."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un message pour les cultivateurs",
+       "text": "Rédige un message pour protéger les sols de Songon.",
+       "items": [
+        "Message : « Ne brûlons pas nos champs. La paille laissée au sol garde l’eau et nourrit la terre. »",
+        "Il nomme un geste à éviter et un geste à faire.",
+        "Il donne une raison simple et vraie."
        ]
       },
       {
@@ -4849,6 +6343,20 @@
      "points": 1
     },
     {
+     "id": "svt-degradation-protection-sols-13",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Lequel de ces éléments est un agent de dégradation des sols ?",
+     "options": [
+      "La pente",
+      "Le sol nu",
+      "Le vent"
+     ],
+     "answer": 2,
+     "feedback": "Le vent arrache et transporte la terre : c’est un agent. La pente et l’absence de plantes sont des facteurs qui rendent le sol fragile.",
+     "points": 1
+    },
+    {
      "id": "svt-degradation-protection-sols-6",
      "niveau": 2,
      "kind": "choice",
@@ -4895,6 +6403,20 @@
      "answer": 2
     },
     {
+     "id": "svt-degradation-protection-sols-14",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Un terrain est partagé en trois parcelles. Chacune reçoit une culture différente, et les cultures changent de place chaque saison. Quelle pratique est décrite ?",
+     "options": [
+      "L’assolement",
+      "Le terrassement",
+      "Le paillage"
+     ],
+     "answer": 0,
+     "feedback": "L’assolement répartit les cultures entre les soles. Le terrassement coupe la pente, le paillage couvre le sol.",
+     "points": 2
+    },
+    {
      "id": "svt-degradation-protection-sols-10",
      "niveau": 3,
      "kind": "gap",
@@ -4928,6 +6450,19 @@
       "Installer des cordons de pierres selon les courbes de niveau : ils ralentissent l’eau.",
       "Pailler le sol en attendant la pousse des plantes : il n’est plus nu.",
       "On suit le résultat en observant les rigoles après chaque pluie."
+     ],
+     "points": 4
+    },
+    {
+     "id": "svt-degradation-protection-sols-15",
+     "niveau": 3,
+     "kind": "open",
+     "text": "Rédige un message de sensibilisation contre les cultures sur brûlis, avec une raison scientifique et une solution.",
+     "solution": [
+      "Le message s’adresse aux cultivateurs avec respect.",
+      "Raison : le feu détruit les débris qui forment l’humus et laisse le sol nu face à la pluie.",
+      "Solution : laisser les herbes coupées en paillage ou en faire du compost.",
+      "Exemple : « Ne brûlons plus nos herbes : posées au sol, elles le protègent et le nourrissent. »"
      ],
      "points": 4
     }
