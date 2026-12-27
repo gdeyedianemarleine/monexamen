@@ -1569,6 +1569,36 @@
       {
        "type": "attention",
        "text": "On ne devine pas l’origine d’une personne d’après une marque. Un motif a pu changer de sens ou être porté pour une autre raison."
+      },
+      {
+       "type": "tableau",
+       "title": "Les rôles des scarifications",
+       "rows": [
+        [
+         "Rôle",
+         "Explication"
+        ],
+        [
+         "identifier",
+         "indiquer un groupe, une famille"
+        ],
+        [
+         "marquer une étape",
+         "rappeler une initiation"
+        ],
+        [
+         "embellir",
+         "dessiner un motif jugé beau"
+        ],
+        [
+         "soigner ou protéger, selon la croyance",
+         "de petites incisions accompagnaient un remède traditionnel"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Ce rôle de soin appartient à la tradition. Il ne prouve pas l’efficacité du geste. En cas de maladie, on va au centre de santé."
       }
      ]
     },
