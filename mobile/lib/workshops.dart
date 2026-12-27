@@ -1,13 +1,14 @@
 import 'bank_sync.dart';
 import 'bank.dart' show BankPage;
-import 'dart:typed_data' show BytesBuilder;
+import 'dart:typed_data' show BytesBuilder, Uint8List;
 import 'dart:async';
 import 'dart:convert';
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
+import 'package:flutter/foundation.dart' show compute;
 import 'package:http/http.dart' as http;
 import 'package:shared_preferences/shared_preferences.dart';
 import 'api_config.dart';
+import 'asset_parse.dart';
 import 'design.dart';
 import 'main.dart' show Lesson, decodeLibrary;
 import 'offline_catalog.dart';
@@ -82,21 +83,29 @@ List<_Row> parseWorkshops(String raw, {bool fullPack = false}) {
   return rows;
 }
 
+List<_Row> _decode(Uint8List bytes) => parseWorkshops(utf8.decode(bytes));
+
 List<_Row>? _current;
+Future<List<_Row>>? _loading;
 Future<List<_Row>> workshopRows() async {
   if (bankPack != null) return bankPack!.workshops;
   if (_current != null) return _current!;
+  // Le catalogue, les examens et les jeux partagent la même lecture.
+  final rows = await (_loading ??= _load().whenComplete(() => _loading = null));
+  return _current ??= rows;
+}
+
+Future<List<_Row>> _load() async {
   final prefs = await SharedPreferences.getInstance();
   final raw = prefs.getString(_cache);
   if (raw != null) {
     try {
-      return _current = parseWorkshops(raw);
+      return await compute(parseWorkshops, raw);
     } catch (_) {
       await prefs.remove(_cache);
     }
   }
-  return _current =
-      parseWorkshops(await rootBundle.loadString('assets/workshops.json'));
+  return parseAsset('assets/workshops.json', _decode);
 }
 
 Future<List<_Row>> updateWorkshops(http.Client client) async {
@@ -110,7 +119,7 @@ Future<List<_Row>> updateWorkshops(http.Client client) async {
     bytes.add(chunk);
   }
   final raw = utf8.decode(bytes.takeBytes());
-  final rows = parseWorkshops(raw);
+  final rows = await compute(parseWorkshops, raw);
   final prefs = await SharedPreferences.getInstance();
   if (!await prefs.setString(_cache, raw))
     throw StateError('Stockage indisponible');

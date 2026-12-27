@@ -1,4 +1,5 @@
 import 'dart:convert';
+import 'dart:typed_data' show Uint8List;
 import 'series.dart' show bacSeries;
 
 /// Un livre = une matière et un niveau, en chapitres dans l’ordre du programme.
@@ -8,8 +9,11 @@ class Book {
   final String level, subject, title;
   final List<Chapter> chapters;
 
-  factory Book.parse(String raw) {
-    final d = jsonDecode(raw);
+  factory Book.parse(String raw) => Book._(jsonDecode(raw));
+  factory Book.decode(Uint8List bytes) =>
+      Book._(utf8.decoder.fuse(json.decoder).convert(bytes));
+
+  factory Book._(dynamic d) {
     _need(d is Map && d['schema'] == 1, 'schema');
     final level = _text(d['level'], 'level');
     _need(const {'BEPC', 'BAC'}.contains(level), 'level');
@@ -356,7 +360,8 @@ void _need(bool ok, String what) {
 /// Un guillemet ou une ponctuation double ne passe jamais seul à la ligne.
 String _text(dynamic v, String what) => _exact(v, what)
     .replaceAll('« ', '«\u00a0')
-    .replaceAllMapped(RegExp(r' (?=[»?!:;%])'), (_) => '\u00a0');
+    .replaceAll(_beforeMark, '\u00a0');
+final _beforeMark = RegExp(r' (?=[»?!:;%])');
 
 String _exact(dynamic v, String what) {
   _need(v is String && v.trim().isNotEmpty && v == v.trim(), what);

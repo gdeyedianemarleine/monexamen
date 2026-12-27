@@ -628,7 +628,7 @@ class _GamesHubState extends State<GamesHub> with _Session<GamesHub> {
     final exam = study.exam, series = study.series;
     if (exam.isEmpty) return;
     try {
-      final all = await loadLibrary();
+      final all = await loadLibrary(exam);
       if (!mounted || ended) return;
       setState(() => books = booksFor(all, exam, series));
     } catch (_) {
