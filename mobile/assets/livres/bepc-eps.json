@@ -358,7 +358,7 @@
      "id": "bepc-eps-preparation-4",
      "niveau": 1,
      "kind": "gap",
-     "text": "Quel mot désigne une suite de séances consacrées à une même activité sportive ?",
+     "text": "Quel mot de 5 lettres désigne une suite de séances consacrées à une même activité sportive ?",
      "points": 1,
      "answer": "cycle",
      "feedback": "Un cycle a un objectif, plusieurs séances et une évaluation."
@@ -1589,7 +1589,7 @@
      "id": "bepc-eps-gymnastique-4",
      "niveau": 1,
      "kind": "gap",
-     "text": "Comment appelle-t-on le passage entre deux éléments d’un enchaînement ?",
+     "text": "Comment appelle-t-on le passage entre deux éléments d’un enchaînement ? (7 lettres, commence par l)",
      "points": 1,
      "answer": "liaison",
      "feedback": "Une bonne liaison évite les arrêts inutiles."
