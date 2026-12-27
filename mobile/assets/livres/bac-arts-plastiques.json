@@ -242,6 +242,61 @@
        "text": "Un camaïeu n’est pas une image en noir et blanc : on peut le faire en bleu, en brun ou en vert."
       }
      ]
+    },
+    {
+     "title": "Pour aller plus loin",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "La couleur sert aussi à prévenir. Un support graphique sur le VIH, une affiche ou un dépliant, doit informer sans effrayer ni accuser."
+      },
+      {
+       "type": "tableau",
+       "title": "Du comportement au visuel",
+       "rows": [
+        [
+         "Comportement à risque",
+         "Message protecteur",
+         "Idée plastique"
+        ],
+        [
+         "rapport sexuel non protégé",
+         "se protéger",
+         "deux silhouettes sous un même parapluie"
+        ],
+        [
+         "lame ou seringue partagée",
+         "matériel à usage unique",
+         "une lame barrée, fond clair"
+        ],
+        [
+         "ne pas connaître son état",
+         "se faire dépister",
+         "une porte ouverte, lumière jaune"
+        ]
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Des compétences de vie qui protègent",
+       "items": [
+        "savoir dire non sans violence",
+        "résister à la pression du groupe",
+        "réfléchir avant de décider",
+        "demander de l’aide à une personne de confiance"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Choisir des couleurs justes",
+       "text": "Une affiche dit « Fais le test ». Le fond est noir, avec un crâne. Que proposer ?",
+       "items": [
+        "Le noir et le crâne associent le test à la mort : on a peur d’y aller.",
+        "On garde le ruban rouge, symbole connu de la lutte contre le sida.",
+        "On choisit un fond clair et une poignée de main : le test devient un geste de confiance."
+       ]
+      }
+     ]
     }
    ],
    "retenir": [
@@ -1107,6 +1162,100 @@
        "text": "Plus d’images ne signifie pas toujours un mouvement plus rapide. À cadence égale, c’est l’écart entre deux positions qui donne la vitesse."
       }
      ]
+    },
+    {
+     "title": "Pour aller plus loin",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Le cinéma et l’animation sont nés de la photographie. Voici comment on est passé de la chambre noire à l’image numérique."
+      },
+      {
+       "type": "tableau",
+       "title": "Les étapes de l’invention",
+       "rows": [
+        [
+         "Repère",
+         "Progrès"
+        ],
+        [
+         "chambre noire",
+         "une image renversée se forme par un petit trou"
+        ],
+        [
+         "vers 1827, Nicéphore Niépce",
+         "une des premières photographies conservées"
+        ],
+        [
+         "1839, daguerréotype de Louis Daguerre",
+         "une image nette, mais unique, sur plaque de métal"
+        ],
+        [
+         "vers 1840, William Henry Fox Talbot",
+         "un négatif qui permet plusieurs tirages"
+        ],
+        [
+         "1888, appareil Kodak de George Eastman",
+         "la photographie accessible aux amateurs"
+        ],
+        [
+         "fin du XXe siècle",
+         "le capteur numérique remplace peu à peu la pellicule"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Les organes d’un appareil",
+       "rows": [
+        [
+         "Organe",
+         "Rôle"
+        ],
+        [
+         "boîtier",
+         "protège la surface sensible de la lumière"
+        ],
+        [
+         "objectif",
+         "forme une image nette"
+        ],
+        [
+         "diaphragme",
+         "règle la quantité de lumière par la taille de son ouverture"
+        ],
+        [
+         "obturateur",
+         "règle la durée d’exposition"
+        ],
+        [
+         "capteur ou pellicule",
+         "enregistre l’image"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Réaliser une photographie",
+       "items": [
+        "Choisis le sujet et l’intention.",
+        "Cadre et place-toi par rapport à la lumière.",
+        "Règle la netteté, l’ouverture et la durée.",
+        "Déclenche sans bouger.",
+        "Développe et tire l’épreuve, ou transfère le fichier et retouche avec mesure."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Une image floue",
+       "text": "Un danseur photographié à 1/30 s est flou. Que changer ?",
+       "items": [
+        "Le danseur a bougé pendant l’exposition.",
+        "On choisit une durée plus courte, par exemple 1/500 s.",
+        "Il entre alors moins de lumière : on ouvre davantage le diaphragme."
+       ]
+      }
+     ]
     }
    ],
    "retenir": [
@@ -1132,6 +1281,10 @@
     {
      "mot": "Raccord",
      "sens": "Lien visuel ou sonore entre deux plans."
+    },
+    {
+     "mot": "Obturateur",
+     "sens": "Rideau qui laisse passer la lumière pendant une durée réglée."
     }
    ],
    "exercices": [
@@ -1221,6 +1374,20 @@
      ],
      "answer": 0,
      "feedback": "À chaque image, la voiture parcourt une distance plus petite : elle ralentit."
+    },
+    {
+     "id": "bac-ap-images-sequentielles-12",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel organe d’un appareil photographique règle la durée d’exposition ?",
+     "points": 2,
+     "options": [
+      "le diaphragme",
+      "l’obturateur",
+      "l’objectif"
+     ],
+     "answer": 1,
+     "feedback": "L’obturateur s’ouvre et se ferme. Le diaphragme règle la taille de l’ouverture, l’objectif forme l’image."
     },
     {
      "id": "bac-ap-images-sequentielles-9",
@@ -1330,20 +1497,24 @@
    "ateliers": [],
    "habiletes": [
     {
-     "verbe": "Analyser",
-     "contenu": "un produit selon sa forme et sa fonction"
+     "verbe": "Caractériser",
+     "contenu": "un produit manufacturé"
     },
     {
-     "verbe": "Représenter",
-     "contenu": "un objet pour le promouvoir honnêtement"
+     "verbe": "Démontrer",
+     "contenu": "ce que l’expression plastique apporte à sa vente"
     },
     {
-     "verbe": "Lire",
-     "contenu": "un plan de jardin"
+     "verbe": "Réaliser",
+     "contenu": "une maquette de présentation : design, étiquette, conditionnement"
     },
     {
-     "verbe": "Proposer",
-     "contenu": "un aménagement paysager adapté"
+     "verbe": "Caractériser",
+     "contenu": "l’architecture paysagère et ses apports"
+    },
+    {
+     "verbe": "Réaliser",
+     "contenu": "une composition paysagiste adaptée"
     }
    ],
    "situation": "Au lycée d’Odienné, un terrain vide de 600 m² sépare la cantine des salles. L’administration souhaite un jardin avec des bancs fabriqués par une entreprise locale. Tu dois présenter un modèle de banc et un plan. Quelles contraintes respecter pour que le lieu soit beau, utile et facile à entretenir ?",
@@ -1433,6 +1604,66 @@
       {
        "type": "attention",
        "text": "La publicité n’a pas le droit de tromper. Une promesse fausse abîme la confiance et peut être sanctionnée."
+      },
+      {
+       "type": "tableau",
+       "title": "Ce que l’art plastique apporte à la vente",
+       "rows": [
+        [
+         "Élément",
+         "Rôle"
+        ],
+        [
+         "design",
+         "une forme agréable et reconnaissable"
+        ],
+        [
+         "couleur",
+         "attirer, évoquer le goût ou l’usage"
+        ],
+        [
+         "logo",
+         "identifier la marque en un coup d’œil"
+        ],
+        [
+         "étiquette",
+         "nom, contenu, poids, date limite, fabricant"
+        ],
+        [
+         "conditionnement",
+         "protéger, transporter, donner envie"
+        ],
+        [
+         "affiche",
+         "faire connaître à un large public"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Réaliser une maquette de présentation",
+       "items": [
+        "Définis le produit, son public et son avantage.",
+        "Dessine l’emballage à plat, avec ses pattes de collage.",
+        "Place le nom et l’image sur la face principale.",
+        "Réserve une face aux informations utiles.",
+        "Découpe, plie, colle et observe la maquette à deux mètres."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Une boîte de savon au karité",
+       "text": "La boîte mesure 8 cm sur 6 cm, et 3 cm d’épaisseur. Quelles sont les dimensions de ses faces et que mettre dessus ?",
+       "items": [
+        "Deux grandes faces de 8 cm sur 6 cm : nom, dessin de noix de karité, composition.",
+        "Deux côtés de 8 cm sur 3 cm : slogan et mode d’emploi.",
+        "Deux côtés de 6 cm sur 3 cm : poids, date, fabricant.",
+        "Le brun et le crème évoquent la noix et la douceur."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Une belle étiquette ne remplace pas les informations de sécurité : elles doivent rester lisibles."
       }
      ]
     },
@@ -1520,6 +1751,101 @@
       {
        "type": "attention",
        "text": "Un petit arbre deviendra grand. Dessine son diamètre adulte pour éviter qu’il touche un mur ou un câble."
+      },
+      {
+       "type": "tableau",
+       "title": "Ce que le jardin apporte",
+       "rows": [
+        [
+         "À l’individu et au groupe",
+         "À l’environnement"
+        ],
+        [
+         "ombre et fraîcheur",
+         "sol protégé de l’érosion"
+        ],
+        [
+         "repos, jeu, rencontre",
+         "eau de pluie infiltrée"
+        ],
+        [
+         "calme et beauté",
+         "abri pour les oiseaux et les insectes"
+        ],
+        [
+         "fierté du quartier",
+         "poussière retenue par le feuillage"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Dessiner une composition paysagiste",
+       "items": [
+        "Trace le plan à l’échelle et marque le nord.",
+        "Dessine les chemins, puis les zones d’ombre.",
+        "Emploie un symbole par élément et écris la légende.",
+        "Varie les hauteurs : gazon, massifs, arbustes, arbres.",
+        "Ajoute une vue en couleurs, à hauteur d’œil."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pour aller plus loin",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Cadre de vie",
+       "text": "Tout ce qui entoure une personne au quotidien : logement, rues, services, bruit, air, espaces verts."
+      },
+      {
+       "type": "definition",
+       "title": "Plan d’urbanisation",
+       "text": "Dessin à l’échelle qui prévoit l’usage de chaque zone d’une ville : habitat, activités, voirie, équipements, espaces verts."
+      },
+      {
+       "type": "methode",
+       "title": "Lire un plan d’urbanisation",
+       "items": [
+        "Lis le titre, la date, l’échelle et l’orientation.",
+        "Étudie la légende : couleurs et symboles.",
+        "Suis la voirie : axes principaux et rues secondaires.",
+        "Repère les besoins essentiels : école, centre de santé, eau, marché, jardin public.",
+        "Cherche ce qui manque et propose une place."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "L’urbanisation et ses effets",
+       "rows": [
+        [
+         "Bien préparée",
+         "Mal préparée"
+        ],
+        [
+         "accès aux soins, à l’école, au transport",
+         "embouteillages, bruit"
+        ],
+        [
+         "emplois et loisirs",
+         "inondations quand les caniveaux manquent"
+        ],
+        [
+         "espaces verts, sécurité",
+         "logements précaires, perte des arbres"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Mesurer une distance",
+       "text": "Sur un plan au 1/5 000, 6 cm séparent l’école du centre de santé. Quelle est la distance réelle ?",
+       "items": [
+        "6 × 5 000 = 30 000 cm.",
+        "30 000 cm = 300 m.",
+        "Un élève peut s’y rendre à pied."
+       ]
       }
      ]
     }
@@ -1529,7 +1855,8 @@
     "On l’analyse par l’usage, l’ergonomie, la matière, l’esthétique et l’environnement.",
     "Une publicité met en avant un avantage vérifiable.",
     "Un jardin se conçoit à partir du terrain et des usagers.",
-    "On trace les circulations avant de placer les végétaux."
+    "On trace les circulations avant de placer les végétaux.",
+    "Design, couleur, logo, étiquette et conditionnement aident à vendre un produit."
    ],
    "glossaire": [
     {
@@ -1547,6 +1874,10 @@
     {
      "mot": "Mobilier urbain",
      "sens": "Bancs, lampadaires, poubelles et autres objets d’un espace public."
+    },
+    {
+     "mot": "Conditionnement",
+     "sens": "Emballage qui protège, présente et permet de transporter un produit."
     }
    ],
    "exercices": [
@@ -1597,6 +1928,15 @@
      "feedback": "Les chemins relient l’entrée et les usages. On place les végétaux ensuite."
     },
     {
+     "id": "bac-ap-design-paysage-13",
+     "niveau": 1,
+     "kind": "boolean",
+     "text": "Un sol planté d’arbres et de gazon aide à limiter l’érosion.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "Les racines retiennent la terre et le feuillage amortit la pluie."
+    },
+    {
      "id": "bac-ap-design-paysage-5",
      "niveau": 2,
      "kind": "gap",
@@ -1641,6 +1981,29 @@
      ],
      "answer": 1,
      "feedback": "On parle du confort et du geste de l’utilisateur."
+    },
+    {
+     "id": "bac-ap-design-paysage-12",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel élément d’un emballage identifie la marque en un coup d’œil ?",
+     "points": 2,
+     "options": [
+      "la date limite",
+      "le poids",
+      "le logo"
+     ],
+     "answer": 2,
+     "feedback": "Le logo est un signe simple et répété. Les deux autres mentions informent sur ce produit précis."
+    },
+    {
+     "id": "bac-ap-design-paysage-14",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Sur un plan au 1/2 000, une rue mesure 9 cm. Quelle est sa longueur réelle en mètres ?",
+     "points": 2,
+     "answer": "180",
+     "feedback": "9 × 2 000 = 18 000 cm, soit 180 m."
     },
     {
      "id": "bac-ap-design-paysage-9",
@@ -1751,20 +2114,28 @@
    "ateliers": [],
    "habiletes": [
     {
+     "verbe": "Expliquer",
+     "contenu": "statuaire et valeur socioculturelle"
+    },
+    {
      "verbe": "Décrire",
      "contenu": "les volumes et la composition d’une statue"
     },
     {
-     "verbe": "Expliquer",
-     "contenu": "les valeurs portées par la statuaire"
+     "verbe": "Réaliser",
+     "contenu": "un support pour préserver la statuaire"
     },
     {
-     "verbe": "Analyser",
-     "contenu": "la rencontre entre arts africains et cubisme"
+     "verbe": "Caractériser",
+     "contenu": "les trois périodes du cubisme"
     },
     {
-     "verbe": "Rédiger",
-     "contenu": "un cartel exact et respectueux"
+     "verbe": "Démontrer",
+     "contenu": "l’influence des arts africains sur le cubisme et l’art du XXe siècle"
+    },
+    {
+     "verbe": "Comparer",
+     "contenu": "une œuvre traditionnelle et une œuvre qui s’en inspire"
     }
    ],
    "situation": "Le Musée des Civilisations de Côte d’Ivoire, à Abidjan, accueille ta classe. Devant une statuette baoulé, un visiteur affirme : « La tête est trop grande, le sculpteur s’est trompé. » Comment lui répondre avec des arguments ?",
@@ -1875,6 +2246,31 @@
       {
        "type": "attention",
        "text": "Certains objets ou savoirs sont réservés à des initiés. On respecte ce silence : on ne photographie pas et on ne raconte pas tout sans autorisation."
+      },
+      {
+       "type": "definition",
+       "title": "Valeur socioculturelle",
+       "text": "Importance qu’une communauté donne à un objet parce qu’il transmet une croyance, une règle de vie, une mémoire ou une identité."
+      },
+      {
+       "type": "liste",
+       "title": "Pourquoi et comment préserver une statuaire",
+       "items": [
+        "Elle garde la mémoire de gestes, de croyances et de savoir-faire.",
+        "Elle attire des visiteurs et fait vivre des métiers.",
+        "On la protège des termites, de l’humidité, des chocs et du vol.",
+        "On refuse d’acheter une pièce ancienne sans origine connue."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Une affiche pour la statuaire",
+       "text": "Conçois un support graphique contre le vol de statues.",
+       "items": [
+        "Image : un socle vide, avec l’ombre de la statue disparue.",
+        "Texte : « Une statue volée, une mémoire effacée. »",
+        "Couleurs : fond ocre, ombre noire. Le vide au centre attire le regard et fait comprendre la perte."
+       ]
       }
      ]
     },
@@ -1929,6 +2325,159 @@
       {
        "type": "attention",
        "text": "Ne fais pas des arts africains un simple « brouillon » du cubisme. Ils ont leur histoire, leurs maîtres et leurs propres buts."
+      },
+      {
+       "type": "tableau",
+       "title": "Trois périodes du cubisme",
+       "rows": [
+        [
+         "Période",
+         "Caractères",
+         "Repère"
+        ],
+        [
+         "cézannienne, dite aussi négro-cézannienne, 1907-1909",
+         "volumes simplifiés, influence de Cézanne et des sculptures africaines",
+         "Les Demoiselles d’Avignon"
+        ],
+        [
+         "analytique, vers 1909-1912",
+         "objet éclaté en petites facettes, gris et bruns",
+         "portraits de Picasso et de Braque"
+        ],
+        [
+         "synthétique, vers 1912-1914",
+         "formes plus grandes, couleurs, papiers collés",
+         "Nature morte à la chaise cannée, Picasso (1912)"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Composer à la manière cubiste",
+       "items": [
+        "Choisis un objet et dessine-le de face, de profil et d’en haut.",
+        "Découpe ces dessins en facettes.",
+        "Recompose-les en faisant se chevaucher les points de vue.",
+        "Colle un morceau de journal ou de tissu.",
+        "Unifie avec deux ou trois teintes."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "L’influence des arts dits « primitifs »",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Au début du XXe siècle, on appelait « arts primitifs » les créations d’Afrique, d’Océanie et d’Amérique anciennes. Ce mot est contesté, car il laisse croire à un art inférieur. Emploie-le entre guillemets, en expliquant qu’il vient de cette époque."
+      },
+      {
+       "type": "tableau",
+       "title": "Ce que ces créations ont en commun",
+       "rows": [
+        [
+         "Trait",
+         "Précision"
+        ],
+        [
+         "matières naturelles",
+         "bois, terre, fibres, os, pigments"
+        ],
+        [
+         "formes stylisées",
+         "on garde l’essentiel, on ne copie pas l’apparence"
+        ],
+        [
+         "fonction",
+         "rituelle, sociale ou quotidienne"
+        ],
+        [
+         "force expressive",
+         "regard, posture, rythme des volumes"
+        ]
+       ]
+      },
+      {
+       "type": "definition",
+       "title": "Primitivisme",
+       "text": "Attitude d’artistes européens du XXe siècle qui s’inspirent de ces formes pour renouveler leur art. On cite Gauguin comme précurseur, puis Picasso, Modigliani et Brancusi."
+      },
+      {
+       "type": "exemple",
+       "title": "Une étude comparative",
+       "text": "Compare un masque africain au visage allongé et un portrait de Modigliani au cou très long et aux yeux en amande.",
+       "items": [
+        "Points communs : visage allongé, nez étiré, simplification.",
+        "Matière et volume : bois sculpté, contre peinture à l’huile sur toile.",
+        "Fonction : le masque agit dans une cérémonie ; le portrait est une œuvre personnelle, signée.",
+        "Conclusion : la forme circule, mais le sens et l’usage changent."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Ne parle jamais de « peuple primitif ». C’est le regard d’une époque que tu étudies, non la valeur d’une culture."
+      }
+     ]
+    },
+    {
+     "title": "Pour aller plus loin",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Le XXe siècle voit se multiplier les mouvements artistiques. Les deux guerres mondiales, les découvertes scientifiques, la société de consommation et les nouveaux médias poussent les artistes à remettre l’art en question."
+      },
+      {
+       "type": "tableau",
+       "title": "Six mouvements à reconnaître",
+       "rows": [
+        [
+         "Mouvement",
+         "Caractères",
+         "Repères"
+        ],
+        [
+         "surréalisme, à partir de 1924",
+         "rêve, hasard, rencontres étranges",
+         "Breton, Dalí, Magritte"
+        ],
+        [
+         "art informel, après 1945",
+         "geste, matière épaisse, pas de forme construite",
+         "Fautrier, Wols"
+        ],
+        [
+         "pop art, années 1950-1960",
+         "objets de consommation, vedettes, couleurs vives, séries",
+         "Warhol, Lichtenstein"
+        ],
+        [
+         "art conceptuel, années 1960",
+         "l’idée compte plus que l’objet",
+         "Kosuth"
+        ],
+        [
+         "Supports/Surfaces, vers 1970, France",
+         "toile sans châssis, matériaux montrés pour eux-mêmes",
+         "Viallat, Dezeuze"
+        ],
+        [
+         "graffiti art, à partir des années 1970",
+         "lettres et figures à la bombe dans la rue",
+         "Haring, Basquiat"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Créer à la manière du pop art",
+       "text": "Transforme un sachet d’eau en œuvre pop.",
+       "items": [
+        "Dessine le sachet en gros plan, avec un contour noir.",
+        "Répète-le quatre fois dans une grille.",
+        "Change les couleurs vives d’une case à l’autre.",
+        "La répétition fait réfléchir à la consommation et aux déchets."
+       ]
       }
      ]
     }
@@ -1938,7 +2487,9 @@
     "Les proportions d’une statue africaine expriment souvent un choix de sens.",
     "Une statue porte des valeurs esthétiques, religieuses, sociales, éducatives et historiques.",
     "Le cubisme s’est nourri de Cézanne, de l’art ibérique et de sculptures africaines.",
-    "Une influence se démontre par une œuvre vue, une date, un document."
+    "Une influence se démontre par une œuvre vue, une date, un document.",
+    "Le cubisme passe par trois périodes : cézannienne, analytique, synthétique.",
+    "Le mot « primitif » vient d’un regard ancien : on l’emploie avec des guillemets."
    ],
    "glossaire": [
     {
@@ -2052,6 +2603,20 @@
      "feedback": "Le calao apparaît dans de grandes sculptures liées au Poro."
     },
     {
+     "id": "bac-ap-statuaire-cubisme-12",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Une toile brune et grise montre un violon éclaté en dizaines de petites facettes. De quelle période du cubisme est-elle proche ?",
+     "points": 2,
+     "options": [
+      "analytique",
+      "synthétique",
+      "cézannienne"
+     ],
+     "answer": 0,
+     "feedback": "La période analytique fragmente l’objet et réduit la couleur. La période synthétique emploie de plus grandes formes et le collage."
+    },
+    {
      "id": "bac-ap-statuaire-cubisme-9",
      "niveau": 3,
      "kind": "choice",
@@ -2087,6 +2652,15 @@
       "Une cause unique simplifie trop l’histoire.",
       "De plus, les masques ont leurs propres fonctions, indépendantes de l’art européen."
      ]
+    },
+    {
+     "id": "bac-ap-statuaire-cubisme-13",
+     "niveau": 3,
+     "kind": "gap",
+     "text": "Picasso colle un morceau de toile cirée sur « Nature morte à la chaise cannée », en 1912. Quelle période du cubisme ce procédé annonce-t-il ? Réponds par un adjectif féminin.",
+     "points": 2,
+     "answer": "synthétique",
+     "feedback": "Le collage de matériaux réels caractérise la période synthétique, vers 1912-1914."
     }
    ],
    "evaluation": {
@@ -2159,12 +2733,16 @@
    "ateliers": [],
    "habiletes": [
     {
-     "verbe": "Situer",
+     "verbe": "Identifier",
      "contenu": "les grandes aires culturelles ivoiriennes"
     },
     {
-     "verbe": "Associer",
-     "contenu": "des productions à leur contexte"
+     "verbe": "Caractériser",
+     "contenu": "les productions plastiques de chaque aire"
+    },
+    {
+     "verbe": "Réaliser",
+     "contenu": "un dépliant touristique sur une aire"
     },
     {
      "verbe": "Présenter",
@@ -2349,6 +2927,63 @@
        "text": "« Traditionnel » et « moderne » ne veulent pas dire « ancien » et « meilleur ». Des artisans actuels renouvellent des formes héritées, et des artistes modernes utilisent des matériaux anciens."
       }
      ]
+    },
+    {
+     "title": "Caractériser les productions et créer un dépliant touristique",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Des traits souvent relevés",
+       "rows": [
+        [
+         "Aire",
+         "Traits plastiques fréquents"
+        ],
+        [
+         "akan",
+         "surfaces lisses, visages calmes, travail de l’or et du laiton"
+        ],
+        [
+         "krou",
+         "volumes puissants, éléments saillants sur certains masques"
+        ],
+        [
+         "mandé",
+         "masques dan au visage ovale et poli, masques gouro élégants et colorés"
+        ],
+        [
+         "gour",
+         "figures élancées, animaux emblématiques, tissus et toiles peints"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Ce sont des tendances, pas des règles. Une même aire réunit des styles très différents."
+      },
+      {
+       "type": "methode",
+       "title": "Réaliser un dépliant touristique",
+       "items": [
+        "Choisis une aire et une ville de départ.",
+        "Sélectionne trois points d’intérêt : un artisanat, une fête publique, un paysage.",
+        "Vérifie les noms, les lieux et les dates.",
+        "Place une petite carte, une image par volet et un texte de quatre lignes au plus.",
+        "Ajoute une règle de respect pour les visiteurs."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Organiser un dépliant sur l’aire gour",
+       "text": "Répartis le contenu sur trois volets, donc six faces.",
+       "items": [
+        "Couverture : « Le pays sénoufo » et le dessin d’un calao.",
+        "Intérieur : les toiles de Fakaha ; les tisserands de Waraniéné ; la musique du balafon.",
+        "Rabat : carte simple au départ de Korhogo.",
+        "Dos : « Demandez l’accord avant de photographier » et le contact du club."
+       ]
+      }
+     ]
     }
    ],
    "retenir": [
@@ -2469,6 +3104,20 @@
      ],
      "answer": 0,
      "feedback": "Ces artistes d’Abidjan ont cherché des matériaux locaux pour renouveler la peinture."
+    },
+    {
+     "id": "bac-ap-aires-culturelles-12",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Tu prépares un dépliant sur l’aire gour. Quel point d’intérêt y a sa place ?",
+     "points": 2,
+     "options": [
+      "les masques dan de la région de Man",
+      "les toiles peintes de Fakaha",
+      "les bijoux d’un orfèvre baoulé"
+     ],
+     "answer": 1,
+     "feedback": "Fakaha se trouve près de Korhogo, en pays sénoufo. Les Dan relèvent de l’aire mandé et les Baoulé de l’aire akan."
     },
     {
      "id": "bac-ap-aires-culturelles-9",

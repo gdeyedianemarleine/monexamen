@@ -32,6 +32,10 @@
     {
      "verbe": "Choisir",
      "contenu": "des couleurs au service d’un message"
+    },
+    {
+     "verbe": "Classer",
+     "contenu": "écritoires, supports, colorants et liants"
     }
    ],
    "situation": "Le club santé de ton collège, à Daloa, prépare une affiche sur le lavage des mains. Trois élèves veulent du rouge, deux veulent du bleu, un autre veut toutes les couleurs. Comment choisir des couleurs que le public comprendra et qui se verront de loin ?",
@@ -190,6 +194,88 @@
        "text": "N’écris pas « le noir signifie toujours la mort ». Écris « sur cette affiche, le noir peut évoquer… car… »."
       }
      ]
+    },
+    {
+     "title": "S’entraîner à l’épreuve et préparer son matériel",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Un format courant d’épreuve, en 1 h 30",
+       "rows": [
+        [
+         "Partie",
+         "Travail",
+         "Points"
+        ],
+        [
+         "théorie",
+         "quatre questions courtes sur les notions",
+         "8"
+        ],
+        [
+         "production plastique",
+         "une œuvre sur le sujet donné",
+         "12"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Quatre familles de matériel",
+       "rows": [
+        [
+         "Famille",
+         "Rôle",
+         "Exemples"
+        ],
+        [
+         "écritoires",
+         "tracer, peindre",
+         "crayon, pinceau, plume, fusain"
+        ],
+        [
+         "supports",
+         "recevoir l’œuvre",
+         "papier, toile, carton, bois"
+        ],
+        [
+         "colorants",
+         "donner la couleur",
+         "pigment, gouache, encre, kaolin"
+        ],
+        [
+         "liants",
+         "faire tenir le pigment",
+         "eau gommée, colle, huile, jaune d’œuf"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Réussir la production plastique",
+       "items": [
+        "Lis le sujet et trace le cadre aux dimensions demandées, par exemple 18 cm sur 24 cm.",
+        "Fais deux petits croquis et choisis le plus clair.",
+        "Dessine légèrement les grandes masses.",
+        "Pose les couleurs claires, puis les foncées.",
+        "Nettoie les bords et vérifie l’effet à distance."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Classer son matériel",
+       "text": "Tu peins sur une planche, avec un pinceau et un mélange de charbon pilé et de colle. Classe ces éléments.",
+       "items": [
+        "La planche reçoit la peinture : c’est le support.",
+        "Le pinceau sert à peindre : c’est l’écritoire.",
+        "Le charbon colore : c’est le colorant. La colle le fixe : c’est le liant."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Suis toujours les dimensions, la technique et le barème écrits sur ton sujet : ils peuvent changer."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -265,6 +351,20 @@
      "points": 1,
      "answer": 0,
      "feedback": "Le blanc augmente la clarté : il modifie la valeur de la couleur."
+    },
+    {
+     "id": "bepc-ap-couleurs-12",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "On mélange de la terre rouge et de la colle pour peindre un pagne. Quel élément est le liant ?",
+     "points": 1,
+     "options": [
+      "le pagne",
+      "la colle",
+      "la terre rouge"
+     ],
+     "answer": 1,
+     "feedback": "Le liant fait tenir le pigment sur le support. Ici, la terre donne la couleur et le pagne reçoit la peinture."
     },
     {
      "id": "bepc-ap-couleurs-5",
@@ -406,12 +506,16 @@
    "ateliers": [],
    "habiletes": [
     {
-     "verbe": "Nommer",
-     "contenu": "les éléments d’une planche de bande dessinée"
+     "verbe": "Caractériser",
+     "contenu": "une bande dessinée : planche, vignettes, plans, bulles, récit"
     },
     {
-     "verbe": "Choisir",
-     "contenu": "un plan et un angle de vue"
+     "verbe": "Expliquer",
+     "contenu": "les étapes de sa réalisation"
+    },
+    {
+     "verbe": "Expliquer",
+     "contenu": "la polysémie de l’image et le rôle du texte"
     },
     {
      "verbe": "Distinguer",
@@ -419,7 +523,7 @@
     },
     {
      "verbe": "Réaliser",
-     "contenu": "une courte bande dessinée"
+     "contenu": "une bande dessinée qui dénonce un fait social"
     }
    ],
    "situation": "Le journal du collège de Bondoukou réserve une demi-page à une histoire sans paroles inutiles : un élève trouve un téléphone dans la cour et le rend. Tu disposes de quatre cases. Que montrer, que dire et que laisser deviner ?",
@@ -589,6 +693,67 @@
         ],
         "cycle": false
        }
+      },
+      {
+       "type": "definition",
+       "title": "Polysémie de l’image",
+       "text": "Une image seule peut avoir plusieurs sens. Le texte aide le lecteur à en choisir un : il réduit la polysémie."
+      },
+      {
+       "type": "p",
+       "text": "Le chemin inverse existe aussi. Quand tu lis « une cour pleine de rires », tu vois une scène dans ta tête : le message verbal crée une image mentale."
+      },
+      {
+       "type": "exemple",
+       "title": "Une image, deux sens",
+       "text": "Une photo montre un homme qui court, un sac à la main. Écris deux légendes qui changent le sens.",
+       "items": [
+        "Légende 1 : « Il va manquer son car. » L’homme devient un voyageur pressé.",
+        "Légende 2 : « Il rapporte le sac oublié par une cliente. » L’homme devient honnête et serviable.",
+        "L’image n’a pas changé : c’est le texte qui a orienté la lecture."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Réaliser une bande dessinée qui dénonce",
+     "blocks": [
+      {
+       "type": "methode",
+       "title": "Du projet à la planche",
+       "items": [
+        "Synopsis : raconte l’histoire en trois ou quatre phrases.",
+        "Découpage : décris chaque vignette, avec son plan et ses paroles.",
+        "Mise en page : trace les cases et réserve la place des bulles.",
+        "Crayonné : dessine légèrement au crayon.",
+        "Encrage : repasse à l’encre, puis gomme.",
+        "Coloriage et lettrage : pose les couleurs, écris les textes lisiblement."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Dénoncer l’alcool chez les jeunes",
+       "text": "Prépare le synopsis et le découpage d’une planche de quatre vignettes.",
+       "items": [
+        "Synopsis : Loba accepte un verre avant de conduire une moto. Son amie prend les clés et appelle un aîné. Loba rentre à pied, en vie.",
+        "Vignette 1, plan moyen : des jeunes tendent un verre à Loba.",
+        "Vignette 2, gros plan : la main de Loba cherche la clé, l’image est floue.",
+        "Vignette 3, plan rapproché : « Tu as bu, je garde la clé. »",
+        "Vignette 4, plan général : les deux amis marchent ; la moto reste garée."
+       ]
+      },
+      {
+       "type": "liste",
+       "title": "Dénoncer sans blesser",
+       "items": [
+        "Montre la conséquence et une solution, pas seulement la faute.",
+        "Ne donne ni vrai nom ni visage reconnaissable.",
+        "N’affiche pas de marque et ne rends pas le produit attirant."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "N’encre pas avant d’avoir placé les bulles : un texte trop long cacherait le dessin."
       }
      ]
     }
@@ -598,7 +763,9 @@
     "La bulle fait parler un personnage, le cartouche fait parler le narrateur.",
     "Le gros plan montre un détail, le plan général situe le décor.",
     "La plongée regarde d’en haut, la contre-plongée d’en bas.",
-    "L’ancrage précise l’image, le relais ajoute une information."
+    "L’ancrage précise l’image, le relais ajoute une information.",
+    "Synopsis, découpage, mise en page, crayonné, encrage, coloriage : c’est l’ordre de travail.",
+    "L’image a plusieurs sens ; le texte réduit cette polysémie."
    ],
    "glossaire": [
     {
@@ -616,6 +783,14 @@
     {
      "mot": "Onomatopée",
      "sens": "Mot qui imite un son."
+    },
+    {
+     "mot": "Synopsis",
+     "sens": "Résumé court de l’histoire avant le dessin."
+    },
+    {
+     "mot": "Polysémie",
+     "sens": "Fait d’avoir plusieurs sens."
     }
    ],
    "exercices": [
@@ -712,6 +887,29 @@
      "feedback": "Vu d’en haut, un sujet paraît plus petit. La contre-plongée le grandirait."
     },
     {
+     "id": "bepc-ap-bande-dessinee-12",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Dans la réalisation d’une bande dessinée, quelle étape vient juste après le crayonné ?",
+     "points": 2,
+     "options": [
+      "le synopsis",
+      "le découpage",
+      "l’encrage"
+     ],
+     "answer": 2,
+     "feedback": "On repasse à l’encre ce que l’on a dessiné au crayon. Le synopsis et le découpage se font avant tout dessin."
+    },
+    {
+     "id": "bepc-ap-bande-dessinee-13",
+     "niveau": 2,
+     "kind": "gap",
+     "text": "Comment nomme-t-on le fait qu’une image puisse avoir plusieurs sens ?",
+     "points": 2,
+     "answer": "polysémie",
+     "feedback": "« Poly- » signifie « plusieurs ». Une légende peut réduire cette polysémie."
+    },
+    {
      "id": "bepc-ap-bande-dessinee-9",
      "niveau": 3,
      "kind": "choice",
@@ -802,20 +1000,24 @@
    "ateliers": [],
    "habiletes": [
     {
-     "verbe": "Décrire",
-     "contenu": "un dépliant et ses volets"
+     "verbe": "Présenter",
+     "contenu": "un dépliant : faces, volets, format"
     },
     {
      "verbe": "Calculer",
      "contenu": "la largeur d’un volet"
     },
     {
-     "verbe": "Organiser",
-     "contenu": "textes et images sur les pages"
+     "verbe": "Expliquer",
+     "contenu": "le procédé : thème, choix des images et textes, disposition"
     },
     {
-     "verbe": "Vérifier",
-     "contenu": "la lisibilité et l’ordre de lecture"
+     "verbe": "Identifier",
+     "contenu": "des règles qui limitent les conflits armés"
+    },
+    {
+     "verbe": "Réaliser",
+     "contenu": "un dépliant de sensibilisation lisible et soigné"
     }
    ],
    "situation": "À San-Pédro, l’infirmerie de ton collège veut distribuer un document qui tient dans la poche et explique comment éviter le paludisme. Une seule feuille A4, imprimée des deux côtés, doit suffire. Comment la plier et où placer chaque information ?",
@@ -880,6 +1082,31 @@
       {
        "type": "attention",
        "text": "Deux plis donnent trois volets et six pages, pas trois pages. N’oublie pas le verso."
+      },
+      {
+       "type": "tableau",
+       "title": "Choisir le format",
+       "rows": [
+        [
+         "Format",
+         "Position de la feuille",
+         "Usage"
+        ],
+        [
+         "portrait",
+         "le grand côté est vertical",
+         "textes en colonnes, affiche debout"
+        ],
+        [
+         "paysage",
+         "le grand côté est horizontal",
+         "dépliant à trois volets, carte"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Sur un dépliant à trois volets, nomme les six faces avec les lettres A à F avant d’écrire. Tu sais ainsi où se trouvent la couverture, l’intérieur et le dos."
       }
      ]
     },
@@ -979,6 +1206,65 @@
        }
       }
      ]
+    },
+    {
+     "title": "Un dépliant sur les règles de la guerre",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Droit international humanitaire",
+       "text": "Ensemble de règles qui limitent la violence dans les conflits armés et protègent les personnes qui ne combattent pas ou ne combattent plus."
+      },
+      {
+       "type": "tableau",
+       "title": "Des règles à illustrer",
+       "rows": [
+        [
+         "Règle",
+         "Idée d’image"
+        ],
+        [
+         "ne pas attaquer les civils",
+         "une famille à l’abri d’un bouclier"
+        ],
+        [
+         "soigner les blessés et respecter les prisonniers",
+         "une main tendue, un bandage"
+        ],
+        [
+         "ne pas employer de mines antipersonnel",
+         "une mine barrée dans l’herbe"
+        ],
+        [
+         "ne pas enrôler d’enfants",
+         "une arme barrée, un cahier ouvert"
+        ],
+        [
+         "épargner les hôpitaux et les réserves d’eau",
+         "un puits et une croix entourés d’un cercle"
+        ],
+        [
+         "protéger les agents humanitaires, interdire la prise d’otages",
+         "un véhicule de secours qui passe"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Répartir le contenu",
+       "text": "Répartis ce thème sur un dépliant à trois volets, donc six faces.",
+       "items": [
+        "A, couverture : le titre « Même la guerre a des règles » et une image forte.",
+        "B, C et D, intérieur : les personnes protégées ; les armes interdites ; les lieux à épargner.",
+        "E, rabat : le cas des enfants, avec une phrase courte.",
+        "F, dos : le nom du club et une phrase d’appel : « Fais connaître ces règles. »"
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Ne montre pas de vraies victimes. Un symbole clair informe mieux qu’une image choquante."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -986,7 +1272,9 @@
     "Volets = plis + 1, et chaque volet a deux pages.",
     "Une feuille A4 en trois volets donne des volets de 9,9 cm.",
     "Un volet porte une idée, un titre et une image utile.",
-    "On teste toujours une maquette pliée."
+    "On teste toujours une maquette pliée.",
+    "Portrait : grand côté vertical. Paysage : grand côté horizontal.",
+    "Le droit international humanitaire protège notamment les civils, les blessés et les prisonniers."
    ],
    "glossaire": [
     {
@@ -1049,6 +1337,20 @@
      "feedback": "Chaque volet a deux faces : 4 × 2 = 8 pages."
     },
     {
+     "id": "bepc-ap-depliant-12",
+     "niveau": 1,
+     "kind": "choice",
+     "text": "Une feuille est posée avec son grand côté à l’horizontale. Quel est ce format ?",
+     "points": 1,
+     "options": [
+      "paysage",
+      "portrait",
+      "volet"
+     ],
+     "answer": 0,
+     "feedback": "Un paysage s’étend en largeur. En format portrait, le grand côté est vertical."
+    },
+    {
      "id": "bepc-ap-depliant-5",
      "niveau": 2,
      "kind": "gap",
@@ -1094,6 +1396,20 @@
      ],
      "answer": 0,
      "feedback": "En pliant l’essai, on découvre les pages mal placées avant de réaliser la version finale."
+    },
+    {
+     "id": "bepc-ap-depliant-13",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quelle image respecte le mieux une victime de guerre dans un dépliant scolaire ?",
+     "points": 2,
+     "options": [
+      "la photo nette du visage d’un blessé avec son nom",
+      "le dessin d’une main soignant un bras",
+      "un combattant présenté en héros"
+     ],
+     "answer": 1,
+     "feedback": "Le dessin transmet la règle « soigner les blessés » sans exposer une vraie personne ni glorifier le combat."
     },
     {
      "id": "bepc-ap-depliant-9",
@@ -1181,20 +1497,24 @@
    "ateliers": [],
    "habiletes": [
     {
-     "verbe": "Décrire",
-     "contenu": "des pratiques de beauté corporelle"
+     "verbe": "Identifier",
+     "contenu": "des pratiques de beauté corporelle et leurs risques"
     },
     {
      "verbe": "Expliquer",
-     "contenu": "les fonctions traditionnelles des scarifications"
+     "contenu": "les rôles des scarifications : identifier, embellir, soigner ou protéger selon les croyances"
     },
     {
-     "verbe": "Identifier",
-     "contenu": "des métiers d’artisanat ivoiriens"
+     "verbe": "Distinguer",
+     "contenu": "art et artisanat d’art"
     },
     {
      "verbe": "Montrer",
-     "contenu": "le lien entre artisanat et emploi"
+     "contenu": "le lien entre artisanat d’art et emploi"
+    },
+    {
+     "verbe": "Réaliser",
+     "contenu": "un projet ou un support de promotion"
     }
    ],
    "situation": "Au musée, Affoué observe une statuette de bois. Son visage porte de petits reliefs réguliers et sa coiffure est finement gravée. « Est-ce un simple décor ? » demande un camarade. À côté, un sculpteur explique qu’il vit de son métier. Que raconte le corps orné, et comment l’art peut-il faire vivre un artisan ?",
@@ -1249,6 +1569,36 @@
       {
        "type": "attention",
        "text": "On ne devine pas l’origine d’une personne d’après une marque. Un motif a pu changer de sens ou être porté pour une autre raison."
+      },
+      {
+       "type": "tableau",
+       "title": "Les rôles des scarifications",
+       "rows": [
+        [
+         "Rôle",
+         "Explication"
+        ],
+        [
+         "identifier",
+         "indiquer un groupe, une famille"
+        ],
+        [
+         "marquer une étape",
+         "rappeler une initiation"
+        ],
+        [
+         "embellir",
+         "dessiner un motif jugé beau"
+        ],
+        [
+         "soigner ou protéger, selon la croyance",
+         "de petites incisions accompagnaient un remède traditionnel"
+        ]
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Ce rôle de soin appartient à la tradition. Il ne prouve pas l’efficacité du geste. En cas de maladie, on va au centre de santé."
       }
      ]
     },
@@ -1263,6 +1613,51 @@
        "type": "propriete",
        "title": "Un risque réel",
        "text": "Une lame non stérile ou partagée peut transmettre le tétanos, l’hépatite B ou le VIH et provoquer une infection."
+      },
+      {
+       "type": "tableau",
+       "title": "Des pratiques et leurs risques",
+       "rows": [
+        [
+         "Pratique",
+         "Risque possible",
+         "Précaution"
+        ],
+        [
+         "maquillage",
+         "allergie, irritation",
+         "produit personnel, essai sur une petite zone"
+        ],
+        [
+         "teinture des cheveux",
+         "brûlure, allergie",
+         "respecter le mode d’emploi, faire un test"
+        ],
+        [
+         "épilation, manucure, pédicure",
+         "coupure, infection",
+         "outils propres et personnels"
+        ],
+        [
+         "produits qui éclaircissent la peau",
+         "peau fragilisée, taches, maladies",
+         "ne pas les utiliser sans avis médical"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Une incision profonde peut aussi provoquer une hémorragie, c’est-à-dire un saignement abondant."
+      },
+      {
+       "type": "exemple",
+       "title": "Concevoir une affiche qui alerte",
+       "text": "Propose une image et un texte pour alerter sur les produits qui éclaircissent la peau.",
+       "items": [
+        "Image : un tube dont le bouchon a la forme d’un point d’exclamation.",
+        "Texte : « Ma peau me protège. Je la protège. »",
+        "Le message défend la santé sans se moquer de ceux qui utilisent ces produits."
+       ]
       },
       {
        "type": "liste",
@@ -1365,6 +1760,94 @@
        ]
       }
      ]
+    },
+    {
+     "title": "Art ou artisanat d’art ?",
+     "blocks": [
+      {
+       "type": "tableau",
+       "title": "Comparer deux démarches",
+       "rows": [
+        [
+         "Critère",
+         "Œuvre d’art",
+         "Artisanat d’art"
+        ],
+        [
+         "but premier",
+         "exprimer une idée, une émotion",
+         "créer un objet beau et utile"
+        ],
+        [
+         "exemplaires",
+         "le plus souvent unique",
+         "petite série, chaque pièce faite à la main"
+        ],
+        [
+         "exemple",
+         "une sculpture exposée",
+         "un tabouret sculpté, un bijou, un pagne tissé"
+        ]
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Des métiers où l’on crée",
+       "rows": [
+        [
+         "Métier",
+         "Création",
+         "Compétence"
+        ],
+        [
+         "ébéniste",
+         "meubles décorés",
+         "dessin, travail du bois"
+        ],
+        [
+         "styliste, couturière",
+         "vêtements",
+         "choix des couleurs et des formes"
+        ],
+        [
+         "coiffeur",
+         "coiffures tressées",
+         "rythme, symétrie"
+        ],
+        [
+         "bijoutier",
+         "parures",
+         "travail du métal et des perles"
+        ]
+       ]
+      },
+      {
+       "type": "methode",
+       "title": "Monter un projet de création artisanale",
+       "items": [
+        "Choisis un objet et le besoin auquel il répond.",
+        "Dessine-le de face et de côté, avec ses dimensions.",
+        "Liste les matières et les outils.",
+        "Prévois les étapes, le temps et le coût.",
+        "Réalise un essai, puis corrige."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un projet de porte-clés",
+       "text": "Tu veux créer un porte-clés en bois à motif akan. Prépare le projet.",
+       "items": [
+        "Besoin : un souvenir léger pour les visiteurs.",
+        "Dessin : un disque de 4 cm, avec un trou de 4 mm et un motif gravé simple.",
+        "Matières et outils : chute de bois, papier de verre, gouge, anneau, vernis.",
+        "Étapes : tracer, découper, poncer, graver, vernir, poser l’anneau."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "La frontière n’est pas fixe. Un objet artisanal peut devenir une œuvre exposée dans un musée."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -1372,7 +1855,8 @@
     "La scarification est une marque durable qui a pu identifier, embellir ou signaler une étape de vie.",
     "Une lame partagée ou non stérile est dangereuse : on reprend les motifs sur papier, tissu ou argile.",
     "L’artisan possède un savoir-faire et crée des objets, du revenu et du patrimoine.",
-    "On décrit une culture sans la juger et sans généraliser."
+    "On décrit une culture sans la juger et sans généraliser.",
+    "L’artisanat d’art crée des objets beaux et utiles, faits à la main en petite série."
    ],
    "glossaire": [
     {
@@ -1487,6 +1971,29 @@
      "feedback": "Le transporteur ne fabrique pas l’objet, mais son activité dépend de l’atelier."
     },
     {
+     "id": "bepc-ap-corps-artisanat-12",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Lequel de ces travaux relève surtout de l’artisanat d’art ?",
+     "points": 2,
+     "options": [
+      "des seaux moulés en usine",
+      "un tableau unique qui exprime la colère du peintre",
+      "des tabourets sculptés à la main"
+     ],
+     "answer": 2,
+     "feedback": "Le tabouret est utile, beau et fait à la main. Le seau est industriel, et le tableau vise d’abord l’expression."
+    },
+    {
+     "id": "bepc-ap-corps-artisanat-13",
+     "niveau": 2,
+     "kind": "boolean",
+     "text": "Une pédicure faite avec des outils non désinfectés peut transmettre une infection.",
+     "points": 1,
+     "answer": 0,
+     "feedback": "Une petite coupure suffit à faire entrer des microbes. Les outils doivent être propres et, si possible, personnels."
+    },
+    {
      "id": "bepc-ap-corps-artisanat-9",
      "niveau": 3,
      "kind": "gap",
@@ -1577,20 +2084,24 @@
    "ateliers": [],
    "habiletes": [
     {
-     "verbe": "Citer",
-     "contenu": "des équipements socioculturels et leur fonction"
+     "verbe": "Identifier",
+     "contenu": "des équipements socioculturels, leur utilité et leurs valeurs"
     },
     {
      "verbe": "Lire",
      "contenu": "un plan simple à l’échelle"
     },
     {
-     "verbe": "Identifier",
-     "contenu": "des causes de pollution et de gaspillage de l’eau"
+     "verbe": "Expliquer",
+     "contenu": "l’importance de l’eau dans la vie et l’économie"
     },
     {
-     "verbe": "Concevoir",
-     "contenu": "une affiche de sensibilisation"
+     "verbe": "Identifier",
+     "contenu": "des causes de pollution et de gaspillage"
+    },
+    {
+     "verbe": "Réaliser",
+     "contenu": "une affiche ou des images séquentielles de sensibilisation"
     }
    ],
    "situation": "La maison des jeunes d’Aboisso vient d’être repeinte. Près de la cour, un robinet goutte toute la journée et des sachets bouchent le caniveau. Le responsable te propose un mur pour une affiche. Où la placer et que dessiner pour que les gestes changent vraiment ?",
@@ -1665,6 +2176,29 @@
       {
        "type": "attention",
        "text": "Un bel équipement mal entretenu ou inaccessible ne remplit pas son rôle. La beauté ne remplace pas l’usage."
+      },
+      {
+       "type": "p",
+       "text": "Dans un programme immobilier, on ne construit pas seulement des logements. Un terrain de sport, une bibliothèque ou un foyer permet aux habitants de se rencontrer, d’apprendre et d’éviter l’ennui."
+      },
+      {
+       "type": "liste",
+       "title": "Les valeurs d’un équipement commun",
+       "items": [
+        "le respect du bien commun : il appartient à tous, donc chacun le protège",
+        "le partage : horaires et règles sont les mêmes pour tous",
+        "la solidarité : on aide les plus jeunes et les personnes handicapées"
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Une création pour protéger un lieu",
+       "text": "Des bancs du foyer sont couverts de graffitis. Propose une création plastique qui protège ce lieu.",
+       "items": [
+        "On peint une fresque avec les usagers sur le mur le plus visible.",
+        "On y écrit : « Ce banc est à nous tous. »",
+        "Ceux qui ont participé auront envie de défendre leur travail."
+       ]
       }
      ]
     },
@@ -1674,6 +2208,32 @@
       {
        "type": "p",
        "text": "L’eau douce sert à boire, cuisiner, se laver, cultiver. Elle peut manquer en quantité ou devenir impropre à cause des pollutions."
+      },
+      {
+       "type": "tableau",
+       "title": "L’eau fait vivre l’économie",
+       "rows": [
+        [
+         "Activité",
+         "Usage de l’eau"
+        ],
+        [
+         "agriculture",
+         "arroser les cultures"
+        ],
+        [
+         "élevage",
+         "abreuver les animaux"
+        ],
+        [
+         "industrie",
+         "fabriquer des boissons, du savon"
+        ],
+        [
+         "transport",
+         "faire circuler pinasses et bateaux"
+        ]
+       ]
       },
       {
        "type": "tableau",
@@ -1781,6 +2341,42 @@
        "text": "Une affiche contre les déchets, collée n’importe où puis arrachée, devient un déchet. Demande l’autorisation et retire-la après la campagne."
       }
      ]
+    },
+    {
+     "title": "Sensibiliser par des images séquentielles",
+     "blocks": [
+      {
+       "type": "definition",
+       "title": "Images séquentielles",
+       "text": "Suite ordonnée d’images qui raconte une action ou montre un changement."
+      },
+      {
+       "type": "methode",
+       "title": "Créer trois images sur l’eau",
+       "items": [
+        "Image 1 : le problème, avec un lieu reconnaissable.",
+        "Image 2 : le geste qui change la situation.",
+        "Image 3 : le résultat, vu du même endroit.",
+        "Garde le même cadre et un repère fixe, comme un arbre.",
+        "Réduis le texte à une phrase au plus."
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Un puits en trois images",
+       "text": "Raconte en trois images la protection d’un puits.",
+       "items": [
+        "Image 1 : un puits ouvert, des sachets autour, une chèvre qui s’approche.",
+        "Image 2 : des élèves posent un couvercle et une clôture.",
+        "Image 3 : le même puits, propre ; une femme remplit un seau.",
+        "Le puits, au centre des trois images, sert de repère."
+       ]
+      },
+      {
+       "type": "attention",
+       "text": "Si tu changes de lieu et de personnages à chaque image, le lecteur ne comprend plus la suite."
+      }
+     ]
     }
    ],
    "retenir": [
@@ -1788,7 +2384,8 @@
     "Un bon aménagement part des besoins des usagers.",
     "À l’échelle 1/100, 1 cm représente 1 m.",
     "On protège l’eau en évitant le gaspillage et la pollution.",
-    "Une affiche demande un seul geste, au bon endroit, avec un titre lisible."
+    "Une affiche demande un seul geste, au bon endroit, avec un titre lisible.",
+    "L’eau sert aussi à l’agriculture, à l’élevage, à l’industrie et au transport."
    ],
    "glossaire": [
     {
@@ -1902,6 +2499,20 @@
      "feedback": "Lire demande de la lumière et du calme."
     },
     {
+     "id": "bepc-ap-eau-equipements-12",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Pour montrer le nettoyage d’une berge en trois images, que faut-il garder d’une image à l’autre ?",
+     "points": 2,
+     "options": [
+      "le même point de vue sur la berge",
+      "les mêmes déchets au même endroit jusqu’à la fin",
+      "le même slogan long"
+     ],
+     "answer": 0,
+     "feedback": "Le cadre fixe permet de comparer. Si les déchets restaient, le changement ne se verrait pas."
+    },
+    {
      "id": "bepc-ap-eau-equipements-9",
      "niveau": 3,
      "kind": "gap",
@@ -1993,20 +2604,24 @@
    "ateliers": [],
    "habiletes": [
     {
-     "verbe": "Décrire",
-     "contenu": "les formes d’une sculpture africaine"
+     "verbe": "Caractériser",
+     "contenu": "des sculptures africaines, le cubisme et l’art abstrait"
+    },
+    {
+     "verbe": "Comparer",
+     "contenu": "points communs et différences entre ces arts"
     },
     {
      "verbe": "Expliquer",
-     "contenu": "la rencontre entre arts africains et cubisme"
+     "contenu": "les changements artistiques du début du XXe siècle"
     },
     {
-     "verbe": "Distinguer",
-     "contenu": "cubisme et abstraction"
+     "verbe": "Réaliser",
+     "contenu": "une composition géométrisée ou abstraite"
     },
     {
      "verbe": "Situer",
-     "contenu": "les œuvres repères du début du XXe siècle"
+     "contenu": "les œuvres repères"
     }
    ],
    "situation": "Dans un livre, Yao compare un masque de bois et un portrait peint à Paris vers 1910. Dans les deux, le visage est fait de plans simples et de volumes nets. « Le peintre a copié le masque », dit-il. Est-ce si simple ? Que doit-on vérifier avant d’affirmer une influence ?",
@@ -2090,6 +2705,48 @@
       {
        "type": "attention",
        "text": "Une ressemblance ne prouve pas une copie. Pour parler d’influence, il faut savoir quelle œuvre l’artiste a pu voir et à quelle date."
+      },
+      {
+       "type": "methode",
+       "title": "Géométriser un objet à la manière cubiste",
+       "items": [
+        "Choisis un objet simple : une cruche, un tam-tam, un visage.",
+        "Remplace ses courbes par des triangles, des carrés et des trapèzes.",
+        "Dessine sur la même feuille une vue de face et une vue de côté.",
+        "Fais se chevaucher les facettes.",
+        "Colore avec peu de teintes : ocres, bruns, gris."
+       ]
+      },
+      {
+       "type": "tableau",
+       "title": "Sculptures africaines et cubisme : comparer",
+       "rows": [
+        [
+         "Critère",
+         "Des sculptures africaines",
+         "Le cubisme"
+        ],
+        [
+         "point commun",
+         "formes simplifiées, volumes géométriques",
+         "formes simplifiées, facettes"
+        ],
+        [
+         "support",
+         "surtout le volume, bois ou métal",
+         "surtout la peinture et le collage"
+        ],
+        [
+         "but",
+         "rite, prestige, mémoire, enseignement",
+         "recherche sur la manière de représenter"
+        ],
+        [
+         "auteur",
+         "souvent resté anonyme pour les musées",
+         "artiste connu et signature"
+        ]
+       ]
       }
      ]
     },
@@ -2100,6 +2757,31 @@
        "type": "definition",
        "title": "Art abstrait",
        "text": "Art qui ne représente pas d’objet reconnaissable. Il compose avec des lignes, des formes, des couleurs et des matières."
+      },
+      {
+       "type": "p",
+       "text": "Pourquoi l’art change-t-il autant au début du XXe siècle ? La photographie reproduit déjà les apparences. Les villes et les machines transforment le regard. Les artistes découvrent des formes venues d’autres continents. Ils cherchent donc autre chose que la ressemblance."
+      },
+      {
+       "type": "tableau",
+       "title": "Deux voies de l’abstraction",
+       "rows": [
+        [
+         "Voie",
+         "Moyens",
+         "Repère"
+        ],
+        [
+         "lyrique",
+         "taches, lignes libres, couleurs vives",
+         "Kandinsky"
+        ],
+        [
+         "géométrique",
+         "droites, carrés, aplats",
+         "Mondrian, Malevitch"
+        ]
+       ]
       },
       {
        "type": "tableau",
@@ -2141,6 +2823,55 @@
       {
        "type": "attention",
        "text": "« Abstrait » ne veut pas dire « fait au hasard ». L’artiste choisit chaque rapport de forme et de couleur."
+      }
+     ]
+    },
+    {
+     "title": "Pour aller plus loin",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "En Côte d’Ivoire, des artistes modernes ont aussi inventé leurs formes. Vers les années 1970, à Abidjan, le mouvement vohou-vohou remplace la toile et les tubes importés par des matériaux locaux."
+      },
+      {
+       "type": "tableau",
+       "title": "Reconnaître le vohou-vohou",
+       "rows": [
+        [
+         "Élément",
+         "Caractéristique"
+        ],
+        [
+         "supports",
+         "écorce battue, toile de jute, tissu"
+        ],
+        [
+         "colorants",
+         "terre, charbon, décoctions de plantes"
+        ],
+        [
+         "composition",
+         "matières collées, signes, formes simplifiées"
+        ],
+        [
+         "des noms",
+         "Youssouf Bath, Théodore Koudougnon, Yacouba Touré, N’Guessan Kra"
+        ]
+       ]
+      },
+      {
+       "type": "exemple",
+       "title": "Créer dans cet esprit",
+       "text": "Réalise un petit tableau avec des matériaux de récupération.",
+       "items": [
+        "Support : un morceau de sac de jute collé sur un carton.",
+        "Couleurs : terre tamisée et charbon pilé, mélangés à de la colle.",
+        "Composition : trois formes simples, un signe répété, un vide pour laisser respirer l’image."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Christian Lattier sculpte la corde et le fil de fer. Frédéric Bruly Bouabré dessine sur de petits cartons. Tous montrent que l’on peut être moderne sans copier l’Europe."
       }
      ]
     }
@@ -2264,6 +2995,20 @@
      "feedback": "Les bandes et les carrés ne représentent rien de précis. La guitare et la lagune restent des sujets identifiables."
     },
     {
+     "id": "bepc-ap-cubisme-abstraction-12",
+     "niveau": 2,
+     "kind": "choice",
+     "text": "Quel geste rapproche le plus un dessin de cruche du cubisme ?",
+     "points": 2,
+     "options": [
+      "ajouter des ombres douces pour imiter une photographie",
+      "réunir la vue de face et la vue de côté",
+      "effacer tout objet"
+     ],
+     "answer": 1,
+     "feedback": "Le cubisme réunit plusieurs points de vue. Imiter une photo reste réaliste, et effacer l’objet mène à l’abstraction."
+    },
+    {
      "id": "bepc-ap-cubisme-abstraction-9",
      "niveau": 3,
      "kind": "choice",
@@ -2303,6 +3048,20 @@
       "Dans une image abstraite, il n’y a pas forcément de sujet reconnaissable.",
       "Ce sont les rapports entre les formes et les couleurs qui créent un rythme ou une émotion."
      ]
+    },
+    {
+     "id": "bepc-ap-cubisme-abstraction-13",
+     "niveau": 3,
+     "kind": "choice",
+     "text": "Une toile montre des lignes libres et des taches vives, sans objet. De quelle voie de l’abstraction est-elle proche ?",
+     "points": 2,
+     "options": [
+      "l’abstraction géométrique",
+      "le cubisme",
+      "l’abstraction lyrique"
+     ],
+     "answer": 2,
+     "feedback": "Les formes libres et la couleur expressive caractérisent la voie lyrique. La voie géométrique préfère les droites et les aplats."
     }
    ],
    "evaluation": {
