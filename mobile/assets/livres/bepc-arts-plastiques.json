@@ -1371,7 +1371,7 @@
       "Le moustique est un insecte connu de tous."
      ],
      "answer": 1,
-     "feedback": "La bonne phrase dit une action précise. La deuxième est vague, la troisième ne demande rien."
+     "feedback": "La bonne phrase dit une action précise. « Il conviendrait que… » reste vague ; « Le moustique est un insecte… » ne demande rien."
     },
     {
      "id": "bepc-ap-depliant-7",
@@ -2450,7 +2450,7 @@
       "Ferme le robinet après usage"
      ],
      "answer": 2,
-     "feedback": "Le premier commence par un verbe d’action observable. Les autres expriment une idée générale."
+     "feedback": "« Ferme le robinet » commence par un verbe d’action observable. Les autres expriment une idée générale."
     },
     {
      "id": "bepc-ap-eau-equipements-5",
