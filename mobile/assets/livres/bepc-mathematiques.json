@@ -3214,7 +3214,7 @@
       },
       {
        "type": "attention",
-       "text": "On ne soustrait jamais deux encadrements membre à membre. Avec 5 < x < 6 et 2 < y < 4, on aurait 5 − 2 = 3 et 6 − 4 = 2 donneraient « 3 < 2 », ce qui est absurde."
+       "text": "On ne soustrait jamais deux encadrements membre à membre. Avec 5 < x < 6 et 2 < y < 4, on calculerait 5 − 2 = 3 et 6 − 4 = 2, donc « 3 < x − y < 2 », ce qui est absurde."
       }
      ]
     },
