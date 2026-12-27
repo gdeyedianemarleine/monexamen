@@ -474,7 +474,7 @@
       "points": 5,
       "solution": [
        "Les deux valeurs sont proches, le titre se lit mal de loin (3 points).",
-       "On peut écrire en blanc ou en jaune très clair sur le brun foncé (2 points)."
+       "On peut écrire en blanc ou en jaune très clair sur un brun plus foncé (2 points)."
       ]
      },
      {
@@ -1918,7 +1918,7 @@
      "id": "bepc-ap-corps-artisanat-4",
      "niveau": 1,
      "kind": "gap",
-     "text": "Avec quelle matière travaille principalement une potière ?",
+     "text": "Avec quelle matière travaille principalement une potière ? (6 lettres)",
      "points": 1,
      "answer": "argile",
      "feedback": "L’argile est modelée humide, séchée, puis cuite.",
