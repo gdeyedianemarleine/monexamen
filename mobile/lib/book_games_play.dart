@@ -403,7 +403,8 @@ mixin _AskPlay<T extends BookGame> on _BookState<T> {
     final g = given[i], a = asks[i];
     return g != null &&
         (a.typed
-            ? acceptsAnswer(g, a.answer, subject: pack.book.subject)
+            ? acceptsAnswer(g, a.answer,
+                subject: pack.book.subject, question: a.question)
             : g == a.answer);
   }
 
