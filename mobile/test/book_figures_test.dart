@@ -1,6 +1,8 @@
 import 'dart:convert';
 import 'dart:io';
+import 'dart:ui' show Paragraph;
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mission_reader/book_figures.dart';
 import 'package:mission_reader/books_model.dart';
@@ -193,4 +195,67 @@ void main() {
       handle.dispose();
     });
   }
+
+  // Les étiquettes « Gaz », « V. pulm. » ou « Aorte » étaient barrées.
+  testWidgets('Aucune étiquette de géométrie n’est barrée par un trait',
+      (t) async {
+    final roboto = FontLoader('Roboto');
+    for (final f in ['Regular', 'Bold']) {
+      roboto.addFont(Future.value(ByteData.sublistView(
+          File('assets/fonts/Roboto-$f.ttf').readAsBytesSync())));
+    }
+    await roboto.load();
+    final files = Directory('assets/livres')
+        .listSync()
+        .map((f) => f.path)
+        .where((p) => p.endsWith('.json'));
+    final crossed = <double, List<String>>{1.0: [], 1.6: []};
+    for (final path in files) {
+      for (final figure in figuresOf(read(path))) {
+        if (figure.kind != 'geometrie') continue;
+        for (final (width, scale) in [(288.0, 1.0), (248.0, 1.6)]) {
+          await t.pumpWidget(MaterialApp(
+              home: MediaQuery(
+                  data: MediaQueryData(textScaler: TextScaler.linear(scale)),
+                  child: Center(
+                      child: SizedBox(
+                          width: width, child: BookFigureView(figure))))));
+          final paint = find
+              .descendant(
+                  of: find.byType(BookFigureView),
+                  matching: find.byType(CustomPaint))
+              .first;
+          final canvas = TestRecordingCanvas();
+          t.widget<CustomPaint>(paint).painter!.paint(canvas, t.getSize(paint));
+          final lines = <(Offset, Offset)>[], labels = <Rect>[];
+          for (final call in canvas.invocations) {
+            final a = call.invocation.positionalArguments;
+            if (call.invocation.memberName == #drawLine)
+              lines.add((a[0], a[1]));
+            if (call.invocation.memberName == #drawParagraph) {
+              labels.add((a[1] as Offset) &
+                  Size((a[0] as Paragraph).maxIntrinsicWidth,
+                      (a[0] as Paragraph).height));
+            }
+          }
+          for (final label in labels) {
+            // Les jambages et le blanc autour du texte ne comptent pas.
+            final ink = Rect.fromLTRB(label.left + 1, label.top + 5 * scale,
+                label.right - 1, label.bottom - 5 * scale);
+            final hit = lines.any((l) => [
+                  for (var n = 0; n <= 200; n++)
+                    Offset.lerp(l.$1, l.$2, n / 200)!
+                ].any(ink.contains));
+            if (hit) {
+              crossed[scale]!.add(
+                  '$path ${figure.data['noms'] ?? figure.data['points'].keys}');
+            }
+          }
+        }
+      }
+    }
+    expect(crossed[1.0], isEmpty);
+    // Dans un seul schéma très serré, un liseré isole la lettre du trait.
+    expect({...crossed[1.6]!}.length, lessThanOrEqualTo(1));
+  });
 }

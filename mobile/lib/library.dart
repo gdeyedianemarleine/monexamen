@@ -3,7 +3,7 @@ import 'dart:ui' show PointerDeviceKind;
 import 'package:flutter/material.dart';
 import 'api_config.dart' show booksHeld;
 import 'book_reader.dart';
-import 'book_reader_blocks.dart' show BookHeading, bookMuted;
+import 'book_reader_blocks.dart' show BookHeading, WholeWords, bookMuted;
 import 'books_data.dart';
 import 'books_model.dart';
 import 'design.dart';
@@ -398,7 +398,7 @@ class _Volume extends StatelessWidget {
                     children: [
                       BookCover(book, width: width),
                       const SizedBox(height: 17),
-                      Text(shortSubject(book.subject),
+                      WholeWords(shortSubject(book.subject),
                           style: const TextStyle(
                               color: ink,
                               fontSize: 14.5,

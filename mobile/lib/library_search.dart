@@ -20,15 +20,20 @@ class BookHit {
   final int score;
 }
 
-/// Chapitres dont les titres, les notions ou le glossaire contiennent tous
-/// les mots, sans tenir compte des accents. Le meilleur passage est cité.
-List<BookHit> searchBooks(Iterable<Book> books, String series, String raw) {
-  final query = plainText(raw);
-  if (query.isEmpty) return const [];
-  final hits = <BookHit>[];
-  for (final book in books) {
-    for (final c in book.chaptersFor(series)) {
-      final passages = <(int, String, String, String)>[
+typedef _Passage = ({
+  int weight,
+  String page,
+  String label,
+  String text,
+  String? more
+});
+
+/// Le texte normalisé est gardé : le refaire pour chaque lettre tapée ralentit
+/// la saisie sur un téléphone modeste.
+final _passages = Expando<List<_Passage>>();
+
+List<_Passage> _passagesOf(Book book, Chapter c) => _passages[c] ??= [
+      for (final (weight, page, label, more) in [
         (100, 'ouverture', c.title, ''),
         for (final (i, s) in c.sections.indexed) ...[
           (80, 'section-$i', s.title, ''),
@@ -42,25 +47,38 @@ List<BookHit> searchBooks(Iterable<Book> books, String series, String raw) {
         (40, 'ouverture', c.theme, ''),
         for (final k in c.keep) (20, 'retenir', k, ''),
         (10, 'ouverture', book.subject, ''),
-      ];
+      ])
+        (
+          weight: weight,
+          page: page,
+          label: label,
+          text: plainText(label),
+          more: more.isEmpty ? null : plainText('$label $more')
+        )
+    ];
+
+/// Chapitres dont les titres, les notions ou le glossaire contiennent tous
+/// les mots, sans tenir compte des accents. Le meilleur passage est cité.
+List<BookHit> searchBooks(Iterable<Book> books, String series, String raw) {
+  final query = plainText(raw);
+  if (query.isEmpty) return const [];
+  final hits = <BookHit>[];
+  for (final book in books) {
+    for (final c in book.chaptersFor(series)) {
+      final passages = _passagesOf(book, c);
       BookHit? best;
-      for (final (weight, page, label, more) in passages) {
-        final text = plainText(label);
-        final score = hasWords(text, query)
-            ? weight + (text.startsWith(query) ? 5 : 0)
-            : more.isNotEmpty && hasWords(plainText('$label $more'), query)
+      for (final p in passages) {
+        final score = hasWords(p.text, query)
+            ? p.weight + (p.text.startsWith(query) ? 5 : 0)
+            : p.more != null && hasWords(p.more!, query)
                 ? 15
                 : 0;
         if (score > (best?.score ?? 0)) {
-          best = BookHit(book, c, page, label, score);
+          best = BookHit(book, c, p.page, p.label, score);
         }
       }
       // Les mots peuvent aussi être répartis dans plusieurs titres.
-      best ??= hasWords(
-              plainText([
-                for (final p in passages) '${p.$3} ${p.$4}',
-              ].join(' ')),
-              query)
+      best ??= hasWords(passages.map((p) => p.more ?? p.text).join(' '), query)
           ? BookHit(book, c, 'ouverture', c.theme, 1)
           : null;
       if (best != null) hits.add(best);
