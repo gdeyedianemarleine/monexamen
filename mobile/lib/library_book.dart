@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'book_exam.dart';
 import 'book_games.dart';
 import 'book_reader.dart';
-import 'book_reader_blocks.dart' show BookHeading, bookMuted;
+import 'book_reader_blocks.dart' show BookHeading, WholeWords, bookMuted;
 import 'books_model.dart';
 import 'design.dart';
 import 'library_covers.dart';
@@ -346,7 +346,7 @@ class _ChapterTile extends StatelessWidget {
                           child: Column(
                               crossAxisAlignment: CrossAxisAlignment.start,
                               children: [
-                            Text(chapter.title,
+                            WholeWords(chapter.title,
                                 style: const TextStyle(
                                     color: ink,
                                     fontSize: 17,

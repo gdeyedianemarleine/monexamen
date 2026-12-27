@@ -43,6 +43,8 @@ Le workflow [MISSION Intégrale hors ligne](../.github/workflows/integrale.yml) 
 3. Compiler avec `MISSION_ANDROID_MODE=offline flutter build apk --release --dart-define=MISSION_OFFLINE=true --dart-define=MISSION_WORKSHOP_SYNC=true`.
 4. Depuis la racine, exécuter `bash ops/offline_apk.sh dist`. Le script contrôle les ressources, les architectures natives, la signature, l’absence de scans, PDF et Word, et la limite de 50 Mo.
 
+Pour essayer une branche sans publier de préversion, lancer [APK Android](../.github/workflows/android.yml) en mode **offline**, puis [Installation Android hors ligne](../.github/workflows/compact-device.yml) avec le numéro de cette exécution.
+
 ## Contrôles de distribution
 
 Le workflow complémentaire installe l’artefact sur un émulateur Android 15 en mode avion, choisit le BEPC, relance le processus, ouvre un atelier et vérifie une carte et une correction. Consulter son résultat après publication de la préversion.

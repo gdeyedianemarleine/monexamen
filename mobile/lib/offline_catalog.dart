@@ -1,5 +1,7 @@
 import 'bank_sync.dart';
-import 'package:flutter/services.dart';
+import 'dart:convert';
+import 'dart:typed_data' show Uint8List;
+import 'asset_parse.dart';
 import 'main.dart' show decodeLibrary;
 import 'workshops.dart' show workshopRows, inClass;
 import 'study.dart' show study;
@@ -19,11 +21,13 @@ void invalidateCatalogue() {
 Future<List<_Row>> offlineRows() =>
     _cached == null ? (_bundle ??= _read()) : Future.value(_cached!);
 
+List<_Row> _decode(Uint8List bytes) => decodeLibrary(utf8.decode(bytes));
+
 Future<List<_Row>> _read() async {
   final generation = catalogueGeneration;
   try {
     final rows = bankPack?.lessons ??
-        decodeLibrary(await rootBundle.loadString('assets/offline.json'));
+        await parseAsset<List<_Row>>('assets/offline.json', _decode);
     if (rows.isEmpty || rows.any((r) => r['reserved'] == true)) {
       throw const FormatException('Catalogue local invalide.');
     }

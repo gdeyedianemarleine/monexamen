@@ -84,7 +84,7 @@ void main() {
       await t.tap(find.text('Tous les espaces'));
       await t.pumpAndSettle();
       expect(find.byType(CampusIndex), findsOneWidget);
-      await t.pageBack();
+      await t.tap(find.byTooltip('Retour'));
       await t.pumpAndSettle();
       await t.tap(find.text('Explorer'));
       await t.pumpAndSettle();
@@ -104,7 +104,7 @@ void main() {
       await t.tap(find.text('Suivant'));
       await t.pumpAndSettle();
       expect(find.textContaining('Étape 2 /'), findsOneWidget);
-      await t.pageBack();
+      await t.tap(find.byTooltip('Retour'));
       await t.pumpAndSettle();
       await t.tap(find.text('Accueil'));
       await t.pumpAndSettle();
@@ -112,7 +112,7 @@ void main() {
       await t.tap(find.text('Reprendre'));
       await t.pumpAndSettle();
       expect(find.textContaining('Étape 2 /'), findsOneWidget);
-      await t.pageBack();
+      await t.tap(find.byTooltip('Retour'));
       await t.pumpAndSettle();
       final dynamic campus = t.state(find.byType(Campus));
       campus.go(13);

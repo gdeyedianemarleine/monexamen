@@ -3064,7 +3064,7 @@
       "Le soleil couché, les pêcheurs rentrèrent."
      ],
      "answer": 2,
-     "feedback": "« Le soleil » est le sujet propre du participe « couché ». Dans la deuxième phrase, « couchés » se rapporte aux pêcheurs, sujet du verbe principal."
+     "feedback": "« Le soleil » est le sujet propre du participe « couché ». Dans « Couchés tôt, les pêcheurs partirent », le participe se rapporte aux pêcheurs, sujet du verbe principal."
     }
    ],
    "evaluation": {
@@ -3445,7 +3445,7 @@
      "id": "fr-coordination-pronoms-1",
      "niveau": 1,
      "kind": "choice",
-     "text": "« Il voulait partir, … le car était plein. » Quelle conjonction convient ?",
+     "text": "« Il voulait monter dans le car, … toutes les places étaient prises. » Quelle conjonction convient ?",
      "points": 1,
      "options": [
       "car",
@@ -3454,7 +3454,7 @@
       "mais"
      ],
      "answer": 3,
-     "feedback": "Le car plein empêche le départ souhaité : les deux faits s’opposent."
+     "feedback": "Les places prises l’empêchent de monter : les deux faits s’opposent."
     },
     {
      "id": "fr-coordination-pronoms-2",
@@ -4645,7 +4645,7 @@
      "options": [
       "meilleure",
       "le mieux de",
-      "bien plus",
+      "plus bien",
       "mieux"
      ],
      "answer": 3,
@@ -4925,7 +4925,7 @@
        "type": "liste",
        "title": "Compter les mots",
        "items": [
-        "Un mot est compté entre deux espaces.",
+        "Les espaces et les apostrophes séparent les mots.",
         "« L’arbre » et « c’est » comptent pour deux mots.",
         "« Aujourd’hui » compte pour un mot."
        ]
@@ -5574,7 +5574,7 @@
      "id": "fr-expose-debat-4",
      "niveau": 1,
      "kind": "gap",
-     "text": "Comment appelle-t-on, dans le schéma de la communication, la personne qui envoie le message ?",
+     "text": "Comment appelle-t-on, dans le schéma de la communication, la personne qui envoie le message ? (un mot qui commence par « é »)",
      "points": 1,
      "answer": "émetteur",
      "feedback": "L’émetteur envoie le message ; le récepteur le reçoit."

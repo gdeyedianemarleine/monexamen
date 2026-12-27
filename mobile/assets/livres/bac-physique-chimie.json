@@ -6723,7 +6723,7 @@
      "id": "auto-induction-14",
      "niveau": 2,
      "kind": "choice",
-     "text": "On double le nombre de spires d’un solénoïde long sans changer sa longueur ni sa section. Que devient son inductance ?",
+     "text": "On double la longueur d’un solénoïde long sans changer son nombre de spires ni sa section. Que devient son inductance ?",
      "points": 2,
      "options": [
       "Elle double",
@@ -6731,8 +6731,8 @@
       "Elle est divisée par 2",
       "Elle est multipliée par 4"
      ],
-     "answer": 3,
-     "feedback": "L = μ₀N²S/ℓ : N est au carré."
+     "answer": 2,
+     "feedback": "L = μ₀N²S/ℓ : ℓ est au dénominateur, donc L est divisée par 2."
     },
     {
      "id": "auto-induction-10",
@@ -7200,7 +7200,7 @@
      "id": "derivateur-integrateur-13",
      "niveau": 1,
      "kind": "choice",
-     "text": "Une tension triangulaire est appliquée à l’entrée d’un montage dérivateur idéal. Quelle est la forme de la tension de sortie ?",
+     "text": "Une tension en créneaux symétriques, alternativement +U et −U, est appliquée à l’entrée d’un montage intégrateur idéal. Quelle est la forme de la tension de sortie ?",
      "points": 1,
      "options": [
       "Sinusoïdale",
@@ -7208,8 +7208,8 @@
       "En créneaux",
       "Nulle à tout instant"
      ],
-     "answer": 2,
-     "feedback": "La dérivée d’une fonction affine est constante : la sortie prend des valeurs constantes opposées."
+     "answer": 1,
+     "feedback": "L’intégrale d’une constante est une fonction affine : la sortie monte et descend en ligne droite, elle est triangulaire."
     },
     {
      "id": "derivateur-integrateur-6",
@@ -13693,10 +13693,10 @@
      "id": "reactions-provoquees-14",
      "niveau": 2,
      "kind": "gap",
-     "text": "Le défaut de masse d’un noyau est de 0,02 u. Avec 1 u = 931,5 MeV/c², quelle est son énergie de liaison, en MeV ?",
+     "text": "Le défaut de masse d’un noyau est de 0,04 u. Avec 1 u = 931,5 MeV/c², quelle est son énergie de liaison, en MeV ?",
      "points": 2,
-     "answer": "18,63",
-     "feedback": "Eℓ = Δm·c² = 0,02 × 931,5 = 18,63 MeV."
+     "answer": "37,26",
+     "feedback": "Eℓ = Δm·c² = 0,04 × 931,5 = 37,26 MeV."
     },
     {
      "id": "reactions-provoquees-10",

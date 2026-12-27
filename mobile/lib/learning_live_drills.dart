@@ -157,7 +157,8 @@ extension _Drills on _LearningState {
       update(() {
         answer = value.trim();
         outcomes[q.key] = q.options.isEmpty
-            ? acceptsAnswer(answer, q.answer, subject: _subject(q.row))
+            ? acceptsAnswer(answer, q.answer,
+                subject: _subject(q.row), question: q.prompt)
             : answer == q.answer;
       }, top: false);
     }
@@ -254,8 +255,8 @@ extension _Drills on _LearningState {
           const Text(
               'Activités synchronisées · peuvent aussi figurer ci-dessus'),
           for (final r in remote)
-            tile(_text(r['subject']),
-                "${r['kind']} · ${r['score']} / ${r['total']} pts", null),
+            tile(_text(r['subject']), "${r['kind']} · ${scoreLabel(r)} pts",
+                null),
         ]
       ];
     }

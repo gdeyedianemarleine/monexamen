@@ -63,8 +63,8 @@ class _Exam {
   /// Le nom d’une épreuve commence toujours par sa matière.
   String get discipline =>
       subject.isNotEmpty ? subject : paper.split(' • ').first;
-  bool correct(int i) =>
-      acceptsAnswer(answers[i], items[i].$2, subject: discipline);
+  bool correct(int i) => acceptsAnswer(answers[i], items[i].$2,
+      subject: discipline, question: items[i].$1);
   bool accentSlip(int i) =>
       checkAnswer(answers[i], items[i].$2) == AnswerCheck.accent;
 

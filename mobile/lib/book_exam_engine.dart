@@ -1,4 +1,5 @@
 import 'dart:math' as math;
+import 'answers.dart' show acceptsAnswer;
 import 'book_exam_formats.dart';
 import 'books_model.dart';
 import 'practice.dart' show PracticeQuestion;
@@ -613,9 +614,15 @@ class ExamCopy {
         for (var i = 0; i < paper.questions.length; i++)
           if (!answered(i)) i
       ].length;
-  bool correct(int i) =>
-      !paper.questions[i].written &&
-      paper.questions[i].card.correct(answers[i]);
+  bool correct(int i) {
+    final q = paper.questions[i], card = q.card;
+    if (q.written) return false;
+    return card.options.isEmpty
+        ? acceptsAnswer(answers[i], card.answer,
+            subject: card.subject.isEmpty ? null : card.subject,
+            question: card.prompt)
+        : card.correct(answers[i]);
+  }
 
   int get automaticScore => paper.questions.indexed
       .fold(0, (n, q) => n + (correct(q.$1) ? q.$2.units : 0));
@@ -709,3 +716,10 @@ class ExamCopy {
     return copy;
   }
 }
+
+/// Le résultat enregistré d’une activité. Une épreuve de la bibliothèque,
+/// comptée en quarts de point, se lit sur 20.
+String scoreLabel(Map<String, dynamic> r) =>
+    r['kind'] != 'Jeux' && r['total'] == examUnits
+        ? '${unitsMark(r['score'])} / 20'
+        : '${r['score']} / ${r['total']}';

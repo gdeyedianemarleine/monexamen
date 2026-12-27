@@ -267,14 +267,22 @@ class _Steps extends StatelessWidget {
 TextPainter _write(String text, TextScaler scaler,
         {Color color = _muted,
         double size = 12.5,
-        FontWeight weight = FontWeight.w500}) =>
+        FontWeight weight = FontWeight.w500,
+        bool halo = false}) =>
     TextPainter(
         text: TextSpan(
             text: text,
             style: TextStyle(
                 fontFamily: 'Roboto',
                 fontFamilyFallback: const ['DejaVu'],
-                color: color,
+                color: halo ? null : color,
+                foreground: halo
+                    ? (Paint()
+                      ..color = const Color(0xfffbfbfe)
+                      ..style = PaintingStyle.stroke
+                      ..strokeJoin = StrokeJoin.round
+                      ..strokeWidth = 5)
+                    : null,
                 fontSize: size,
                 fontWeight: weight)),
         textScaler: scaler,
@@ -486,9 +494,14 @@ class _Geometry extends StatelessWidget {
   final BookFigure figure;
   @override
   Widget build(BuildContext context) {
-    final scaler = MediaQuery.textScalerOf(context).clamp(maxScaleFactor: 1.6);
     return LayoutBuilder(builder: (context, box) {
       final plan = _Plan(figure.data);
+      // Une figure chargée n’a pas la place de très grandes étiquettes : elles
+      // se recouvriraient. La légende garde, elle, la taille choisie.
+      final crowded = plan.points.length + plan.measures.length > 6 ||
+          plan.names.values.any((n) => n.length > 2);
+      final scaler = MediaQuery.textScalerOf(context)
+          .clamp(maxScaleFactor: crowded ? 1.15 : 1.6);
       final width = math.min(box.maxWidth, 440.0);
       final margin = 2 * _Plan.margin(scaler);
       final height = (plan.bounds.height /
@@ -619,8 +632,20 @@ class _GeometryPainter extends CustomPainter {
       // Un texte ne doit pas non plus être barré par un trait.
       for (final s in plan.lines) {
         final p = points[s[0]]!, q = points[s[1]]!;
-        for (var n = 0; n <= 40; n++) {
-          if (r.contains(Offset.lerp(p, q, n / 40)!)) sum += 25;
+        final steps = math.max(1, ((q - p).distance / 4).ceil());
+        for (var n = 0; n <= steps; n++) {
+          if (r.contains(Offset.lerp(p, q, n / steps)!)) sum += 30;
+        }
+      }
+      // Ni cacher un point ou la pointe d’une flèche.
+      for (final o in points.values) {
+        if (r.inflate(2).contains(o)) sum += 60;
+      }
+      for (final a in plan.arrows) {
+        final tip = points[a[1]]!, u = unit(tip - points[a[0]]!);
+        final head = Offset(-u.dy, u.dx) * 6;
+        for (final o in [tip - u * 14 + head, tip - u * 14 - head]) {
+          if (r.contains(o)) sum += 25;
         }
       }
       for (final (o, radius) in plan.circles) {
@@ -638,24 +663,52 @@ class _GeometryPainter extends CustomPainter {
       return sum;
     }
 
-    void place(TextPainter text, List<Offset> choices) {
+    // Une étiquette séparée de son point par un trait nommerait la zone voisine.
+    bool apart(String key, Offset label) => plan.lines.any((s) {
+          if (s.contains(key)) return false;
+          final o = points[key]!, p = points[s[0]]!, q = points[s[1]]!;
+          double turn(Offset a, Offset b, Offset c) =>
+              (b.dx - a.dx) * (c.dy - a.dy) - (b.dy - a.dy) * (c.dx - a.dx);
+          return turn(o, label, p) * turn(o, label, q) < 0 &&
+              turn(p, q, o) * turn(p, q, label) < 0;
+        });
+    (Rect, double) find(TextPainter text, List<Offset> choices, [String? of]) {
       var best = boxAt(choices.first, text), cost = double.infinity;
       for (final c in choices) {
-        final r = boxAt(c, text), here = clash(r);
+        final r = boxAt(c, text);
+        final here = clash(r) + (of != null && apart(of, c) ? 300 : 0);
         if (here < cost - 1e-6) {
           best = r;
           cost = here;
         }
       }
-      taken.add(best.inflate(1));
-      text.paint(canvas, best.topLeft);
+      return (best, cost);
+    }
+
+    // En très grand texte, la place manque parfois : un liseré garde
+    // l’étiquette lisible sur le trait.
+    void write(TextPainter Function({bool halo}) text, Rect box, bool halo) {
+      taken.add(box.inflate(1));
+      if (halo) text(halo: true).paint(canvas, box.topLeft);
+      text().paint(canvas, box.topLeft);
+    }
+
+    // Faute de place à côté, le nom d’une zone s’écrit au point exact, plus
+    // petit s’il le faut.
+    void writeZone(String name, Offset at) {
+      for (final size in [17.0, 14.5, 12.0]) {
+        TextPainter text({bool halo = false}) => _write(name, scaler,
+            color: iris, size: size, weight: FontWeight.w800, halo: halo);
+        final box = boxAt(at, text());
+        final ink = Rect.fromCenter(
+            center: at, width: box.width, height: box.height * .6);
+        if (size > 12 && clash(ink) > 60) continue;
+        write(text, box, true);
+        return;
+      }
     }
 
     for (final e in points.entries) {
-      // Un point ne cache pas la pointe d’une flèche.
-      if (!plan.arrows.any((a) => a[1] == e.key)) {
-        canvas.drawCircle(e.value, 3.4, Paint()..color = ink);
-      }
       var pull = Offset.zero;
       for (final s in plan.lines) {
         if (s.contains(e.key)) {
@@ -666,13 +719,49 @@ class _GeometryPainter extends CustomPainter {
       var away = unit(-pull);
       if (pull.distance < .2) away = unit(e.value - centre);
       if (away == Offset.zero) away = const Offset(0, -1);
-      final text = _write(plan.names[e.key] ?? e.key, scaler,
-          color: iris, size: 17, weight: FontWeight.w800);
+      final name = plan.names[e.key] ?? e.key;
+      TextPainter label({bool halo = false}) => _write(name, scaler,
+          color: iris, size: 17, weight: FontWeight.w800, halo: halo);
+      final text = label();
       final far = math.max(scaler.scale(15), text.width / 2 + 7);
-      place(text, [
-        for (final turn in [0, .5, -.5, 1, -1, 1.6, -1.6, 2.4, -2.4, math.pi])
-          e.value + Offset.fromDirection(away.direction + turn, far)
-      ]);
+      final (box, cost) = find(
+          text,
+          [
+            for (final turn in [
+              0,
+              .5,
+              -.5,
+              1,
+              -1,
+              1.6,
+              -1.6,
+              2.4,
+              -2.4,
+              math.pi
+            ])
+              e.value + Offset.fromDirection(away.direction + turn, far),
+            // Un nom long se rapproche au-dessus ou au-dessous du point.
+            for (final gap in [5.0, 9.0, 15.0])
+              for (var n = 0; n < 16; n++)
+                if (Offset.fromDirection(away.direction + n * math.pi / 8)
+                    case final way)
+                  e.value +
+                      Offset(way.dx * (text.width / 2 + gap),
+                          way.dy * (text.height / 2 + gap))
+          ],
+          e.key);
+      if (cost > 0 &&
+          name.length > 2 &&
+          !plan.lines.any((s) => s.contains(e.key)) &&
+          !plan.circles.any((c) => c.$1 == e.key)) {
+        writeZone(name, e.value);
+        continue;
+      }
+      // Un point ne cache pas la pointe d’une flèche.
+      if (!plan.arrows.any((a) => a[1] == e.key)) {
+        canvas.drawCircle(e.value, 3.4, Paint()..color = ink);
+      }
+      write(label, box, cost > 0);
     }
     for (final (segment, value) in plan.measures) {
       final p = points[segment[0]]!, q = points[segment[1]]!;
@@ -683,17 +772,23 @@ class _GeometryPainter extends CustomPainter {
           (middle - normal - centre).distance) {
         normal = -normal;
       }
-      final text = _write(value, scaler,
-          color: _rust, size: 14.5, weight: FontWeight.w700);
+      TextPainter label({bool halo = false}) => _write(value, scaler,
+          color: _rust, size: 14.5, weight: FontWeight.w700, halo: halo);
+      final text = label();
       // Le texte reste horizontal : on l’écarte selon son encombrement.
       final gap = normal.dx.abs() * text.width / 2 +
           normal.dy.abs() * text.height / 2 +
           5;
-      place(text, [
+      final (box, cost) = find(text, [
         for (final side in [1, -1])
           for (final t in [.5, .4, .6, .3, .7])
-            Offset.lerp(p, q, t.toDouble())! + normal * gap * side.toDouble()
+            Offset.lerp(p, q, t.toDouble())! + normal * gap * side.toDouble(),
+        for (final wide in [1.4, 1.8])
+          for (final side in [1, -1])
+            for (final t in [.5, .35, .65, .2, .8])
+              Offset.lerp(p, q, t)! + normal * gap * wide * side.toDouble()
       ]);
+      write(label, box, cost > 0);
     }
   }
 

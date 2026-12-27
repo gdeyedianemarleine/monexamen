@@ -512,7 +512,7 @@
       {
        "type": "definition",
        "title": "Poids d’un corps",
-       "text": "Le poids d’un corps est la force d’attraction que la Terre exerce sur lui. On le note P. Il se mesure avec un dynamomètre et s’exprime en newtons, de symbole N."
+       "text": "Le poids d’un corps est la force d’attraction que la Terre exerce sur lui. Sur la Lune ou sur Mars, c’est l’attraction de cet astre. On le note P. Il se mesure avec un dynamomètre et s’exprime en newtons, de symbole N."
       },
       {
        "type": "tableau",

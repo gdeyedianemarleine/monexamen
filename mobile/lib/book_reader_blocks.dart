@@ -18,13 +18,45 @@ class BookHeading extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Semantics(
       header: true,
-      child: Text(text,
+      child: WholeWords(text,
           style: TextStyle(
               color: ink,
               fontSize: size,
               height: 1.2,
               letterSpacing: -.4,
               fontWeight: FontWeight.w800)));
+}
+
+/// Titre qui rétrécit plutôt que de couper un mot au milieu, quand le texte
+/// est agrandi sur un petit écran.
+class WholeWords extends StatelessWidget {
+  const WholeWords(this.text, {super.key, required this.style});
+  final String text;
+  final TextStyle style;
+  @override
+  Widget build(BuildContext context) => LayoutBuilder(builder: (context, box) {
+        final scaler = MediaQuery.textScalerOf(context);
+        final full = DefaultTextStyle.of(context).style.merge(style);
+        final painter = TextPainter(
+            textDirection: TextDirection.ltr, textScaler: scaler, maxLines: 1);
+        var widest = 0.0;
+        // Un trait d’union permet déjà d’aller à la ligne.
+        for (final word in text.split(RegExp(r'[ \n]|(?<=-)'))) {
+          painter
+            ..text = TextSpan(text: word, style: full)
+            ..layout();
+          widest = math.max(widest, painter.width);
+        }
+        painter.dispose();
+        final fits = widest <= box.maxWidth;
+        final size = style.fontSize!;
+        return Text(text,
+            style: style,
+            textScaler: fits
+                ? scaler
+                : TextScaler.linear(
+                    scaler.scale(size) / size * (box.maxWidth - 1) / widest));
+      });
 }
 
 Future<void> showTerm(BuildContext context, Term term) =>

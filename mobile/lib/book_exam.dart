@@ -426,7 +426,7 @@ class _BookExamDeskState extends State<BookExamDesk>
     if (_save != _Save.pending || account.id != _owner) return;
     try {
       await study.record(copy.paper.format.kind, copy.paper.subject,
-          copy.automaticScore, copy.automaticTotal);
+          (copy.automaticMark * 4).round(), examUnits);
       if (mounted) setState(() => _save = _Save.done);
     } catch (_) {
       if (mounted) setState(() => _save = _Save.failed);

@@ -1082,7 +1082,7 @@
       "Le trajet du héros vers la ville montre le prix d’une liberté conquise seule",
       "Le héros a vingt ans, il est grand et il porte une chemise blanche"
      ],
-     "feedback": "La première phrase relie un élément du récit à une idée générale. Les autres résument ou décrivent.",
+     "feedback": "Cette phrase relie un élément du récit (le trajet) à une idée générale (le prix de la liberté). Les autres résument ou décrivent.",
      "answer": 1
     },
     {
@@ -1563,7 +1563,7 @@
       "Une vie de boy est un roman très connu de Ferdinand Oyono, publié en 1956",
       "Il existe aussi Une vie de boy, Climbié et beaucoup d’autres romans"
      ],
-     "feedback": "La première phrase dit ce que l’exemple montre. Les autres donnent des informations ou une liste.",
+     "feedback": "« Fait découvrir la brutalité du monde colonial » dit ce que l’exemple montre. Les autres phrases donnent des informations ou une liste.",
      "answer": 0
     },
     {
@@ -1637,7 +1637,7 @@
       "L’écart protège la création ; il devient complice du silence ; l’œuvre agit par sa forme",
       "L’écrivain engagé est utile ; il est courageux ; il est admiré par ses lecteurs"
      ],
-     "feedback": "Le premier plan présente une raison, une limite et une réponse nouvelle. Le deuxième est une liste de thèmes, le troisième ne discute rien.",
+     "feedback": "Ce plan présente une raison, une limite et une réponse nouvelle. « La vie des écrivains… » ouvre une liste de thèmes ; « L’écrivain engagé est utile… » répète un seul avis sans le discuter.",
      "answer": 1
     },
     {
@@ -2594,7 +2594,7 @@
      "options": [
       "bac",
       "demain",
-      "ouvrira à six heures"
+      "à six heures"
      ],
      "answer": 1,
      "feedback": "« Demain » ne se comprend que si l’on sait quel jour la phrase est prononcée. L’heure indiquée reste la même pour tous."
@@ -4799,7 +4799,7 @@
       "La personnification de la terre, qui « tremblait de soif », rend la sécheresse douloureuse",
       "Le poète dit que « la terre » il y avait de la soif et qu’elle « tremblait » dans le texte"
      ],
-     "feedback": "La citation entre dans la phrase et son effet est expliqué. La deuxième répète, la troisième casse la grammaire et le sens.",
+     "feedback": "La citation entre dans la phrase et son effet est expliqué. Répéter « La terre est personnifiée » n’explique rien, et « il y avait de la soif » casse la grammaire et le sens.",
      "answer": 1
     },
     {
@@ -4813,7 +4813,7 @@
       "Le détail du mur traduit la méfiance du personnage",
       "L’homme mange du pain en restant debout contre un mur"
      ],
-     "feedback": "La première phrase redit le texte. Les deux autres dégagent ce que les détails suggèrent.",
+     "feedback": "Cette phrase redit le texte avec d’autres mots. Les deux autres dégagent ce que les détails suggèrent.",
      "answer": 2
     },
     {
@@ -5774,7 +5774,7 @@
        "text": "Le texte d’étude compte 235 mots. Un quart fait environ 59 mots ; avec une marge de 10 %, on accepte de 53 à 64 mots.",
        "items": [
         "« Nos aînés prolongeaient la vie de leurs biens. Aujourd’hui, les prix bas, les pannes rapides et la publicité nous poussent à remplacer, au risque de nous rendre dépendants. Sans conserver des appareils nuisibles, il faut donc réhabiliter la réparation : elle instruit, économise les ressources et soutient les artisans. Elle nous enseigne aussi une attention précieuse envers toute chose et envers autrui. »",
-        "Ce résumé compte 62 mots : il est dans la marge.",
+        "Ce résumé compte 61 mots : il est dans la marge.",
         "Les quatre étapes sont présentes et dans l’ordre.",
         "Le « nous » du texte est conservé et aucun avis n’est ajouté."
        ]
@@ -5977,7 +5977,7 @@
       "La ville isole, c’est pourquoi elle attire les gens",
       "Malgré son attrait, la ville sépare les gens"
      ],
-     "feedback": "« Malgré » garde la concession et l’idée principale. La deuxième phrase oublie l’essentiel, la troisième invente une cause.",
+     "feedback": "« Malgré » garde la concession et l’idée principale. Dire seulement que la ville attire oublie l’essentiel ; « c’est pourquoi » invente une cause.",
      "answer": 2
     },
     {
@@ -6055,7 +6055,7 @@
       "Le temps que libèrent les machines n’a de valeur que bien employé",
       "Les machines font perdre du temps, car on ne sait pas les utiliser"
      ],
-     "feedback": "« Encore faut-il » introduit une condition. Le deuxième résumé l’oublie et le troisième inverse le sens.",
+     "feedback": "« Encore faut-il » introduit une condition, que « bien employé » conserve. Dire que les machines font gagner du temps l’oublie ; dire qu’elles en font perdre inverse le sens.",
      "answer": 1
     },
     {
@@ -6423,7 +6423,7 @@
      "id": "fr-oeuvre-poetique-1",
      "niveau": 1,
      "kind": "gap",
-     "text": "Comment nomme-t-on un livre qui réunit des poèmes choisis et ordonnés ?",
+     "text": "Comment nomme-t-on un livre qui réunit des poèmes choisis et ordonnés ? (7 lettres)",
      "points": 1,
      "answer": "recueil",
      "feedback": "Le recueil a un titre, un ordre et parfois des parties. Ces choix aident à interpréter les poèmes."
@@ -6568,7 +6568,7 @@
    ],
    "evaluation": {
     "minutes": 120,
-    "contexte": "Poème original : « On m’a dit : oublie ta rivière, / Ici l’eau coule au robinet. / J’ai gardé sous mes deux paupières / Un pont, deux barques, un carnet. / Quand la ville ferme ses portes, / Je bois à petits coups, la nuit, / Cette eau que personne n’apporte / Et qui me dit d’où je suis. »",
+    "contexte": "Poème original : « On m’a dit : oublie ta rivière, / Ici l’eau coule au robinet. / J’ai gardé sous mes deux paupières / Un pont, deux barques, un carnet. / Quand la ville ferme ses portes, / Je bois à petits coups, la nuit, / Cette eau que personne n’apporte / Et qui me redit d’où je suis. »",
     "questions": [
      {
       "text": "Identifie la situation du poète et le thème principal.",
@@ -6592,7 +6592,7 @@
       "points": 4,
       "solution": [
        "Il donne la réponse à l’ordre d’oublier : se souvenir, c’est savoir d’où l’on vient (3 points).",
-       "L’eau est personnifiée par « me dit » (1 point)."
+       "L’eau est personnifiée par « me redit » (1 point)."
       ]
      },
      {
@@ -6969,7 +6969,7 @@
      "id": "fr-production-4",
      "niveau": 1,
      "kind": "gap",
-     "text": "Complète avec un seul mot : discuter une opinion, c’est l’étayer, puis la nuancer ou la …",
+     "text": "Complète avec un seul mot : discuter une opinion, c’est l’étayer, puis la nuancer ou la … (verbe qui commence par « ré »)",
      "points": 1,
      "answer": "réfuter",
      "feedback": "Réfuter, c’est montrer les limites ou la fausseté d’une affirmation à l’aide d’arguments."
@@ -7058,7 +7058,7 @@
       "Le roman développe le vocabulaire et la compréhension d’autrui, ce qui sert dans la vie",
       "Beaucoup de gens lisent des romans depuis longtemps dans tous les pays du monde"
      ],
-     "feedback": "La réfutation montre que le temps passé produit un bénéfice. La deuxième réponse attaque les personnes, la troisième invoque le nombre.",
+     "feedback": "La réfutation montre que le temps passé produit un bénéfice. Attaquer les personnes ou invoquer le nombre de lecteurs ne répond pas à l’argument.",
      "answer": 1
     },
     {

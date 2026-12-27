@@ -1,11 +1,13 @@
 name: mission_reader
 description: Ateliers et cours interactifs MISSION BEPC & BAC
 publish_to: none
-version: 0.13.0+14
+version: 0.14.0+15
 environment:
   sdk: '>=3.4.0 <4.0.0'
 dependencies:
   flutter:
+    sdk: flutter
+  flutter_localizations:
     sdk: flutter
   http: ^1.2.2
   shared_preferences: ^2.3.2

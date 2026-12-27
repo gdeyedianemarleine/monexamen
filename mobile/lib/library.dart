@@ -3,7 +3,7 @@ import 'dart:ui' show PointerDeviceKind;
 import 'package:flutter/material.dart';
 import 'api_config.dart' show booksHeld;
 import 'book_reader.dart';
-import 'book_reader_blocks.dart' show BookHeading, bookMuted;
+import 'book_reader_blocks.dart' show BookHeading, WholeWords, bookMuted;
 import 'books_data.dart';
 import 'books_model.dart';
 import 'design.dart';
@@ -20,8 +20,8 @@ typedef _Row = Map<String, dynamic>;
 
 /// Livres embarqués, avec un état de chargement et une reprise sur erreur.
 class LibraryLoader extends StatefulWidget {
-  const LibraryLoader({super.key, required this.builder, this.load});
-  final Future<List<Book>> Function()? load;
+  const LibraryLoader({super.key, required this.builder, required this.load});
+  final Future<List<Book>> Function() load;
   final Widget Function(
       BuildContext, List<Book>? books, bool failed, VoidCallback retry) builder;
   @override
@@ -41,7 +41,7 @@ class _LibraryLoaderState extends State<LibraryLoader> {
     if (failed) setState(() => failed = false);
     bookProgress.load();
     try {
-      final result = await (widget.load ?? loadLibrary)();
+      final result = await widget.load();
       if (mounted) setState(() => books = result);
     } catch (_) {
       if (mounted) setState(() => failed = true);
@@ -75,68 +75,73 @@ class _LibraryPageState extends State<LibraryPage> {
 
   @override
   Widget build(BuildContext context) => LibraryLoader(
-      load: widget.load,
+      load: widget.load ?? () => loadLibrary(widget.scope.exam),
       builder: (context, books, failed, retry) => ListenableBuilder(
           listenable: bookProgress,
           builder: (context, _) {
             final scope = widget.scope.withBooks(books ?? const []);
-            return SingleChildScrollView(
-                key: const PageStorageKey('bibliotheque'),
-                padding: const EdgeInsets.fromLTRB(18, 14, 18, 34),
-                child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.stretch,
-                    children: [
-                      Wrap(
-                          alignment: WrapAlignment.spaceBetween,
-                          crossAxisAlignment: WrapCrossAlignment.center,
-                          children: [
-                            const BookHeading('Bibliothèque', size: 26),
-                            if (scope.onChange != null)
-                              TextButton.icon(
-                                  onPressed: scope.onChange,
-                                  icon: const Icon(Icons.school_outlined),
-                                  label: Text([
-                                    scope.exam,
-                                    if (scope.series.isNotEmpty) scope.series
-                                  ].join(' ')))
-                          ]),
-                      const SizedBox(height: 10),
-                      TextField(
-                          controller: search,
-                          textInputAction: TextInputAction.search,
-                          onChanged: (v) =>
-                              setState(() => query = plainText(v)),
-                          decoration: InputDecoration(
-                              labelText: 'Chercher dans la bibliothèque',
-                              hintText: 'Une notion, un mot, une leçon',
-                              prefixIcon: const Icon(Icons.search),
-                              suffixIcon: query.isEmpty
-                                  ? null
-                                  : IconButton(
-                                      tooltip: 'Effacer la recherche',
-                                      icon: const Icon(Icons.clear),
-                                      onPressed: () {
-                                        search.clear();
-                                        setState(() => query = '');
-                                      }))),
-                      if (query.isNotEmpty)
-                        _Results(scope, query)
-                      else ...[
-                        if (scope.onOpen != null) _Shortcuts(scope.onOpen!),
-                        if (books != null)
-                          ...shelvesOf(scope)
-                        else if (failed)
-                          _Message(
-                              Icons.menu_book_outlined,
-                              'Les livres ne s’ouvrent pas. Les leçons restent disponibles.',
-                              FilledButton(
-                                  onPressed: retry,
-                                  child: const Text('Réessayer')))
-                        else
-                          const _Message(Icons.menu_book_outlined,
-                              'Ouverture de la bibliothèque…', null),
-                      ],
-                    ]));
+            // Quelques résultats ne remplissent pas l’écran : le champ de
+            // recherche reste en haut.
+            return Align(
+                alignment: Alignment.topCenter,
+                child: SingleChildScrollView(
+                    key: const PageStorageKey('bibliotheque'),
+                    padding: const EdgeInsets.fromLTRB(18, 14, 18, 34),
+                    child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        children: [
+                          Wrap(
+                              alignment: WrapAlignment.spaceBetween,
+                              crossAxisAlignment: WrapCrossAlignment.center,
+                              children: [
+                                const BookHeading('Bibliothèque', size: 26),
+                                if (scope.onChange != null)
+                                  TextButton.icon(
+                                      onPressed: scope.onChange,
+                                      icon: const Icon(Icons.school_outlined),
+                                      label: Text([
+                                        scope.exam,
+                                        if (scope.series.isNotEmpty)
+                                          scope.series
+                                      ].join(' ')))
+                              ]),
+                          const SizedBox(height: 10),
+                          TextField(
+                              controller: search,
+                              textInputAction: TextInputAction.search,
+                              onChanged: (v) =>
+                                  setState(() => query = plainText(v)),
+                              decoration: InputDecoration(
+                                  labelText: 'Chercher dans la bibliothèque',
+                                  hintText: 'Une notion, un mot, une leçon',
+                                  prefixIcon: const Icon(Icons.search),
+                                  suffixIcon: query.isEmpty
+                                      ? null
+                                      : IconButton(
+                                          tooltip: 'Effacer la recherche',
+                                          icon: const Icon(Icons.clear),
+                                          onPressed: () {
+                                            search.clear();
+                                            setState(() => query = '');
+                                          }))),
+                          if (query.isNotEmpty)
+                            _Results(scope, query)
+                          else ...[
+                            if (scope.onOpen != null) _Shortcuts(scope.onOpen!),
+                            if (books != null)
+                              ...shelvesOf(scope)
+                            else if (failed)
+                              _Message(
+                                  Icons.menu_book_outlined,
+                                  'Les livres ne s’ouvrent pas. Les leçons restent disponibles.',
+                                  FilledButton(
+                                      onPressed: retry,
+                                      child: const Text('Réessayer')))
+                            else
+                              const _Message(Icons.menu_book_outlined,
+                                  'Ouverture de la bibliothèque…', null),
+                          ],
+                        ])));
           }));
 
   List<Widget> shelvesOf(LibraryScope scope) {
@@ -398,7 +403,7 @@ class _Volume extends StatelessWidget {
                     children: [
                       BookCover(book, width: width),
                       const SizedBox(height: 17),
-                      Text(shortSubject(book.subject),
+                      WholeWords(shortSubject(book.subject),
                           style: const TextStyle(
                               color: ink,
                               fontSize: 14.5,
@@ -426,10 +431,8 @@ class _Results extends StatelessWidget {
     final hits = searchBooks(scope.shelf, scope.series, query);
     final lessons = <(int, _Row)>[];
     for (final (i, r) in scope.rows.indexed) {
-      final c = r['content'], title = plainText(c['title']);
-      if (!hasWords(
-          plainText('${c['title']} ${c['subject']} ${c['skill'] ?? ''}'),
-          query)) continue;
+      final (:title, :all) = plainLesson(r['content']);
+      if (!hasWords(all, query)) continue;
       final rank = title == query
           ? 0
           : title.startsWith(query)
@@ -535,7 +538,7 @@ class LibraryStrip extends StatelessWidget {
   final Future<List<Book>> Function()? load;
   @override
   Widget build(BuildContext context) => LibraryLoader(
-      load: load,
+      load: load ?? () => loadLibrary(scope.exam),
       builder: (context, books, failed, _) => ListenableBuilder(
           listenable: bookProgress,
           builder: (context, _) {

@@ -186,17 +186,19 @@ class _CampusFeedState extends State<CampusFeed> {
                                 const SizedBox(height: 12),
                               ],
                               const SizedBox(height: 15),
-                              Row(children: [
-                                Expanded(
-                                    child: _Heading(lessons.isEmpty
+                              Wrap(
+                                  alignment: WrapAlignment.spaceBetween,
+                                  crossAxisAlignment: WrapCrossAlignment.center,
+                                  children: [
+                                    _Heading(lessons.isEmpty
                                         ? 'Mes cours'
-                                        : 'À découvrir')),
-                                TextButton(
-                                    onPressed: () => widget.onOpen('Cours'),
-                                    style: TextButton.styleFrom(
-                                        foregroundColor: _violet),
-                                    child: const Text('Tous les cours'))
-                              ]),
+                                        : 'À découvrir'),
+                                    TextButton(
+                                        onPressed: () => widget.onOpen('Cours'),
+                                        style: TextButton.styleFrom(
+                                            foregroundColor: _violet),
+                                        child: const Text('Tous les cours'))
+                                  ]),
                               const SizedBox(height: 9),
                               if (ordered.isEmpty)
                                 const Text(

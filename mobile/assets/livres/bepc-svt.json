@@ -4073,7 +4073,7 @@
       },
       {
        "type": "p",
-       "text": "Un syndrome est un ensemble de signes. Immunodéficience veut dire que les défenses sont insuffisantes. Acquise veut dire que l’on n’est pas né avec, ou qu’elle ne vient pas d’un défaut héréditaire."
+       "text": "Un syndrome est un ensemble de signes. Immunodéficience veut dire que les défenses sont insuffisantes. Acquise veut dire qu’elle ne vient pas d’un défaut héréditaire : elle est due à l’infection par le virus."
       },
       {
        "type": "attention",
@@ -5689,11 +5689,16 @@
     {
      "id": "svt-sols-plantes-15",
      "niveau": 1,
-     "kind": "gap",
-     "text": "Quel type de sol, profond et lié aux forêts humides, porte souvent les cacaoyers ? Écris l’adjectif au masculin.",
-     "answer": "ferralitique",
+     "kind": "choice",
+     "text": "Quel type de sol, profond et lié aux forêts humides, porte souvent les cacaoyers ?",
+     "answer": 2,
      "feedback": "Le sol ferralitique est profond. Les longues racines du cacaoyer peuvent y descendre.",
-     "points": 1
+     "points": 1,
+     "options": [
+      "Un sol sableux",
+      "Un sol hydromorphe",
+      "Un sol ferralitique"
+     ]
     },
     {
      "id": "svt-sols-plantes-6",
@@ -5736,7 +5741,7 @@
      "id": "svt-sols-plantes-9",
      "niveau": 2,
      "kind": "gap",
-     "text": "Quel nom donne-t-on aux petites boules des racines du niébé qui abritent des bactéries ? Écris le mot au pluriel.",
+     "text": "Quel nom donne-t-on aux petites boules des racines du niébé qui abritent des bactéries ? Écris le mot au pluriel. (il commence par « nodo »)",
      "answer": "nodosités",
      "feedback": "Les bactéries des nodosités utilisent le diazote de l’air au profit de la plante.",
      "points": 1

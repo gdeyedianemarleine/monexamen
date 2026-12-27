@@ -1,6 +1,7 @@
 import 'dart:io';
 import 'package:flutter/gestures.dart' show TapGestureRecognizer;
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart' show RenderParagraph;
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mission_reader/account.dart';
@@ -227,6 +228,47 @@ void main() {
     expect(study.results, isEmpty);
     await tap(t, find.text('Refaire l’évaluation'));
     expect(find.text('Lancer 30 min'), findsOneWidget);
+  });
+
+  testWidgets('Le retour prévient quand le chronomètre tourne', (t) async {
+    await show(t, essai, page: 'evaluation');
+    await tap(t, find.text('Lancer 30 min'));
+    await t.binding.handlePopRoute();
+    await t.pumpAndSettle();
+    expect(find.text('Quitter cette évaluation ?'), findsOneWidget);
+    await tap(t, find.text('Continuer l’évaluation'));
+    expect(find.text('Mettre en pause'), findsOneWidget);
+    // Le corrigé ouvert, l’élève a fini : plus rien à perdre.
+    await tap(t, find.text('Voir le corrigé et me noter'));
+    await t.binding.handlePopRoute();
+    await t.pumpAndSettle();
+    expect(find.text('Quitter cette évaluation ?'), findsNothing);
+  });
+
+  testWidgets('Un titre agrandi ne coupe aucun mot', (t) async {
+    const titles = [
+      'Induction électromagnétique',
+      'Les institutions juridictionnelles',
+      'Histoire-Géographie'
+    ];
+    await t.pumpWidget(MaterialApp(
+        home: MediaQuery(
+            data: const MediaQueryData(textScaler: TextScaler.linear(2)),
+            child: Center(
+                child: SizedBox(
+                    width: 280,
+                    child: Column(children: [
+                      for (final title in titles) BookHeading(title, size: 26)
+                    ]))))));
+    for (final title in titles) {
+      final text = t.renderObject<RenderParagraph>(find.descendant(
+          of: find.text(title), matching: find.byType(RichText)));
+      for (final word in RegExp(r'[^ -]+').allMatches(title)) {
+        final lines = text.getBoxesForSelection(
+            TextSelection(baseOffset: word.start, extentOffset: word.end));
+        expect(lines, hasLength(1), reason: word[0]);
+      }
+    }
   });
 
   test('Le chronomètre s’arrête à zéro', () {

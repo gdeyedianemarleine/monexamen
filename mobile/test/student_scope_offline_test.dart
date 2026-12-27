@@ -50,4 +50,23 @@ void main() {
       expect(find.textContaining(title), findsWidgets);
     }
   }, skip: !offline);
+
+  testWidgets('Ne plus mémoriser efface les pages lues de l’appareil',
+      (t) async {
+    SharedPreferences.setMockInitialValues({});
+    t.view.physicalSize = const Size(450, 1900);
+    t.view.devicePixelRatio = 1;
+    addTearDown(t.view.reset);
+    study.clear();
+    await restartStudentSession();
+    await study.select('BEPC', '');
+    await enableOfflineProgress();
+    final store = await SharedPreferences.getInstance();
+    await store.setString('$endpoint/livres', '{}');
+    await t.pumpWidget(MaterialApp(home: studentScreen(13, (_) {})));
+    await t.pumpAndSettle();
+    await t.tap(find.textContaining('Mémoriser aussi mes notes'));
+    await t.pumpAndSettle();
+    expect(store.containsKey('$endpoint/livres'), isFalse);
+  }, skip: !offline);
 }

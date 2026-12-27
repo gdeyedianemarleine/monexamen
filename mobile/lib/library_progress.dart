@@ -28,7 +28,7 @@ List<BookPageRef> pagesOf(Chapter c) => [
     ];
 
 bool isRight(Exercise e, String? given, String subject) => e.kind == 'gap'
-    ? acceptsAnswer(given, e.answer, subject: subject)
+    ? acceptsAnswer(given, e.answer, subject: subject, question: e.text)
     : given == e.answer;
 
 /// Ce que l’élève a fait dans un chapitre.
