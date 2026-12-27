@@ -564,11 +564,11 @@
       {
        "type": "p",
        "title": "Kann ich Ihnen helfen?",
-       "text": "Ein Mann steht mit einem Koffer vor dem Bahnhof. Er sucht sein Hotel. Clarisse geht zu ihm. « Guten Tag! Kann ich Ihnen helfen? » « Ja, gern. Ich suche das Hotel am Meer. » « Das ist nicht weit. Gehen Sie mit mir! Ich wohne bei meiner Tante, das Haus ist neben dem Hotel. » « Du bist sehr nett. Wem gehört dieses schöne Haus? » « Es gehört dem Bürgermeister. » Nach zehn Minuten sind sie am Hotel. Der Mann dankt dem Mädchen und gibt ihr eine Postkarte aus Hamburg. « Die Stadt gefällt mir », sagt er. « Danke für deine Hilfe! »"
+       "text": "Ein Mann steht mit einem Koffer vor dem Bahnhof. Er sucht sein Hotel. Clarisse geht zu ihm. « Guten Tag! Kann ich Ihnen helfen? » « Ja, gern. Ich suche das Hotel am Meer. » « Das ist nicht weit. Kommen Sie mit mir! Ich wohne bei meiner Tante, das Haus ist neben dem Hotel. » « Du bist sehr nett. Wem gehört dieses schöne Haus? » « Es gehört dem Bürgermeister. » Nach zehn Minuten sind sie am Hotel. Der Mann dankt dem Mädchen und gibt ihr eine Postkarte aus Hamburg. « Die Stadt gefällt mir », sagt er. « Danke für deine Hilfe! »"
       },
       {
        "type": "p",
-       "text": "Clarisse vouvoie l’homme (Ihnen, Gehen Sie). Lui la tutoie (Du bist sehr nett), car elle est jeune. Relève les verbes helfen, gehören, danken, geben et gefallen : tous appellent ici un datif."
+       "text": "Clarisse vouvoie l’homme (Ihnen, Kommen Sie). Lui la tutoie (Du bist sehr nett), car elle est jeune. Relève les verbes helfen, gehören, danken, geben et gefallen : tous appellent ici un datif."
       },
       {
        "type": "tableau",
@@ -827,7 +827,7 @@
         "ich danke dir für deine Hilfe.",
         "Das Hotel ist schön und das Meer gefällt mir sehr.",
         "Morgen fahre ich mit meinen Freunden zum Markt.",
-        "Viele Grüße, Herr Weber"
+        "Viele Grüße, Karl Weber"
        ]
       }
      ]
@@ -1459,7 +1459,7 @@
      "niveau": 2,
      "kind": "choice",
      "points": 1,
-     "text": "Ergänze: « Lena ___ zu Hause geblieben. »",
+     "text": "Ergänze im Perfekt: « Lena ___ zu Hause geblieben. »",
      "options": [
       "hat",
       "ist",
@@ -1789,7 +1789,7 @@
         ],
         [
          "Payer",
-         "Hier, bitte. — Danke, stimmt so."
+         "Hier, bitte. Stimmt so!"
         ]
        ]
       },
