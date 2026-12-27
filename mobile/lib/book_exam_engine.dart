@@ -378,18 +378,18 @@ class ExamPool {
         ...near.where((c) => reserved.contains(c.id)),
       ].take(3).map((c) => c.id).toSet();
       final long = <ExamQuestion>[];
+      // Une question longue par leçon, pour que l’exercice en croise plusieurs.
       for (final id in lessons) {
-        for (final q in open) {
-          final cost = q.card.points * 3;
-          if (q.chapterId == id &&
-              long.length < 3 &&
-              !taken.contains(q) &&
-              left - cost >= floor) {
-            long.add(q);
-            taken.add(q);
-            left -= cost;
-          }
-        }
+        final q = open
+            .where((q) =>
+                q.chapterId == id &&
+                !taken.contains(q) &&
+                left - q.card.points * 3 >= floor)
+            .firstOrNull;
+        if (q == null) continue;
+        long.add(q);
+        taken.add(q);
+        left -= q.card.points * 3;
       }
       final brief = _draw([
         for (final q in automatic)

@@ -93,7 +93,7 @@ void main() {
               reason: key);
         }
       }
-      for (var seed = 0; seed < 60; seed++) {
+      for (var seed = 0; seed < 300; seed++) {
         final p = compose(book, f.series, seed, drive: seed.isOdd);
         final why = '$name, tirage $seed';
         expect(p.minutes, f.minutes);

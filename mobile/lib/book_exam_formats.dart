@@ -71,6 +71,9 @@ PublishedFormat? publishedFormat(String level, String series, String subject) {
 const _loose =
     'Les exercices de renforcement et d’approfondissement réunissent ici des questions séparées, pas un problème suivi.';
 
+const _reading =
+    'Le texte à lire est court et ses questions ne suivent pas le découpage du format. Les questions courtes viennent de tous les chapitres choisis.';
+
 const _tests = FormatPart('Exercices 1 et 2', 'deux tests objectifs', '4', [
   FormatTask(TaskKind.test, 'Exercice 1 · Test objectif'),
   FormatTask(TaskKind.test, 'Exercice 2 · Test objectif', levels: {1, 2, 3}),
@@ -222,7 +225,7 @@ const publishedFormats = [
             'une activité de construction : graphique, carte ou frise', '6'),
       ],
       missing:
-          'Il n’y a ni document à commenter ni exercice de construction de carte ou de graphique.'),
+          'Les documents à commenter sont courts et n’apparaissent que dans certains sujets. Il n’y a pas d’exercice de construction noté sur 6.'),
   PublishedFormat(
       'BEPC',
       'EDHC',
@@ -233,7 +236,8 @@ const publishedFormats = [
             '7 à 8'),
         FormatPart('Exercice 3', 'une situation d’évaluation', '8 à 9'),
       ],
-      missing: 'Il n’y a pas de texte suivi de questions de compréhension.'),
+      missing:
+          'Il n’y a pas de texte de 10 à 15 lignes suivi de questions de compréhension.'),
   // Deux épreuves de 2 h. Points et coefficient des exemples validés.
   PublishedFormat(
       'BEPC',
@@ -255,7 +259,7 @@ const publishedFormats = [
       ],
       coefficient: 1,
       missing:
-          'Il n’y a ni dictée, ni texte à résumer, ni sujet complet de texte argumentatif.'),
+          'Il n’y a pas de dictée. Un texte à résumer ou un sujet argumentatif n’apparaît que dans certains sujets, sous une forme plus courte.'),
   PublishedFormat(
       'BEPC',
       'Anglais',
@@ -267,7 +271,7 @@ const publishedFormats = [
         FormatPart('Partie 3', 'une activité de maniement de la langue', '6'),
       ],
       coefficient: 1,
-      missing: 'Il n’y a pas de texte anglais suivi de ses questions.'),
+      missing: _reading),
   PublishedFormat(
       'BEPC',
       'Allemand',
@@ -280,7 +284,7 @@ const publishedFormats = [
         FormatPart('Partie 2', 'la compréhension d’un texte écrit', '6'),
         FormatPart('Partie 3', 'une production écrite', '4'),
       ],
-      missing: 'Il n’y a pas de texte allemand suivi de ses questions.'),
+      missing: _reading),
   PublishedFormat(
       'BEPC',
       'Espagnol',
@@ -292,7 +296,7 @@ const publishedFormats = [
             'le maniement de la langue : vocabulaire et grammaire', '5'),
         FormatPart('Partie C', 'une expression écrite', '5'),
       ],
-      missing: 'Il n’y a pas de texte espagnol suivi de ses questions.'),
+      missing: _reading),
   PublishedFormat(
       'BEPC',
       'Arts plastiques',
@@ -313,7 +317,8 @@ const publishedFormats = [
         FormatPart('Chant',
             'une situation d’évaluation avec une partition ou un texte', '5'),
       ],
-      missing: 'Il n’y a ni partition ni texte de chant à exploiter.'),
+      missing:
+          'Il n’y a ni partition à lire ni mélodie à écrire. Un texte de chanson n’apparaît que dans certains sujets.'),
   PublishedFormat('BAC', 'Mathématiques', 180, _short,
       series: 'A1', coefficient: 3, domains: _literary, missing: _loose),
   PublishedFormat('BAC', 'Mathématiques', 120, _short,
