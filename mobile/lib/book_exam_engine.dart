@@ -1,4 +1,5 @@
 import 'dart:math' as math;
+import 'book_exam_formats.dart';
 import 'books_model.dart';
 import 'practice.dart' show PracticeQuestion;
 import 'workshops.dart' show inClass;
@@ -47,23 +48,29 @@ class ExamQuestion {
       required this.level,
       this.context = '',
       this.solution = const [],
+      this.part = '',
       this.units = 0});
   final PracticeQuestion card;
   final String chapterId, chapter, context;
   final int level, units;
 
+  /// Exercice du format publié, vide dans une composition habituelle.
+  final String part;
+
   /// Vide pour une question corrigée automatiquement.
   final List<String> solution;
   bool get written => solution.isNotEmpty;
 
-  ExamQuestion worth(int units, [math.Random? random]) => ExamQuestion(
-      card: random == null ? card : card.shuffled(random),
-      chapterId: chapterId,
-      chapter: chapter,
-      level: level,
-      context: context,
-      solution: solution,
-      units: units);
+  ExamQuestion worth(int units, math.Random random, [String part = '']) =>
+      ExamQuestion(
+          card: card.shuffled(random),
+          chapterId: chapterId,
+          chapter: chapter,
+          level: level,
+          context: context,
+          solution: solution,
+          part: part,
+          units: units);
 
   Map<String, dynamic> toJson() => {
         'lesson': card.lesson,
@@ -80,6 +87,7 @@ class ExamQuestion {
         'context': context,
         'level': level,
         'units': units,
+        if (part.isNotEmpty) 'part': part,
         'solution': solution
       };
   factory ExamQuestion.fromJson(Map d) => ExamQuestion(
@@ -98,6 +106,7 @@ class ExamQuestion {
       context: d['context'],
       level: d['level'],
       units: d['units'],
+      part: d['part'] ?? '',
       solution: List<String>.of((d['solution'] as List).cast<String>()));
 }
 
@@ -121,6 +130,9 @@ class ExamPaper {
   int get written => questions.length - automatic;
   int unitsOf({required bool written}) =>
       questions.fold(0, (n, q) => n + (q.written == written ? q.units : 0));
+
+  /// Vrai si le sujet suit la structure d’un format publié.
+  bool get guided => questions.any((q) => q.part.isNotEmpty);
 
   /// Sujet nettement trop court pour la durée choisie.
   bool get short => work < minutes * .6;
@@ -272,6 +284,182 @@ class ExamPool {
     return picked;
   }
 
+  /// Sujet construit sur un format publié, avec le travail estimé. Liste vide
+  /// si les chapitres choisis ne fournissent pas chaque exercice.
+  (List<ExamQuestion>, int) _follow(PublishedFormat f, math.Random rng) {
+    const none = (<ExamQuestion>[], 0);
+    final chapters = [for (final e in evaluations) e.$1]..shuffle(rng);
+    final present = [
+      for (var i = 0; i < f.domains.length; i++)
+        if (chapters.any((c) => f.inDomain(c, i))) i
+    ];
+    final offset = present.isEmpty ? 0 : rng.nextInt(present.length);
+    int? domain(FormatTask t) {
+      final turn = t.turn;
+      return turn == null || present.isEmpty
+          ? t.domain
+          : present[(offset + turn) % present.length];
+    }
+
+    bool suits(FormatTask t, Chapter c) {
+      final d = domain(t);
+      return d == null || f.inDomain(c, d);
+    }
+
+    final tasks = [for (final p in f.parts) ...p.tasks];
+    Iterable<FormatTask> of(TaskKind kind) =>
+        tasks.where((t) => t.kind == kind);
+    final picked = <FormatTask, List<ExamQuestion>>{};
+    final reserved = <String>{}, taken = <ExamQuestion>{};
+    var left = f.minutes;
+    void keep(FormatTask t, ExamQuestion q, int cost) {
+      (picked[t] ??= []).add(q);
+      taken.add(q);
+      left -= cost;
+    }
+
+    /// Chapitres du bon domaine, ceux qui n’ont pas encore servi d’abord.
+    List<Chapter> choices(FormatTask t) {
+      final all = chapters.where((c) => suits(t, c)).toList();
+      return [
+        ...all.where((c) => !reserved.contains(c.id)),
+        ...all.where((c) => reserved.contains(c.id)),
+      ];
+    }
+
+    for (final t in of(TaskKind.situation)) {
+      final c = choices(t).firstOrNull;
+      if (c == null) return none;
+      reserved.add(c.id);
+      for (final q in evaluations.firstWhere((e) => e.$1 == c).$2) {
+        keep(t, q, 0);
+      }
+      left -= c.evaluation.minutes;
+    }
+
+    // Renforcement : une seule leçon, réponses à construire de préférence.
+    for (final t in of(TaskKind.practice)) {
+      for (final c in choices(t)) {
+        final list = [
+          for (final q in automatic)
+            if (q.chapterId == c.id && q.level == 2 && !taken.contains(q)) q
+        ]..shuffle(rng);
+        if (list.length < 3) continue;
+        reserved.add(c.id);
+        for (final q in [
+          ...list.where((q) => q.card.options.isEmpty),
+          ...list.where((q) => q.card.options.isNotEmpty)
+        ].take(5)) {
+          keep(t, q, 2);
+        }
+        break;
+      }
+      if (picked[t] == null) return none;
+    }
+
+    // Temps des tests objectifs, gardé avant les questions longues.
+    final sizes = {
+      for (final p in f.parts)
+        for (final t in p.tasks)
+          if (t.kind == TaskKind.test)
+            t: int.parse(p.points) * 2 ~/ p.tasks.length
+    };
+    left -= sizes.values.fold(0, (a, b) => a + b) * 2;
+    if (left < 0) return none;
+
+    // Approfondissement : plusieurs leçons, en commençant par le bon domaine.
+    final deep = of(TaskKind.deep).toList();
+    for (final (i, t) in deep.indexed) {
+      final share = left ~/ (deep.length - i), floor = left - share;
+      final near = choices(t);
+      final lessons = [
+        ...near.where((c) => !reserved.contains(c.id)),
+        ...chapters.where((c) => !near.contains(c) && !reserved.contains(c.id)),
+        ...near.where((c) => reserved.contains(c.id)),
+      ].take(3).map((c) => c.id).toSet();
+      final long = <ExamQuestion>[];
+      // Une question longue par leçon, pour que l’exercice en croise plusieurs.
+      for (final id in lessons) {
+        final q = open
+            .where((q) =>
+                q.chapterId == id &&
+                !taken.contains(q) &&
+                left - q.card.points * 3 >= floor)
+            .firstOrNull;
+        if (q == null) continue;
+        long.add(q);
+        taken.add(q);
+        left -= q.card.points * 3;
+      }
+      final brief = _draw([
+        for (final q in automatic)
+          if (lessons.contains(q.chapterId) &&
+              q.level == 3 &&
+              !taken.contains(q))
+            q
+      ], math.min(4, (left - floor) ~/ 2), rng);
+      if (long.isEmpty && brief.length < 3) return none;
+      for (final q in brief) {
+        keep(t, q, 2);
+      }
+      (picked[t] ??= []).addAll(long);
+      reserved.addAll([for (final q in picked[t]!) q.chapterId]);
+    }
+
+    // Tests objectifs : d’abord les leçons absentes des autres exercices, et
+    // les questions à choix avant les mots à compléter.
+    for (final t in of(TaskKind.test)) {
+      final names = {
+        for (final c in chapters)
+          if (suits(t, c)) c.id,
+        if (domain(t) == null) ''
+      };
+      final list = <ExamQuestion>[];
+      for (final (used, gap) in const [
+        (false, false),
+        (false, true),
+        (true, false),
+        (true, true)
+      ]) {
+        list.addAll(_draw([
+          for (final q in automatic)
+            if (names.contains(q.chapterId) &&
+                t.levels.contains(q.level) &&
+                !taken.contains(q) &&
+                reserved.contains(q.chapterId) == used &&
+                q.card.options.isEmpty == gap)
+              q
+        ], sizes[t]! - list.length, rng));
+      }
+      if (list.length < 3) return none;
+      left += sizes[t]! * 2;
+      for (final level in [1, 2, 3]) {
+        for (final q in list.where((q) => q.level == level)) {
+          keep(t, q, 2);
+        }
+      }
+    }
+
+    final questions = <ExamQuestion>[];
+    for (final p in f.parts) {
+      final list = [
+        for (final t in p.tasks)
+          for (final q in picked[t]!) (t, q)
+      ];
+      // Un renforcement ou une démonstration vaut plus qu’une réponse d’un mot.
+      final units = shareUnits([
+        for (final (t, q) in list)
+          t.kind == TaskKind.practice || q.written && q.context.isEmpty
+              ? q.card.points * 2
+              : q.card.points
+      ], int.parse(p.points) * 4);
+      for (final (i, (t, q)) in list.indexed) {
+        questions.add(q.worth(units[i], rng, t.label));
+      }
+    }
+    return (questions, f.minutes - left);
+  }
+
   ExamPaper compose(
       {required Book book,
       required String series,
@@ -280,7 +468,26 @@ class ExamPool {
       int? minutes,
       math.Random? random}) {
     final rng = random ?? math.Random();
-    final time = minutes ?? format.minutes;
+    final published = format == ExamFormat.mock
+        ? publishedFormat(book.level, series, book.subject)
+        : null;
+    final time = minutes ?? published?.minutes ?? format.minutes;
+    if (published != null &&
+        published.followable &&
+        published.minutes == time) {
+      final (questions, work) = _follow(published, rng);
+      if (questions.isNotEmpty) {
+        return ExamPaper(
+            level: book.level,
+            series: series,
+            subject: book.subject,
+            scope: scope,
+            format: format,
+            minutes: time,
+            work: work,
+            questions: questions);
+      }
+    }
     final written = <ExamQuestion>[];
     var spent = 0;
     if (format != ExamFormat.quiz) {
@@ -336,19 +543,20 @@ class ExamPool {
   }
 }
 
-/// Ramène un barème quelconque à 20 points exactement, par quarts de point.
-List<int> shareUnits(List<int> points) {
+/// Ramène un barème quelconque à [total] exactement, par quarts de point :
+/// 20 points sans autre précision.
+List<int> shareUnits(List<int> points, [int total = examUnits]) {
   if (points.isEmpty) return const [];
-  assert(points.length <= examUnits);
+  assert(points.length <= total);
   final sum = points.fold(0, (a, b) => a + b);
   final units = [
-    for (final p in points) math.max(1, p * examUnits ~/ sum),
+    for (final p in points) math.max(1, p * total ~/ sum),
   ];
   final order = [for (var i = 0; i < points.length; i++) i];
-  int rest(int i) => points[i] * examUnits % sum;
+  int rest(int i) => points[i] * total % sum;
   order.sort((a, b) =>
       rest(a) == rest(b) ? a.compareTo(b) : rest(b).compareTo(rest(a)));
-  var missing = examUnits - units.fold(0, (a, b) => a + b);
+  var missing = total - units.fold(0, (a, b) => a + b);
   for (var i = 0; missing > 0; i = (i + 1) % order.length, missing--) {
     units[order[i]]++;
   }

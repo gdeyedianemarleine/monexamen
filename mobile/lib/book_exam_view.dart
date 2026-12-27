@@ -325,7 +325,9 @@ extension _BookExamView on _BookExamDeskState {
           _near,
         ],
         Text(
-            'Ces durées sont des choix d’entraînement. Pour la durée exacte de ton épreuve, fie-toi à ta convocation.',
+            _format == ExamFormat.mock && _published != null
+                ? 'Le format publié par la DPFC prévoit ${formatMinutes(_published!.minutes)}.${_published!.followable ? ' Avec une autre durée, le sujet ne suit pas sa structure.' : ''} Pour la durée exacte de ton épreuve, fie-toi à ta convocation.'
+                : 'Ces durées sont des choix d’entraînement. Pour la durée exacte de ton épreuve, fie-toi à ta convocation.',
             style: TextStyle(height: 1.4, color: cs.onSurfaceVariant)),
       ]),
       if (_book != null)
@@ -396,8 +398,34 @@ extension _BookExamView on _BookExamDeskState {
         Text(value, style: const TextStyle(height: 1.35)),
       ])));
 
+  Widget _structure(PublishedFormat f, bool guided) => _Box([
+        const _Title('Structure de l’épreuve'),
+        _near,
+        _line('Durée publiée', formatMinutes(f.minutes)),
+        _line('Coefficient',
+            f.coefficient == null ? 'non précisé' : '${f.coefficient}'),
+        const Divider(height: 26),
+        for (final part in f.parts)
+          _line(part.name, '${part.nature}, ${part.points} points'),
+        const Divider(height: 26),
+        Text(
+            guided
+                ? 'Ton sujet suit ces exercices et ces points avec les questions des livres.'
+                : f.followable
+                    ? 'Ta durée ou tes chapitres ne permettent pas de suivre cette structure. Ton sujet contient des questions courtes, puis une partie rédigée.'
+                    : 'Ton sujet ne suit pas cette structure. Il contient des questions courtes, puis une partie rédigée.',
+            style: const TextStyle(height: 1.45)),
+        if (f.missing.isNotEmpty && (guided || !f.followable)) ...[
+          _near,
+          const Text('Ce que cet entraînement ne contient pas', style: _strong),
+          const SizedBox(height: 4),
+          Text(f.missing, style: const TextStyle(height: 1.45)),
+        ],
+      ]);
+
   List<Widget> _cover() {
     final p = _paper!, cs = Theme.of(context).colorScheme;
+    final published = p.format == ExamFormat.mock ? _published : null;
     final short = p.unitsOf(written: false), long = p.unitsOf(written: true);
     return [
       _Box([
@@ -406,7 +434,10 @@ extension _BookExamView on _BookExamDeskState {
         const SizedBox(height: 4),
         _Title(p.format.title),
         const SizedBox(height: 4),
-        Text('Ce sujet n’est pas un sujet officiel.',
+        Text(
+            published == null
+                ? 'Ce sujet n’est pas un sujet officiel.'
+                : 'Inspiré du format publié par la DPFC. Ce sujet n’est pas un sujet officiel.',
             style: TextStyle(color: cs.onSurfaceVariant)),
         const Divider(height: 26),
         _line('Niveau', p.level),
@@ -423,6 +454,7 @@ extension _BookExamView on _BookExamDeskState {
           _line('Partie rédigée',
               '${_count(p.written, 'question')} que tu noteras avec le corrigé, ${unitsPoints(long)}'),
       ]),
+      if (published != null) _structure(published, p.guided),
       if (p.short)
         _Box(tint: const Color(0xfffff6e2), [
           const Text('Sujet plus court que prévu', style: _strong),
@@ -482,6 +514,10 @@ extension _BookExamView on _BookExamDeskState {
                 icon: const Icon(Icons.grid_view_rounded),
                 label: const Text('Voir le plan')),
           ]),
+      if (q.part.isNotEmpty)
+        Padding(
+            padding: const EdgeInsets.only(bottom: 10),
+            child: Text(q.part, style: const TextStyle(height: 1.35))),
       if (q.context.isNotEmpty)
         _Box(tint: const Color(0xfff1eeff), [
           const Text('Situation', style: _strong),
@@ -565,10 +601,15 @@ extension _BookExamView on _BookExamDeskState {
             '${_count(all.length - copy.blanks, 'réponse')} · ${copy.blanks} vide${copy.blanks > 1 ? 's' : ''} · ${copy.flags.length} à revoir',
             style: _strong),
         _gap,
-        Wrap(spacing: 8, runSpacing: 8, children: [
-          for (final (i, q) in all.indexed)
-            _tile(i, q, copy.answered(i), copy.flags.contains(i))
-        ]),
+        for (final part in {for (final q in all) q.part}) ...[
+          if (part.isNotEmpty) ...[Text(part, style: _strong), _near],
+          Wrap(spacing: 8, runSpacing: 8, children: [
+            for (final (i, q) in all.indexed)
+              if (q.part == part)
+                _tile(i, q, copy.answered(i), copy.flags.contains(i))
+          ]),
+          if (part.isNotEmpty) _gap,
+        ],
         _gap,
         Wrap(spacing: 14, runSpacing: 6, children: [
           for (final (icon, text) in const [
@@ -772,6 +813,7 @@ extension _BookExamView on _BookExamDeskState {
     final mine = copy.marks[i];
     return _Box([
       Text('Question ${i + 1} · ${unitsPoints(q.units)}', style: _strong),
+      if (q.part.isNotEmpty) Text(q.part),
       Text(q.chapter,
           style:
               TextStyle(color: Theme.of(context).colorScheme.onSurfaceVariant)),
@@ -834,6 +876,7 @@ extension _BookExamView on _BookExamDeskState {
                 'Question ${i + 1} · ${ok ? 'Juste' : blank ? 'Sans réponse' : 'À revoir'} · ${ok ? unitsMark(q.units) : '0'} sur ${unitsMark(q.units)}',
                 style: _strong.copyWith(color: color))),
       ]),
+      if (q.part.isNotEmpty) ...[const SizedBox(height: 4), Text(q.part)],
       _near,
       Text(q.card.prompt, style: const TextStyle(fontSize: 16, height: 1.4)),
       _near,

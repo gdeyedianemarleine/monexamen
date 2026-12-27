@@ -8,6 +8,7 @@ import 'account.dart' show account;
 import 'api_config.dart' show offline;
 import 'bank_sync.dart' show bankRevision;
 import 'book_exam_engine.dart';
+import 'book_exam_formats.dart';
 import 'books_model.dart';
 import 'design.dart';
 import 'leave_guard.dart';
@@ -91,7 +92,7 @@ class _BookExamDeskState extends State<BookExamDesk>
   };
   late bool _whole = _chosen.isEmpty;
   ExamFormat _format = ExamFormat.quiz;
-  int _mock = ExamFormat.mock.minutes;
+  late int _mock = _usual;
   List<Map<String, dynamic>> _workshops = const [];
   SharedPreferences? _store;
   ExamCopy? _draft, _copy;
@@ -104,6 +105,12 @@ class _BookExamDeskState extends State<BookExamDesk>
 
   DateTime get _now => (widget.now ?? DateTime.now)();
   String get _key => '$_drafts${widget.level}.${widget.series}';
+
+  /// Format publié pour la matière choisie, s’il existe.
+  PublishedFormat? get _published => _book == null
+      ? null
+      : publishedFormat(widget.level, widget.series, _book!.subject);
+  int get _usual => _published?.minutes ?? ExamFormat.mock.minutes;
   List<Chapter> get _chapters => _book?.chaptersFor(widget.series) ?? const [];
   bool get _active =>
       !_ended && (_stage == _Stage.doing || _stage == _Stage.plan);
@@ -226,6 +233,7 @@ class _BookExamDeskState extends State<BookExamDesk>
   void _selectBook(Book book) => setState(() {
         if (book == _book) return;
         _book = book;
+        _mock = _usual;
         _chosen.clear();
         _whole = true;
       });
