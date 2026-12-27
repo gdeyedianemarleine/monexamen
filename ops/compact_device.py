@@ -25,6 +25,7 @@ def swipe():
 
 def find(label, tap=False, scroll=False):
     start = time.monotonic()
+    seen = []
     for turn in range(14):
         if scroll and turn:
             swipe()
@@ -32,6 +33,18 @@ def find(label, tap=False, scroll=False):
         shell('uiautomator', 'dump', '/sdcard/mission.xml')
         xml = shell('cat', '/sdcard/mission.xml')
         (OUT / 'last.xml').write_text(xml)
+        frozen = re.search(r'text="([^"]*)(?: isn|&#39;|’)[^"]*responding', xml)
+        if frozen:
+            # L’accueil de l’émulateur se fige parfois au démarrage. MISSION,
+            # jamais : son propre blocage reste un échec.
+            print('Programme figé :', frozen[1], flush=True)
+            if 'MISSION' in frozen[1]:
+                raise RuntimeError('L’application ne répond pas')
+            wait = re.search(r'text="Wait".*?bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"', xml)
+            if wait:
+                x, y, r, b = map(int, wait.groups())
+                shell('input', 'tap', str((x+r)//2), str((y+b)//2))
+            continue
         seen = []
         for item in ElementTree.fromstring(xml).iter('node'):
             name = item.get('content-desc', '') + ' ' + item.get('text', '')
