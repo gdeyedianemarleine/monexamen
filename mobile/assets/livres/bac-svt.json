@@ -5448,9 +5448,9 @@
      "id": "spermaphytes-15",
      "niveau": 2,
      "kind": "gap",
-     "text": "Une espèce a 2n = 24. Combien de chromosomes contient son œuf accessoire ?",
-     "answer": "36",
-     "feedback": "L’œuf accessoire est à 3n. Ici n = 12, donc 3 × 12 = 36.",
+     "text": "Une espèce a 2n = 16. Combien de chromosomes contient son œuf accessoire ?",
+     "answer": "24",
+     "feedback": "L’œuf accessoire est à 3n. Ici n = 8, donc 3 × 8 = 24.",
      "points": 2
     },
     {
