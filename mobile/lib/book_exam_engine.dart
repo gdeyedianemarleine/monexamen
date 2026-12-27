@@ -716,3 +716,10 @@ class ExamCopy {
     return copy;
   }
 }
+
+/// Le résultat enregistré d’une activité. Une épreuve de la bibliothèque,
+/// comptée en quarts de point, se lit sur 20.
+String scoreLabel(Map<String, dynamic> r) =>
+    r['kind'] != 'Jeux' && r['total'] == examUnits
+        ? '${unitsMark(r['score'])} / 20'
+        : '${r['score']} / ${r['total']}';

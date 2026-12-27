@@ -534,7 +534,9 @@ class LessonActivity extends StatelessWidget {
         if (correct == null) {
           return AnswerField(
               onSubmit: (text) => onAnswer?.call(
-                  acceptsAnswer(text, d['answer'], subject: subject), text));
+                  acceptsAnswer(text, d['answer'],
+                      subject: subject, question: d['text'] ?? ''),
+                  text));
         }
       case 'choice':
       case 'boolean':

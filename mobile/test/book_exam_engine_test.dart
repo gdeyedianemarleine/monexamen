@@ -340,4 +340,12 @@ void main() {
       }
     }
   });
+
+  test('Une épreuve enregistrée se lit sur 20', () {
+    String label(String kind, int score, int total) =>
+        scoreLabel({'kind': kind, 'score': score, 'total': total});
+    expect(label('Examens blancs', 35, examUnits), '8,75 / 20');
+    expect(label('Examens blancs', 7, 10), '7 / 10');
+    expect(label('Jeux', 35, 80), '35 / 80');
+  });
 }

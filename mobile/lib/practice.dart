@@ -85,7 +85,7 @@ class PracticeQuestion {
       value != null &&
       (options.isEmpty
           ? acceptsAnswer(value, answer,
-              subject: subject.isEmpty ? null : subject)
+              subject: subject.isEmpty ? null : subject, question: prompt)
           : value == answer);
 
   /// La saisie ne diffère de la réponse que par ses accents.

@@ -21,6 +21,7 @@ import 'design.dart';
 import 'games.dart' show GamesHub;
 import 'directory.dart' show liveRoute, screenFor, Laboratory;
 import 'lab3d.dart';
+import 'book_exam_engine.dart' show scoreLabel;
 import 'main.dart' show Lesson, decodeLibrary, remembersLessons;
 import 'practice.dart';
 import 'study.dart';
@@ -680,7 +681,7 @@ class _Scores extends StatelessWidget {
                           s['kind'],
                           (s['date'] ?? '').toString().split('T').first
                         ].join(' · ')),
-                        trailing: Text([s['score'], s['total']].join(' / '),
+                        trailing: Text(scoreLabel(s),
                             style: const TextStyle(
                                 fontWeight: FontWeight.bold, color: iris)))),
             ]);

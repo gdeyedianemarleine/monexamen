@@ -101,7 +101,7 @@ extension _Course on _StudentState {
     final ok = d['options'] != null
         ? response == d['answer']
         : acceptsAnswer(response as String, d['answer'],
-            subject: doc['subject']);
+            subject: doc['subject'], question: d['text'] ?? '');
     if (i == 0) givenIn(code).clear();
     givenIn(code)[i] = response;
     quiz.add(ok ? q[i]['settings']['points'] as int : 0);

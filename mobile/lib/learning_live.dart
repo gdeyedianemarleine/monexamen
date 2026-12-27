@@ -5,6 +5,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'account.dart' show account;
 import 'answers.dart';
+import 'book_exam_engine.dart' show scoreLabel;
 import 'design.dart' show Reveal;
 import 'leave_guard.dart';
 import 'practice.dart' show PracticeQuestion;
