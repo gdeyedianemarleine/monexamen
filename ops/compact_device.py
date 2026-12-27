@@ -56,6 +56,9 @@ def launch():
 try:
     # L’accueil de l’émulateur se fige parfois et recouvre l’application.
     shell('settings', 'put', 'global', 'hide_error_dialogs', '1')
+    for _ in range(3):
+        time.sleep(5)
+        shell('am', 'force-stop', 'com.google.android.apps.nexuslauncher')
     launch()
     find('Classe de troisième', True)
     find('Enregistrer mon choix', True)
