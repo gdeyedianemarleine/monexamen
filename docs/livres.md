@@ -4,31 +4,31 @@
 
 | Niveau | Matière | Chapitres | Exercices | Ateliers du Drive rattachés |
 | --- | --- | ---: | ---: | ---: |
-| BEPC | Allemand | 8 | 104 | 0 |
-| BEPC | Anglais | 8 | 103 | 0 |
-| BEPC | Arts plastiques | 6 | 66 | 0 |
-| BEPC | EDHC | 10 | 125 | 0 |
-| BEPC | EPS | 6 | 66 | 0 |
-| BEPC | Espagnol | 8 | 104 | 0 |
-| BEPC | Français | 12 | 148 | 0 |
-| BEPC | Histoire-Géographie | 11 | 140 | 2 |
-| BEPC | Mathématiques | 15 | 193 | 14 |
+| BEPC | Allemand | 8 | 114 | 0 |
+| BEPC | Anglais | 8 | 131 | 0 |
+| BEPC | Arts plastiques | 6 | 76 | 0 |
+| BEPC | EDHC | 10 | 153 | 0 |
+| BEPC | EPS | 6 | 81 | 0 |
+| BEPC | Espagnol | 8 | 121 | 0 |
+| BEPC | Français | 13 | 193 | 0 |
+| BEPC | Histoire-Géographie | 11 | 175 | 2 |
+| BEPC | Mathématiques | 15 | 225 | 14 |
 | BEPC | Physique-Chimie | 15 | 208 | 79 |
-| BEPC | Sciences de la Vie et de la Terre | 10 | 120 | 4 |
-| BEPC | Éducation musicale | 5 | 56 | 0 |
-| BAC | Allemand | 7 | 91 | 0 |
-| BAC | Anglais | 8 | 104 | 0 |
-| BAC | Arts plastiques | 6 | 66 | 0 |
-| BAC | EPS | 6 | 66 | 0 |
-| BAC | Espagnol | 8 | 104 | 0 |
-| BAC | Français | 12 | 144 | 0 |
-| BAC | Histoire-Géographie | 13 | 168 | 0 |
-| BAC | Mathématiques | 27 | 331 | 73 |
-| BAC | Philosophie | 13 | 156 | 0 |
-| BAC | Physique-Chimie | 28 | 336 | 104 |
-| BAC | Sciences de la Vie et de la Terre | 18 | 229 | 0 |
-| BAC | Éducation musicale | 6 | 66 | 0 |
-| | **Total** | **266** | **3294** | **276** |
+| BEPC | Sciences de la Vie et de la Terre | 10 | 145 | 4 |
+| BEPC | Éducation musicale | 5 | 64 | 0 |
+| BAC | Allemand | 7 | 105 | 0 |
+| BAC | Anglais | 8 | 131 | 0 |
+| BAC | Arts plastiques | 6 | 73 | 0 |
+| BAC | EPS | 6 | 80 | 0 |
+| BAC | Espagnol | 8 | 119 | 0 |
+| BAC | Français | 14 | 184 | 0 |
+| BAC | Histoire-Géographie | 13 | 205 | 0 |
+| BAC | Mathématiques | 27 | 376 | 73 |
+| BAC | Philosophie | 13 | 185 | 0 |
+| BAC | Physique-Chimie | 28 | 397 | 104 |
+| BAC | Sciences de la Vie et de la Terre | 20 | 292 | 0 |
+| BAC | Éducation musicale | 6 | 75 | 0 |
+| | **Total** | **271** | **3908** | **276** |
 
 ## Format
 
@@ -38,7 +38,9 @@ Les mêmes exercices alimentent le lecteur, les examens (`book_exam*.dart`) et l
 
 ## Sources
 
-- Le programme éducatif et guide d’exécution de physique-chimie de troisième, présent dans le Drive, a servi à vérifier les habiletés de ce livre. Aucun autre guide n’a été consulté.
+- Les habiletés ont été comparées aux [programmes éducatifs et guides d’exécution](https://dpfc-ci.net/documents/programmes-educatifs-et-guides-dexecution/programmes-educatifs-et-guides-dexecution-du-secondaire/) publiés par la DPFC. La comparaison a été faite par leçon, sans relecture d’enseignant. Aucun guide n’a été trouvé pour la physique-chimie de terminale A.
+- La progression 2026–2027 décide des leçons. Quand un guide plus ancien la contredit, elle l’emporte. Les notions hors guide portent le titre « Pour aller plus loin ».
+- Les durées et parties de l’examen blanc s’inspirent des [formats d’évaluation](https://dpfc-ci.net/documents/format-devaluations/) de la DPFC, quand un format existe.
 - Les ateliers issus du Drive complètent les chapitres. Le robot peut en retirer : un atelier absent est ignoré.
 - Les faits d’histoire, de droit, de santé, de sport et de culture ont été rédigés sans consultation systématique d’une source.
 
