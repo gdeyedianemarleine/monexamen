@@ -2682,7 +2682,7 @@
      "niveau": 2,
      "kind": "gap",
      "points": 1,
-     "text": "Complete with one word: The sea level is ___ to rise, according to many scientists. (probable)",
+     "text": "Complete with one word: The sea level is ___ to rise, according to many scientists. (probable, 6 lettres)",
      "answer": "likely",
      "feedback": "Be likely to + base verbale exprime une probabilité."
     },
@@ -4171,7 +4171,7 @@
       "The girl who won the prize is my cousin.",
       "The road that leads to Man is new."
      ],
-     "feedback": "Dans la première phrase, that est complément de bought. Dans les autres, le pronom est sujet et reste obligatoire.",
+     "feedback": "Dans « The book that I bought », that est complément de bought. Dans les autres, le pronom est sujet et reste obligatoire.",
      "answer": 0
     },
     {
@@ -4961,10 +4961,6 @@
     {
      "mot": "Refugee",
      "sens": "Personne qui a fui son pays à cause d’un danger grave et reconnu."
-    },
-    {
-     "mot": "Life expectancy",
-     "sens": "Espérance de vie."
     }
    ],
    "exercices": [
@@ -5080,7 +5076,7 @@
       "All students in Daloa want better buses.",
       "Forty of the 50 students surveyed in Daloa want better buses."
      ],
-     "feedback": "Seule la première phrase indique le groupe interrogé et un nombre exact.",
+     "feedback": "Seule cette phrase indique le groupe interrogé et un nombre exact.",
      "answer": 2
     },
     {
@@ -5849,7 +5845,7 @@
      "niveau": 2,
      "kind": "gap",
      "points": 1,
-     "text": "Complete with one word: Some people shake hands, ___ others bow. (alors que)",
+     "text": "Complete with one word: Some people shake hands, ___ others bow. (alors que, 7 lettres)",
      "answer": "whereas",
      "feedback": "Whereas oppose deux pratiques dans une même phrase.",
      "indice": "Ce mot de sept lettres commence par w."

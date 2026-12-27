@@ -1088,7 +1088,7 @@
      "niveau": 1,
      "kind": "gap",
      "points": 1,
-     "text": "Complète avec le pronom relatif : Das Boot, ___ dort liegt, ist alt. (das Boot)",
+     "text": "Complète avec le pronom relatif (forme de der, die, das) : Das Boot, ___ dort liegt, ist alt. (das Boot)",
      "answer": "das",
      "feedback": "Boot est neutre singulier et le pronom est sujet de liegt."
     },
@@ -1120,7 +1120,7 @@
      "niveau": 2,
      "kind": "gap",
      "points": 1,
-     "text": "Complète avec le pronom relatif : Der Platz, ___ er gewählt hat, liegt an der Lagune. (der Platz)",
+     "text": "Complète avec le pronom relatif (forme de der, die, das) : Der Platz, ___ er gewählt hat, liegt an der Lagune. (der Platz)",
      "answer": "den",
      "feedback": "Platz est masculin et le pronom est complément d’objet direct de gewählt : accusatif."
     },
@@ -1166,7 +1166,7 @@
      "niveau": 2,
      "kind": "gap",
      "points": 1,
-     "text": "Complète avec le pronom relatif : Das ist der Freund, ___ ich geholfen habe.",
+     "text": "Complète avec le pronom relatif (forme de der, die, das) : Das ist der Freund, ___ ich geholfen habe.",
      "answer": "dem",
      "feedback": "Helfen demande le datif ; antécédent masculin singulier : dem."
     },
@@ -3154,7 +3154,7 @@
      "niveau": 2,
      "kind": "gap",
      "points": 1,
-     "text": "Complète avec le pronom relatif : Mein Lachen, ___ ich von meiner Oma habe, gefällt mir. (das Lachen)",
+     "text": "Complète avec le pronom relatif (forme de der, die, das) : Mein Lachen, ___ ich von meiner Oma habe, gefällt mir. (das Lachen)",
      "answer": "das",
      "feedback": "Neutre, complément d’objet de habe : accusatif, das."
     },

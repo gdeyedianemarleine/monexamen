@@ -343,7 +343,7 @@
      "id": "bac-ap-couleur-2",
      "niveau": 1,
      "kind": "gap",
-     "text": "Quel mot désigne une composition faite avec une seule teinte déclinée en plusieurs valeurs ?",
+     "text": "Quel mot de 7 lettres désigne une composition faite avec une seule teinte déclinée en plusieurs valeurs ?",
      "points": 1,
      "answer": "camaïeu",
      "feedback": "On garde la même famille de couleur et on fait varier le clair et le foncé."
@@ -2537,7 +2537,7 @@
      "id": "bac-ap-statuaire-cubisme-3",
      "niveau": 1,
      "kind": "gap",
-     "text": "Quel mot désigne la petite notice placée à côté d’une œuvre exposée ?",
+     "text": "Quel mot de 6 lettres désigne la petite notice placée à côté d’une œuvre exposée ?",
      "points": 1,
      "answer": "cartel",
      "feedback": "Le cartel donne le nom, la matière, la provenance, la date et parfois la fonction."

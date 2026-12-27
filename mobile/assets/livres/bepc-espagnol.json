@@ -942,7 +942,7 @@
     },
     {
      "mot": "Capital",
-     "sens": "La ciudad où siègent les principales institutions d’un pays."
+     "sens": "Ville où siègent les principales institutions d’un pays."
     },
     {
      "mot": "Hay",
@@ -3621,7 +3621,7 @@
      "niveau": 3,
      "kind": "gap",
      "points": 2,
-     "text": "Lee: « A Ana le gusta el té. A Luis no le gusta. A Eva tampoco. » ¿A cuántas personas les gusta el té? Escribe el número en letras.",
+     "text": "Lee: « A Ana le gusta el té. A Luis no le gusta. A Eva tampoco. » ¿A cuántas personas les gusta el té? Completa con letras: a ___ persona.",
      "answer": "una",
      "feedback": "Seule Ana aime le thé : una persona. Tampoco confirme la négation pour Eva."
     },

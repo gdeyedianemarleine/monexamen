@@ -1739,9 +1739,9 @@
          "passage d’une classe d’âge"
         ],
         [
-         "fokwé",
+         "fatchué",
          "Ébrié, région d’Abidjan",
-         "danse guerrière lors de la sortie d’une génération"
+         "fête de génération, avec danse guerrière"
         ],
         [
          "poro",
@@ -1762,7 +1762,7 @@
       },
       {
        "type": "attention",
-       "text": "Le poro est d’abord une initiation. Une partie de ses musiques et de ses lieux est réservée aux initiés. Le fokwé est une danse de guerriers, pas un masque."
+       "text": "Le poro est d’abord une initiation. Une partie de ses musiques et de ses lieux est réservée aux initiés. Le fatchué est une fête de génération avec des danses guerrières, pas un masque."
       }
      ]
     },
@@ -2428,7 +2428,7 @@
       "Tu as bu ? Donne tes clés"
      ],
      "answer": 2,
-     "feedback": "La première phrase vise une situation et demande un geste qui protège."
+     "feedback": "Ce refrain vise une situation et demande un geste qui protège."
     },
     {
      "id": "bepc-mus-messages-6",
