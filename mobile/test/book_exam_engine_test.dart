@@ -4,6 +4,7 @@ import 'dart:math';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mission_reader/book_exam_engine.dart';
 import 'package:mission_reader/books_model.dart';
+import 'package:mission_reader/practice.dart' show PracticeQuestion;
 import 'book_exam_support.dart';
 
 ExamPaper paper(Book book,
@@ -200,6 +201,32 @@ void main() {
     expect(copy.missed, hasLength(lost));
   });
 
+  test('L’unité demandée ne coûte pas de point, une autre unité si', () {
+    const card = PracticeQuestion(
+        'Pythagore', 'Combien mesure MN en cm ?', [], '4,5', 'Calcul', '', 1,
+        subject: 'Mathématiques');
+    const paper = ExamPaper(
+        level: 'BEPC',
+        series: '',
+        subject: 'Mathématiques',
+        scope: 'Tout le livre',
+        format: ExamFormat.quiz,
+        minutes: 15,
+        work: 2,
+        questions: [
+          ExamQuestion(
+              card: card, chapterId: 'a', chapter: 'A', level: 1, units: 80)
+        ]);
+    final copy = ExamCopy(paper, DateTime(2026));
+    for (final own in ['4,5 cm', '4.5cm', '4,50 centimètres']) {
+      copy.answers[0] = own;
+      expect(copy.automaticMark, 20, reason: own);
+    }
+    for (final own in ['4,5 m', '4,5 cm²', '45 cm']) {
+      copy.answers[0] = own;
+      expect(copy.automaticMark, 0, reason: own);
+    }
+  });
   test('Les accents comptent dans une matière de langue', () {
     final copy = ExamCopy(paper(sampleBook(subject: 'Français')), start);
     final i = copy.paper.questions.indexWhere((q) => q.card.options.isEmpty);

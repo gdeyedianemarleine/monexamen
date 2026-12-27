@@ -687,7 +687,7 @@ class _QuizState extends _BookState<GrandQuiz> with _AskPlay<GrandQuiz> {
   String get name => 'Le Grand Quiz';
   @override
   String get rule =>
-      'Quinze questions de plus en plus difficiles, en trois paliers. Il faut $needed bonnes réponses sur $stage pour franchir un palier. Tu as trois jokers : 50/50, indice et passer.';
+      '${stage == 5 ? 'Quinze' : 'Neuf'} questions de plus en plus difficiles, en trois paliers. Il faut $needed bonnes réponses sur $stage pour franchir un palier. Tu as trois jokers : 50/50, indice et passer.';
   @override
   int? get seconds => 30;
   @override
