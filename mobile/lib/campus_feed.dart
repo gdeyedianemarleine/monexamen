@@ -28,8 +28,12 @@ class CampusFeed extends StatefulWidget {
       required this.onLesson,
       required this.onSubject,
       required this.exam,
-      required this.series});
+      required this.series,
+      this.library});
   final String? resumeId;
+
+  /// Présentoir des livres, fourni par le campus.
+  final Widget? library;
   final List<_Row> rows;
   final ValueChanged<String> onOpen, onSubject;
   final ValueChanged<_Row> onLesson;
@@ -175,6 +179,11 @@ class _CampusFeedState extends State<CampusFeed> {
                                 hero,
                                 SizedBox(height: featured.length > 1 ? 6 : 18),
                                 tools
+                              ],
+                              if (widget.library != null) ...[
+                                const SizedBox(height: 20),
+                                widget.library!,
+                                const SizedBox(height: 12),
                               ],
                               const SizedBox(height: 15),
                               Row(children: [

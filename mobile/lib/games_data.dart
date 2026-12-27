@@ -438,15 +438,16 @@ Map<String, List<Fact>> memoryBank(List<Map<String, dynamic>> rows) {
 }
 
 /// Réponses alphabétiques que l’énoncé ne donne pas déjà.
-Map<String, List<Fact>> wordBank(List<Map<String, dynamic>> rows) => _bySubject(
-    readFacts(rows, 'gap').where((f) =>
-        RegExp(r"^[\p{L}][\p{L}'’ -]*$", unicode: true).hasMatch(f.answer) &&
-        RegExp(r"^[a-z' -]+$").hasMatch(_fold(f.answer)) &&
-        letters(f.answer).length <= 16 &&
-        letters(f.answer).length >= 3 &&
-        !needsContext(f.question, f.answer) &&
-        !_words(RegExp.escape(_fold(f.answer))).hasMatch(_fold(f.question))),
-    wordLeast);
+Map<String, List<Fact>> wordBank(List<Map<String, dynamic>> rows) =>
+    _bySubject(readFacts(rows, 'gap').where(_guessable), wordLeast);
+
+bool _guessable(Fact f) =>
+    RegExp(r"^[\p{L}][\p{L}'’ -]*$", unicode: true).hasMatch(f.answer) &&
+    RegExp(r"^[a-z' -]+$").hasMatch(_fold(f.answer)) &&
+    letters(f.answer).length <= 16 &&
+    letters(f.answer).length >= 3 &&
+    !needsContext(f.question, f.answer) &&
+    !_words(RegExp.escape(_fold(f.answer))).hasMatch(_fold(f.question));
 
 /// Lettres à deviner. Une ligature demande chacune de ses lettres.
 String letters(String word) =>

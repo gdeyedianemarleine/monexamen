@@ -1,6 +1,21 @@
 part of 'games.dart';
 
-enum _Art { memory, word, claims, orion, pairs, calc, order, balance }
+enum _Art {
+  memory,
+  word,
+  claims,
+  orion,
+  pairs,
+  calc,
+  order,
+  balance,
+  books,
+  race,
+  glossary,
+  method,
+  steps,
+  duel
+}
 
 class _GameArt extends StatelessWidget {
   const _GameArt(this.art, {required this.radius});
@@ -55,6 +70,12 @@ class _ArtPainter extends CustomPainter {
       _Art.calc => const Color(0xffe6e0ff),
       _Art.order => const Color(0xffffe1ea),
       _Art.balance => const Color(0xffdcecff),
+      _Art.books => const Color(0xff34217c),
+      _Art.race => const Color(0xffffe9c2),
+      _Art.glossary => const Color(0xffdff5e9),
+      _Art.method => const Color(0xffe6e0ff),
+      _Art.steps => const Color(0xffdcecff),
+      _Art.duel => const Color(0xffffe1ea),
     };
     c.drawRect(Offset.zero & size, _fill..color = tone);
     c.save();
@@ -168,6 +189,76 @@ class _ArtPainter extends CustomPainter {
       case _Art.balance:
         _BalancePainter(const Scale(1, 0, 0, 3), .09, small: true)
             .paint(c..translate(-50, -48), const Size(100, 96));
+      case _Art.books:
+        for (final (x, w, h, color) in [
+          (-34.0, 16.0, 56.0, iris),
+          (-16.0, 20.0, 64.0, sun),
+          (6.0, 14.0, 50.0, _teal)
+        ]) {
+          _box(c, Rect.fromLTWH(x, 30 - h, w, h), color, 4);
+          _box(c, Rect.fromLTWH(x + 3, 38 - h, w - 6, 5), Colors.white, 2);
+        }
+        c.save();
+        c.translate(28, 5);
+        c.rotate(-.2);
+        _box(c, const Rect.fromLTWH(-6, -27, 14, 54), _rose, 4);
+        c.restore();
+        _box(c, const Rect.fromLTWH(-40, 31, 82, 5), Colors.white, 2);
+      case _Art.race:
+        _box(c, const Rect.fromLTWH(-6, -38, 12, 12), ink, 3);
+        c.drawCircle(const Offset(0, 4), 31, _fill..color = ink);
+        c.drawCircle(const Offset(0, 4), 25, _fill..color = Colors.white);
+        c.drawArc(const Rect.fromLTWH(-20, -16, 40, 40), -math.pi / 2,
+            math.pi * 1.2, true, _fill..color = sun);
+        c.drawLine(
+            const Offset(0, 4),
+            const Offset(0, -13),
+            Paint()
+              ..color = iris
+              ..strokeWidth = 4
+              ..strokeCap = StrokeCap.round);
+        c.drawCircle(const Offset(0, 4), 4, _fill..color = iris);
+      case _Art.glossary:
+        for (final (y, color) in [(-22.0, iris), (0.0, jade), (22.0, ink)]) {
+          _box(
+              c,
+              Rect.fromCenter(center: Offset(-24, y), width: 24, height: 16),
+              color,
+              5);
+          _box(c, Rect.fromCenter(center: Offset(17, y), width: 44, height: 16),
+              Colors.white, 5);
+          _box(c, Rect.fromCenter(center: Offset(13, y), width: 28, height: 4),
+              color, 2);
+        }
+      case _Art.method:
+        for (int i = 0; i < 3; i++) {
+          final y = -24.0 + i * 24;
+          if (i < 2) {
+            _box(c, Rect.fromLTWH(-28, y, 4, 24), const Color(0xffa99be8), 2);
+          }
+          c.drawCircle(Offset(-26, y), 10, _fill..color = i == 1 ? sun : iris);
+          _write(
+              c, '${i + 1}', Offset(-26, y), 12, i == 1 ? ink : Colors.white);
+          _box(c, Rect.fromLTWH(-9, y - 8, 46, 16), Colors.white, 5);
+        }
+      case _Art.steps:
+        for (int i = 0; i < 3; i++) {
+          _box(
+              c,
+              Rect.fromLTWH(-36 + i * 25.0, 18 - i * 17.0, 22, 16 + i * 17.0),
+              [_teal, iris, sun][i],
+              4);
+        }
+        _write(c, '15', const Offset(-22, -20), 24, ink);
+      case _Art.duel:
+        for (final (x, color, text) in [
+          (-19.0, iris, '1'),
+          (19.0, jade, '2')
+        ]) {
+          c.drawCircle(Offset(x, -14), 13, _fill..color = color);
+          _box(c, Rect.fromLTWH(x - 17, 3, 34, 28), color, 12);
+          _write(c, text, Offset(x, 16), 17, Colors.white);
+        }
     }
     c.restore();
   }

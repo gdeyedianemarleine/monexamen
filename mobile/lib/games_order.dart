@@ -12,57 +12,18 @@ class OrderGame extends GameWidget {
   State<OrderGame> createState() => _OrderState();
 }
 
-class _OrderState extends _GameState<OrderGame> {
-  static const count = 4;
-  late OrderTheme theme =
-      hasHistory(widget.rows) && widget.subject == OrderTheme.history.subject
-          ? OrderTheme.history
-          : OrderTheme.numbers;
+/// Étiquettes à remettre dans l’ordre, manche après manche.
+abstract class _SortState<T extends GameWidget> extends _GameState<T> {
+  int get count => 4;
   final played = <(OrderRound, bool)>[];
   late OrderRound round;
   List<OrderItem> items = [];
   bool checked = false, tried = false, solved = false;
 
-  @override
-  _Art get art => _Art.order;
-  @override
-  String get name => 'L’ordre juste';
-  @override
-  String get rule =>
-      'Déplace les étiquettes en les faisant glisser ou avec les flèches. Seule ta première vérification compte.';
-  @override
-  (int, int) get result => (played.where((e) => e.$2).length, played.length);
-  @override
-  String get recordSubject => theme.subject;
-  @override
-  String get advice => {for (final (r, _) in played) r.lesson}.join(' ');
-  @override
-  List<Learned> get learned => [
-        for (final (r, ok) in played)
-          Learned(
-              ok,
-              r.instruction,
-              r.items.map((i) => i.label).join('  →  '),
-              [
-                for (final i in r.items)
-                  if (i.detail.isNotEmpty)
-                    theme == OrderTheme.numbers
-                        ? i.detail
-                        : '${i.label} : ${i.detail}'
-              ].join('\n'))
-      ];
+  OrderRound drawRound();
 
-  @override
-  Widget options(BuildContext context) => Padding(
-      padding: const EdgeInsets.only(top: 14),
-      child: Wrap(spacing: 8, children: [
-        for (final t in OrderTheme.values)
-          if (t != OrderTheme.history || hasHistory(widget.rows))
-            ChoiceChip(
-                label: Text(t.label),
-                selected: t == theme,
-                onSelected: (_) => setState(() => theme = t))
-      ]));
+  /// Conseil affiché après un essai manqué.
+  String get clue => round.lesson;
 
   @override
   void deal() {
@@ -71,7 +32,7 @@ class _OrderState extends _GameState<OrderGame> {
   }
 
   void _draw() {
-    round = drawOrder(rng, theme, study.exam, played.length);
+    round = drawRound();
     do {
       items = List.of(round.items)..shuffle(rng);
     } while (_right(items));
@@ -81,7 +42,7 @@ class _OrderState extends _GameState<OrderGame> {
   bool _right(List<OrderItem> list) =>
       [for (int i = 0; i < list.length; i++) placed(list, i)].every((v) => v);
   bool placed(List<OrderItem> list, int i) =>
-      identical(list[i], round.items[i]);
+      list[i].rank == round.items[i].rank;
 
   void move(int from, int to) {
     if (solved || ended || to < 0 || to >= items.length || from == to) return;
@@ -110,7 +71,10 @@ class _OrderState extends _GameState<OrderGame> {
       return;
     }
     top();
-    setState(_draw);
+    setState(() {
+      _draw();
+      rewind();
+    });
   }
 
   @override
@@ -134,7 +98,7 @@ class _OrderState extends _GameState<OrderGame> {
                   _verdict(
                       false,
                       '${_some(good, 'étiquette')} bien placée${good < 2 ? '' : 's'} sur ${items.length}.',
-                      [Text(round.lesson, style: _text)]),
+                      [Text(clue, style: _text)]),
                 if (solved) ...[
                   _verdict(
                       played.last.$2,
@@ -252,4 +216,55 @@ class _OrderState extends _GameState<OrderGame> {
                       icon: Icon(icon))
             ])));
   }
+}
+
+class _OrderState extends _SortState<OrderGame> {
+  late OrderTheme theme =
+      hasHistory(widget.rows) && widget.subject == OrderTheme.history.subject
+          ? OrderTheme.history
+          : OrderTheme.numbers;
+
+  @override
+  _Art get art => _Art.order;
+  @override
+  String get name => 'L’ordre juste';
+  @override
+  String get rule =>
+      'Déplace les étiquettes en les faisant glisser ou avec les flèches. Seule ta première vérification compte.';
+  @override
+  (int, int) get result => (played.where((e) => e.$2).length, played.length);
+  @override
+  String get recordSubject => theme.subject;
+  @override
+  String get advice => {for (final (r, _) in played) r.lesson}.join(' ');
+  @override
+  List<Learned> get learned => [
+        for (final (r, ok) in played)
+          Learned(
+              ok,
+              r.instruction,
+              r.items.map((i) => i.label).join('  →  '),
+              [
+                for (final i in r.items)
+                  if (i.detail.isNotEmpty)
+                    theme == OrderTheme.numbers
+                        ? i.detail
+                        : '${i.label} : ${i.detail}'
+              ].join('\n'))
+      ];
+
+  @override
+  Widget options(BuildContext context) => Padding(
+      padding: const EdgeInsets.only(top: 14),
+      child: Wrap(spacing: 8, children: [
+        for (final t in OrderTheme.values)
+          if (t != OrderTheme.history || hasHistory(widget.rows))
+            ChoiceChip(
+                label: Text(t.label),
+                selected: t == theme,
+                onSelected: (_) => setState(() => theme = t))
+      ]));
+
+  @override
+  OrderRound drawRound() => drawOrder(rng, theme, study.exam, played.length);
 }

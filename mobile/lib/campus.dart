@@ -8,6 +8,9 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'account.dart';
 import 'answers.dart' show stripAccents;
 import 'api_config.dart';
+import 'books_data.dart';
+import 'books_model.dart' show Book;
+import 'library.dart';
 import 'offline_catalog.dart';
 import 'tools.dart' show courseWorkspace;
 import 'learning_live_media_local.dart' show OfflineAnimations;
@@ -62,6 +65,9 @@ class _CampusState extends State<Campus> {
   bool loading = true, failed = false, premiumUnavailable = false;
   int tab = 0;
   int refreshId = 0;
+
+  /// L’onglet Explorer montre les livres, ou la liste complète des leçons.
+  bool library = true;
   String kind = 'Cours', subject = '';
   String get savedKey => '${offline ? endpoint : owner}/campus/favorites';
   String get recentKey => '${offline ? endpoint : owner}/campus/history';
@@ -245,6 +251,7 @@ class _CampusState extends State<Campus> {
     setState(() {
       tab = index;
       if (index == 1) {
+        library = true;
         subject = '';
         kind = 'Cours';
       }
@@ -256,9 +263,34 @@ class _CampusState extends State<Campus> {
   void browse(String mode, [String filter = '']) {
     switchPage(1);
     setState(() {
+      library = false;
       subject = filter;
       kind = mode;
     });
+  }
+
+  LibraryScope scopeOf(List<_Row> filtered, [List<Book> books = const []]) =>
+      LibraryScope(
+          books: books,
+          exam: study.exam,
+          series: study.series,
+          rows: filtered,
+          onLesson: lesson,
+          onSubject: (s) => browse('Cours', s),
+          onOpen: open,
+          onChange: changeTrack);
+
+  /// Le livre de la matière s’il existe, sinon ses leçons.
+  Future<void> openSubject(List<_Row> filtered, String name) async {
+    try {
+      final scope = scopeOf(filtered, await loadLibrary());
+      if (!current) return;
+      if (scope.bookOf(name) case final book?) {
+        push(BookPage(scope, book));
+        return;
+      }
+    } catch (_) {/* Les leçons restent ouvertes sans les livres. */}
+    if (current) browse('Cours', name);
   }
 
   void open(String action) {
@@ -268,7 +300,8 @@ class _CampusState extends State<Campus> {
     }
     switch (action) {
       case 'Recherche':
-        browse('Cours');
+      case 'Bibliothèque':
+        switchPage(1);
         break;
       case 'Labo':
         push(const Lab3D());
@@ -346,47 +379,53 @@ class _CampusState extends State<Campus> {
     ];
     final body = tab == 2
         ? _Profile(open: open, go: go, change: changeTrack)
-        : loading
-            ? const Center(child: CircularProgressIndicator())
-            : failed
-                ? Center(
-                    child: Column(mainAxisSize: MainAxisSize.min, children: [
-                    const Icon(Icons.cloud_off_outlined, size: 48),
-                    const Text(offline
-                        ? 'Lecture du catalogue local impossible.'
-                        : 'Le catalogue ne répond pas.'),
-                    TextButton(
-                        onPressed: () => go(20),
-                        child: const Text('Mes cours téléchargés')),
-                    FilledButton(
-                        onPressed: load, child: const Text('Réessayer'))
-                  ]))
-                : tab == 0
-                    ? CampusFeed(
-                        rows: filtered,
-                        resumeId: resumeLesson(filtered),
-                        onOpen: open,
-                        onLesson: lesson,
-                        onSubject: (s) => browse('Cours', s),
-                        exam: study.exam,
-                        series: study.series)
-                    : _Explore(
-                        key: ValueKey((study.label, subject, kind)),
-                        rows: filtered,
-                        initialSubject: subject,
-                        kind: kind,
-                        saved: saved,
-                        recent: recent,
-                        onKind: (k, s) => setState(() {
-                              kind = k;
-                              subject = s;
-                            }),
-                        onStart: start,
-                        onLesson: lesson,
-                        onFavorite: favorite,
-                        reload: load,
-                        change: changeTrack,
-                        open: open);
+        : tab == 1 && library
+            ? LibraryPage(scopeOf(filtered),
+                key: ValueKey('bibliotheque-${study.label}'))
+            : loading
+                ? const Center(child: CircularProgressIndicator())
+                : failed
+                    ? Center(
+                        child:
+                            Column(mainAxisSize: MainAxisSize.min, children: [
+                        const Icon(Icons.cloud_off_outlined, size: 48),
+                        const Text(offline
+                            ? 'Lecture du catalogue local impossible.'
+                            : 'Le catalogue ne répond pas.'),
+                        TextButton(
+                            onPressed: () => go(20),
+                            child: const Text('Mes cours téléchargés')),
+                        FilledButton(
+                            onPressed: load, child: const Text('Réessayer'))
+                      ]))
+                    : tab == 0
+                        ? CampusFeed(
+                            rows: filtered,
+                            resumeId: resumeLesson(filtered),
+                            onOpen: open,
+                            onLesson: lesson,
+                            onSubject: (s) => openSubject(filtered, s),
+                            library: LibraryStrip(scopeOf(filtered),
+                                key: ValueKey('presentoir-${study.label}')),
+                            exam: study.exam,
+                            series: study.series)
+                        : _Explore(
+                            key: ValueKey((study.label, subject, kind)),
+                            rows: filtered,
+                            initialSubject: subject,
+                            kind: kind,
+                            saved: saved,
+                            recent: recent,
+                            onKind: (k, s) => setState(() {
+                                  kind = k;
+                                  subject = s;
+                                }),
+                            onStart: start,
+                            onLesson: lesson,
+                            onFavorite: favorite,
+                            reload: load,
+                            change: changeTrack,
+                            open: open);
     final destinations = [
       ('Accueil', Icons.home_outlined, Icons.home_rounded),
       ('Explorer', Icons.search, Icons.manage_search_rounded),
